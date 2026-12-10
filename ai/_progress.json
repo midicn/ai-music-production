@@ -1,0 +1,137 @@
+{
+  "site": "ai",
+  "host": "ai.midicn.com",
+  "name": "AI 做音乐",
+  "updated": "2026-11-29",
+  "total_planned": 242,
+  "done": 242,
+  "batches": [
+    {
+      "id": "M9-a",
+      "title": "站点说明",
+      "status": "done",
+      "entries": [
+        "about"
+      ],
+      "note": "GitHub Pages 已启用，ai.midicn.com 已上线；正文批量写作待启动。"
+    },
+    {
+      "id": "M9-b",
+      "title": "A–H 八类 84 条",
+      "status": "done",
+      "entries": [
+        "tools-and-selection 11",
+        "prompting-and-workflow 11",
+        "generation-and-editing 11",
+        "mixing-and-mastering 10",
+        "vocals-and-sound 10",
+        "film-and-games 10",
+        "rights-and-ethics 11",
+        "evaluation-and-delivery 11"
+      ],
+      "note": "85 条含 about；A–H 八类全部落盘，ai 站 7 关全绿；正文与英文块等长，audiolab 各一个。"
+    },
+    {
+      "id": "M9-v3",
+      "title": "I/J/K + A 补 46 条",
+      "status": "done",
+      "entries": [],
+      "note": "模型档案 18 · AI 工具 10 · 可完成工作 12 · 按用途选型 6"
+    },
+    {
+      "id": "professional-1.6.0",
+      "title": "任务入口、资料检索与制作工作表",
+      "status": "done",
+      "entries": [
+        "music-brief-template",
+        "generation-review-sheet",
+        "daw-import-checklist",
+        "local-edit-repair-plan",
+        "stem-acceptance-sheet",
+        "delivery-manifest-template",
+        "cue-sheet-template",
+        "vocal-pronunciation-checksheet",
+        "prompt-anatomy",
+        "reference-audio-conditioning",
+        "generation-variants",
+        "daw-integration",
+        "delivery-qc",
+        "workflow-from-idea-to-master",
+        "gain-staging-ai",
+        "reference-vs-description"
+      ],
+      "note": "新增8篇双语实操工作表，深度改写8篇；审查并清理不成立的试听说明。其他未改事实不表示均已独立核实。"
+    },
+    {
+      "id": "professional-p2",
+      "title": "内容补强：薄模块、学习路径与可复现实测",
+      "status": "done",
+      "entries": [
+        "ai-music-capability-boundary",
+        "probabilistic-generation-basics",
+        "human-in-the-loop-decisions",
+        "ai-music-literacy-map",
+        "local-model-hardware-budget",
+        "api-task-schema",
+        "batch-generation-queue",
+        "local-api-output-parity",
+        "game-state-transition-map",
+        "game-loop-seam-audit",
+        "game-audio-runtime-budget",
+        "game-audio-handoff-sheet",
+        "sound-design-taxonomy",
+        "transient-tail-acceptance",
+        "foley-vs-synth-layering",
+        "spatial-audio-ai",
+        "lab-prompt-one-variable",
+        "lab-seed-repeatability",
+        "lab-reference-audio-ab",
+        "lab-stem-sum-check",
+        "lab-loudness-match",
+        "lab-loop-seam-20",
+        "lab-vocal-intelligibility",
+        "lab-cue-hit-alignment",
+        "lab-rights-check-one-project",
+        "lab-cost-rework",
+        "learn/sound-design",
+        "learn/evaluation"
+      ],
+      "note": "基础原理/API本地/游戏交互/声音设计各补 4 条；新增声音设计与评测两条学习路径；10 条可复现实测；不重做已升级的 195 条。"
+    },
+    {
+      "id": "professional-p3",
+      "title": "项目型补强：四个薄模块的从需求到交付",
+      "status": "done",
+      "entries": [
+        "project-first-verified-track",
+        "project-local-batch-pipeline",
+        "project-api-cost-control",
+        "project-game-level-audio",
+        "project-client-revision-system",
+        "project-portfolio-maintenance"
+      ],
+      "note": "基础原理/API本地/游戏交互/项目维护各补 project 型实战；不重做已升级的 223 条。"
+    },
+    {
+      "id": "professional-p4",
+      "title": "内容深化：内容类型缺口与概念深度",
+      "status": "done",
+      "entries": [
+        "project-evaluation-gate",
+        "project-midi-arrangement",
+        "project-prompt-versioning",
+        "lab-capability-boundary",
+        "lab-model-selection",
+        "lab-revision-cost",
+        "reference-film-formats",
+        "reference-game-loop-formats",
+        "reference-midi-protocols",
+        "concept-when-not-to-use",
+        "concept-evaluation-tradeoffs",
+        "concept-midi-vs-audio",
+        "learn/foundations"
+      ],
+      "note": "补齐 project/lab/reference/concept 零覆盖缺口共 12 条，新增基础原理路径；修 3 条深度缺项；不重做已升级条目。"
+    }
+  ]
+}
