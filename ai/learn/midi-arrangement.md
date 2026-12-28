@@ -34,6 +34,8 @@ updated: "2026-12-01"
 {"src":"assets/images/structure-control.svg","alt":"六十四小节示例用段落和小节安排前奏、主歌、预副歌、副歌、间奏和尾奏，标出各段进入点与能量曲线，并检查接缝处的尾音、情绪和音色。","alt_en":"A sixty-four-bar example maps intro, verse, pre-chorus, chorus, bridge and outro, marking section entrances and an energy curve while checking tails, mood and timbre at each seam.","caption":"自绘示意图：结构控制不仅写段落，还要写清段落之间如何进入与过渡。","caption_en":"Original diagram: structure control defines not only sections but also how each section enters and transitions.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+这条路径聚焦一个方向，适合带着具体问题来查。想从零开始系统学、按四阶段走完整门课，先看 [AI 音乐课 · 从零起步](../../course-index/)，16 课覆盖入门选型、提示词控制、成品制作到权利交付，学完再回到这条路径深化。
 ## 写清编曲意图
 
 先把意图写成可核对的 brief：用途与投放、总时长与小节数、速度与拍号、调性与调式、段落顺序与能量曲线、声部数量与音域、哪些部分必须手工修改、交付格式与验收人。冻结之后再去生成，否则每次候选都按新标准评判，无法判断改动来自哪里。
@@ -100,6 +102,8 @@ This path is for creators who know a little DAW work and want to turn AI-generat
 {"src":"assets/images/structure-control.svg","alt":"六十四小节示例用段落和小节安排前奏、主歌、预副歌、副歌、间奏和尾奏，标出各段进入点与能量曲线，并检查接缝处的尾音、情绪和音色。","alt_en":"A sixty-four-bar example maps intro, verse, pre-chorus, chorus, bridge and outro, marking section entrances and an energy curve while checking tails, mood and timbre at each seam.","caption":"自绘示意图：结构控制不仅写段落，还要写清段落之间如何进入与过渡。","caption_en":"Original diagram: structure control defines not only sections but also how each section enters and transitions.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+This path focuses on one direction and works best when you already have a question. To learn systematically from zero across all four stages, start with the [AI Music Course](../../course-index/) — 16 lessons from selection and prompting through production, rights and delivery — then come back here to go deeper.
 ## Write the arrangement intent
 
 Write the intent as a checkable brief: purpose and placement, total length and bar count, tempo and time signature, key and mode, section order and energy curve, voice count and ranges, which parts must be edited by hand, delivery formats and the reviewer. Freeze it before generating. Otherwise every candidate is judged by a new standard and no change can be traced to its cause.

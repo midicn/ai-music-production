@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+    <title id="title">Four precision tiers and their trade-offs</title>
+    <desc id="desc">Comparison of FP32, FP16/BF16, 8-bit and 4-bit precision across weight footprint, speed and audio-quality risk.</desc>
+  <style>
+    .bg{fill:#faf7f9}.panel{fill:#ffffff;stroke:#d8d3ca}
+    .ink{fill:#241c20}.sub{fill:#574850}.muted{fill:#6f5e66}.accent{fill:#9d4560}
+    .a{fill:#fdf0f4;stroke:#cb7993}.b{fill:#eef5f8;stroke:#5b8aa3}.c{fill:#eef7f1;stroke:#4f8c6b}
+    .d{fill:#f8f2e9;stroke:#b78a4f}.e{fill:#f2f1f8;stroke:#7a74a8}
+    .badge-a{fill:#b85f7c}.badge-b{fill:#3d7089}.badge-c{fill:#3f7d5a}.badge-d{fill:#9a6c2f}.badge-e{fill:#5f5a8a}
+    .num{fill:#ffffff}
+    @media (prefers-color-scheme: dark){
+      .bg{fill:#1b1618}.panel{fill:#262023;stroke:#4c4045}
+      .ink{fill:#f4eef0}.sub{fill:#d7c9ce}.muted{fill:#b3a3a9}.accent{fill:#e8a0b6}
+      .a{fill:#33222a;stroke:#d68aa0}.b{fill:#1f2d35;stroke:#7fb0c8}.c{fill:#1f3028;stroke:#79b394}
+      .d{fill:#332a1e;stroke:#d1aa72}.e{fill:#28263a;stroke:#a09ad0}
+      .badge-a{fill:#e8a0b6}.badge-b{fill:#8ec0d8}.badge-c{fill:#84c2a2}.badge-d{fill:#dbb57c}.badge-e{fill:#aea8de}
+      .num{fill:#1b1618}
+    }
+  </style>
+    <rect class="bg" width="1200" height="720" rx="18"/>
+  <text x="56" y="70" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="40" font-weight="700" class="ink" text-anchor="start">Four precision tiers and their trade-offs</text>
+  <text x="56" y="112" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="sub" text-anchor="start">Check VRAM and speed first; let a same-prompt listening test decide the quality cost</text>
+  <rect class="a" x="56" y="146" width="1088" height="104" rx="14" stroke-width="2"/>
+  <rect class="badge-a" x="74" y="164" width="222" height="68" rx="10"/>
+  <text x="185" y="206" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="28" font-weight="700" class="num" text-anchor="middle">FP32</text>
+  <text x="322" y="180" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" class="ink" text-anchor="start">Weights: 2×</text>
+  <text x="322" y="208" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="400" class="sub" text-anchor="start">Speed: Slowest</text>
+  <text x="322" y="234" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="400" class="sub" text-anchor="start">Risk: Lowest</text>
+  <text x="600" y="174" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="600" class="muted" text-anchor="start">Best for:</text>
+  <text x="600" y="201" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="ink" text-anchor="start">Training, debugging, small numeric-sensitive</text>
+  <text x="600" y="229" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="ink" text-anchor="start">models</text>
+  <rect class="b" x="56" y="260" width="1088" height="104" rx="14" stroke-width="2"/>
+  <rect class="badge-b" x="74" y="278" width="222" height="68" rx="10"/>
+  <text x="185" y="320" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="28" font-weight="700" class="num" text-anchor="middle">FP16 / BF16</text>
+  <text x="322" y="294" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" class="ink" text-anchor="start">Weights: 1× baseline</text>
+  <text x="322" y="322" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="400" class="sub" text-anchor="start">Speed: Fast</text>
+  <text x="322" y="348" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="400" class="sub" text-anchor="start">Risk: Low</text>
+  <text x="600" y="288" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="600" class="muted" text-anchor="start">Best for:</text>
+  <text x="600" y="326" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="400" class="ink" text-anchor="start">Default inference baseline for most models</text>
+  <rect class="c" x="56" y="374" width="1088" height="104" rx="14" stroke-width="2"/>
+  <rect class="badge-c" x="74" y="392" width="222" height="68" rx="10"/>
+  <text x="185" y="434" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="28" font-weight="700" class="num" text-anchor="middle">8-bit</text>
+  <text x="322" y="408" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" class="ink" text-anchor="start">Weights: ≈ 1/2</text>
+  <text x="322" y="436" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="400" class="sub" text-anchor="start">Speed: Faster</text>
+  <text x="322" y="462" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="400" class="sub" text-anchor="start">Risk: Medium</text>
+  <text x="600" y="402" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="600" class="muted" text-anchor="start">Best for:</text>
+  <text x="600" y="440" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="400" class="ink" text-anchor="start">Tight VRAM; only when the model supports it</text>
+  <rect class="d" x="56" y="488" width="1088" height="104" rx="14" stroke-width="2"/>
+  <rect class="badge-d" x="74" y="506" width="222" height="68" rx="10"/>
+  <text x="185" y="548" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="28" font-weight="700" class="num" text-anchor="middle">4-bit</text>
+  <text x="322" y="522" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="600" class="ink" text-anchor="start">Weights: ≈ 1/4</text>
+  <text x="322" y="550" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="400" class="sub" text-anchor="start">Speed: Fastest</text>
+  <text x="322" y="576" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="400" class="sub" text-anchor="start">Risk: Higher</text>
+  <text x="600" y="516" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="600" class="muted" text-anchor="start">Best for:</text>
+  <text x="600" y="543" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="ink" text-anchor="start">Big models on small GPUs; test highs,</text>
+  <text x="600" y="571" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="ink" text-anchor="start">stereo, transients</text>
+  <text x="56" y="628" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="sub" text-anchor="start">Bars show theoretical weight size only (not activations or audio decoder). Risk dots are relative, not measured scores.</text>
+  <text x="56" y="664" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="600" class="ink" text-anchor="start">Run the vendor-supported path and log peak VRAM, time and listening notes with the Lesson 2 test pack.</text>
+</svg>

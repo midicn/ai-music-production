@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">工具选型五步</title>
+  <desc id="desc">从写清交付物到锁定候选工具的五步选型流程，强调先定需求再比工具，并用小样本验证。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="64" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#1f2937">工具选型：先定需求，再比工具</text>
+  <text x="64" y="100" font-family="system-ui, sans-serif" font-size="18" fill="#5b6470">Five steps: define the deliverable before comparing tools</text>
+
+  <g font-family="system-ui, sans-serif">
+    <rect x="64" y="150" width="200" height="150" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="164" y="186" text-anchor="middle" font-size="19" font-weight="700" fill="#3c4078">① 写清交付物</text>
+    <text x="164" y="216" text-anchor="middle" font-size="14" fill="#51558a">给谁听 · 在哪播</text>
+    <text x="164" y="240" text-anchor="middle" font-size="14" fill="#51558a">时长 · 格式 · 版本数</text>
+    <text x="164" y="268" text-anchor="middle" font-size="13" fill="#6b7280">写不出就无法判断</text>
+
+    <rect x="302" y="150" width="200" height="150" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="402" y="186" text-anchor="middle" font-size="19" font-weight="700" fill="#3c4078">② 定控制需求</text>
+    <text x="402" y="216" text-anchor="middle" font-size="14" fill="#51558a">要不要逐事件修改</text>
+    <text x="402" y="240" text-anchor="middle" font-size="14" fill="#51558a">权利 / 隐私边界</text>
+    <text x="402" y="268" text-anchor="middle" font-size="13" fill="#6b7280">决定走哪条路线</text>
+
+    <rect x="540" y="150" width="200" height="150" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="640" y="186" text-anchor="middle" font-size="19" font-weight="700" fill="#3c4078">③ 列候选工具</text>
+    <text x="640" y="216" text-anchor="middle" font-size="14" fill="#51558a">按任务查工具地图</text>
+    <text x="640" y="240" text-anchor="middle" font-size="14" fill="#51558a">列 2-3 个候选</text>
+    <text x="640" y="268" text-anchor="middle" font-size="13" fill="#6b7280">别按热度，按需求</text>
+
+    <rect x="778" y="150" width="200" height="150" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="878" y="186" text-anchor="middle" font-size="19" font-weight="700" fill="#3c4078">④ 小样本验证</text>
+    <text x="878" y="216" text-anchor="middle" font-size="14" fill="#51558a">同一任务各跑一遍</text>
+    <text x="878" y="240" text-anchor="middle" font-size="14" fill="#51558a">核对导出与可编辑性</text>
+    <text x="878" y="268" text-anchor="middle" font-size="13" fill="#6b7280">看宣传页不算数</text>
+
+    <rect x="1016" y="150" width="120" height="150" rx="12" fill="#e7f2e9" stroke="#4f8a5f" stroke-width="2"/>
+    <text x="1076" y="186" text-anchor="middle" font-size="19" font-weight="700" fill="#2f5d3c">⑤ 锁定</text>
+    <text x="1076" y="216" text-anchor="middle" font-size="14" fill="#3f6b4c">记录理由</text>
+    <text x="1076" y="240" text-anchor="middle" font-size="14" fill="#3f6b4c">与核验日</text>
+  </g>
+
+  <g stroke="#6b6fa8" stroke-width="3" fill="none">
+    <path d="M264 225 L302 225"/><path d="M502 225 L540 225"/><path d="M740 225 L778 225"/><path d="M978 225 L1016 225"/>
+  </g>
+
+  <rect x="64" y="350" width="1072" height="120" rx="12" fill="#f4e9d7" stroke="#b98a3c" stroke-width="2"/>
+  <text x="88" y="392" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#7c5417">关键原则：别问「哪个工具最好」，先问「这个交付物需要什么」</text>
+  <text x="88" y="430" font-family="system-ui, sans-serif" font-size="16" fill="#7c5417">同一条 30 秒广告，要精确落点还是要氛围样片，答案完全不同——需求决定工具，不是反过来。</text>
+  <text x="88" y="456" font-family="system-ui, sans-serif" font-size="14" fill="#8a6a2a">权利与隐私项一旦触发，直接改变路线，再好的工具也救不回来。</text>
+
+  <rect x="64" y="506" width="1072" height="120" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="548" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#8f3d24">常见错误：跳过①②，直接比较工具名</text>
+  <text x="88" y="586" font-family="system-ui, sans-serif" font-size="16" fill="#8f3d24">没有交付物和控制需求，工具比较就没有判据；小样本验证能戳破「宣传页能力」。</text>
+  <text x="88" y="612" font-family="system-ui, sans-serif" font-size="14" fill="#8f3d24">把候选、理由、核验日写下来，换工具时才知道当初为什么选。</text>
+  <text x="64" y="694" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：不推荐具体品牌，易变事实按官方当前资料核验。</text>
+</svg>

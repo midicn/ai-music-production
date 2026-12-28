@@ -30,6 +30,8 @@ updated: "2026-11-29"
 {"src":"assets/images/evaluation-rubric-heatmap.svg","alt":"可用性、可改性、一致性和权利四个维度分别按一分、三分、五分评估；任何一项为一分时暂停交付，并进行双人盲听。","alt_en":"Four dimensions—usability, editability, consistency and rights—are scored from one to five; any one-point score blocks delivery and triggers independent blind review.","caption":"自绘示意图：分数是筛子，不是法律意见或作品排名。","caption_en":"Original diagram: scores are a screening tool, not legal advice or a ranking of artworks.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+这条路径聚焦一个方向，适合带着具体问题来查。想从零开始系统学、按四阶段走完整门课，先看 [AI 音乐课 · 从零起步](../../course-index/)，16 课覆盖入门选型、提示词控制、成品制作到权利交付，学完再回到这条路径深化。
 ## 这条路径教你什么
 
 你会学会先设硬门再打分，准备可盲听的候选样本，用可用性、可改性、一致性、权利四维量表独立评分，再做响度、分轨、格式与循环接缝的客观检查，最后把权利、成本和归档合并为一份验收记录。读完你应该能判断一个候选是合格、证据不足还是阻断，并让第二个人按记录复核。
@@ -96,6 +98,8 @@ Many people treat evaluation as a listening score: play a few candidates, take t
 {"src":"assets/images/evaluation-rubric-heatmap.svg","alt":"可用性、可改性、一致性和权利四个维度分别按一分、三分、五分评估；任何一项为一分时暂停交付，并进行双人盲听。","alt_en":"Four dimensions—usability, editability, consistency and rights—are scored from one to five; any one-point score blocks delivery and triggers independent blind review.","caption":"自绘示意图：分数是筛子，不是法律意见或作品排名。","caption_en":"Original diagram: scores are a screening tool, not legal advice or a ranking of artworks.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+This path focuses on one direction and works best when you already have a question. To learn systematically from zero across all four stages, start with the [AI Music Course](../../course-index/) — 16 lessons from selection and prompting through production, rights and delivery — then come back here to go deeper.
 ## What this path teaches
 
 You will learn to set hard gates before scoring, prepare blind candidates, score usability, editability, consistency and rights independently, run objective checks on loudness, stems, format and loop seams, and merge rights, cost and archiving into one acceptance record. By the end you should label a candidate as pass, pending evidence or blocked, and let a second person reproduce the decision from the record.

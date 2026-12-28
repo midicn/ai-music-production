@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">第一段可验证曲的五个环节</title>
+  <desc id="desc">从冻结验收标准到导出归档的五个环节：定验收、生成候选、盲听筛选、局部修改、导出归档。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="60" font-family="system-ui, sans-serif" font-size="32" font-weight="700" fill="#1f2937">第一段可验证曲：从需求到交付</text>
+  <text x="64" y="94" font-family="system-ui, sans-serif" font-size="17" fill="#5b6470">From a frozen brief to a verifiable first deliverable</text>
+
+  <g font-family="system-ui, sans-serif">
+    <rect x="64" y="140" width="205" height="170" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="166" y="176" text-anchor="middle" font-size="18" font-weight="700" fill="#3c4078">① 冻结验收</text>
+    <text x="166" y="206" text-anchor="middle" font-size="13" fill="#51558a">写清交付物与</text>
+    <text x="166" y="228" text-anchor="middle" font-size="13" fill="#51558a">验收口径</text>
+    <text x="166" y="256" text-anchor="middle" font-size="12" fill="#6b7280">时长/格式/用途</text>
+    <text x="166" y="282" text-anchor="middle" font-size="12" fill="#6b7280">先定「合格」长啥样</text>
+
+    <rect x="307" y="140" width="205" height="170" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="409" y="176" text-anchor="middle" font-size="18" font-weight="700" fill="#3c4078">② 生成候选</text>
+    <text x="409" y="206" text-anchor="middle" font-size="13" fill="#51558a">同一需求出多版</text>
+    <text x="409" y="228" text-anchor="middle" font-size="13" fill="#51558a">记录提示与种子</text>
+    <text x="409" y="256" text-anchor="middle" font-size="12" fill="#6b7280">候选数由成本定</text>
+    <text x="409" y="282" text-anchor="middle" font-size="12" fill="#6b7280">不是一次抽卡</text>
+
+    <rect x="550" y="140" width="205" height="170" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="652" y="176" text-anchor="middle" font-size="18" font-weight="700" fill="#3c4078">③ 盲听筛选</text>
+    <text x="652" y="206" text-anchor="middle" font-size="13" fill="#51558a">去标签 · 对电平</text>
+    <text x="652" y="228" text-anchor="middle" font-size="13" fill="#51558a">随机顺序听</text>
+    <text x="652" y="256" text-anchor="middle" font-size="12" fill="#6b7280">先听结构，最后听混音</text>
+    <text x="652" y="282" text-anchor="middle" font-size="12" fill="#6b7280">别被模型名带偏</text>
+
+    <rect x="793" y="140" width="205" height="170" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="895" y="176" text-anchor="middle" font-size="18" font-weight="700" fill="#3c4078">④ 局部修改</text>
+    <text x="895" y="206" text-anchor="middle" font-size="13" fill="#51558a">只改不满意的小节</text>
+    <text x="895" y="228" text-anchor="middle" font-size="13" fill="#51558a">一次一个变量</text>
+    <text x="895" y="256" text-anchor="middle" font-size="12" fill="#6b7280">保留上一版</text>
+    <text x="895" y="282" text-anchor="middle" font-size="12" fill="#6b7280">接缝要藏好</text>
+
+    <rect x="1036" y="140" width="100" height="170" rx="12" fill="#e7f2e9" stroke="#4f8a5f" stroke-width="2"/>
+    <text x="1086" y="176" text-anchor="middle" font-size="18" font-weight="700" fill="#2f5d3c">⑤ 导出</text>
+    <text x="1086" y="206" text-anchor="middle" font-size="13" fill="#3f6b4c">归档</text>
+    <text x="1086" y="234" text-anchor="middle" font-size="12" fill="#3f6b4c">记录版本</text>
+    <text x="1086" y="262" text-anchor="middle" font-size="12" fill="#3f6b4c">权利证据</text>
+  </g>
+
+  <g stroke="#6b6fa8" stroke-width="3" fill="none">
+    <path d="M269 225 L307 225"/><path d="M512 225 L550 225"/><path d="M755 225 L793 225"/><path d="M998 225 L1036 225"/>
+  </g>
+
+  <rect x="64" y="350" width="1072" height="130" rx="12" fill="#f4e9d7" stroke="#b98a3c" stroke-width="2"/>
+  <text x="88" y="392" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#7c5417">核心：「可验证」比「好听」更重要</text>
+  <text x="88" y="430" font-family="system-ui, sans-serif" font-size="16" fill="#7c5417">第一段曲的价值不在惊艳，而在于你能说清它怎么来的、能不能改、权利干不干净。</text>
+  <text x="88" y="458" font-family="system-ui, sans-serif" font-size="14" fill="#8a6a2a">每一步都留记录：提示词、种子、候选编号、修改动作——三年后还能重剪与举证。</text>
+
+  <rect x="64" y="516" width="1072" height="110" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="556" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#8f3d24">新手最容易跳过①，直接抽卡</text>
+  <text x="88" y="592" font-family="system-ui, sans-serif" font-size="16" fill="#8f3d24">没有冻结的验收口径，你就无法判断哪版「合格」，只会陷入无限重生成。</text>
+  <text x="88" y="616" font-family="system-ui, sans-serif" font-size="14" fill="#8f3d24">先写验收，再动手——这是整门课反复出现的习惯。</text>
+  <text x="64" y="694" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：流程通用，具体工具与条款按官方当前资料核验。</text>
+</svg>

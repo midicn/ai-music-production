@@ -28,6 +28,8 @@ updated: "2026-11-28"
 {"src":"assets/images/song-demo-path.svg","alt":"从需求、提示、生成、筛选到编辑和交付的六步学习路径，每一步都有产出物和验收点。","alt_en":"A six-step learning path from brief and prompt through generation, selection, editing and delivery, with a checkable output at every step.","caption":"自绘示意图：每一轮只改一个变量，先确认能用、能改、权利清楚。","caption_en":"Original diagram: change one variable at a time and confirm usability, editability and rights first.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+这条路径聚焦一个方向，适合带着具体问题来查。想从零开始系统学、按四阶段走完整门课，先看 [AI 音乐课 · 从零起步](../../course-index/)，16 课覆盖入门选型、提示词控制、成品制作到权利交付，学完再回到这条路径深化。
 ## 开始前：准备最小环境
 
 准备一个能导出音频的 AI 音乐账号、一个能播放和简单剪辑音频的 DAW 或编辑器、一副耳机，以及一个项目文件夹。账号套餐、模型、下载额度和商用条件必须按当天页面核对；本文不指定唯一工具，也不承诺某个套餐永久可用。
@@ -115,6 +117,8 @@ Plan 45–60 minutes per session and at least two generation/revision cycles. Th
 {"src":"assets/images/song-demo-path.svg","alt":"从需求、提示、生成、筛选到编辑和交付的六步学习路径，每一步都有产出物和验收点。","alt_en":"A six-step learning path from brief and prompt through generation, selection, editing and delivery, with a checkable output at every step.","caption":"自绘示意图：每一轮只改一个变量，先确认能用、能改、权利清楚。","caption_en":"Original diagram: change one variable at a time and confirm usability, editability and rights first.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+This path focuses on one direction and works best when you already have a question. To learn systematically from zero across all four stages, start with the [AI Music Course](../../course-index/) — 16 lessons from selection and prompting through production, rights and delivery — then come back here to go deeper.
 ## Before you start: the minimum setup
 
 Prepare an AI music account that exports audio, a DAW or editor for playback and simple cuts, headphones and a project folder. Verify the current plan, model, download allocation and commercial terms on that day. This path names no mandatory tool and promises no permanent plan feature.

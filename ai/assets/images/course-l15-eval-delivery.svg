@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">评估与交付流程</title>
+  <desc id="desc">从候选评估到交付的流程：四维量表打分、按清单交付、版本管理、过程记录。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="60" font-family="system-ui, sans-serif" font-size="32" font-weight="700" fill="#1f2937">评估与交付：让对方能接着做</text>
+  <text x="64" y="94" font-family="system-ui, sans-serif" font-size="17" fill="#5b6470">Evaluate and deliver: so the receiver can keep working</text>
+
+  <g font-family="system-ui, sans-serif">
+    <rect x="64" y="130" width="255" height="170" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="191" y="164" text-anchor="middle" font-size="19" font-weight="700" fill="#3c4078">① 四维评估</text>
+    <text x="88" y="196" font-size="13" fill="#51558a">结构 / 音质 / 权利 / 可用</text>
+    <text x="88" y="222" font-size="13" fill="#51558a">分开打分</text>
+    <text x="88" y="248" font-size="12" fill="#6b7280">别让总分遮住一个一分</text>
+    <text x="88" y="278" font-size="12" fill="#6b7280">先听结构，最后听混音</text>
+
+    <rect x="343" y="130" width="255" height="170" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="470" y="164" text-anchor="middle" font-size="19" font-weight="700" fill="#3c4078">② 按清单交付</text>
+    <text x="367" y="196" font-size="13" fill="#51558a">文件、规格与版本记录</text>
+    <text x="367" y="222" font-size="13" fill="#51558a">目标：对方能接着做</text>
+    <text x="367" y="248" font-size="12" fill="#6b7280">给全 ≠ 给对</text>
+    <text x="367" y="278" font-size="12" fill="#6b7280">在新位置重新打开检查</text>
+
+    <rect x="622" y="130" width="255" height="170" rx="12" fill="#fdf3e0" stroke="#b98a3c" stroke-width="2"/>
+    <text x="749" y="164" text-anchor="middle" font-size="19" font-weight="700" fill="#7c5417">③ 版本管理</text>
+    <text x="646" y="196" font-size="13" fill="#8a6a2a">版本不只是文件</text>
+    <text x="646" y="222" font-size="13" fill="#8a6a2a">是提示词+种子+后期组合</text>
+    <text x="646" y="248" font-size="12" fill="#6b7280">每轮改稿锁定为可回退版本</text>
+    <text x="646" y="278" font-size="12" fill="#6b7280">确认只认书面签收</text>
+
+    <rect x="901" y="130" width="235" height="170" rx="12" fill="#e7f2e9" stroke="#4f8a5f" stroke-width="2"/>
+    <text x="1018" y="164" text-anchor="middle" font-size="19" font-weight="700" fill="#2f5d3c">④ 过程记录</text>
+    <text x="925" y="196" font-size="13" fill="#3f6b4c">工具、版本、提示词</text>
+    <text x="925" y="222" font-size="13" fill="#3f6b4c">种子和改动写下来</text>
+    <text x="925" y="248" font-size="12" fill="#6b7280">结果才站得住</text>
+    <text x="925" y="278" font-size="12" fill="#6b7280">可复现的是流程与决策</text>
+  </g>
+
+  <g stroke="#6b6fa8" stroke-width="3" fill="none">
+    <path d="M319 215 L343 215"/><path d="M598 215 L622 215"/><path d="M877 215 L901 215"/>
+  </g>
+
+  <rect x="64" y="340" width="1072" height="120" rx="12" fill="#f4e9d7" stroke="#b98a3c" stroke-width="2"/>
+  <text x="88" y="382" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#7c5417">交付是一份可核对的清单，不是一条 mp3</text>
+  <text x="88" y="420" font-family="system-ui, sans-serif" font-size="16" fill="#7c5417">给接收方一张能核对的文件清单：分轨、响度、完整性限制，并在新位置重新打开检查。</text>
+  <text x="88" y="446" font-family="system-ui, sans-serif" font-size="14" fill="#8a6a2a">元数据是录音的身份，署名与披露都要具体。</text>
+
+  <rect x="64" y="500" width="1072" height="110" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="540" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#8f3d24">客户审阅：一次给三个选项，按阶段收反馈</text>
+  <text x="88" y="576" font-family="system-ui, sans-serif" font-size="16" fill="#8f3d24">修改有边界，每轮改稿锁定为可回退版本；无限改稿会拖垮项目，也拖垮你。</text>
+  <text x="64" y="694" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：交付规格按接收方要求调整。</text>
+</svg>

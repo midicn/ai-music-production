@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+    <title id="title">Six-layer licence map for AI music projects</title>
+    <desc id="desc">Six-layer licence map: code, model weights, training data, platform service, inputs and outputs.</desc>
+  <style>
+    .bg{fill:#faf7f9}.panel{fill:#ffffff;stroke:#d8d3ca}
+    .ink{fill:#241c20}.sub{fill:#574850}.muted{fill:#6f5e66}.accent{fill:#9d4560}
+    .a{fill:#fdf0f4;stroke:#cb7993}.b{fill:#eef5f8;stroke:#5b8aa3}.c{fill:#eef7f1;stroke:#4f8c6b}
+    .d{fill:#f8f2e9;stroke:#b78a4f}.e{fill:#f2f1f8;stroke:#7a74a8}
+    .badge-a{fill:#b85f7c}.badge-b{fill:#3d7089}.badge-c{fill:#3f7d5a}.badge-d{fill:#9a6c2f}.badge-e{fill:#5f5a8a}
+    .num{fill:#ffffff}
+    @media (prefers-color-scheme: dark){
+      .bg{fill:#1b1618}.panel{fill:#262023;stroke:#4c4045}
+      .ink{fill:#f4eef0}.sub{fill:#d7c9ce}.muted{fill:#b3a3a9}.accent{fill:#e8a0b6}
+      .a{fill:#33222a;stroke:#d68aa0}.b{fill:#1f2d35;stroke:#7fb0c8}.c{fill:#1f3028;stroke:#79b394}
+      .d{fill:#332a1e;stroke:#d1aa72}.e{fill:#28263a;stroke:#a09ad0}
+      .badge-a{fill:#e8a0b6}.badge-b{fill:#8ec0d8}.badge-c{fill:#84c2a2}.badge-d{fill:#dbb57c}.badge-e{fill:#aea8de}
+      .num{fill:#1b1618}
+    }
+  </style>
+    <rect class="bg" width="1200" height="720" rx="18"/>
+  <text x="56" y="68" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="40" font-weight="700" class="ink" text-anchor="start">Six-layer licence map for AI music projects</text>
+  <text x="56" y="108" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="sub" text-anchor="start">If any layer lacks a source and a conclusion, mark it yellow or red instead of assuming commercial use</text>
+  <rect class="a" x="56" y="136" width="1088" height="76" rx="13" stroke-width="2"/>
+  <circle class="badge-a" cx="88" cy="174" r="20"/>
+  <text x="88" y="182" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" class="num" text-anchor="middle">01</text>
+  <text x="122" y="184" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" class="ink" text-anchor="start">Code</text>
+  <text x="360" y="168" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="ink" text-anchor="start">Repository LICENSE: MIT / Apache / GPL? It covers software</text>
+  <text x="360" y="196" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="ink" text-anchor="start">use, not weights.</text>
+  <rect class="b" x="56" y="218" width="1088" height="76" rx="13" stroke-width="2"/>
+  <circle class="badge-b" cx="88" cy="256" r="20"/>
+  <text x="88" y="264" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" class="num" text-anchor="middle">02</text>
+  <text x="122" y="266" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" class="ink" text-anchor="start">Model weights</text>
+  <text x="360" y="250" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="ink" text-anchor="start">Commercial use? Derivatives? Redistribution? Check every</text>
+  <text x="360" y="278" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="ink" text-anchor="start">checkpoint licence.</text>
+  <rect class="c" x="56" y="300" width="1088" height="76" rx="13" stroke-width="2"/>
+  <circle class="badge-c" cx="88" cy="338" r="20"/>
+  <text x="88" y="346" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" class="num" text-anchor="middle">03</text>
+  <text x="122" y="348" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" class="ink" text-anchor="start">Training data</text>
+  <text x="360" y="332" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="ink" text-anchor="start">What is disclosed, what is unknown? Undisclosed is not</text>
+  <text x="360" y="360" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="ink" text-anchor="start">risk-free; test similarity.</text>
+  <rect class="d" x="56" y="382" width="1088" height="76" rx="13" stroke-width="2"/>
+  <circle class="badge-d" cx="88" cy="420" r="20"/>
+  <text x="88" y="428" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" class="num" text-anchor="middle">04</text>
+  <text x="122" y="430" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" class="ink" text-anchor="start">Platform service</text>
+  <text x="360" y="414" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="ink" text-anchor="start">Do plan terms allow commercial use, download and client</text>
+  <text x="360" y="442" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="ink" text-anchor="start">delivery? Record date.</text>
+  <rect class="e" x="56" y="464" width="1088" height="76" rx="13" stroke-width="2"/>
+  <circle class="badge-e" cx="88" cy="502" r="20"/>
+  <text x="88" y="510" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" class="num" text-anchor="middle">05</text>
+  <text x="122" y="512" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" class="ink" text-anchor="start">Input material</text>
+  <text x="360" y="496" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="ink" text-anchor="start">Lyrics, reference, samples and real voices: cleared?</text>
+  <text x="360" y="524" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="ink" text-anchor="start">Upload can retain data.</text>
+  <rect class="a" x="56" y="546" width="1088" height="76" rx="13" stroke-width="2"/>
+  <circle class="badge-a" cx="88" cy="584" r="20"/>
+  <text x="88" y="592" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" class="num" text-anchor="middle">06</text>
+  <text x="122" y="594" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" class="ink" text-anchor="start">Output</text>
+  <text x="360" y="578" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="ink" text-anchor="start">Commercial use ≠ copyright ≠ exclusivity ≠</text>
+  <text x="360" y="606" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="ink" text-anchor="start">non-infringement. Answer separately.</text>
+  <text x="56" y="668" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="sub" text-anchor="start">Log fields: layer · name &amp; version · source URL · licence · date checked · commercial verdict (green/yellow/red) · conditions · open questions</text>
+</svg>

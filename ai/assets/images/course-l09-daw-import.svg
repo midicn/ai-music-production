@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">生成结果导入 DAW 的检查</title>
+  <desc id="desc">生成结果导入宿主工程前的四类素材检查：混音、分轨、MIDI、工程文件，各自的核对要点。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="60" font-family="system-ui, sans-serif" font-size="32" font-weight="700" fill="#1f2937">导入 DAW 前：先认清拿到的是什么</text>
+  <text x="64" y="94" font-family="system-ui, sans-serif" font-size="17" fill="#5b6470">Before importing to a DAW: know what you actually got</text>
+
+  <g font-family="system-ui, sans-serif" font-size="15">
+    <rect x="64" y="130" width="255" height="180" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="191" y="166" text-anchor="middle" font-size="20" font-weight="700" fill="#3c4078">混音成品</text>
+    <text x="88" y="200" fill="#51558a">· 整首一轨，不能再拆</text>
+    <text x="88" y="228" fill="#51558a">· 核对时间起点</text>
+    <text x="88" y="256" fill="#51558a">· 尾音有没有被切</text>
+    <text x="88" y="288" fill="#6b7280">适合：直接当参考或粗混</text>
+
+    <rect x="337" y="130" width="255" height="180" rx="12" fill="#fdf3e0" stroke="#b98a3c" stroke-width="2"/>
+    <text x="464" y="166" text-anchor="middle" font-size="20" font-weight="700" fill="#7c5417">分轨 stems</text>
+    <text x="361" y="200" fill="#8a6a2a">· 人声/鼓/贝斯分开</text>
+    <text x="361" y="228" fill="#8a6a2a">· 核对共同起点</text>
+    <text x="361" y="256" fill="#8a6a2a">· 查串音与分离痕迹</text>
+    <text x="361" y="288" fill="#6b7280">适合：分轨级编辑与混音</text>
+
+    <rect x="610" y="130" width="255" height="180" rx="12" fill="#f4e4ee" stroke="#a05a86" stroke-width="2"/>
+    <text x="737" y="166" text-anchor="middle" font-size="20" font-weight="700" fill="#6e3a5c">MIDI 数据</text>
+    <text x="634" y="200" fill="#7d4a6a">· 可逐音编辑</text>
+    <text x="634" y="228" fill="#7d4a6a">· 核对时值与调性</text>
+    <text x="634" y="256" fill="#7d4a6a">· 音色要自己找</text>
+    <text x="634" y="288" fill="#6b7280">适合：编曲与精确控制</text>
+
+    <rect x="883" y="130" width="253" height="180" rx="12" fill="#e7f2e9" stroke="#4f8a5f" stroke-width="2"/>
+    <text x="1009" y="166" text-anchor="middle" font-size="20" font-weight="700" fill="#2f5d3c">工程文件</text>
+    <text x="907" y="200" fill="#3f6b4c">· 含轨道与效果链</text>
+    <text x="907" y="228" fill="#3f6b4c">· 核对依赖与插件</text>
+    <text x="907" y="256" fill="#3f6b4c">· 起点与速度处理</text>
+    <text x="907" y="288" fill="#6b7280">适合：回到原工程继续</text>
+  </g>
+
+  <rect x="64" y="350" width="1072" height="120" rx="12" fill="#f4e9d7" stroke="#b98a3c" stroke-width="2"/>
+  <text x="88" y="392" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#7c5417">导入三查：时间起点 · 速度处理 · 尾音</text>
+  <text x="88" y="430" font-family="system-ui, sans-serif" font-size="16" fill="#7c5417">素材回到工程，先查时间起点是否对齐、速度有没有被改、尾音有没有被切掉。</text>
+  <text x="88" y="456" font-family="system-ui, sans-serif" font-size="14" fill="#8a6a2a">这三项错一项，后面所有编辑都在错的地基上。</text>
+
+  <rect x="64" y="510" width="1072" height="110" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="550" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#8f3d24">MIDI 后期：音高对了还不够</text>
+  <text x="88" y="586" font-family="system-ui, sans-serif" font-size="16" fill="#8f3d24">力度、微时序与时值才决定它像不像演奏；量化只修对不齐的音符，全量量化会修没演奏感。</text>
+  <text x="64" y="694" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：素材类型与核对要点通用，具体格式按工具核验。</text>
+</svg>

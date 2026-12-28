@@ -28,6 +28,8 @@ updated: "2026-11-28"
 {"src":"assets/images/ad-30s-timeline.svg","alt":"三十秒广告时间线标出前两秒钩子、口播避让、品牌落点和收尾，并说明十五秒与六秒剪版的切点；响度目标按客户和平台规格确定。","alt_en":"A thirty-second cue timeline marks the opening hook, narration space, brand hit and ending, with fifteen- and six-second cutdowns and client-specific loudness targets.","caption":"自绘示意图：先画时间线，再生成音乐；切点与响度按具体规格验收。","caption_en":"Original diagram: draw the timeline before generating; verify edit points and loudness against the actual specification.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+这条路径聚焦一个方向，适合带着具体问题来查。想从零开始系统学、按四阶段走完整门课，先看 [AI 音乐课 · 从零起步](../../course-index/)，16 课覆盖入门选型、提示词控制、成品制作到权利交付，学完再回到这条路径深化。
 ## 开始前：锁定画面与交付
 
 先拿粗剪、帧率、画幅、旁白、品牌信息和投放渠道。写清总时长、是否需要 15/6 秒版本、是否保留无旁白版、是否需要分轨、谁能修改工程。任何未知项标为“待确认”，不要先生成再猜。
@@ -112,6 +114,8 @@ This path suits learners who can already edit simple video or audio. Plan 60–9
 {"src":"assets/images/ad-30s-timeline.svg","alt":"三十秒广告时间线标出前两秒钩子、口播避让、品牌落点和收尾，并说明十五秒与六秒剪版的切点；响度目标按客户和平台规格确定。","alt_en":"A thirty-second cue timeline marks the opening hook, narration space, brand hit and ending, with fifteen- and six-second cutdowns and client-specific loudness targets.","caption":"自绘示意图：先画时间线，再生成音乐；切点与响度按具体规格验收。","caption_en":"Original diagram: draw the timeline before generating; verify edit points and loudness against the actual specification.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+This path focuses on one direction and works best when you already have a question. To learn systematically from zero across all four stages, start with the [AI Music Course](../../course-index/) — 16 lessons from selection and prompting through production, rights and delivery — then come back here to go deeper.
 ## Before you start: lock picture and delivery
 
 Obtain the rough cut, frame rate, aspect ratio, narration, brand information and placement. Write total duration, required cutdowns, instrumental version, stems, who may edit the session and delivery format. Mark unknowns pending instead of generating first and guessing later.

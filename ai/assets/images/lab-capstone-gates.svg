@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+    <title id="title">毕业项目的七个验收门</title>
+    <desc id="desc">毕业项目从 G0 到 G6 的七个验收门，以及每一门需要留下的证据和 100 分评分构成。</desc>
+  <style>
+    .bg{fill:#faf7f9}.panel{fill:#ffffff;stroke:#d8d3ca}
+    .ink{fill:#241c20}.sub{fill:#574850}.muted{fill:#6f5e66}.accent{fill:#9d4560}
+    .a{fill:#fdf0f4;stroke:#cb7993}.b{fill:#eef5f8;stroke:#5b8aa3}.c{fill:#eef7f1;stroke:#4f8c6b}
+    .d{fill:#f8f2e9;stroke:#b78a4f}.e{fill:#f2f1f8;stroke:#7a74a8}
+    .badge-a{fill:#b85f7c}.badge-b{fill:#3d7089}.badge-c{fill:#3f7d5a}.badge-d{fill:#9a6c2f}.badge-e{fill:#5f5a8a}
+    .num{fill:#ffffff}
+    @media (prefers-color-scheme: dark){
+      .bg{fill:#1b1618}.panel{fill:#262023;stroke:#4c4045}
+      .ink{fill:#f4eef0}.sub{fill:#d7c9ce}.muted{fill:#b3a3a9}.accent{fill:#e8a0b6}
+      .a{fill:#33222a;stroke:#d68aa0}.b{fill:#1f2d35;stroke:#7fb0c8}.c{fill:#1f3028;stroke:#79b394}
+      .d{fill:#332a1e;stroke:#d1aa72}.e{fill:#28263a;stroke:#a09ad0}
+      .badge-a{fill:#e8a0b6}.badge-b{fill:#8ec0d8}.badge-c{fill:#84c2a2}.badge-d{fill:#dbb57c}.badge-e{fill:#aea8de}
+      .num{fill:#1b1618}
+    }
+  </style>
+    <rect class="bg" width="1200" height="720" rx="18"/>
+  <text x="56" y="68" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="40" font-weight="700" class="ink" text-anchor="start">毕业项目的七个验收门</text>
+  <text x="56" y="108" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="sub" text-anchor="start">每一门留下可复查证据，而不是只留一条「听起来不错」的音频</text>
+  <rect class="a" x="56" y="136" width="260" height="224" rx="15" stroke-width="2"/>
+  <rect class="badge-a" x="70" y="150" width="56" height="36" rx="8"/>
+  <text x="98" y="177" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" class="num" text-anchor="middle">G0</text>
+  <text x="136" y="177" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" class="ink" text-anchor="start">需求与预审</text>
+  <text x="70" y="224" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">BRIEF-v01 · 时间表</text>
+  <text x="70" y="266" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">素材红黄绿 · 预审</text>
+  <text x="70" y="308" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">证据：brief · 无红灯</text>
+  <rect class="b" x="332" y="136" width="260" height="224" rx="15" stroke-width="2"/>
+  <rect class="badge-b" x="346" y="150" width="56" height="36" rx="8"/>
+  <text x="374" y="177" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" class="num" text-anchor="middle">G1</text>
+  <text x="412" y="177" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" class="ink" text-anchor="start">环境与选型</text>
+  <text x="346" y="224" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">环境可复现 · 登记</text>
+  <text x="346" y="266" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">2+ 候选 15 秒短测</text>
+  <text x="346" y="308" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">证据：选型与退出</text>
+  <rect class="c" x="608" y="136" width="260" height="224" rx="15" stroke-width="2"/>
+  <rect class="badge-c" x="622" y="150" width="56" height="36" rx="8"/>
+  <text x="650" y="177" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" class="num" text-anchor="middle">G2</text>
+  <text x="688" y="177" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" class="ink" text-anchor="start">生成与筛选</text>
+  <text x="622" y="224" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">4–8 条候选输出</text>
+  <text x="622" y="266" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">提示 / 版本 / 参数</text>
+  <text x="622" y="308" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">证据：20-runs · P0 过</text>
+  <rect class="d" x="884" y="136" width="260" height="224" rx="15" stroke-width="2"/>
+  <rect class="badge-d" x="898" y="150" width="56" height="36" rx="8"/>
+  <text x="926" y="177" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" class="num" text-anchor="middle">G3</text>
+  <text x="964" y="177" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" class="ink" text-anchor="start">修复与编曲</text>
+  <text x="898" y="224" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">分轨修复 · DAW 剪辑</text>
+  <text x="898" y="266" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">补一轨 MIDI 或变化</text>
+  <text x="898" y="308" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">证据：工程 + 素材</text>
+  <rect class="e" x="56" y="376" width="260" height="224" rx="15" stroke-width="2"/>
+  <rect class="badge-e" x="70" y="390" width="56" height="36" rx="8"/>
+  <text x="98" y="417" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" class="num" text-anchor="middle">G4</text>
+  <text x="136" y="417" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" class="ink" text-anchor="start">混音与母带</text>
+  <text x="70" y="464" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">混音 · 母带 · 分轨</text>
+  <text x="70" y="506" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">单声道 / 手机 / 耳机</text>
+  <text x="70" y="548" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">证据：规格表 + 文件</text>
+  <rect class="a" x="332" y="376" width="260" height="224" rx="15" stroke-width="2"/>
+  <rect class="badge-a" x="346" y="390" width="56" height="36" rx="8"/>
+  <text x="374" y="417" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" class="num" text-anchor="middle">G5</text>
+  <text x="412" y="417" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" class="ink" text-anchor="start">复核与排障</text>
+  <text x="346" y="464" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">盲评对照（2 版本）</text>
+  <text x="346" y="506" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">时间点备注 · ISSUES</text>
+  <text x="346" y="548" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">证据：无未解决阻断</text>
+  <rect class="b" x="608" y="376" width="260" height="224" rx="15" stroke-width="2"/>
+  <rect class="badge-b" x="622" y="390" width="56" height="36" rx="8"/>
+  <text x="650" y="417" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" class="num" text-anchor="middle">G6</text>
+  <text x="688" y="417" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" class="ink" text-anchor="start">授权与交付</text>
+  <text x="622" y="464" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">六层登记 · 署名披露</text>
+  <text x="622" y="506" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">交付包终检 · 签收</text>
+  <text x="622" y="548" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="ink" text-anchor="start">证据：无红 · 包可开</text>
+  <rect class="panel" x="884" y="376" width="260" height="224" rx="15" stroke-width="2"/>
+  <text x="900" y="420" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" class="ink" text-anchor="start">100 分评分表</text>
+  <text x="900" y="468" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="sub" text-anchor="start">需求 15 · 声音 25</text>
+  <text x="900" y="502" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="sub" text-anchor="start">后期 20 · 交付 15</text>
+  <text x="900" y="536" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="sub" text-anchor="start">授权 15 · 复盘 10</text>
+  <text x="900" y="570" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="sub" text-anchor="start">80 分通过；红线否决</text>
+  <rect class="panel" x="56" y="626" width="1088" height="62" rx="12" stroke-width="2"/>
+  <text x="76" y="665" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="600" class="ink" text-anchor="start">100 分：需求 15 · 声音 25 · 后期 20 · 交付 15 · 授权 15 · 复盘 10；80 分通过，红线否决。</text>
+</svg>

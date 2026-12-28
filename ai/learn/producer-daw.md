@@ -28,6 +28,8 @@ AI 生成一段音频并不等于完成一首作品。真正进入制作时，�
 {"src":"assets/images/producer-daw-path.svg","alt":"制作人学习路径从候选、分轨、DAW 对齐、编辑、混音到交付，每一步都有产出物和验收点。","alt_en":"A producer learning path runs from candidates and stems through DAW alignment, editing, mixing and delivery, with a checkable output at every step.","caption":"自绘示意图：先确认文件能用，再追求声音更好。","caption_en":"Original diagram: confirm the files work before pursuing better sound.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+这条路径聚焦一个方向，适合带着具体问题来查。想从零开始系统学、按四阶段走完整门课，先看 [AI 音乐课 · 从零起步](../../course-index/)，16 课覆盖入门选型、提示词控制、成品制作到权利交付，学完再回到这条路径深化。
 ## 开始前：建立工程与记录
 
 准备一个能导入 WAV、MIDI 和分轨的 DAW、一套可靠耳机或音箱，以及项目文件夹。目录至少包括 `source`、`candidates`、`stems`、`session`、`exports`、`rights`。原始候选只读保存，所有编辑另存版本。
@@ -106,6 +108,8 @@ This path is for producers who can already record or edit simply and want a syst
 {"src":"assets/images/producer-daw-path.svg","alt":"制作人学习路径从候选、分轨、DAW 对齐、编辑、混音到交付，每一步都有产出物和验收点。","alt_en":"A producer learning path runs from candidates and stems through DAW alignment, editing, mixing and delivery, with a checkable output at every step.","caption":"自绘示意图：先确认文件能用，再追求声音更好。","caption_en":"Original diagram: confirm the files work before pursuing better sound.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+This path focuses on one direction and works best when you already have a question. To learn systematically from zero across all four stages, start with the [AI Music Course](../../course-index/) — 16 lessons from selection and prompting through production, rights and delivery — then come back here to go deeper.
 ## Before you start: session and records
 
 Prepare a DAW that imports WAV, MIDI and stems, reliable headphones or speakers, and a project folder. Use at least `source`, `candidates`, `stems`, `session`, `exports` and `rights`. Keep original candidates read-only and save every edit as a new version.

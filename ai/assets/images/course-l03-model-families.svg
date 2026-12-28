@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">三类 AI 音乐模型对照</title>
+  <desc id="desc">云端一键生成、开放权重本地、MIDI 生成三类模型的产出、可控性、成本与权利对比。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="60" font-family="system-ui, sans-serif" font-size="32" font-weight="700" fill="#1f2937">三类 AI 音乐模型：怎么选</text>
+  <text x="64" y="94" font-family="system-ui, sans-serif" font-size="17" fill="#5b6470">Three model families: cloud one-click, open-weight local, and MIDI generation</text>
+
+  <g font-family="system-ui, sans-serif" font-size="15">
+    <rect x="64" y="130" width="340" height="60" rx="10" fill="#e7f2e9" stroke="#4f8a5f" stroke-width="2"/>
+    <text x="234" y="158" text-anchor="middle" font-size="20" font-weight="700" fill="#2f5d3c">云端一键生成</text>
+    <text x="234" y="180" text-anchor="middle" font-size="13" fill="#3f6b4c">Suno · Udio · Stable Audio</text>
+
+    <rect x="430" y="130" width="340" height="60" rx="10" fill="#fdf3e0" stroke="#b98a3c" stroke-width="2"/>
+    <text x="600" y="158" text-anchor="middle" font-size="20" font-weight="700" fill="#7c5417">开放权重 · 本地</text>
+    <text x="600" y="180" text-anchor="middle" font-size="13" fill="#8a6a2a">MusicGen · YuE · DiffRhythm</text>
+
+    <rect x="796" y="130" width="340" height="60" rx="10" fill="#f4e4ee" stroke="#a05a86" stroke-width="2"/>
+    <text x="966" y="158" text-anchor="middle" font-size="20" font-weight="700" fill="#6e3a5c">MIDI 生成</text>
+    <text x="966" y="180" text-anchor="middle" font-size="13" fill="#7d4a6a">MIDI 模型 · Magenta · 配器辅助</text>
+  </g>
+
+  <g font-family="system-ui, sans-serif" font-size="15">
+    <text x="88" y="236" font-weight="700" fill="#374151">产出物</text>
+    <text x="88" y="266" fill="#3f6b4c">整段成品音频</text>
+    <text x="88" y="292" fill="#8a6a2a">音频或 MIDI（看模型）</text>
+    <text x="88" y="318" fill="#7d4a6a">可编辑音符数据</text>
+
+    <text x="88" y="368" font-weight="700" fill="#374151">可控性</text>
+    <text x="88" y="398" fill="#3f6b4c">低（靠筛选迭代）</text>
+    <text x="88" y="424" fill="#8a6a2a">中-高（可本地调参）</text>
+    <text x="88" y="450" fill="#7d4a6a">高（逐音编辑）</text>
+
+    <text x="88" y="500" font-weight="700" fill="#374151">成本形态</text>
+    <text x="88" y="530" fill="#3f6b4c">订阅 / 按量积分</text>
+    <text x="88" y="556" fill="#8a6a2a">硬件 + 电费 + 运维</text>
+    <text x="88" y="582" fill="#7d4a6a">取决于跑在哪</text>
+
+    <text x="88" y="632" font-weight="700" fill="#374151">权利要点</text>
+    <text x="88" y="662" fill="#3f6b4c">核对条款：商用与否</text>
+    <text x="88" y="688" fill="#8a6a2a">核对权重许可：常限非商业</text>
+  </g>
+
+  <g stroke="#d1d5db" stroke-width="1">
+    <line x1="430" y1="210" x2="430" y2="700"/><line x1="796" y1="210" x2="796" y2="700"/>
+  </g>
+  <text x="460" y="662" fill="#7d4a6a">MIDI 权利看底层素材来源</text>
+  <text x="460" y="688" fill="#6b7280">自绘示意：型号与条款易变，按官方核验。</text>
+</svg>

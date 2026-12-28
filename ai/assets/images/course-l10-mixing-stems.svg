@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI 分轨混音流程</title>
+  <desc id="desc">AI 分轨混音的顺序：先验收分轨，再走增益、平衡、动态、空间，最后母带。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="60" font-family="system-ui, sans-serif" font-size="32" font-weight="700" fill="#1f2937">混 AI 分轨：顺序对了才不白修</text>
+  <text x="64" y="94" font-family="system-ui, sans-serif" font-size="17" fill="#5b6470">Mixing AI stems: the right order saves you from fixing the wrong thing</text>
+
+  <g font-family="system-ui, sans-serif">
+    <rect x="64" y="140" width="180" height="130" rx="12" fill="#e7f2e9" stroke="#4f8a5f" stroke-width="2"/>
+    <text x="154" y="176" text-anchor="middle" font-size="18" font-weight="700" fill="#2f5d3c">① 验收分轨</text>
+    <text x="154" y="204" text-anchor="middle" font-size="12" fill="#3f6b4c">来源·起点·串音</text>
+    <text x="154" y="228" text-anchor="middle" font-size="12" fill="#3f6b4c">分轨齐不齐</text>
+    <text x="154" y="252" text-anchor="middle" font-size="11" fill="#6b7280">相加残差核对</text>
+
+    <rect x="278" y="140" width="180" height="130" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="368" y="176" text-anchor="middle" font-size="18" font-weight="700" fill="#3c4078">② 增益结构</text>
+    <text x="368" y="204" text-anchor="middle" font-size="12" fill="#51558a">峰值 vs 内部动态</text>
+    <text x="368" y="228" text-anchor="middle" font-size="12" fill="#51558a">保留轨间电平关系</text>
+    <text x="368" y="252" text-anchor="middle" font-size="11" fill="#6b7280">先增益再谈平衡</text>
+
+    <rect x="492" y="140" width="180" height="130" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="582" y="176" text-anchor="middle" font-size="18" font-weight="700" fill="#3c4078">③ 平衡与遮蔽</text>
+    <text x="582" y="204" text-anchor="middle" font-size="12" fill="#51558a">声部先抢频段</text>
+    <text x="582" y="228" text-anchor="middle" font-size="12" fill="#51558a">再谈均衡</text>
+    <text x="582" y="252" text-anchor="middle" font-size="11" fill="#6b7280">顺序反了越修越薄</text>
+
+    <rect x="706" y="140" width="180" height="130" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="796" y="176" text-anchor="middle" font-size="18" font-weight="700" fill="#3c4078">④ 动态与空间</text>
+    <text x="796" y="204" text-anchor="middle" font-size="12" fill="#51558a">留多少起伏</text>
+    <text x="796" y="228" text-anchor="middle" font-size="12" fill="#51558a">声场过单声道关</text>
+    <text x="796" y="252" text-anchor="middle" font-size="11" fill="#6b7280">宽度≠深度</text>
+
+    <rect x="920" y="140" width="216" height="130" rx="12" fill="#fdf3e0" stroke="#b98a3c" stroke-width="2"/>
+    <text x="1028" y="176" text-anchor="middle" font-size="18" font-weight="700" fill="#7c5417">⑤ 母带</text>
+    <text x="1028" y="204" text-anchor="middle" font-size="12" fill="#8a6a2a">修电平与亮度</text>
+    <text x="1028" y="228" text-anchor="middle" font-size="12" fill="#8a6a2a">结构呼吸仍要人定</text>
+    <text x="1028" y="252" text-anchor="middle" font-size="11" fill="#6b7280">响度对齐先做</text>
+  </g>
+
+  <g stroke="#6b6fa8" stroke-width="3" fill="none">
+    <path d="M244 205 L278 205"/><path d="M458 205 L492 205"/><path d="M672 205 L706 205"/><path d="M886 205 L920 205"/>
+  </g>
+
+  <rect x="64" y="320" width="1072" height="120" rx="12" fill="#f4e9d7" stroke="#b98a3c" stroke-width="2"/>
+  <text x="88" y="362" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#7c5417">常见五症状：闷 · 刺 · 飘 · 抽 · 平</text>
+  <text x="88" y="400" font-family="system-ui, sans-serif" font-size="16" fill="#7c5417">每种症状都有「先动的那一下」；AI 素材天生偏平，动态取舍是审美决定，不是参数默认。</text>
+  <text x="88" y="426" font-family="system-ui, sans-serif" font-size="14" fill="#8a6a2a">总线胶合对 AI 素材是双刃：已经压平的东西再压只会更死。</text>
+
+  <rect x="64" y="480" width="1072" height="120" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="520" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#8f3d24">新手常犯：跳过验收直接混</text>
+  <text x="88" y="556" font-family="system-ui, sans-serif" font-size="16" fill="#8f3d24">分轨不齐或有串音，混得再细也是在地基上糊墙；先验收，再动推子。</text>
+  <text x="64" y="694" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：混音顺序通用，具体参数按素材与平台标准调整。</text>
+</svg>

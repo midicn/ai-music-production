@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Eight stages of a local MV pipeline</title>
+  <desc id="desc">Worked example: Where the Mountain Wind Runs · fully local, RTX 5090 Laptop 24 GB</desc>
+  <style>
+    .bg{fill:#faf7f9}.panel{fill:#ffffff;stroke:#d8d3ca}
+    .ink{fill:#241c20}.sub{fill:#574850}.muted{fill:#6f5e66}.accent{fill:#9d4560}
+    .a{fill:#fdf0f4;stroke:#cb7993}.b{fill:#eef5f8;stroke:#5b8aa3}.c{fill:#eef7f1;stroke:#4f8c6b}
+    .d{fill:#f8f2e9;stroke:#b78a4f}.e{fill:#f2f1f8;stroke:#7a74a8}.f{fill:#f3f7ea;stroke:#7f9b57}
+    .badge-a{fill:#b85f7c}.badge-b{fill:#3d7089}.badge-c{fill:#3f7d5a}.badge-d{fill:#9a6c2f}
+    .badge-e{fill:#5f5a8a}.badge-f{fill:#62803f}
+    .bar-a{fill:#cb7993}.bar-b{fill:#5b8aa3}.bar-c{fill:#4f8c6b}.bar-d{fill:#b78a4f}
+    .bar-e{fill:#7a74a8}.bar-f{fill:#7f9b57}
+    .num{fill:#ffffff}.rule{stroke:#ddd6cf;stroke-width:1.5}.arrow{stroke:#9aa1a9;stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .arrowhead{fill:#9aa1a9}
+    @media (prefers-color-scheme: dark){
+      .bg{fill:#1b1618}.panel{fill:#262023;stroke:#4c4045}
+      .ink{fill:#f4eef0}.sub{fill:#d7c9ce}.muted{fill:#b3a3a9}.accent{fill:#e8a0b6}
+      .a{fill:#33222a;stroke:#d68aa0}.b{fill:#1f2d35;stroke:#7fb0c8}.c{fill:#1f3028;stroke:#79b394}
+      .d{fill:#332a1e;stroke:#d1aa72}.e{fill:#28263a;stroke:#a09ad0}.f{fill:#25301f;stroke:#9bbd73}
+      .badge-a{fill:#e8a0b6}.badge-b{fill:#8ec0d8}.badge-c{fill:#84c2a2}.badge-d{fill:#dbb57c}
+      .badge-e{fill:#aea8de}.badge-f{fill:#a9c884}
+      .bar-a{fill:#d68aa0}.bar-b{fill:#7fb0c8}.bar-c{fill:#79b394}.bar-d{fill:#d1aa72}
+      .bar-e{fill:#a09ad0}.bar-f{fill:#9bbd73}
+      .num{fill:#1b1618}.rule{stroke:#4c4045}.arrow{stroke:#8d959e}.arrowhead{fill:#8d959e}
+    }
+  </style>
+  <rect class="bg" width="1200" height="720" rx="18"/>
+  <text x="44" y="58" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="38" font-weight="700" class="ink" text-anchor="start">Eight stages of a local MV pipeline</text>
+  <text x="44" y="98" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="400" class="sub" text-anchor="start">Worked example: Where the Mountain Wind Runs · fully local, RTX 5090 Laptop 24 GB</text>
+  <rect class="a" x="44" y="134" width="266" height="252" rx="16" stroke-width="2"/>
+  <circle class="badge-a" cx="74" cy="168" r="17"/>
+  <text x="74" y="174" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="num" text-anchor="middle">01</text>
+  <text x="100" y="177" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" class="ink" text-anchor="start">Lyrics &amp; storyboard</text>
+  <line class="rule" x1="60" y1="192" x2="294" y2="192"/>
+  <text x="60" y="227" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="sub" text-anchor="start">Human · original lyrics</text>
+  <text x="60" y="260" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">18 lines → 5 sections</text>
+  <text x="60" y="293" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">24 shots: scene + motion</text>
+  <text x="60" y="326" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">Out: song01.json, shotlist</text>
+  <text x="60" y="370" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="700" class="accent" text-anchor="start">not timed</text>
+  <path class="arrow" d="M 312 260 l 7 0 m -4 -5 l 4 5 l -4 5"/>
+  <rect class="b" x="326" y="134" width="266" height="252" rx="16" stroke-width="2"/>
+  <circle class="badge-b" cx="356" cy="168" r="17"/>
+  <text x="356" y="174" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="num" text-anchor="middle">02</text>
+  <text x="382" y="177" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" class="ink" text-anchor="start">Song generation</text>
+  <line class="rule" x1="342" y1="192" x2="576" y2="192"/>
+  <text x="342" y="227" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="sub" text-anchor="start">YuE2-3B INT8 · ComfyUI</text>
+  <text x="342" y="260" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">style + lyrics → ABC → song</text>
+  <text x="342" y="293" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">3 seeds → 3 candidates</text>
+  <text x="342" y="326" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">Out: 3 FLAC + ABC</text>
+  <text x="342" y="370" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="700" class="accent" text-anchor="start">36.1 s / song</text>
+  <path class="arrow" d="M 594 260 l 7 0 m -4 -5 l 4 5 l -4 5"/>
+  <rect class="c" x="608" y="134" width="266" height="252" rx="16" stroke-width="2"/>
+  <circle class="badge-c" cx="638" cy="168" r="17"/>
+  <text x="638" y="174" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="num" text-anchor="middle">03</text>
+  <text x="664" y="177" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" class="ink" text-anchor="start">Screening &amp; mastering</text>
+  <line class="rule" x1="624" y1="192" x2="858" y2="192"/>
+  <text x="624" y="227" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="sub" text-anchor="start">faster-whisper small (CPU)</text>
+  <text x="624" y="260" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">LCS · ≥0.6 coverage · words</text>
+  <text x="624" y="293" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">LUFS / true peak → pick seed</text>
+  <text x="624" y="326" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">Out: master FLAC, −16 LUFS</text>
+  <text x="624" y="370" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="700" class="accent" text-anchor="start">ASR ≈1 min · master ≈8 s</text>
+  <path class="arrow" d="M 876 260 l 7 0 m -4 -5 l 4 5 l -4 5"/>
+  <rect class="d" x="890" y="134" width="266" height="252" rx="16" stroke-width="2"/>
+  <circle class="badge-d" cx="920" cy="168" r="17"/>
+  <text x="920" y="174" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="num" text-anchor="middle">04</text>
+  <text x="946" y="177" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" class="ink" text-anchor="start">Keyframes</text>
+  <line class="rule" x1="906" y1="192" x2="1140" y2="192"/>
+  <text x="906" y="227" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="sub" text-anchor="start">Qwen-Image 2.1 Base</text>
+  <text x="906" y="260" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">+ Qwen3-VL 8B text encoder</text>
+  <text x="906" y="293" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">24 scenes → 24 stills 1088p</text>
+  <text x="906" y="326" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">seed +1 per shot · 25 steps</text>
+  <text x="906" y="370" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="700" class="accent" text-anchor="start">800.5 s (≈33 s each)</text>
+  <rect class="e" x="44" y="408" width="266" height="252" rx="16" stroke-width="2"/>
+  <circle class="badge-e" cx="74" cy="442" r="17"/>
+  <text x="74" y="448" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="num" text-anchor="middle">05</text>
+  <text x="100" y="451" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" class="ink" text-anchor="start">Image-to-video</text>
+  <line class="rule" x1="60" y1="466" x2="294" y2="466"/>
+  <text x="60" y="501" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="sub" text-anchor="start">LTX-2.5 22B NVFP4</text>
+  <text x="60" y="534" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">+ Gemma 4 12B · first-frame</text>
+  <text x="60" y="567" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">544p 8 steps → ×2 → 1088p 3</text>
+  <text x="60" y="600" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">24 shots, 24 fps, no audio</text>
+  <text x="60" y="644" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="700" class="accent" text-anchor="start">3619.1 s (60.3 min)</text>
+  <path class="arrow" d="M 312 534 l 7 0 m -4 -5 l 4 5 l -4 5"/>
+  <rect class="f" x="326" y="408" width="266" height="252" rx="16" stroke-width="2"/>
+  <circle class="badge-f" cx="356" cy="442" r="17"/>
+  <text x="356" y="448" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="num" text-anchor="middle">06</text>
+  <text x="382" y="451" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" class="ink" text-anchor="start">Trim &amp; concat</text>
+  <line class="rule" x1="342" y1="466" x2="576" y2="466"/>
+  <text x="342" y="501" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="sub" text-anchor="start">crop to 1080 · exact frames</text>
+  <text x="342" y="534" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">drop audio · -c copy join</text>
+  <text x="342" y="567" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">Out: base_timeline.mp4</text>
+  <text x="342" y="600" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">24 clips → 2675-frame base</text>
+  <text x="342" y="644" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="700" class="accent" text-anchor="start">34.9 s · 2675 frames</text>
+  <path class="arrow" d="M 594 534 l 7 0 m -4 -5 l 4 5 l -4 5"/>
+  <rect class="a" x="608" y="408" width="266" height="252" rx="16" stroke-width="2"/>
+  <circle class="badge-a" cx="638" cy="442" r="17"/>
+  <text x="638" y="448" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="num" text-anchor="middle">07</text>
+  <text x="664" y="451" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" class="ink" text-anchor="start">Per-frame packaging</text>
+  <line class="rule" x1="624" y1="466" x2="858" y2="466"/>
+  <text x="624" y="501" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="sub" text-anchor="start">overlay_engine.py + Pillow</text>
+  <text x="624" y="534" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">title · lyrics · gold line</text>
+  <text x="624" y="567" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">dust · petals · wind · outro</text>
+  <text x="624" y="600" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">x264 CRF 15 + AAC 192k mux</text>
+  <text x="624" y="644" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="700" class="accent" text-anchor="start">243.1 s (≈11 fps)</text>
+  <path class="arrow" d="M 876 534 l 7 0 m -4 -5 l 4 5 l -4 5"/>
+  <rect class="b" x="890" y="408" width="266" height="252" rx="16" stroke-width="2"/>
+  <circle class="badge-b" cx="920" cy="442" r="17"/>
+  <text x="920" y="448" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="num" text-anchor="middle">08</text>
+  <text x="946" y="451" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" class="ink" text-anchor="start">QC &amp; delivery</text>
+  <line class="rule" x1="906" y1="466" x2="1140" y2="466"/>
+  <text x="906" y="501" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="sub" text-anchor="start">ebur128 · frames · SHA-256</text>
+  <text x="906" y="534" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">20 stills · cover · storyboard</text>
+  <text x="906" y="567" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">extras + verification JSON</text>
+  <text x="906" y="600" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="400" class="ink" text-anchor="start">film 111.458 s · 2675 frames</text>
+  <text x="906" y="644" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="700" class="accent" text-anchor="start">≈30 s</text>
+  <path class="arrow" d="M 1023 386 L 1023 397 L 177 397 L 177 401"/>
+  <polygon class="arrowhead" points="177,408 172,398 182,398"/>
+  <text x="44" y="698" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="400" class="muted" text-anchor="start">Total ≈ 80.6 min of machine time (no human time, drafts or dev) · Reproduce: reproduce/00 → 09</text>
+</svg>

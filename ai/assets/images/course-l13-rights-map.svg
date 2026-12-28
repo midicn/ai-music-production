@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI 音乐权利地图</title>
+  <desc id="desc">一份 AI 音乐输出的权利风险点：训练数据、输出版权、声音肖像、平台条款、署名披露、跨境使用。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="60" font-family="system-ui, sans-serif" font-size="32" font-weight="700" fill="#1f2937">AI 音乐的权利地图：六个风险点</text>
+  <text x="64" y="94" font-family="system-ui, sans-serif" font-size="17" fill="#5b6470">The rights map of AI music: six risk points</text>
+
+  <g font-family="system-ui, sans-serif" font-size="15">
+    <rect x="64" y="130" width="340" height="120" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+    <text x="88" y="164" font-size="19" font-weight="700" fill="#8f3d24">① 训练数据与同意</text>
+    <text x="88" y="192" font-size="14" fill="#8f3d24">模型学过什么，决定你能拿它做什么</text>
+    <text x="88" y="218" font-size="13" fill="#a05a4a">谁本该被问过？语料偏向哪里？</text>
+
+    <rect x="430" y="130" width="340" height="120" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+    <text x="454" y="164" font-size="19" font-weight="700" fill="#8f3d24">② 输出与版权</text>
+    <text x="454" y="192" font-size="14" fill="#8f3d24">机器生成的成品不一定归你</text>
+    <text x="454" y="218" font-size="13" fill="#a05a4a">人的选择才是可主张的部分</text>
+
+    <rect x="796" y="130" width="340" height="120" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+    <text x="820" y="164" font-size="19" font-weight="700" fill="#8f3d24">③ 声音与肖像权</text>
+    <text x="820" y="192" font-size="14" fill="#8f3d24">声音能指向具体的人</text>
+    <text x="820" y="218" font-size="13" fill="#a05a4a">用之前先拿到能拿出来的同意</text>
+
+    <rect x="64" y="270" width="340" height="120" rx="12" fill="#fdf3e0" stroke="#b98a3c" stroke-width="2"/>
+    <text x="88" y="304" font-size="19" font-weight="700" fill="#7c5417">④ 平台条款</text>
+    <text x="88" y="332" font-size="14" fill="#8a6a2a">条款写的不是功能</text>
+    <text x="88" y="358" font-size="13" fill="#a0703a">是你上传什么、拿走什么、平台留下什么</text>
+
+    <rect x="430" y="270" width="340" height="120" rx="12" fill="#fdf3e0" stroke="#b98a3c" stroke-width="2"/>
+    <text x="454" y="304" font-size="19" font-weight="700" fill="#7c5417">⑤ 署名与披露</text>
+    <text x="454" y="332" font-size="14" fill="#8a6a2a">署名说谁做了什么</text>
+    <text x="454" y="358" font-size="13" fill="#a0703a">披露说怎么做的；两句都要短而具体</text>
+
+    <rect x="796" y="270" width="340" height="120" rx="12" fill="#fdf3e0" stroke="#b98a3c" stroke-width="2"/>
+    <text x="820" y="304" font-size="19" font-weight="700" fill="#7c5417">⑥ 跨境使用</text>
+    <text x="820" y="332" font-size="14" fill="#8a6a2a">同一份授权换了地区</text>
+    <text x="820" y="358" font-size="13" fill="#a0703a">可能连谁收钱都说不清</text>
+  </g>
+
+  <rect x="64" y="430" width="1072" height="120" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+  <text x="88" y="472" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#3c4078">核心判断：能听 ≠ 能用，好听 ≠ 能交付</text>
+  <text x="88" y="510" font-family="system-ui, sans-serif" font-size="16" fill="#51558a">权利决定你能不能用、能不能交付。任一项为「未知」，就不能默认通过——要先补证据。</text>
+  <text x="88" y="536" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">你能授权的是自己做的那部分，别把不确定的权利写进合同。</text>
+
+  <rect x="64" y="590" width="1072" height="80" rx="12" fill="#e7f2e9" stroke="#4f8a5f" stroke-width="2"/>
+  <text x="88" y="624" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#2f5d3c">习惯：选定模型/工具的同时，查清它的权利边界</text>
+  <text x="88" y="652" font-family="system-ui, sans-serif" font-size="15" fill="#3f6b4c">从第一课就养成这个习惯，后面做的每一版才敢交付、敢发布。</text>
+</svg>

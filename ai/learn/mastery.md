@@ -31,6 +31,8 @@ updated: "2026-12-01"
 {"src":"assets/images/song-demo-path.svg","alt":"从需求、提示、生成、筛选到编辑和交付的六步学习路径，每一步都有产出物和验收点。","alt_en":"A six-step learning path from brief and prompt through generation, selection, editing and delivery, with a checkable output at every step.","caption":"自绘示意图：每一轮只改一个变量，先确认能用、能改、权利清楚。","caption_en":"Original diagram: change one variable at a time and confirm usability, editability and rights first.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+这条路径聚焦一个方向，适合带着具体问题来查。想从零开始系统学、按四阶段走完整门课，先看 [AI 音乐课 · 从零起步](../../course-index/)，16 课覆盖入门选型、提示词控制、成品制作到权利交付，学完再回到这条路径深化。
 ## 这条主线怎么走
 
 这条主线按交付顺序走十步：判断、brief、素材、挑选、修补、复现、权利、交付、接单复盘。每一步都先说清做什么、为什么放在这个位置、完成判据是什么，再给出通往专题的路径。它不替代专题：想深钻某一步，顺着链接读完整条目，回来时带着产出物而不是笔记。完成判据是你能用一句话说出下一阶段的目标、上一阶段的产出和当前验收点，并能解释为什么这一步必须排在前面。起步时先读[基础原理路径](../foundations/)补齐能力边界与随机性的底层判断。
@@ -79,6 +81,8 @@ This path is not a tenth parallel topic; it threads existing entries into one ma
 {"src":"assets/images/song-demo-path.svg","alt":"从需求、提示、生成、筛选到编辑和交付的六步学习路径，每一步都有产出物和验收点。","alt_en":"A six-step learning path from brief and prompt through generation, selection, editing and delivery, with a checkable output at every step.","caption":"自绘示意图：每一轮只改一个变量，先确认能用、能改、权利清楚。","caption_en":"Original diagram: change one variable at a time and confirm usability, editability and rights first.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+This path focuses on one direction and works best when you already have a question. To learn systematically from zero across all four stages, start with the [AI Music Course](../../course-index/) — 16 lessons from selection and prompting through production, rights and delivery — then come back here to go deeper.
 ## How to walk this main line
 
 The main line runs ten steps in delivery order: decide, brief, material, select, repair, reproduce, rights, deliver, review. Each step states what to do, why it sits where it does, and what counts as done, then points to a specialty path. It does not replace those paths: go deep through the links and come back with an output, not notes. Pass when you can say in one sentence the next stage's goal, the previous stage's output and the current acceptance point, and explain why this step must come first. Start with the [foundations path](../foundations/) for the underlying judgement on capability limits and randomness.

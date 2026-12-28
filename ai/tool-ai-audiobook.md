@@ -22,7 +22,7 @@ tool_verified: "2026-11-28"
 instances: []
 sources:
   - https://www.w3.org/TR/speech-synthesis/
-  - https://help.acx.com/s/article/what-are-the-acx-audio-submission-requirements
+  - https://www.acx.com/help/article/what-are-the-acx-audio-submission-requirements
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "有声书工具涉及发音标记、分章与平台准入，ACX 对未经授权的合成朗读另有限制；普通音频播放不能证明全文发音合格或具备投稿资格。"

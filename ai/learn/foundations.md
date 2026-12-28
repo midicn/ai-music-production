@@ -30,6 +30,8 @@ updated: "2026-11-29"
 {"src":"assets/images/when-not-to-use-ai.svg","alt":"当精确事件控制、权利、隐私、实时稳定或真人表达优先时，应改用非 AI 路线；图下方列出五类优先条件。","alt_en":"When precise event control, rights, privacy, real-time stability or human expression take priority, switch away from AI; five priority conditions are listed below.","caption":"自绘示意图：先判断该不该用，再决定怎么用。","caption_en":"Original diagram: decide whether to use AI before deciding how.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+这条路径聚焦一个方向，适合带着具体问题来查。想从零开始系统学、按四阶段走完整门课，先看 [AI 音乐课 · 从零起步](../../course-index/)，16 课覆盖入门选型、提示词控制、成品制作到权利交付，学完再回到这条路径深化。
 ## 这条路径教你什么
 
 你会学会先说清一次任务到底要什么，再用能力边界判据筛掉不该交给 AI 的部分；理解种子、模型版本与随机性各自的作用，知道为什么同环境重复与跨环境一致是两种不同结论；在流程里标出人必须拍板的节点；最后独立完成一段可复核的最小交付。不需要编程或统计背景，但要愿意写记录、做对照、如实标注不确定项。建议每次 45 到 75 分钟，结课前完成一次三候选对照。原理入口见[AI 音乐能力边界](../../ai-music-capability-boundary/)与[概率生成基础](../../probabilistic-generation-basics/)。
@@ -83,6 +85,8 @@ Most first impressions of AI music come from striking demos, so "it generated so
 {"src":"assets/images/when-not-to-use-ai.svg","alt":"When precise event control, rights, privacy, real-time stability or human expression take priority, switch away from AI; five priority conditions are listed below.","alt_en":"When precise event control, rights, privacy, real-time stability or human expression take priority, switch away from AI; five priority conditions are listed below.","caption":"Original diagram: decide whether to use AI before deciding how.","caption_en":"Original diagram: decide whether to use AI before deciding how.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+This path focuses on one direction and works best when you already have a question. To learn systematically from zero across all four stages, start with the [AI Music Course](../../course-index/) — 16 lessons from selection and prompting through production, rights and delivery — then come back here to go deeper.
 ## What this path teaches
 
 You will learn to state what a task actually requires, screen out parts that should not go to AI using capability criteria, understand what seeds, model versions and randomness each control, distinguish same-environment repeatability from cross-environment identity, mark the nodes where humans must decide, and finally complete one checkable minimal delivery. No programming or statistics background is needed, but you must be willing to write records, run comparisons and mark uncertainty honestly. Allow 45 to 75 minutes per session and finish one three-candidate comparison before the capstone. Start with [AI music capability boundaries](../../ai-music-capability-boundary/) and [probabilistic generation basics](../../probabilistic-generation-basics/).

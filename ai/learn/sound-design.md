@@ -30,6 +30,8 @@ updated: "2026-11-29"
 {"src":"assets/images/audio-task-map.svg","alt":"流程分为需求、生成、分离编辑、混音交付四段，权利核验贯穿全程，下方提示先用小样本验证再比较工具。","alt_en":"The workflow splits into brief, generation, separation and editing, mixing and delivery, with rights checks throughout and a small-sample test first.","caption":"自绘示意图：先定位任务，再比较工具。","caption_en":"Original diagram: locate the task before comparing tools.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+这条路径聚焦一个方向，适合带着具体问题来查。想从零开始系统学、按四阶段走完整门课，先看 [AI 音乐课 · 从零起步](../../course-index/)，16 课覆盖入门选型、提示词控制、成品制作到权利交付，学完再回到这条路径深化。
 ## 这条路径教你什么
 
 你会学会把一句模糊的想要某种声音，拆成可执行的任务单，再决定用生成、拟音、合成还是层叠；用瞬态与尾音的客观检查筛选候选；用分离与空间处理把素材改成可用的工程件；最后按循环、运行时、权利和成本闸门完成交付。读完你应该能交出一套带命名、版本、验收表和来源记录的可维护音效包。
@@ -96,6 +98,8 @@ Handing sound effects to AI rarely fails at generating a sound. It fails at maki
 {"src":"assets/images/audio-task-map.svg","alt":"流程分为需求、生成、分离编辑、混音交付四段，权利核验贯穿全程，下方提示先用小样本验证再比较工具。","alt_en":"The workflow splits into brief, generation, separation and editing, mixing and delivery, with rights checks throughout and a small-sample test first.","caption":"自绘示意图：先定位任务，再比较工具。","caption_en":"Original diagram: locate the task before comparing tools.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+This path focuses on one direction and works best when you already have a question. To learn systematically from zero across all four stages, start with the [AI Music Course](../../course-index/) — 16 lessons from selection and prompting through production, rights and delivery — then come back here to go deeper.
 ## What this path teaches
 
 You will learn to turn a vague request into an executable brief, decide between generation, foley, synthesis and layering, screen candidates with objective transient and tail checks, turn material into session-ready parts with separation and spatial work, and clear delivery through loop, runtime, rights and cost gates. By the end you should hand over a maintainable SFX package with naming, versions, acceptance records and provenance.

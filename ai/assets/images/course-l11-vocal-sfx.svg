@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">合成人声与音效的三道关</title>
+  <desc id="desc">合成人声从试唱到发行的三道关：咬字清晰度、换气句读、权利同意；音效则过瞬态尾巴单声道。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="60" font-family="system-ui, sans-serif" font-size="32" font-weight="700" fill="#1f2937">人声与音效：能听 ≠ 能用</text>
+  <text x="64" y="94" font-family="system-ui, sans-serif" font-size="17" fill="#5b6470">Vocals and SFX: listenable does not mean usable</text>
+
+  <rect x="64" y="130" width="520" height="290" rx="14" fill="#f4e4ee" stroke="#a05a86" stroke-width="2"/>
+  <text x="324" y="172" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#6e3a5c">合成人声三道关</text>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#7d4a6a">
+    <text x="96" y="216" font-weight="700">① 咬字清晰度</text>
+    <text x="120" y="242">辅音、字尾、逐句验收</text>
+    <text x="120" y="266" fill="#6b7280">听不懂先定位是辅音还是字尾</text>
+    <text x="96" y="302" font-weight="700">② 换气与句读</text>
+    <text x="120" y="328">气口决定句子怎么被听懂</text>
+    <text x="120" y="352" fill="#6b7280">合成人声默认不会替你呼吸</text>
+    <text x="96" y="388" font-weight="700">③ 权利同意</text>
+    <text x="120" y="414">声音克隆先拿到能拿出来的同意</text>
+  </g>
+
+  <rect x="616" y="130" width="520" height="290" rx="14" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+  <text x="876" y="172" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#3c4078">音效三关</text>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#51558a">
+    <text x="648" y="216" font-weight="700">① 瞬态</text>
+    <text x="672" y="242">起音够不够脆、对不对</text>
+    <text x="672" y="266" fill="#6b7280">用单变量对照测瞬态</text>
+    <text x="648" y="302" font-weight="700">② 尾巴</text>
+    <text x="672" y="328">尾音长短与混响合不合场景</text>
+    <text x="672" y="352" fill="#6b7280">生成音效像 ≠ 能用</text>
+    <text x="648" y="388" font-weight="700">③ 单声道</text>
+    <text x="672" y="414">电平与单声道兼容先过</text>
+  </g>
+
+  <rect x="64" y="456" width="1072" height="120" rx="12" fill="#f4e9d7" stroke="#b98a3c" stroke-width="2"/>
+  <text x="88" y="498" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#7c5417">人味是故意留的，不是漏掉的</text>
+  <text x="88" y="536" font-family="system-ui, sans-serif" font-size="16" fill="#7c5417">机器越准，人味越少：呼吸、弹性速度、微小偏差要故意留，否则听起来「太干净」反而假。</text>
+  <text x="88" y="562" font-family="system-ui, sans-serif" font-size="14" fill="#8a6a2a">修音修的是音高与时间，修过头先丢颤音，再丢人味。</text>
+
+  <rect x="64" y="606" width="1072" height="80" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="640" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#8f3d24">权利关没有捷径：声音能指向具体的人</text>
+  <text x="88" y="668" font-family="system-ui, sans-serif" font-size="15" fill="#8f3d24">用之前先拿到同意；这一关与技术无关，与用途和授权边界有关。</text>
+</svg>

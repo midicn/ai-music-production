@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">一条本地 MV 管线的八个阶段</title>
+  <desc id="desc">以《山风跑过的地方》为例 · 全本地离线 · RTX 5090 Laptop 24 GB</desc>
+  <style>
+    .bg{fill:#faf7f9}.panel{fill:#ffffff;stroke:#d8d3ca}
+    .ink{fill:#241c20}.sub{fill:#574850}.muted{fill:#6f5e66}.accent{fill:#9d4560}
+    .a{fill:#fdf0f4;stroke:#cb7993}.b{fill:#eef5f8;stroke:#5b8aa3}.c{fill:#eef7f1;stroke:#4f8c6b}
+    .d{fill:#f8f2e9;stroke:#b78a4f}.e{fill:#f2f1f8;stroke:#7a74a8}.f{fill:#f3f7ea;stroke:#7f9b57}
+    .badge-a{fill:#b85f7c}.badge-b{fill:#3d7089}.badge-c{fill:#3f7d5a}.badge-d{fill:#9a6c2f}
+    .badge-e{fill:#5f5a8a}.badge-f{fill:#62803f}
+    .bar-a{fill:#cb7993}.bar-b{fill:#5b8aa3}.bar-c{fill:#4f8c6b}.bar-d{fill:#b78a4f}
+    .bar-e{fill:#7a74a8}.bar-f{fill:#7f9b57}
+    .num{fill:#ffffff}.rule{stroke:#ddd6cf;stroke-width:1.5}.arrow{stroke:#9aa1a9;stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .arrowhead{fill:#9aa1a9}
+    @media (prefers-color-scheme: dark){
+      .bg{fill:#1b1618}.panel{fill:#262023;stroke:#4c4045}
+      .ink{fill:#f4eef0}.sub{fill:#d7c9ce}.muted{fill:#b3a3a9}.accent{fill:#e8a0b6}
+      .a{fill:#33222a;stroke:#d68aa0}.b{fill:#1f2d35;stroke:#7fb0c8}.c{fill:#1f3028;stroke:#79b394}
+      .d{fill:#332a1e;stroke:#d1aa72}.e{fill:#28263a;stroke:#a09ad0}.f{fill:#25301f;stroke:#9bbd73}
+      .badge-a{fill:#e8a0b6}.badge-b{fill:#8ec0d8}.badge-c{fill:#84c2a2}.badge-d{fill:#dbb57c}
+      .badge-e{fill:#aea8de}.badge-f{fill:#a9c884}
+      .bar-a{fill:#d68aa0}.bar-b{fill:#7fb0c8}.bar-c{fill:#79b394}.bar-d{fill:#d1aa72}
+      .bar-e{fill:#a09ad0}.bar-f{fill:#9bbd73}
+      .num{fill:#1b1618}.rule{stroke:#4c4045}.arrow{stroke:#8d959e}.arrowhead{fill:#8d959e}
+    }
+  </style>
+  <rect class="bg" width="1200" height="720" rx="18"/>
+  <text x="44" y="58" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="38" font-weight="700" class="ink" text-anchor="start">一条本地 MV 管线的八个阶段</text>
+  <text x="44" y="98" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="400" class="sub" text-anchor="start">以《山风跑过的地方》为例 · 全本地离线 · RTX 5090 Laptop 24 GB</text>
+  <rect class="a" x="44" y="134" width="266" height="252" rx="16" stroke-width="2"/>
+  <circle class="badge-a" cx="74" cy="168" r="17"/>
+  <text x="74" y="174" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="num" text-anchor="middle">01</text>
+  <text x="100" y="177" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24.5" font-weight="700" class="ink" text-anchor="start">词曲与分镜</text>
+  <line class="rule" x1="60" y1="192" x2="294" y2="192"/>
+  <text x="60" y="227" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="sub" text-anchor="start">人工 · 原创词曲</text>
+  <text x="60" y="260" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">18 句歌词 → 5 段曲式</text>
+  <text x="60" y="293" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">24 镜：每镜 scene + motion</text>
+  <text x="60" y="326" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">产出 song01.json / shotlist</text>
+  <text x="60" y="370" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="700" class="accent" text-anchor="start">不计机时</text>
+  <path class="arrow" d="M 312 260 l 7 0 m -4 -5 l 4 5 l -4 5"/>
+  <rect class="b" x="326" y="134" width="266" height="252" rx="16" stroke-width="2"/>
+  <circle class="badge-b" cx="356" cy="168" r="17"/>
+  <text x="356" y="174" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="num" text-anchor="middle">02</text>
+  <text x="382" y="177" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24.5" font-weight="700" class="ink" text-anchor="start">歌曲生成</text>
+  <line class="rule" x1="342" y1="192" x2="576" y2="192"/>
+  <text x="342" y="227" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="sub" text-anchor="start">YuE2-3B INT8 · ComfyUI</text>
+  <text x="342" y="260" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">风格 + 歌词 → ABC → 完整歌</text>
+  <text x="342" y="293" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">3 个 seed → 3 首候选</text>
+  <text x="342" y="326" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">产出 3 个候选 FLAC + ABC</text>
+  <text x="342" y="370" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="700" class="accent" text-anchor="start">36.1 s / 首</text>
+  <path class="arrow" d="M 594 260 l 7 0 m -4 -5 l 4 5 l -4 5"/>
+  <rect class="c" x="608" y="134" width="266" height="252" rx="16" stroke-width="2"/>
+  <circle class="badge-c" cx="638" cy="168" r="17"/>
+  <text x="638" y="174" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="num" text-anchor="middle">03</text>
+  <text x="664" y="177" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24.5" font-weight="700" class="ink" text-anchor="start">质检与母带</text>
+  <line class="rule" x1="624" y1="192" x2="858" y2="192"/>
+  <text x="624" y="227" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="sub" text-anchor="start">faster-whisper small · CPU</text>
+  <text x="624" y="260" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">LCS · ≥0.6 覆盖 · 首尾词</text>
+  <text x="624" y="293" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">响度 LUFS / 真峰值 → 选稿</text>
+  <text x="624" y="326" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">产出母带 FLAC（−16 LUFS）</text>
+  <text x="624" y="370" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="700" class="accent" text-anchor="start">ASR ≈1 min · 母带 ≈8 s</text>
+  <path class="arrow" d="M 876 260 l 7 0 m -4 -5 l 4 5 l -4 5"/>
+  <rect class="d" x="890" y="134" width="266" height="252" rx="16" stroke-width="2"/>
+  <circle class="badge-d" cx="920" cy="168" r="17"/>
+  <text x="920" y="174" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="num" text-anchor="middle">04</text>
+  <text x="946" y="177" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24.5" font-weight="700" class="ink" text-anchor="start">关键帧</text>
+  <line class="rule" x1="906" y1="192" x2="1140" y2="192"/>
+  <text x="906" y="227" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="sub" text-anchor="start">Qwen-Image 2.1 Base</text>
+  <text x="906" y="260" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">+ Qwen3-VL 8B 文本编码</text>
+  <text x="906" y="293" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">24 条 scene → 24 张关键帧</text>
+  <text x="906" y="326" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">seed 逐镜 +1 · 25 步</text>
+  <text x="906" y="370" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="700" class="accent" text-anchor="start">800.5 s（≈33 s / 张）</text>
+  <rect class="e" x="44" y="408" width="266" height="252" rx="16" stroke-width="2"/>
+  <circle class="badge-e" cx="74" cy="442" r="17"/>
+  <text x="74" y="448" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="num" text-anchor="middle">05</text>
+  <text x="100" y="451" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24.5" font-weight="700" class="ink" text-anchor="start">图生视频</text>
+  <line class="rule" x1="60" y1="466" x2="294" y2="466"/>
+  <text x="60" y="501" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="sub" text-anchor="start">LTX-2.5 22B NVFP4</text>
+  <text x="60" y="534" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">+ Gemma 4 12B · 首帧条件</text>
+  <text x="60" y="567" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">544p 8 步 → ×2 → 1088p 3 步</text>
+  <text x="60" y="600" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">24 段 · 24 fps · 弃环境声</text>
+  <text x="60" y="644" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="700" class="accent" text-anchor="start">3619.1 s（60.3 min）</text>
+  <path class="arrow" d="M 312 534 l 7 0 m -4 -5 l 4 5 l -4 5"/>
+  <rect class="f" x="326" y="408" width="266" height="252" rx="16" stroke-width="2"/>
+  <circle class="badge-f" cx="356" cy="442" r="17"/>
+  <text x="356" y="448" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="num" text-anchor="middle">06</text>
+  <text x="382" y="451" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24.5" font-weight="700" class="ink" text-anchor="start">裁切拼接</text>
+  <line class="rule" x1="342" y1="466" x2="576" y2="466"/>
+  <text x="342" y="501" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="sub" text-anchor="start">裁 1920×1088 → 1920×1080</text>
+  <text x="342" y="534" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">按 target_frames 精确截帧</text>
+  <text x="342" y="567" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">-an 去音轨 · -c copy 拼接</text>
+  <text x="342" y="600" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">产出 base_timeline.mp4</text>
+  <text x="342" y="644" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="700" class="accent" text-anchor="start">34.9 s · 2675 帧</text>
+  <path class="arrow" d="M 594 534 l 7 0 m -4 -5 l 4 5 l -4 5"/>
+  <rect class="a" x="608" y="408" width="266" height="252" rx="16" stroke-width="2"/>
+  <circle class="badge-a" cx="638" cy="442" r="17"/>
+  <text x="638" y="448" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="num" text-anchor="middle">07</text>
+  <text x="664" y="451" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24.5" font-weight="700" class="ink" text-anchor="start">逐帧包装</text>
+  <line class="rule" x1="624" y1="466" x2="858" y2="466"/>
+  <text x="624" y="501" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="sub" text-anchor="start">overlay_engine.py + Pillow</text>
+  <text x="624" y="534" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">片头 · 18 句逐字歌词 · 金线</text>
+  <text x="624" y="567" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">光尘 · 花瓣 · 风线 · 片尾</text>
+  <text x="624" y="600" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">x264 CRF 15 + AAC 192k</text>
+  <text x="624" y="644" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="700" class="accent" text-anchor="start">243.1 s（≈11 fps）</text>
+  <path class="arrow" d="M 876 534 l 7 0 m -4 -5 l 4 5 l -4 5"/>
+  <rect class="b" x="890" y="408" width="266" height="252" rx="16" stroke-width="2"/>
+  <circle class="badge-b" cx="920" cy="442" r="17"/>
+  <text x="920" y="448" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="num" text-anchor="middle">08</text>
+  <text x="946" y="451" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24.5" font-weight="700" class="ink" text-anchor="start">质检与交付</text>
+  <line class="rule" x1="906" y1="466" x2="1140" y2="466"/>
+  <text x="906" y="501" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="sub" text-anchor="start">ebur128 响度 · 帧数 · SHA-256</text>
+  <text x="906" y="534" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">抽 20 帧 · 封面 · 24 镜总览</text>
+  <text x="906" y="567" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">抽帧 / 封面 / 分镜 + 校验 JSON</text>
+  <text x="906" y="600" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="400" class="ink" text-anchor="start">成片 111.458 s · 2675 帧</text>
+  <text x="906" y="644" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="700" class="accent" text-anchor="start">≈30 s</text>
+  <path class="arrow" d="M 1023 386 L 1023 397 L 177 397 L 177 401"/>
+  <polygon class="arrowhead" points="177,408 172,398 182,398"/>
+  <text x="44" y="698" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="400" class="muted" text-anchor="start">机时合计 ≈ 80.6 分钟（不含人工、试稿与开发） · 复现入口：reproduce/00 → 09</text>
+</svg>

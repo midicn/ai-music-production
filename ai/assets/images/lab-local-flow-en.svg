@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+    <title id="title">AI Music Lab · five-stage workflow</title>
+    <desc id="desc">Five stages: environment, local models, generation and iteration, DAW and post-production, licensing and delivery.</desc>
+  <style>
+    .bg{fill:#faf7f9}.panel{fill:#ffffff;stroke:#d8d3ca}
+    .ink{fill:#241c20}.sub{fill:#574850}.muted{fill:#6f5e66}.accent{fill:#9d4560}
+    .a{fill:#fdf0f4;stroke:#cb7993}.b{fill:#eef5f8;stroke:#5b8aa3}.c{fill:#eef7f1;stroke:#4f8c6b}
+    .d{fill:#f8f2e9;stroke:#b78a4f}.e{fill:#f2f1f8;stroke:#7a74a8}
+    .badge-a{fill:#b85f7c}.badge-b{fill:#3d7089}.badge-c{fill:#3f7d5a}.badge-d{fill:#9a6c2f}.badge-e{fill:#5f5a8a}
+    .num{fill:#ffffff}
+    @media (prefers-color-scheme: dark){
+      .bg{fill:#1b1618}.panel{fill:#262023;stroke:#4c4045}
+      .ink{fill:#f4eef0}.sub{fill:#d7c9ce}.muted{fill:#b3a3a9}.accent{fill:#e8a0b6}
+      .a{fill:#33222a;stroke:#d68aa0}.b{fill:#1f2d35;stroke:#7fb0c8}.c{fill:#1f3028;stroke:#79b394}
+      .d{fill:#332a1e;stroke:#d1aa72}.e{fill:#28263a;stroke:#a09ad0}
+      .badge-a{fill:#e8a0b6}.badge-b{fill:#8ec0d8}.badge-c{fill:#84c2a2}.badge-d{fill:#dbb57c}.badge-e{fill:#aea8de}
+      .num{fill:#1b1618}
+    }
+  </style>
+    <rect class="bg" width="1200" height="720" rx="18"/>
+  <text x="56" y="72" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="42" font-weight="700" class="ink" text-anchor="start">AI Music Lab · five-stage workflow</text>
+  <text x="56" y="116" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="sub" text-anchor="start">From local setup to a finished, deliverable track</text>
+  <rect class="panel" x="56" y="170" width="204" height="372" rx="18" stroke-width="2"/>
+  <rect class="a" x="68" y="182" width="180" height="348" rx="12" stroke-width="2"/>
+  <circle class="badge-a" cx="98" cy="224" r="24"/>
+  <text x="98" y="233" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" class="num" text-anchor="middle">01</text>
+  <text x="134" y="234" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="30" font-weight="700" class="ink" text-anchor="start">Environment</text>
+  <text x="80" y="302" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">GPU / VRAM</text>
+  <text x="80" y="352" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">Isolated Python</text>
+  <text x="80" y="402" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">FFmpeg / disk</text>
+  <text x="80" y="452" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">Prove the chain</text>
+  <path d="M 261 356 l 10 0 m -4 -6 l 6 6 l -6 6" fill="none" stroke="#9aa1a9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect class="panel" x="275" y="170" width="204" height="372" rx="18" stroke-width="2"/>
+  <rect class="b" x="287" y="182" width="180" height="348" rx="12" stroke-width="2"/>
+  <circle class="badge-b" cx="317" cy="224" r="24"/>
+  <text x="317" y="233" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" class="num" text-anchor="middle">02</text>
+  <text x="353" y="234" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="30" font-weight="700" class="ink" text-anchor="start">Models</text>
+  <text x="299" y="302" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">Weights &amp; version</text>
+  <text x="299" y="352" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">Licence record</text>
+  <text x="299" y="402" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">VRAM precision</text>
+  <text x="299" y="452" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">Smallest demo first</text>
+  <path d="M 480 356 l 10 0 m -4 -6 l 6 6 l -6 6" fill="none" stroke="#9aa1a9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect class="panel" x="494" y="170" width="204" height="372" rx="18" stroke-width="2"/>
+  <rect class="c" x="506" y="182" width="180" height="348" rx="12" stroke-width="2"/>
+  <circle class="badge-c" cx="536" cy="224" r="24"/>
+  <text x="536" y="233" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" class="num" text-anchor="middle">03</text>
+  <text x="572" y="234" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="30" font-weight="700" class="ink" text-anchor="start">Generate</text>
+  <text x="518" y="302" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">Brief / prompt</text>
+  <text x="518" y="352" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">Same-prompt tests</text>
+  <text x="518" y="402" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">One variable</text>
+  <text x="518" y="452" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">Keep logs</text>
+  <path d="M 699 356 l 10 0 m -4 -6 l 6 6 l -6 6" fill="none" stroke="#9aa1a9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect class="panel" x="713" y="170" width="204" height="372" rx="18" stroke-width="2"/>
+  <rect class="d" x="725" y="182" width="180" height="348" rx="12" stroke-width="2"/>
+  <circle class="badge-d" cx="755" cy="224" r="24"/>
+  <text x="755" y="233" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" class="num" text-anchor="middle">04</text>
+  <text x="791" y="234" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="30" font-weight="700" class="ink" text-anchor="start">Post</text>
+  <text x="737" y="302" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">Stems / repair</text>
+  <text x="737" y="352" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">DAW / MIDI</text>
+  <text x="737" y="402" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">Mix / master</text>
+  <text x="737" y="452" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">Export files</text>
+  <path d="M 918 356 l 10 0 m -4 -6 l 6 6 l -6 6" fill="none" stroke="#9aa1a9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect class="panel" x="932" y="170" width="204" height="372" rx="18" stroke-width="2"/>
+  <rect class="e" x="944" y="182" width="180" height="348" rx="12" stroke-width="2"/>
+  <circle class="badge-e" cx="974" cy="224" r="24"/>
+  <text x="974" y="233" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="700" class="num" text-anchor="middle">05</text>
+  <text x="1010" y="234" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="30" font-weight="700" class="ink" text-anchor="start">Deliver</text>
+  <text x="956" y="302" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">Licence check</text>
+  <text x="956" y="352" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">Credit &amp; disclosure</text>
+  <text x="956" y="402" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">Version &amp; archive</text>
+  <text x="956" y="452" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="400" class="ink" text-anchor="start">Usable, not just audible</text>
+  <rect class="panel" x="56" y="576" width="1088" height="104" rx="16" stroke-width="2"/>
+  <text x="80" y="620" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" font-weight="600" class="ink" text-anchor="start">Every lesson leaves: reproducible inputs · listenable output · auditable licence notes</text>
+  <text x="80" y="658" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="sub" text-anchor="start">Reproducible inputs · listenable outputs · auditable licence notes — not just a pasted prompt.</text>
+</svg>

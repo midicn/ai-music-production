@@ -30,6 +30,8 @@ AI 音乐的商业交付不是“文件能下载”就结束。你要证明输�
 {"src":"assets/images/evaluation-rubric-heatmap.svg","alt":"商业交付先检查可用性、可改性、一致性和权利四项；任何一项低分都不能被其他高分抵消。","alt_en":"Commercial delivery checks usability, editability, consistency and rights separately; a low score in one dimension cannot be offset by others.","caption":"自绘示意图：权利是硬门，不是加权加分项。","caption_en":"Original diagram: rights are a hard gate, not a weighted bonus.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+这条路径聚焦一个方向，适合带着具体问题来查。想从零开始系统学、按四阶段走完整门课，先看 [AI 音乐课 · 从零起步](../../course-index/)，16 课覆盖入门选型、提示词控制、成品制作到权利交付，学完再回到这条路径深化。
 ## 开始前：定义用途与交付
 
 先写客户、用途、媒介、地区、期限、是否付费广告、是否独家、是否允许转交后期、修改轮次和最终格式。不要只写“商用”。把技术规格与权利范围分成两张清单，任何空白标为待确认。
@@ -116,6 +118,8 @@ This path suits creators preparing client work or release. It is not legal advic
 {"src":"assets/images/evaluation-rubric-heatmap.svg","alt":"商业交付先检查可用性、可改性、一致性和权利四项；任何一项低分都不能被其他高分抵消。","alt_en":"Commercial delivery checks usability, editability, consistency and rights separately; a low score in one dimension cannot be offset by others.","caption":"自绘示意图：权利是硬门，不是加权加分项。","caption_en":"Original diagram: rights are a hard gate, not a weighted bonus.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+This path focuses on one direction and works best when you already have a question. To learn systematically from zero across all four stages, start with the [AI Music Course](../../course-index/) — 16 lessons from selection and prompting through production, rights and delivery — then come back here to go deeper.
 ## Before you start: define use and delivery
 
 Write client, purpose, media, territory, term, paid advertising, exclusivity, permission to pass material to post-production, revision rounds and final format. “Commercial use” alone is not enough. Separate technical specifications from rights scope and mark every blank pending.

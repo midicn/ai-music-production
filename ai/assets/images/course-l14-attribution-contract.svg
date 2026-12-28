@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">署名、披露与合同清单</title>
+  <desc id="desc">署名说谁做了什么、披露说怎么做的；合同清单把范围、披露、权利、修改与退出写清楚。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="60" font-family="system-ui, sans-serif" font-size="32" font-weight="700" fill="#1f2937">署名、披露与合同：三件要写清的事</text>
+  <text x="64" y="94" font-family="system-ui, sans-serif" font-size="17" fill="#5b6470">Attribution, disclosure and contract: three things to write down</text>
+
+  <g font-family="system-ui, sans-serif" font-size="15">
+    <rect x="64" y="130" width="340" height="180" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="234" y="166" text-anchor="middle" font-size="20" font-weight="700" fill="#3c4078">署名 Attribution</text>
+    <text x="88" y="200" fill="#51558a">说「谁做了什么」</text>
+    <text x="88" y="228" fill="#51558a">· 谁演奏、谁生成、谁后期</text>
+    <text x="88" y="256" fill="#51558a">· 短而具体</text>
+    <text x="88" y="288" fill="#6b7280">署名不是越长越专业，</text>
+    <text x="88" y="310" fill="#6b7280">是越清楚越负责。</text>
+
+    <rect x="430" y="130" width="340" height="180" rx="12" fill="#fdf3e0" stroke="#b98a3c" stroke-width="2"/>
+    <text x="600" y="166" text-anchor="middle" font-size="20" font-weight="700" fill="#7c5417">披露 Disclosure</text>
+    <text x="454" y="200" fill="#8a6a2a">说「怎么做的」</text>
+    <text x="454" y="228" fill="#8a6a2a">· 是否用 AI、用了什么</text>
+    <text x="454" y="256" fill="#8a6a2a">· 短而具体</text>
+    <text x="454" y="288" fill="#6b7280">署名与披露是两句：</text>
+    <text x="454" y="310" fill="#6b7280">一句说人做了什么，一句说 AI 做了什么。</text>
+
+    <rect x="796" y="130" width="340" height="180" rx="12" fill="#e7f2e9" stroke="#4f8a5f" stroke-width="2"/>
+    <text x="966" y="166" text-anchor="middle" font-size="20" font-weight="700" fill="#2f5d3c">合同清单 Contract</text>
+    <text x="820" y="200" fill="#3f6b4c">一份能落地的清单：</text>
+    <text x="820" y="228" fill="#3f6b4c">· 范围与交付物</text>
+    <text x="820" y="256" fill="#3f6b4c">· 披露与权利归属</text>
+    <text x="820" y="284" fill="#3f6b4c">· 修改次数与边界</text>
+    <text x="820" y="310" fill="#3f6b4c">· 退出与迁移</text>
+  </g>
+
+  <rect x="64" y="350" width="1072" height="120" rx="12" fill="#f4e9d7" stroke="#b98a3c" stroke-width="2"/>
+  <text x="88" y="392" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#7c5417">原则：别把不确定的权利写进合同</text>
+  <text x="88" y="430" font-family="system-ui, sans-serif" font-size="16" fill="#7c5417">你能授权的是自己做的那部分。AI 生成部分的权利若不明，要在合同里写清边界，而不是含糊带过。</text>
+  <text x="88" y="456" font-family="system-ui, sans-serif" font-size="14" fill="#8a6a2a">声音克隆的同意、训练数据的来源，都应在合同里留下可查记录。</text>
+
+  <rect x="64" y="510" width="1072" height="110" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="550" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#8f3d24">常见错误：把「平台条款」当成「你的权利」</text>
+  <text x="88" y="586" font-family="system-ui, sans-serif" font-size="16" fill="#8f3d24">平台条款写的是你上传什么、拿走什么、平台留下什么；它不等于你拥有输出的全部权利。</text>
+  <text x="64" y="694" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：合同条款因地区与项目而异，签署前按当地法律核验。</text>
+</svg>

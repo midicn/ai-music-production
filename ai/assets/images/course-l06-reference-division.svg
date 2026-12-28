@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">参考音频与文字的分工</title>
+  <desc id="desc">文字描述与参考音频各自擅长控制什么，以及两者如何分工配合。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="60" font-family="system-ui, sans-serif" font-size="32" font-weight="700" fill="#1f2937">文字 vs 参考音频：各管一摊</text>
+  <text x="64" y="94" font-family="system-ui, sans-serif" font-size="17" fill="#5b6470">Text vs reference audio: each controls what it is good at</text>
+
+  <rect x="64" y="130" width="520" height="300" rx="14" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+  <text x="324" y="172" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#3c4078">文字描述</text>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#51558a">
+    <text x="96" y="216">✓ 擅长：体裁、情绪、配器角色</text>
+    <text x="96" y="248">✓ 擅长：速度、调性、曲式段落</text>
+    <text x="96" y="280">✓ 擅长：排除项（不要什么）</text>
+    <text x="96" y="320" fill="#8f3d24">✗ 不擅长：精确的音色质感</text>
+    <text x="96" y="352" fill="#8f3d24">✗ 不擅长：具体的演奏细节</text>
+    <text x="96" y="392" fill="#6b7280">抽象形容词换不来结构</text>
+  </g>
+
+  <rect x="616" y="130" width="520" height="300" rx="14" fill="#fdf3e0" stroke="#b98a3c" stroke-width="2"/>
+  <text x="876" y="172" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#7c5417">参考音频</text>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#8a6a2a">
+    <text x="648" y="216">✓ 擅长：音色质感、演奏风格</text>
+    <text x="648" y="248">✓ 擅长：律动与微差</text>
+    <text x="648" y="280">✓ 擅长：把「感觉」直接传给模型</text>
+    <text x="648" y="320" fill="#8f3d24">✗ 不擅长：精确控制段落结构</text>
+    <text x="648" y="352" fill="#8f3d24">✗ 风险：会把参考曲的权利带进来</text>
+    <text x="648" y="392" fill="#6b7280">先分清旋律条件/音频变换/风格参考</text>
+  </g>
+
+  <rect x="64" y="466" width="1072" height="110" rx="12" fill="#e7f2e9" stroke="#4f8a5f" stroke-width="2"/>
+  <text x="88" y="506" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#2f5d3c">配合：文字定骨架，参考音频给质感</text>
+  <text x="88" y="542" font-family="system-ui, sans-serif" font-size="16" fill="#3f6b4c">用文字写清结构、速度、排除项；用参考音频传达音色与律动。两者映射到工具的实际输入，不预设万能控制。</text>
+
+  <rect x="64" y="606" width="1072" height="80" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="640" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#8f3d24">权利提醒：参考音频可能携带他人的演奏与录音权利</text>
+  <text x="88" y="668" font-family="system-ui, sans-serif" font-size="15" fill="#8f3d24">用别人的歌当参考前，先想清输出用途与授权边界。</text>
+</svg>

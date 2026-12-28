@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">单变量迭代环</title>
+  <desc id="desc">迭代修改的循环：记录基线、只改一个变量、对照、保留或回退，每轮只动一处。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="60" font-family="system-ui, sans-serif" font-size="32" font-weight="700" fill="#1f2937">迭代修改：一次只改一个变量</text>
+  <text x="64" y="94" font-family="system-ui, sans-serif" font-size="17" fill="#5b6470">Iterative refinement: change one variable at a time</text>
+
+  <g font-family="system-ui, sans-serif">
+    <circle cx="330" cy="330" r="120" fill="none" stroke="#6b6fa8" stroke-width="3" stroke-dasharray="8 6"/>
+    <rect x="250" y="180" width="160" height="70" rx="10" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="330" y="210" text-anchor="middle" font-size="17" font-weight="700" fill="#3c4078">① 记录基线</text>
+    <text x="330" y="234" text-anchor="middle" font-size="12" fill="#51558a">提示词+种子+版本</text>
+
+    <rect x="470" y="300" width="170" height="70" rx="10" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="555" y="330" text-anchor="middle" font-size="17" font-weight="700" fill="#3c4078">② 只改一处</text>
+    <text x="555" y="354" text-anchor="middle" font-size="12" fill="#51558a">一次一个变量</text>
+
+    <rect x="330" y="430" width="160" height="70" rx="10" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="410" y="460" text-anchor="middle" font-size="17" font-weight="700" fill="#3c4078">③ 对照</text>
+    <text x="410" y="484" text-anchor="middle" font-size="12" fill="#51558a">与基线比，别凭感觉</text>
+
+    <rect x="130" y="300" width="170" height="70" rx="10" fill="#e7f2e9" stroke="#4f8a5f" stroke-width="2"/>
+    <text x="215" y="330" text-anchor="middle" font-size="17" font-weight="700" fill="#2f5d3c">④ 留或退</text>
+    <text x="215" y="354" text-anchor="middle" font-size="12" fill="#3f6b4c">好则留，差则回退</text>
+  </g>
+
+  <g stroke="#6b6fa8" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M410 250 Q490 260 520 300"/>
+    <path d="M540 370 Q500 420 460 430"/>
+    <path d="M330 460 Q250 440 230 370"/>
+    <path d="M200 300 Q230 250 270 230"/>
+  </g>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#6b6fa8"/>
+    </marker>
+  </defs>
+
+  <rect x="700" y="180" width="436" height="150" rx="12" fill="#f4e9d7" stroke="#b98a3c" stroke-width="2"/>
+  <text x="724" y="220" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#7c5417">为什么必须「只改一个」</text>
+  <text x="724" y="254" font-family="system-ui, sans-serif" font-size="15" fill="#7c5417">同时改多处，你就不知道是哪个改动起了作用。</text>
+  <text x="724" y="282" font-family="system-ui, sans-serif" font-size="15" fill="#7c5417">靠记录而非感觉判断改动是否有效。</text>
+  <text x="724" y="312" font-family="system-ui, sans-serif" font-size="13" fill="#8a6a2a">种子记录在案，但别指望两次完全一样。</text>
+
+  <rect x="700" y="360" width="436" height="150" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="724" y="400" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#8f3d24">结果不对？先分层定位</text>
+  <text x="724" y="434" font-family="system-ui, sans-serif" font-size="15" fill="#8f3d24">别急着往提示里加形容词。先分清是</text>
+  <text x="724" y="462" font-family="system-ui, sans-serif" font-size="15" fill="#8f3d24">提示问题、参考问题，还是模型能力边界。</text>
+  <text x="724" y="492" font-family="system-ui, sans-serif" font-size="13" fill="#8f3d24">定位对了，改一处就够；定位错了，改十处也白搭。</text>
+
+  <text x="64" y="694" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：迭代靠方法，不靠运气。</text>
+</svg>

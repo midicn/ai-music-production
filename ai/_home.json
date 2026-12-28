@@ -194,6 +194,55 @@
       "href": "delivery-manifest-template"
     }
   ],
+  "flagship": {
+    "href": "lab-index/",
+    "eyebrow": {
+      "zh": "主打实战栏目",
+      "en": "FLAGSHIP LAB"
+    },
+    "title": {
+      "zh": "AI 音乐实验室：本地部署与全流程实作",
+      "en": "AI Music Lab: Local Models and End-to-End Practice"
+    },
+    "lead": {
+      "zh": "16 课实战：从本地部署第一个模型，到用不同模型做出完整作品、同题盲测、判断商业与非商业使用边界，最后交付出可复查的成品。",
+      "en": "A 16-lesson lab: deploy your first local model, make complete tracks across models, run blind comparisons, check commercial and non-commercial bounds, and deliver a reviewable piece."
+    },
+    "cta": {
+      "zh": "进入栏目目录",
+      "en": "Open the lab catalogue"
+    },
+    "items": [
+      {
+        "href": "lab-l00-start-here/",
+        "label": {
+          "zh": "第 0 课 · 硬件、目录与授权底线",
+          "en": "Lesson 0 · Hardware, folders and licence lines"
+        }
+      },
+      {
+        "href": "lab-l01-first-local-model/",
+        "label": {
+          "zh": "第 1 课 · 环境搭建与首个本地模型",
+          "en": "Lesson 1 · Setup and your first local model"
+        }
+      },
+      {
+        "href": "lab-l13-licence-map/",
+        "label": {
+          "zh": "第 13 课 · 六层授权地图",
+          "en": "Lesson 13 · The six-layer licence map"
+        }
+      },
+      {
+        "href": "lab-l15-capstone/",
+        "label": {
+          "zh": "第 15 课 · 毕业项目与验收门",
+          "en": "Lesson 15 · Capstone and acceptance gates"
+        }
+      }
+    ]
+  },
   "collections": [
     {
       "id": "paths",
@@ -395,6 +444,33 @@
       ]
     },
     {
+      "id": "pipelines",
+      "title": {
+        "zh": "管线实战：一支作品一页账本",
+        "en": "Production pipelines: one ledger per piece"
+      },
+      "lead": {
+        "zh": "每做出一支音乐 MV，就公开整条本地管线：选型、步骤、耗时、许可与复现。第一例《山风跑过的地方》可在线试听。",
+        "en": "Each music video publishes its whole local pipeline: choices, steps, timings, licences and reproduction. Case 01 is ready to listen to."
+      },
+      "items": [
+        {
+          "id": "pipeline/index",
+          "meta": {
+            "zh": "专栏总览 · 8 个环节 · 复现入口",
+            "en": "Column overview · 8 stages · reproduce"
+          }
+        },
+        {
+          "id": "pipeline/01-shanfeng-mv",
+          "meta": {
+            "zh": "第 01 首 · 111.46 秒 · 24 镜 · ≈80.6 分钟",
+            "en": "Case 01 · 111.46 s · 24 shots · ≈80.6 min"
+          }
+        }
+      ]
+    },
+    {
       "id": "tools",
       "title": {
         "zh": "工具与模型速查",
@@ -478,6 +554,8 @@
     }
   ],
   "featured": [
+    "pipeline/index",
+    "pipeline/01-shanfeng-mv",
     "learn/song-demo",
     "learn/producer-daw",
     "learn/film-video",

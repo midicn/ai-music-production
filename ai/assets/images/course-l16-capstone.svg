@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">毕业项目：从需求到交付的全流程</title>
+  <desc id="desc">毕业项目全流程：选实战任务、冻结验收、生成与迭代、混音母带、权利核验、交付归档，六步走通。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="60" font-family="system-ui, sans-serif" font-size="32" font-weight="700" fill="#1f2937">毕业项目：把整门课走通一遍</text>
+  <text x="64" y="94" font-family="system-ui, sans-serif" font-size="17" fill="#5b6470">Capstone: run the whole course end to end</text>
+
+  <g font-family="system-ui, sans-serif" font-size="14">
+    <rect x="64" y="130" width="170" height="150" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="149" y="162" text-anchor="middle" font-size="17" font-weight="700" fill="#3c4078">① 选实战任务</text>
+    <text x="149" y="190" text-anchor="middle" fill="#51558a">广告/游戏/短片</text>
+    <text x="149" y="214" text-anchor="middle" fill="#51558a">三选一</text>
+    <text x="149" y="244" text-anchor="middle" fill="#6b7280">写清交付物</text>
+    <text x="149" y="266" text-anchor="middle" fill="#6b7280">与验收口径</text>
+
+    <rect x="258" y="130" width="170" height="150" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="343" y="162" text-anchor="middle" font-size="17" font-weight="700" fill="#3c4078">② 冻结验收</text>
+    <text x="343" y="190" text-anchor="middle" fill="#51558a">定「合格」标准</text>
+    <text x="343" y="214" text-anchor="middle" fill="#51558a">时长/格式/用途</text>
+    <text x="343" y="244" text-anchor="middle" fill="#6b7280">先定再动手</text>
+
+    <rect x="452" y="130" width="170" height="150" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="537" y="162" text-anchor="middle" font-size="17" font-weight="700" fill="#3c4078">③ 生成与迭代</text>
+    <text x="537" y="190" text-anchor="middle" fill="#51558a">八层提示写需求</text>
+    <text x="537" y="214" text-anchor="middle" fill="#51558a">单变量迭代</text>
+    <text x="537" y="244" text-anchor="middle" fill="#6b7280">分段守结构</text>
+
+    <rect x="646" y="130" width="170" height="150" rx="12" fill="#fdf3e0" stroke="#b98a3c" stroke-width="2"/>
+    <text x="731" y="162" text-anchor="middle" font-size="17" font-weight="700" fill="#7c5417">④ 混音母带</text>
+    <text x="731" y="190" text-anchor="middle" fill="#8a6a2a">分轨五步混</text>
+    <text x="731" y="214" text-anchor="middle" fill="#8a6a2a">响度对齐母带</text>
+    <text x="731" y="244" text-anchor="middle" fill="#6b7280">人声音效过三关</text>
+
+    <rect x="840" y="130" width="170" height="150" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+    <text x="925" y="162" text-anchor="middle" font-size="17" font-weight="700" fill="#8f3d24">⑤ 权利核验</text>
+    <text x="925" y="190" text-anchor="middle" fill="#8f3d24">六个风险点过一遍</text>
+    <text x="925" y="214" text-anchor="middle" fill="#8f3d24">署名披露写清</text>
+    <text x="925" y="244" text-anchor="middle" fill="#6b7280">未知项补证据</text>
+
+    <rect x="1034" y="130" width="102" height="150" rx="12" fill="#e7f2e9" stroke="#4f8a5f" stroke-width="2"/>
+    <text x="1085" y="162" text-anchor="middle" font-size="17" font-weight="700" fill="#2f5d3c">⑥ 交付</text>
+    <text x="1085" y="190" text-anchor="middle" fill="#3f6b4c">清单交付</text>
+    <text x="1085" y="214" text-anchor="middle" fill="#3f6b4c">版本归档</text>
+    <text x="1085" y="244" text-anchor="middle" fill="#6b7280">过程记录</text>
+  </g>
+
+  <g stroke="#6b6fa8" stroke-width="3" fill="none">
+    <path d="M234 205 L258 205"/><path d="M428 205 L452 205"/><path d="M622 205 L646 205"/><path d="M816 205 L840 205"/><path d="M1010 205 L1034 205"/>
+  </g>
+
+  <rect x="64" y="320" width="1072" height="130" rx="12" fill="#f4e9d7" stroke="#b98a3c" stroke-width="2"/>
+  <text x="88" y="362" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#7c5417">毕业标准：一版可交付成品 + 一份完整记录</text>
+  <text x="88" y="400" font-family="system-ui, sans-serif" font-size="16" fill="#7c5417">交付物达标，且每一步可回溯：提示词、种子、候选、修改动作、权利结论、核验日都留了记录。</text>
+  <text x="88" y="428" font-family="system-ui, sans-serif" font-size="14" fill="#8a6a2a">能做到「三年后还能重剪、授权与举证」，才算真正跑通了整门课。</text>
+
+  <rect x="64" y="490" width="1072" height="110" rx="12" fill="#e7f2e9" stroke="#4f8a5f" stroke-width="2"/>
+  <text x="88" y="530" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#2f5d3c">这门课教你的不是某个工具，是一套可迁移的工作方式</text>
+  <text x="88" y="566" font-family="system-ui, sans-serif" font-size="16" fill="#3f6b4c">工具会换，任务链、判据和证据链不会换。带着这套方式，任何新模型你都能快速上手。</text>
+  <text x="64" y="694" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：实战任务按你的方向选择，流程通用。</text>
+</svg>

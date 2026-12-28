@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI 做音乐的三条路线</title>
+  <desc id="desc">从一句需求出发，分成生成音频、生成 MIDI、辅助工具三条路线，每条路线标注产出物、可控性与典型工具类型。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="64" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#1f2937">AI 做音乐的三条路线</text>
+  <text x="64" y="100" font-family="system-ui, sans-serif" font-size="18" fill="#5b6470">Three routes from a one-line brief to music with AI</text>
+
+  <rect x="440" y="140" width="320" height="86" rx="14" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+  <text x="600" y="176" text-anchor="middle" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#3c4078">一句需求</text>
+  <text x="600" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#51558a">给谁听 · 在哪播 · 多长 · 什么情绪</text>
+
+  <g stroke="#6b6fa8" stroke-width="3" fill="none">
+    <path d="M520 226 L260 300"/>
+    <path d="M600 226 L600 300"/>
+    <path d="M680 226 L940 300"/>
+  </g>
+
+  <rect x="64" y="300" width="330" height="230" rx="14" fill="#e7f2e9" stroke="#4f8a5f" stroke-width="2"/>
+  <text x="229" y="340" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#2f5d3c">路线一 · 生成音频</text>
+  <text x="229" y="372" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#3f6b4c">文字/参考曲 → 一整段成品音频</text>
+  <text x="88" y="410" font-family="system-ui, sans-serif" font-size="15" fill="#3f6b4c">产出：可直接听的 WAV/MP3</text>
+  <text x="88" y="438" font-family="system-ui, sans-serif" font-size="15" fill="#3f6b4c">可控性：低（靠筛选与迭代）</text>
+  <text x="88" y="466" font-family="system-ui, sans-serif" font-size="15" fill="#3f6b4c">典型：Suno · Udio · Stable Audio</text>
+  <text x="88" y="494" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">适合：快速出 demo、提案、氛围样片</text>
+
+  <rect x="435" y="300" width="330" height="230" rx="14" fill="#fdf3e0" stroke="#b98a3c" stroke-width="2"/>
+  <text x="600" y="340" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#7c5417">路线二 · 生成 MIDI</text>
+  <text x="600" y="372" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#8a6a2a">文字 → 可编辑的音符数据</text>
+  <text x="459" y="410" font-family="system-ui, sans-serif" font-size="15" fill="#8a6a2a">产出：MIDI 文件（每个音都能改）</text>
+  <text x="459" y="438" font-family="system-ui, sans-serif" font-size="15" fill="#8a6a2a">可控性：高（进 DAW 逐音编辑）</text>
+  <text x="459" y="466" font-family="system-ui, sans-serif" font-size="15" fill="#8a6a2a">典型：MIDI 生成模型 · Magenta</text>
+  <text x="459" y="494" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">适合：要精确控制、要编曲、要交付工程</text>
+
+  <rect x="806" y="300" width="330" height="230" rx="14" fill="#f4e4ee" stroke="#a05a86" stroke-width="2"/>
+  <text x="971" y="340" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#6e3a5c">路线三 · 辅助工具</text>
+  <text x="971" y="372" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#7d4a6a">AI 帮你做某一环节，主体仍是你</text>
+  <text x="830" y="410" font-family="system-ui, sans-serif" font-size="15" fill="#7d4a6a">产出：分轨/修音/母带/歌词建议</text>
+  <text x="830" y="438" font-family="system-ui, sans-serif" font-size="15" fill="#7d4a6a">可控性：中（人做判断，AI 做执行）</text>
+  <text x="830" y="466" font-family="system-ui, sans-serif" font-size="15" fill="#7d4a6a">典型：分轨 · 修音 · 母带 · 记谱</text>
+  <text x="830" y="494" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">适合：已有素材，要提质或提效</text>
+
+  <rect x="64" y="566" width="1072" height="88" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="602" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#8f3d24">三条路线都绕不开：权利、披露与可复现</text>
+  <text x="88" y="634" font-family="system-ui, sans-serif" font-size="16" fill="#8f3d24">先想清交付物与验收口径，再选路线——路线选错，提示词救不回来。</text>
+  <text x="64" y="694" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：不推荐具体品牌，易变事实按官方当前资料核验。</text>
+</svg>

@@ -14,8 +14,8 @@ order: 260
 links: ["[[glossary:loudness-normalization]]", "[[glossary:stems]]", "[[instrument:voice]]"]
 instances: []
 sources:
-  - https://help.acx.com/s/article/what-are-the-acx-audio-submission-requirements
-  - https://help.acx.com/s/article/upload-audio-files
+  - https://www.acx.com/help/article/what-are-the-acx-audio-submission-requirements
+  - https://www.acx.com/help/article/upload-audio-files
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "有声书交付需按章测量编码、峰值、底噪和实际投稿准入；ACX 未经授权禁止合成朗读，普通音乐播放不能证明这些条件得到满足。"

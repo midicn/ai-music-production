@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+    <title id="title">可执行 brief 的六段式画布</title>
+    <desc id="desc">六段式 brief 画布：用途与听众、交付物、结构时间表、声音方向、硬约束与禁区、通过标准。</desc>
+  <style>
+    .bg{fill:#faf7f9}.panel{fill:#ffffff;stroke:#d8d3ca}
+    .ink{fill:#241c20}.sub{fill:#574850}.muted{fill:#6f5e66}.accent{fill:#9d4560}
+    .a{fill:#fdf0f4;stroke:#cb7993}.b{fill:#eef5f8;stroke:#5b8aa3}.c{fill:#eef7f1;stroke:#4f8c6b}
+    .d{fill:#f8f2e9;stroke:#b78a4f}.e{fill:#f2f1f8;stroke:#7a74a8}
+    .badge-a{fill:#b85f7c}.badge-b{fill:#3d7089}.badge-c{fill:#3f7d5a}.badge-d{fill:#9a6c2f}.badge-e{fill:#5f5a8a}
+    .num{fill:#ffffff}
+    @media (prefers-color-scheme: dark){
+      .bg{fill:#1b1618}.panel{fill:#262023;stroke:#4c4045}
+      .ink{fill:#f4eef0}.sub{fill:#d7c9ce}.muted{fill:#b3a3a9}.accent{fill:#e8a0b6}
+      .a{fill:#33222a;stroke:#d68aa0}.b{fill:#1f2d35;stroke:#7fb0c8}.c{fill:#1f3028;stroke:#79b394}
+      .d{fill:#332a1e;stroke:#d1aa72}.e{fill:#28263a;stroke:#a09ad0}
+      .badge-a{fill:#e8a0b6}.badge-b{fill:#8ec0d8}.badge-c{fill:#84c2a2}.badge-d{fill:#dbb57c}.badge-e{fill:#aea8de}
+      .num{fill:#1b1618}
+    }
+  </style>
+    <rect class="bg" width="1200" height="720" rx="18"/>
+  <text x="56" y="68" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="40" font-weight="700" class="ink" text-anchor="start">可执行 brief 的六段式画布</text>
+  <text x="56" y="108" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="sub" text-anchor="start">先写任务定义，再翻译成 prompt：换模型只换表达，不改硬约束</text>
+  <rect class="a" x="56" y="138" width="350" height="224" rx="16" stroke-width="2"/>
+  <circle class="badge-a" cx="86" cy="172" r="19"/>
+  <text x="86" y="180" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" class="num" text-anchor="middle">1</text>
+  <text x="116" y="180" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" class="ink" text-anchor="start">用途与听众</text>
+  <text x="74" y="224" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">场景、播放环境、</text>
+  <text x="74" y="255" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">三个必须传达的词。</text>
+  <text x="74" y="286" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">写功能与情绪，</text>
+  <text x="74" y="317" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">不写「高级」。</text>
+  <rect class="b" x="425" y="138" width="350" height="224" rx="16" stroke-width="2"/>
+  <circle class="badge-b" cx="455" cy="172" r="19"/>
+  <text x="455" y="180" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" class="num" text-anchor="middle">2</text>
+  <text x="485" y="180" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" class="ink" text-anchor="start">交付物</text>
+  <text x="443" y="224" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">时长、版本、格式，</text>
+  <text x="443" y="255" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">是否要分轨 / 工程。</text>
+  <text x="443" y="286" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">写清包含什么，</text>
+  <text x="443" y="317" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">也写清不包含什么。</text>
+  <rect class="c" x="794" y="138" width="350" height="224" rx="16" stroke-width="2"/>
+  <circle class="badge-c" cx="824" cy="172" r="19"/>
+  <text x="824" y="180" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" class="num" text-anchor="middle">3</text>
+  <text x="854" y="180" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" class="ink" text-anchor="start">结构时间表</text>
+  <text x="812" y="224" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">时间、小节、能量 1–5、</text>
+  <text x="812" y="255" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">谁在响。</text>
+  <text x="812" y="286" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">先做 BPM 与秒数换算，</text>
+  <text x="812" y="317" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">再写 prompt。</text>
+  <rect class="d" x="56" y="380" width="350" height="224" rx="16" stroke-width="2"/>
+  <circle class="badge-d" cx="86" cy="414" r="19"/>
+  <text x="86" y="422" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" class="num" text-anchor="middle">4</text>
+  <text x="116" y="422" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" class="ink" text-anchor="start">声音方向</text>
+  <text x="74" y="466" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">主奏、律动、和声、</text>
+  <text x="74" y="497" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">情绪曲线。</text>
+  <text x="74" y="528" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">每首参考曲只取</text>
+  <text x="74" y="559" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">1–2 个维度。</text>
+  <rect class="e" x="425" y="380" width="350" height="224" rx="16" stroke-width="2"/>
+  <circle class="badge-e" cx="455" cy="414" r="19"/>
+  <text x="455" y="422" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" class="num" text-anchor="middle">5</text>
+  <text x="485" y="422" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" class="ink" text-anchor="start">硬约束与禁区</text>
+  <text x="443" y="466" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">必须有 / 绝不能有 /</text>
+  <text x="443" y="497" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">授权边界。</text>
+  <text x="443" y="528" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">素材分级：</text>
+  <text x="443" y="559" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">红 / 黄 / 绿。</text>
+  <rect class="a" x="794" y="380" width="350" height="224" rx="16" stroke-width="2"/>
+  <circle class="badge-a" cx="824" cy="414" r="19"/>
+  <text x="824" y="422" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" class="num" text-anchor="middle">6</text>
+  <text x="854" y="422" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" class="ink" text-anchor="start">通过标准</text>
+  <text x="812" y="466" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">P0 必须过，</text>
+  <text x="812" y="497" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">P1 最好过，写清取舍。</text>
+  <text x="812" y="528" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">每条都要能判断</text>
+  <text x="812" y="559" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="400" class="ink" text-anchor="start">「过 / 不过」。</text>
+  <rect class="panel" x="56" y="628" width="1088" height="60" rx="12" stroke-width="2"/>
+  <text x="76" y="666" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="600" class="ink" text-anchor="start">示例：8秒品牌片@100BPM｜0–2s 钢琴，2–5s 动机+底鼓，5–7s 贝斯+拍手，7–8s 尾音（约3.3小节）</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">提示词八层结构</title>
+  <desc id="desc">一条完整音乐提示词的八个层次：体裁、情绪、配器、速度调性、结构、参考、排除、验收。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="60" font-family="system-ui, sans-serif" font-size="32" font-weight="700" fill="#1f2937">提示词八层：把需求写清，而不是堆形容词</text>
+  <text x="64" y="94" font-family="system-ui, sans-serif" font-size="17" fill="#5b6470">Eight layers of a music prompt: clarity beats adjective-stacking</text>
+
+  <g font-family="system-ui, sans-serif" font-size="15">
+    <rect x="64" y="130" width="255" height="100" rx="10" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="88" y="162" font-size="18" font-weight="700" fill="#3c4078">① 体裁与风格</text>
+    <text x="88" y="190" font-size="13" fill="#51558a">什么类型、什么年代感</text>
+    <text x="88" y="212" font-size="12" fill="#6b7280">参考曲比风格标签更准</text>
+
+    <rect x="337" y="130" width="255" height="100" rx="10" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="361" y="162" font-size="18" font-weight="700" fill="#3c4078">② 情绪与氛围</text>
+    <text x="361" y="190" font-size="13" fill="#51558a">想让人感觉到什么</text>
+    <text x="361" y="212" font-size="12" fill="#6b7280">用具体情境替代抽象词</text>
+
+    <rect x="610" y="130" width="255" height="100" rx="10" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="634" y="162" font-size="18" font-weight="700" fill="#3c4078">③ 配器与角色</text>
+    <text x="634" y="190" font-size="13" fill="#51558a">谁在演奏、占多大比重</text>
+    <text x="634" y="212" font-size="12" fill="#6b7280">说清主次，别全堆满</text>
+
+    <rect x="883" y="130" width="253" height="100" rx="10" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="907" y="162" font-size="18" font-weight="700" fill="#3c4078">④ 速度·调性·曲式</text>
+    <text x="907" y="190" font-size="13" fill="#51558a">BPM 写数字、调性写名称</text>
+    <text x="907" y="212" font-size="12" fill="#6b7280">曲式写段落，不写「起伏」</text>
+
+    <rect x="64" y="250" width="255" height="100" rx="10" fill="#fdf3e0" stroke="#b98a3c" stroke-width="2"/>
+    <text x="88" y="282" font-size="18" font-weight="700" fill="#7c5417">⑤ 结构与小节数</text>
+    <text x="88" y="310" font-size="13" fill="#8a6a2a">几段、每段几小节</text>
+    <text x="88" y="332" font-size="12" fill="#8a6a2a">能量曲线怎么安排</text>
+
+    <rect x="337" y="250" width="255" height="100" rx="10" fill="#fdf3e0" stroke="#b98a3c" stroke-width="2"/>
+    <text x="361" y="282" font-size="18" font-weight="700" fill="#7c5417">⑥ 参考与条件</text>
+    <text x="361" y="310" font-size="13" fill="#8a6a2a">参考音频/旋律条件</text>
+    <text x="361" y="332" font-size="12" fill="#8a6a2a">分清文字与参考的分工</text>
+
+    <rect x="610" y="250" width="255" height="100" rx="10" fill="#f4e4ee" stroke="#a05a86" stroke-width="2"/>
+    <text x="634" y="282" font-size="18" font-weight="700" fill="#6e3a5c">⑦ 排除项</text>
+    <text x="634" y="310" font-size="13" fill="#7d4a6a">不要什么往往比要什么有效</text>
+    <text x="634" y="332" font-size="12" fill="#7d4a6a">反向提示要具体</text>
+
+    <rect x="883" y="250" width="253" height="100" rx="10" fill="#e7f2e9" stroke="#4f8a5f" stroke-width="2"/>
+    <text x="907" y="282" font-size="18" font-weight="700" fill="#2f5d3c">⑧ 验收口径</text>
+    <text x="907" y="310" font-size="13" fill="#3f6b4c">怎样算合格</text>
+    <text x="907" y="332" font-size="12" fill="#3f6b4c">生成后逐段核对</text>
+  </g>
+
+  <rect x="64" y="390" width="1072" height="120" rx="12" fill="#f4e9d7" stroke="#b98a3c" stroke-width="2"/>
+  <text x="88" y="432" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#7c5417">原则：先定骨架，再下约束，最后排除</text>
+  <text x="88" y="470" font-family="system-ui, sans-serif" font-size="16" fill="#7c5417">提示词是分句写的任务说明，不是形容词堆砌。每一层都对应一个可核对的判据。</text>
+  <text x="88" y="496" font-family="system-ui, sans-serif" font-size="14" fill="#8a6a2a">不是每课都要写满八层——短任务可以只用前三层，但八层是「写全」的参照。</text>
+
+  <rect x="64" y="546" width="1072" height="100" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="586" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#8f3d24">新手常犯：只写①②，跳过④⑤⑦</text>
+  <text x="88" y="620" font-family="system-ui, sans-serif" font-size="16" fill="#8f3d24">速度调性曲式不写，结构就守不住；排除项不写，AI 就把常见套路全加进来。</text>
+  <text x="64" y="694" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：八层是参照框架，按任务取舍。</text>
+</svg>

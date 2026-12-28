@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">母带与响度对齐</title>
+  <desc id="desc">母带处理的顺序：先对齐参考响度，再判断音质与动态取舍，最后按平台标准定真峰值。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="60" font-family="system-ui, sans-serif" font-size="32" font-weight="700" fill="#1f2937">母带：先对齐响度，再谈音质</text>
+  <text x="64" y="94" font-family="system-ui, sans-serif" font-size="17" fill="#5b6470">Mastering: match loudness first, then judge quality</text>
+
+  <g font-family="system-ui, sans-serif">
+    <rect x="64" y="140" width="255" height="150" rx="12" fill="#e7f2e9" stroke="#4f8a5f" stroke-width="2"/>
+    <text x="191" y="176" text-anchor="middle" font-size="19" font-weight="700" fill="#2f5d3c">① 对齐参考响度</text>
+    <text x="191" y="206" text-anchor="middle" font-size="13" fill="#3f6b4c">先对齐综合响度与真峰值</text>
+    <text x="191" y="232" text-anchor="middle" font-size="13" fill="#3f6b4c">把音量偏见挡在判断外</text>
+    <text x="191" y="262" text-anchor="middle" font-size="12" fill="#6b7280">响度差会让「更响=更好」</text>
+
+    <rect x="343" y="140" width="255" height="150" rx="12" fill="#eef0f8" stroke="#6b6fa8" stroke-width="2"/>
+    <text x="470" y="176" text-anchor="middle" font-size="19" font-weight="700" fill="#3c4078">② 判断音质</text>
+    <text x="470" y="206" text-anchor="middle" font-size="13" fill="#51558a">等响度后再听剩余差异</text>
+    <text x="470" y="232" text-anchor="middle" font-size="13" fill="#51558a">判断是否真来自音质</text>
+    <text x="470" y="262" text-anchor="middle" font-size="12" fill="#6b7280">自动母带修电平与亮度</text>
+
+    <rect x="622" y="140" width="255" height="150" rx="12" fill="#fdf3e0" stroke="#b98a3c" stroke-width="2"/>
+    <text x="749" y="176" text-anchor="middle" font-size="19" font-weight="700" fill="#7c5417">③ 动态取舍</text>
+    <text x="749" y="206" text-anchor="middle" font-size="13" fill="#8a6a2a">AI 素材天生偏平</text>
+    <text x="749" y="232" text-anchor="middle" font-size="13" fill="#8a6a2a">留多少起伏是审美决定</text>
+    <text x="749" y="262" text-anchor="middle" font-size="12" fill="#6b7280">不是参数默认</text>
+
+    <rect x="901" y="140" width="235" height="150" rx="12" fill="#f4e4ee" stroke="#a05a86" stroke-width="2"/>
+    <text x="1018" y="176" text-anchor="middle" font-size="19" font-weight="700" fill="#6e3a5c">④ 平台标准</text>
+    <text x="1018" y="206" text-anchor="middle" font-size="13" fill="#7d4a6a">目标响度与真峰值</text>
+    <text x="1018" y="232" text-anchor="middle" font-size="13" fill="#7d4a6a">决定能留多少动态</text>
+    <text x="1018" y="262" text-anchor="middle" font-size="12" fill="#6b7280">先问清交付平台</text>
+  </g>
+
+  <g stroke="#6b6fa8" stroke-width="3" fill="none">
+    <path d="M319 215 L343 215"/><path d="M598 215 L622 215"/><path d="M877 215 L901 215"/>
+  </g>
+
+  <rect x="64" y="330" width="1072" height="120" rx="12" fill="#f4e9d7" stroke="#b98a3c" stroke-width="2"/>
+  <text x="88" y="372" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#7c5417">参考曲是尺子，不是模板</text>
+  <text x="88" y="410" font-family="system-ui, sans-serif" font-size="16" fill="#7c5417">先对齐电平，每次只比一个维度；别拿参考曲的响度当唯一目标而牺牲动态。</text>
+  <text x="88" y="436" font-family="system-ui, sans-serif" font-size="14" fill="#8a6a2a">自动母带能修电平和亮度，判断不了结构、呼吸与取舍——那些仍要人定。</text>
+
+  <rect x="64" y="490" width="1072" height="110" rx="12" fill="#f4d7d0" stroke="#b65a3a" stroke-width="2"/>
+  <text x="88" y="530" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#8f3d24">阶段三收官：从生成到可交付成品</text>
+  <text x="88" y="566" font-family="system-ui, sans-serif" font-size="16" fill="#8f3d24">到这里你走通了导入、分轨混音、人声音效、母带响度——一段生成结果已成可交付成品。</text>
+  <text x="64" y="694" font-family="system-ui, sans-serif" font-size="14" fill="#6b7280">自绘示意图：响度标准随平台变化，按交付平台当前规格核验。</text>
+</svg>

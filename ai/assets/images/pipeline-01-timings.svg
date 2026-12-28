@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">《山风跑过的地方》机时账单</title>
+  <desc id="desc">实测 · RTX 5090 Laptop 24 GB · 单卡串行 · 不含人工、试稿与开发</desc>
+  <style>
+    .bg{fill:#faf7f9}.panel{fill:#ffffff;stroke:#d8d3ca}
+    .ink{fill:#241c20}.sub{fill:#574850}.muted{fill:#6f5e66}.accent{fill:#9d4560}
+    .a{fill:#fdf0f4;stroke:#cb7993}.b{fill:#eef5f8;stroke:#5b8aa3}.c{fill:#eef7f1;stroke:#4f8c6b}
+    .d{fill:#f8f2e9;stroke:#b78a4f}.e{fill:#f2f1f8;stroke:#7a74a8}.f{fill:#f3f7ea;stroke:#7f9b57}
+    .badge-a{fill:#b85f7c}.badge-b{fill:#3d7089}.badge-c{fill:#3f7d5a}.badge-d{fill:#9a6c2f}
+    .badge-e{fill:#5f5a8a}.badge-f{fill:#62803f}
+    .bar-a{fill:#cb7993}.bar-b{fill:#5b8aa3}.bar-c{fill:#4f8c6b}.bar-d{fill:#b78a4f}
+    .bar-e{fill:#7a74a8}.bar-f{fill:#7f9b57}
+    .num{fill:#ffffff}.rule{stroke:#ddd6cf;stroke-width:1.5}.arrow{stroke:#9aa1a9;stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .arrowhead{fill:#9aa1a9}
+    @media (prefers-color-scheme: dark){
+      .bg{fill:#1b1618}.panel{fill:#262023;stroke:#4c4045}
+      .ink{fill:#f4eef0}.sub{fill:#d7c9ce}.muted{fill:#b3a3a9}.accent{fill:#e8a0b6}
+      .a{fill:#33222a;stroke:#d68aa0}.b{fill:#1f2d35;stroke:#7fb0c8}.c{fill:#1f3028;stroke:#79b394}
+      .d{fill:#332a1e;stroke:#d1aa72}.e{fill:#28263a;stroke:#a09ad0}.f{fill:#25301f;stroke:#9bbd73}
+      .badge-a{fill:#e8a0b6}.badge-b{fill:#8ec0d8}.badge-c{fill:#84c2a2}.badge-d{fill:#dbb57c}
+      .badge-e{fill:#aea8de}.badge-f{fill:#a9c884}
+      .bar-a{fill:#d68aa0}.bar-b{fill:#7fb0c8}.bar-c{fill:#79b394}.bar-d{fill:#d1aa72}
+      .bar-e{fill:#a09ad0}.bar-f{fill:#9bbd73}
+      .num{fill:#1b1618}.rule{stroke:#4c4045}.arrow{stroke:#8d959e}.arrowhead{fill:#8d959e}
+    }
+  </style>
+  <rect class="bg" width="1200" height="720" rx="18"/>
+  <text x="44" y="58" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="38" font-weight="700" class="ink" text-anchor="start">《山风跑过的地方》机时账单</text>
+  <text x="44" y="98" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20.5" font-weight="400" class="sub" text-anchor="start">实测 · RTX 5090 Laptop 24 GB · 单卡串行 · 不含人工、试稿与开发</text>
+  <text x="44" y="151" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20.5" font-weight="400" class="ink" text-anchor="start">歌曲生成 · 1 个 seed</text>
+  <rect class="bar-a" x="344" y="130" width="6.3" height="28" rx="7" stroke-width="0" stroke="none"/>
+  <text x="362.30410875632066" y="151" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19.5" font-weight="700" class="ink" text-anchor="start">36.1 s</text>
+  <text x="44" y="203" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20.5" font-weight="400" class="ink" text-anchor="start">ASR 歌词质检</text>
+  <rect class="bar-b" x="344" y="182" width="10.5" height="28" rx="7" stroke-width="0" stroke="none"/>
+  <text x="366.47774308529745" y="203" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19.5" font-weight="700" class="ink" text-anchor="start">≈60 s</text>
+  <text x="44" y="255" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20.5" font-weight="400" class="ink" text-anchor="start">母带线性增益</text>
+  <rect class="bar-c" x="344" y="234" width="5.0" height="28" rx="7" stroke-width="0" stroke="none"/>
+  <text x="361.0" y="255" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19.5" font-weight="700" class="ink" text-anchor="start">≈8 s</text>
+  <text x="44" y="307" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20.5" font-weight="400" class="ink" text-anchor="start">关键帧 · 24 张</text>
+  <rect class="bar-d" x="344" y="286" width="139.8" height="28" rx="7" stroke-width="0" stroke="none"/>
+  <text x="495.79055566301014" y="307" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19.5" font-weight="700" class="ink" text-anchor="start">800.5 s · 13.3 min</text>
+  <text x="44" y="359" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20.5" font-weight="400" class="ink" text-anchor="start">图生视频 · 24 镜</text>
+  <rect class="bar-e" x="344" y="338" width="632.0" height="28" rx="7" stroke-width="0" stroke="none"/>
+  <text x="964.0" y="359" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19.5" font-weight="700" class="num" text-anchor="end">3619.1 s · 60.3 min</text>
+  <text x="44" y="411" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20.5" font-weight="400" class="ink" text-anchor="start">裁切拼接</text>
+  <rect class="bar-f" x="344" y="390" width="6.1" height="28" rx="7" stroke-width="0" stroke="none"/>
+  <text x="362.0945538946147" y="411" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19.5" font-weight="700" class="ink" text-anchor="start">34.9 s</text>
+  <text x="44" y="463" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20.5" font-weight="400" class="ink" text-anchor="start">逐帧合成与编码 · 2675 帧</text>
+  <rect class="bar-a" x="344" y="442" width="42.5" height="28" rx="7" stroke-width="0" stroke="none"/>
+  <text x="398.4523224005968" y="463" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19.5" font-weight="700" class="ink" text-anchor="start">243.1 s · 4.1 min</text>
+  <text x="44" y="515" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20.5" font-weight="400" class="ink" text-anchor="start">质检物料与抽帧</text>
+  <rect class="bar-b" x="344" y="494" width="5.2" height="28" rx="7" stroke-width="0" stroke="none"/>
+  <text x="361.2388715426487" y="515" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19.5" font-weight="700" class="ink" text-anchor="start">≈30 s</text>
+  <line class="rule" x1="44" y1="566" x2="1156" y2="566"/>
+  <text x="44" y="606" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20.5" font-weight="700" class="ink" text-anchor="start">MV 主体 04→07：4697.6 s ≈ 78.3 min；其中模型生成 04+05 占 94.1%</text>
+  <text x="44" y="642" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="400" class="sub" text-anchor="start">再加 08 约 30 s、歌曲 + ASR + 母带约 104 s → 全片约 80.6 min</text>
+  <text x="44" y="684" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18.5" font-weight="400" class="muted" text-anchor="start">最贵的一段是 05 图生视频（60.3 min，占主体 77%）：要提速先改 05，而不是抠 06 / 07。</text>
+</svg>

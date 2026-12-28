@@ -28,6 +28,8 @@ updated: "2026-11-28"
 {"src":"assets/images/api-local-pipeline.svg","alt":"API 与本地流水线从任务输入、鉴权、队列、推理、重试、缓存、导出到评测与监控，权利和成本在每一步留存。","alt_en":"An API or local pipeline runs from task input and authentication through queueing, inference, retries, caching, export, evaluation and monitoring, with rights and cost recorded throughout.","caption":"自绘示意图：能跑通一次不等于可稳定重复生产。","caption_en":"Original diagram: one successful run is not a repeatable production system.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+这条路径聚焦一个方向，适合带着具体问题来查。想从零开始系统学、按四阶段走完整门课，先看 [AI 音乐课 · 从零起步](../../course-index/)，16 课覆盖入门选型、提示词控制、成品制作到权利交付，学完再回到这条路径深化。
 ## 开始前：定义任务与验收
 
 先写任务 schema：任务 ID、用途、输入、模型、参数、输出格式、候选数、预算、超时、权利状态和验收规则。不要把秘密、客户原始音频或无限自由文本直接塞进任务日志。
@@ -106,6 +108,8 @@ This path suits developers or advanced producers who can script a little and wan
 {"src":"assets/images/api-local-pipeline.svg","alt":"API 与本地流水线从任务输入、鉴权、队列、推理、重试、缓存、导出到评测与监控，权利和成本在每一步留存。","alt_en":"An API or local pipeline runs from task input and authentication through queueing, inference, retries, caching, export, evaluation and monitoring, with rights and cost recorded throughout.","caption":"自绘示意图：能跑通一次不等于可稳定重复生产。","caption_en":"Original diagram: one successful run is not a repeatable production system.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
+
+This path focuses on one direction and works best when you already have a question. To learn systematically from zero across all four stages, start with the [AI Music Course](../../course-index/) — 16 lessons from selection and prompting through production, rights and delivery — then come back here to go deeper.
 ## Before you start: define tasks and acceptance
 
 Write a task schema: task ID, purpose, inputs, model, settings, output format, candidate count, budget, timeout, rights status and acceptance rules. Do not place secrets, raw client audio or unlimited free text directly in task logs.

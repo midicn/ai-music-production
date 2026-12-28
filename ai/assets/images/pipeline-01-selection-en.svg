@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Three same-prompt benchmarks and one build decision</title>
+  <desc id="desc">Same machine · same prompt · same seeds · 16 Dec 2026 · fully local (ComfyUI 0.49.1)</desc>
+  <style>
+    .bg{fill:#faf7f9}.panel{fill:#ffffff;stroke:#d8d3ca}
+    .ink{fill:#241c20}.sub{fill:#574850}.muted{fill:#6f5e66}.accent{fill:#9d4560}
+    .a{fill:#fdf0f4;stroke:#cb7993}.b{fill:#eef5f8;stroke:#5b8aa3}.c{fill:#eef7f1;stroke:#4f8c6b}
+    .d{fill:#f8f2e9;stroke:#b78a4f}.e{fill:#f2f1f8;stroke:#7a74a8}.f{fill:#f3f7ea;stroke:#7f9b57}
+    .badge-a{fill:#b85f7c}.badge-b{fill:#3d7089}.badge-c{fill:#3f7d5a}.badge-d{fill:#9a6c2f}
+    .badge-e{fill:#5f5a8a}.badge-f{fill:#62803f}
+    .bar-a{fill:#cb7993}.bar-b{fill:#5b8aa3}.bar-c{fill:#4f8c6b}.bar-d{fill:#b78a4f}
+    .bar-e{fill:#7a74a8}.bar-f{fill:#7f9b57}
+    .num{fill:#ffffff}.rule{stroke:#ddd6cf;stroke-width:1.5}.arrow{stroke:#9aa1a9;stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .arrowhead{fill:#9aa1a9}
+    @media (prefers-color-scheme: dark){
+      .bg{fill:#1b1618}.panel{fill:#262023;stroke:#4c4045}
+      .ink{fill:#f4eef0}.sub{fill:#d7c9ce}.muted{fill:#b3a3a9}.accent{fill:#e8a0b6}
+      .a{fill:#33222a;stroke:#d68aa0}.b{fill:#1f2d35;stroke:#7fb0c8}.c{fill:#1f3028;stroke:#79b394}
+      .d{fill:#332a1e;stroke:#d1aa72}.e{fill:#28263a;stroke:#a09ad0}.f{fill:#25301f;stroke:#9bbd73}
+      .badge-a{fill:#e8a0b6}.badge-b{fill:#8ec0d8}.badge-c{fill:#84c2a2}.badge-d{fill:#dbb57c}
+      .badge-e{fill:#aea8de}.badge-f{fill:#a9c884}
+      .bar-a{fill:#d68aa0}.bar-b{fill:#7fb0c8}.bar-c{fill:#79b394}.bar-d{fill:#d1aa72}
+      .bar-e{fill:#a09ad0}.bar-f{fill:#9bbd73}
+      .num{fill:#1b1618}.rule{stroke:#4c4045}.arrow{stroke:#8d959e}.arrowhead{fill:#8d959e}
+    }
+  </style>
+  <rect class="bg" width="1200" height="720" rx="18"/>
+  <text x="40" y="58" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="37" font-weight="700" class="ink" text-anchor="start">Three same-prompt benchmarks and one build decision</text>
+  <text x="40" y="98" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20.5" font-weight="400" class="sub" text-anchor="start">Same machine · same prompt · same seeds · 16 Dec 2026 · fully local (ComfyUI 0.49.1)</text>
+  <rect class="a" x="40" y="132" width="266" height="440" rx="16" stroke-width="2"/>
+  <text x="58" y="166" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="700" class="sub" text-anchor="start" letter-spacing="0.6">IMAGE · 11 MODELS</text>
+  <text x="58" y="218" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="40" font-weight="700" class="ink" text-anchor="start">99 stills</text>
+  <text x="58" y="245" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="400" class="muted" text-anchor="start">Same prompt, same seeds</text>
+  <line class="rule" x1="56" y1="260" x2="290" y2="260"/>
+  <text x="58" y="295" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">11 models × 3 topics × 3 seeds</text>
+  <text x="58" y="325" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">1024² · Base 13.6 s / image</text>
+  <text x="58" y="355" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">Turbo 5.3 s as fast option</text>
+  <text x="58" y="385" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">Sole S tier: detail, stability</text>
+  <text x="58" y="415" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">Caveat: portraits, not scenery</text>
+  <rect class="badge-a" x="52" y="516" width="242" height="36" rx="18" stroke-width="0" stroke="none"/>
+  <text x="66" y="540" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="700" class="num" text-anchor="start">PICK · Qwen-Image 2.1 Base</text>
+  <rect class="b" x="322" y="132" width="266" height="440" rx="16" stroke-width="2"/>
+  <text x="340" y="166" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="700" class="sub" text-anchor="start" letter-spacing="0.6">VIDEO · 4 MODELS</text>
+  <text x="340" y="218" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="40" font-weight="700" class="ink" text-anchor="start">92.5 s</text>
+  <text x="340" y="245" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="400" class="muted" text-anchor="start">5 s, same keyframe</text>
+  <line class="rule" x1="338" y1="260" x2="572" y2="260"/>
+  <text x="340" y="295" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">Same keyframe · 1344×768</text>
+  <text x="340" y="325" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">LTX 92.5 s: fastest + best</text>
+  <text x="340" y="355" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">H3 220.4 s: nearly static</text>
+  <text x="340" y="385" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">FastH3 214.3 s: face drifts</text>
+  <text x="340" y="415" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">Wan2.2 111.5 s: 832×480 only</text>
+  <rect class="badge-b" x="334" y="516" width="242" height="36" rx="18" stroke-width="0" stroke="none"/>
+  <text x="348" y="540" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="700" class="num" text-anchor="start">PICK · LTX-2.5 22B, two-stage</text>
+  <rect class="c" x="604" y="132" width="266" height="440" rx="16" stroke-width="2"/>
+  <text x="622" y="166" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="700" class="sub" text-anchor="start" letter-spacing="0.6">MUSIC · 7 MODELS</text>
+  <text x="622" y="218" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="40" font-weight="700" class="ink" text-anchor="start">3 + 4</text>
+  <text x="622" y="245" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="400" class="muted" text-anchor="start">Vocal + instrumental rounds</text>
+  <line class="rule" x1="620" y1="260" x2="854" y2="260"/>
+  <text x="622" y="295" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">3 vocal: 0–17 s to vocals</text>
+  <text x="622" y="325" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">4 instrumental: 30 s prompt</text>
+  <text x="622" y="355" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">YuE2-3B: 3 seeds → 3 songs</text>
+  <text x="622" y="385" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">ASR screening; 36.1 s per song</text>
+  <text x="622" y="415" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">Commercial ones tested only</text>
+  <rect class="badge-c" x="616" y="516" width="242" height="36" rx="18" stroke-width="0" stroke="none"/>
+  <text x="630" y="540" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="700" class="num" text-anchor="start">PICK · YuE2-3B INT8</text>
+  <rect class="d" x="886" y="132" width="266" height="440" rx="16" stroke-width="2"/>
+  <text x="904" y="166" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="700" class="sub" text-anchor="start" letter-spacing="0.6">SUBTITLES · OWN ENGINE</text>
+  <text x="904" y="218" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="40" font-weight="700" class="ink" text-anchor="start">1.3–2.1</text>
+  <text x="904" y="245" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="400" class="muted" text-anchor="start">MAE /255 at 6 timepoints</text>
+  <line class="rule" x1="902" y1="260" x2="1136" y2="260"/>
+  <text x="904" y="295" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">Per-glyph pop, gold line, dust</text>
+  <text x="904" y="325" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">ASS / Jianying cannot match</text>
+  <text x="904" y="355" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">overlay_engine.py: RGBA per frame</text>
+  <text x="904" y="385" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">One timeline drives both</text>
+  <text x="904" y="415" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="400" class="ink" text-anchor="start">2675 frames ≈ 4 minutes</text>
+  <rect class="badge-d" x="898" y="516" width="242" height="36" rx="18" stroke-width="0" stroke="none"/>
+  <text x="912" y="540" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="700" class="num" text-anchor="start">PICK · overlay_engine.py</text>
+  <text x="40" y="622" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18.5" font-weight="700" class="ink" text-anchor="start">Order of decision: licence → same-prompt test → quality → speed control → log every seed, prompt, timing</text>
+  <text x="40" y="660" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="400" class="muted" text-anchor="start">Raw reports: songs/01-shanfeng-mv/records/selection/ on GitHub · measured on the same machine as the film</text>
+</svg>
