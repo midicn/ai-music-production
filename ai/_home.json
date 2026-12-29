@@ -14,6 +14,230 @@
       "en": "Move from brief and prompt to model choice, generation, editing, rights and delivery. Start with a learning path, then turn knowledge into work through projects."
     }
   },
+  "showcase": {
+    "id": "model-bench",
+    "eyebrow": {
+      "zh": "本地 AI 音乐模型 · 2026-12 实测",
+      "en": "LOCAL AI MUSIC MODELS · TESTED DEC 2026"
+    },
+    "title": {
+      "zh": "三个可免费商用的本地音乐引擎，30 首同词新歌实测",
+      "en": "Three local music engines with free-use terms, tested on 30 same-lyric songs"
+    },
+    "href": "local-music-model-bench-2026-12/",
+    "lead": {
+      "zh": "同一台 RTX 5090 Laptop（24 GB）全本地推理：10 首原创中文民谣、同一套歌词与提示词，三个引擎各生成 1 版。用 ASR 歌词覆盖、平均 LCS、开口时间与单首耗时比质量，再把许可门槛放进同一张表。",
+      "en": "All run locally on one RTX 5090 Laptop (24 GB): ten original Chinese folk songs, one lyric sheet and prompt set, one version per engine. ASR coverage, mean LCS, first-word time and time per song measure quality; licence thresholds sit in the same table."
+    },
+    "models": [
+      {
+        "name": "ACE-Step 1.5 XL Turbo",
+        "href": "local-music-model-bench-2026-12/",
+        "badge": {
+          "zh": "MIT · 零门槛",
+          "en": "MIT · no revenue limit"
+        },
+        "stats": [
+          {
+            "k": {
+              "zh": "单首生成",
+              "en": "Time / song"
+            },
+            "v": "24.4 s"
+          },
+          {
+            "k": {
+              "zh": "ASR 覆盖",
+              "en": "ASR coverage"
+            },
+            "v": "0.930"
+          },
+          {
+            "k": {
+              "zh": "平均 LCS",
+              "en": "Mean LCS"
+            },
+            "v": "0.837"
+          }
+        ],
+        "verdict": {
+          "zh": "最快，零门槛首选；再分发保留版权与许可声明即可。",
+          "en": "Fastest and the zero-threshold default; keep the copyright and licence notices when redistributing."
+        }
+      },
+      {
+        "name": "ACE Music V1 Flash",
+        "href": "local-music-model-bench-2026-12/",
+        "badge": {
+          "zh": "社区许可 · 年营收 < 50 万美元",
+          "en": "Community licence · revenue under US$500k"
+        },
+        "stats": [
+          {
+            "k": {
+              "zh": "单首生成",
+              "en": "Time / song"
+            },
+            "v": "36.8 s"
+          },
+          {
+            "k": {
+              "zh": "ASR 覆盖",
+              "en": "ASR coverage"
+            },
+            "v": "0.967"
+          },
+          {
+            "k": {
+              "zh": "平均 LCS",
+              "en": "Mean LCS"
+            },
+            "v": "0.861"
+          }
+        ],
+        "verdict": {
+          "zh": "咬字最稳：ASR 覆盖最高（0.967），带标记最少（3 / 10）。",
+          "en": "Steadiest diction: top ASR coverage (0.967) and fewest flags (3 / 10)."
+        }
+      },
+      {
+        "name": "MiniMax Music 3",
+        "href": "local-music-model-bench-2026-12/",
+        "badge": {
+          "zh": "社区许可 · 年营收 ≤ 2000 万美元",
+          "en": "Community licence · revenue up to US$20M"
+        },
+        "stats": [
+          {
+            "k": {
+              "zh": "单首生成",
+              "en": "Time / song"
+            },
+            "v": "139.8 s"
+          },
+          {
+            "k": {
+              "zh": "ASR 覆盖",
+              "en": "ASR coverage"
+            },
+            "v": "0.953"
+          },
+          {
+            "k": {
+              "zh": "平均 LCS",
+              "en": "Mean LCS"
+            },
+            "v": "0.868"
+          }
+        ],
+        "verdict": {
+          "zh": "平均 LCS 最高（0.868），成曲 112.8 秒；但最慢，7 / 10 首带 ASR 提示。",
+          "en": "Top mean LCS (0.868) and 112.8-second songs; slowest, with 7 / 10 flagged."
+        }
+      }
+    ],
+    "compare": {
+      "caption": {
+        "zh": "三引擎同词 10 首实测（2026-12-28）· RTX 5090 Laptop 24 GB · 全本地推理",
+        "en": "Ten same-lyric songs across three engines (28 Dec 2026) · RTX 5090 Laptop 24 GB · fully local"
+      },
+      "head": [
+        {
+          "zh": "引擎",
+          "en": "Engine"
+        },
+        {
+          "zh": "许可 · 免费商用门槛",
+          "en": "Licence · free-use threshold"
+        },
+        {
+          "zh": "单首耗时",
+          "en": "Time / song"
+        },
+        {
+          "zh": "成曲时长",
+          "en": "Length"
+        },
+        {
+          "zh": "ASR 覆盖",
+          "en": "ASR coverage"
+        },
+        {
+          "zh": "平均 LCS",
+          "en": "Mean LCS"
+        },
+        {
+          "zh": "平均开口",
+          "en": "First word"
+        },
+        {
+          "zh": "带标记",
+          "en": "Flagged"
+        }
+      ],
+      "rows": [
+        [
+          "ACE-Step 1.5 XL Turbo",
+          {
+            "zh": "MIT · 零门槛",
+            "en": "MIT · no threshold"
+          },
+          "24.4 s",
+          "125.8 s",
+          "0.930",
+          "0.837",
+          "8.18 s",
+          "4 / 10"
+        ],
+        [
+          "ACE Music V1 Flash",
+          {
+            "zh": "< 50 万美元 / 12 个月",
+            "en": "Under US$500k / 12 mo"
+          },
+          "36.8 s",
+          "130.6 s",
+          "0.967",
+          "0.861",
+          "7.43 s",
+          "3 / 10"
+        ],
+        [
+          "MiniMax Music 3",
+          {
+            "zh": "≤ 2000 万美元",
+            "en": "Up to US$20M"
+          },
+          "139.8 s",
+          "112.8 s",
+          "0.953",
+          "0.868",
+          "10.8 s",
+          "7 / 10"
+        ]
+      ]
+    },
+    "note": {
+      "zh": "口径：ASR＝本机 faster-whisper small 转写后逐句比对歌词；覆盖＝LCS ≥ 0.6 的句子占比；带标记＝带 late_start / tight_end 等 ASR 提示的曲目数。ASR 只作筛子，不等于听感评分；单次实测，只代表这台机器与当时的模型版本。",
+      "en": "Method: ASR = local faster-whisper small, compared with the lyrics line by line; coverage = share of lines with LCS ≥ 0.6; flagged = songs with ASR notes such as late_start or tight_end. ASR is a screen, not a listening score; one run on one machine and model versions."
+    },
+    "links": [
+      {
+        "href": "local-music-model-bench-2026-12/",
+        "label": {
+          "zh": "看完整横评与口径",
+          "en": "Read the full benchmark and method"
+        }
+      },
+      {
+        "href": "pipeline/index/",
+        "label": {
+          "zh": "看这些模型怎样跑成一支 MV",
+          "en": "See how these models feed an MV pipeline"
+        }
+      }
+    ]
+  },
   "needs": [
     {
       "icon": "写",
@@ -482,6 +706,13 @@
       },
       "items": [
         {
+          "id": "local-music-model-bench-2026-12",
+          "meta": {
+            "zh": "本地模型实测榜",
+            "en": "Local model benchmark"
+          }
+        },
+        {
           "id": "ai-music-tool-map",
           "meta": {
             "zh": "流程地图",
@@ -556,6 +787,7 @@
   "featured": [
     "pipeline/index",
     "pipeline/01-shanfeng-mv",
+    "local-music-model-bench-2026-12",
     "learn/song-demo",
     "learn/producer-daw",
     "learn/film-video",

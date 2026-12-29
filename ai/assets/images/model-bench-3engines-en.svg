@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Three local engines · 30 same-lyric songs</title>
+  <desc id="desc">28 Dec 2026 · RTX 5090 Laptop 24 GB · fully local inference · ASR line by line</desc>
+  <style>
+    .bg{fill:#faf7f9}.panel{fill:#ffffff;stroke:#d8d3ca}
+    .ink{fill:#241c20}.sub{fill:#574850}.muted{fill:#6f5e66}.accent{fill:#9d4560}
+    .a{fill:#fdf0f4;stroke:#cb7993}.b{fill:#eef5f8;stroke:#5b8aa3}.c{fill:#eef7f1;stroke:#4f8c6b}
+    .badge-a{fill:#b85f7c}.badge-b{fill:#3d7089}.badge-c{fill:#3f7d5a}
+    .bar-a{fill:#cb7993}.bar-b{fill:#5b8aa3}.bar-c{fill:#4f8c6b}
+    .track{fill:#ebe4dd}
+    .num{fill:#ffffff}.rule{stroke:#ddd6cf;stroke-width:1.5}
+    @media (prefers-color-scheme: dark){
+      .bg{fill:#1b1618}.panel{fill:#262023;stroke:#4c4045}
+      .ink{fill:#f4eef0}.sub{fill:#d7c9ce}.muted{fill:#b3a3a9}.accent{fill:#e8a0b6}
+      .a{fill:#33222a;stroke:#d68aa0}.b{fill:#1f2d35;stroke:#7fb0c8}.c{fill:#1f3028;stroke:#79b394}
+      .badge-a{fill:#e8a0b6}.badge-b{fill:#8ec0d8}.badge-c{fill:#84c2a2}
+      .bar-a{fill:#d68aa0}.bar-b{fill:#7fb0c8}.bar-c{fill:#79b394}
+      .track{fill:#3a3135}
+      .num{fill:#1b1618}.rule{stroke:#4c4045}
+    }
+  </style>
+  <rect class="bg" width="1200" height="720" rx="18"/>
+  <text x="44" y="58" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="38" font-weight="700" class="ink" text-anchor="start">Three local engines · 30 same-lyric songs</text>
+  <text x="44" y="98" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="400" class="sub" text-anchor="start">28 Dec 2026 · RTX 5090 Laptop 24 GB · fully local inference · ASR line by line</text>
+  <rect class="c" x="44" y="134" width="360" height="470" rx="16" stroke-width="2"/>
+  <text x="62" y="172" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="700" class="ink" text-anchor="start">ACE-Step 1.5 XL Turbo</text>
+  <rect class="badge-c" x="62" y="186" width="199.8" height="30" rx="15" stroke-width="0" stroke="none"/>
+  <text x="161.9" y="206" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13.2" font-weight="700" class="num" text-anchor="middle">MIT · no revenue limit</text>
+  <line class="rule" x1="62" y1="232" x2="386" y2="232"/>
+  <text x="62" y="258" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="sub" text-anchor="start">ASR coverage</text>
+  <text x="386" y="258" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" class="ink" text-anchor="end">0.930</text>
+  <rect class="track" x="62" y="268" width="300" height="13" rx="6.5" stroke-width="0" stroke="none"/>
+  <rect class="bar-c" x="62" y="268" width="279.0" height="13" rx="6.5" stroke-width="0" stroke="none"/>
+  <text x="62" y="320" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="sub" text-anchor="start">Mean LCS</text>
+  <text x="386" y="320" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" class="ink" text-anchor="end">0.837</text>
+  <rect class="track" x="62" y="330" width="300" height="13" rx="6.5" stroke-width="0" stroke="none"/>
+  <rect class="bar-c" x="62" y="330" width="251.1" height="13" rx="6.5" stroke-width="0" stroke="none"/>
+  <text x="62" y="392" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400" class="muted" text-anchor="start">Per song</text>
+  <text x="62" y="420" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="700" class="ink" text-anchor="start">24.4 s</text>
+  <text x="228.0" y="392" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400" class="muted" text-anchor="start">Length</text>
+  <text x="228.0" y="420" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="700" class="ink" text-anchor="start">125.8 s</text>
+  <text x="62" y="466" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400" class="muted" text-anchor="start">First word</text>
+  <text x="62" y="494" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="700" class="ink" text-anchor="start">8.18 s</text>
+  <text x="228.0" y="466" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400" class="muted" text-anchor="start">Flagged</text>
+  <text x="228.0" y="494" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="700" class="ink" text-anchor="start">4 / 10</text>
+  <line class="rule" x1="62" y1="542" x2="386" y2="542"/>
+  <text x="62" y="580" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="700" class="accent" text-anchor="start">Fastest · zero-threshold default</text>
+  <rect class="b" x="420" y="134" width="360" height="470" rx="16" stroke-width="2"/>
+  <text x="438" y="172" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="700" class="ink" text-anchor="start">ACE Music V1 Flash</text>
+  <rect class="badge-b" x="438" y="186" width="239.3" height="30" rx="15" stroke-width="0" stroke="none"/>
+  <text x="557.65" y="206" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13.2" font-weight="700" class="num" text-anchor="middle">Community · revenue &lt; $500k</text>
+  <line class="rule" x1="438" y1="232" x2="762" y2="232"/>
+  <text x="438" y="258" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="sub" text-anchor="start">ASR coverage</text>
+  <text x="762" y="258" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" class="ink" text-anchor="end">0.967</text>
+  <rect class="track" x="438" y="268" width="300" height="13" rx="6.5" stroke-width="0" stroke="none"/>
+  <rect class="bar-b" x="438" y="268" width="290.1" height="13" rx="6.5" stroke-width="0" stroke="none"/>
+  <text x="438" y="320" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="sub" text-anchor="start">Mean LCS</text>
+  <text x="762" y="320" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" class="ink" text-anchor="end">0.861</text>
+  <rect class="track" x="438" y="330" width="300" height="13" rx="6.5" stroke-width="0" stroke="none"/>
+  <rect class="bar-b" x="438" y="330" width="258.3" height="13" rx="6.5" stroke-width="0" stroke="none"/>
+  <text x="438" y="392" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400" class="muted" text-anchor="start">Per song</text>
+  <text x="438" y="420" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="700" class="ink" text-anchor="start">36.8 s</text>
+  <text x="604.0" y="392" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400" class="muted" text-anchor="start">Length</text>
+  <text x="604.0" y="420" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="700" class="ink" text-anchor="start">130.6 s</text>
+  <text x="438" y="466" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400" class="muted" text-anchor="start">First word</text>
+  <text x="438" y="494" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="700" class="ink" text-anchor="start">7.43 s</text>
+  <text x="604.0" y="466" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400" class="muted" text-anchor="start">Flagged</text>
+  <text x="604.0" y="494" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="700" class="ink" text-anchor="start">3 / 10</text>
+  <line class="rule" x1="438" y1="542" x2="762" y2="542"/>
+  <text x="438" y="580" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="700" class="accent" text-anchor="start">Top coverage · fewest flags</text>
+  <rect class="a" x="796" y="134" width="360" height="470" rx="16" stroke-width="2"/>
+  <text x="814" y="172" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23" font-weight="700" class="ink" text-anchor="start">MiniMax Music 3</text>
+  <rect class="badge-a" x="814" y="186" width="231.4" height="30" rx="15" stroke-width="0" stroke="none"/>
+  <text x="929.7" y="206" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13.2" font-weight="700" class="num" text-anchor="middle">Community · revenue ≤ $20M</text>
+  <line class="rule" x1="814" y1="232" x2="1138" y2="232"/>
+  <text x="814" y="258" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="sub" text-anchor="start">ASR coverage</text>
+  <text x="1138" y="258" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" class="ink" text-anchor="end">0.953</text>
+  <rect class="track" x="814" y="268" width="300" height="13" rx="6.5" stroke-width="0" stroke="none"/>
+  <rect class="bar-a" x="814" y="268" width="285.9" height="13" rx="6.5" stroke-width="0" stroke="none"/>
+  <text x="814" y="320" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="700" class="sub" text-anchor="start">Mean LCS</text>
+  <text x="1138" y="320" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" class="ink" text-anchor="end">0.868</text>
+  <rect class="track" x="814" y="330" width="300" height="13" rx="6.5" stroke-width="0" stroke="none"/>
+  <rect class="bar-a" x="814" y="330" width="260.4" height="13" rx="6.5" stroke-width="0" stroke="none"/>
+  <text x="814" y="392" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400" class="muted" text-anchor="start">Per song</text>
+  <text x="814" y="420" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="700" class="ink" text-anchor="start">139.8 s</text>
+  <text x="980.0" y="392" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400" class="muted" text-anchor="start">Length</text>
+  <text x="980.0" y="420" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="700" class="ink" text-anchor="start">112.8 s</text>
+  <text x="814" y="466" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400" class="muted" text-anchor="start">First word</text>
+  <text x="814" y="494" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="700" class="ink" text-anchor="start">10.8 s</text>
+  <text x="980.0" y="466" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="400" class="muted" text-anchor="start">Flagged</text>
+  <text x="980.0" y="494" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="25" font-weight="700" class="ink" text-anchor="start">7 / 10</text>
+  <line class="rule" x1="814" y1="542" x2="1138" y2="542"/>
+  <text x="814" y="580" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="17.5" font-weight="700" class="accent" text-anchor="start">Top mean LCS · slowest</text>
+  <text x="44" y="648" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18.5" font-weight="700" class="ink" text-anchor="start">Coverage = share of lines with LCS ≥ 0.6 · Mean LCS = per-line character agreement · Flagged = songs with ASR notes</text>
+  <text x="44" y="688" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="400" class="muted" text-anchor="start">10 original Chinese narrative folk songs × 3 engines = 30 · ASR is a screen, not a listening score · one run, one machine</text>
+</svg>
