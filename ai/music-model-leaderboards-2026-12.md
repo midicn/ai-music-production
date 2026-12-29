@@ -4,8 +4,8 @@ site: "ai"
 cat: "A"
 title: "音乐模型榜单与选型指南（2026-12）"
 title_en: "Music Model Leaderboards and Selection Guide (Dec 2026)"
-summary: "四张第三方榜单、可二次发布的分数，以及按许可、能力与成本选模型的五步方案。"
-summary_en: "Four third-party leaderboards, the scores we may republish, and a five-step way to pick a music model by licence, ability and cost."
+summary: "四张榜单、可二次发布分数、10 模型 × 8 维能力矩阵与五步选型法。"
+summary_en: "Four third-party leaderboards, republishable scores, a 10-model × 8-dimension capability matrix and a five-step model-selection guide."
 level: "core"
 tags: ["音乐模型", "榜单", "模型选型", "成本对比", "Artificial Analysis", "WildSongBench", "MusicJudge"]
 tags_en: ["music models", "leaderboards", "model selection", "cost comparison", "Artificial Analysis", "WildSongBench", "MusicJudge"]
@@ -41,9 +41,19 @@ example_basis: "本页把四张公开榜单（Artificial Analysis、WildSongBenc
 - **可二次发布的分数**：WildSongBench 开权重第一是 YuE2（6.73；8 抽选优 6.96），但许可为 CC BY-NC 4.0，不能商用；官方表里可商用的开权重前排是 MiniMax Music 3（6.28）与 ACE-Step 1.5（6.01），ACE Music V1 Flash 自报 6.58。MusicJudge 专家评分把人声第一给 Suno V5.5（4.37），而不是更新的 V6（3.93）。
 - **默认答案**：个人或小团队本地跑 → ACE-Step 1.5 XL Turbo（MIT）；中文咬字优先、年营收 < 50 万美元 → ACE Music V1 Flash；年营收 ≤ 2000 万美元、要平均 LCS 最高 → MiniMax Music 3；肯付费、要榜单最强 → Mureka V9.6 / ACE Music v1 / Suno v6。
 
+## 能力矩阵：一张图看强项与短板
+
+先看这张 10 个模型 × 8 个维度的能力矩阵：绿色是第一档强项，琥珀色是可用，玫红是明显短板；「—」只表示没有公开数据或不适用（不代表差）。点击图片可放大查看。
+
 ```image
-{"src":"assets/images/model-select-5steps.svg","alt":"从榜单到选型的五步示意图：四张第三方榜单（Artificial Analysis、WildSongBench、MusicJudge / GroovaScore、SongEval），再经许可硬门、交付物、第三方分数、可用曲成本、自己的盲测五步，落到本地默认 ACE-Step 1.5 XL Turbo、ACE Music V1 Flash、MiniMax Music 3 与云端榜首 Mureka V9.6、ACE Music v1、Suno v6。","alt_en":"Five steps from leaderboards to a choice: four third-party leaderboards (Artificial Analysis, WildSongBench, MusicJudge / GroovaScore, SongEval), then licence gate, deliverable, third-party scores, usable-song cost and your own blind test, landing on local defaults ACE-Step 1.5 XL Turbo, ACE Music V1 Flash and MiniMax Music 3, and cloud leaders Mureka V9.6, ACE Music v1 and Suno v6.","caption":"自绘示意图：四张第三方榜单与五步选型法，数字与价格截至 2026-12-29。","caption_en":"Original diagram: four third-party leaderboards and the five-step selection method; numbers and prices as of 29 Dec 2026.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+{"src":"assets/images/model-strength-matrix.svg","alt":"音乐模型能力矩阵：Suno v6、Mureka V9.6、ACE Music v1、Lyria 3.5、Eleven Music v2.5、MiniMax Music 3、ACE Music V1 Flash、ACE-Step 1.5 XL Turbo、Stable Audio 3 L/M、YuE2 十个模型，在人声听感、器乐听感、整歌质量、提示遵循、咬字清晰、速度、可用曲成本、商用许可八个维度上的强/中/弱分档，以及每行的优势与短板。","alt_en":"Music model capability matrix: ten models — Suno v6, Mureka V9.6, ACE Music v1, Lyria 3.5, Eleven Music v2.5, MiniMax Music 3, ACE Music V1 Flash, ACE-Step 1.5 XL Turbo, Stable Audio 3 L/M and YuE2 — graded high/mid/low across eight dimensions: vocal listening, instrumental listening, song quality, prompt adherence, diction, speed, cost per usable song and commercial licence threshold, with each row's strengths and gaps.","caption":"自绘能力矩阵：10 个候选 × 8 个维度，绿 = 强、琥珀 = 中、玫红 = 弱，「—」= 无公开数据或不适用；数据与价格截至 2026-12-29。","caption_en":"Original capability matrix: 10 candidates × 8 dimensions; green = strong, amber = mid, rose = weak, — = no public data or not applicable; data and prices as of 29 Dec 2026.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1000,"height":880,"loading":"lazy"}
 ```
+
+读图：
+- **听感第一档**：Suno v6、Mureka V9.6 人声与器乐双强；短板在价格与 API——Suno 无公开 API、按下载计 $0.40–0.50/首；Mureka 的 WSB 咬字（PER 11.7%，Mureka 9 口径）偏弱、API 预付 $10 起。
+- **本地三选一**：ACE-Step 1.5（MIT、24.4 s 最快，但 MusicJudge 专家听感最弱 2.95 / 2.42）；ACE Music V1 Flash（中文覆盖 0.967 最高、8 GB 显存，但只有厂商自报 WSB 分数）；MiniMax Music 3（平均 LCS 0.868 最高、咬字好，但 139.8 s 最慢、听感中游）。
+- **专精与禁区**：Stable Audio 3 只做器乐（最长 6 分钟）；Eleven Music 支持段落、声线参考与局部重绘，但 $1.23/可用曲；Lyria 3.5 器乐专家前 3 且订阅便宜；YuE2 开权重 WSB 第一（6.73）但 CC BY-NC 4.0 仅非商用。
+- **评级怎么来的**：每列独立分档（不是统一打分）。听感取 AA 名次与 MusicJudge 专家分；整歌质量取 WSB SongBench（强 ≥ 6.5，中 6.0–6.49）；提示遵循取 Q3O（强 ≥ 4.5）；咬字取 WSB PER（≤ 8% 为强，> 10.5% 为弱）或本机中文覆盖（≥ 0.93 为强）；速度只用本机实测（≤ 30 s 强、30–90 s 中、> 90 s 弱，未测为 —）；成本按最低官方订阅/API 折算 × 2.7 次重抽（Suno 按下载首，本地只算电费、不含硬件；≤ $0.10 强、$0.10–0.60 中、> $0.60 弱）；许可以 MIT 零门槛为强、付费可商用或营收门槛为中、仅非商用为弱。「—」只表示没有公开数据或不适用，不代表差。
 
 ## 第三方榜单地图：谁在测、测什么、能不能转载
 
@@ -165,6 +175,10 @@ example_basis: "本页把四张公开榜单（Artificial Analysis、WildSongBenc
 
 ## 五步选型法
 
+```image
+{"src":"assets/images/model-select-5steps.svg","alt":"从榜单到选型的五步示意图：四张第三方榜单（Artificial Analysis、WildSongBench、MusicJudge / GroovaScore、SongEval），再经许可硬门、交付物、第三方分数、可用曲成本、自己的盲测五步，落到本地默认 ACE-Step 1.5 XL Turbo、ACE Music V1 Flash、MiniMax Music 3 与云端榜首 Mureka V9.6、ACE Music v1、Suno v6。","alt_en":"Five steps from leaderboards to a choice: four third-party leaderboards (Artificial Analysis, WildSongBench, MusicJudge / GroovaScore, SongEval), then licence gate, deliverable, third-party scores, usable-song cost and your own blind test, landing on local defaults ACE-Step 1.5 XL Turbo, ACE Music V1 Flash and MiniMax Music 3, and cloud leaders Mureka V9.6, ACE Music v1 and Suno v6.","caption":"自绘示意图：四张第三方榜单与五步选型法，数字与价格截至 2026-12-29。","caption_en":"Original diagram: four third-party leaderboards and the five-step selection method; numbers and prices as of 29 Dec 2026.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+```
+
 - **第 1 步 · 先过许可硬门**：零门槛 → ACE-Step 1.5 XL Turbo（MIT）；年营收 < 50 万美元 → ACE Music V1 Flash；年营收 < 100 万美元、只要器乐 → Stable Audio 3；年营收 ≤ 2000 万美元 → MiniMax Music 3；CC BY-NC 的 YuE2 只做非商用；闭源模型核对订阅与 API 的商用条款（例如 Suno 免费档不可商用）。
 - **第 2 步 · 写清交付物**：人声歌还是纯器乐？中文还是英文？成曲多长？要不要分轨（stems）、MIDI 或乐谱？要不要 API 批量？要不要本地与隐私？把答案当筛子。
 - **第 3 步 · 用第三方榜单缩候选**：听感看 AA；整歌质量与提示遵循看 WSB 的 SongBench / Q3O；咬字看 WSB 的 PER 与本机 ASR 覆盖；编曲审美看 MusicJudge 专家分。记住 MusicJudge 的提醒：自动指标会与专家分歧，只能当参考。
@@ -204,9 +218,19 @@ example_basis: "本页把四张公开榜单（Artificial Analysis、WildSongBenc
 - **Scores we may republish**: the top open-weights entry in WildSongBench is YuE2 (6.73; best-of-8 6.96), but it is CC BY-NC 4.0 and not for commercial use. Among commercially usable open weights on the official table, MiniMax Music 3 (6.28) and ACE-Step 1.5 (6.01) lead, with ACE Music V1 Flash self-reporting 6.58. MusicJudge experts put Suno V5.5 first on vocals (4.37), not the newer V6 (3.93).
 - **Default answers**: local on a personal or small-team machine → ACE-Step 1.5 XL Turbo (MIT); steady Chinese diction under US$500k revenue → ACE Music V1 Flash; revenue up to US$20M and top mean LCS → MiniMax Music 3; paying for the very top of the board → Mureka V9.6 / ACE Music v1 / Suno v6.
 
+## Ability matrix: strengths and gaps in one picture
+
+Start with the matrix: 10 models × 8 dimensions. Green marks a top-tier strength, amber is usable, rose is a clear gap; "—" only means no public data or not applicable (not bad). Click the image to enlarge it.
+
 ```image
-{"src":"assets/images/model-select-5steps-en.svg","alt":"Five steps from leaderboards to a choice: four third-party leaderboards (Artificial Analysis, WildSongBench, MusicJudge / GroovaScore, SongEval), then licence gate, deliverable, third-party scores, usable-song cost and your own blind test, landing on local defaults ACE-Step 1.5 XL Turbo, ACE Music V1 Flash and MiniMax Music 3, and cloud leaders Mureka V9.6, ACE Music v1 and Suno v6.","alt_en":"Five steps from leaderboards to a choice: four third-party leaderboards (Artificial Analysis, WildSongBench, MusicJudge / GroovaScore, SongEval), then licence gate, deliverable, third-party scores, usable-song cost and your own blind test, landing on local defaults ACE-Step 1.5 XL Turbo, ACE Music V1 Flash and MiniMax Music 3, and cloud leaders Mureka V9.6, ACE Music v1 and Suno v6.","caption":"Original diagram: four third-party leaderboards and the five-step selection method; numbers and prices as of 29 Dec 2026.","caption_en":"Original diagram: four third-party leaderboards and the five-step selection method; numbers and prices as of 29 Dec 2026.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+{"src":"assets/images/model-strength-matrix-en.svg","alt":"Music model capability matrix (English): ten models graded high/mid/low across eight dimensions — vocal listening, instrumental listening, song quality, prompt adherence, diction, speed, cost per usable song and commercial licence threshold — with each row's strengths and gaps.","alt_en":"Music model capability matrix (English): ten models graded high/mid/low across eight dimensions — vocal listening, instrumental listening, song quality, prompt adherence, diction, speed, cost per usable song and commercial licence threshold — with each row's strengths and gaps.","caption":"Original capability matrix: 10 candidates × 8 dimensions; green = strong, amber = mid, rose = weak; data and prices as of 29 Dec 2026.","caption_en":"Original capability matrix: 10 candidates × 8 dimensions; green = strong, amber = mid, rose = weak; data and prices as of 29 Dec 2026.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1000,"height":880,"loading":"lazy"}
 ```
+
+How to read it:
+- **Top-tier listening**: Suno v6 and Mureka V9.6 lead both vocals and instrumental; the gaps are price and API — Suno has no public API and charges $0.40–0.50 per downloaded song, while Mureka's WSB diction (PER 11.7%, Mureka 9 figures) is weak and its API starts with a $10 prepaid top-up.
+- **The local three**: ACE-Step 1.5 (MIT, fastest at 24.4 s, but the weakest MusicJudge expert scores at 2.95 / 2.42); ACE Music V1 Flash (top Chinese coverage 0.967 on 8 GB VRAM, but only vendor self-reported WSB scores); MiniMax Music 3 (best mean LCS 0.868 and good diction, but slowest at 139.8 s with mid listening scores).
+- **Specialists and no-go areas**: Stable Audio 3 is instrumental only (up to 6 minutes); Eleven Music offers sections, voice reference and inpainting but costs $1.23 per usable song; Lyria 3.5 is top-3 instrumental with cheap plans; YuE2 tops open weights on WSB (6.73) but CC BY-NC 4.0 makes it non-commercial only.
+- **How the grades are set**: each column uses its own scale, not one score. Listening uses AA ranks and MusicJudge expert scores; song quality uses WSB SongBench (high ≥ 6.5, mid 6.0–6.49); prompt adherence uses Q3O (high ≥ 4.5); diction uses WSB PER (≤ 8% high, > 10.5% low) or our local Chinese coverage (≥ 0.93 high); speed is our local ten-song run only (≤ 30 s high, 30–90 s mid, > 90 s low, unmeasured —); cost is the cheapest official plan/API × 2.7 rerolls (Suno per downloaded song; local power only, no hardware; ≤ $0.10 high, $0.10–0.60 mid, > $0.60 low); licence is high for MIT with no threshold, mid for paid commercial use or a revenue threshold, low for non-commercial only. "—" means no public data or not applicable, not bad.
 
 ## Third-party leaderboard map: who tests what, and what may be reused
 
@@ -327,6 +351,10 @@ Subscription equivalents assume the plan is used in full (price ÷ songs include
 - Locally you pay only for power and hardware: at 150–200 W and ¥0.6 per kWh, a 24.4 s song costs about ¥0.0008–0.001 and a 139.8 s song about ¥0.005; the real cost is the GPU and your time.
 
 ## Five-step selection method
+
+```image
+{"src":"assets/images/model-select-5steps-en.svg","alt":"Five steps from leaderboards to a choice: four third-party leaderboards (Artificial Analysis, WildSongBench, MusicJudge / GroovaScore, SongEval), then licence gate, deliverable, third-party scores, usable-song cost and your own blind test, landing on local defaults ACE-Step 1.5 XL Turbo, ACE Music V1 Flash and MiniMax Music 3, and cloud leaders Mureka V9.6, ACE Music v1 and Suno v6.","alt_en":"Five steps from leaderboards to a choice: four third-party leaderboards (Artificial Analysis, WildSongBench, MusicJudge / GroovaScore, SongEval), then licence gate, deliverable, third-party scores, usable-song cost and your own blind test, landing on local defaults ACE-Step 1.5 XL Turbo, ACE Music V1 Flash and MiniMax Music 3, and cloud leaders Mureka V9.6, ACE Music v1 and Suno v6.","caption":"Original diagram: four third-party leaderboards and the five-step selection method; numbers and prices as of 29 Dec 2026.","caption_en":"Original diagram: four third-party leaderboards and the five-step selection method; numbers and prices as of 29 Dec 2026.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+```
 
 - **Step 1 · Pass the licence gate**: no threshold → ACE-Step 1.5 XL Turbo (MIT); revenue under US$500k → ACE Music V1 Flash; under US$1M and instrumental only → Stable Audio 3; up to US$20M → MiniMax Music 3; CC BY-NC YuE2 is non-commercial only; for closed models check the subscription and API commercial terms (for example Suno's free tier is not for commercial use).
 - **Step 2 · Write down the deliverable**: vocal song or instrumental? Chinese or English? How long? Stems, MIDI or scores? Batch API? Local and private? Use the answers as filters.
