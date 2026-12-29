@@ -99,7 +99,7 @@ example_basis: "本页以本机实跑记录为证据：三引擎 30 首的生成
 
 - 三引擎 30 首同词实测（2026-12-28）：本机试听库 `mv2_music_love_folk_20261228` 的 `audition_summary.json`、`README.md` 与逐首 `records/asr_*.json`（本地记录，音频不公开）。
 - 公开仓库 [local-ai-lyrics-song-music-mv-pipeline](https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline)：器乐轮 `songs/01-shanfeng-mv/records/selection/music_instrumental_compare_4models.md`，人声轮 `.../music_vocal_compare_3models.md`，选型全过程 `.../docs/02-model-selection.md`，YuE2 抽卡与母带 `.../docs/03-music-yue2.md`。
-- 站内延伸：[本地实战管线](../pipeline/index/)、[01《山风跑过的地方》管线全记录](../pipeline/01-shanfeng-mv/)、[模型横向对照](../ai-model-matrix/)。
+- 站内延伸：[本地实战管线](../pipeline/index/)、[01《山风跑过的地方》管线全记录](../pipeline/01-shanfeng-mv/)、[模型横向对照](../ai-model-matrix/)、[音乐模型榜单与选型指南（2026-12）](../music-model-leaderboards-2026-12/)。
 - 许可口径截至 2026-12-28，按各项目官方许可原文摘录；正式商用前请按官方最新原文复核，本页不构成法律意见。
 :::
 
@@ -178,6 +178,6 @@ example_basis: "本页以本机实跑记录为证据：三引擎 30 首的生成
 
 - Three-engine, 30-song same-lyric run (28 Dec 2026): `audition_summary.json`, `README.md` and per-song `records/asr_*.json` of the local audition library `mv2_music_love_folk_20261228` (local record, audio not published).
 - Public repository [local-ai-lyrics-song-music-mv-pipeline](https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline): instrumental round `songs/01-shanfeng-mv/records/selection/music_instrumental_compare_4models.md`, vocal round `.../music_vocal_compare_3models.md`, the whole selection `.../docs/02-model-selection.md`, YuE2 seeds and mastering `.../docs/03-music-yue2.md`.
-- On this site: [Local Production Pipelines](../pipeline/index/), [Case 01, Where the Mountain Wind Runs](../pipeline/01-shanfeng-mv/), [Model comparison matrix](../ai-model-matrix/).
+- On this site: [Local Production Pipelines](../pipeline/index/), [Case 01, Where the Mountain Wind Runs](../pipeline/01-shanfeng-mv/), [Model comparison matrix](../ai-model-matrix/), [Music Model Leaderboards and Selection Guide (Dec 2026)](../music-model-leaderboards-2026-12/).
 - Licence terms as recorded on 28 Dec 2026 from each project's official licence text; re-check the current official text before commercial use. This page is not legal advice.
 :::
