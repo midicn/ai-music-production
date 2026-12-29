@@ -43,17 +43,17 @@ example_basis: "本专栏以公开复现仓库的选型记录、运行日志与�
 |---|---|---|---|---|---|
 | 01《山风跑过的地方》 | 111.46 秒 · 24 镜 · 1920×1080 / 24 fps | YuE2-3B → Qwen-Image 2.1 → LTX-2.5 → 自研字幕引擎 | ≈80.6 分钟（不含人工） | 非商用组合（CC BY-NC 4.0 等） | [管线全文](../01-shanfeng-mv/) |
 
-第一例《山风跑过的地方》是「山野民谣·五首」的第一首：纯风景、无人物、无对白，18 句歌词落在 24 个镜头里。它第一次把「歌曲 → 关键帧 → 镜头 → 逐帧合成」整条链路完整留档；案例页内可以直接试听母带 MP3，也可以照着 GitHub 上的脚本复跑。
+第一例《山风跑过的地方》是「山野民谣·五首」的第一首：纯风景、无人物、无对白，18 句歌词落在 24 个镜头里。它第一次把「歌曲 → 关键帧 → 镜头 → 逐帧合成」整条链路完整留档；案例页内可以直接在线观看 720p MV、试听母带 MP3，也可以照着 GitHub 上的脚本复跑。
 
 ## 复现前要知道的三件事
 
 - **硬件门槛**：案例 01 在 RTX 5090 Laptop（24 GB 显存）· 32 GB 内存 · Windows 上完成；9 个模型权重合计约 54.4 GiB。生成任务必须串行，并行会超出 24 GB 显存。
-- **三种复现方式**：只看结果（读页 + 看 GitHub 里的 720p 预览）；复用母带与 ASR 记录、只重做画面（约 78 分钟机时）；从歌曲 seed 重新生成、走完全程（约 80 分钟，外加试稿）。
-- **许可是逐项算的**：代码是 MIT，AI 画面与歌曲是「非商用」组合；想商用，要按仓库里的许可清单逐项替换或取得授权，不能只看「代码开源」四个字。站内试听音频为 CC BY-NC 4.0，仅限非商业使用。
+- **三种复现方式**：只看结果（读页 + 在案例页直接看 720p MV）；复用母带与 ASR 记录、只重做画面（约 78 分钟机时）；从歌曲 seed 重新生成、走完全程（约 80 分钟，外加试稿）。
+- **许可是逐项算的**：代码是 MIT，AI 画面与歌曲是「非商用」组合；想商用，要按仓库里的许可清单逐项替换或取得授权，不能只看「代码开源」四个字。站内在线播放的 MV 预览与试听音频均为 CC BY-NC 4.0，仅限非商业使用。
 
 ## 每一篇案例页怎么读
 
-每篇案例固定九块，按「先结论、再过程、后证据」排列：成片规格与试听、整条管线的耗时、模型选型、分步脚本、质量判断与返工、混编成片、许可边界、复现入口、与上一支的差异。时间紧就只看每节第一段和表格；要动手就照「复现入口」一节进 GitHub，先跑 00 号预检脚本。
+每篇案例固定九块，按「先结论、再过程、后证据」排列：成片规格、在线观看与试听、整条管线的耗时、模型选型、分步脚本、质量判断与返工、混编成片、许可边界、复现入口、与上一支的差异。时间紧就只看每节第一段和表格；要动手就照「复现入口」一节进 GitHub，先跑 00 号预检脚本。
 
 想先补基础，可以按顺序读 [AI 音乐实验室](../../lab-index/) 的本地部署课、[本地批量生成流水线](../../project-local-batch-pipeline/) 与 [模型安装、权重管理、量化与显存/速度取舍](../../lab-l02-models-weights-quantisation/)；本专栏展示的是这些方法在一支真实作品上的合并使用。
 
@@ -85,22 +85,22 @@ Models change and steps come and go, but the division of labour across these eig
 |---|---|---|---|---|---|
 | 01 · Where the Mountain Wind Runs | 111.46 s · 24 shots · 1920×1080 / 24 fps | YuE2-3B → Qwen-Image 2.1 → LTX-2.5 → custom subtitle engine | ≈80.6 min (excluding human time) | Non-commercial bundle (CC BY-NC 4.0 etc.) | [Full pipeline](../01-shanfeng-mv/) |
 
-Case 01, "Where the Mountain Wind Runs", is the first of five original folk songs: pure landscape, no people, no dialogue, 18 lyric lines carried by 24 shots. It is the first complete record of the song → keyframe → shot → per-frame assembly chain; the case page lets you audition the master MP3, and the scripts on GitHub let you rerun it.
+Case 01, "Where the Mountain Wind Runs", is the first of five original folk songs: pure landscape, no people, no dialogue, 18 lyric lines carried by 24 shots. It is the first complete record of the song → keyframe → shot → per-frame assembly chain; the case page lets you watch the 720p MV and audition the master MP3, and the scripts on GitHub let you rerun it.
 
 ## Three things to know before reproducing
 
 - **Hardware floor**: case 01 ran on an RTX 5090 Laptop (24 GB VRAM), 32 GB RAM and Windows; its nine model weight files total about 54.4 GiB. Generation tasks must run one at a time — parallel jobs exceed 24 GB of VRAM.
-- **Three ways to reproduce**: look only (read the page and the 720p preview on GitHub); reuse the master and ASR records and redo only the picture (about 78 minutes of machine time); or restart from the song seed and run everything (about 80 minutes plus drafts).
-- **Licensing is counted item by item**: the code is MIT, while the AI picture and song form a non-commercial bundle. To go commercial, replace or license items one by one against the repository's licence inventory — "open-source code" alone is not enough. The audio on this site is CC BY-NC 4.0, for non-commercial use only.
+- **Three ways to reproduce**: look only (read the page and watch the 720p MV right on the case page); reuse the master and ASR records and redo only the picture (about 78 minutes of machine time); or restart from the song seed and run everything (about 80 minutes plus drafts).
+- **Licensing is counted item by item**: the code is MIT, while the AI picture and song form a non-commercial bundle. To go commercial, replace or license items one by one against the repository's licence inventory — "open-source code" alone is not enough. The MV preview and audio streamed on this site are CC BY-NC 4.0, for non-commercial use only.
 
 ## How to read a case page
 
-Each case follows the same nine blocks, in the order conclusion → process → evidence: film specs and preview, pipeline timings, model selection, step-by-step scripts, quality checks and rework, assembly, licence boundary, reproduction entry, and what changed from the previous film. Short on time: read the first paragraph and the tables of each section. Ready to build: follow the reproduction entry to GitHub and run the readiness check at step 00 first.
+Each case follows the same nine blocks, in the order conclusion → process → evidence: film specs, online video and audio, pipeline timings, model selection, step-by-step scripts, quality checks and rework, assembly, licence boundary, reproduction entry, and what changed from the previous film. Short on time: read the first paragraph and the tables of each section. Ready to build: follow the reproduction entry to GitHub and run the readiness check at step 00 first.
 
 For foundations, read the AI Music Lab lessons on local deployment in order — [AI Music Lab](../../lab-index/), [Local batch generation pipeline](../../project-local-batch-pipeline/) and [Models, weights, quantisation and VRAM/speed trade-offs](../../lab-l02-models-weights-quantisation/); this column shows those methods combined on one real piece.
 
 ## Licensing and updates
 
-The text and original diagrams in this column are by midicn and published under CC BY 4.0; songs, pictures, model weights and third-party assets cited in a case keep their own licences (the film and audio of case 01 are CC BY-NC 4.0, non-commercial only). Each new piece adds a case page; old pages receive corrections only and never have their historical data rewritten.
+The text and original diagrams in this column are by midicn and published under CC BY 4.0; songs, pictures, model weights and third-party assets cited in a case keep their own licences (the film preview and audio of case 01 are CC BY-NC 4.0, non-commercial only). Each new piece adds a case page; old pages receive corrections only and never have their historical data rewritten.
 
 :::

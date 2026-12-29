@@ -21,20 +21,24 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/songs/01-shanfeng-mv/docs/07-assembly-and-qc.md
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/songs/01-shanfeng-mv/docs/08-reproduce-step-by-step.md
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/songs/01-shanfeng-mv/records/mv/final_verify.json
-updated: "2026-12-28"
+updated: "2026-12-29"
 example_mode: "references"
 example_basis: "本页数字全部来自公开复现仓库的运行日志、横评记录与最终校验文件：耗时、帧数、响度与哈希都可逐项复核，不依赖转述或听感。"
 ---
 
 ::: zh
 
-《山风跑过的地方》是「山野民谣·五首」的第一首：从清晨山梁唱到黄昏牧铃，画面全部是风景，没有人物、没有对白。成片长 111.458 秒、24 个镜头、1920×1080 / 24 fps，全流程在一台 RTX 5090 Laptop（24 GB 显存）上离线跑完。先听成片所用的母带原曲（111.44 秒）：
+《山风跑过的地方》是「山野民谣·五首」的第一首：从清晨山梁唱到黄昏牧铃，画面全部是风景，没有人物、没有对白。成片长 111.458 秒、24 个镜头、1920×1080 / 24 fps，全流程在一台 RTX 5090 Laptop（24 GB 显存）上离线跑完。先看 MV（720p 预览，带完整音轨与字幕），再听成片所用的母带原曲（111.44 秒）：
+
+```video
+{"src":"assets/video/song01_preview_720p.mp4","poster":"assets/video/song01_mv_poster.jpg","title":"《山风跑过的地方》MV（720p 预览，带完整音轨与字幕）","title_en":"Where the Mountain Wind Runs — MV (720p preview, with audio and subtitles)","caption":"完整成片预览（720p）：1280×720 · 24 fps · H.264 / AAC，带完整音轨与字幕；点击播放。源仓库许可 CC BY-NC 4.0，仅限非商业使用。","caption_en":"Full film preview (720p): 1280×720 · 24 fps · H.264 / AAC, with complete audio and subtitles; click to play. Source repository licence CC BY-NC 4.0, non-commercial use only.","credit":"midicn · CC BY-NC 4.0","credit_en":"midicn · CC BY-NC 4.0","width":1280,"height":720}
+```
 
 ```audio
 {"src":"assets/audio/song01_final.mp3","title":"《山风跑过的地方》母带（111.44 秒）","title_en":"Where the Mountain Wind Runs — master (111.44 s)","caption":"案例 01 成片所用母带（MP3 320 kbps），响度 −16.0 LUFS；源仓库许可 CC BY-NC 4.0，仅限非商业使用。","caption_en":"The master used in case 01 (MP3 320 kbps) at −16.0 LUFS; source repository licence CC BY-NC 4.0, non-commercial use only.","credit":"midicn · CC BY-NC 4.0","credit_en":"midicn · CC BY-NC 4.0"}
 ```
 
-## 成片规格与在线试听
+## 成片规格、在线观看与试听
 
 | 项目 | 实测值 |
 |---|---|
@@ -45,7 +49,7 @@ example_basis: "本页数字全部来自公开复现仓库的运行日志、横�
 | 编码设置 | libx264 preset slow · CRF 15 · g=48 · bf=2；AAC 192k；首 0.70 s 淡入、末 0.46 s 淡出 |
 | 镜头构成 | 24 镜 = 1 片头 + 18 句歌词各 1 镜 + 4 镜纯风景间奏（两段）+ 1 片尾 |
 | 原始成片 | 252,892,526 字节（241.2 MiB）；SHA-256 已记入 `records/mv/final_verify.json`，与 2026-12-27 打包复跑逐字节一致 |
-| 仓库预览版 | 1280×720 · H.264 CRF 29 · AAC 112k · 21 MB（GitHub `assets/preview/preview_720p.mp4`） |
+| 仓库预览版（本页在线播放） | 1280×720 · H.264 CRF 29 · AAC 112k · 21 MB（GitHub `assets/preview/preview_720p.mp4`） |
 
 ## 整条管线：8 个阶段，约 80.6 分钟机时
 
@@ -147,10 +151,11 @@ example_basis: "本页数字全部来自公开复现仓库的运行日志、横�
 | 文本编码器 Qwen3-VL 8B、Gemma 4 12B 基座 | Apache-2.0 | 可商用 | Gemma 的 LTX 投影部分随 LTX 条件 |
 | 字幕字体 simkai / msyh | Windows 系统字体 | 不随仓库分发 | 商用需换成 Noto CJK 或霞鹜文楷等 OFL 字体 |
 | 本页在线试听音频 | CC BY-NC 4.0 | 非商业 | 仅用于本页试听，非商业使用 |
+| 本页在线播放 MV（720p 预览） | CC BY-NC 4.0 | 非商业 | 仅用于本页观看，非商业使用；1080p 原始成片未上站 |
 
 **想商用怎么换**：零门槛路线是音乐换 ACE-Step 1.5 XL Turbo（MIT），关键帧换 MOSS Image、SenseNova U1.6 或 Z-Image Turbo（Apache-2.0），视频换 Wan2.2 I2V 14B（Apache-2.0），字体换 OFL 字体；可接受条件、追求质量的路线见仓库 `docs/13-license-inventory.md` 第 4 节。个人创作者可依 YuE2 的 Individual Creator Permission 商用其输出，但本片的 Qwen-Image 2.1 关键帧仍须替换。
 
-站内这一页的文字、表格与三张自绘示意图由 midicn 原创，按 CC BY 4.0 发布；试听音频、引用的数字与脚本以源仓库许可为准（署名 `local-ai-lyrics-song-music-mv-pipeline contributors`）。
+站内这一页的文字、表格与三张自绘示意图由 midicn 原创，按 CC BY 4.0 发布；在线播放的 MV 预览、试听音频、引用的数字与脚本以源仓库许可为准（署名 `local-ai-lyrics-song-music-mv-pipeline contributors`）。
 
 ## 复现入口：从哪开始，多久跑完
 
@@ -172,19 +177,23 @@ example_basis: "本页数字全部来自公开复现仓库的运行日志、横�
 
 ## 与上一支的差异
 
-本页是「管线实战」专栏的第一篇，01 就是基线：第一次把歌曲、关键帧、镜头、逐帧合成到成片的全链路连同日志一起留档。后续案例会在本节列出与上一支的差异——换了哪个模型、时长与镜头数怎么变、哪一段更费机时、许可有没有变。版本记录：2026-12-17 成片产出；2026-12-27 复现仓库打包并通过逐字节复跑；2026-12-28 案例页上线，加入在线试听。
+本页是「管线实战」专栏的第一篇，01 就是基线：第一次把歌曲、关键帧、镜头、逐帧合成到成片的全链路连同日志一起留档。后续案例会在本节列出与上一支的差异——换了哪个模型、时长与镜头数怎么变、哪一段更费机时、许可有没有变。版本记录：2026-12-17 成片产出；2026-12-27 复现仓库打包并通过逐字节复跑；2026-12-28 案例页上线，加入在线试听；2026-12-29 页面内嵌 MV 720p 预览在线播放。
 
 :::
 
 ::: en
 
-Where the Mountain Wind Runs is the first of five original landscape folk songs: it travels from a morning ridge to evening cowbells, and every frame is scenery — no people, no dialogue. The film runs 111.458 seconds in 24 shots at 1920×1080 / 24 fps, built fully offline on one RTX 5090 Laptop (24 GB VRAM). Start by listening to the master used in the film (111.44 s):
+Where the Mountain Wind Runs is the first of five original landscape folk songs: it travels from a morning ridge to evening cowbells, and every frame is scenery — no people, no dialogue. The film runs 111.458 seconds in 24 shots at 1920×1080 / 24 fps, built fully offline on one RTX 5090 Laptop (24 GB VRAM). Start by watching the MV (720p preview, with complete audio and subtitles), then listen to the master used in the film (111.44 s):
+
+```video
+{"src":"assets/video/song01_preview_720p.mp4","poster":"assets/video/song01_mv_poster.jpg","title":"Where the Mountain Wind Runs — MV (720p preview, with audio and subtitles)","title_en":"Where the Mountain Wind Runs — MV (720p preview, with audio and subtitles)","caption":"Full film preview (720p): 1280×720 · 24 fps · H.264 / AAC, with complete audio and subtitles; click to play. Source repository licence CC BY-NC 4.0, non-commercial use only.","caption_en":"Full film preview (720p): 1280×720 · 24 fps · H.264 / AAC, with complete audio and subtitles; click to play. Source repository licence CC BY-NC 4.0, non-commercial use only.","credit":"midicn · CC BY-NC 4.0","credit_en":"midicn · CC BY-NC 4.0","width":1280,"height":720}
+```
 
 ```audio
 {"src":"assets/audio/song01_final.mp3","title":"Where the Mountain Wind Runs — master (111.44 s)","title_en":"Where the Mountain Wind Runs — master (111.44 s)","caption":"The master used in case 01 (MP3 320 kbps) at −16.0 LUFS; source repository licence CC BY-NC 4.0, non-commercial use only.","caption_en":"The master used in case 01 (MP3 320 kbps) at −16.0 LUFS; source repository licence CC BY-NC 4.0, non-commercial use only.","credit":"midicn · CC BY-NC 4.0","credit_en":"midicn · CC BY-NC 4.0"}
 ```
 
-## The film at a glance, and listen online
+## The film at a glance, watch and listen online
 
 | Item | Measured value |
 |---|---|
@@ -195,7 +204,7 @@ Where the Mountain Wind Runs is the first of five original landscape folk songs:
 | Encode settings | libx264 preset slow · CRF 15 · g=48 · bf=2; AAC 192k; fade in 0.70 s, fade out 0.46 s |
 | Shot structure | 24 shots = 1 title + 18 lyric shots (one per line) + 4 instrumental landscape shots (two interludes) + 1 end card |
 | Original film | 252,892,526 bytes (241.2 MiB); SHA-256 recorded in `records/mv/final_verify.json`, byte-identical to the 2026-12-27 packaging rerun |
-| Repository preview | 1280×720 · H.264 CRF 29 · AAC 112k · 21 MB (GitHub `assets/preview/preview_720p.mp4`) |
+| Repository preview (played on this page) | 1280×720 · H.264 CRF 29 · AAC 112k · 21 MB (GitHub `assets/preview/preview_720p.mp4`) |
 
 ## The pipeline: eight stages, about 80.6 minutes of machine time
 
@@ -297,10 +306,11 @@ The two lyric timelines are deliberately decoupled: a shot may be longer or shor
 | Text encoders Qwen3-VL 8B, Gemma 4 12B base | Apache-2.0 | Commercial use allowed | The LTX projection part of Gemma follows the LTX terms |
 | Subtitle fonts simkai / msyh | Windows system fonts | Not distributed with the repository | Commercial use requires OFL fonts such as Noto CJK or LXGW WenKai |
 | Audio streamed on this page | CC BY-NC 4.0 | Non-commercial | Preview listening on this page only |
+| MV played on this page (720p preview) | CC BY-NC 4.0 | Non-commercial | Viewing on this page only; the original 1080p film is not hosted here |
 
 **How to switch for commercial use**: the zero-barrier route is ACE-Step 1.5 XL Turbo (MIT) for music, MOSS Image, SenseNova U1.6 or Z-Image Turbo (Apache-2.0) for keyframes, Wan2.2 I2V 14B (Apache-2.0) for shots, and OFL fonts; the quality-first route with acceptable conditions is in section 4 of `docs/13-license-inventory.md` in the repository. Individual creators may commercialise YuE2 outputs under its Individual Creator Permission, but this film's Qwen-Image 2.1 keyframes still have to be replaced.
 
-The text, tables and three original diagrams on this page are by midicn under CC BY 4.0; the audio, quoted numbers and scripts follow the source repository licences (attribution: `local-ai-lyrics-song-music-mv-pipeline contributors`).
+The text, tables and three original diagrams on this page are by midicn under CC BY 4.0; the MV preview played online, the audio, quoted numbers and scripts follow the source repository licences (attribution: `local-ai-lyrics-song-music-mv-pipeline contributors`).
 
 ## Reproducing it: where to start and how long it takes
 
@@ -322,6 +332,6 @@ Every entry point is in the GitHub repository [midicn/local-ai-lyrics-song-music
 
 ## What changed from the previous film
 
-This page is the first entry in the Production pipelines column, so 01 is the baseline: the first time the whole song → keyframes → shots → per-frame assembly chain was archived together with its logs. Later cases will list their differences from the previous film here — which model changed, how duration and shot count moved, which stage costs more machine time, whether the licence changed. Version log: 17 December 2026 film delivered; 27 December 2026 reproduction repository packaged and byte-identical rerun verified; 28 December 2026 case page published with online listening.
+This page is the first entry in the Production pipelines column, so 01 is the baseline: the first time the whole song → keyframes → shots → per-frame assembly chain was archived together with its logs. Later cases will list their differences from the previous film here — which model changed, how duration and shot count moved, which stage costs more machine time, whether the licence changed. Version log: 17 December 2026 film delivered; 27 December 2026 reproduction repository packaged and byte-identical rerun verified; 28 December 2026 case page published with online listening; 29 December 2026 the 720p MV preview embedded for online playback.
 
 :::
