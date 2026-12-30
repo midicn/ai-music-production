@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">四个本地音乐模型许可速查</title>
+  <desc id="desc">ACE-Step 1.5 XL Turbo（MIT）、MiniMax Music 3、ACE Music V1 Flash INT8 与 Stable Audio 3 Medium Base 的许可、免费商用门槛、署名和发布状态对照表。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7f9"/>
+      <stop offset="1" stop-color="#f4f8fb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <text x="52" y="54" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="700" fill="#3a2430">四个本地音乐模型：许可速查（2026-12-30 快照）</text>
+  <text x="52" y="82" font-family="Arial, sans-serif" font-size="14" fill="#755d68">Licences at a glance — read the original licence text before commercial use; this table is not legal advice.</text>
+
+  <!-- header -->
+  <rect x="40" y="108" width="1120" height="46" rx="10" fill="#7a364d"/>
+  <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">
+    <text x="58" y="137">模型（slug）</text>
+    <text x="328" y="137">许可名称</text>
+    <text x="590" y="137">免费商用门槛</text>
+    <text x="768" y="137">署名 / 关键义务</text>
+    <text x="1042" y="137">默认状态</text>
+  </g>
+
+  <!-- row 1 -->
+  <rect x="40" y="164" width="1120" height="112" rx="10" fill="#ffffff" stroke="#ead4dc"/>
+  <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" fill="#3a2430">
+    <text x="58" y="194" font-size="15" font-weight="700">ACE-Step 1.5 XL Turbo</text>
+    <text x="58" y="217" font-size="12" fill="#755d68">ace-step-1-5-xl-turbo</text>
+    <text x="58" y="250" font-size="13" fill="#5e4a55">人声 + 器乐 · 48 kHz</text>
+    <text x="328" y="198" font-size="15" font-weight="700" fill="#285e56">MIT License</text>
+    <text x="328" y="228" font-size="13" fill="#5e4a55">无条件商用许可</text>
+    <text x="590" y="198" font-size="14">无营收门槛</text>
+    <text x="590" y="228" font-size="13" fill="#5e4a55">无服务化限制</text>
+    <text x="768" y="194" font-size="13">分发权重 / 衍生品时保留</text>
+    <text x="768" y="216" font-size="13">MIT 版权与许可声明</text>
+    <text x="768" y="238" font-size="12" fill="#755d68">建议标注 AI 生成</text>
+    <rect x="1036" y="192" width="96" height="30" rx="15" fill="#e7f4ef"/>
+    <text x="1084" y="212" text-anchor="middle" font-size="13" font-weight="700" fill="#285e56">open</text>
+  </g>
+
+  <!-- row 2 -->
+  <rect x="40" y="286" width="1120" height="128" rx="10" fill="#ffffff" stroke="#ead4dc"/>
+  <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" fill="#3a2430">
+    <text x="58" y="316" font-size="15" font-weight="700">MiniMax Music 3</text>
+    <text x="58" y="339" font-size="12" fill="#755d68">minimax-music-3</text>
+    <text x="58" y="372" font-size="13" fill="#5e4a55">人声 + 器乐 · 原生 44.1 kHz</text>
+    <text x="328" y="320" font-size="14" font-weight="700" fill="#7a364d">MiniMax-Music3</text>
+    <text x="328" y="342" font-size="14" font-weight="700" fill="#7a364d">Community License</text>
+    <text x="328" y="370" font-size="12" fill="#5e4a55">商用须展示 “MiniMax-Music3”</text>
+    <text x="590" y="320" font-size="14">年收入 ≤ 2000 万美元</text>
+    <text x="590" y="346" font-size="13" fill="#5e4a55">超过须事先取得</text>
+    <text x="590" y="368" font-size="13" fill="#5e4a55">MiniMax 书面授权</text>
+    <text x="768" y="316" font-size="13">界面显著展示</text>
+    <text x="768" y="338" font-size="13" font-weight="700">“MiniMax-Music3”</text>
+    <text x="768" y="362" font-size="12" fill="#755d68">对外托管/服务须有防违规</text>
+    <text x="768" y="382" font-size="12" fill="#755d68">技术与管理保障措施（§4）</text>
+    <rect x="1036" y="314" width="96" height="30" rx="15" fill="#e7f4ef"/>
+    <text x="1084" y="334" text-anchor="middle" font-size="13" font-weight="700" fill="#285e56">open</text>
+  </g>
+
+  <!-- row 3 -->
+  <rect x="40" y="424" width="1120" height="136" rx="10" fill="#ffffff" stroke="#e6d3b6"/>
+  <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" fill="#3a2430">
+    <text x="58" y="454" font-size="15" font-weight="700">ACE Music V1 Flash INT8</text>
+    <text x="58" y="477" font-size="12" fill="#755d68">ace-music-v1-flash</text>
+    <text x="58" y="510" font-size="13" fill="#5e4a55">人声 + 器乐 · 48 kHz</text>
+    <text x="328" y="458" font-size="14" font-weight="700" fill="#8a5a16">ACE Music v1 Flash</text>
+    <text x="328" y="480" font-size="14" font-weight="700" fill="#8a5a16">Community License</text>
+    <text x="328" y="508" font-size="12" fill="#5e4a55">TimeDomain, Inc.</text>
+    <text x="590" y="458" font-size="14">年收入 &lt; 50 万美元</text>
+    <text x="590" y="484" font-size="12" fill="#5e4a55">首次超过 50 万美元：30 天内</text>
+    <text x="590" y="504" font-size="12" fill="#5e4a55">书面通知；90 天后需授权</text>
+    <text x="590" y="528" font-size="12" fill="#8a5a16">音乐生成服务化须单独书面授权</text>
+    <text x="768" y="454" font-size="13">展示 “ACE Music” +</text>
+    <text x="768" y="474" font-size="13">链接 https://acemusic.ai</text>
+    <text x="768" y="494" font-size="12" fill="#755d68">分发权重附 NOTICE；不得训练</text>
+    <text x="768" y="514" font-size="12" fill="#755d68">其他模型；不得模仿真实歌手</text>
+    <rect x="1030" y="454" width="108" height="48" rx="12" fill="#fff3df"/>
+    <text x="1084" y="474" text-anchor="middle" font-size="12" font-weight="700" fill="#8a5a16">pending</text>
+    <text x="1084" y="491" text-anchor="middle" font-size="12" font-weight="700" fill="#8a5a16">_review</text>
+  </g>
+
+  <!-- row 4 -->
+  <rect x="40" y="570" width="1120" height="104" rx="10" fill="#ffffff" stroke="#cfe3df"/>
+  <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" fill="#3a2430">
+    <text x="58" y="600" font-size="15" font-weight="700">Stable Audio 3 Medium Base</text>
+    <text x="58" y="623" font-size="12" fill="#755d68">stable-audio-3-medium-base</text>
+    <text x="58" y="652" font-size="13" fill="#5e4a55">仅器乐 · 原生 44.1 kHz</text>
+    <text x="328" y="604" font-size="14" font-weight="700" fill="#285e56">Stability AI</text>
+    <text x="328" y="626" font-size="14" font-weight="700" fill="#285e56">Community License</text>
+    <text x="590" y="602" font-size="14">年收入 &lt; 100 万美元</text>
+    <text x="590" y="628" font-size="12" fill="#5e4a55">商用须在 stability.ai/</text>
+    <text x="590" y="646" font-size="12" fill="#5e4a55">community-license 注册</text>
+    <text x="768" y="598" font-size="13">显著展示</text>
+    <text x="768" y="618" font-size="13" font-weight="700">“Powered by Stability AI”</text>
+    <text x="768" y="640" font-size="12" fill="#755d68">附许可副本与 NOTICE；不得用</text>
+    <text x="768" y="658" font-size="12" fill="#755d68">于训练/改进基础生成模型</text>
+    <rect x="1036" y="598" width="96" height="30" rx="15" fill="#e7f4ef"/>
+    <text x="1084" y="618" text-anchor="middle" font-size="13" font-weight="700" fill="#285e56">open</text>
+  </g>
+
+  <text x="52" y="700" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8a717d">口径：许可允许免费商用（附条件）+ 建议标注 AI 生成 + 不保证独占版权；“pending_review”曲目可试听、不提供下载。以官方许可原文与模型卡为准。</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">四个本地音乐模型：能力、许可与 batch-01 实测</title>
+  <desc id="desc">ACE-Step 1.5 XL Turbo、MiniMax Music 3、ACE Music V1 Flash INT8 与 Stable Audio 3 Medium Base 四张卡片：人声/器乐能力、许可门槛、batch-01 平均代理分与平均生成耗时。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6fbfa"/><stop offset="1" stop-color="#fff6f9"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#4a5a66" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <text x="56" y="58" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="30" font-weight="700" fill="#2b3740">四个本地音乐模型：能力、许可与实测</text>
+  <text x="56" y="88" font-family="Arial, sans-serif" font-size="15" fill="#5d6b75">Four local music models · capability, licence and batch-01 results</text>
+  <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif">
+    <g filter="url(#shadow)"><rect x="52" y="124" width="264" height="498" rx="18" fill="#fff" stroke="#cfe3df" stroke-width="2"/></g>
+    <rect x="52" y="124" width="264" height="64" rx="18" fill="#326f66"/><rect x="52" y="168" width="264" height="20" fill="#326f66"/>
+    <text x="72" y="153" font-size="18" font-weight="700" fill="#fff">ACE-Step 1.5 XL Turbo</text>
+    <text x="72" y="177" font-size="12" fill="#dcefee">MIT License · open</text>
+    <g font-size="14" fill="#35454c">
+      <text x="72" y="226">能力：人声 + 器乐</text><text x="72" y="252">原生 48 kHz · 8 步</text><text x="72" y="278">语言：40+ 语言代码</text><text x="72" y="304">许可：MIT，无营收门槛</text>
+    </g>
+    <rect x="72" y="334" width="224" height="1" fill="#dce7e6"/>
+    <text x="72" y="372" font-size="12" fill="#6b7b84">batch-01（10 首）</text>
+    <text x="72" y="412" font-size="34" font-weight="700" fill="#326f66">44.4</text><text x="162" y="410" font-size="13" fill="#5d6b75">平均代理分 / 50</text>
+    <text x="72" y="464" font-size="26" font-weight="700" fill="#2b3740">22.6 s</text><text x="170" y="462" font-size="13" fill="#5d6b75">平均生成</text>
+    <text x="72" y="512" font-size="13" fill="#3a4b4f">自动首选 4 / 公开首选 4</text><text x="72" y="538" font-size="13" fill="#3a4b4f">10 首全部 open</text><text x="72" y="586" font-size="12" fill="#6b7b84">权重登记 18.52 GiB</text>
+
+    <g filter="url(#shadow)"><rect x="338" y="124" width="264" height="498" rx="18" fill="#fff" stroke="#e3cfe0" stroke-width="2"/></g>
+    <rect x="338" y="124" width="264" height="64" rx="18" fill="#964761"/><rect x="338" y="168" width="264" height="20" fill="#964761"/>
+    <text x="358" y="153" font-size="18" font-weight="700" fill="#fff">MiniMax Music 3</text>
+    <text x="358" y="177" font-size="12" fill="#f4dfe9">MiniMax-Music3 Community</text>
+    <g font-size="14" fill="#35454c">
+      <text x="358" y="226">能力：人声 + 器乐</text><text x="358" y="252">原生 44.1 kHz · 30 步</text><text x="358" y="278">最长约 5 分钟</text><text x="358" y="304">营收门槛：2,000 万美元</text>
+    </g>
+    <rect x="358" y="334" width="224" height="1" fill="#eadce6"/>
+    <text x="358" y="372" font-size="12" fill="#6b7b84">batch-01（10 首）</text>
+    <text x="358" y="412" font-size="34" font-weight="700" fill="#964761">44.0</text><text x="448" y="410" font-size="13" fill="#5d6b75">平均代理分 / 50</text>
+    <text x="358" y="464" font-size="26" font-weight="700" fill="#2b3740">108.1 s</text><text x="470" y="462" font-size="13" fill="#5d6b75">平均生成</text>
+    <text x="358" y="512" font-size="13" fill="#3a4b4f">自动首选 5 / 公开首选 6</text><text x="358" y="538" font-size="13" fill="#3a4b4f">10 首全部 open</text><text x="358" y="586" font-size="12" fill="#6b7b84">权重登记 11.10 GiB</text>
+
+    <g filter="url(#shadow)"><rect x="624" y="124" width="264" height="498" rx="18" fill="#fff" stroke="#e6dcc9" stroke-width="2"/></g>
+    <rect x="624" y="124" width="264" height="64" rx="18" fill="#9a6a2f"/><rect x="624" y="168" width="264" height="20" fill="#9a6a2f"/>
+    <text x="644" y="153" font-size="18" font-weight="700" fill="#fff">ACE Music V1 Flash</text>
+    <text x="644" y="177" font-size="12" fill="#f7ead8">Community · pending_review</text>
+    <g font-size="14" fill="#35454c">
+      <text x="644" y="226">能力：人声 + 器乐</text><text x="644" y="252">INT8 量化 · 48 kHz</text><text x="644" y="278">语言：30 种或纯器乐</text><text x="644" y="304">营收门槛：50 万美元</text>
+    </g>
+    <rect x="644" y="334" width="224" height="1" fill="#ece3d3"/>
+    <text x="644" y="372" font-size="12" fill="#6b7b84">batch-01（10 首）</text>
+    <text x="644" y="412" font-size="34" font-weight="700" fill="#9a6a2f">43.7</text><text x="734" y="410" font-size="13" fill="#5d6b75">平均代理分 / 50</text>
+    <text x="644" y="464" font-size="26" font-weight="700" fill="#2b3740">33.7 s</text><text x="734" y="462" font-size="13" fill="#5d6b75">平均生成</text>
+    <text x="644" y="512" font-size="13" fill="#3a4b4f">自动首选 1 / 公开首选 0</text><text x="644" y="538" font-size="13" fill="#9a6a2f">10 首全部仅试听</text><text x="644" y="586" font-size="12" fill="#6b7b84">权重登记 6.44 GiB</text>
+
+    <g filter="url(#shadow)"><rect x="910" y="124" width="238" height="498" rx="18" fill="#fff" stroke="#d5ddea" stroke-width="2"/></g>
+    <rect x="910" y="124" width="238" height="64" rx="18" fill="#3d6090"/><rect x="910" y="168" width="238" height="20" fill="#3d6090"/>
+    <text x="928" y="153" font-size="17" font-weight="700" fill="#fff">Stable Audio 3</text>
+    <text x="928" y="177" font-size="12" fill="#dfe9f7">Medium Base · 仅器乐</text>
+    <g font-size="14" fill="#35454c">
+      <text x="928" y="226">能力：纯器乐 / 氛围</text><text x="928" y="252">原生 44.1 kHz · 50 步</text><text x="928" y="278">不支持人声 / 歌词</text><text x="928" y="304">营收门槛：100 万美元</text>
+    </g>
+    <rect x="928" y="334" width="202" height="1" fill="#dde5ef"/>
+    <text x="928" y="372" font-size="12" fill="#6b7b84">batch-01（6 首器乐）</text>
+    <text x="928" y="412" font-size="34" font-weight="700" fill="#3d6090">41.2</text><text x="1018" y="410" font-size="13" fill="#5d6b75">平均代理分 / 50</text>
+    <text x="928" y="464" font-size="26" font-weight="700" fill="#2b3740">17.6 s</text><text x="1018" y="462" font-size="13" fill="#5d6b75">平均生成</text>
+    <text x="928" y="512" font-size="13" fill="#3a4b4f">自动首选 0 / 公开首选 0</text><text x="928" y="538" font-size="13" fill="#3a4b4f">6 首全部 open</text><text x="928" y="586" font-size="12" fill="#6b7b84">权重登记 9.69 GiB</text>
+  </g>
+  <text x="56" y="672" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5d6b75">数据：music-studio batch-01 summary / library（2026-12-30）；代理分为自动声学评审，不是人工听感打分。许可允许免费商用（附条件），不保证独占版权。</text>
+</svg>

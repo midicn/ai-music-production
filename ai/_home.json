@@ -242,6 +242,13 @@
           "zh": "看榜单、选型与能力矩阵",
           "en": "Leaderboards, selection & matrix"
         }
+      },
+      {
+        "href": "studio/",
+        "label": {
+          "zh": "进 AI 音乐工坊：同题多模型对比与免费素材库",
+          "en": "Enter the AI Music Studio: multi-model comparisons and a free asset library"
+        }
       }
     ]
   },

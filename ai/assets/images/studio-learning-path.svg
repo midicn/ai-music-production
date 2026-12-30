@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">AI 音乐工坊入门课程路径：8 课从选路到成片</title>
+  <desc id="desc">00 选路、L01 模型与许可、L02 第一首歌、L03 提示词与 seed、L04 本地部署、L05 第三方 API、L06 对比与母带、L07 完整 MV，每一步对应一个 Studio 工坊动作。</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6fbfa"/><stop offset="1" stop-color="#fff7f4"/></linearGradient></defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <text x="56" y="58" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="30" font-weight="700" fill="#2b3740">从选路到成片：8 节入门课与工坊动作</text>
+  <text x="56" y="88" font-family="Arial, sans-serif" font-size="15" fill="#5d6b75">Eight lessons, one studio action each</text>
+  <path d="M92 196 H1108" stroke="#c9dcd8" stroke-width="4" stroke-linecap="round" stroke-dasharray="3 14"/>
+  <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif">
+    <g><circle cx="126" cy="196" r="44" fill="#326f66"/><text x="126" y="203" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">00</text></g>
+    <text x="126" y="130" text-anchor="middle" font-size="16" font-weight="700" fill="#2b3740">先选路</text>
+    <text x="126" y="274" text-anchor="middle" font-size="13" fill="#4d5f68">15 分钟判断</text><text x="126" y="296" text-anchor="middle" font-size="13" fill="#4d5f68">现成素材 / API / 本地</text>
+    <text x="126" y="338" text-anchor="middle" font-size="12" fill="#964761">动作：打开示例项目</text>
+
+    <g><circle cx="276" cy="196" r="44" fill="#964761"/><text x="276" y="203" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">01</text></g>
+    <text x="276" y="130" text-anchor="middle" font-size="16" font-weight="700" fill="#2b3740">模型与许可</text>
+    <text x="276" y="274" text-anchor="middle" font-size="13" fill="#4d5f68">4 个模型差异</text><text x="276" y="296" text-anchor="middle" font-size="13" fill="#4d5f68">营收门槛与署名</text>
+    <text x="276" y="338" text-anchor="middle" font-size="12" fill="#964761">动作：找 1 首 open 曲</text>
+
+    <g><circle cx="426" cy="196" r="44" fill="#9a6a2f"/><text x="426" y="203" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">02</text></g>
+    <text x="426" y="130" text-anchor="middle" font-size="16" font-weight="700" fill="#2b3740">第一首歌</text>
+    <text x="426" y="274" text-anchor="middle" font-size="13" fill="#4d5f68">五步工作台</text><text x="426" y="296" text-anchor="middle" font-size="13" fill="#4d5f68">模板、字幕、导出</text>
+    <text x="426" y="338" text-anchor="middle" font-size="12" fill="#964761">动作：导出 720p 短片</text>
+
+    <g><circle cx="576" cy="196" r="44" fill="#3d6090"/><text x="576" y="203" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">03</text></g>
+    <text x="576" y="130" text-anchor="middle" font-size="16" font-weight="700" fill="#2b3740">提示词与 seed</text>
+    <text x="576" y="274" text-anchor="middle" font-size="13" fill="#4d5f68">同题 brief 拆解</text><text x="576" y="296" text-anchor="middle" font-size="13" fill="#4d5f68">固定 seed 复现</text>
+    <text x="576" y="338" text-anchor="middle" font-size="12" fill="#964761">动作：只改一个变量</text>
+
+    <g><circle cx="126" cy="486" r="44" fill="#326f66"/><text x="126" y="493" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">04</text></g>
+    <text x="126" y="558" text-anchor="middle" font-size="16" font-weight="700" fill="#2b3740">本地部署</text>
+    <text x="126" y="410" text-anchor="middle" font-size="13" fill="#4d5f68">只读硬件检测</text><text x="126" y="432" text-anchor="middle" font-size="13" fill="#4d5f68">按显存选模型</text>
+    <text x="126" y="610" text-anchor="middle" font-size="12" fill="#964761">动作：运行 deploy-check</text>
+
+    <g><circle cx="276" cy="486" r="44" fill="#964761"/><text x="276" y="493" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">05</text></g>
+    <text x="276" y="558" text-anchor="middle" font-size="16" font-weight="700" fill="#2b3740">第三方 API</text>
+    <text x="276" y="410" text-anchor="middle" font-size="13" fill="#4d5f68">BYOK 直连</text><text x="276" y="432" text-anchor="middle" font-size="13" fill="#4d5f68">Key 与费用边界</text>
+    <text x="276" y="610" text-anchor="middle" font-size="12" fill="#964761">动作：测试连接</text>
+
+    <g><circle cx="426" cy="486" r="44" fill="#9a6a2f"/><text x="426" y="493" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">06</text></g>
+    <text x="426" y="558" text-anchor="middle" font-size="16" font-weight="700" fill="#2b3740">对比与母带</text>
+    <text x="426" y="410" text-anchor="middle" font-size="13" fill="#4d5f68">12 项 QA 与歌词门禁</text><text x="426" y="432" text-anchor="middle" font-size="13" fill="#4d5f68">响度与真峰值</text>
+    <text x="426" y="610" text-anchor="middle" font-size="12" fill="#964761">动作：读一份对比卡</text>
+
+    <g><circle cx="576" cy="486" r="44" fill="#3d6090"/><text x="576" y="493" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">07</text></g>
+    <text x="576" y="558" text-anchor="middle" font-size="16" font-weight="700" fill="#2b3740">完整 MV</text>
+    <text x="576" y="410" text-anchor="middle" font-size="13" fill="#4d5f68">分镜、字幕、封面</text><text x="576" y="432" text-anchor="middle" font-size="13" fill="#4d5f68">署名与来源记录</text>
+    <text x="576" y="610" text-anchor="middle" font-size="12" fill="#964761">动作：导出带 provenance</text>
+  </g>
+  <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif">
+    <rect x="720" y="128" width="420" height="492" rx="18" fill="#fff" stroke="#e7d9d4" stroke-width="2"/>
+    <text x="746" y="170" font-size="18" font-weight="700" fill="#2b3740">三条路线，按条件选</text>
+    <text x="746" y="214" font-size="14" fill="#4d5f68">A · 现成素材：零配置，先跑通导出</text>
+    <text x="746" y="250" font-size="14" fill="#4d5f68">B · 第三方 API：有预算、要自己选服务商</text>
+    <text x="746" y="286" font-size="14" fill="#4d5f68">C · 本地部署：有独显、愿意维护环境</text>
+    <line x1="746" y1="318" x2="1114" y2="318" stroke="#eee2dd" stroke-width="1"/>
+    <text x="746" y="356" font-size="14" font-weight="700" fill="#964761">每一课都配一个可验证的工坊动作</text>
+    <text x="746" y="390" font-size="13" fill="#5d6b75">不是读完就好：做完动作、看到结果，</text>
+    <text x="746" y="414" font-size="13" fill="#5d6b75">再进入下一课。课程与工具版本同步。</text>
+    <text x="746" y="462" font-size="13" fill="#5d6b75">没有本地模型也能完成 L00–L03、L06、L07；</text>
+    <text x="746" y="486" font-size="13" fill="#5d6b75">L04 需要独立显卡，L05 需要自己的 API Key。</text>
+    <text x="746" y="546" font-size="12" fill="#964761">ai.midicn.com/studio/  ↔  studio.midicn.com</text>
+  </g>
+</svg>

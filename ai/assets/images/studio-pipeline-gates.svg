@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">S0–S6 管线、硬门禁与自动评审</title>
+  <desc id="desc">S0 主题卡到 S6 打包的七步流程，下面标注 12 项客观 QA 硬门禁、人声 100% 歌词完整度门禁、五维声学代理评分与最佳/公开首选规则。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7fbfb"/>
+      <stop offset="1" stop-color="#fff7f9"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#4a5a66" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <text x="60" y="56" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="30" font-weight="700" fill="#2b3740">从主题卡到交付：S0–S6 管线与三道门</text>
+  <text x="60" y="86" font-family="Arial, sans-serif" font-size="15" fill="#5d6b75">From theme card to release: the S0–S6 pipeline and its three gates</text>
+
+  <!-- S steps -->
+  <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif">
+    <g filter="url(#shadow)">
+      <rect x="50" y="120" width="140" height="122" rx="14" fill="#ffffff" stroke="#cfe3df" stroke-width="2"/>
+    </g>
+    <rect x="50" y="120" width="140" height="34" rx="14" fill="#326f66"/>
+    <rect x="50" y="142" width="140" height="12" fill="#326f66"/>
+    <text x="64" y="143" font-size="15" font-weight="700" fill="#fff">S0 主题卡</text>
+    <text x="64" y="180" font-size="12" fill="#3a4b4f">七维标签 / 曲式</text>
+    <text x="64" y="200" font-size="12" fill="#3a4b4f">歌词 / BPM / 调性</text>
+    <text x="64" y="220" font-size="12" fill="#3a4b4f">时长 / seed / 画面方向</text>
+
+    <g filter="url(#shadow)">
+      <rect x="205" y="120" width="130" height="122" rx="14" fill="#ffffff" stroke="#cfe3df" stroke-width="2"/>
+    </g>
+    <rect x="205" y="120" width="130" height="34" rx="14" fill="#3e847b"/>
+    <rect x="205" y="142" width="130" height="12" fill="#3e847b"/>
+    <text x="219" y="143" font-size="15" font-weight="700" fill="#fff">S1 提示词</text>
+    <text x="219" y="180" font-size="12" fill="#3a4b4f">同一 brief 编译</text>
+    <text x="219" y="200" font-size="12" fill="#3a4b4f">各模型入口提示</text>
+    <text x="219" y="220" font-size="12" fill="#3a4b4f">语义保持一致</text>
+
+    <g filter="url(#shadow)">
+      <rect x="350" y="120" width="130" height="122" rx="14" fill="#ffffff" stroke="#e8d2da" stroke-width="2"/>
+    </g>
+    <rect x="350" y="120" width="130" height="34" rx="14" fill="#9d4560"/>
+    <rect x="350" y="142" width="130" height="12" fill="#9d4560"/>
+    <text x="364" y="143" font-size="15" font-weight="700" fill="#fff">S2 多模型生成</text>
+    <text x="364" y="180" font-size="12" fill="#4b3942">同题、同歌词</text>
+    <text x="364" y="200" font-size="12" fill="#4b3942">同 BPM / 时长 / seed</text>
+    <text x="364" y="220" font-size="12" fill="#4b3942">人声 3 / 器乐 4 模型</text>
+
+    <g filter="url(#shadow)">
+      <rect x="495" y="120" width="130" height="122" rx="14" fill="#ffffff" stroke="#e8d2da" stroke-width="2"/>
+    </g>
+    <rect x="495" y="120" width="130" height="34" rx="14" fill="#ae5a73"/>
+    <rect x="495" y="142" width="130" height="12" fill="#ae5a73"/>
+    <text x="509" y="143" font-size="15" font-weight="700" fill="#fff">S3 统一母带</text>
+    <text x="509" y="180" font-size="12" fill="#4b3942">48 kHz 立体声</text>
+    <text x="509" y="200" font-size="12" fill="#4b3942">-16 LUFS ±0.4</text>
+    <text x="509" y="220" font-size="12" fill="#4b3942">真峰值 ≤ -1 dBTP</text>
+
+    <g filter="url(#shadow)">
+      <rect x="640" y="120" width="180" height="122" rx="14" fill="#ffffff" stroke="#e6d3b6" stroke-width="2"/>
+    </g>
+    <rect x="640" y="120" width="180" height="34" rx="14" fill="#b7792a"/>
+    <rect x="640" y="142" width="180" height="12" fill="#b7792a"/>
+    <text x="654" y="143" font-size="15" font-weight="700" fill="#fff">S4 QA + 对比评审</text>
+    <text x="654" y="180" font-size="12" fill="#5b4322">12 项客观 QA 硬门禁</text>
+    <text x="654" y="200" font-size="12" fill="#5b4322">人声：100% 歌词门禁</text>
+    <text x="654" y="220" font-size="12" fill="#5b4322">五维代理评分（50 分）</text>
+
+    <g filter="url(#shadow)">
+      <rect x="835" y="120" width="150" height="122" rx="14" fill="#ffffff" stroke="#cfe3df" stroke-width="2"/>
+    </g>
+    <rect x="835" y="120" width="150" height="34" rx="14" fill="#326f66"/>
+    <rect x="835" y="142" width="150" height="12" fill="#326f66"/>
+    <text x="849" y="143" font-size="15" font-weight="700" fill="#fff">S5 示范 MV</text>
+    <text x="849" y="180" font-size="12" fill="#3a4b4f">分镜 → 关键帧 → 镜头</text>
+    <text x="849" y="200" font-size="12" fill="#3a4b4f">人声字幕按 ASR 对时</text>
+    <text x="849" y="220" font-size="12" fill="#3a4b4f">48s（18-01 28s）</text>
+
+    <g filter="url(#shadow)">
+      <rect x="1000" y="120" width="150" height="122" rx="14" fill="#ffffff" stroke="#cbd9ec" stroke-width="2"/>
+    </g>
+    <rect x="1000" y="120" width="150" height="34" rx="14" fill="#4b6f9e"/>
+    <rect x="1000" y="142" width="150" height="12" fill="#4b6f9e"/>
+    <text x="1014" y="143" font-size="15" font-weight="700" fill="#fff">S6 打包与投影</text>
+    <text x="1014" y="180" font-size="12" fill="#334b6a">素材卡 / 教程 / 许可</text>
+    <text x="1014" y="200" font-size="12" fill="#334b6a">catalog / site-data</text>
+    <text x="1014" y="220" font-size="12" fill="#334b6a">预览 / 资产包 / 门禁</text>
+  </g>
+
+  <!-- arrows -->
+  <g stroke="#9aa9b2" stroke-width="3" fill="none">
+    <path d="M 190 181 L 198 181" marker-end="url(#arrow)"/>
+  </g>
+  <g fill="#7d8d96">
+    <polygon points="195,175 205,181 195,187"/>
+    <polygon points="340,175 350,181 340,187"/>
+    <polygon points="485,175 495,181 485,187"/>
+    <polygon points="630,175 640,181 630,187"/>
+    <polygon points="825,175 835,181 825,187"/>
+    <polygon points="990,175 1000,181 990,187"/>
+  </g>
+
+  <!-- Gates panel -->
+  <g filter="url(#shadow)">
+    <rect x="50" y="292" width="540" height="338" rx="16" fill="#ffffff" stroke="#e8d2da" stroke-width="2"/>
+  </g>
+  <rect x="50" y="292" width="540" height="48" rx="16" fill="#fbeff3"/>
+  <rect x="50" y="324" width="540" height="16" fill="#fbeff3"/>
+  <text x="72" y="323" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="19" font-weight="700" fill="#7a364d">门禁一：12 项客观 QA（任一失败 → rejected）</text>
+  <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#4b3942">
+    <text x="74" y="372">1. raw 完整解码</text>
+    <text x="74" y="400">2. master 完整解码</text>
+    <text x="74" y="428">3. master 48 kHz</text>
+    <text x="74" y="456">4. master 立体声</text>
+    <text x="74" y="484">5. 响度 -16 LUFS ±0.5</text>
+    <text x="74" y="512">6. 真峰值 ≤ -1 dBTP</text>
+    <text x="312" y="372">7. 母带无削波</text>
+    <text x="312" y="400">8. 母带非静音</text>
+    <text x="312" y="428">9. 起始静音 ≤ 5 s</text>
+    <text x="312" y="456">10. MP3 完整解码</text>
+    <text x="312" y="484">11. MP3 48 kHz</text>
+    <text x="312" y="512">12. 时长达请求的 0.5–1.6×</text>
+    <text x="74" y="560" font-size="13" fill="#7c6571">未通过者不参与排名，也不进入公开素材库或 MV。</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="610" y="292" width="540" height="338" rx="16" fill="#ffffff" stroke="#cfe3df" stroke-width="2"/>
+  </g>
+  <rect x="610" y="292" width="540" height="48" rx="16" fill="#eef7f5"/>
+  <rect x="610" y="324" width="540" height="16" fill="#eef7f5"/>
+  <text x="632" y="323" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="19" font-weight="700" fill="#285e56">门禁二 &amp; 评审三：歌词 + 五维 + 首选</text>
+  <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#3a4b4f">
+    <text x="634" y="374" font-weight="700" fill="#285e56">人声歌词完整度门禁</text>
+    <text x="634" y="400">本地 faster-whisper-small，30 s 分窗（5 s 重叠）</text>
+    <text x="634" y="426">拼音模糊匹配 + 单调 DP 对齐 lyrics.txt 每行</text>
+    <text x="634" y="452">全部歌词行被唱到（100%）才 gate_pass</text>
+    <line x1="634" y1="470" x2="1126" y2="470" stroke="#d5e7e3" stroke-width="2"/>
+    <text x="634" y="498" font-weight="700" fill="#285e56">五维声学代理评分（各 10 分，总 50）</text>
+    <text x="634" y="524">贴合 / 编曲 / 人声或旋律 / 动态情绪 / 瑕疵控制</text>
+    <text x="634" y="556" font-size="14" fill="#5e4a55">排序：门禁 → 总分 → 立体声宽度 → 模型顺序</text>
+    <text x="634" y="584" font-size="14" fill="#5e4a55">自动首选 ≠ 公开首选：公开首选必须 open + QA + 门禁</text>
+    <text x="634" y="610" font-size="12" fill="#8a717d">评分是可复现的代理指标，不替代人工复听；无人合格则留空，不回退到漏唱曲目。</text>
+  </g>
+
+  <text x="60" y="676" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#8a717d">注：器乐主题无歌词门禁；人声主题 4 个主题已接入歌词门禁。数字与规则来自 music-studio/core 与 batch-01 验收记录（2026-12-30）。</text>
+</svg>

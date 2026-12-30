@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">在线工作台五步流程：项目、分镜、字幕、素材、导出</title>
+  <desc id="desc">工作台按五个步骤组织：01 项目、02 分镜、03 字幕、04 素材、05 导出；素材步骤支持现成素材、本地上传、第三方 API 和本地引擎四种来源，导出 MP4 与项目 JSON。</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7fbfb"/><stop offset="1" stop-color="#fff7f9"/></linearGradient></defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <text x="56" y="58" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="30" font-weight="700" fill="#2b3740">在线工作台：五步做完一条歌配短片</text>
+  <text x="56" y="88" font-family="Arial, sans-serif" font-size="15" fill="#5d6b75">The workbench: five steps from project to export</text>
+  <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif">
+    <g><rect x="52" y="128" width="204" height="150" rx="16" fill="#fff" stroke="#cfe3df" stroke-width="2"/><rect x="52" y="128" width="204" height="8" rx="4" fill="#326f66"/><text x="72" y="176" font-size="16" font-weight="700" fill="#2b3740">01 · 项目</text><text x="72" y="208" font-size="13" fill="#4d5f68">主题 / 管线 / 模板</text><text x="72" y="232" font-size="13" fill="#4d5f68">项目名与画幅</text><text x="72" y="256" font-size="12" fill="#964761">可从示范管线或示例进入</text></g>
+    <text x="270" y="206" font-size="24" fill="#9fb2ae">→</text>
+    <g><rect x="292" y="128" width="204" height="150" rx="16" fill="#fff" stroke="#e3cfe0" stroke-width="2"/><rect x="292" y="128" width="204" height="8" rx="4" fill="#964761"/><text x="312" y="176" font-size="16" font-weight="700" fill="#2b3740">02 · 分镜</text><text x="312" y="208" font-size="13" fill="#4d5f68">镜头数、时长</text><text x="312" y="232" font-size="13" fill="#4d5f68">场景描述与画面位</text><text x="312" y="256" font-size="12" fill="#964761">改时长后自动 clamp 字幕</text></g>
+    <text x="510" y="206" font-size="24" fill="#9fb2ae">→</text>
+    <g><rect x="532" y="128" width="204" height="150" rx="16" fill="#fff" stroke="#e6dcc9" stroke-width="2"/><rect x="532" y="128" width="204" height="8" rx="4" fill="#9a6a2f"/><text x="552" y="176" font-size="16" font-weight="700" fill="#2b3740">03 · 字幕</text><text x="552" y="208" font-size="13" fill="#4d5f68">逐句文本与时间码</text><text x="552" y="232" font-size="13" fill="#4d5f68">字体、描边、位置</text><text x="552" y="256" font-size="12" fill="#964761">可选 LLM 扩写，需自己填 Key</text></g>
+    <text x="750" y="206" font-size="24" fill="#9fb2ae">→</text>
+    <g><rect x="772" y="128" width="204" height="150" rx="16" fill="#fff" stroke="#d5ddea" stroke-width="2"/><rect x="772" y="128" width="204" height="8" rx="4" fill="#3d6090"/><text x="792" y="176" font-size="16" font-weight="700" fill="#2b3740">04 · 素材</text><text x="792" y="208" font-size="13" fill="#4d5f68">配乐 + 画面通道</text><text x="792" y="232" font-size="13" fill="#4d5f68">资产 / 上传 / API / 本地</text><text x="792" y="256" font-size="12" fill="#964761">pending_review 锁定不可导出</text></g>
+    <text x="990" y="206" font-size="24" fill="#9fb2ae">→</text>
+    <g><rect x="1012" y="128" width="140" height="150" rx="16" fill="#fff" stroke="#cfe3df" stroke-width="2"/><rect x="1012" y="128" width="140" height="8" rx="4" fill="#326f66"/><text x="1030" y="176" font-size="16" font-weight="700" fill="#2b3740">05 · 导出</text><text x="1030" y="208" font-size="13" fill="#4d5f68">720p MP4</text><text x="1030" y="232" font-size="13" fill="#4d5f68">项目 JSON</text><text x="1030" y="256" font-size="12" fill="#964761">附来源</text></g>
+  </g>
+  <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif">
+    <rect x="52" y="330" width="1100" height="322" rx="18" fill="#fff" stroke="#e7d9d4" stroke-width="2"/>
+    <text x="78" y="376" font-size="18" font-weight="700" fill="#2b3740">第 04 步 · 配乐与画面各有一条独立通道</text>
+    <text x="78" y="406" font-size="13" fill="#5d6b75">切换通道时清空旧源的状态与本地媒体引用；同一通道重复点击不会清空已选素材。</text>
+    <g font-size="14">
+      <rect x="78" y="436" width="230" height="92" rx="12" fill="#f4faf9" stroke="#cfe3df"/><text x="96" y="470" font-weight="700" fill="#326f66">A · 站点现成素材</text><text x="96" y="496" font-size="12.5" fill="#4d5f68">优先恢复该主题公开首选</text><text x="96" y="516" font-size="12.5" fill="#4d5f68">open 可导出，pending 仅试听</text>
+      <rect x="324" y="436" width="230" height="92" rx="12" fill="#fbf5f8" stroke="#e3cfe0"/><text x="342" y="470" font-weight="700" fill="#964761">B · 本地上传</text><text x="342" y="496" font-size="12.5" fill="#4d5f68">音频 / 视频 / 图片留在浏览器</text><text x="342" y="516" font-size="12.5" fill="#4d5f68">刷新会丢，先导出项目 JSON</text>
+      <rect x="570" y="436" width="264" height="92" rx="12" fill="#fbf8f1" stroke="#e6dcc9"/><text x="588" y="470" font-weight="700" fill="#9a6a2f">C · 第三方 API（BYOK）</text><text x="588" y="496" font-size="12.5" fill="#4d5f68">Base URL + 模型名 + Key</text><text x="588" y="516" font-size="12.5" fill="#4d5f68">浏览器直连；不代收费、不存 Key</text>
+      <rect x="850" y="436" width="274" height="92" rx="12" fill="#f4f7fb" stroke="#d5ddea"/><text x="868" y="470" font-weight="700" fill="#3d6090">D · 本地引擎端点</text><text x="868" y="496" font-size="12.5" fill="#4d5f68">填本地地址并测试连接</text><text x="868" y="516" font-size="12.5" fill="#4d5f68">当前稳定路径：本地生成后上传</text>
+    </g>
+    <text x="78" y="584" font-size="13" fill="#4d5f68">导出前校验：主题 / 分镜 / 字幕 / 配乐 / 画面 / 许可状态缺一不可；导出文件携带来源记录，可回看素材与模型。</text>
+    <text x="78" y="614" font-size="12" fill="#6b7b84">所有项目状态保存在本机浏览器（草稿自动恢复），也可随时导出/导入 .midicn-project.json；语言切换会先保存草稿再重载。</text>
+  </g>
+</svg>

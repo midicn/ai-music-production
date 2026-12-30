@@ -27,6 +27,8 @@ example_basis: "本专栏以公开复现仓库的选型记录、运行日志与�
 
 所有可复现的脚本、数据、日志与原始记录都放在 GitHub 仓库 [`local-ai-lyrics-song-music-mv-pipeline`](https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline)；站内页面只做提炼、对照与阅读引导。每个数字都能在仓库里找到出处：耗时来自运行日志，选型结论来自横评记录，规格来自最终校验文件；仓库里没有的数字，这里也不写。
 
+> 本专栏只放单支个人 MV 的实战案例。如果你想看持续批量生产、同题多模型对比、可免费试听与下载的素材库，请转到 [AI 音乐工坊](../../studio/)：那里用另一套许可口径和 S0–S6 管线滚动生产，两者不要混用。
+
 ## 一条管线的八个环节
 
 ```image
@@ -68,6 +70,8 @@ example_basis: "本专栏以公开复现仓库的选型记录、运行日志与�
 "Production pipelines" is the case library of the AI music site: **one page per piece, laying out every decision from a lyric sheet to a playable film**. Which software and models were used, how candidates were compared, what went into and out of each step and how long it took, where rework happened, how the final cut was assembled, where the licence line sits, and which command reproduces it — each new piece adds a case page.
 
 Every reproducible script, data file, log and raw record lives in the GitHub repository [`local-ai-lyrics-song-music-mv-pipeline`](https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline); the pages here only distil, compare and guide the reading. Every number has a source in the repository: timings come from run logs, selection verdicts from benchmark records, specifications from the final verification file. If a number is not in the repository, it is not written here.
+
+> This column keeps single personal-MV case studies only. For continuous batch production, same-brief multi-model comparisons and a listenable, downloadable free asset library, go to the [AI Music Studio](../../studio/): it runs its own S0–S6 pipeline under a separate licence framing. Do not mix the two.
 
 ## The eight stages of a pipeline
 

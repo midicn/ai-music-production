@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">AI 音乐工坊：一次生产，三处复用</title>
+  <desc id="desc">从 22 类 220 主题出发，经本地多模型同题生成与 QA、歌词门禁、对比评审，产出免费素材库、AI 学院内容与 Studio 数据站，并把运行中的问题和修复反哺回内容与管线。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7f9"/>
+      <stop offset="1" stop-color="#f3f7fb"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#6b4a5b" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#9d4560"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#326f66"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <text x="60" y="58" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="30" font-weight="700" fill="#3a2430">AI 音乐工坊：一次生产，三处复用</text>
+  <text x="60" y="88" font-family="Arial, sans-serif" font-size="15" fill="#755d68">One production run, three reusable outputs: free library, academy content and the data site</text>
+
+  <!-- Input -->
+  <g filter="url(#shadow)">
+    <rect x="50" y="128" width="270" height="420" rx="18" fill="#ffffff" stroke="#e8c9d4" stroke-width="2"/>
+  </g>
+  <rect x="50" y="128" width="270" height="56" rx="18" fill="#cb7993"/>
+  <rect x="50" y="160" width="270" height="24" fill="#cb7993"/>
+  <text x="72" y="164" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">01 · 主题池</text>
+  <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" fill="#3a2430">
+    <text x="72" y="222" font-size="26" font-weight="700">22 类 × 10 = 220 主题</text>
+    <text x="72" y="256" font-size="16" fill="#5e4a55">101 人声 · 119 器乐</text>
+    <text x="72" y="284" font-size="16" fill="#5e4a55">预期 779 首模型级曲目</text>
+    <text x="72" y="312" font-size="16" fill="#5e4a55">220 支示范 MV</text>
+  </g>
+  <line x1="76" y1="336" x2="294" y2="336" stroke="#ead4dc" stroke-width="2"/>
+  <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" fill="#4b3942">
+    <text x="72" y="366" font-size="15" font-weight="700">已跑通试点：batch-01</text>
+    <text x="72" y="394" font-size="15">10 主题 · 36 曲 · 10 支 MV</text>
+    <text x="72" y="422" font-size="15">26 首 open · 10 首 pending</text>
+    <text x="72" y="456" font-size="14" fill="#755d68">七维标签：用途 / 风格 / 地域 / 形态</text>
+    <text x="72" y="480" font-size="14" fill="#755d68">情绪 / 画面场景 / 规格</text>
+    <text x="72" y="512" font-size="13" fill="#8a717d">按批次滚动生产，管线与素材同步完成</text>
+  </g>
+
+  <!-- Production -->
+  <g filter="url(#shadow)">
+    <rect x="370" y="128" width="420" height="420" rx="18" fill="#ffffff" stroke="#ecd9e0" stroke-width="2"/>
+  </g>
+  <rect x="370" y="128" width="420" height="56" rx="18" fill="#9d4560"/>
+  <rect x="370" y="160" width="420" height="24" fill="#9d4560"/>
+  <text x="392" y="164" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">02 · 同题多模型生产</text>
+  <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" fill="#3a2430">
+    <text x="394" y="220" font-size="16" font-weight="700">本地 4 模型池（人声跑 3 个，器乐跑 4 个）</text>
+    <text x="394" y="250" font-size="15">ACE-Step 1.5 XL Turbo · MIT</text>
+    <text x="394" y="276" font-size="15">MiniMax Music 3 · Community License</text>
+    <text x="394" y="302" font-size="15">ACE Music V1 Flash INT8 · pending_review</text>
+    <text x="394" y="328" font-size="15">Stable Audio 3 Medium Base · 仅器乐</text>
+  </g>
+  <line x1="396" y1="350" x2="764" y2="350" stroke="#ead4dc" stroke-width="2"/>
+  <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif">
+    <rect x="394" y="370" width="178" height="52" rx="10" fill="#fbeff3"/>
+    <text x="410" y="391" font-size="14" font-weight="700" fill="#7a364d">S0–S2 生成</text>
+    <text x="410" y="410" font-size="12" fill="#755d68">同题、同歌词、同 seed 记录</text>
+    <rect x="588" y="370" width="178" height="52" rx="10" fill="#eef7f5"/>
+    <text x="604" y="391" font-size="14" font-weight="700" fill="#326f66">S3–S4 母带与 QA</text>
+    <text x="604" y="410" font-size="12" fill="#5e4a55">12 项硬门禁 + 五维代理评分</text>
+    <rect x="478" y="438" width="204" height="52" rx="10" fill="#fff5e6"/>
+    <text x="494" y="459" font-size="14" font-weight="700" fill="#8a5a16">歌词完整度门禁（人声）</text>
+    <text x="494" y="478" font-size="12" fill="#755d68">本地 ASR，100% 行被唱到才通过</text>
+  </g>
+  <text x="586" y="526" text-anchor="middle" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#755d68">产出：逐曲记录 · 对比卡 · 素材卡 · 许可卡 · 教程 · 最佳配 MV</text>
+
+  <!-- Outputs -->
+  <g filter="url(#shadow)">
+    <rect x="850" y="128" width="300" height="420" rx="18" fill="#ffffff" stroke="#cfe3df" stroke-width="2"/>
+  </g>
+  <rect x="850" y="128" width="300" height="56" rx="18" fill="#326f66"/>
+  <rect x="850" y="160" width="300" height="24" fill="#326f66"/>
+  <text x="872" y="164" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">03 · 三处复用</text>
+
+  <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif">
+    <rect x="874" y="204" width="252" height="92" rx="12" fill="#f2f9f8"/>
+    <text x="892" y="231" font-size="17" font-weight="700" fill="#285e56">免费素材库</text>
+    <text x="892" y="255" font-size="13" fill="#4b5d5a">open 曲目可下载（26 首）</text>
+    <text x="892" y="276" font-size="13" fill="#4b5d5a">pending 仅试听（10 首）；MV 9 支 open</text>
+
+    <rect x="874" y="312" width="252" height="92" rx="12" fill="#fff7f9"/>
+    <text x="892" y="339" font-size="17" font-weight="700" fill="#7a364d">AI 做音乐 · 学院内容</text>
+    <text x="892" y="363" font-size="13" fill="#5e4a55">方法、主题拆解、许可与运行修复</text>
+    <text x="892" y="384" font-size="13" fill="#5e4a55">每个数字都能回到仓库记录复核</text>
+
+    <rect x="874" y="420" width="252" height="92" rx="12" fill="#f2f6fc"/>
+    <text x="892" y="447" font-size="17" font-weight="700" fill="#355a85">Studio 数据站（后续上线）</text>
+    <text x="892" y="471" font-size="13" fill="#4f6078">主题筛选 · 素材试听 · 下载与许可</text>
+    <text x="892" y="492" font-size="13" fill="#4f6078">示范管线与在线工作台入口</text>
+  </g>
+
+  <!-- arrows main flow -->
+  <line x1="320" y1="338" x2="362" y2="338" stroke="#9d4560" stroke-width="4" marker-end="url(#arrow)"/>
+  <line x1="790" y1="338" x2="842" y2="338" stroke="#9d4560" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <!-- feedback arrow -->
+  <path d="M 1000 552 L 1000 608 L 580 608 L 580 560" fill="none" stroke="#326f66" stroke-width="3" stroke-dasharray="8 7" marker-end="url(#arrowTeal)"/>
+  <rect x="660" y="590" width="290" height="36" rx="18" fill="#ffffff" stroke="#b9d8d2"/>
+  <text x="805" y="613" text-anchor="middle" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#285e56">运行发现 → 修复 → 反哺文章 / 模板 / 下一批</text>
+
+  <text x="60" y="690" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#8a717d">说明：本图数字取自 2026-12-30 的 batch-01 记录；220 主题为路线目标，当前已落地 10 个试点主题。全部推理均使用本地模型，不调用在线音乐 API。</text>
+</svg>
