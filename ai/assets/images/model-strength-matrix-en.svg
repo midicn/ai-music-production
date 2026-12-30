@@ -22,7 +22,7 @@
   </style>
   <rect class="bg" width="1000" height="880" rx="18"/>
   <text x="30" y="44" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="23.5" font-weight="700" class="ink" text-anchor="start">Music model capability matrix: strengths and gaps at a glance</text>
-  <text x="30" y="68" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.2" font-weight="400" class="sub" text-anchor="start">10 candidates × 8 dimensions · public leaderboards, list prices and our local runs as of 29 Dec 2026; green = strong, amber = mid, rose = weak</text>
+  <text x="30" y="68" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.2" font-weight="400" class="sub" text-anchor="start">10 candidates × 8 dimensions · our independent synthesis of public data, official licences, list prices and local runs; as of 30 Dec 2026</text>
   <rect class="s" x="30" y="83" width="18" height="18" rx="9"/>
   <text x="55" y="93.5" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="400" class="sub" text-anchor="start">High · top tier</text>
   <rect class="m" x="138" y="83" width="18" height="18" rx="9"/>
@@ -31,15 +31,15 @@
   <text x="271" y="93.5" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="400" class="sub" text-anchor="start">Low · clear gap</text>
   <text x="361" y="93.5" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" class="n" text-anchor="middle">—</text>
   <text x="372" y="93.5" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="400" class="sub" text-anchor="start">— · no public data / n/a</text>
-  <text x="970" y="93.5" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="10.0" font-weight="400" class="muted" text-anchor="end">each column is graded on its own scale</text>
+  <text x="970" y="93.5" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="10.0" font-weight="400" class="muted" text-anchor="end">each column has its own scale; * vendor-reported / same-family proxy</text>
   <rect class="panel" x="30" y="112" width="940" height="556" rx="14"/>
   <rect class="thead" x="31" y="113" width="938" height="54" rx="13"/>
   <text x="42" y="137" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.6" font-weight="700" class="ink" text-anchor="start">Model</text>
   <text x="42" y="153" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.1" font-weight="400" class="muted" text-anchor="start">10 candidates · type on second line</text>
   <text x="261.25" y="137" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.0" font-weight="700" class="ink" text-anchor="middle">Vocals</text>
-  <text x="261.25" y="153" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.1" font-weight="400" class="muted" text-anchor="middle">AA · experts</text>
+  <text x="261.25" y="153" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.1" font-weight="400" class="muted" text-anchor="middle">public data</text>
   <text x="319.75" y="137" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.0" font-weight="700" class="ink" text-anchor="middle">Instr.</text>
-  <text x="319.75" y="153" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.1" font-weight="400" class="muted" text-anchor="middle">AA · experts</text>
+  <text x="319.75" y="153" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.1" font-weight="400" class="muted" text-anchor="middle">Music Arena</text>
   <text x="378.25" y="137" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.0" font-weight="700" class="ink" text-anchor="middle">Song</text>
   <text x="378.25" y="153" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.1" font-weight="400" class="muted" text-anchor="middle">SongBench</text>
   <text x="436.75" y="137" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.0" font-weight="700" class="ink" text-anchor="middle">Prompt</text>
@@ -74,7 +74,7 @@
   <text x="712.0" y="189" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="700" class="good" text-anchor="start">Strong: </text>
   <text x="754.0" y="189" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Top-tier listening; stems / Studio</text>
   <text x="712.0" y="205" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="700" class="bad" text-anchor="start">Gap: </text>
-  <text x="738.25" y="205" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">No public API; downloads $0.40–0.50</text>
+  <text x="738.25" y="205" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">No public API; $0.40–0.50/download</text>
   <rect class="rowalt" x="31" y="218" width="938" height="50" rx="0"/>
   <line class="sep" x1="32" y1="218" x2="968" y2="218"/>
   <text x="42" y="239" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" class="ink" text-anchor="start">Mureka V9.6</text>
@@ -95,14 +95,15 @@
   <rect class="cellpill m" x="647.75" y="230.5" width="46" height="25" rx="12.5"/>
   <text x="670.75" y="247.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="mt" text-anchor="middle">Mid</text>
   <text x="712.0" y="239" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="700" class="good" text-anchor="start">Strong: </text>
-  <text x="754.0" y="239" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Top vocals &amp; instrumental; stems/MIDI</text>
+  <text x="754.0" y="239" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Top vocals &amp; instr.; stems/MIDI</text>
   <text x="712.0" y="255" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="700" class="bad" text-anchor="start">Gap: </text>
-  <text x="738.25" y="255" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Diction PER 11.7%; prepaid from $10</text>
+  <text x="738.25" y="255" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Diction PER 11.7% (Mureka 9); $10 prepaid</text>
   <line class="sep" x1="32" y1="268" x2="968" y2="268"/>
   <text x="42" y="289" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" class="ink" text-anchor="start">ACE Music v1</text>
   <text x="42" y="306" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.4" font-weight="400" class="tag" text-anchor="start">closed · API / subscription</text>
-  <rect class="cellpill s" x="238.25" y="280.5" width="46" height="25" rx="12.5"/>
-  <text x="261.25" y="297.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="st" text-anchor="middle">High</text>
+  <rect class="cellpill m" x="238.25" y="280.5" width="46" height="25" rx="12.5"/>
+  <text x="260.25" y="297.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="mt" text-anchor="middle">Mid</text>
+  <text x="275.25" y="288.0" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="10" font-weight="700" class="mt" text-anchor="middle">*</text>
   <text x="319.75" y="297.2" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" class="n" text-anchor="middle">—</text>
   <text x="378.25" y="297.2" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" class="n" text-anchor="middle">—</text>
   <text x="436.75" y="297.2" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" class="n" text-anchor="middle">—</text>
@@ -113,17 +114,19 @@
   <rect class="cellpill m" x="647.75" y="280.5" width="46" height="25" rx="12.5"/>
   <text x="670.75" y="297.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="mt" text-anchor="middle">Mid</text>
   <text x="712.0" y="289" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="700" class="good" text-anchor="start">Strong: </text>
-  <text x="754.0" y="289" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">No.2 vocals; stems/MIDI; cheap API</text>
+  <text x="754.0" y="289" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Stems / MIDI; cheap API</text>
   <text x="712.0" y="305" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="700" class="bad" text-anchor="start">Gap: </text>
-  <text x="738.25" y="305" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Sparse public scores; no instr. data</text>
+  <text x="738.25" y="305" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Thin independent data; no instr. scores</text>
   <rect class="rowalt" x="31" y="318" width="938" height="50" rx="0"/>
   <line class="sep" x1="32" y1="318" x2="968" y2="318"/>
   <text x="42" y="339" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" class="ink" text-anchor="start">Lyria 3.5</text>
   <text x="42" y="356" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.4" font-weight="400" class="tag" text-anchor="start">closed · API</text>
   <rect class="cellpill m" x="238.25" y="330.5" width="46" height="25" rx="12.5"/>
-  <text x="261.25" y="347.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="mt" text-anchor="middle">Mid</text>
+  <text x="260.25" y="347.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="mt" text-anchor="middle">Mid</text>
+  <text x="275.25" y="338.0" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="10" font-weight="700" class="mt" text-anchor="middle">*</text>
   <rect class="cellpill s" x="296.75" y="330.5" width="46" height="25" rx="12.5"/>
-  <text x="319.75" y="347.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="st" text-anchor="middle">High</text>
+  <text x="318.75" y="347.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="st" text-anchor="middle">High</text>
+  <text x="333.75" y="338.0" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="10" font-weight="700" class="st" text-anchor="middle">*</text>
   <text x="378.25" y="347.2" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" class="n" text-anchor="middle">—</text>
   <text x="436.75" y="347.2" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" class="n" text-anchor="middle">—</text>
   <text x="495.25" y="347.2" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" class="n" text-anchor="middle">—</text>
@@ -133,16 +136,18 @@
   <rect class="cellpill m" x="647.75" y="330.5" width="46" height="25" rx="12.5"/>
   <text x="670.75" y="347.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="mt" text-anchor="middle">Mid</text>
   <text x="712.0" y="339" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="700" class="good" text-anchor="start">Strong: </text>
-  <text x="754.0" y="339" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Top-3 instrumental (experts); cheap</text>
+  <text x="754.0" y="339" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Strong instr. (3 Pro data); cheap API</text>
   <text x="712.0" y="355" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="700" class="bad" text-anchor="start">Gap: </text>
-  <text x="738.25" y="355" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Mid vocals; not in WSB</text>
+  <text x="738.25" y="355" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Mid vocals; 3.5 not in Music Arena</text>
   <line class="sep" x1="32" y1="368" x2="968" y2="368"/>
   <text x="42" y="389" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" class="ink" text-anchor="start">Eleven Music v2.5</text>
   <text x="42" y="406" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.4" font-weight="400" class="tag" text-anchor="start">closed · API</text>
   <rect class="cellpill m" x="238.25" y="380.5" width="46" height="25" rx="12.5"/>
-  <text x="261.25" y="397.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="mt" text-anchor="middle">Mid</text>
+  <text x="260.25" y="397.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="mt" text-anchor="middle">Mid</text>
+  <text x="275.25" y="388.0" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="10" font-weight="700" class="mt" text-anchor="middle">*</text>
   <rect class="cellpill m" x="296.75" y="380.5" width="46" height="25" rx="12.5"/>
-  <text x="319.75" y="397.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="mt" text-anchor="middle">Mid</text>
+  <text x="318.75" y="397.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="mt" text-anchor="middle">Mid</text>
+  <text x="333.75" y="388.0" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="10" font-weight="700" class="mt" text-anchor="middle">*</text>
   <text x="378.25" y="397.2" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" class="n" text-anchor="middle">—</text>
   <text x="436.75" y="397.2" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" class="n" text-anchor="middle">—</text>
   <text x="495.25" y="397.2" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" class="n" text-anchor="middle">—</text>
@@ -154,7 +159,7 @@
   <text x="712.0" y="389" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="700" class="good" text-anchor="start">Strong: </text>
   <text x="754.0" y="389" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Sections, voice ref, inpainting</text>
   <text x="712.0" y="405" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="700" class="bad" text-anchor="start">Gap: </text>
-  <text x="738.25" y="405" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">$1.23 per usable song; mid listening</text>
+  <text x="738.25" y="405" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">$1.23 per usable song; mid listening (v1)</text>
   <rect class="rowalt" x="31" y="418" width="938" height="50" rx="0"/>
   <line class="sep" x1="32" y1="418" x2="968" y2="418"/>
   <text x="42" y="439" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" class="ink" text-anchor="start">MiniMax Music 3</text>
@@ -201,15 +206,15 @@
   <text x="712.0" y="489" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="700" class="good" text-anchor="start">Strong: </text>
   <text x="754.0" y="489" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Top Chinese coverage 0.967; 8 GB VRAM</text>
   <text x="712.0" y="505" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="700" class="bad" text-anchor="start">Gap: </text>
-  <text x="738.25" y="505" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">No AA/MJ scores (self-reported only)</text>
+  <text x="738.25" y="505" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Vendor-reported WSB; no independent score</text>
   <rect class="rowalt" x="31" y="518" width="938" height="50" rx="0"/>
   <line class="sep" x1="32" y1="518" x2="968" y2="518"/>
   <text x="42" y="539" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" class="ink" text-anchor="start">ACE-Step 1.5 XL Turbo</text>
   <text x="42" y="556" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.4" font-weight="400" class="tag" text-anchor="start">local · MIT</text>
-  <rect class="cellpill w" x="238.25" y="530.5" width="46" height="25" rx="12.5"/>
-  <text x="261.25" y="547.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="wt" text-anchor="middle">Low</text>
-  <rect class="cellpill w" x="296.75" y="530.5" width="46" height="25" rx="12.5"/>
-  <text x="319.75" y="547.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="wt" text-anchor="middle">Low</text>
+  <rect class="cellpill m" x="238.25" y="530.5" width="46" height="25" rx="12.5"/>
+  <text x="261.25" y="547.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="mt" text-anchor="middle">Mid</text>
+  <rect class="cellpill m" x="296.75" y="530.5" width="46" height="25" rx="12.5"/>
+  <text x="319.75" y="547.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="mt" text-anchor="middle">Mid</text>
   <rect class="cellpill m" x="355.25" y="530.5" width="46" height="25" rx="12.5"/>
   <text x="378.25" y="547.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="mt" text-anchor="middle">Mid</text>
   <rect class="cellpill s" x="413.75" y="530.5" width="46" height="25" rx="12.5"/>
@@ -225,13 +230,13 @@
   <text x="712.0" y="539" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="700" class="good" text-anchor="start">Strong: </text>
   <text x="754.0" y="539" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Fastest 24.4 s; MIT, no threshold</text>
   <text x="712.0" y="555" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="700" class="bad" text-anchor="start">Gap: </text>
-  <text x="738.25" y="555" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Weakest expert scores 2.95 / 2.42</text>
+  <text x="738.25" y="555" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Weaker expert listening; mid song quality</text>
   <line class="sep" x1="32" y1="568" x2="968" y2="568"/>
   <text x="42" y="589" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" class="ink" text-anchor="start">Stable Audio 3 L / M</text>
   <text x="42" y="606" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.4" font-weight="400" class="tag" text-anchor="start">instrumental only · community/API</text>
   <text x="261.25" y="597.2" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" class="n" text-anchor="middle">—</text>
-  <rect class="cellpill m" x="296.75" y="580.5" width="46" height="25" rx="12.5"/>
-  <text x="319.75" y="597.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="mt" text-anchor="middle">Mid</text>
+  <rect class="cellpill s" x="296.75" y="580.5" width="46" height="25" rx="12.5"/>
+  <text x="319.75" y="597.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="st" text-anchor="middle">High</text>
   <text x="378.25" y="597.2" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" class="n" text-anchor="middle">—</text>
   <text x="436.75" y="597.2" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" class="n" text-anchor="middle">—</text>
   <text x="495.25" y="597.2" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" class="n" text-anchor="middle">—</text>
@@ -241,9 +246,9 @@
   <rect class="cellpill m" x="647.75" y="580.5" width="46" height="25" rx="12.5"/>
   <text x="670.75" y="597.3" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.0" font-weight="700" class="mt" text-anchor="middle">Mid</text>
   <text x="712.0" y="589" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="700" class="good" text-anchor="start">Strong: </text>
-  <text x="754.0" y="589" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Instrumental only; up to 6 min</text>
+  <text x="754.0" y="589" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Instrumental only; Music Arena No.2 (Medium)</text>
   <text x="712.0" y="605" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="700" class="bad" text-anchor="start">Gap: </text>
-  <text x="738.25" y="605" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">No vocals; $0.70/usable (API)</text>
+  <text x="738.25" y="605" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">No vocals; $0.70/usable; Large unlisted</text>
   <rect class="rowalt" x="31" y="618" width="938" height="50" rx="0"/>
   <line class="sep" x1="32" y1="618" x2="968" y2="618"/>
   <text x="42" y="639" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" class="ink" text-anchor="start">YuE2</text>
@@ -265,17 +270,19 @@
   <text x="712.0" y="639" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="700" class="good" text-anchor="start">Strong: </text>
   <text x="754.0" y="639" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">Best open-weights WSB 6.73; long songs</text>
   <text x="712.0" y="655" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="700" class="bad" text-anchor="start">Gap: </text>
-  <text x="738.25" y="655" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">CC BY-NC 4.0; not on AA</text>
+  <text x="738.25" y="655" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.6" font-weight="400" class="sub" text-anchor="start">CC BY-NC 4.0; not in Music Arena</text>
   <text x="30" y="692" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.6" font-weight="700" class="ink" text-anchor="start">Read it at a glance</text>
   <rect class="good" x="32" y="705" width="6" height="6" rx="3"/>
-  <text x="46" y="713" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.7" font-weight="400" class="sub" text-anchor="start">Top listening: Suno v6 / Mureka V9.6 (vocal and instrumental); the gap is money and API — Suno has no public API and charges $0.40–0.50 per download, Mureka PER 11.7%.</text>
+  <text x="46" y="713" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.7" font-weight="400" class="sub" text-anchor="start">Paid closed top tier: Suno v6 and Mureka V9.6 rank well in public expert summaries and WSB; the gaps are price and API — Suno has no public API and charges $0.40–0.50 per download,</text>
   <rect class="good" x="32" y="724.5" width="6" height="6" rx="3"/>
-  <text x="46" y="732.5" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.7" font-weight="400" class="sub" text-anchor="start">Local three: ACE-Step 1.5 (MIT + fastest 24.4 s, weakest expert scores) | ACE Music V1 Flash (coverage 0.967, revenue &lt; $500k) |</text>
-  <text x="46" y="752.0" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.7" font-weight="400" class="sub" text-anchor="start">MiniMax Music 3 (mean LCS 0.868, 139.8 s, revenue ≤ $20M).</text>
-  <rect class="accent" x="32" y="763.5" width="6" height="6" rx="3"/>
-  <text x="46" y="771.5" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.7" font-weight="400" class="sub" text-anchor="start">Specialists and no-go: Stable Audio 3 is instrumental only; Eleven Music offers inpainting at $1.23 per usable song;</text>
-  <text x="46" y="791.0" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.7" font-weight="400" class="sub" text-anchor="start">YuE2 tops open-weights WSB (6.73) but CC BY-NC; Lyria 3.5 is top-3 instrumental and cheap.</text>
-  <text x="30" y="819.5" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="8.1" font-weight="400" class="muted" text-anchor="start">Grades are relative tiers within each column, not one score; — means no public data or not applicable, not bad. Sources: AA (29 Dec 2026, ranks only), WildSongBench 12 Sep 2026, MusicJudge Dec 2026.</text>
-  <text x="30" y="834.0" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="8.1" font-weight="400" class="muted" text-anchor="start">Cost = cheapest official plan/API × 2.7 rerolls (Suno per downloaded song; local = power only, no hardware). * ACE Music V1 Flash WSB is vendor self-reported;</text>
-  <text x="30" y="848.5" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="8.1" font-weight="400" class="muted" text-anchor="start">Mureka row uses WSB Mureka 9 and MusicJudge V9.5; Stable Audio 3 cost from API $0.26 × 2.7; subscription equivalents assume full use.</text>
+  <text x="46" y="732.5" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.7" font-weight="400" class="sub" text-anchor="start">Mureka PER 11.7% (Mureka 9). ACE Music v1 has thin independent public data, so watch it; Lyria 3.5 is strong on instrumental and cheap.</text>
+  <rect class="accent" x="32" y="744.0" width="6" height="6" rx="3"/>
+  <text x="46" y="752.0" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.7" font-weight="400" class="sub" text-anchor="start">Local three: ACE-Step 1.5 (MIT + fastest 24.4 s; mid-table on Music Arena) | ACE Music V1 Flash (coverage 0.967, revenue &lt; $500k) |</text>
+  <text x="46" y="771.5" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.7" font-weight="400" class="sub" text-anchor="start">MiniMax Music 3 (mean LCS 0.868, 139.8 s, revenue ≤ $20M).</text>
+  <rect class="accent" x="32" y="783.0" width="6" height="6" rx="3"/>
+  <text x="46" y="791.0" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.7" font-weight="400" class="sub" text-anchor="start">Specialists and no-go: Stable Audio 3 Medium is No.2 on Music Arena instrumental (1333, open data); Eleven Music offers inpainting at $1.23 per usable song;</text>
+  <text x="46" y="810.5" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="9.7" font-weight="400" class="sub" text-anchor="start">YuE2 tops open-weights WSB (6.73) but is CC BY-NC; Lyria 3.5 is strong on instrumental with cheap plans.</text>
+  <text x="30" y="839.0" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="8.1" font-weight="400" class="muted" text-anchor="start">Grades are relative tiers per column, not one score; — = no public data or n/a. Data: Music Arena (CC BY 4.0, to 31 Jul 2026), WildSongBench (limited), GroovaScore (summary).</text>
+  <text x="30" y="853.5" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="8.1" font-weight="400" class="muted" text-anchor="start">Listening synthesises Music Arena Elo, WSB/GroovaScore conclusions and vendor material; our independent view, not an official leaderboard matrix. * vendor-reported or same-family proxy.</text>
+  <text x="30" y="868.0" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="8.1" font-weight="400" class="muted" text-anchor="start">Cost = cheapest official plan/API × 2.7 rerolls (Suno per download; local = power only); Mureka uses WSB Mureka 9 / GroovaScore V9.5; Stable Audio 3 Medium Music Arena Elo 1333±38.</text>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
   <title id="title">From leaderboards to a choice: five steps, one music model</title>
-  <desc id="desc">Leaderboards only shortlist; licence is the hard gate; cost is per usable song; your own prompts make the final call</desc>
+  <desc id="desc">Credible sources only shortlist; licence is the hard gate; cost is per usable song; your own prompts make the final call</desc>
   <style>
     .bg{fill:#faf7f9}.panel{fill:#ffffff;stroke:#d8d3ca}
     .ink{fill:#241c20}.sub{fill:#574850}.muted{fill:#6f5e66}.accent{fill:#9d4560}
@@ -19,28 +19,28 @@
   </style>
   <rect class="bg" width="1200" height="720" rx="18"/>
   <text x="44" y="50" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="27" font-weight="700" class="ink" text-anchor="start">From leaderboards to a choice: five steps, one music model</text>
-  <text x="44" y="82" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="400" class="sub" text-anchor="start">Leaderboards only shortlist; licence is the hard gate; cost is per usable song; your own prompts make the final call</text>
-  <text x="44" y="118" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700" class="ink" text-anchor="start">Four third-party leaderboards: who produces the scores</text>
+  <text x="44" y="82" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="400" class="sub" text-anchor="start">Credible sources only shortlist; licence is the hard gate; cost is per usable song; your own prompts make the final call</text>
+  <text x="44" y="118" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700" class="ink" text-anchor="start">Four credible source types: licence decides reuse</text>
   <rect class="chip chip-a" x="44" y="130" width="270" height="86" rx="12" stroke-width="2"/>
   <circle class="dot-a" cx="66" cy="155" r="6"/>
-  <text x="78" y="161" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700" class="ink" text-anchor="start">Artificial Analysis</text>
-  <text x="60" y="184" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.2" font-weight="400" class="sub" text-anchor="start">Blind Elo · 16 vocal / 21 instr. models</text>
-  <text x="60" y="204" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.2" font-weight="400" class="muted" text-anchor="start">No full reproduction · ranks quoted only</text>
+  <text x="78" y="161" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700" class="ink" text-anchor="start">Music Arena (CMU)</text>
+  <text x="60" y="184" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.2" font-weight="400" class="sub" text-anchor="start">CC BY 4.0 · reuse with credit</text>
+  <text x="60" y="204" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.2" font-weight="400" class="muted" text-anchor="start">9 vocal / 15 instr. · to 31 Jul 2026</text>
   <rect class="chip chip-b" x="328" y="130" width="270" height="86" rx="12" stroke-width="2"/>
   <circle class="dot-b" cx="350" cy="155" r="6"/>
-  <text x="362" y="161" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700" class="ink" text-anchor="start">WildSongBench</text>
-  <text x="344" y="184" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.2" font-weight="400" class="sub" text-anchor="start">192 Chinese + English prompts · 5 metrics</text>
-  <text x="344" y="204" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.2" font-weight="400" class="muted" text-anchor="start">Citable · reproducible</text>
+  <text x="362" y="161" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700" class="ink" text-anchor="start">AIME (2025)</text>
+  <text x="344" y="184" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.2" font-weight="400" class="sub" text-anchor="start">6,000 songs · 12 models (historical)</text>
+  <text x="344" y="204" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.2" font-weight="400" class="muted" text-anchor="start">audio CC BY 4.0 · prompts NC</text>
   <rect class="chip chip-c" x="612" y="130" width="270" height="86" rx="12" stroke-width="2"/>
   <circle class="dot-c" cx="634" cy="155" r="6"/>
-  <text x="646" y="161" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700" class="ink" text-anchor="start">MusicJudge / GroovaScore</text>
-  <text x="628" y="184" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.2" font-weight="400" class="sub" text-anchor="start">10,532 tracks · expert rating 1–5</text>
-  <text x="628" y="204" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.2" font-weight="400" class="muted" text-anchor="start">Citable paper</text>
+  <text x="646" y="161" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700" class="ink" text-anchor="start">WSB / GroovaScore</text>
+  <text x="628" y="184" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.2" font-weight="400" class="sub" text-anchor="start">limited citation only · no full tables</text>
+  <text x="628" y="204" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.2" font-weight="400" class="muted" text-anchor="start">no open licence / non-commercial</text>
   <rect class="chip chip-d" x="896" y="130" width="270" height="86" rx="12" stroke-width="2"/>
   <circle class="dot-d" cx="918" cy="155" r="6"/>
-  <text x="930" y="161" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700" class="ink" text-anchor="start">SongEval</text>
-  <text x="912" y="184" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.2" font-weight="400" class="sub" text-anchor="start">2,399 songs · 5 aesthetic axes</text>
-  <text x="912" y="204" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.2" font-weight="400" class="muted" text-anchor="start">CC BY-NC-SA · cite only</text>
+  <text x="930" y="161" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14.580645161290322" font-weight="700" class="ink" text-anchor="start">AA / SongEval / SongBench</text>
+  <text x="912" y="184" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.2" font-weight="400" class="sub" text-anchor="start">AA: link out only, no reproduction</text>
+  <text x="912" y="204" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.2" font-weight="400" class="muted" text-anchor="start">SongEval / SongBench: cite only</text>
   <text x="44" y="246" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700" class="ink" text-anchor="start">Five steps</text>
   <rect class="panel" x="44" y="258" width="214" height="292" rx="14" stroke-width="1.5"/>
   <circle class="dot-c" cx="72" cy="288" r="17"/>
@@ -75,15 +75,15 @@
   <rect class="panel" x="496" y="258" width="214" height="292" rx="14" stroke-width="1.5"/>
   <circle class="dot-a" cx="524" cy="288" r="17"/>
   <text x="524" y="295" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" class="num" text-anchor="middle">3</text>
-  <text x="548" y="295" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700" class="ink" text-anchor="start">Read the scores</text>
+  <text x="548" y="295" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="700" class="ink" text-anchor="start">Read credible scores</text>
   <line class="rule" x1="512" y1="316" x2="694" y2="316"/>
-  <text x="512" y="346" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.4" font-weight="400" class="sub" text-anchor="start">AA: listening Elo</text>
+  <text x="512" y="346" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.4" font-weight="400" class="sub" text-anchor="start">Music Arena: public Elo</text>
   <line class="rule" x1="512" y1="358" x2="694" y2="358"/>
   <text x="512" y="388" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.4" font-weight="400" class="sub" text-anchor="start">WSB: song quality + prompt</text>
   <line class="rule" x1="512" y1="400" x2="694" y2="400"/>
   <text x="512" y="430" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.4" font-weight="400" class="sub" text-anchor="start">WSB PER: phoneme error</text>
   <line class="rule" x1="512" y1="442" x2="694" y2="442"/>
-  <text x="512" y="472" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.4" font-weight="400" class="sub" text-anchor="start">MusicJudge: expert taste</text>
+  <text x="512" y="472" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.4" font-weight="400" class="sub" text-anchor="start">Expert summaries: qualitative</text>
   <line class="rule" x1="512" y1="484" x2="694" y2="484"/>
   <text x="512" y="514" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.4" font-weight="400" class="sub" text-anchor="start">Auto scores only shortlist</text>
   <text x="716.0" y="408" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" class="muted" text-anchor="middle">›</text>
@@ -123,9 +123,9 @@
   <text x="60" y="655.5" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.6" font-weight="400" class="sub" text-anchor="start">Steady diction: ACE Music V1 Flash (&lt; $500k)</text>
   <text x="60" y="674.0" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.6" font-weight="400" class="sub" text-anchor="start">Top mean LCS: MiniMax Music 3 (≤ $20M)</text>
   <rect class="soft-b" x="612" y="590" width="552" height="92" rx="12" stroke-width="2"/>
-  <text x="628" y="615" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" class="ink" text-anchor="start">Cloud leaders (AA, as of 29 Dec 2026)</text>
-  <text x="628" y="637.0" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.6" font-weight="400" class="sub" text-anchor="start">Vocals: Mureka V9.6 · ACE Music v1 · Suno v6</text>
-  <text x="628" y="655.5" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.6" font-weight="400" class="sub" text-anchor="start">Instrumental: Suno v6 · Mureka V9.6</text>
-  <text x="628" y="674.0" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.6" font-weight="400" class="sub" text-anchor="start">API per song: Lyria 3.5 $0.08 · ACE $0.12 · Mureka $0.15</text>
-  <text x="44" y="704" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.2" font-weight="400" class="muted" text-anchor="start">Numbers and prices as of 29 Dec 2026 · AA terms allow only brief ranked citation · WSB / MusicJudge quoted with attribution · boards move monthly, re-check before use</text>
+  <text x="628" y="615" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" class="ink" text-anchor="start">Cloud top tier (public-data view)</text>
+  <text x="628" y="637.0" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.6" font-weight="400" class="sub" text-anchor="start">Mureka V9.6 · Suno v6: top listening tier</text>
+  <text x="628" y="655.5" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.6" font-weight="400" class="sub" text-anchor="start">ACE Music v1: thin public data, watch</text>
+  <text x="628" y="674.0" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="11.6" font-weight="400" class="sub" text-anchor="start">API: Lyria 3.5 $0.08 · ACE $0.12 · Mureka $0.15</text>
+  <text x="44" y="704" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="12.2" font-weight="400" class="muted" text-anchor="start">Data and prices as of 30 Dec 2026 · Music Arena CC BY 4.0 with credit · WSB / GroovaScore limited citation, no table reproduction · AA linked only · boards move monthly</text>
 </svg>
