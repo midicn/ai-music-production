@@ -25,6 +25,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页介绍在线分离服务，证据来自官方常见问题、服务条款与可复算的上传导出核对；普通贝斯 MIDI 不是从混音分离的音频，不能证明分离效果或上传政策，故用流程图与清单而非曲目试听。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +95,10 @@ example_basis: "本页介绍在线分离服务，证据来自官方常见问题�
 ## 版本、许可与替代
 
 证据口径：官方声明只取官方常见问题与条款当前文字，编辑推断只给使用建议，本页不声称已对当前版本做实测；价格、许可与隐私状态核验日 2026-11-28。上传内容的所有权、保留与删除、是否用于训练、产出商用与再分发都要按官方条款核对，训练数据未公开；平台许可不等于著作权，也不等于不侵权。替代：要离线、批量、可复现换 [Demucs 系分轨模型](../model-demucs/)；要把分离与修复放在一个工程里换 [iZotope 的 AI 助手](../model-izotope-ai/)；只修对白不拆音乐换 Adobe Enhance。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:sample-clearance]]、[[instrument:popular-voice]]。
 :::
 
 ::: en
@@ -157,4 +165,8 @@ Take a three-minute song you are allowed to process and complete one separation 
 ## Version, licence and alternatives
 
 Evidence key: official statements here are limited to current FAQ and terms text, editorial inferences are advice only, and no fresh hands-on test of the current version is claimed; price, licence and privacy states were verified on 2026-11-28. Ownership of uploads, retention and deletion, model training, commercial output and redistribution must all be checked against official terms, and training data is not disclosed; a platform licence is not copyright ownership and not a guarantee of non-infringement. Alternatives: [Demucs separation models](../model-demucs/) for offline, batch and reproducible runs; [iZotope Assistants](../model-izotope-ai/) when separation and repair belong in one project; Adobe Enhance when you only need dialogue cleaned.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:sample-clearance]], [[instrument:popular-voice]].
 :::

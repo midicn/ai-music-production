@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Dynamics（Oxford University Press），用于核对力度层级与配器关系
   - Walter Piston, Orchestration（W. W. Norton, 1955），用于核对强弱对比在乐队中的实现方式
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Dynamic%20Contrast · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -83,6 +86,10 @@ updated: 2026-12-18
 每次练习留一份落差图：横轴是段落，纵轴分别写音区、层数与响度，三个落差点用竖向标记连起来。回放时在标记处暂停，确认听到的是层数的进出而不是推子的跳动。隔一天再听一遍，如果标记处仍然清楚，落差才成立。把这份图随工程一起存档，下一轮修改时用它核对谁动了哪一层；若只动了推子，就在图上标出来并退回配器重做。
 
 复核时把落差图与波形叠在一起看：每个竖向标记处，波形密度或低频宽度应当有可见变化，若只有推子曲线动了而波形没变，说明落差还是靠音量。把三次练习的落差图并排，比较自己是否总在同一段落用同一种手法，必要时换一种配器动作。每次只改一处，改完隔一天再听，标记处仍清楚才算过。把成品与参考曲在同等响度下交替播放，确认弱段没有被人声或环境噪声填满，强段的低频没有挤成一片。若参考曲的落差靠配器完成，就在自己的图上标出对应层，逐层核对进出位置。图与对照版一起归档，下一轮直接按图复盘。每次复核只改动图上标记的那一处，改完把新图与旧图并排，确认其余段落没有跟着变。若两图的落差分布明显不同，先查是不是误动了推子，再决定是否继续。记录归档时附上当天的听感备注，隔周回看能看出判断有没有漂移。
+
+## 相关条目
+
+进一步对照：[[glossary:dynamics]]、[[glossary:crescendo]]、[[instrument:timpani]]、[[period:classical]]。
 :::
 
 ::: en
@@ -138,4 +145,8 @@ The first failure is one level throughout, so the climax vanishes; flatten the w
 ## Practice and acceptance criteria
 
 Practise on a song with three clear section changes, draw the drops using the five steps and realise them with orchestration only. Acceptance has three conditions: with the meter covered, you can still name the dynamic order of the three sections; zero all volume automation and the drops remain audible; on a small phone speaker the soft passage is not mush and the loud one is not crushed. If all three hold, the contrast comes from orchestration rather than faders. If one fails, return to that step and change layers and register before touching level.
+
+## Related entries
+
+See also: [[glossary:dynamics]], [[glossary:crescendo]], [[instrument:timpani]], [[period:classical]].
 :::

@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论把乐器角色与声音目标写入提示，需要对照具体生成器说明和配器方法；固定 MIDI 没有执行这些提示，不能证明模型遵守乐器分工。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +90,10 @@ example_basis: "本页讨论把乐器角色与声音目标写入提示，需要�
 ## 练习与验收标准
 
 选一段八小节的虚拟铺底，写一张三层织体表与一条完整提示，再生成一次并逐项验收。验收标准是：主奏、支撑、装饰三层各有乐器、音区、力度与进入点；比重用相对说法；留白明确写出小节范围；没有「丰富」「温暖」这类空形容词；每轮只改一个变量；模型版本与提示文本已记录；验收结论逐行对照三层表；结尾说明具体语法以工具当前版本为准并写明核验日期。做到这些，你写的才是可执行的配器描述，而不是一份乐器名单。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:register]]、[[instrument:violin]]。
 :::
 
 ::: en
@@ -153,4 +161,8 @@ Four of five rows turn adjectives into executable descriptions; the fifth stays 
 ## Exercise and acceptance criteria
 
 Take a fictional eight-bar underscore, write a three-layer table and one full prompt, then generate once and verify item by item. Pass when lead, support and decorative layers each specify instrument, register, dynamic and entry; weight uses relative wording; silence names its bar range; no empty adjectives remain; one variable changed per round; model version and prompt text are recorded; verification follows the three-layer table row by row; and the closing note states that syntax depends on the current tool version with a verification date. Then you have written executable instrumentation, not an instrument list.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:register]], [[instrument:violin]].
 :::

@@ -23,8 +23,11 @@ sources:
   - SFZ Format 规范，loop_start、loop_end 与 loop_mode 的定义（公开规范）。
   - Native Instruments Kontakt 手册，Wave Editor 的循环与交叉淡化（官方文档）。
   - Ken C. Pohlmann, Principles of Digital Audio，采样回放与接缝。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Finding%20Sample%20Loop%20Points · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -110,6 +113,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["C3","G3","C4","E4"],"label":"风琴长音里的接缝","label_en":"A seam inside an organ sustain","hint":"听长音是否平稳；循环接缝只在采样器反复播放同一段时出现","hint_en":"Hear whether the sustain stays steady; a loop seam appears only when a sampler repeats the same region"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:sampler]]、[[glossary:timbre]]、[[instrument:samplers]]。
 :::
 
 ::: en
@@ -195,4 +202,8 @@ Exercise four: compare a whole-cycle loop with one a few samples off on the same
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["C3","G3","C4","E4"],"label":"A seam inside an organ sustain","label_en":"A seam inside an organ sustain","hint":"Hear whether the sustain stays steady; a loop seam appears only when a sampler repeats the same region","hint_en":"Hear whether the sustain stays steady; a loop seam appears only when a sampler repeats the same region"}
 ```
+
+## Related entries
+
+See also: [[glossary:sampler]], [[glossary:timbre]], [[instrument:samplers]].
 :::

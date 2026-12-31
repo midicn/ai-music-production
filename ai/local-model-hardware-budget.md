@@ -21,6 +21,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "本页核对本地推理的硬件与运维投入，需要按模型要求、实测资源占用和同一周期账单比较；普通曲目试听不能证明显存够用或成本更低，因此以模型文档、环境记录与核算步骤为证据，不用曲目试听。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

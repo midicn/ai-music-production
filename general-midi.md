@@ -24,6 +24,10 @@ sources:
   - 通用 MIDI 一级规范对音色表与通道的约定——依据来自 MMA 公开规范。
   - GM 2 增加的音色库与控制器，对照通用 MIDI 规范整理。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -112,6 +116,10 @@ GM 规定兼容行为与音色名称，不规定具体采样或音质。这里�
 练习三：把一份文件的音色编号在 0–127 与 1–128 两种写法间转换，并回放对照。验收标准是你能在说明中写清所用写法，且转换后音色类别不变。
 
 完成这三步后，你应该能用消息层面的判据判断 GM 兼容性，而不是凭设备外观或音色名。做不到时，回到排查表按顺序重来。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[instrument:drum-kit]]、[[glossary:velocity]]。
 :::
 
 ::: en
@@ -201,4 +209,8 @@ Exercise two: check the drum note channel and key range and play the file on a G
 Exercise three: convert a file's program numbers between 0–127 and 1–128 and compare playback. You pass when you can state the convention in the delivery note and the sound family stays the same after conversion.
 
 After these three, you should judge GM compatibility by messages rather than by device appearance or sound names. If you cannot, go back to the check table in order.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[instrument:drum-kit]], [[glossary:velocity]].
 :::

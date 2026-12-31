@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Texture（Oxford University Press），用于核对织体分类
   - Wallace Berry, Structural Functions in Music（Prentice-Hall, 1976），用于核对层次与音区的关系
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Texture%20Layers · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -90,6 +93,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：给一段四重奏标出此刻有几层在动。验收：能为每层写出一句功能，而不是列出乐器名。练习二：把两条功能重复的轨并成一条。验收：织体变松而功能没有丢。练习三：把一层和声从旋律的换气点移到长音上。验收：旋律轮廓能记住，且两层不再互相盖住。练习四：用管风琴圣咏的两层与游戏管弦的多层对照。验收：能说明层数不是丰富的度量，让路才是。四项全过，才说明你能把织体当成可数的功能分配，而不是轨道数量的堆积。
+
+## 相关条目
+
+进一步对照：[[glossary:texture]]、[[glossary:doubling]]、[[instrument:cello]]、[[period:classical]]。
 :::
 
 ::: en
@@ -156,4 +163,8 @@ Case one: the opening of Beethoven's String Quartet No. 15, where four instrumen
 ## Exercises and acceptance criteria
 
 Exercise one: mark how many layers move in a quartet passage. Pass: you can write one function per layer rather than a list of instruments. Exercise two: merge two tracks with the same function. Pass: the texture loosens without losing the job. Exercise three: move a harmony layer off the melody's breathing point onto long notes. Pass: the melody's contour is memorable and the two no longer cover each other. Exercise four: compare the two-layer organ chorale with the layered game cue. Pass: you can say that layer count is not a measure of richness, but yielding is. Pass all four and you can treat texture as countable functional allocation rather than a pile of tracks.
+
+## Related entries
+
+See also: [[glossary:texture]], [[glossary:doubling]], [[instrument:cello]], [[period:classical]].
 :::

@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Register（Oxford University Press），用于核对音区与音色差异
   - Nikolai Rimsky-Korsakov, Principles of Orchestration（Dover, 1964），用于核对乐器音区与配器判断
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Register%20Planning · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -92,6 +95,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：为一个短主题写出三种音区方案并说明各自重量。验收：能说清为什么乐器最有把握的音区优先。练习二：在低音与旋律之间尝试不同空档，听和声站位的变化。验收：能指出留出八度以上空档时骨架更清楚。练习三：把同一段主歌与副歌分别安排窄音区与上下扩张，比较抬升感。验收：能说明扩张比单纯加音量更自然。三项全过，才说明你能把音区安排当成可听查的空间布局，而不是凭手感堆音符。
+
+## 相关条目
+
+进一步对照：[[glossary:range]]、[[glossary:tessitura]]、[[glossary:register]]、[[instrument:organ]]。
 :::
 
 ::: en
@@ -160,4 +167,8 @@ Case one, musicnet-000067: a string quartet with the first violin and double bas
 ## Exercises and acceptance criteria
 
 Exercise one: write three register options for a short theme and describe each one's weight. Pass: you can say why the instrument's secure register comes first. Exercise two: try different gaps between bass and melody and listen to how the harmony seats itself. Pass: you can point out that a gap of an octave or more makes the skeleton clearer. Exercise three: arrange the same verse and chorus with a narrow register and with upward-and-downward expansion, then compare the lift. Pass: you can explain why expansion feels more natural than simply adding volume. Pass all three and you can treat register planning as an audible, checkable layout rather than stacking notes by feel.
+
+## Related entries
+
+See also: [[glossary:range]], [[glossary:tessitura]], [[glossary:register]], [[instrument:organ]].
 :::

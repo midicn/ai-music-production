@@ -30,8 +30,11 @@ instances:
 sources:
   - 产品线、OPUS 引擎与 iLok 授权方式，对照厂商公开页面整理。
   - 订阅与买断的条款差异（厂商授权说明）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=EastWest%20Hollywood%20Orchestra · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -109,6 +112,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Brass Section","synth":"brass","phrase":["C3","G3","C4","E4","G4"],"label":"好莱坞式铜管的重音","label_en":"A Hollywood brass accent","hint":"先听厅堂与近场的比例，再想预告片里这一下要不要更干","hint_en":"Hear the room against the close mic, then decide whether the trailer hit needs to be drier"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:sampler]]、[[instrument:choir-scoring]]、[[instrument:timpani]]。
 :::
 
 ::: en
@@ -186,4 +193,8 @@ Close with four sentences. What it is: the specific job this page helps with, no
 ```audiolab
 {"type":"instrument","gm":"Brass Section","synth":"brass","phrase":["C3","G3","C4","E4","G4"],"label":"好莱坞式铜管的重音","label_en":"A Hollywood brass accent","hint":"先听厅堂与近场的比例，再想预告片里这一下要不要更干","hint_en":"Hear the room against the close mic, then decide whether the trailer hit needs to be drier"}
 ```
+
+## Related entries
+
+See also: [[glossary:sampler]], [[instrument:choir-scoring]], [[instrument:timpani]].
 :::

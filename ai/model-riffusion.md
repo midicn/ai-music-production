@@ -30,6 +30,10 @@ sources:
   - https://github.com/riffusion/riffusion-hobby
   - https://riffusion.com/
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +90,10 @@ Riffusion 这个名称曾用于频谱图扩散生成音频的开源项目，也�
 ## 练习与验收标准
 
 用三段 C1 曲目各做一次流程对照，交付版本记录、参数表、伪影与接缝记录表、工程对齐测试表。验收标准是：写明仓库版本、权重与采样参数；三组实例各有具体检查理由；伪影与瞬态标到时间点；首尾接缝单独试听；候选放进工程后核对速度与调性；许可按具体项目与核验日记录；结论只针对当前模型与参数，不写跨代排名。做到这些，你比较的是可复现的流程，而不是一个名称跨代的模糊印象。
+
+## 相关条目
+
+进一步对照：[[glossary:sampler]]、[[glossary:tempo]]、[[instrument:electronic-drums]]。
 :::
 
 ::: en
@@ -142,4 +150,8 @@ Use a fixed-note bass phrase as a reference and run two sampling settings for th
 ## Exercise and acceptance criteria
 
 Run one process comparison on each of the three C1 tracks. Submit version records, parameter tables, artifact and seam logs, and session-alignment tests. Pass when repository version, weights and sampling settings are written down; each of the three instances has a concrete reason; artifacts and transients carry time points; loop seams are auditioned separately; candidates are checked for tempo and key in a session; licences are recorded per project with a verification date; and the conclusion applies only to the current model and settings rather than a cross-generation ranking. Then you are comparing a reproducible process, not a vague impression across a name that spans generations.
+
+## Related entries
+
+See also: [[glossary:sampler]], [[glossary:tempo]], [[instrument:electronic-drums]].
 :::

@@ -23,6 +23,10 @@ sources:
   - Pohlmann, Principles of Digital Audio, sampling and conversion chapters.
   - 转换器滤波模式与时钟的差异（厂商公开技术文档）。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

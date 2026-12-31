@@ -23,7 +23,6 @@ instances:
 sources:
   - 各类 DAW 的编辑模型与时间线结构——依据来自软件文档。
   - 录音、配乐与现场流程的差异，对照音乐制作流程资料整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Choosing%20a%20DAW%20by%20Workflow · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: guide
 tool_vendor: —
 tool_form: 流程
@@ -32,6 +31,10 @@ tool_price: 不适用
 tool_jobs: [选型, 对比]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -117,6 +120,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q e e q q e e","bpm":100,"label":"一个循环里的两种密度","label_en":"Two densities inside one loop","hint":"先听四拍，再想第二小节加进来的是鼓还是和声","hint_en":"Hear the four beats, then decide whether drums or harmony enter in the second bar"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:midi-protocol]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -202,4 +209,8 @@ Close with four sentences. What it is: the specific job this page helps with, no
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q e e q q e e","bpm":100,"label":"Two densities inside one loop","label_en":"Two densities inside one loop","hint":"Hear the four beats, then decide whether drums or harmony enter in the second bar","hint_en":"Hear the four beats, then decide whether drums or harmony enter in the second bar"}
 ```
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:midi-protocol]], [[instrument:drum-kit]].
 :::

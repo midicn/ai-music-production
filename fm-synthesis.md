@@ -21,8 +21,11 @@ instances:
 sources:
   - John Chowning, The Synthesis of Complex Audio Spectra by Means of Frequency Modulation.
   - Gordon Reid, Sound On Sound Synth Secrets.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=FM%20Synthesis · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -92,6 +95,10 @@ updated: 2026-12-18
 练习三：找一处听起来像颤音的 FM 预设，只改调制频率与指数去修正。验收标准是能说明颤音与 FM 的区别，并给出修正前后的一句对比。
 
 练习四：把指数固定在低值，只改比值，分别在一比一、一比二与非整数比上写下听感。验收标准是能区分边带落在谐波上与落在谐波之间的两种音色。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[instrument:dx7-fm]]、[[period:modern]]。
 :::
 
 ::: en
@@ -162,4 +169,8 @@ Exercise two: compare electric piano and bells on oga-000211 and decide which so
 Exercise three: find an FM preset that sounds like vibrato and fix it using modulation frequency and index only. The acceptance criterion is explaining vibrato versus FM, plus one sentence of comparison before and after.
 
 Exercise four: fix the index at a low value and change only the ratio, writing down what you hear at one to one, one to two and one non-integer ratio. The acceptance criterion is distinguishing sidebands on harmonics from sidebands between harmonics.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[instrument:dx7-fm]], [[period:modern]].
 :::

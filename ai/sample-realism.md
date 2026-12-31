@@ -20,6 +20,10 @@ sources:
   - https://www.native-instruments.com/en/products/komplete/samplers/kontakt/
   - https://www.ableton.com/en/live-manual/12/
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -89,6 +93,10 @@ updated: "2026-11-28"
 ## 练习与验收标准
 
 选一段八小节乐句，用三条 C1 曲目做对照，交付一份轮替与力度层设置表、一张连奏与释放记录，以及一次人性化参数检查。验收标准是：同一音连打八次听不出重复；力度扫一遍没有换乐器的感觉；连奏重叠与释放段按乐器设定；不同音区过渡无断层；人性化参数写进工程并可复现；拍点没有被推乱；失败能归到轮替、力度、连奏或过度人性化中的一类；浏览器合成练习只当示意，不作模型输出证据。做到这些，你还原的是演奏差异，而不是给完美的重复加了一层混响。
+
+## 相关条目
+
+进一步对照：[[glossary:velocity]]、[[glossary:sampler]]、[[glossary:legato]]。
 :::
 
 ::: en
@@ -158,4 +166,8 @@ Below, compare a browser-synthesized phrase against a sampled approximation on t
 ## Exercise and acceptance criteria
 
 Take an eight-bar passage, run the comparison against the three C1 tracks, and submit a round-robin and velocity-layer table, a legato and release record, and a humanisation check. Pass when eight repeated hits reveal no single take; a velocity sweep gives no identity change; legato overlap and releases follow the instrument; registers cross without a step; humanisation parameters are saved and reproducible; the beat was not displaced; and each failure is classified as round robin, velocity, legato or over-humanisation. The browser exercise counts only as an illustration, never as model-output evidence. Then you have restored playing variation rather than adding reverb to a perfect repetition.
+
+## Related entries
+
+See also: [[glossary:velocity]], [[glossary:sampler]], [[glossary:legato]].
 :::

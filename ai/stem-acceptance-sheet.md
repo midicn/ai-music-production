@@ -17,6 +17,10 @@ instances:
   - "groove-000007 | 不同速度的鼓组用于比较拍点间隔，不能据此推断音频尾音 | A different-tempo drum part for comparing beat spacing, not for judging audio tails"
   - "mutopia-000622 | 声乐与钢琴声部可说明分组内容；符号谱例不证明分离质量 | Voice and piano parts illustrate grouped content; notation does not prove separation quality"
 sources: ["https://docs.acestudio.ai/project/file-management/export-files", "https://help.ableton.com/hc/en-us/articles/22998838817820-Committing-Audio-in-Live"]
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh

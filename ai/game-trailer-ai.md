@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论游戏预告片的画面落点与音乐交付，需要对真实画面版本、时间线和使用权检查；普通 MIDI 试听没有影片同步或正式授权证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -79,6 +83,10 @@ example_basis: "本页讨论游戏预告片的画面落点与音乐交付，需�
 ## 练习与验收标准
 
 取一段带时间码的预告片画面，完成一个九十秒 cue 和三个裁切版本。交付时间码表、工程、四个导出文件与权利核验记录。验收标准是：每个 hit point 都有时间码且音乐落点在其上；三段用加层与留白连接而非硬切；主题只在爆发段完整出现一次；四个版本都保住 logo hit 与主题出现；速度与调性一致；尾巴未拖进下一镜头；场景与素材的使用范围有核验日期。做到这些，预告片音乐才是按画面组织的交付，而不是贴上去的一首曲子。落点相邻的短版做法见[短视频音乐](../music-for-short-form/)。
+
+## 相关条目
+
+进一步对照：[[glossary:cue]]、[[glossary:sync-license]]、[[glossary:tempo]]。
 :::
 
 ::: en
@@ -139,4 +147,8 @@ When cutting versions, protect the logo hit at 1:00 and the theme statement firs
 ## Exercise and acceptance criteria
 
 Take a picture sequence with timecode and produce one ninety-second cue plus three cut versions. Submit a timecode table, a session, four exports and a rights check. Pass when every hit point has a timecode and the music lands on it; sections join by layering and space rather than hard cuts; the theme states in full once in the release; all four versions keep the logo hit and theme statement; tempo and key are consistent; no tail bleeds into the next shot; and the usage scope of scenes and material has a verification date. Then the music is a picture-organised delivery rather than a pasted song. For adjacent short-form cuts see [music for short form](../music-for-short-form/).
+
+## Related entries
+
+See also: [[glossary:cue]], [[glossary:sync-license]], [[glossary:tempo]].
 :::

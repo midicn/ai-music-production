@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论交互层与过渡条件，需要对照引擎事件文档并测试实际多层音频资产；单个曲库 MIDI 不含独立层开关，不能证明运行时分层与切换，因此用可核查的资产规格、操作步骤与自绘图说明，不以曲目试听或合成音作证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -81,6 +85,10 @@ example_basis: "本页讨论交互层与过渡条件，需要对照引擎事件�
 ## 练习与验收标准
 
 做一个八小节、四到六层的循环场景，按上面八步导出并交付说明，附单独听与叠加听各一份记录。验收标准是：按功能分层；各层采样率、位深、起点与长度一致；循环点与尾音写明；层间电平差有记录；命名含项目、状态、层名、BPM、调性与版本；每层单独听成立且叠加不打架；失败能归到层内容、电平、循环点或命名中的一类。做到这些，交付的才是引擎能用的资产，而不是一首好听却拆不开的混音。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:daw]]。
 :::
 
 ::: en
@@ -143,4 +151,8 @@ Record tool capability in three categories: official statements come from engine
 ## Exercise and acceptance criteria
 
 Build an eight-bar, four-to-six-layer loop, export it through the eight steps with a mapping note, and attach one solo-listening record and one stacked-listening record. Pass when layers are split by function; sample rate, bit depth, start and length match across layers; loop points and tails are stated; level differences are recorded; names carry project, state, layer, BPM, key and version; every layer stands alone and fits when stacked; and each failure is classified as layer content, level, loop point or naming. Then you have delivered something the engine can actually use, not a nice mix that cannot be taken apart.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:daw]].
 :::

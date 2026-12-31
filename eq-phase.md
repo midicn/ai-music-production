@@ -25,6 +25,10 @@ sources:
   - Zölzer, DAFX.
 updated: 2026-12-18
 order: 440
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -116,6 +120,10 @@ EQ既改变幅度响应，也可能改变相位响应。影响是否可闻、是
 练习三：在一处陡峭的线性相位修正上检查前振铃是否可闻，再用更缓的修正重做。验收标准是你能说明前振铃是否出现与滤波形状、低频分辨率和素材有关，而不是一概而论。
 
 完成这三步后，面对新的多轨素材你应该先问对齐了没有、独听是否也成立，再讨论相位模式。如果第一反应仍是某一次低频提升让音头错位，回到排查表从处理延迟重新走一遍。
+
+## 相关条目
+
+进一步对照：[[glossary:eq]]、[[glossary:phase]]、[[glossary:phase-check]]。
 :::
 
 ::: en
@@ -208,4 +216,8 @@ Exercise two: make one narrow correction and compare solo with summed. You pass 
 Exercise three: on a steep linear-phase correction, check whether pre-ringing is audible, then redo with a gentler correction. You pass when you can state that pre-ringing depends on filter shape, low-frequency resolution and material rather than treating it as inevitable.
 
 With these done, a new multitrack should first prompt whether things are aligned and whether solo shows the same effect, before phase mode enters the discussion. If your first thought is still that one bass lift shifted the attack, go back to the check table and start from latency.
+
+## Related entries
+
+See also: [[glossary:eq]], [[glossary:phase]], [[glossary:phase-check]].
 :::

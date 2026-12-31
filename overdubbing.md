@@ -21,8 +21,11 @@ instances:
 sources:
   - Huber and Runstein, Modern Recording Techniques, overdubbing and cue-mix chapters
   - AES Convention paper on latency and timing in layered studio performance
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Overdubbing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -93,6 +96,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：用 groove-000545 先录一条鼓基准，再叠一件乐器。验收：能说清基准轨同时提供了节拍与和声，并指出第二遍的音头是否贴住。练习二：在 openscore-000818 上分别用先钢琴后人声、先人声后钢琴两种顺序叠录。验收：能说明叠录顺序如何改变呼吸，而不是只说哪一种更好听。练习三：把缓冲区设在 64 至 128 采样的起点区间外再录一遍，比较拖拽感。验收：能指出延迟如何让人越弹越晚，并说明为什么数字只是起点。练习四：在 mutopia-000234 上逐部叠完四声部，每叠一部都单独合听。验收：能区分更厚与一片模糊的宽，并给出重录哪一遍的判断依据。四项全过，才说明你能把叠录当成可核查的录音决定。
+
+## 相关条目
+
+进一步对照：[[glossary:headphone-mix]]、[[glossary:latency]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ Case one, groove-000545, where the kit is recorded first as the reference and la
 ## Exercises and acceptance criteria
 
 Exercise one: record a drum reference on groove-000545 and overdub one instrument. Pass: you can state that the reference carries both pulse and harmony, and say whether the second attack lands with it. Exercise two: on openscore-000818, overdub piano-then-vocal and vocal-then-piano. Pass: you can explain how order changes the breathing rather than just saying which sounds better. Exercise three: record once with the buffer outside the 64-to-128-sample starting range and compare the drag. Pass: you can say how latency makes you play later and why the number is a starting point. Exercise four: build all four parts of mutopia-000234 part by part, summing the recorded parts after each. Pass: you can tell weight from blurry width and name which pass needs re-recording. Pass all four and you can treat overdubbing as a checkable recording decision.
+
+## Related entries
+
+See also: [[glossary:headphone-mix]], [[glossary:latency]], [[instrument:voice]].
 :::

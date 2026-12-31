@@ -21,8 +21,11 @@ instances:
 sources:
   - 响度战争的年代与流媒体响度归一的背景（公开行业报道）。
   - 压缩与限幅对动态范围的影响，参考音频工程惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Loudness%20War · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +89,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：取一段有强弱落差的节目，做保留落差与压平落差两版，匹配响度后列出三处听感差异。练习二：在同一段鼓循环上比较两种限幅量，写出军鼓音头从哪一步开始变钝。练习三：把一段极弱奏作为检查点，记录它在两版中的可辨程度。验收标准是：能说明动态范围如何被压缩与限幅消耗；能解释流媒体归一只衰减增益、不恢复动态；能给出一套从混音到母带的取舍流程；看到更响就是更好的说法时，能指出第一耳效应这个前提。四项都做到，这一节就算读完。
+
+## 相关条目
+
+进一步对照：[[glossary:lufs]]、[[glossary:headroom]]、[[glossary:compressor]]。
 :::
 
 ::: en
@@ -149,4 +156,8 @@ Treating loudness as quality, flatter as steadier, and normalisation as somethin
 ## Practice and acceptance criteria
 
 Practice one: take a programme with real contrast, make a contrast-preserving and a flattened version, and list three differences at matched loudness. Practice two: compare two limiting amounts on the same drum loop and write down at which step the snare attack dulls. Practice three: use an extreme pianissimo as a check point and record how audible it is in both versions. Acceptance: you can explain how compression and limiting consume dynamic range; you can explain that normalisation only attenuates gain and does not restore dynamics; you can describe a decision order from mix to master; and when someone claims louder is better, you can name the first-listen effect as its premise. All four mean this section is done.
+
+## Related entries
+
+See also: [[glossary:lufs]], [[glossary:headroom]], [[glossary:compressor]].
 :::

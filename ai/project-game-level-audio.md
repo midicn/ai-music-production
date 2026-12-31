@@ -28,6 +28,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "引擎里能不能用，证据是事件映射、循环接缝、离线与长时运行记录，不是展示版听感；本页用一条九十秒关卡的九件资产贯穿需求到验收，让第三方按同一份映射表复核。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

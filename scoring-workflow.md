@@ -21,8 +21,11 @@ instances:
 sources:
   - Davis, Richard，Complete Guide to Film Scoring（Berklee Press）— 从 spotting 到录音的流程核对，未引用
   - Kalinak, Kathryn，Film Music — A Very Short Introduction（Oxford University Press）— 配乐制作环节核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Scoring%20Workflow · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -107,6 +110,10 @@ updated: 2026-12-18
 练习三：把一条 mockup 与录音后的版本逐段对照，记录平衡变化最大的段落。验收标准是你能说明 demo 不等于完成品，并指出混录阶段具体改了什么。
 
 完成这三步后，面对一次配乐任务你应该先读本与 spotting、再写 cue、最后才进棚。如果第一反应是先写一段好听的旋律，回到排查表从进入点那一行重新开始。
+
+## 相关条目
+
+进一步对照：[[glossary:cue]]、[[glossary:score]]、[[glossary:daw]]。
 :::
 
 ::: en
@@ -192,4 +199,8 @@ Exercise two: write an eight-bar cue with a full close and a version closing two
 Exercise three: compare a mockup with the recorded version section by section and note where balance changed most. You pass when you can explain that a demo is not the finished score and name what mixing actually changed.
 
 With these done, a scoring task should first prompt reading and spotting, then cue writing, and only then the studio. If your first move is to write a nice melody, return to the check table and start at the entrance row.
+
+## Related entries
+
+See also: [[glossary:cue]], [[glossary:score]], [[glossary:daw]].
 :::

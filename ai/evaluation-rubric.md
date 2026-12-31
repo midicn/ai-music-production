@@ -17,6 +17,10 @@ sources: ["https://www.itu.int/rec/R-REC-BS.1116-3-201502-I/en", "https://www.it
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论分维度评价与主观听测，需要设定任务目标、对照样本和一致播放条件；普通MIDI回放不能替代真实候选的盲听记录或交付评分。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -116,6 +120,10 @@ Y 的修改单可写：补齐干声并核对起点，预计一个工作日后重
 **归档字段。** 保存 Brief、提示、工具与模型版本、账号方案、种子、生成日期、导出格式、原文件哈希、对齐前后响度、匿名映射、随机顺序、两份原始评分、讨论记录、最终分、权重、否决理由、修改单、权利材料与条款快照及核对日。每次修改新建版本号，旧记录只读。
 
 **验收。** 三个候选均有可追溯文件；两份评分在揭晓前独立完成；每个低分都有时间点或文件证据；至少执行过一次否决；加权与修改单可复算。ITU-R [BS.1116-3](https://www.itu.int/rec/R-REC-BS.1116-3-201502-I/en) 讨论音频系统小损伤的主观评价，[BS.1534-3](https://www.itu.int/rec/r-rec-bs.1534/en) 讨论中等质量等级的主观评价与 MUSHRA 方法；本实验借用其对照、隐藏参照和受控听测思路，但不是这两项标准测试，也不产生其统计结论。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:stems]]、[[glossary:music-copyright]]。
 :::
 
 ::: en
@@ -215,4 +223,8 @@ Y's ticket can read: supply the dry vocal, verify its start point, and retest ed
 **Archive fields.** Save the brief, prompt, tool and model version, account plan, seed, generation date, export format, original file hashes, loudness before and after alignment, anonymity key, random order, both original score sheets, discussion notes, final scores, weights, veto reasons, revision tickets, rights materials, terms snapshots and check date. Give every revision a new version number and keep earlier records read-only.
 
 **Acceptance.** All three candidates are traceable; both ratings were independent before reveal; every low score has a timestamp or file evidence; at least one veto was exercised; and the weighting and tickets can be recalculated. ITU-R [BS.1116-3](https://www.itu.int/rec/R-REC-BS.1116-3-201502-I/en) addresses subjective assessment of small impairments in audio systems, while [BS.1534-3](https://www.itu.int/rec/r-rec-bs.1534/en) addresses intermediate quality levels and the MUSHRA method. This experiment borrows ideas such as references, hidden comparison and controlled listening, but it is neither standard test and does not produce their statistical conclusions.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:stems]], [[glossary:music-copyright]].
 :::

@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论续写输入、上下文与接续编辑，需要以具体工具功能及真实续写文件核验；普通曲名和固定 MIDI 不能证明已有续写结果或接缝成功。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -76,6 +80,10 @@ example_basis: "本页讨论续写输入、上下文与接续编辑，需要以�
 ## 练习与验收标准
 
 选一段八到十六小节的纯音乐，做一次三十二小节续写。交付起点文件、条件文本、两个候选、接缝试听结论。验收标准是：起点停在开放句并注明小节位置；条件包含总长度、段落切换小节与结尾方式；两版只差一个主要变量；接缝单独试听且尾音已处理；结尾落在指定小节；选择理由写成可核对的条件问题。做到这些，续写就从碰运气变成有方向的制作。变体筛选见[生成变体](../generation-variants/)。
+
+## 相关条目
+
+进一步对照：[[glossary:thematic-transformation]]、[[glossary:sonata-form]]、[[glossary:tempo]]。
 :::
 
 ::: en
@@ -133,4 +141,8 @@ Take the first eight bars as the start, ending on the open phrase in the second 
 ## Exercise and acceptance criteria
 
 Take eight to sixteen bars of an instrumental piece and make a thirty-two-bar continuation. Submit the start file, condition text, two candidates and a seam-listening conclusion. Pass when the start ends on an open phrase with its bar position noted; conditions include total length, section-change bar and closing method; the two versions differ in one main variable; the seam was auditioned alone with the tail repaired; the cadence lands on the specified bar; and the choice reason is written as a checkable condition problem. Then continuation becomes a directed process rather than luck. For candidate selection see [generating variants](../generation-variants/).
+
+## Related entries
+
+See also: [[glossary:thematic-transformation]], [[glossary:sonata-form]], [[glossary:tempo]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - Giannoulis, Massberg and Reiss, Digital Dynamic Range Compressor Design, JAES 2012.
   - ITU-R BS.1770-4, Algorithms to Measure Audio Programme Loudness and True-peak Level.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Limiter · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +89,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：取一段鼓循环，用厂家默认值设置限制器，做三次等响度旁通对照，写出音头从第几步开始变钝。练习二：在同一素材上分别用不同释放起点试听，记录抽吸出现的位置与节奏的关系。练习三：导出一版开启真峰值的文件，复测采样峰值与真峰值，并说明两者为何不同。验收标准是：能说明前视与真峰值各自解决的问题；能在等响度条件下描述音头、低频与安静段落三处变化；能给出一组只适用于具体节奏与素材的起点设置；看到某个固定推进量必然变扁的说法时，能指出它缺少的前提。四项都做到，这一节就算读完。
+
+## 相关条目
+
+进一步对照：[[glossary:true-peak-limiter]]、[[glossary:clipping]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -149,4 +156,8 @@ That a limiter can push loudness without limit; that a ceiling at 0 dBFS prevent
 ## Practice and acceptance criteria
 
 Practice one: take a drum loop, set the limiter to documented defaults, make three loudness-matched bypass comparisons and write down at which step the attack starts to dull. Practice two: try different release starting points on the same material and note where pumping appears relative to the rhythm. Practice three: export a version with true-peak mode on, measure both sample peak and true peak, and explain why they differ. Acceptance: you can name what lookahead and true peak each solve; you can describe changes in attack, bass and quiet passages at matched loudness; you can give a starting setup tied to a specific rhythm and material; and when someone claims a fixed drive always flattens sound, you can name the missing conditions. All four mean this section is done.
+
+## Related entries
+
+See also: [[glossary:true-peak-limiter]], [[glossary:clipping]], [[instrument:drum-kit]].
 :::

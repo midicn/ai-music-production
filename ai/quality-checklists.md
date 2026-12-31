@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "质量清单中的响度、真峰值和交付口径需要文件测量与目标规范核对；普通播放受播放器音量影响，不能代替对完整成品的技术验收，故用可核查的测量结果与自绘流程作证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -79,6 +83,10 @@ example_basis: "质量清单中的响度、真峰值和交付口径需要文件�
 ## 练习与验收标准
 
 选一条自己做的成品，按十六项清单逐项检查并填写目标值与测量值，写下检查人与时间，再故意引入一处伪影并重跑整张表验证清单能发现它。验收标准是：五组十六项齐全且顺序按修改成本排列；响度与真峰值用测量值填写；单声道折叠后低频与主唱仍在；元数据与授权逐项有记录；做的人不是唯一检查人；任一处修改后整表重跑；交付包含清单与记录。做到这些，你交付的才是一份别人能复现、能验收的文件。
+
+## 相关条目
+
+进一步对照：[[glossary:true-peak]]、[[glossary:headroom]]、[[glossary:stems]]。
 :::
 
 ::: en
@@ -139,4 +147,8 @@ Group 3 must be filled with measured values, for example integrated loudness to 
 ## Exercise and acceptance criteria
 
 Take one finished track, run the sixteen-item checklist with target and measured values, record who checked and when, then deliberately introduce an artifact and rerun the whole list to prove the checklist catches it. Pass when all five groups and sixteen items are present in cost order; loudness and true peak use measured values; bass and lead survive the mono fold; metadata and licences are recorded item by item; the maker is not the only checker; the whole list is rerun after any change; and the delivery package contains the checklist and records. Then you are delivering a file someone else can reproduce and accept.
+
+## Related entries
+
+See also: [[glossary:true-peak]], [[glossary:headroom]], [[glossary:stems]].
 :::

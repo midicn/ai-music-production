@@ -21,8 +21,11 @@ instances:
 sources:
   - Potter, Keith，Four Musical Minimalists（Cambridge University Press）— 重复与进程写法章节核对，未引用
   - Grove Music Online 的 Minimalism 条目 — 极简语汇进入影视与游戏的路径核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Minimalist%20Scoring · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

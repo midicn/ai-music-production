@@ -21,8 +21,11 @@ instances:
 sources:
   - 摇摆比例与微时序的测量方法，参考节奏研究公开资料。
   - 鼓组时值与律动的关系；制作实践惯例是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Microtiming%20and%20Groove · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

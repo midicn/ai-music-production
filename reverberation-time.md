@@ -22,8 +22,11 @@ instances:
 sources:
   - Everest, F. Alton，Master Handbook of Acoustics（McGraw-Hill）— 混响时间与临界距离章节核对，未引用
   - Newell, Philip，Recording Studio Design（Focal Press）— 控制室衰减目标章节核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Reverberation%20Time%20%28RT60%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -90,6 +93,10 @@ RT60 不是一个数，它随频率变化，单个数字会掩盖低频问题。
 ## 练习与验收标准
 
 练习一：在同一房间用拍手与持续和弦各听一次，写出停顿后尾音的差别。验收：能分清音源尾音与房间尾音，不把前者当成 RT60。练习二：在三个位置听同一段语音，记录清晰度与位置差异。验收：能说明为什么单点结论不可靠。练习三：给定一个宽带 RT60 数字，列出它无法回答的两个频带问题。验收：能指出低频模态与外推信噪比这两个盲点。三项全过，才说明你能把 RT60 当成按频带、有测量前提的判据，而不是一个好听或不好听的形容词。
+
+## 相关条目
+
+进一步对照：[[glossary:reverb]]、[[glossary:absorption]]、[[glossary:room-treatment]]、[[glossary:monitoring]]。
 :::
 
 ::: en
@@ -157,4 +164,8 @@ Case one, cyberhymnal-000785: sustained chords and pauses support room playback 
 ## Exercises and acceptance criteria
 
 Exercise one: listen once in the same room with claps and with sustained chords, and write down the difference in the tail after each. Pass: you can separate source tail from room tail and do not call the former RT60. Exercise two: listen to the same speech in three positions and record clarity and positional differences. Pass: you can explain why a single-point verdict is unreliable. Exercise three: given one broadband RT60 figure, list two band-specific questions it cannot answer. Pass: you can name the blind spots of modal bass and extrapolation signal-to-noise. Pass all three and you can treat RT60 as a band-by-band criterion with measurement preconditions rather than an adjective for good or bad sound.
+
+## Related entries
+
+See also: [[glossary:reverb]], [[glossary:absorption]], [[glossary:room-treatment]], [[glossary:monitoring]].
 :::

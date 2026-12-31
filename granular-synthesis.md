@@ -22,8 +22,11 @@ instances:
 sources:
   - Curtis Roads, Microsound.
   - Udo Zölzer, DAFX.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Granular%20Synthesis · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +94,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：把一段连续长音切成粒子，写出长度、密度、喷散量三项起点。验收：能听出颗粒何时变成云。练习二：分别改变播放速率与位置移动，记录音高与时间各怎么变。验收：能说明两者独立。练习三：听一段粒子纹理与一段混响，指出区分依据。验收：能用重排与反射解释。三项全过，你就能把粒子合成写成可核查的参数表。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:eq]]、[[instrument:software-synth]]、[[period:contemporary]]。
 :::
 
 ::: en
@@ -159,4 +166,8 @@ Case one, waves and applause cut into a background bed: repeated fragments form 
 ## Exercises and acceptance criteria
 
 Exercise one: cut a sustained tone into grains and write starting points for length, density and spray. Pass: you can hear when grains become a cloud. Exercise two: change playback rate and position movement separately and note what happens to pitch and time. Pass: you can say the two are independent. Exercise three: hear a granular texture and a reverb and state the distinguishing evidence. Pass: you explain it through rearrangement versus reflection. Pass all three and you can write granular as a checkable parameter table.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:eq]], [[instrument:software-synth]], [[period:contemporary]].
 :::

@@ -15,6 +15,10 @@ links: ["[[glossary:music-copyright]]", "[[glossary:work-for-hire]]"]
 instances: ["groove-000006 | 用作人类编辑决策记录的节奏参照，不证明版权或独创性", "groove-000007 | 用于比较同材料的不同编辑版本，不证明权利归属", "mutopia-000622 | 作为既有作品与生成输出分开归档的参照，不证明平台授权"]
 sources: ["https://www.copyright.gov/ai/", "https://www.govinfo.gov/app/details/FR-2023-03-16/2023-05321", "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf", "https://www.copyright.gov/docs/zarya-of-the-dawn.pdf", "https://www.copyright.gov/rulings-filings/review-board/docs/Theatre-Dopera-Spatial.pdf", "https://www.legislation.gov.uk/ukpga/1988/48/section/9", "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"]
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -104,6 +108,10 @@ updated: "2026-11-28"
 ```
 
 通过标准：每个“是”都有证据路径，每个“否”都有处理动作，每个“未知”都进入待确认清单；合同只写实际能核验的权利。满足这些只表示可以进入项目复核，不构成法律保证。
+
+## 相关条目
+
+进一步对照：[[glossary:music-copyright]]、[[glossary:work-for-hire]]。
 :::
 
 ::: en
@@ -193,4 +201,8 @@ The rhythm grid below records human decisions. It does not generate music, imita
 ```
 
 Pass standard: every yes has an evidence path, every no has a corrective action, and every unknown enters the pending list. The contract states only verifiable rights. Meeting this standard allows project review to begin; it is not a legal guarantee.
+
+## Related entries
+
+See also: [[glossary:music-copyright]], [[glossary:work-for-hire]].
 :::

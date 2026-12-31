@@ -24,8 +24,11 @@ sources:
   - Buhler, Neumeyer and Deemer，Hearing the Movies（Oxford University Press）— 音乐与剪辑节奏章节。
   - AES（Audio Engineering Society）关于现场转播与扩声响度的公开论文 — 音乐与现场声比例的依据。
   - EBU R128 — 广播节目响度与真峰值的交付口径。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Scoring%20Sports · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +94,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：给一段带解说的比赛片段标出开哨、得分、暂停、回放、颁奖。验收：能说清实时段与回放段分别给什么音乐。练习二：写一段八到十六小节主题，并剪成三秒与三十秒两版。验收：两版都成立，且身份感一致。练习三：做赛点前的逐层加码与赛点后的留白。验收：能指出每次加的是哪一层，并说明留白让现场声与解说回来。三项全过，才算把配乐当成按镜头组织的流程。
+
+## 相关条目
+
+进一步对照：[[glossary:ostinato]]、[[glossary:texture]]、[[glossary:stems]]、[[glossary:cue]]。
 :::
 
 ::: en
@@ -156,4 +163,8 @@ Case one, oga-000004: a fifty-eight-second battle cue with strings, brass, timpa
 
 ## Exercises and acceptance criteria
 Exercise one: mark kickoff, score, timeout, replay and ceremony on a passage with commentary. Pass: you can say what music live action and replay each receive. Exercise two: write an eight-to-sixteen-bar theme and cut it to three seconds and to thirty seconds. Pass: both versions work and the identity stays the same. Exercise three: build up layer by layer before a decisive point and leave space after it. Pass: you can name each added layer and explain how the space lets location sound and commentary return. Pass all three and you have treated scoring as a process organised around the cut.
+
+## Related entries
+
+See also: [[glossary:ostinato]], [[glossary:texture]], [[glossary:stems]], [[glossary:cue]].
 :::

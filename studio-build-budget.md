@@ -25,8 +25,11 @@ sources:
   - Newell, Philip，Recording Studio Design（Focal Press）— 录音棚建造流程与预算分配
   - Everest, F. Alton，Master Handbook of Acoustics（McGraw-Hill）— 隔声、吸声与房间处理
   - Ballou, Glen，Handbook for Sound Engineers（Focal Press）— 录音棚电气与空调噪声
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Budgeting%20a%20Studio%20Build · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +94,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：给一段素材在空房间与处理后各录一次，记录三项听感。验收：能说清均匀与更响的区别。练习二：列出隔声、吸声、空调三笔预算，说明各自解决什么。验收：能指出把吸声棉塞进墙里不等于隔声。练习三：做一份设备添置顺序，先麦克风后插件。验收：能说明为什么房间没处理时换监听只会把问题听得更清楚。三项全过，才算把预算当成按序解决的问题，而不是一张采购清单。
+
+## 相关条目
+
+进一步对照：[[glossary:room-treatment]]、[[glossary:absorption]]、[[glossary:nearfield-monitor]]、[[glossary:monitoring]]。
 :::
 
 ::: en
@@ -156,4 +163,8 @@ Case one, groove-000001: a 105 BPM funk drum kit whose beats blur when room refl
 
 ## Exercises and acceptance criteria
 Exercise one: record a passage in the bare and treated room and write down three listening observations. Pass: you can state the difference between evenness and loudness. Exercise two: list the three bills for isolation, absorption and HVAC and say what each solves. Pass: you can point out that packing fibre into a wall is not isolation. Exercise three: make a gear-acquisition order with microphones before plugins. Pass: you can explain why an untreated room makes a pricier monitor only clarify the problem. Pass all three and you have treated the budget as an ordered set of problems rather than a shopping list.
+
+## Related entries
+
+See also: [[glossary:room-treatment]], [[glossary:absorption]], [[glossary:nearfield-monitor]], [[glossary:monitoring]].
 :::

@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页判断依赖明确比较条件下的真实生成文件与模型限制说明；曲库 MIDI 不是受评生成器的输出，固定试听无法作为质量评分证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -79,6 +83,10 @@ example_basis: "本页判断依赖明确比较条件下的真实生成文件与�
 ## 练习与验收标准
 
 选一条候选，按四遍顺序听辨并填写四维量表，交付一张量表、一份忽略清单和一段复核结论。验收标准是：四遍顺序与记录齐全；每项只取一分、三分或五分且各带一句理由；低于三分的项写明退回；得一分的项写明暂停与双人盲听；忽略清单至少列出响度、单声道兼容、错音、混响、立体声宽度五项；有合作者复核意见；全程没有用曲目试听充当质量证据。做到这些，分数才是筛子，而不是法律意见或作品排名。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:mixdown]]、[[glossary:mastering]]。
 :::
 
 ::: en
@@ -139,4 +147,8 @@ The ignore list also goes into the record: loudness, mono compatibility, one wro
 ## Exercise and acceptance criteria
 
 Choose one candidate, listen through the four passes and fill in the four-dimension rubric. Submit the rubric, an ignore list and a review conclusion. Pass when all four passes are recorded in order; each dimension uses only one, three or five with one written reason; any score below three is marked for rejection; any score of one states the pause and blind review; the ignore list includes loudness, mono compatibility, wrong notes, reverb and stereo width; a collaborator's review is present; and no track audition is used as quality evidence. Then scores work as a screen, not as legal advice or a ranking of artworks.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:mixdown]], [[glossary:mastering]].
 :::

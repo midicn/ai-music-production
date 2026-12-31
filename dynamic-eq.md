@@ -21,8 +21,11 @@ instances:
 sources:
   - Udo Zölzer, DAFX.
   - Bristow-Johnson, Cookbook Formulae for Audio EQ Biquad Filter Coefficients.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Dynamic%20EQ · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -108,6 +111,10 @@ updated: 2026-12-18
 练习四：把同一段设为提升方向，让弱处补回存在感。验收标准是你能否说明动态 EQ 不只衰减，并给出与静态提升的差别。
 
 完成这些后，你应该能把动态 EQ 用在会时有时无的共鸣上，而不是用它替代所有静态处理。做不到时，回到静态扫频重新确认问题频率。
+
+## 相关条目
+
+进一步对照：[[glossary:eq]]、[[glossary:compressor]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -194,4 +201,8 @@ Exercise three: use one instrument's signal to trigger a narrow cut on another t
 Exercise four: set the same band to boost so weak passages gain presence. You pass when you can explain that dynamic EQ is not cut-only and give the difference from a static boost.
 
 After these, you should use dynamic EQ on resonances that come and go rather than as a replacement for all static processing. If not, return to the static sweep and confirm the problem frequency.
+
+## Related entries
+
+See also: [[glossary:eq]], [[glossary:compressor]], [[instrument:voice]].
 :::

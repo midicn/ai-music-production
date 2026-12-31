@@ -27,6 +27,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "本页以 MIDI 规范、DAW 编辑手册与结构控制流程为依据，交付物是可重开的工程与可核对的小节、轨道、接缝记录，不靠曲目试听证明编曲成立。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -93,6 +97,10 @@ MIDI 编曲交付的失败通常不是旋律不好，而是对方打开工程后
 ## 练习与第三方复核验收
 
 做一段 64 小节、120 BPM、4/4 的编曲，按六段分配小节、五轨写入、五处接缝检查后打包。交给一位使用目标 DAW 且没参与制作的人，对方只凭交付包要能完成四件事：重开工程、数出 64 小节与六段、说出五条轨道与 GM 音色映射、指出五处接缝各查了什么。验收标准是段落小节相加为 64 且无重叠；速度与拍号写入正确；轨道数为 5 且命名可读；无挂起音符；格式 1 可重开；对照表与 readme 逐字一致；校验值可复核；readme 写明来源与授权状态。对方若需要问你才能完成，交付包就还没通过。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[glossary:velocity]]、[[glossary:tempo]]、[[glossary:daw]]。
 :::
 
 ::: en
@@ -159,4 +167,8 @@ The five tracks list channel, GM timbre and name: drums on channel 10, then bass
 ## Exercise and third-party acceptance
 
 Write a 64-bar, 120 BPM, 4/4 arrangement, allocate sections, write five tracks, check five seams and package the result. Hand it to someone using the target DAW who did not make it. Using only the package, that person should reopen the session, count 64 bars and six sections, name the five tracks and GM timbres, and say what was checked at each of the five seams. Pass when the section bars sum to 64 without overlap; tempo and time signature are correct; there are five readable track names; no note hangs; format 1 reopens; the map matches the readme word for word; the checksum verifies; and the readme states source and rights status. If that person needs to ask you before completing these steps, the package has not passed.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[glossary:velocity]], [[glossary:tempo]], [[glossary:daw]].
 :::

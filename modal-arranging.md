@@ -24,8 +24,11 @@ sources:
   - The New Grove Dictionary of Music and Musicians 中 mode 与 modal harmony 条目
   - Walter Piston, Harmony（W. W. Norton）关于调式与功能和声差别的章节
   - Diether de la Motte, Harmonielehre（Bärenreiter）关于教会调式与和弦选择的章节
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Arranging%20in%20Modes · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -23,8 +23,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Percussion（Oxford University Press），用于核对打击乐编制与功能
   - Mark Levine, The Jazz Theory Book（Sher Music, 1995），用于核对鼓组节奏层与重音安排
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Percussion%20Arrangement · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -95,6 +98,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：在 groove-000007 上标出每一处留白，并听它如何让下一拍重音更突出。验收：能说明留白是编排的一部分，而不是少打了几个音。练习二：在 groove-000282 上分别只跟骑镲和只跟低频落点。验收：能指出高频密度如何独立于低频稳定。练习三：在 groove-000010 上加一段两拍过门，保持底鼓落点不变。验收：能听出锚点守住时时间感不散，并说明为什么变化要交给军鼓与镲片。练习四：在 oga-000004 上先听低频鼓点，再听上方声部。验收：能说明固定低音落点如何支撑高频变化维持紧张。四项全过，才说明你能把打击乐编排当成可核查的编曲决定。
+
+## 相关条目
+
+进一步对照：[[glossary:syncopation]]、[[glossary:polyrhythm]]、[[instrument:drum-kit]]、[[period:contemporary]]。
 :::
 
 ::: en
@@ -165,4 +172,8 @@ Case one, groove-000282, a jazz three-beat pattern with continuous ride cymbal w
 ## Exercises and acceptance criteria
 
 Exercise one: mark every gap in groove-000007 and hear how each makes the next accent stand out. Pass: you can say a gap is part of the arrangement, not a few missed hits. Exercise two: on groove-000282, follow the ride alone and then the low landings alone. Pass: you can say how high density stays independent of a steady low end. Exercise three: add a two-beat fill on groove-000010 while keeping the kick's landings fixed. Pass: you can hear that the anchor holds the sense of time and explain why variation belongs to snare and cymbals. Exercise four: on oga-000004, listen to the low drum pulse and then the upper parts. Pass: you can explain how a fixed low pulse supports high variation and tension. Pass all four and you can treat percussion arranging as a checkable arranging decision.
+
+## Related entries
+
+See also: [[glossary:syncopation]], [[glossary:polyrhythm]], [[instrument:drum-kit]], [[period:contemporary]].
 :::

@@ -27,6 +27,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "客户交付需要逐项核对文件版本、工程可重开性与授权链；文件能播放不等于清单完整、分轨能重混或权利文件齐备，因此本页用可核查的清单和步骤作依据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -76,6 +80,10 @@ example_basis: "客户交付需要逐项核对文件版本、工程可重开性�
 ## 练习与验收标准
 
 选一首你做过的曲子，设定“一条母版、四条分轨、一条短版、一份授权说明”的范围。按清单导出并打包，交给一位没参与制作的人，让对方只凭 readme 完成三件事：打开工程、重放分轨、说出授权范围。验收标准是文件数量与命名逐项对上；分轨相加与母版差不超过 0.1 dB；响度与真峰值有测量记录；单声道不塌；元数据与 credit 完整；readme 写明版本、改动与限制；校验值可复核。对方若需要问你才能完成，就说明交付包还没通过。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:true-peak]]、[[glossary:lufs]]。
 :::
 
 ::: en
@@ -125,4 +133,8 @@ A client orders a thirty-second cue with a master, a backing, four stems, a fift
 ## Exercise and acceptance criteria
 
 Choose a track you made and define a scope of one master, four stems, one short cut and one rights note. Export to a package and hand it to someone who did not make it. Using only the readme, that person should open the session, replay the stems and state the licence scope. Pass when file count and names match the list; stems sum to the master within 0.1 dB; loudness and true peak have measurements; mono does not collapse; metadata and credits are complete; the readme states version, changes and limits; and the checksum verifies. Any question back to you means the package has not passed.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:true-peak]], [[glossary:lufs]].
 :::

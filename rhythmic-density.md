@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Rhythm（Oxford University Press），用于核对节奏密度与节拍层次
   - David Temperley, The Cognition of Basic Musical Structures（MIT Press, 2001），用于核对事件密度与拍感的关系
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Rhythmic%20Density · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -92,6 +95,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：只听鼓组，分别数出底鼓、军鼓、镲在每小节的事件数。验收：能给出三条层的数量，而不是一个总数。练习二：在同一段里做副歌前留白与不留白两种版本，比较进入感。验收：能说明留白怎样制造期待。练习三：用八分与十六分对比安排两个段落，不提高速度。验收：能听出推动力来自密度差而不是速度值。三项全过，才说明你能把节奏密度当成可分层、可留白、可对比的布局，而不是一味加音符。
+
+## 相关条目
+
+进一步对照：[[glossary:syncopation]]、[[glossary:ostinato]]、[[instrument:drum-kit]]、[[period:contemporary]]。
 :::
 
 ::: en
@@ -160,4 +167,8 @@ Case one, groove-000507: a 130 BPM rock pattern with about twenty-five events pe
 ## Exercises and acceptance criteria
 
 Exercise one: listen to the drums alone and count the kick, snare and cymbal events in each bar separately. Pass: you can give three layer counts rather than one total. Exercise two: make two versions of a passage, with and without space before the chorus, and compare the entrance. Pass: you can explain how space creates expectation. Exercise three: arrange two sections with eighth-versus-sixteenth contrast without raising the tempo. Pass: you can hear that drive comes from density difference rather than tempo value. Pass all three and you can treat rhythmic density as a layout that can be layered, opened and contrasted rather than a reason to keep adding notes.
+
+## Related entries
+
+See also: [[glossary:syncopation]], [[glossary:ostinato]], [[instrument:drum-kit]], [[period:contemporary]].
 :::

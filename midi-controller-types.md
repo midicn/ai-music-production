@@ -23,6 +23,10 @@ sources:
   - MIDI 1.0 规范的控制器编号与 RPN、NRPN 机制，参考 MMA 公开规范。
   - 高分辨率控制器的高低字节配对规则；通用 MIDI 规范是主要依据。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -111,6 +115,10 @@ CC 不是自动化曲线。CC 号不是厂商音色参数。所有 CC 都只到 
 练习三：在同一音源上分别改变 CC7、CC11、CC1，记录电平与音色变化。验收标准是你能否认出 CC1 在本音源上的实际映射，而不是套用颤音的通用说法。
 
 完成这三步后，你应该能用编号、通道、数值与顺序四类判据定位 CC，并在目标音源上验证映射。做不到时，回到排查表按顺序重来。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[instrument:midi-controller]]、[[glossary:velocity]]。
 :::
 
 ::: en
@@ -200,4 +208,8 @@ Exercise two: check a file's bank select against its Program Change and its RPN 
 Exercise three: change CC7, CC11 and CC1 separately on one instrument and record level and timbre. You pass when you can name what CC1 actually does on that instrument instead of repeating the generic vibrato description.
 
 After these three, you should locate any CC by number, channel, value and order and verify its mapping on the target source. If you cannot, go back to the check table in order.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[instrument:midi-controller]], [[glossary:velocity]].
 :::

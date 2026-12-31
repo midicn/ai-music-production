@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页给出混音症状的检查顺序与可复算的参数动作，需要对实际路由、旁通与单声道对照作核查；固定播放一条 MIDI 不包含压缩抽吸、相位冲突或均衡前后证据，故不采用曲目试听。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -82,6 +86,10 @@ AI 混音出问题，症状通常只有几个：闷、刺、飘、抽、平。�
 ## 练习与验收标准
 
 选一条三十秒 AI 混音，按六个步骤完成一次诊断，交付症状清单、单声道与旁通记录、参数表和改前改后对照。验收标准是：五种症状中至少命中两种并写出第一动作；先排除相位与电平；每轮只改一个变量；每次回听满十秒；对照全程电平一致；若两个动作无效，明确写出回到编曲的理由。做到这些，你修的是原因，不是症状的名字。
+
+## 相关条目
+
+进一步对照：[[glossary:eq]]、[[glossary:compressor]]、[[glossary:phase-check]]。
 :::
 
 ::: en
@@ -145,4 +153,8 @@ A thirty-second AI mix was first judged dull. In mono solo, bass and pad both ro
 ## Exercise and acceptance criteria
 
 Choose a thirty-second AI mix and complete one diagnostic pass through the six steps. Submit a symptom list, mono and bypass records, a parameter sheet and before/after comparisons. Pass when at least two of the five symptoms are matched to first moves; phase and level were ruled out first; one variable changed per round; each listenback lasted ten seconds; comparisons were level-matched; and a failed pair of moves produces an explicit reason to revisit the arrangement. Then you are repairing the cause, not the name of a symptom.
+
+## Related entries
+
+See also: [[glossary:eq]], [[glossary:compressor]], [[glossary:phase-check]].
 :::

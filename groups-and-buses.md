@@ -21,8 +21,11 @@ instances:
 sources:
   - 编组、总线与发送的信号流，对照调音台与 DAW 文档整理。
   - 总线压缩、并联压缩与增益结构的用法（混音教材）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Groups%20and%20Buses · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -98,6 +101,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 取一段多轨工程，建立鼓与人声两条总线，先校准增益结构，再做轻度压缩与一次 A/B。验收标准：编组与总线用途区分清楚；进入总线时无过载；压缩量在一到三 dB 范围；A/B 中整体更贴而音乐性不变；能说出一条不该建立总线的情形。若某项失败，先修增益结构与平衡。练习测的是信号流判断，不是插件数量。
+
+## 相关条目
+
+进一步对照：[[glossary:bus]]、[[glossary:compressor]]、[[glossary:sidechain]]。
 :::
 
 ::: en
@@ -173,4 +180,8 @@ Four passes. Pass one, fusion: after drum-bus compression, do kick and bass sit 
 ## Exercises and acceptance criteria
 
 Take a multi-track session, build drum and vocal buses, calibrate gain staging, apply light compression and A/B it. Acceptance criteria: group and bus roles clearly separated; no overload entering the buses; compression within one to three dB; the whole sits closer in A/B with musicality unchanged; you can name one case where a bus should not be built. If any item fails, fix gain staging and balance first. The exercise tests signal-flow judgement, not plug-in count.
+
+## Related entries
+
+See also: [[glossary:bus]], [[glossary:compressor]], [[glossary:sidechain]].
 :::

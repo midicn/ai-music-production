@@ -20,6 +20,10 @@ sources:
 updated: "2026-12-30"
 example_mode: "references"
 example_basis: "七维 brief、S0–S1 步骤、固定 seed 与 ASR 歌词门禁依据 music-studio/README.md、core/seed_batch01.py 与 core/lyric_check.py（2026-12-30）。"
+reviewed_on: 2026-12-30
+next_review: 2027-06-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

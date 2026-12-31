@@ -21,8 +21,11 @@ instances:
 sources:
   - 粒子合成的窗函数与重叠原理——依据来自声音设计公开资料。
   - 颗粒长度与音色变化的关系，对照数字音频惯例整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Granular%20Sampling · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -92,6 +95,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 取一段钢琴尾音，做出三个版本：冻结、拉长两倍的声云、打散瞬态的纹理。每个版本记录颗粒长度、重叠与扫描速度，并做一次 A/B。验收标准：三个版本在听感上可区分；声云无明显金属圆环声；纹理仍保留原循环的速度感；每个版本都能说清适合铺底还是音效。若某项失败，先改颗粒长度再改随机量。练习测的是对参数的听觉判断，不是软件操作速度。
+
+## 相关条目
+
+进一步对照：[[glossary:sampler]]、[[glossary:sample-rate]]、[[glossary:timbre]]。
 :::
 
 ::: en
@@ -161,4 +168,8 @@ Four passes. Pass one, low end: is it thinner than the source; if so, filter or 
 ## Exercises and acceptance criteria
 
 Take a piano tail and make three versions: frozen, a two-times-stretched cloud and a texture with transients scattered. Record grain length, overlap and scan speed for each and A/B them. Acceptance criteria: the three are audibly distinct; the cloud has no obvious metallic ring; the texture keeps the source tempo; each version has a stated role as bed or effect. If any item fails, change grain length before random amount. The exercise tests listening judgement of parameters, not software speed.
+
+## Related entries
+
+See also: [[glossary:sampler]], [[glossary:sample-rate]], [[glossary:timbre]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - 操作系统虚拟 MIDI 端点与回环的通行做法（公开驱动文档）。
   - 端口元事件与多端口寻址的约定，参考SMF 规范。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Virtual%20Ports%20and%20Loopback · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -97,6 +100,10 @@ updated: 2026-12-18
 练习三：用 pdmx-002317 的轨数试一次分流。验收标准是能说出第二个端口接了哪些轨，以及为什么不是继续挤在第一个端口。
 
 练习四：用 pdmx-000799 做一次合并前的通道核对。验收标准是能找出相撞的通道号，并在改号后逐轨回听确认没有音被顶掉。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[glossary:daw]]、[[instrument:software-synth]]。
 :::
 
 ::: en
@@ -171,4 +178,8 @@ Exercise two: make a loopback, miswire it on purpose, then fix it. The acceptanc
 Exercise three: try splitting the tracks of pdmx-002317 across ports. The acceptance criterion is naming which tracks went to the second port and why they were not left crowded on the first.
 
 Exercise four: check channel numbers before merging pdmx-000799. The acceptance criterion is finding the colliding numbers and listening track by track after renumbering to confirm no note was pushed off.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[glossary:daw]], [[instrument:software-synth]].
 :::

@@ -15,6 +15,10 @@ links: ["[[glossary:daw]]", "[[glossary:stems]]", "[[glossary:tempo]]"]
 instances: ["groove-000006 | 用于练习节奏方向与候选筛选", "groove-000007 | 用于比较微时序和律动差异", "mutopia-000622 | 作为旋律与结构参照，不冒充模型输出"]
 sources: ["https://help.suno.com/en/", "https://stability.ai/guides/stable-audio-3-prompt-guide", "https://facebookresearch.github.io/audiocraft/api_docs/audiocraft/models/musicgen.html"]
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -104,6 +108,10 @@ updated: "2026-11-28"
 4. 一个可打开 Demo 和一份来源/权利清单。
 
 通过标准：别人能根据你的记录理解“为什么选这版、改了什么、还能不能改、权利边界在哪里”。做到这一点，你完成的不只是一次生成，而是一套可重复的 AI 歌曲制作流程。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:stems]]、[[glossary:tempo]]。
 :::
 
 ::: en
@@ -193,4 +201,8 @@ Submit four things:
 4. An openable demo and provenance/rights inventory.
 
 Pass when someone else can understand why this version was selected, what changed, whether it remains editable and where the rights boundary lies. That is a repeatable AI song workflow, not just one generation.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:stems]], [[glossary:tempo]].
 :::

@@ -20,6 +20,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "本页解释采样、种子与候选数为何改变结果分布和总成本，需要按固定输入输出记录做对照；普通曲目只能显示一次结果，不能证明两次运行的差异来源，因此以可核查的实验步骤与成本记录为证据，不用曲目试听。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

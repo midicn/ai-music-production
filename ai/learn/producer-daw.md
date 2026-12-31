@@ -15,6 +15,10 @@ links: ["[[glossary:daw]]", "[[glossary:stems]]", "[[glossary:gain-staging]]"]
 instances: ["groove-000006 | 用于练习分轨节奏对齐与事件编辑", "groove-000007 | 用于比较微时序和人性化处理", "mutopia-000622 | 作为旋律与结构参照，不冒充 AI 输出"]
 sources: ["https://help.suno.com/en/articles/13925249", "https://github.com/facebookresearch/demucs", "https://www.izotope.com/en/products/rx.html", "https://www.ableton.com/en/live-manual/"]
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -95,6 +99,10 @@ AI 生成一段音频并不等于完成一首作品。真正进入制作时，�
 5. Brief、提示、来源、权利与变更日志。
 
 通过标准：另一台电脑能打开工程；分轨起点一致；选中版和修改版可追溯；人声与主要声部在三种播放条件下可懂；权利疑问被明确标记。做到这些，AI 素材才真正进入专业制作流程。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:stems]]、[[glossary:gain-staging]]。
 :::
 
 ::: en
@@ -175,4 +183,8 @@ Complete a 30–90-second song with:
 5. Brief, prompts, provenance, rights and change log.
 
 Pass when another computer opens the session, stems share a start, selected and revised versions trace to each other, vocals and main parts remain intelligible on three playback setups, and rights questions are explicit. Only then does AI audio become a professional production workflow.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:stems]], [[glossary:gain-staging]].
 :::

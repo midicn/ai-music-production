@@ -21,8 +21,11 @@ instances:
 sources:
   - Everest, F. Alton，Master Handbook of Acoustics（McGraw-Hill）— 波长、绕射与吸声章节核对，未引用
   - Toole, Floyd，Sound Reproduction（Focal Press）— 房间与听觉章节核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Frequency%20and%20Wavelength · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +94,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 量一个你熟悉的房间，算出 100 Hz 与 1 kHz 的波长和四分之一波长，再预测最可能的低频问题频段；然后用扫频在三个位置验证。验收标准：波长计算与量级正确；预测频段与扫频中变响或消失的音大致对应；能解释薄棉为何对 100 Hz 无效；能说清低频全向成立的前提。若某项失败，回到声速与频率的关系重算。练习测的是把物理量用于听感判断，不是背公式。
+
+## 相关条目
+
+进一步对照：[[glossary:room-mode]]、[[glossary:absorption]]、[[instrument:cello]]。
 :::
 
 ::: en
@@ -159,4 +166,8 @@ Cross-check with a sweep and with fixed tones. Sweep from 20 Hz to 20 kHz, note 
 ## Exercises and acceptance criteria
 
 Measure a room you know, compute wavelength and quarter wavelength at 100 Hz and 1 kHz, predict the likeliest problem band, then verify with a sweep at three positions. Acceptance criteria: wavelength magnitude is correct; the predicted band roughly matches the notes that swell or vanish; you can explain why thin foam fails at 100 Hz; you can state the condition under which bass is omnidirectional. If any item fails, recompute from the speed-frequency relation. The exercise tests applying physics to listening, not memorising formulas.
+
+## Related entries
+
+See also: [[glossary:room-mode]], [[glossary:absorption]], [[instrument:cello]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - MIDI 1.0 规范对状态字节与数据字节的定义（MMA 公开规范）。
   - 本库 main 区文件的字节统计，由本地 SMF 解析脚本核对，数值随文件而定
-  - "https://en.wikipedia.org/wiki/Special:Search?search=MIDI%20Message%20Structure · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -83,6 +86,10 @@ MIDI 传送的不是声音，而是一串结构固定的短消息。看懂骨架
 ## 练习与验收标准：怎么听出来、哪里容易错
 
 练习从听辨开始：放一段只有单音的片段，先不看文件，凭耳朵说出它是像 piano 还是像鼓、力度是否平稳；再打开字节转储，把自己的判断逐项对回状态字节与数据字节，能对上两项以上就算过关。第二步是改错练习，故意把一条 Note On 的通道位加一，再听一次，确认自己能在回放前就指出「这个音会串到别的声部」。验收标准写清楚：能在十六进制里圈出状态字节和数据字节，能说出 0x9n 中 n 与界面通道的换算，能解释为什么 0x80 与 0x90 加零力度都可能表示音符结束。哪里容易错，就错在把通道当轨道、把 delta time 当音色、把运行状态当压缩；把这三点说清，这条就算掌握了。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[glossary:bit-depth]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -143,4 +150,8 @@ Lay out common faults by symptom and follow the check point rather than editing 
 ## Exercises and acceptance: how to hear it and where it goes wrong
 
 Start by ear: play a single-note passage without looking at the file, say whether it sounds like piano or drums and whether the dynamics are even, then open the byte dump and match each judgement back to a status or data byte. Two matches out of four is a pass. Next, deliberately add one to a Note On's channel bit and, before playing, predict "this note will jump to another part". Acceptance is concrete: you can circle the status and data bytes in a hex dump, explain the n-to-channel conversion in 0x9n, and say why both 0x80 and 0x90 with zero velocity can end a note. The places to go wrong are treating channel as track, delta time as timbre, and running status as compression. Get those three right and this entry is learned.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[glossary:bit-depth]], [[instrument:drum-kit]].
 :::

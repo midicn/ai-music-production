@@ -21,8 +21,11 @@ instances:
 sources:
   - 本库 catalog 的字段定义与许可分档（库内文档）。
   - 本库文件的格式与事件统计，由本地 SMF 解析脚本核对，数值随文件而定
-  - "https://en.wikipedia.org/wiki/Special:Search?search=MIDI%20in%20This%20Library · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -83,6 +86,10 @@ updated: 2026-12-18
 ## 练习与验收标准：怎么听出来、哪里容易错
 
 练习从选实例开始：给一个概念，例如「一音一通道」，从库里找出能说明它的文件，写出 id 与选择理由，再让同伴按 id 复现你的结论。第二步是换版本：找到同一首曲子的两个版本，分别听鼓与贝斯，说清差异来自音源还是文件本身。验收标准写具体：能区分 id 与文件名，能说明时长是计算值，能解释为什么轨数不等于通道数。哪里容易错，就错在用标题代替字段、把统计当固定事实、把许可当音质；这三点说清，本条即达标。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[glossary:daw]]、[[instrument:midi-controller]]。
 :::
 
 ::: en
@@ -143,4 +150,8 @@ When a citation goes wrong, work back by symptom rather than rewriting from memo
 ## Exercises and acceptance: how to hear it and where it goes wrong
 
 Start with selection: given a concept such as "one channel per note", find a file in the library that shows it, write the id and a reason, then ask someone else to reproduce your conclusion from the id. Next, compare versions: find two versions of one piece, listen to drums and bass in each, and say which difference comes from the source and which from the file. Acceptance is concrete: you can distinguish an id from a file name, explain duration as a computed value, and say why track count is not channel count. The places to go wrong are using titles instead of fields, statistics as fixed facts, and licence tiers as quality labels. Get those three right and this entry is learned.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[glossary:daw]], [[instrument:midi-controller]].
 :::

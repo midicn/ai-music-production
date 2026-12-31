@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "提示中的速度、调性与曲式是待核验的控制目标，需结合平台字段和生成后分析；随意播放同速度曲目无法证明模型遵守了这些约束，方括号也只是变量标记而非通用语法。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -78,6 +82,10 @@ example_basis: "提示中的速度、调性与曲式是待核验的控制目标�
 ## 练习与验收标准
 
 写一条“温暖的、有起伏的歌”的提示词，改写成含速度、调性与曲式的版本，生成两版并交付提示词对照、逐段验收表、模型版本与种子记录、单变量修改说明。验收标准是：速度为数字加单位，调性为调名，曲式含段落顺序与小节数；平台字段与文字提示的取舍有依据且标注核验日期；生成后逐段核对三项约束是否兑现；变速段落采用分段生成；只改一个变量；缺失段落有明确补法。做到这些，你的提示词才从形容词清单变成能复现的规格。
+
+## 相关条目
+
+进一步对照：[[glossary:tempo]]、[[glossary:key]]、[[glossary:ternary-form]]。
 :::
 
 ::: en
@@ -137,4 +145,8 @@ The original prompt is “a warm song with rise and fall”. Rewrite it as: a th
 ## Exercise and acceptance criteria
 
 Take a prompt such as “a warm song with rise and fall”, rewrite it with explicit tempo, key and form, generate two versions, and submit the prompt comparison, a per-section acceptance table, model version and seed records, and a single-variable change note. Pass when tempo is a number with a unit, key is a named key, and form lists section order and bar counts; the choice between platform fields and text has a documented basis and a verification date; all three constraints are checked section by section after generation; tempo changes use separate generation; only one variable changed; and missing sections have an explicit fix. Then your prompt is a reproducible specification rather than a list of adjectives.
+
+## Related entries
+
+See also: [[glossary:tempo]], [[glossary:key]], [[glossary:ternary-form]].
 :::

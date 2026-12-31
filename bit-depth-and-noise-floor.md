@@ -24,6 +24,10 @@ sources:
   - Lipshitz, Wannamaker and Vanderkooy, Quantization and Dither, JAES
   - AES Convention paper on bit-depth audibility in quiet passages
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +91,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 验收看动作，不看说法。第一，能说出位深与采样率各管什么。第二，能解释量化误差在什么情况下变成失真以及抖动的作用。第三，能按起点选录音位深，并解释为什么 24 位是起点而非定值。第四，能用同一条浮点淡出做出加抖动与未加抖动的可核查对照。第五，能解释为什么提高增益不能恢复录制时没留下的信噪比。第六，能在表格八种症状里认出至少三种并给出动作。六项里独立做到五项，就可以把这套流程用到自己的工程；做不到的回到对应那一节。
+
+## 相关条目
+
+进一步对照：[[glossary:bit-depth]]、[[glossary:noise-floor]]、[[glossary:dither]]。
 :::
 
 ::: en
@@ -151,4 +159,8 @@ Bit depth and sample rate describe amplitude quantisation and time sampling resp
 ## Practice and acceptance criteria
 
 Judge actions, not claims. One: say what bit depth and sample rate each control. Two: explain when quantisation error becomes distortion and what dither does. Three: choose a recording depth from a starting point and explain why it is a starting point. Four: make a checkable dithered-versus-undithered comparison from one floating-point fade. Five: explain why raising gain cannot recover a signal-to-noise ratio that was never recorded. Six: recognise at least three of the eight symptoms and give an action for each. Manage five of the six independently and the routine is ready for your sessions; revisit the relevant section for the rest.
+
+## Related entries
+
+See also: [[glossary:bit-depth]], [[glossary:noise-floor]], [[glossary:dither]].
 :::

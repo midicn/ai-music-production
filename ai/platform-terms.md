@@ -16,6 +16,10 @@ instances: ["groove-000006 | 用作结果编号与下载回执对照的命名练
 sources: ["https://suno.com/terms", "https://suno.com/privacy/", "https://help.suno.com/en/articles/13614785", "https://www.udio.com/terms-of-service", "https://www.udio.com/privacy-policy", "https://elevenlabs.io/terms-of-use", "https://elevenlabs.io/music-terms", "https://elevenlabs.io/privacy-policy", "https://stability.ai/2025-terms-of-service", "https://stability.ai/privacypolicy"]
 updated: "2026-11-28"
 example_basis: "平台条款需要核对具体服务、版本日期、套餐、地区与上传数据用途；音乐能否播放与用户是否拥有商用、下载或再分发权限没有必然关系。本文于2026-11-28核对四家官方条款，练习为审查协议而非账号实测，不构成法律意见。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -109,6 +113,10 @@ example_basis: "平台条款需要核对具体服务、版本日期、套餐、�
 ```audiolab
 {"type":"instrument","gm":"Pad 2 (warm)","synth":"bowed","phrase":["D3","A3","F4","E4"],"label":"条款审查四音提示","label_en":"Four-note terms-review cue","hint":"四个音对应账号、输入、输出、退出四道门，只作为流程记忆锚点；它不是平台输出，也不验证任何许可。","hint_en":"The four notes mark account, input, output and exit gates. They are a memory aid, not platform output or proof of permission."}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:licensing]]、[[glossary:master-rights]]、[[glossary:termination-right]]。
 :::
 
 ::: en
@@ -202,4 +210,8 @@ All pages were checked on **2026-11-28**: [Suno Terms](https://suno.com/terms), 
 ```audiolab
 {"type":"instrument","gm":"Pad 2 (warm)","synth":"bowed","phrase":["D3","A3","F4","E4"],"label":"条款审查四音提示","label_en":"Four-note terms-review cue","hint":"四个音对应账号、输入、输出、退出四道门，只作为流程记忆锚点；它不是平台输出，也不验证任何许可。","hint_en":"The four notes mark account, input, output and exit gates. They are a memory aid, not platform output or proof of permission."}
 ```
+
+## Related entries
+
+See also: [[glossary:licensing]], [[glossary:master-rights]], [[glossary:termination-right]].
 :::

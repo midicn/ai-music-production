@@ -22,8 +22,11 @@ instances:
 sources:
   - 通行配器教材所述木管音域、发音与组合原则，用于事实核对，未引用原文
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Woodwind".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Woodwind%20Choir · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ updated: 2026-12-18
 练习三：在 pdmx-000007 里给四件木管各写一句角色描述。验收标准是包含高、中高、中低、低四个位置，而不是四句都写旋律。
 
 练习四：把一段只写旋律的木管改成旋律加和声加低音。验收标准是能听出木管不只是旋律乐器，并说明哪一层最难平衡。
+
+## 相关条目
+
+进一步对照：[[instrument:flute]]、[[instrument:oboe]]、[[instrument:clarinet]]、[[instrument:bassoon]]。
 :::
 
 ::: en
@@ -169,4 +176,8 @@ Exercise two: count how many instruments you can hear in the woodwind layer of p
 Exercise three: write one role sentence each for the four woodwinds in pdmx-000007. The acceptance criterion is covering high, middle-high, middle-low and low rather than four descriptions of melody.
 
 Exercise four: rewrite a melody-only woodwind passage into melody plus harmony plus bass. The acceptance criterion is hearing that woodwinds are more than a melody instrument, and naming which layer was hardest to balance.
+
+## Related entries
+
+See also: [[instrument:flute]], [[instrument:oboe]], [[instrument:clarinet]], [[instrument:bassoon]].
 :::

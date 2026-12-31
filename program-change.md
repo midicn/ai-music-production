@@ -23,6 +23,10 @@ sources:
   - MIDI 1.0 规范对 Program Change 与音色库选择的定义，对照 MMA 公开规范整理。
   - GM 音色表与 0 起算的编号约定（通用 MIDI 规范）。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -106,6 +110,10 @@ updated: 2026-12-18
 练习三：把一次切换从音符中间移到乐句之前。验收标准是能听出尾音不再被切，并说出载入时间来自设备说明而不是猜。
 
 练习四：在 oga-000077 里改一条共用通道的程序值。验收标准是能列出受影响的轨道，并说明为什么轨道名不能决定音色。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[instrument:violin]]、[[period:classical]]。
 :::
 
 ::: en
@@ -189,4 +197,8 @@ Exercise two: check melodic and drum program messages in oga-000297. The accepta
 Exercise three: move a switch from inside a note to before the phrase. The acceptance criterion is hearing that the tail is no longer cut and saying that loading time comes from the device manual rather than a guess.
 
 Exercise four: change a shared-channel program value in oga-000077. The acceptance criterion is listing the affected tracks and explaining why the track name does not decide the timbre.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[instrument:violin]], [[period:classical]].
 :::

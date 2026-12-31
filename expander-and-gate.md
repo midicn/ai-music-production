@@ -21,8 +21,11 @@ instances:
 sources:
   - Giannoulis, Massberg and Reiss, Digital Dynamic Range Compressor Design, JAES 2012.
   - Udo Zölzer, DAFX.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Expanders%20and%20Gates · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -108,6 +111,10 @@ Range 设到 −40 dB 已接近静音；阈值贴着噪声底上方，启动 1�
 练习四：判断一段素材是否适合用门。验收标准是你能否说明噪声与尾音电平是否分得开，以及分不开时该改什么。
 
 完成这些后，你应该能把门当成有代价的工具，而不是一键去噪。做不到时，回到旁通重新标出要保留的尾音。
+
+## 相关条目
+
+进一步对照：[[glossary:compressor]]、[[glossary:sidechain]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -194,4 +201,8 @@ Exercise three: make a kick repeatedly trigger a gate on bass and correct it wit
 Exercise four: decide whether a passage suits a gate at all. You pass when you can say whether noise and tail levels are separable and what to change when they are not.
 
 After these, you should treat a gate as a tool with a cost rather than one-click denoising. If not, return to bypass and remark the tail you need to keep.
+
+## Related entries
+
+See also: [[glossary:compressor]], [[glossary:sidechain]], [[instrument:drum-kit]].
 :::

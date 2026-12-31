@@ -22,8 +22,11 @@ instances:
 sources:
   - Curtis Roads, The Computer Music Tutorial.
   - MIDI Association, General MIDI 1 Sound Set.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sample%20Playback%20Synthesis · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -105,6 +108,10 @@ updated: 2026-12-18
 练习三：用单层与多层力度的样本弹同一个音。验收标准是能说出力度的差别何时从音量变成音色。
 
 练习四：在 oga-000143 里对照持续音与击发音。验收标准是能说明两者为什么需要不同的循环策略，并指出各自的破绽出现在哪里。
+
+## 相关条目
+
+进一步对照：[[glossary:sampler]]、[[glossary:timbre]]、[[instrument:samplers]]、[[period:modern]]。
 :::
 
 ::: en
@@ -187,4 +194,8 @@ Exercise two: move the loop point three times from near the attack toward the ta
 Exercise three: play one note with single-layer and multi-layer velocity samples. The acceptance criterion is saying when a change of loudness becomes a change of colour.
 
 Exercise four: compare sustaining and struck samples in oga-000143. The acceptance criterion is explaining why they need different loop strategies and where each one's flaw appears.
+
+## Related entries
+
+See also: [[glossary:sampler]], [[glossary:timbre]], [[instrument:samplers]], [[period:modern]].
 :::

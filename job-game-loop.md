@@ -22,7 +22,6 @@ instances:
 sources:
   - 游戏音乐的循环点、垂直分层与状态切换做法，参考游戏音频惯例。
   - 中间件导入、等长导出与命名惯例；游戏音频制作流程是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Game%20Loops%20and%20Interactive%20Layers · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: guide
 tool_vendor: —
 tool_form: 流程
@@ -31,6 +30,10 @@ tool_price: 不适用
 tool_jobs: [流程]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -103,6 +106,10 @@ DAW 加 Wwise 或 FMOD 就够，这里的游戏音频导论、循环与片段两
 ## 常见返工原因
 
 循环点切在混响尾巴上，每次回头都断；层与层不同步，叠起来相位打架；战斗层只是把探索层调响；文件按导出顺序命名，程序对不上；循环长度不是整小节，节拍器一进就漂；只交混合版，无法按状态切换；把循环做成一次性成品，玩家听第二遍就腻；把过场音乐写成线性成品，玩家中途退出就悬在半空。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[instrument:electronic-drums]]。
 :::
 
 ::: en
@@ -175,4 +182,8 @@ Clear rights and files in separate columns before delivery. You sign loops and a
 ## Why work gets sent back
 
 The loop point cuts a reverb tail, so every return breaks. Layers are not aligned and phase against each other. Combat is just the exploration layer turned up. Files are named by export order and the programmer cannot match them. The loop is not a whole bar and drifts against the click. Only a mixed version is delivered, so states cannot switch. A cutscene is written as a linear track, leaving it hanging when the player exits early.
+
+## Related entries
+
+See also: [[glossary:stems]], [[instrument:electronic-drums]].
 :::

@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "提示语法与段落标记取决于平台实际支持的字段和编辑方式；播放一首歌不能证明关键词优先级，也不能保证另一服务按同样标记生成，故用可核查的平台字段说明与自绘结构图。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +91,10 @@ example_basis: "提示语法与段落标记取决于平台实际支持的字段�
 ## 练习与验收标准
 
 用上面的骨架写两条提示：基准版与只改一个变量版，各生成一次并记录输出，再按结构、歌词、音质与可编辑性四项比较。验收标准是：提示按体裁、速度调性、段落长度、情绪排除的顺序排布；段落标记与歌词分行；每轮只改一处且留有前后记录；方括号按平台支持情况使用；四项验收各有结论；失效时能按排查清单逐条定位。做到这些，语法才是减少歧义的工具，而不是越长越准的咒语。
+
+## 相关条目
+
+进一步对照：[[glossary:tempo]]、[[glossary:ternary-form]]、[[glossary:texture]]。
 :::
 
 ::: en
@@ -155,4 +163,8 @@ Version one changes only [ensemble] to test whether instrumentation takes effect
 ## Exercise and acceptance criteria
 
 Write two prompts from the skeleton above, a baseline and one with a single variable changed, generate once each and record the outputs, then compare on structure, lyrics, audio quality and editability. Pass when the prompt is ordered genre, tempo and key, sections and length, mood and exclusions; tags and lyrics are on separate lines; one change per round is recorded before and after; brackets are used according to platform support; all four checks have conclusions; and failures can be located through the troubleshooting list. Then grammar is a tool for reducing ambiguity, not a spell that improves with length.
+
+## Related entries
+
+See also: [[glossary:tempo]], [[glossary:ternary-form]], [[glossary:texture]].
 :::

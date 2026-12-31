@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "速度漂移修复需要测出实际节拍位置，并记录拉伸算法、标记移动与算法伪影；播放稳定节拍的其他曲目不能证明原始音频已被修复或没有产生瞬态软化。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +88,10 @@ example_basis: "速度漂移修复需要测出实际节拍位置，并记录拉�
 ## 练习与验收标准
 
 选一段有两处可疑接缝的九十秒素材，交付一份八小节首拍偏差表、一张波形瞬态截图说明、一份按代价排序的修法记录和一段修后全曲复听结论。验收标准是：写清第一次偏离的小节与偏差毫秒数；明确判定渐变还是跳变；先尝试重生成边界，再考虑切片与拉伸；所有拉伸比例、算法与标记移动都有记录；三连音与真实渐慢未被修直；修后从头听两遍且段落相对速度不变。做到这些，你修的就是对接错误，而不是把演奏的呼吸一起抹掉。
+
+## 相关条目
+
+进一步对照：[[glossary:tempo]]、[[glossary:rubato]]、[[glossary:meter]]。
 :::
 
 ::: en
@@ -149,4 +157,8 @@ A two-minute generated clip sounds yanked at forty seconds. Lay a click and the 
 ## Exercise and acceptance criteria
 
 Take a ninety-second clip with two suspicious seams and submit a table of downbeat offsets every eight bars, a description of the waveform transients, a cost-ordered repair record and a post-repair full listen. Pass when the first drifting bar and its offset in milliseconds are written down; the drift is classified as gradual or a jump; boundary regeneration was tried before slicing and stretching; every stretch ratio, algorithm and marker move is recorded; triplets and a real ritardando remain untouched; and two full listens confirm unchanged relative tempo. Then you have repaired a join instead of erasing the performance's breathing.
+
+## Related entries
+
+See also: [[glossary:tempo]], [[glossary:rubato]], [[glossary:meter]].
 :::

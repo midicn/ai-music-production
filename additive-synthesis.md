@@ -22,8 +22,11 @@ instances:
 sources:
   - Curtis Roads, The Computer Music Tutorial.
   - Jean-Baptiste Fourier, Théorie analytique de la chaleur.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Additive%20Synthesis · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -90,6 +93,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：写出一张五行分音表，标明每行的频率倍数、幅度起点与衰减起点，并说明改哪一行会让音色变空。验收：能指出奇次分音与空洞感的对应。练习二：只听两个版本，奇次与奇次加偶次，说出哪个更像木管，并说出依据的分音行。验收：判断与表一致。练习三：把一条八小节旋律分别用全部分音长鸣和高次先退两种设置播放。验收：能指出哪一版像风琴、哪一版像拨奏，并解释是哪一行的包络造成的。三项全过，才说明你能把音色当作一张可核查的表来读。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:eq]]、[[instrument:organ]]、[[period:modern]]。
 :::
 
 ::: en
@@ -157,4 +164,8 @@ Case one, the drawbar organ: starting with the first eight drawbars all at 8, mo
 ## Exercises and acceptance criteria
 
 Exercise one: write a five-row partial table with frequency ratio, level starting point and decay starting point for each, and say which row makes the tone hollow. Pass: you can tie odd partials to hollowness. Exercise two: hear two versions (odd only, odd plus even), name the woodlier one and cite the responsible row. Pass: your answer matches the table. Exercise three: play an eight-bar line with all partials sustained and with high partials leaving early. Pass: you can say which sounds like an organ and which like a pluck, and which envelope caused it. Pass all three and you can read a timbre as a checkable table.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:eq]], [[instrument:organ]], [[period:modern]].
 :::

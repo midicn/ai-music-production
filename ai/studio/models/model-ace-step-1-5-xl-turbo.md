@@ -20,6 +20,10 @@ sources:
 updated: "2026-12-31"
 example_mode: "references"
 example_basis: "许可、采样率、batch-01 评分与耗时来自 music-studio/site-data/licenses.json、batch-01/summary.json 与 library.json；工作台用法依据 workbench/src/app.js（2026-12-31）。"
+reviewed_on: 2026-12-31
+next_review: 2027-06-29
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -21,8 +21,11 @@ instances:
 sources:
   - 缓冲、采样率与往返延迟的换算（音频接口厂商公开资料）。
   - 监听距离与声速的关系，参考声学惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Latency%20Budget · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +89,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：在同一采样率下分别用起点范围的小缓冲与大缓冲录一段装饰音，对齐后盲听，指出哪一段更跟手。练习二：测出自己系统的实测往返时间，再用十六分音符间隔算出它占几格，写成一句话。练习三：给一段含重插件的工程做冻结，确认冻结前后没有自动化错位。验收标准是：能说出三段延迟各自的来源；能给出一次实测数值并说明测量条件；能在录音与混音两种场景下分别给出一组起点设置；看到缓冲越小越好的说法时，能说明欠载的代价。四项都做到，这一节就算读完。
+
+## 相关条目
+
+进一步对照：[[glossary:latency]]、[[glossary:buffer-size]]、[[glossary:latency-compensation]]。
 :::
 
 ::: en
@@ -149,4 +156,8 @@ Smaller buffers are not always better, because too small causes dropouts. Latenc
 ## Practice and acceptance criteria
 
 Practice one: record an ornament with a small buffer and a large buffer at the same sample rate, align them, listen blind and say which feels tighter. Practice two: measure your own round trip, work out how many sixteenth notes it occupies, and write it as one sentence. Practice three: freeze a session with heavy plug-ins and confirm no automation drift before and after. Acceptance: you can name the source of each of the three parts; you can give one measured value with its conditions; you can give a starting setup for both tracking and mixing; and you can explain the cost of underruns when someone claims smaller is always better. All four mean this section is done.
+
+## Related entries
+
+See also: [[glossary:latency]], [[glossary:buffer-size]], [[glossary:latency-compensation]].
 :::

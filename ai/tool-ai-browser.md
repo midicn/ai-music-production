@@ -26,6 +26,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "网页生成工具的编辑范围、导出与商用条件需查具体产品文档和现行条款；播放成品不能证明账户额度、可见范围或可下载格式。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +95,10 @@ example_basis: "网页生成工具的编辑范围、导出与商用条件需查�
 ## 练习与验收标准
 
 用同一段描述在网页服务生成三条候选，交付导出对照表、账号设置记录、积分消耗记录和一条主选的 DAW 接手方案。验收标准是：写清当前套餐的导出格式、采样率与可见性设置，并标注核验日期；预览与文件做过同电平对照；每条候选的提示、时间与积分都有记录；主选出口径清楚且已本地下载；需要精修的部分说明如何搬进 DAW；涉密素材没有上传；“可商用”没有被写成不侵权保证。做到这些，你在浏览器里拿到的是可用素材，而不是一段只在预览里好听的声音。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:bit-depth]]、[[glossary:master-rights]]。
 :::
 
 ::: en
@@ -156,4 +164,8 @@ For a fifteen-second short-video pitch, generate three candidates from one descr
 ## Exercise and acceptance criteria
 
 Generate three candidates from one description in a browser service and submit an export comparison table, an account-settings record, a credit-consumption record and a handoff plan for the chosen candidate in a DAW. Pass when current-plan export formats, sample rate and visibility are written down with a verification date; preview and file were compared at matched level; prompt, time and credits are recorded for each candidate; the main choice has a clear exit route and a local download; fine work has a stated DAW path; no confidential material was uploaded; and “commercial use” is not written as a non-infringement guarantee. Then what you take from the browser is usable material, not a sound that only works in a preview.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:bit-depth]], [[glossary:master-rights]].
 :::

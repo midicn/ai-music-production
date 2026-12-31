@@ -17,6 +17,10 @@ sources: ["https://stability.ai/guides/stable-audio-3-prompt-guide", "https://fa
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "提示模板要列清固定描述与可变参数，并在所用模型上比较多个输出；任意一段音乐无法验证模板的控制范围或跨版本稳定性。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -173,6 +177,10 @@ Stable Audio 的提示标签与音频续写、局部重生成是不同能力；�
 选配乐模板，做 96、100、104 BPM 三组实验，每组三条。保持其他文字与参数完全相同，随机盲听，记录每组的结构、律动和可编辑性；导出后检查时长、开头、结尾和口播避让。
 
 通过标准：留下九条原始音频、一张带时间点的评分表、一条完整模板和至少一个失败修复记录；能指出哪个变量有效、哪个未证实。模板只有在别人能复制你的输入并重复这次判断时，才算完成。
+
+## 相关条目
+
+进一步对照：[[glossary:tempo]]、[[glossary:timbre]]、[[glossary:daw]]。
 :::
 
 ::: en
@@ -329,4 +337,8 @@ Save template version, complete prompt, variable values, displayed model name, s
 Use the score template for 96, 100, and 104 BPM groups with three generations each. Keep every other word and setting identical. Randomize and blind-listen, then record structure, groove, and editability for each group. After export, check duration, opening, ending, and narration space.
 
 Pass criteria: nine original audio files, one score sheet with timestamps, one complete template, and at least one documented repair. State which variable helped and which remained unconfirmed. A template is finished only when someone else can copy the inputs and repeat the judgement.
+
+## Related entries
+
+See also: [[glossary:tempo]], [[glossary:timbre]], [[glossary:daw]].
 :::

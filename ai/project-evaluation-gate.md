@@ -27,6 +27,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "本页依据固定听辨条件、四维评分门槛与双人盲听复核流程，以及可核查的权利核对记录，不依赖任何曲目试听或模型输出示范。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +95,10 @@ example_basis: "本页依据固定听辨条件、四维评分门槛与双人盲�
 ## 练习与第三方复核验收
 
 选四份你手上的候选，按流程完成十二次听辨、十六条评分，交给一位没参与的人。对方只凭归档材料要能复述四件事：每份候选的判定、C2 为什么退回、C3 为什么能放行、权利证据放在哪里。验收标准是文件与编号齐全；每项分数只取一分、三分或五分且各带一句理由；每个一分都有双人盲听记录；权利维度到五分才放行；忽略清单至少五项；版本与校验值可复核；第三方结论与你一致。对方若需要问你才能复述，这份闸门记录就没有通过。
+
+## 相关条目
+
+进一步对照：[[glossary:lufs]]、[[glossary:true-peak]]、[[glossary:stems]]。
 :::
 
 ::: en
@@ -155,4 +163,8 @@ Every score needs one reason and one evidence location. The record also lists th
 ## Exercise and third-party acceptance
 
 Choose four candidates of your own, complete twelve listens and sixteen scores, and hand the archive to someone who was not involved. Using only the archive, that person should restate four things: the verdict for each candidate, why C2 was rejected, why C3 could release, and where the rights evidence sits. Pass when files and labels are complete; every score uses only one, three or five with one written reason; every one has a two-person blind-review record; rights reaches five before release; the ignore list has at least five items; the version and checksum verify; and the third party reaches the same verdict. If that person has to ask you before restating the result, the gate record has not passed.
+
+## Related entries
+
+See also: [[glossary:lufs]], [[glossary:true-peak]], [[glossary:stems]].
 :::

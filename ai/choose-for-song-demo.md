@@ -27,6 +27,10 @@ sources:
   - https://docs.acestudio.ai/
   - https://www.ableton.com/en/manual/
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +95,10 @@ updated: "2026-11-28"
 ```audiolab
 {"type":"progression","key":"C4","degrees":["I","V","vi","IV"],"beat":0.9,"label":"合成和弦进行","label_en":"Synthesized chord sequence","hint":"浏览器合成示意；不是模型输出或处理前后对比。","hint_en":"A browser-synthesized exercise, not model output or a processing comparison."}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:daw]]、[[glossary:tempo]]。
 :::
 
 ::: en
@@ -155,4 +163,8 @@ Make three demos from the same lyric: one generated, one arranged, one played an
 ```audiolab
 {"type":"progression","key":"C4","degrees":["I","V","vi","IV"],"beat":0.9,"label":"Synthesized chord sequence","label_en":"Synthesized chord sequence","hint":"A browser-synthesized exercise, not model output or a processing comparison.","hint_en":"A browser-synthesized exercise, not model output or a processing comparison."}
 ```
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:daw]], [[glossary:tempo]].
 :::

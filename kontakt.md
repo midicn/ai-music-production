@@ -31,8 +31,11 @@ instances:
 sources:
   - Native Instruments 官方产品页的采样引擎、脚本与授权说明，参考公开资料。
   - 采样库的演奏法、键位切换与磁盘流式读取；采样惯例是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Kontakt%20%28Sampler%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -120,6 +123,10 @@ Decent Sampler 免费且轻，适合小库；UVI Falcon 的合成与采样混合
 ```audiolab
 {"type":"instrument","gm":"Cello","synth":"bowed","phrase":["C3","G3","D4","A4","D4","G3"],"label":"一条待分句的大提琴线","label_en":"A cello line to phrase","hint":"先听换弓的缝隙，再想采样库的连奏要补哪一段","hint_en":"Hear the gaps between bow changes first, then imagine what a sampled legato has to fill"}
 ```
+
+## 相关条目
+
+进一步对照：[[instrument:samplers]]、[[glossary:sampler]]、[[glossary:midi-protocol]]。
 :::
 
 ::: en
@@ -206,4 +213,8 @@ Close with four sentences. What it is: the specific job this page helps with, no
 ```audiolab
 {"type":"instrument","gm":"Cello","synth":"bowed","phrase":["C3","G3","D4","A4","D4","G3"],"label":"一条待分句的大提琴线","label_en":"A cello line to phrase","hint":"先听换弓的缝隙，再想采样库的连奏要补哪一段","hint_en":"Hear the gaps between bow changes first, then imagine what a sampled legato has to fill"}
 ```
+
+## Related entries
+
+See also: [[instrument:samplers]], [[glossary:sampler]], [[glossary:midi-protocol]].
 :::

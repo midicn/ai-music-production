@@ -21,6 +21,10 @@ sources:
 example_mode: "references"
 example_basis: "本页用可核查的评分表、盲听记录与量化检查作证据，不以曲目试听代替验收结论；页内示例均为流程演示，不冒充模型输出。"
 updated: "2026-11-29"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -17,6 +17,10 @@ sources:
   - https://www.ableton.com/en/manual/editing-midi/
   - https://help.suno.com/en/articles/6141505
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -142,6 +146,10 @@ C 大调五小节可写 I(C)、I6(E)、IV(F)、V(G)、I(C)。低音线 C–E–F
 ```
 
 这个组件提供固定级数顺序，不能替代自己的 A–D 候选。练习的价值在于能打开 MIDI、指出最低音和换和弦点，并解释每次修改为何没有破坏旋律。
+
+## 相关条目
+
+进一步对照：[[glossary:borrowed-chord]]、[[glossary:modulation]]、[[glossary:pivot-chord]]。
 :::
 
 ::: en
@@ -267,4 +275,8 @@ Submit the target table, MIDI measurement sheet, four audio versions and revisio
 ```
 
 The component supplies a fixed degree order, not your A–D candidates. The exercise succeeds when you can open MIDI, identify bass and change points, and explain why each edit preserved melody.
+
+## Related entries
+
+See also: [[glossary:borrowed-chord]], [[glossary:modulation]], [[glossary:pivot-chord]].
 :::

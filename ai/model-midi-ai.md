@@ -25,6 +25,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页介绍符号音乐生成，证据来自研究项目的输入、表示法与实际输出文件说明；本库现成 MIDI 未必来自这些模型，不能作为生成质量或控制能力的证据，故用表格与自绘图而非曲目试听。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -92,6 +96,10 @@ example_basis: "本页介绍符号音乐生成，证据来自研究项目的输�
 ## 版本、许可与替代
 
 证据口径：官方声明只取研究项目文档与仓库当前文字，编辑推断只给使用建议，本页不声称已对当前版本做实测；价格、许可与隐私状态核验日 2026-11-29。各项目代码与权重许可不同，训练 MIDI 的来源与商用范围按仓库说明核对，生成 MIDI 的版权归属与署名要求另行确认；平台许可不等于著作权，也不等于不侵权。替代：要成品音频与配器换 AIVA；要可控和弦进行用 Scaler 一类工具；只想试听风格走向用 MuseNet 一类演示；要复现实验对照 [Magenta](../model-magenta/)。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[glossary:phrase]]、[[instrument:piano]]。
 :::
 
 ::: en
@@ -159,4 +167,8 @@ Take an eight-bar melody and generate eleven candidates through the six steps pl
 ## Version, licence and alternatives
 
 Evidence key: official statements here are limited to research documentation and current repository text, editorial inferences are advice only, and no fresh hands-on test of the current version is claimed; price, licence and privacy states were verified on 2026-11-28. Code and weight licences differ across projects, training MIDI sources and commercial scope follow repository notes, and copyright assignment and credit for generated MIDI are confirmed separately; a platform licence is not copyright ownership and not a guarantee of non-infringement. Alternatives: AIVA for finished audio and orchestration; a harmony tool such as Scaler for a controlled chord progression; a demo such as MuseNet to hear where a style goes; and [Magenta](../model-magenta/) for reproducible comparison.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[glossary:phrase]], [[instrument:piano]].
 :::

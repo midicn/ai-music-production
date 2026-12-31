@@ -20,6 +20,10 @@ sources:
   - https://www.midi.org/
   - https://www.itu.int/rec/R-REC-BS.1116-3-201502-I/en
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -92,6 +96,10 @@ updated: "2026-11-28"
 ## 练习与验收标准
 
 选一个八小节片段，给每个 part 写功能，用三条 C1 曲目做同一句对照，交付候选表、响度对齐记录与一次隔天复听结论。验收标准是：每个 part 都有功能标签；采样、合成、生成三类各有明确角色；候选在同一句、同响度下 A/B；记录起音、持续、音区与织体位置的判断；隔天复听仍成立；浏览器合成练习只当示意，不作模型输出证据；失败能归到起音、持续、音区或织体位置中的一类。做到这些，你选的才是角色对的音色，而不是好听却错位的音色。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[instrument:samplers]]、[[instrument:piano]]。
 :::
 
 ::: en
@@ -164,4 +172,8 @@ Once a timbre is chosen, what decides whether it can be delivered is the source'
 ## Exercise and acceptance criteria
 
 Take an eight-bar passage, give every part a function, run the same-phrase comparison against the three C1 tracks, and submit a candidate table, a loudness-matching record and a next-day listening verdict. Pass when every part has a function label; sampled, synthesized and generated timbres each have a clear role; candidates were compared on the same phrase at matched loudness; attack, sustain, register and texture position are recorded; the next-day listen still holds; the browser exercise is treated only as an illustration, not model-output evidence; and each failure is classified as attack, sustain, register or texture position. Then you have chosen a timbre that fits the role, not one that merely sounds nice in the wrong place.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[instrument:samplers]], [[instrument:piano]].
 :::

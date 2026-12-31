@@ -25,8 +25,11 @@ sources:
   - Everest, F. Alton，Master Handbook of Acoustics（McGraw-Hill）— 多孔吸声材料与低频处理
   - Newell, Philip，Recording Studio Design（Focal Press）— 小房间低频处理与角落构造
   - Howard, David M. & Angus, Jamie，Acoustics and Psychoacoustics（Focal Press）— 吸声系数与驻波
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bass%20Traps · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +94,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Electric Bass (finger)","synth":"plucked","phrase":["E1","G1","A1","B1"],"label":"低频处理前后的尾巴","label_en":"Low-end tails before and after treatment","hint":"先听每个音的尾巴长短，再回头看墙角做了什么；只有尾巴变短、音高没变，才是吸声而不是均衡。","hint_en":"Listen to how long each note rings, then look at what changed in the corners; only shorter tails at the same pitch mean absorption rather than EQ."}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:bass-trap]]、[[glossary:absorption]]、[[glossary:room-mode]]、[[glossary:room-treatment]]。
 :::
 
 ::: en
@@ -156,4 +163,8 @@ Judge actions, not claims. One: use wavelength to explain why thin foam cannot r
 ```audiolab
 {"type":"instrument","gm":"Electric Bass (finger)","synth":"plucked","phrase":["E1","G1","A1","B1"],"label":"Low-end tails before and after treatment","label_en":"Low-end tails before and after treatment","hint":"Listen to how long each note rings, then look at what changed in the corners; only shorter tails at the same pitch mean absorption rather than EQ.","hint_en":"Listen to how long each note rings, then look at what changed in the corners; only shorter tails at the same pitch mean absorption rather than EQ."}
 ```
+
+## Related entries
+
+See also: [[glossary:bass-trap]], [[glossary:absorption]], [[glossary:room-mode]], [[glossary:room-treatment]].
 :::

@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论修改决策与候选记录，需要查看真实编辑过程、模型设置与不同版本文件；重复播放同一 MIDI 不是迭代前后对照，不能说明修改造成的变化，因此用可核查的版本表、操作步骤与自绘图说明，不以曲目试听或合成音作证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -80,6 +84,10 @@ v2 保留了正确的结构，v3 同时动了不该动的判断层级，回退�
 ## 练习与验收标准
 
 选一个三十秒片段做四轮迭代，交付版本表、每轮对比记录与最终回退说明。验收标准是：版本表含编号、改动、种子与结论；每轮只改一个变量；判断按结构、配器、音色的顺序；结构问题用重生成、音色问题用后期；保留上一版且有明确回退路径；连续三次无改善会停止；没有用曲目试听或合成音充当迭代前后证据。做到这些，迭代才是方法，而不是抽卡。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:tempo]]、[[glossary:daw]]。
 :::
 
 ::: en
@@ -141,4 +149,8 @@ v2 kept the right structure. v3 changed a judgement layer it should not have, so
 ## Exercise and acceptance criteria
 
 Run four passes of iteration on a thirty-second passage and submit the version table, a comparison record for each pass and a note on the final rollback. Pass when the table carries number, change, seed and verdict; one variable was changed per pass; judgement followed structure, instrumentation, timbre; structural problems used regeneration and timbral problems used post; the last version was kept with a clear rollback path; three passes without improvement would trigger a stop; and no track audition or synthesised sound served as before-and-after evidence. Then iteration is a method, not drawing samples.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:tempo]], [[glossary:daw]].
 :::

@@ -22,8 +22,11 @@ instances:
 sources:
   - Curtis Roads, The Computer Music Tutorial.
   - Udo Zölzer, DAFX.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Wavetable%20Synthesis · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -93,6 +96,10 @@ updated: 2026-12-18
 练习三：找一处高音区混叠，只改限带与扫描量去修正。验收标准是能说明混叠来自表而不是滤波器，并给出修正前后的一句对比。
 
 练习四：固定音高不动，只移动波表位置，写出音色从柔到尖过程中你听到的两处中间帧。验收标准是能说明波形在变而音高没变，并指出一处你判断为跳帧的地方。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[instrument:wavetable-synthesis]]、[[instrument:software-synth]]、[[period:modern]]。
 :::
 
 ::: en
@@ -163,4 +170,8 @@ Exercise two: decide on oga-000142 whether the lead's colour change slides or ju
 Exercise three: find a spot with high-register aliasing and fix it using band-limiting and scan amount only. The acceptance criterion is explaining that aliasing comes from the table rather than the filter, plus one sentence of comparison before and after.
 
 Exercise four: hold pitch still and move only the wavetable position, writing down two intermediate frames you hear on the way from soft to sharp. The acceptance criterion is saying that the wave changes while pitch does not, and pointing to one place you judge as a frame jump.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[instrument:wavetable-synthesis]], [[instrument:software-synth]], [[period:modern]].
 :::

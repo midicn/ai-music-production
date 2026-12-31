@@ -28,6 +28,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "成本控制的可核查证据是计费记录、参数日志与返工轮次，不是试听印象；本页用一组自洽的秒数、单价与分摊规则贯穿需求到验收，便于第三方按同法复算，也不对任何平台当前报价作承诺。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

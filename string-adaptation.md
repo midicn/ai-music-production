@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry String Quartet（Oxford University Press），用于核对四部弦乐的分工
   - Samuel Adler, The Study of Orchestration, 3rd ed.（W. W. Norton, 2002），用于核对弦乐音区与演奏法
-  - "https://en.wikipedia.org/wiki/Special:Search?search=String%20Adaptation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -81,6 +84,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：把一段钢琴素材改编成四部弦乐，写出每部的音区职责。验收：能说明删了什么、留下什么，且没有过大跳进。练习二：把一处厚和弦拆成双音或分弓，听是否仍可演奏。验收：能听出拆开后的线条清楚。练习三：检查换弦、换把与呼吸，必要时改用分奏。验收：能判断加厚是否靠音区分配而不是堆声部。三项全过，才算把改编当成重新分配，而不是搬运。
+
+## 相关条目
+
+进一步对照：[[glossary:string-quartet]]、[[glossary:doubling]]、[[instrument:viola]]、[[instrument:cello]]。
 :::
 
 ::: en
@@ -138,4 +145,8 @@ Case one, musicnet-000067: the first movement of Beethoven's Op. 132 divides mel
 
 ## Exercises and acceptance criteria
 Exercise one: adapt a piano passage for four string parts and write each part's register job. Pass: you can say what you removed and kept, with no oversized leaps. Exercise two: break one thick chord into double stops or bowed figures and hear whether it stays playable. Pass: you can hear the line is clear after the split. Exercise three: check crossings, shifts and breathing and switch to divisi where needed. Pass: you can judge that added weight comes from register allocation rather than stacking parts. Pass all three and you have treated adaptation as reallocation rather than copying.
+
+## Related entries
+
+See also: [[glossary:string-quartet]], [[glossary:doubling]], [[instrument:viola]], [[instrument:cello]].
 :::

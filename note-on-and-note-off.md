@@ -24,6 +24,10 @@ sources:
   - MIDI 1.0 规范对 Note On 与 Note Off 的定义，参考 MMA 公开规范。
   - 力度 0 的旧约定与重叠音处理；音序器文档是主要依据。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -107,6 +111,10 @@ Note Off 的释放力度不是音量。在 MIDI 1.0 中，力度为 0 的 Note O
 练习三：在 groove-000000 上分别用单次触发与门控播放闭镲轨。验收标准是能用耳朵区分两种止音行为，而不是只看音符长度数值。
 
 练习四：给一段钢琴句同时设置松键与踏板释放，听尾音的变化。验收标准是能说出哪一个动作真正让声音停下，并能解释为什么音符长度不等于响度。
+
+## 相关条目
+
+进一步对照：[[glossary:velocity]]、[[glossary:midi-protocol]]、[[instrument:piano]]。
 :::
 
 ::: en
@@ -190,4 +198,8 @@ Exercise two: find one repeated key in musicnet-000073 and draw the order of sta
 Exercise three: play the closed-hat track of groove-000000 in one-shot and in gated mode. The acceptance criterion is distinguishing the two stop behaviours by ear rather than by note-length values.
 
 Exercise four: set both key release and pedal release on a piano phrase and listen to the tail. The acceptance criterion is stating which action actually stops the sound and explaining why note length is not loudness.
+
+## Related entries
+
+See also: [[glossary:velocity]], [[glossary:midi-protocol]], [[instrument:piano]].
 :::

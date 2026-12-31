@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "样本生成要核对模型输入、输出用途与采样素材再分发限制；播放任意采样既不能证明它由指定模型生成，也不能证明许可范围，只用可核查步骤与自绘图。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -82,6 +86,10 @@ one-shot 要的是单音、干净起音、可控尾巴，它会被移调、拉�
 ## 练习与验收标准
 
 生成一条 one-shot 和一条两小节 loop，交付参数记录、sampler 设置表和一次权利核对结论。验收标准是：生成时已关掉混响与延迟；one-shot 有五十毫秒前置静音且自然衰减；loop 为整数小节且命名含速度、调性与小节数；根音已测并做过上下十二半音检查；循环点对齐零交叉；日期、提示词与账号齐全且条款按核验日记录；每条失败能归到长度、调音、尾巴、循环点或权利中的一类。做到这些，你交付的才是可演奏的采样，而不是一段好听的音频。
+
+## 相关条目
+
+进一步对照：[[glossary:sampler]]、[[glossary:sample-clearance]]、[[glossary:velocity]]。
 :::
 
 ::: en
@@ -145,4 +153,8 @@ Record tool capability in three categories: official statements come from servic
 ## Exercise and acceptance criteria
 
 Generate one one-shot and a two-bar loop, and submit a parameter record, a sampler setup table and a rights check. Pass when spatial effects were off at generation; the one-shot has fifty milliseconds of leading silence and a natural decay; the loop uses whole bars and its filename carries tempo, key and bar count; the root was found and transposed twelve semitones each way; loop points are aligned to zero crossings; date, prompt and account are complete with terms recorded at the verification date; and each failure is classified as length, tuning, tail, loop point or rights. Then you are delivering playable samples, not a nice-sounding audio file.
+
+## Related entries
+
+See also: [[glossary:sampler]], [[glossary:sample-clearance]], [[glossary:velocity]].
 :::

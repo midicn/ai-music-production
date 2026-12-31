@@ -23,6 +23,10 @@ sources:
   - Watkinson, The Art of Digital Audio, clocking and interfacing chapters
   - AES Convention paper on word clock distribution and jitter
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +90,10 @@ Word Clock 管采样同步，MIDI Clock 管节拍，MTC 管时间位置，三者
 ## 练习与验收标准
 
 验收看动作，不看说法。第一，能说出 Word Clock、MIDI Clock、MTC 各自负责什么。第二，能为一个同步域画出拓扑图并指定唯一主时钟。第三，能把全场采样率统一，并解释为什么 48 kHz 工程不留 44.1 kHz 设备。第四，能在开录前检查锁定指示、采样率与错误记录。第五，能用持续录音排查丢锁与不连续样点，而不是凭主观音质判断。第六，能在表格八种症状里认出至少三种并给出动作。六项里独立做到五项，就可以把这套流程用到自己的系统；做不到的回到对应那一节。
+
+## 相关条目
+
+进一步对照：[[glossary:sample-rate]]、[[glossary:latency]]、[[instrument:organ]]。
 :::
 
 ::: en
@@ -150,4 +158,8 @@ Word Clock synchronises samples, MIDI Clock conveys beat timing, and MTC conveys
 ## Practice and acceptance criteria
 
 Judge actions, not claims. One: say what Word Clock, MIDI Clock and MTC each carry. Two: draw the topology of a sync domain and name a single master. Three: unify the sample rates and explain why a 48 kHz session leaves no room for a 44.1 kHz unit. Four: check lock indicator, sample rate and error records before a take. Five: use a sustained recording to look for lost lock and discontinuities rather than judging by tone. Six: recognise at least three of the eight symptoms and give an action for each. Manage five of the six independently and the routine is ready for your system; revisit the relevant section for the rest.
+
+## Related entries
+
+See also: [[glossary:sample-rate]], [[glossary:latency]], [[instrument:organ]].
 :::

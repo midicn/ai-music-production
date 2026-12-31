@@ -28,9 +28,12 @@ instances:
 sources:
   - 厂商公开的输入输出、幻象电源与监听功能说明，参考官方页面。
   - 话放增益与低灵敏度动圈话筒的匹配关系；录音惯例是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Focusrite%20Scarlett · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -114,6 +117,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (steel)","synth":"plucked","phrase":["G2","D3","G3","B3","D4","B3","G3","D3"],"label":"一支话筒下的木吉他","label_en":"A steel-string guitar under one microphone","hint":"听拨弦的瞬态与琴箱共鸣，入门话放要接得住又不糊","hint_en":"Listen to the pick attack and body resonance; a budget preamp must hold it without blurring"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:preamp]]、[[glossary:condenser-microphone]]、[[instrument:acoustic-guitar]]。
 :::
 
 ::: en
@@ -196,4 +203,8 @@ Close with four sentences. What it is: the specific job this page helps with, no
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (steel)","synth":"plucked","phrase":["G2","D3","G3","B3","D4","B3","G3","D3"],"label":"一支话筒下的木吉他","label_en":"A steel-string guitar under one microphone","hint":"听拨弦的瞬态与琴箱共鸣，入门话放要接得住又不糊","hint_en":"Listen to the pick attack and body resonance; a budget preamp must hold it without blurring"}
 ```
+
+## Related entries
+
+See also: [[glossary:preamp]], [[glossary:condenser-microphone]], [[instrument:acoustic-guitar]].
 :::

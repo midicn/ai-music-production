@@ -24,6 +24,10 @@ sources:
   - Huber and Runstein, Modern Recording Techniques, mono compatibility.
   - David Gibson, The Art of Mixing, phase and mono chapter.
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +91,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：取一段自制立体声材料，先匹配响度再折叠单声道，判断主唱、底鼓与贝斯是否还在。练习二：给侧向元素补一点中心成分，比较折叠前后的音色变化。练习三：逐个旁通展宽、哈斯与乒乓延迟，定位某条声部消失的原因。验收标准是：能说明相加与抵消的关系；能解释为什么固定分贝下降不是判据；能描述从响度匹配到定位原因的完整流程；看到宽度越大越专业的说法时，能指出中心必须成立这个前提。四项都做到，这一节就算读完。
+
+## 相关条目
+
+进一步对照：[[glossary:bus]]、[[glossary:stems]]、[[instrument:drum-kit]]、[[period:contemporary]]。
 :::
 
 ::: en
@@ -150,4 +158,8 @@ That mono is only for clubs; that more width is more professional; that phase pr
 ## Practice and acceptance criteria
 
 Practice one: take a self-made stereo recording, match loudness, fold to mono and judge whether the lead, kick and bass remain. Practice two: add centre content to side elements and compare the tone before and after folding. Practice three: bypass wideners, Haas and ping-pong delays one at a time to locate a disappearing part. Acceptance: you can explain addition and cancellation; you can explain why a fixed dB drop is not a criterion; you can describe the workflow from level matching to locating a cause; and when someone claims more width is more professional, you can name the requirement that the centre must hold. All four mean this section is done.
+
+## Related entries
+
+See also: [[glossary:bus]], [[glossary:stems]], [[instrument:drum-kit]], [[period:contemporary]].
 :::

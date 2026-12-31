@@ -21,8 +21,11 @@ instances:
 sources:
   - 数字音频工作站的功能范围与工程结构，对照 DAW 文档与音频工程教材整理。
   - 采样率、位深与缓冲的取舍（数字音频基础惯例）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Digital%20Audio%20Workstation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +90,10 @@ DAW 不保证音质，音质取决于录音、处理与导出。工程能打开�
 
 ## 练习与验收标准
 练习一：从导入到导出走完一段短素材，列出每一步所在的时间线位置。验收：能说明素材、处理与决定都在一处。练习二：分别在录音与混音缓冲设置下听同一段素材。验收：能说出延迟与 CPU 的取舍，而不是追一个数。练习三：把工程拿到缺插件的机器上打开。验收：能说明"能打开"不等于"能复现"。练习四：比较监听与导出文件，找出差别来自延迟、尾音还是电平。验收：判断与排查表一致，且能说出工程文件不是成品。四项全过，才说明你能把 DAW 当成可核查的工作流。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:sample-rate]]、[[glossary:bit-depth]]。
 :::
 
 ::: en
@@ -151,4 +158,8 @@ Case one, an eighty-second baroque concerto: import, edit and export can be comp
 
 ## Exercises and acceptance criteria
 Exercise one: take a short piece of material from import to export and list the timeline position of each step. Pass: you can show that material, processing and decisions share one place. Exercise two: listen to the same material with recording and mixing buffer settings. Pass: you can describe the latency-versus-CPU trade-off rather than chasing one number. Exercise three: open the project on a machine missing plug-ins. Pass: you can explain that "opens" does not mean "reproduces". Exercise four: compare monitoring with the export and identify whether the difference is latency, tail or level. Pass: your judgement matches the troubleshooting table and you can say the project file is not the deliverable. Pass all four and you can treat a DAW as a checkable workflow.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:sample-rate]], [[glossary:bit-depth]].
 :::

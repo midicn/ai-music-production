@@ -27,6 +27,10 @@ sources:
   - https://www.ableton.com/en/manual/
   - https://creativecommons.org/
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -95,6 +99,10 @@ updated: "2026-11-28"
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s e s s e s s e s s e s s e s s","bpm":87,"label":"合成节奏示意","label_en":"Synthesized rhythm","hint":"浏览器合成示意；不是模型输出或处理前后对比。","hint_en":"A browser-synthesized exercise, not model output or a processing comparison."}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:sample-rate]]、[[glossary:sampler]]、[[glossary:bit-depth]]。
 :::
 
 ::: en
@@ -163,4 +171,8 @@ Build a small pack of twenty one-shots and four loops. Submit a file manifest, c
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s e s s e s s e s s e s s e s s","bpm":87,"label":"Synthesized rhythm","label_en":"Synthesized rhythm","hint":"A browser-synthesized exercise, not model output or a processing comparison.","hint_en":"A browser-synthesized exercise, not model output or a processing comparison."}
 ```
+
+## Related entries
+
+See also: [[glossary:sample-rate]], [[glossary:sampler]], [[glossary:bit-depth]].
 :::

@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "分段生成应检查同一项目的扩展位置、歌词修改和接缝处理；无关曲目播放无法证明平台保留了前段内容或延长后结构仍然连贯。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -82,6 +86,10 @@ example_basis: "分段生成应检查同一项目的扩展位置、歌词修改�
 ## 练习与验收标准
 
 选一段四分钟结构，交付一张段落表、每段三到五条候选的评分表，以及一张接缝判定表。验收标准是：段落数、小节数与调性速度写全；每段提示含相邻段信息；接缝落在主和弦或明确对比处；重叠两小节且交叉淡化在 200 到 500 毫秒；两段混响尾音一致；整段复听后每个接缝都有判定；失败能归到速度、调性、混响尾音或歌词中的一类。做到这些，你守住的是结构，而不是把几段好听的音频硬接在一起。
+
+## 相关条目
+
+进一步对照：[[glossary:tempo]]、[[glossary:key]]、[[glossary:ternary-form]]。
 :::
 
 ::: en
@@ -145,4 +153,8 @@ Record tool capability in three categories: official statements come from platfo
 ## Exercise and acceptance criteria
 
 Take a four-minute structure and submit a section table, a score table of three to five candidates per section, and a seam verdict table. Pass when section count, bars, key and tempo are written down; each prompt includes neighbouring information; seams land on the tonic or a deliberate contrast; two bars overlap with a 200 to 500 ms crossfade; the two reverb tails match; every seam has a verdict after a full listen; and each failure is classified as tempo, key, tail or lyric. Then you have preserved the form rather than hard-joining a few good-sounding clips.
+
+## Related entries
+
+See also: [[glossary:tempo]], [[glossary:key]], [[glossary:ternary-form]].
 :::

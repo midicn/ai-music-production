@@ -24,8 +24,11 @@ sources:
   - ITU-R BS.1770 与 EBU R128 关于节目响度与真峰值测量的建议书
   - Spotify 与 Apple Music 官方帮助中心关于交付规格与响度归一化的说明
   - DDEX 关于数字发行元数据与 ISRC 的标准
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Delivery%20Checklist · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -90,6 +93,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习时拿一份自己的导出文件，按五步做一次交付前检查，再按三条验收：七项规格都能在工单上找到对应勾选；响度、真峰值、头尾、命名、元数据五项都过表；转成实际交付格式后再测一遍，与参考曲等响度 A/B 后没有偏移。三条都过，文件才能发出去。不过关时回到对应步骤重做，不要用听起来没问题代替测量。
+
+## 相关条目
+
+进一步对照：[[glossary:lufs]]、[[glossary:true-peak]]、[[glossary:isrc]]、[[glossary:headroom]]。
 :::
 
 ::: en
@@ -154,4 +161,8 @@ The first failure is a space in the file name or missing metadata, which breaks 
 ## Practice and acceptance criteria
 
 Practise one pre-delivery check on one of your own exports using the five steps, then self-check against three conditions: all seven specifications have a tick on the ticket; loudness, true peak, head and tail, naming and metadata all pass the table; after conversion to the delivery format, measure again and the matched-loudness A/B against the reference shows no drift. Only when all three hold does the file go out. If one fails, return to that step rather than substituting 'it sounds fine' for a measurement.
+
+## Related entries
+
+See also: [[glossary:lufs]], [[glossary:true-peak]], [[glossary:isrc]], [[glossary:headroom]].
 :::

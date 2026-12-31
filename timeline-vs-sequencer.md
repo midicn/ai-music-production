@@ -21,8 +21,11 @@ instances:
 sources:
   - 时间线与音序器的界面差异——依据来自 DAW 文档与音序软件说明。
   - 速度轨、吸附与片段时间基准的用法，对照数字音频工作流惯例整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Timeline%20and%20Sequencer · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -94,6 +97,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：给台词后两秒的事件分别用秒和小节定位。验收：能说明为什么这里绝对时间更直接。练习二：把一段八小节循环分别吸附与不吸附到拍。验收：能听出接缝差别，并说出起点为何要落在拍上。练习三：给一条带渐慢的片段改速度，观察它是否跟随。验收：能判断片段时间基准有没有跟速度轨脱钩。练习四：把同一短句放进两种视图各编辑一次。验收：能指出自己先找网格还是时间点，并为任务选出主尺。四项全过，才说明你能把时间观当成可切换的工具，而不是软件的固有属性。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:automation]]、[[period:baroque]]。
 :::
 
 ::: en
@@ -165,4 +172,8 @@ Case one: the short castle cue is easiest to copy and vary by bar. Start by sett
 ## Exercises and acceptance criteria
 
 Exercise one: locate an event two seconds after a line in both seconds and bars. Pass: you can say why absolute time is more direct there. Exercise two: loop eight bars snapped and unsnapped to the beat. Pass: you can hear the difference in the seam and say why the start belongs on a beat. Exercise three: change the tempo of a clip with slowing and see whether it follows. Pass: you can tell whether the clip time base has come apart from the tempo track. Exercise four: edit the same phrase in both views. Pass: you can say which you look for first, grid or time point, and choose a primary ruler for the task. Pass all four and you can treat a view of time as a switchable tool rather than a property of the software.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:automation]], [[period:baroque]].
 :::

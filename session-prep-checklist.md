@@ -21,8 +21,11 @@ instances:
 sources:
   - Huber and Runstein, Modern Recording Techniques, session preparation chapters
   - AES Convention paper on studio documentation and session planning
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Session%20Prep%20Checklist · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -111,6 +114,10 @@ updated: 2026-12-18
 练习三：建一个工程并做保存、关闭、重新打开测试，再录三十秒试音。验收标准是重开后素材齐全、试音中未发现哼声串音且返送清楚。
 
 完成这三步后，面对一场录音你应该先定作品层面的决定，再填输入表，最后试音确认。如果第一反应是先挑话筒，回到排查表从作品决定那一行重新开始。
+
+## 相关条目
+
+进一步对照：[[glossary:metronome-mark]]、[[glossary:tempo]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -200,4 +207,8 @@ Exercise two: fill an input sheet with channel, performer, microphone, phantom p
 Exercise three: build a session, run a save-close-reopen test and record thirty seconds of check audio. You pass when media survive the reopen and the check reveals no hum, bleed or unclear cue.
 
 With these done, a session should first prompt work-level decisions, then the input sheet, and finally the sound check. If your first move is to choose microphones, return to the check table and start at the decisions row.
+
+## Related entries
+
+See also: [[glossary:metronome-mark]], [[glossary:tempo]], [[instrument:voice]].
 :::

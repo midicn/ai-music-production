@@ -28,6 +28,10 @@ sources:
   - Bartlett, Bruce，Practical Recording Techniques（Focal Press）— 鼓组摆位与串音
   - Mike Senior，Recording Secrets for the Small Studio（Focal Press）— 小房间鼓录音
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -99,6 +103,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Melodic Tom","synth":"perc","phrase":["C2","G2","C2","D2","G2","C3"],"label":"鼓点音色参照","label_en":"Drum-hit timbre reference","hint":"合成鼓音不保留原始话筒距离或串音。实际摆位比较应录同一套鼓并保留各话筒的独立轨道。","hint_en":"Synthesized drums do not retain original mic distance or spill. Record the same kit with separate microphone tracks to compare placement."}
 ```
+
+## 相关条目
+
+进一步对照：[[instrument:drum-kit]]、[[instrument:snare-drum]]、[[instrument:bass-drum]]、[[instrument:cymbals]]、[[glossary:phase-check]]、[[glossary:polar-pattern]]。
 :::
 
 ::: en
@@ -171,4 +179,8 @@ Judge actions, not claims. One: name the three categories to check before placin
 ```audiolab
 {"type":"instrument","gm":"Melodic Tom","synth":"perc","phrase":["C2","G2","C2","D2","G2","C3"],"label":"Drum-hit timbre reference","label_en":"Drum-hit timbre reference","hint":"Synthesized drums do not retain original mic distance or spill. Record the same kit with separate microphone tracks to compare placement.","hint_en":"Synthesized drums do not retain original mic distance or spill. Record the same kit with separate microphone tracks to compare placement."}
 ```
+
+## Related entries
+
+See also: [[instrument:drum-kit]], [[instrument:snare-drum]], [[instrument:bass-drum]], [[instrument:cymbals]], [[glossary:phase-check]], [[glossary:polar-pattern]].
 :::

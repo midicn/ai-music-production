@@ -22,8 +22,11 @@ instances:
 sources:
   - 通行配器教材所述铜管音域、泛音列与力度原则，用于事实核对，未引用原文
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Brass instruments".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Brass%20Choir · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -90,6 +93,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：给一段八小节旋律分配四件铜管，标出每件的音区与休息拍。验收：高音短句不超过两小节，没有一件连续吹满八小节。练习二：听《普通人的号角》并说出齐奏出现的位置与前面的休止长度。验收：能把重量归因于对比而非音量。练习三：把一段木管的三小节长音原样搬给铜管，听后写出会坏在哪里。验收：至少指出耐力与掩蔽两项。三项通过后，你应当能不看谱只凭听感说出哪一件在说话。
+
+## 相关条目
+
+进一步对照：[[instrument:french-horn]]、[[instrument:trumpet]]、[[instrument:trombone]]、[[instrument:tuba]]。
 :::
 
 ::: en
@@ -157,4 +164,8 @@ Case one, Fanfare for the Common Man: horns, trumpets, trombones and tuba with t
 ## Exercises and acceptance criteria
 
 Exercise one: assign an eight-bar line to the four instruments, marking register and rests for each. Pass: no high phrase runs over two bars and nobody plays all eight. Exercise two: listen to Fanfare for the Common Man and name where the tuttis fall and how long the rests before them are. Pass: you attribute the weight to contrast, not volume. Exercise three: move a three-bar woodwind sustain straight into brass and write down what breaks. Pass: you name at least stamina and masking. After all three you should name the speaking instrument by ear alone.
+
+## Related entries
+
+See also: [[instrument:french-horn]], [[instrument:trumpet]], [[instrument:trombone]], [[instrument:tuba]].
 :::

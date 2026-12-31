@@ -25,6 +25,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页介绍 iZotope 修复与母带助手，证据来自官方产品说明、手册与可复算的处理前后核对；普通 MIDI 没有降噪或母带前后版本，不能当作助手效果测评，故用流程图与清单而非曲目试听。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -92,6 +96,10 @@ example_basis: "本页介绍 iZotope 修复与母带助手，证据来自官方�
 ## 版本、许可与替代
 
 证据口径：官方声明只取当前产品说明与手册，编辑推断只给使用建议，本页不声称已对当前版本做实测；价格、许可与隐私状态核验日 2026-11-29。买断加升级计划或订阅、机器授权与离线激活、EULA 对产出的主张都要自行核对；平台许可不等于著作权，也不等于不侵权，助手不会替你做法律判断。替代：只做语音清理换 Adobe Enhance；更细的频谱手术换 SpectraLayers；要开源、批量、可脚本化换 [Demucs 系分轨模型](../model-demucs/) 加手动处理链。相关流程见 [母带处理](../mastering-ai-generated/)。
+
+## 相关条目
+
+进一步对照：[[glossary:mastering]]、[[glossary:noise-floor]]、[[glossary:limiter]]。
 :::
 
 ::: en
@@ -159,4 +167,8 @@ Take a one-minute noisy recording and complete repair, rebalance and mastering t
 ## Version, licence and alternatives
 
 Evidence key: official statements here are limited to current product pages and manuals, editorial inferences are advice only, and no fresh hands-on test of the current version is claimed; price, licence and privacy states were verified on 2026-11-28. Purchase plus upgrade plan or subscription, machine licensing and offline activation, and any EULA claim over output must all be checked yourself; a platform licence is not copyright ownership and not a guarantee of non-infringement, and the assistant will not make that legal judgement. Alternatives: Adobe Enhance for speech cleanup only; SpectraLayers for finer spectral surgery; [Demucs separation models](../model-demucs/) plus a manual chain for open, batchable, scriptable work. Related workflow: [AI mastering](../mastering-ai-generated/).
+
+## Related entries
+
+See also: [[glossary:mastering]], [[glossary:noise-floor]], [[glossary:limiter]].
 :::

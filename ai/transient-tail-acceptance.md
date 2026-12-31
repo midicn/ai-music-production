@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "本页用可复现的瞬态与尾音测量流程作证据，给出输入、变量、记录字段与通过线；固定曲目试听和浏览器合成音都不冒充模型输出，也不作为能力证明。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

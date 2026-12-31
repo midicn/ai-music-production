@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "演示文稿配乐要测试音频嵌入、跨页播放与换机后的可用性；只播放音乐无法证明幻灯片会自动播放、按页停止或在演讲电脑上正常运行，证据只取软件规格、操作步骤与自绘图。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -77,6 +81,10 @@ example_basis: "演示文稿配乐要测试音频嵌入、跨页播放与换机�
 ## 练习与验收标准
 
 为一场三十分钟演讲做开场、换段、结尾三段音乐，交付嵌入版、独立播放版、时长表与授权说明。验收标准是：三段无人声无歌词、48 kHz、各留三秒尾巴；三段同调且速度差不超过 4 BPM；开场 20 到 30 秒、换段 2 到 4 秒、结尾 30 到 60 秒；讲话时音乐低于人声 18 dB、换段不盖尾字；在会议室音响与笔记本喇叭各试播一遍且按页停止；授权写明现场与录播范围并标核验日。做到这些，你交付的是能在演讲现场稳定工作的配乐，而不是一段好听但碍事的音乐。
+
+## 相关条目
+
+进一步对照：[[glossary:loudness-normalization]]、[[glossary:dynamics]]、[[glossary:reference-track]]。
 :::
 
 ::: en
@@ -135,4 +143,8 @@ Run a test on both the room system and the laptop speakers; all three pieces sto
 ## Exercise and acceptance criteria
 
 Build opening, bridge and close for a thirty-minute talk and deliver an embedded copy, a standalone copy, a duration map and a licence note. Pass when all three are instrumental and wordless at 48 kHz with three seconds of tail; they share a key within 4 BPM; the opening is 20 to 30 seconds, the bridge 2 to 4 and the close 30 to 60; under speech music sits 18 dB below the voice and a bridge never covers a last word; a test on both the room system and laptop speakers shows clean per-slide stops; and the licence states room and recorded-upload scope with a verification date. Then you have music that works reliably in the room, not a pleasant distraction.
+
+## Related entries
+
+See also: [[glossary:loudness-normalization]], [[glossary:dynamics]], [[glossary:reference-track]].
 :::

@@ -23,6 +23,10 @@ sources:
   - 采样定理与重建滤波的表述，参考数字音频惯例教材。
   - 常见采样率之间的整数与非整数比关系；公开技术资料是主要依据。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -100,6 +104,10 @@ updated: 2026-12-18
 练习三：比较 44.1 与 48 的比值关系，并实际导出两版对照。验收标准是你能说明整数比不等于自动更好的音质，判断要落到滤波器与实际渲染上。
 
 完成这三步后，面对采样率不一致的素材你应该先确认是否需要重采样，再一次性转换并做可核查对照。如果第一反应是直接改文件头上的数字，回到排查表从"标签还是数据"重新走一遍。
+
+## 相关条目
+
+进一步对照：[[glossary:sample-rate]]、[[glossary:bit-depth]]、[[glossary:latency]]。
 :::
 
 ::: en
@@ -177,4 +185,8 @@ Exercise two: inspect the anti-aliasing setting of one downsampling pass and loo
 Exercise three: compare the 44.1-to-48 ratio relationship and actually render two versions. You pass when you can say an integer ratio does not automatically mean better quality, and that the judgement belongs to the filter and the actual render.
 
 With these done, material at mismatched rates should first prompt a check of whether resampling is needed, then a single conversion and a checkable comparison. If your first move is to edit the header number, go back to the check table and start from "label or data".
+
+## Related entries
+
+See also: [[glossary:sample-rate]], [[glossary:bit-depth]], [[glossary:latency]].
 :::

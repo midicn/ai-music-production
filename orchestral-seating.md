@@ -21,8 +21,11 @@ instances:
 sources:
   - 管弦乐队常见座次的历史演变，参考乐团公开资料。
   - 座次对声部融合与听觉反馈的影响；指挥与录音实践资料是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Orchestral%20Seating · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -98,6 +101,10 @@ updated: 2026-12-18
 练习三：给一段需要木管与弦乐交接的乐句画两种座位图。验收标准是能说明哪一段让两者相邻，并解释音色过渡为什么因此更平滑。
 
 练习四：在 cyberhymnal-008314 上比较合唱靠近与远离管风琴的混响包裹。验收标准是能说出声源位置改变了干湿比例，而不是笼统地说"声音变大"。
+
+## 相关条目
+
+进一步对照：[[glossary:register]]、[[glossary:dynamics]]、[[instrument:violin]]。
 :::
 
 ::: en
@@ -174,4 +181,8 @@ Exercise two: listen only to the unison attack in mutopia-000497. The acceptance
 Exercise three: draw two seating plans for a phrase handed from woodwind to strings. The acceptance criterion is showing which plan places them adjacent and explaining why the colour transition improves.
 
 Exercise four: compare the choir close to and far from the organ in cyberhymnal-008314. The acceptance criterion is stating that source position changes the dry-to-wet ratio rather than saying vaguely that the sound got bigger.
+
+## Related entries
+
+See also: [[glossary:register]], [[glossary:dynamics]], [[instrument:violin]].
 :::

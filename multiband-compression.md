@@ -21,8 +21,11 @@ instances:
 sources:
   - Udo Zölzer, DAFX.
   - Giannoulis, Massberg and Reiss, Digital Dynamic Range Compressor Design, JAES 2012.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Multiband%20Compression · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -104,6 +107,10 @@ updated: 2026-12-18
 练习三：从一个频段的单段处理开始，逐步加到两段，每加一段都记录衰减读数和分频对照结果。验收标准是你能解释为什么需要第二段，以及它解决了第一段没解决的哪个问题。
 
 完成这三步后，面对新素材你应该先问哪个频段在何时过量，再问是否真的需要分频。如果第一反应是把段数拉满，回到排查表从分频对照重新走一遍。
+
+## 相关条目
+
+进一步对照：[[glossary:compressor]]、[[glossary:eq]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -186,4 +193,8 @@ Exercise two: keep only the crossover with all dynamics off and move the crossov
 Exercise three: start with one band, then add a second, logging reduction readings and crossover comparisons at each step. You pass when you can explain why the second band was needed and which problem the first did not solve.
 
 With these done, a new passage should first prompt which band is excessive and when, and only then whether splitting is warranted. If your first move is to raise the band count, go back to the check table and start from the crossover comparison.
+
+## Related entries
+
+See also: [[glossary:compressor]], [[glossary:eq]], [[instrument:drum-kit]].
 :::

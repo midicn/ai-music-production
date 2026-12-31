@@ -21,6 +21,10 @@ updated: "2026-11-29"
 tool_verified: "2026-11-29"
 example_mode: "references"
 example_basis: "本页以固定已验收版本、一次只改一处改稿项的对照流程为证据，逐轮记录金额、积分、人工与返工；浏览器合成音与成本地图示意不构成任何价格或能力承诺。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

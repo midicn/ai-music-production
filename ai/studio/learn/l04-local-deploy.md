@@ -20,6 +20,10 @@ sources:
 updated: "2026-12-31"
 example_mode: "references"
 example_basis: "检测脚本、分档、权重目录、Runner 1.0.0 与 ComfyUI 步骤依据 Studio 部署页 studio-deploy.html 与 workbench/src/app.js（2026-12-31）。"
+reviewed_on: 2026-12-31
+next_review: 2027-06-29
+freshness: current
+source_level: B
 ---
 
 ::: zh

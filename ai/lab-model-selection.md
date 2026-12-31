@@ -21,6 +21,10 @@ updated: "2026-11-29"
 tool_verified: "2026-11-29"
 example_mode: "references"
 example_basis: "本页以固定任务协议、一次只换一个候选入口的对照流程为证据，记录硬门结果、真实导出与条款链接；浏览器合成音与示意路线图不构成模型能力证据。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

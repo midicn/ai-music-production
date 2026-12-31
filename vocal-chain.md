@@ -22,8 +22,11 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, vocal mixing chapter.
   - David Gibson, The Art of Mixing, lead vocal treatment.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Vocal%20Processing%20Chain · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -107,6 +110,10 @@ updated: 2026-12-18
 练习三：在加入伴奏前后各判断一次人声是否需要推高。验收标准是你能说明混音语境如何改变判断，并指出是哪一环节造成了差异。
 
 完成这三步后，面对新人声你应该先说出问题，再决定环节。如果第一反应是把所有效果器都挂上，回到排查表从问题定义重新走一遍。
+
+## 相关条目
+
+进一步对照：[[glossary:compressor]]、[[glossary:eq]]、[[instrument:voice]]、[[period:romantic]]。
 :::
 
 ::: en
@@ -191,4 +198,8 @@ Exercise two: make two versions with fast and slow compressor attack. You pass w
 Exercise three: judge the vocal before and after adding the backing. You pass when you can say how mix context changed the judgement and name the stage responsible.
 
 With these done, a new vocal should first prompt a problem statement, then a choice of stages. If your first move is to insert every effect, go back to the check table and start from the problem definition.
+
+## Related entries
+
+See also: [[glossary:compressor]], [[glossary:eq]], [[instrument:voice]], [[period:romantic]].
 :::

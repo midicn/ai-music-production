@@ -23,8 +23,11 @@ sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook 关于修订、客户沟通与版本管理的章节
   - Avid Pro Tools 与 Apple Logic Pro 官方文档中关于工程快照、注释与导出版本的说明
   - AES 关于混音修订与母带交付流程的会议文献
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Running%20Client%20Feedback%20Rounds · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -89,6 +92,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习时用两个版本的文件做一轮模拟：先写一份修改单，只改一类，再按三条验收自检。三条是：修改单上每条都标了序号、时间点与负责人；与上一版在同等响度下 A/B，确认只改了约定部分；按最初的 brief 再听一遍，没有被修改带偏。三条都过，这一轮才算关闭。把修改单、快照与对照版一起归档，下一轮开始时能直接接上。
+
+## 相关条目
+
+进一步对照：[[glossary:reference-track]]、[[glossary:mixdown]]、[[glossary:stem-mastering]]。
 :::
 
 ::: en
@@ -153,4 +160,8 @@ The first failure is editing while chatting, leaving no record of which round ch
 ## Practice and acceptance criteria
 
 Practise one round with two versions of a file: write a revision sheet, change one class of problem, then self-check against three conditions: every item has a number, a timecode and an owner; an A/B against the previous version at matched loudness shows only the agreed changes; a final listen against the original brief shows nothing drifted. Only when all three hold is the round closed. Archive the sheet, the snapshot and the comparison together so the next round can start directly from them.
+
+## Related entries
+
+See also: [[glossary:reference-track]], [[glossary:mixdown]], [[glossary:stem-mastering]].
 :::

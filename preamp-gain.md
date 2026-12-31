@@ -22,8 +22,11 @@ instances:
 sources:
   - Ballou, Handbook for Sound Engineers, 5th ed., console gain and noise chapters
   - AES recommended practice for professional audio, level and interconnection terminology
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Preamps%20and%20Gain · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -94,6 +97,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：在 mutopia-001541 上用最强段设峰值，再回听弱奏底噪。验收：能说明为什么不能用弱奏设峰值、也不能用推子补。练习二：在 atepp-001319 上分别用最强段与最弱段设两次峰值。验收：能指出余量与底噪如何随设定变化，并解释 -12 至 -6 dBFS 只是示例区间。练习三：在 groove-000010 上把增益从低往高推。验收：能听出底噪与房间声同时变大、低频先糊，并说明 0 dBFS 是上限不是目标。练习四：比较两种增益下同一句话的字头。验收：能说明增益在模拟段、推子在数字段，两者影响的噪声不同，染色也不是保证。四项全过，才说明你能把话放与增益当成可核查的录音决定。
+
+## 相关条目
+
+进一步对照：[[glossary:preamp]]、[[glossary:gain]]、[[glossary:headroom]]、[[glossary:noise-floor]]。
 :::
 
 ::: en
@@ -165,4 +172,8 @@ Case one, mutopia-001541, a nylon-string guitar with low output where insufficie
 ## Exercises and acceptance criteria
 
 Exercise one: set the peak from the loudest passage on mutopia-001541 and listen to quiet-passage noise. Pass: you can say why the quietest passage and a digital fader cannot set the peak. Exercise two: set peaks twice on atepp-001319, once from the loudest and once from the quietest section. Pass: you can say how headroom and noise change and explain that -12 to -6 dBFS is an example range. Exercise three: raise gain from low to high on groove-000010. Pass: you can hear hiss and room sound rising together and the low end blurring first, and say that 0 dBFS is a ceiling, not a target. Exercise four: compare the attack of one phrase at two gain settings. Pass: you can say gain lives in the analogue stage and the fader in the digital stage, that they affect noise differently, and that colour is not a guarantee. Pass all four and you can treat preamp gain as a checkable recording decision.
+
+## Related entries
+
+See also: [[glossary:preamp]], [[glossary:gain]], [[glossary:headroom]], [[glossary:noise-floor]].
 :::

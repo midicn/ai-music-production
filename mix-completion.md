@@ -22,8 +22,11 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, mix evaluation and revision.
   - David Gibson, The Art of Mixing, translation across playback systems.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Judging%20When%20a%20Mix%20Is%20Done · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +90,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：为一版候选稿建立检查表，在工作室、手机与耳机上逐项打勾，写出未通过的项。练习二：把发现的问题压缩到三个以内，只修这三处，再导出对比。练习三：整理一次交付包，核对 stems、纯伴奏、采样率、位深与总线处理记录是否齐全。验收标准是：能说明完成是一种可验证条件；能列出检查表的主要项目及各自对应的失效；能描述从候选稿到冻结工程的顺序；看到更响就是更完整的说法时，能指出响度与完整度的区别。四项都做到，这一节就算读完。
+
+## 相关条目
+
+进一步对照：[[glossary:lufs]]、[[glossary:headroom]]、[[glossary:bus]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -150,4 +157,8 @@ That done means nothing can change; that louder means more complete; that a clie
 ## Practice and acceptance criteria
 
 Practice one: build a checklist for a candidate and score it in the studio, on a phone and on headphones, listing failed items. Practice two: compress the findings to three or fewer, fix only those, and print a comparison version. Practice three: assemble one delivery package and verify stems, instrumental, sample rate, bit depth and bus notes are complete. Acceptance: you can say completion is a verifiable condition; you can list the main checklist items and their failure modes; you can describe the order from candidate to frozen session; and when someone claims louder is more complete, you can separate loudness from completeness. All four mean this section is done.
+
+## Related entries
+
+See also: [[glossary:lufs]], [[glossary:headroom]], [[glossary:bus]], [[instrument:drum-kit]].
 :::

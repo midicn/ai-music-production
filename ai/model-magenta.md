@@ -25,6 +25,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页介绍 Magenta 代码与 Studio 工具，证据来自官方项目文档、输入输出与维护状态；普通曲库 MIDI 不是该工具的推理结果，不能用来测评插值、续写或可复现性，故用表格与自绘图而非曲目试听。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -90,6 +94,10 @@ Magenta 是 Google 的研究项目，不是输入一句话出歌的产品。它�
 ## 版本、许可与替代
 
 证据口径：官方声明只取官方项目文档与仓库当前文字，编辑推断只给使用建议，本页不声称已对当前版本做实测；价格、许可与隐私状态核验日 2026-11-29。代码以 Apache 2.0 为主，各模型与预训练权重分别标注，商用前看具体仓库；训练 MIDI 的来源与商用范围同样按仓库说明核对，平台许可不等于著作权，也不等于不侵权。替代：要开箱出歌换 Suno 或 [YuE](../model-yue/)；要音频纹理与音效换 [Stable Audio](../model-stable-audio/)；要同样符号级但维护更勤的工具考虑 ACE-Step。相关选型见 [MIDI 生成模型](../model-midi-ai/)。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[instrument:piano]]、[[glossary:ternary-form]]。
 :::
 
 ::: en
@@ -155,4 +163,8 @@ Take an eight-bar MIDI and run three versions through the six steps plus one DAW
 ## Version, licence and alternatives
 
 Evidence key: official statements here are limited to official project documentation and current repository text, editorial inferences are advice only, and no fresh hands-on test of the current version is claimed; price, licence and privacy states were verified on 2026-11-28. Code is mostly Apache 2.0 and models and pretrained weights are labelled separately, so read the repository before commercial use; the source and commercial scope of training MIDI also follow repository notes, and a platform licence is not copyright ownership and not a guarantee of non-infringement. Alternatives: Suno or [YuE](../model-yue/) for ready-made songs; [Stable Audio](../model-stable-audio/) for textures and effects; newer symbolic projects such as ACE-Step for more active maintenance. See also [symbolic MIDI generation](../model-midi-ai/).
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[instrument:piano]], [[glossary:ternary-form]].
 :::

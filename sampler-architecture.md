@@ -21,8 +21,11 @@ instances:
 sources:
   - Curtis Roads, The Computer Music Tutorial — 用于核对采样器声部与循环结构。
   - MIDI Association, General MIDI 1 Sound Set — 用于核对音色与鼓组编号。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sampler%20Architecture · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -107,6 +110,10 @@ updated: 2026-12-18
 练习三：把包络起音设得比样本音头更短，与正确设置做盲听对照。验收标准是你能听出瞬态被削掉，并说明为什么起音不能短于样本本身的音头。
 
 完成这三步后，面对一个陌生的采样器你应该先看映射、再看声部、最后才动音色。如果第一反应是调滤波，回到排查表从映射那一栏重新开始。
+
+## 相关条目
+
+进一步对照：[[glossary:sampler]]、[[instrument:samplers]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -192,4 +199,8 @@ Exercise two: deliberately set voices below the chord size and trigger stealing 
 Exercise three: set attack shorter than the sample onset and compare blind with the correct setting. You pass when you can hear the missing transient and explain why attack cannot be shorter than the sample's own onset.
 
 With these done, a stranger's sampler should be approached by checking the map, then the voices, and only then the tone. If your first move is to touch the filter, return to the check table and start at the mapping row.
+
+## Related entries
+
+See also: [[glossary:sampler]], [[instrument:samplers]], [[instrument:drum-kit]].
 :::

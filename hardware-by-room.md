@@ -23,7 +23,6 @@ instances:
 sources:
   - 房间模式、监听摆位与近场听音距离——依据来自声学与录音教材。
   - 声卡驱动、缓冲与耳机监听的做法，对照厂商公开文档整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Choosing%20an%20Interface%20and%20Monitors%20by%20Room · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: guide
 tool_vendor: —
 tool_form: 流程
@@ -32,6 +31,10 @@ tool_price: 不适用
 tool_jobs: [选型, 监听]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -116,6 +119,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Acoustic Bass","synth":"plucked","phrase":["E2","B2","E3","G3"],"label":"低频在这几个音上最容易堆","label_en":"Where the low end piles up","hint":"听哪个音突然变响，再想它是琴的问题还是房间的问题","hint_en":"Hear which note jumps out, then decide whether it is the bass or the room"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:room-mode]]、[[glossary:bass-trap]]、[[glossary:headroom]]。
 :::
 
 ::: en
@@ -200,4 +207,8 @@ Close with four sentences. What it is: the specific job this page helps with, no
 ```audiolab
 {"type":"instrument","gm":"Acoustic Bass","synth":"plucked","phrase":["E2","B2","E3","G3"],"label":"Where the low end piles up","label_en":"Where the low end piles up","hint":"Hear which note jumps out, then decide whether it is the bass or the room","hint_en":"Hear which note jumps out, then decide whether it is the bass or the room"}
 ```
+
+## Related entries
+
+See also: [[glossary:room-mode]], [[glossary:bass-trap]], [[glossary:headroom]].
 :::

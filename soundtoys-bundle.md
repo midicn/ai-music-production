@@ -29,8 +29,11 @@ instances:
 sources:
   - Soundtoys 官方产品页的插件清单与授权方式说明（公开资料）。
   - 饱和、延迟与调制类效果的常见用法，参考混音惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Soundtoys%20%28Saturation%2C%20Delay%20and%20Modulation%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -109,6 +112,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Electric Guitar (clean)","synth":"plucked","phrase":["E3","G3","B3","E4","B3","G3"],"label":"一段干吉他，待加厚","label_en":"A dry guitar line to thicken","hint":"先听拨弦的起音，再想饱和会添哪些谐波、短延迟会不会糊掉它","hint_en":"Hear the pick attack first, then imagine which harmonics saturation adds and whether a short delay smears it"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:delay]]、[[glossary:harmonics]]、[[glossary:phase]]。
 :::
 
 ::: en
@@ -187,4 +194,8 @@ Exercise one: add saturation to the kit on groove-000000. Pass when the snare at
 ```audiolab
 {"type":"instrument","gm":"Electric Guitar (clean)","synth":"plucked","phrase":["E3","G3","B3","E4","B3","G3"],"label":"一段干吉他，待加厚","label_en":"A dry guitar line to thicken","hint":"先听拨弦的起音，再想饱和会添哪些谐波、短延迟会不会糊掉它","hint_en":"Hear the pick attack first, then imagine which harmonics saturation adds and whether a short delay smears it"}
 ```
+
+## Related entries
+
+See also: [[glossary:delay]], [[glossary:harmonics]], [[glossary:phase]].
 :::

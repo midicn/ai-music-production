@@ -20,8 +20,11 @@ instances:
 sources:
   - 键位设置与重复编辑的效率做法，参考 DAW 文档。
   - 宏与批处理的适用边界；音乐制作工作流惯例是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Shortcuts%20and%20Efficiency · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -106,6 +109,10 @@ updated: 2026-12-18
 练习三：用同一段循环在键位生效前后各计时一次。验收标准是你能给出两次耗时，并说明编辑过程中听感是否被操作打断。
 
 完成这三步后，面对重复编辑你应该先确认工程结构，再查键位是否顺手，最后才考虑宏。如果第一反应是再背一张更大的键位表，回到排查表从工程结构那一行重新开始。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:automation]]。
 :::
 
 ::: en
@@ -191,4 +198,8 @@ Exercise two: add five keys a week and use them in real sessions for a week. You
 Exercise three: time the same loop before and after the keys take effect. You pass when you can give both durations and say whether listening was interrupted by operation.
 
 With these done, repeated editing should first prompt a check of project structure, then whether keys are comfortable, and only then macros. If your first move is to memorise an even larger keymap, return to the check table and start at the project structure row.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:automation]].
 :::

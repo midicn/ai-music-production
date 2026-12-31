@@ -23,6 +23,10 @@ sources: ["https://huggingface.co/stabilityai/stable-audio-open-1.0", "https://h
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页介绍 Stable Audio Open 1.0 权重，需要核对模型卡、许可与本地推理条件；普通 MIDI 不是该模型输出，不能验证时长、音质或商用权限。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -107,6 +111,10 @@ Stable Audio Open 1.0 权重采用 **Stability AI Community License**，不是 M
 需要更长、更完整的本地音乐生成，可比较 Stable Audio 3.0 Small 或 Medium；需要音乐动机与旋律条件，可看支持该检查点的 MusicGen，但官方权重另有 CC BY-NC 许可；需要严格可商用且可编辑的声音，实录、合成器和经确认许可的采样库仍更可控。需要云端音频到音频、续写或批量服务，再评估 Stable Audio 3.0 Large 或相应商业产品，不把本页 47 秒限制套到它们身上。
 
 练习用两条提示各生成 3 个候选：`Closed hi-hat, fast decay, dry studio, no room reverb` 与 `Wooden drawer slams shut, heavy low-mid body, short room tail`。先评估事件与起音，再裁尾、做循环、检查单声道。最后加入 `Drawer slams, keys jingle and footsteps`，记录是否漏事件。
+
+## 相关条目
+
+进一步对照：[[glossary:sampler]]、[[instrument:polysynth]]、[[glossary:sample-rate]]。
 :::
 
 ::: en
@@ -191,4 +199,8 @@ Change one variable at a time. Compare three seeds from one prompt, then change 
 For longer, more complete local music, compare Stable Audio 3.0 Small or Medium. For melodic conditioning, inspect MusicGen checkpoints that support it, noting the separate CC BY-NC licence on official weights. When strict commercial usability and editability matter, recordings, synthesizers and verified sample libraries remain more controllable. For cloud audio-to-audio, continuation or high-volume service, evaluate Stable Audio 3.0 Large or the relevant commercial product without applying this profile's 47-second limit to it.
 
 Generate three candidates for each of two prompts: `Closed hi-hat, fast decay, dry studio, no room reverb` and `Wooden drawer slams shut, heavy low-mid body, short room tail`. Assess events and attacks, trim tails, build loops and check mono. Then try `Drawer slams, keys jingle and footsteps` and record omitted events.
+
+## Related entries
+
+See also: [[glossary:sampler]], [[instrument:polysynth]], [[glossary:sample-rate]].
 :::

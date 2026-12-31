@@ -25,6 +25,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页比较歌声合成编辑器的歌词、音符与表达控制，必须按厂商文档和各声库 EULA 逐项核验；试听类似人声无法证明具体声库的许可范围、声优同意或当前功能清单，故以可查资料与操作步骤说明。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -82,6 +86,10 @@ example_basis: "本页比较歌声合成编辑器的歌词、音符与表达控�
 ## 练习与验收标准
 
 练习：取一段八小节旋律，用同一份工程导出两条人声，一条只改声库、一条只改颤音参数。交付两份干声、一张版本记录表和一页授权清单。验收标准是：音高与时值在对照中保持一致；差异能用单变量解释；多音字与气口逐项检查过；商用、署名和角色形象各有 EULA 证据；版本与核验日齐全。做到这些，你交付的是可复核的工程流程，而不是一次碰巧好听的导出。
+
+## 相关条目
+
+进一步对照：[[glossary:vibrato]]、[[glossary:timbre]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -139,4 +147,8 @@ A thirty-to-sixty-second vocal usually starts with a four-bar test before the fu
 ## Exercise and acceptance criteria
 
 Exercise: take an eight-bar melody and export two vocals from the same project, one changing only the voicebank and one changing only the vibrato parameter. Submit two dry stems, a version record and a one-page permissions list. Pass when pitch and duration stay consistent across the comparison, each difference is explained by one variable, pronunciation and breaths were checked item by item, commercial use, credit and likeness each have EULA evidence, and versions and verification dates are complete. You are then delivering a reviewable project process, not one lucky export.
+
+## Related entries
+
+See also: [[glossary:vibrato]], [[glossary:timbre]], [[instrument:voice]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - 摇摆百分比与三连音比例的换算（爵士演奏与音序软件说明）。
   - 摇摆网格对八分与十六分细分的处理，参考节奏编程惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Swing%20Quantise · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +89,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：从平直 50 开始做三档摇摆，记录长短比例。验收：能说出 54 到 58 与 60 以上的听感差别。练习二：跟着点头检查摇摆是否对得上。验收：能听出变成三连音和只是迟到的两种失败。练习三：给同一段只给踩镲摇摆、旋律保持直音。验收：能说明为什么所有声部一起摇摆会让长短关系难辨。三项全过，才算把摇摆当成有边界的律动处理，而不是速度变化。
+
+## 相关条目
+
+进一步对照：[[glossary:syncopation]]、[[glossary:tempo]]、[[instrument:sequencer]]。
 :::
 
 ::: en
@@ -149,4 +156,8 @@ Case one, groove-000667: a New Orleans shuffle with long-short eighths; count th
 
 ## Exercises and acceptance criteria
 Exercise one: make three swing settings starting from straight fifty and record the long-short ratio. Pass: you can state the audible difference between 54 to 58 and sixty-plus. Exercise two: nod along and check that the swing agrees. Pass: you can hear both failures, becoming triplets and merely being late. Exercise three: swing only the hats on a passage and keep the melody straight. Pass: you can explain why swinging every part makes the long-short relation hard to read. Pass all three and you have treated swing as a bounded groove treatment rather than a tempo change.
+
+## Related entries
+
+See also: [[glossary:syncopation]], [[glossary:tempo]], [[instrument:sequencer]].
 :::

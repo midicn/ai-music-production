@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "声音设计要核对声音来源、动作、时长和生成参数，再检查所需素材；普通旋律播放缺少纹理或音效的目标约束，不能证明工具满足设计要求。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -83,6 +87,10 @@ example_basis: "声音设计要核对声音来源、动作、时长和生成参�
 ## 练习与验收标准
 
 生成一条转场纹理和一条循环氛围，交付功能说明、单声道与电平检查表、接缝记录各一份。验收标准是：每个素材先写功能再生成；长度留两倍余量；终点对齐剪辑点；单声道折叠不塌陷；低频按规格高通；峰值余量满足交付要求；成品与参考在对齐音量后比较；原始生成、提示词、模型版本与处理链齐全；失败能归到相位、低频冲突、尾巴不可控或余量不足中的一类。做到这些，你交付的是能进时间线的材料，而不是一段好听却改不动的音频。
+
+## 相关条目
+
+进一步对照：[[glossary:reverb]]、[[glossary:phase-check]]、[[glossary:monitoring]]。
 :::
 
 ::: en
@@ -147,4 +155,8 @@ Record tool capability in three categories: official statements come from servic
 ## Exercise and acceptance criteria
 
 Generate one transition texture and one looping ambience, and submit a function note, a mono and level check table, and a seam record. Pass when each material has a function before generation; length has double headroom; the riser ends on the edit point; the mono fold does not collapse; the low end is high-passed to specification; peak headroom meets the delivery requirement; the result and reference were compared at matched loudness; raw generation, prompt, model version and processing chain are kept; and each failure is classified as phase, low-end conflict, tail or headroom. Then you are delivering material that drops into a timeline, not a nice-sounding file you cannot change.
+
+## Related entries
+
+See also: [[glossary:reverb]], [[glossary:phase-check]], [[glossary:monitoring]].
 :::

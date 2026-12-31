@@ -22,9 +22,12 @@ sources:
   - Zölzer, DAFX.
   - FabFilter, Saturn 2 user manual, drive, mix and oversampling controls.
   - Sound On Sound, saturation and harmonic distortion explained.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Saturation%20vs%20Distortion · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
 order: 448
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -112,6 +115,10 @@ order: 448
 练习三：在高频密集素材上开关过采样各做一版。验收标准是你能指出砂砾感是否来自折叠失真，并说明判断来自哪一次对照。
 
 完成这三步后，面对新素材你应该先匹配电平，再找工作点，然后确认有没有伪影。如果第一反应是把驱动推满求厚度，回到排查表从匹配电平重新走一遍。
+
+## 相关条目
+
+进一步对照：[[glossary:clipping]]、[[glossary:bus]]、[[instrument:electric-guitar]]。
 :::
 
 ::: en
@@ -200,4 +207,8 @@ Exercise two: compare two plug-ins after matching input loudness. You pass when 
 Exercise three: on high-frequency-dense material, make versions with oversampling on and off. You pass when you can say whether grit came from folding and name the comparison behind the judgement.
 
 With these done, a new passage should first prompt matched levels, then a working point, then a check for artefacts. If your first move is to push drive to maximum for weight, go back to the check table and start from matched levels.
+
+## Related entries
+
+See also: [[glossary:clipping]], [[glossary:bus]], [[instrument:electric-guitar]].
 :::

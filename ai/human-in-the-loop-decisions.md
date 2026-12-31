@@ -20,6 +20,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "本页用可核查的流程、盲听方法标准与版本记录说明人工决策点的位置；固定曲目试听只能呈现一次结果，不能证明某处必须有人判断，因此不用曲目试听作证据，而以官方文档和操作清单为依据。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

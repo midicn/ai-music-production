@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论总线压缩、并联与饱和的取舍，需要核对实际路由、增益衰减与处理前后音频；固定播放一条 MIDI 无法提供总线胶合的对照证据，因此只用可核查的操作步骤与自绘决策图。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -79,6 +83,10 @@ example_basis: "本页讨论总线压缩、并联与饱和的取舍，需要核�
 ## 练习与验收标准
 
 取一段 AI 生成的三十秒混音，按七个步骤做一轮总线处理，交付旁通对照、参数表和一段电平对齐后的 A/B 说明。验收标准是：写出峰均比差值；增益衰减不超过 2 dB；至少试过一次并联并记录比例；饱和只作用于一个声部；每次对照都电平对齐；若素材过平，明确写出跳过总线压缩而改用自动化的理由。做到这些，你判断的是胶合，不是插件带来的响度错觉。
+
+## 相关条目
+
+进一步对照：[[glossary:bus]]、[[glossary:compressor]]、[[glossary:parallel-compression]]。
 :::
 
 ::: en
@@ -139,4 +147,8 @@ A thirty-second AI pad showed an unchanged peak but only a 0.6 dB crest-factor d
 ## Exercise and acceptance criteria
 
 Take a thirty-second AI mix and run one bus pass through the seven steps. Submit a bypass comparison, a parameter sheet and a level-matched A/B note. Pass when the crest-factor difference is written down; gain reduction stays at or under 2 dB; a parallel trial with its ratio is recorded; saturation touches only one element; every comparison is level-matched; and a flat source produces an explicit reason to use automation instead. Then you are judging glue rather than the loudness illusion a plug-in creates.
+
+## Related entries
+
+See also: [[glossary:bus]], [[glossary:compressor]], [[glossary:parallel-compression]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - Beranek, Leo，Concert Halls and Opera Houses（Springer）— 厅堂混响与融合度章节核对，未引用
   - Adler, Samuel，The Study of Orchestration（Norton）— 编制规模与平衡章节核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ensemble%20Size%20and%20Venue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +87,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：为同一段八小节音乐分别写大厅版与小厅版，标出长音、留白与快速句的位置。验收：两版的和声节奏与密度不同。练习二：在目标场地听一次齐奏，写下尾巴长度与清晰度的起点估计。验收：能用实测值修正谱面，而不是凭想象。练习三：把一段大编制谱减到小编制，写出保留厚度的两种做法。验收：至少给出音色对比与对位两项。三项全过，你就能先定场地再定编制。
+
+## 相关条目
+
+进一步对照：[[glossary:reverb]]、[[glossary:room-treatment]]、[[instrument:organ]]。
 :::
 
 ::: en
@@ -145,4 +152,8 @@ Case one, Fanfare for the Common Man: brass and timpani only, where a small grou
 ## Exercises and acceptance criteria
 
 Exercise one: write an eight-bar passage twice, for a hall and a small room, marking long notes, rests and fast phrases. Pass: the two versions differ in harmonic rhythm and density. Exercise two: hear one tutti in the target space and note tail length and clarity as starting estimates. Pass: you revise the score from the measurement rather than imagination. Exercise three: reduce a large score to a small ensemble and name two ways to keep weight. Pass: you give at least colour contrast and counterpoint. Pass all three and you decide venue before ensemble.
+
+## Related entries
+
+See also: [[glossary:reverb]], [[glossary:room-treatment]], [[instrument:organ]].
 :::

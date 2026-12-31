@@ -25,6 +25,10 @@ links: ["[[glossary:timbre]]", "[[glossary:stems]]", "[[period:contemporary]]"]
 instances: ["groove-000006", "groove-000007", "mutopia-000622", "abcmisc-001329"]
 sources: ["https://help.suno.com/en/articles/13670529", "https://help.suno.com/en/articles/13925249", "https://help.suno.com/en/articles/13924801", "https://suno.com/release-notes", "https://suno.com/terms", "官方帮助、发布说明与条款于 2026-11-28 核对；操作练习为复现协议，编辑未执行账号内生成、下载或 MIDI 测试。"]
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -151,6 +155,10 @@ Let the city fade behind
 ```audiolab
 {"type":"instrument","gm":"Electric Guitar (clean)","synth":"plucked","phrase":["E3","G#3","B3","C#4","B3","G#3","E3","B2"],"label":"短动机参照","label_en":"Short motif reference","hint":"听这段动机的音高轮廓与重复方式；它不是 Suno 输出，也不验证模型是否记住动机。","hint_en":"Hear the contour and repetition of this motif. It is not Suno output and does not test motif retention by a model."}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:stems]]、[[period:contemporary]]。
 :::
 
 ::: en
@@ -277,4 +285,8 @@ All were checked on 2026-11-28: [Studio 2.0 Help](https://help.suno.com/en/artic
 ```audiolab
 {"type":"instrument","gm":"Electric Guitar (clean)","synth":"plucked","phrase":["E3","G#3","B3","C#4","B3","G#3","E3","B2"],"label":"短动机参照","label_en":"Short motif reference","hint":"听这段动机的音高轮廓与重复方式；它不是 Suno 输出，也不验证模型是否记住动机。","hint_en":"Hear the contour and repetition of this motif. It is not Suno output and does not test motif retention by a model."}
 ```
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:stems]], [[period:contemporary]].
 :::

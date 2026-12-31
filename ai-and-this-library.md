@@ -22,8 +22,11 @@ instances:
 sources:
   - 文字许可与曲目来源条款（站内公开说明）。
   - 知识共享许可 4.0 与 robots 排除惯例，参考官方文本。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=AI%20and%20This%20Library · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -97,6 +100,9 @@ CC BY 等于无需署名；站点免费等于素材免费；标注 midicn 就完
 
 练习四：为一次批量使用写一份申请清单与等待条件。验收标准是明确写出拿到书面确认前不扩大使用范围。
 
+## 相关条目
+
+进一步对照：[[glossary:creative-commons]]、[[glossary:midi-protocol]]、[[glossary:music-copyright]]。
 :::
 
 ::: en
@@ -170,4 +176,7 @@ Exercise three: write a correct attribution example for a quoted passage and mar
 
 Exercise four: draft an application list for a bulk use and the condition for waiting. The acceptance criterion is stating clearly that scope stays unchanged until written confirmation arrives.
 
+## Related entries
+
+See also: [[glossary:creative-commons]], [[glossary:midi-protocol]], [[glossary:music-copyright]].
 :::

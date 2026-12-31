@@ -25,8 +25,11 @@ sources:
   - Curtis Roads, The Computer Music Tutorial — 波表合成与插值
   - Udo Zölzer，DAFX — Digital Audio Effects — 波表振荡器与限带
   - Xfer Records，Serum 用户指南（厂商文档）— 波表编辑与变形模式
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Editing%20a%20Wavetable · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -102,6 +105,10 @@ updated: 2026-12-18
 练习三：把音高试到最高音区，逐帧检查限带。验收标准是能听出混叠的沙沙声在哪一帧出现，并说明它不是音量问题。
 
 练习四：对 oga-000163 的扫频铺底只改扫描位置，再做一次只改变形的对照。验收标准是能分别写出两种控制的听感，而不是混成一句「变亮了」。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[instrument:wavetable-synthesis]]、[[instrument:software-synth]]、[[glossary:modulation]]。
 :::
 
 ::: en
@@ -178,4 +185,8 @@ Exercise two: use the metallic pad of oga-000116 to judge continuity between fra
 Exercise three: play up to the top of the range and check band-limiting frame by frame. The acceptance criterion is hearing which frame introduces the aliasing hiss and saying it is not a level problem.
 
 Exercise four: on the sweeping pad of oga-000163, change scan position only, then warp only. The acceptance criterion is writing down each control's effect separately, not merging them into "it got brighter".
+
+## Related entries
+
+See also: [[glossary:timbre]], [[instrument:wavetable-synthesis]], [[instrument:software-synth]], [[glossary:modulation]].
 :::

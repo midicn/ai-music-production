@@ -21,6 +21,10 @@ updated: "2026-11-29"
 tool_verified: "2026-11-29"
 example_mode: "references"
 example_basis: "本页依据硬约束核对清单、真实导出与条款证据解释控制面选择，不靠曲目试听判断边界；交互场景以宿主或引擎中的实测为准，示意 SVG 只说明路线。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

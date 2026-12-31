@@ -21,8 +21,11 @@ instances:
 sources:
   - AES3 与 S/PDIF 的阻抗与电平差异，参考公开标准说明。
   - 数字线缆长度对误码的影响；接口厂商技术资料是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Digital%20Audio%20Cables · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -106,6 +109,10 @@ AES3 用 110 欧姆平衡线，S/PDIF 同轴用 75 欧姆，光纤用塑料或�
 练习三：故意让光纤弯折过急或端面受污，观察错误计数变化后恢复。验收标准是你能在表格八种症状里认出至少三种，并为每种说出第一步该查什么。
 
 完成这三步后，你应该能把"数字链路问题"从音质玄学变成可定位的排查流程。做不到时，回到最短直通链路重新建立基线。
+
+## 相关条目
+
+进一步对照：[[glossary:sample-rate]]、[[glossary:bit-depth]]、[[glossary:latency]]。
 :::
 
 ::: en
@@ -190,4 +197,8 @@ Exercise two: record one passage with a known-good short cable and one with the 
 Exercise three: deliberately over-bend fibre or dirty its end face, watch the error count change, then restore it. You pass when you recognise at least three of the eight symptoms in the table and can name the first check for each.
 
 After these, you should turn digital-link problems from guesswork into a locatable routine. If not, go back to the shortest direct patch and rebuild the baseline.
+
+## Related entries
+
+See also: [[glossary:sample-rate]], [[glossary:bit-depth]], [[glossary:latency]].
 :::

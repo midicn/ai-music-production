@@ -25,8 +25,11 @@ sources:
   - Paul Gilreath, The Guide to MIDI Orchestration, 采样乐队的动态层与连奏
   - Andrea Pejrolo and Rich DeRosa, Acoustic and MIDI Orchestration for the Contemporary Composer, Focal Press
   - Vienna Symphonic Library, 乐器文档中的连奏与力度层说明
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sample%20Orchestra%20vs%20Real%20Players · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

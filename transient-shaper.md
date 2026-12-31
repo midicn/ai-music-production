@@ -23,6 +23,10 @@ sources:
   - Udo Zölzer, DAFX.
   - Sound On Sound, transient shaping explained.
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -104,6 +108,10 @@ updated: 2026-12-18
 练习三：对轻奏和重奏分别做处理与旁通对照。验收标准是你能区分检测是否受整体增益影响，以及素材本身的频谱差异，不把两者混为一谈。
 
 完成这三步后，面对新素材你应该先确认检测是否抓到音头，再做等响度的同素材对照。如果第一反应是把两段都往上推，回到排查表从单段处理重新走一遍。
+
+## 相关条目
+
+进一步对照：[[glossary:compressor]]、[[instrument:drum-kit]]、[[glossary:bus]]。
 :::
 
 ::: en
@@ -186,4 +194,8 @@ Exercise two: hold attack fixed and use sustain alone to make one tighter and on
 Exercise three: make processed and bypass comparisons for a soft and a hard hit separately. You pass when you can distinguish an effect on detection from a spectral difference in the material and keep the two apart.
 
 With these done, a new passage should first prompt whether detection caught the attack and then a level-matched same-material comparison. If your first move is to push both controls up, go back to the check table and start from one control at a time.
+
+## Related entries
+
+See also: [[glossary:compressor]], [[instrument:drum-kit]], [[glossary:bus]].
 :::

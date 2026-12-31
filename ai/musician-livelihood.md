@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论委托价格、署名与收入结构，依据行业研究与可核查的操作步骤；任何示范音乐的播放都无法证明某类岗位被替代，故不提供曲目试听，只用可核查资料与自绘权利清单。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -73,6 +77,10 @@ AI 对音乐人的冲击，先落在可替换的环节。本页不播放任何�
 ## 练习与验收标准
 
 整理自己近一年的收入表，按现场、委托、配乐库、教学、授权五类标注占比，选出最可能被替代的一类，写出迁移计划并给自己报一次新的价。验收标准是：分类完整且占比可加总；可替换环节有明确识别依据；迁移方向指向需要判断与在场的任务；报价说明写清了工具给不了的部分；署名与授权有书面记录；结论来自可核查资料而不是某段音乐的听感。
+
+## 相关条目
+
+进一步对照：[[glossary:sync-license]]、[[glossary:artist-royalty]]、[[glossary:work-for-hire]]。
 :::
 
 ::: en
@@ -127,4 +135,8 @@ A session player used to charge by the hour for short-video beds, at a low rate 
 ## Exercise and acceptance criteria
 
 Build your own income table for the past year, mark the share of live work, commissions, library cues, teaching and royalties, pick the most replaceable category, write a migration plan and quote yourself a new price. Pass when the categories are complete and shares add up; the replaceable line has explicit evidence; migration points toward tasks needing judgement and presence; the quotation states what tools cannot provide; credits and licences are recorded in writing; and conclusions come from verifiable material rather than the sound of one piece.
+
+## Related entries
+
+See also: [[glossary:sync-license]], [[glossary:artist-royalty]], [[glossary:work-for-hire]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - Curtis Roads, The Computer Music Tutorial — 用于核对多采样与力度分层的概念。
   - The New Grove Dictionary of Music and Musicians, entry Piano — 用于核对力度与音色的关系。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Multisampling%20and%20Velocity%20Layers · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -93,6 +96,10 @@ updated: 2026-12-18
 练习三：找一处弱奏只剩音量的音色，只改弱层选样与层间过渡去修正。验收标准是能说明弱层细节与音量档位的区别，并给出修正前后的一句对比。
 
 练习四：把力度层数减到只剩一层，再与原来的多层版本并排听一段渐强。验收标准是能指出层数减少后最先消失的听感细节，并说明它对应哪一层。
+
+## 相关条目
+
+进一步对照：[[glossary:velocity]]、[[glossary:timbre]]、[[instrument:piano]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ Exercise two: listen to a crescendo on atepp-001114 and mark where the tone chan
 Exercise three: find a timbre where soft playing is only level and fix it using soft-layer selection and transitions only. The acceptance criterion is explaining soft-layer detail versus volume steps, plus one sentence of comparison before and after.
 
 Exercise four: reduce the velocity layers to one and listen to a crescendo beside the original multi-layer version. The acceptance criterion is naming the detail that disappears first and saying which layer it belonged to.
+
+## Related entries
+
+See also: [[glossary:velocity]], [[glossary:timbre]], [[instrument:piano]].
 :::

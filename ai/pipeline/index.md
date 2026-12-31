@@ -19,6 +19,10 @@ sources:
 updated: "2026-12-28"
 example_mode: "references"
 example_basis: "本专栏以公开复现仓库的选型记录、运行日志与校验文件为事实来源：耗时、帧数、响度、哈希都能在仓库里逐项复核，不靠试听印象或转述作证据。"
+reviewed_on: 2026-12-28
+next_review: 2027-06-26
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -63,6 +67,9 @@ example_basis: "本专栏以公开复现仓库的选型记录、运行日志与�
 
 站内这一专栏的文字与自绘示意图由 midicn 原创，按 CC BY 4.0 发布；案例中引用的歌曲、画面、模型权重与第三方素材保留各自的许可（案例 01 的成片与音频为 CC BY-NC 4.0，仅限非商业使用）。每新增一支作品就加一篇案例页；旧页只做勘误，不改历史数据。
 
+## 相关条目
+
+进一步对照：[[glossary:mastering]]、[[glossary:loudness-normalization]]、[[glossary:sync-license]]。
 :::
 
 ::: en
@@ -107,4 +114,7 @@ For foundations, read the AI Music Lab lessons on local deployment in order — 
 
 The text and original diagrams in this column are by midicn and published under CC BY 4.0; songs, pictures, model weights and third-party assets cited in a case keep their own licences (the film preview and audio of case 01 are CC BY-NC 4.0, non-commercial only). Each new piece adds a case page; old pages receive corrections only and never have their historical data rewritten.
 
+## Related entries
+
+See also: [[glossary:mastering]], [[glossary:loudness-normalization]], [[glossary:sync-license]].
 :::

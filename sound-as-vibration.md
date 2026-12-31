@@ -21,8 +21,11 @@ instances:
 sources:
   - Everest, F. Alton，Master Handbook of Acoustics（McGraw-Hill）— 声学基础与房间章节核对，未引用
   - Howard, David M. & Angus, Jamie，Acoustics and Psychoacoustics（Focal Press）— 听觉与频率章节核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=What%20Sound%20Is · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -79,6 +82,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：在房间里拍手并描述直达声与反射声的间隔，再换到另一个位置重做。验收：能说清间隔如何随位置变化，而不是只写更响。练习二：用同一段独奏，分别记录音头、余响与噪声，并比较一高一低两个音。验收：能指出低音余响更长、高音衰减更快，且说明这是频率与共鸣而非音量。练习三：对同一素材做三次单变量测试。验收：每次只动一项，且能复现上次的结果。三项全过，才算把声源、介质、房间与耳朵分成了可以单独处理的环节。
+
+## 相关条目
+
+进一步对照：[[glossary:room-mode]]、[[glossary:monitoring]]、[[instrument:piano]]。
 :::
 
 ::: en
@@ -136,4 +143,8 @@ Case one, essen-000191: this single-voice folk song, "Gaoshan Diao", has simple 
 
 ## Exercises and acceptance criteria
 Exercise one: clap in a room, describe the gap between direct sound and reflections, then move to another position and repeat. Pass: you can say how the gap changes with position rather than only writing "louder". Exercise two: use the same solo passage to record attack, tail and noise separately, and compare one high and one low note. Pass: you can point out that the low note rings longer and the high note decays faster, and explain this as frequency and resonance rather than level. Exercise three: run three one-variable tests on the same material. Pass: you move only one item each time and can repeat the earlier result. Pass all three and you have separated source, medium, room and ear into stages you can handle one at a time.
+
+## Related entries
+
+See also: [[glossary:room-mode]], [[glossary:monitoring]], [[instrument:piano]].
 :::

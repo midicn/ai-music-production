@@ -24,7 +24,6 @@ sources:
   - 厂商公开的产品说明、平台与插件格式要求（2026-10 复核）。
   - 图案、播放列表与通道机架的工作方式，参考官方文档与制作教程。
   - 工程交换与插件兼容的限制；DAW 文档是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=FL%20Studio · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
 tool_kind: daw
 tool_vendor: Image-Line
@@ -33,6 +32,10 @@ tool_platforms: [Windows, macOS]
 tool_price: 买断
 tool_jobs: [编曲, 电子制作, 嘻哈, 混音]
 tool_verified: 2026-10-30
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -117,6 +120,10 @@ tool_verified: 2026-10-30
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s s s s s s s s s s s s s s s s","bpm":94,"label":"94 BPM 的十六步网格","label_en":"A sixteen-step grid at 94 BPM","hint":"先听每一格是否均匀，再想哪几格留空会更有律动","hint_en":"Hear the even grid first, then imagine which steps to leave empty"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[instrument:mpc-series]]、[[glossary:sound-design]]。
 :::
 
 ::: en
@@ -200,4 +207,8 @@ Close with four sentences. What it is: the specific job this page helps with, no
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s s s s s s s s s s s s s s s s","bpm":94,"label":"A sixteen-step grid at 94 BPM","label_en":"A sixteen-step grid at 94 BPM","hint":"Hear the even grid first, then imagine which steps to leave empty","hint_en":"Hear the even grid first, then imagine which steps to leave empty"}
 ```
+
+## Related entries
+
+See also: [[glossary:daw]], [[instrument:mpc-series]], [[glossary:sound-design]].
 :::

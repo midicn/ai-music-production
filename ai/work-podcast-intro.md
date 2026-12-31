@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "播客片头要结合口播可懂度、片尾衔接与分发平台文件规格验收；单独播放配乐无法证明人声清楚、整集响度一致或上传编码符合要求，证据只取平台规格、操作步骤与自绘图。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -79,6 +83,10 @@ example_basis: "播客片头要结合口播可懂度、片尾衔接与分发平�
 ## 练习与验收标准
 
 做一个二十到四十秒的可复用片头，交付片头文件、整集拼接文件、音乐标签、工程模板与授权清单。验收标准是：长度误差不超过半秒；整段 -16 LUFS、真峰值不高于 -1 dBTP；人声全程清楚、床低 6 到 9 dB；标签三到五秒且可单独抽出；单声道不塌；片头与整集都能独立播放；授权写明节目、赞助与视频范围并标核验日；工程留给下一期。做到这些，你交付的是每周能直接复用的模板，而不是一条孤立的音乐。
+
+## 相关条目
+
+进一步对照：[[glossary:loudness-normalization]]、[[glossary:mixdown]]、[[glossary:reference-track]]。
 :::
 
 ::: en
@@ -139,4 +147,8 @@ Figures are a teaching example from an editor-tested workflow, not a platform qu
 ## Exercise and acceptance criteria
 
 Build a reusable twenty-to-forty-second intro and deliver the intro file, the joined episode file, the tag, the session template and a licence list. Pass when the length is within half a second; the segment sits at -16 LUFS with true peak no higher than -1 dBTP; speech stays clear with the bed 6 to 9 dB below; the tag runs three to five seconds and lifts out on its own; mono does not collapse; intro and episode each play independently; the licence states show, sponsor and video scope with a verification date; and the session is handed over. Then you have a template you can reuse every week, not an isolated piece of music.
+
+## Related entries
+
+See also: [[glossary:loudness-normalization]], [[glossary:mixdown]], [[glossary:reference-track]].
 :::

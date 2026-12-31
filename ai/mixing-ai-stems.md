@@ -17,6 +17,10 @@ sources: ["https://github.com/facebookresearch/demucs", "https://www.ableton.com
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论算法分离声部的残余与后期混音，需要查看分离机制及真实分离文件和导出设置；普通MIDI不是分离轨，不能证明串音、相位或分离后混音质量。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -126,6 +130,10 @@ Solo 用来找伪影、漏音、削波和尾音，每次只查一两类问题。
 选有权使用、含分轨或可分离的素材做三次迭代：第一轮只验收与对齐，记录缺陷；第二轮只做串音、增益和平衡；第三轮才加动态、空间与母带。每轮输出等长参考片段、处理记录和分轨相加结果，回答哪些问题来自素材、处理，哪些仍未解决。
 
 交付成品、器乐版、共同起点分轨、预母带、工程、参考混音和说明。请另一位听者仅凭文件判断主副歌、人声可懂度和单声道关键元素，再核对说明中的限制。通过标准不是“专业”，而是决定可复现、文件可打开、已知缺陷未被藏起来。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:phase-check]]、[[glossary:gain-staging]]。
 :::
 
 ::: en
@@ -235,4 +243,8 @@ Listen once on the monitoring setup, then on ordinary headphones and a phone spe
 Choose material you are authorised to use that genuinely contains stems or can be separated from a mix. Complete three passes. Pass one covers acceptance and alignment only, logging every defect. Pass two covers bleed, gain and balance. Pass three adds dynamics, space and mastering. Export equal-length reference passages, a processing log and the stem sum after each pass, then answer: which problems came from the material, which from processing and which remain?
 
 Deliver a master, instrumental, common-start stems, pre-master, session, reference mix and notes. Ask another listener to judge section contrast, vocal intelligibility and key-element survival in mono using only the files, then check the documented limitations. Passing does not mean “sounds professional”. It means every decision is repeatable, every file opens and no known defect is hidden.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:phase-check]], [[glossary:gain-staging]].
 :::

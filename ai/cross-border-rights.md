@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论不同地区的音乐权利与许可，需要核对条约框架、具体使用方式及适用法律；曲目回放不能证明跨境授权、地域范围或权利已清理。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -88,6 +92,10 @@ example_basis: "本页讨论不同地区的音乐权利与许可，需要核对�
 ## 练习与验收标准
 
 选一个虚拟的广告项目，设定三个投放地区与两种语言，做一张至少六行的清权表。验收标准是：每个地区都有独立列；作品、录音、表演、声音四类权利分别出现；至少三项写明核验日期与来源；未知项写「待确认」而非空白；任一项为否时结论写「阻断」；结尾明确声明本表不构成法律保证。做到这些，你得到的是一张能交给律师继续核对的清权表，而不是一句「全球可用」。
+
+## 相关条目
+
+进一步对照：[[glossary:sync-license]]、[[glossary:mechanical-license]]、[[glossary:neighboring-rights]]。
 :::
 
 ::: en
@@ -157,4 +165,8 @@ Four rows fail in territory C, so "worldwide" in the contract is not enough to r
 ## Exercise and acceptance criteria
 
 Take a fictional ad with three territories and two languages and build a clearance table of at least six rows. Pass when every territory has its own column; composition, recording, performance and voice each appear as a row; at least three rows carry a source and verification date; unknowns say "pending" instead of being blank; any "no" produces a "blocked" verdict; and the closing note states that the table is not legal advice. Then you have a table a lawyer can take further, not a single word called "worldwide".
+
+## Related entries
+
+See also: [[glossary:sync-license]], [[glossary:mechanical-license]], [[glossary:neighboring-rights]].
 :::

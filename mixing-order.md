@@ -22,8 +22,11 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, mix preparation and workflow.
   - David Gibson, The Art of Mixing, building a mix from foundation upward.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Order%20of%20Mixing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +90,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：取一段工程，先只做地基，再逐步加入主次与细节，每加一层都在整段里检验一次。练习二：故意先处理细节层，记录它后来被地基推翻的次数，再按正确顺序重做对比。练习三：为一段节目建立分段版本，隔一天回听并记录当天没听出的问题。验收标准是：能说出地基、主次、细节的次序及理由；能判断某一步是否在整段里站住；能描述从清理工程到自动化的完整流程；看到独奏好听就能拼成好混音的说法时，能指出检验场合的问题。四项都做到，这一节就算读完。
+
+## 相关条目
+
+进一步对照：[[glossary:bus]]、[[glossary:automation]]、[[instrument:drum-kit]]、[[period:contemporary]]。
 :::
 
 ::: en
@@ -150,4 +157,8 @@ That one correct order exists; that starting with EQ is more professional; that 
 ## Practice and acceptance criteria
 
 Practice one: take a session, build only the foundation, then add hierarchy and detail, testing each layer in the full section. Practice two: deliberately process a detail layer first, count how many times it is later overturned, then redo in the correct order and compare. Practice three: create section versions for a programme, listen the next day and note what you missed. Acceptance: you can name the foundation, hierarchy and detail order and why; you can tell whether a step holds across a full section; you can describe the workflow from cleanup to automation; and when someone claims good solos make a good mix, you can name the problem of testing context. All four mean this section is done.
+
+## Related entries
+
+See also: [[glossary:bus]], [[glossary:automation]], [[instrument:drum-kit]], [[period:contemporary]].
 :::

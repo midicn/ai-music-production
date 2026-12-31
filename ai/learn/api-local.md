@@ -15,6 +15,10 @@ links: ["[[glossary:midi-protocol]]", "[[glossary:daw]]", "[[glossary:stems]]"]
 instances: ["groove-000006 | 用于练习结构化节奏事件与批量输出", "groove-000007 | 用于比较同输入多次运行的差异", "mutopia-000622 | 作为符号数据与音频回读参照"]
 sources: ["https://github.com/facebookresearch/audiocraft", "https://docs.stability.ai/api-reference/stable-audio/audio-to-audio.md", "https://elevenlabs.io/docs/api-reference/music/compose", "https://github.com/facebookresearch/demucs"]
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -95,6 +99,10 @@ updated: "2026-11-28"
 完成一个包含 5–10 个任务的小型流水线：固定输入样本、任务 schema、鉴权、队列、重试、幂等、缓存、输出、评分、成本与监控。至少人为制造一次超时、一次限流和一次参数错误，验证恢复路径。
 
 通过标准：重复运行不重复扣费；失败不无限重试；模型版本变化不误用旧缓存；每个输出可追溯到输入和参数；日志无秘密；权利未知项会阻断；更换模型后能用同一基准复测。做到这些，AI 音乐才从手工抽签进入可维护的生产系统。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[glossary:daw]]、[[glossary:stems]]。
 :::
 
 ::: en
@@ -175,4 +183,8 @@ On exit, retain task schema, input/output hashes, model and settings versions, s
 Build a 5–10-task pipeline with fixed samples, task schema, authentication, queue, retries, idempotency, cache, output, scoring, cost and monitoring. Deliberately cause one timeout, one rate limit and one parameter error, then verify recovery.
 
 Pass when repeat runs do not duplicate charges, failures do not retry forever, model changes do not reuse stale cache, every output traces to inputs and settings, logs contain no secrets, unknown rights block delivery and a new model can be compared on the same baseline. Then AI music moves from manual chance to maintainable production.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[glossary:daw]], [[glossary:stems]].
 :::

@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Texture（Oxford University Press），用于核对留白与织体密度的关系
   - Wallace Berry, Structural Functions in Music（Prentice-Hall, 1976），用于核对乐句间距与节奏留白
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Space%20and%20Breath · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -81,6 +84,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：给一段八小节的编曲标出换气点，并在伴奏里删掉对应位置的事件。验收：能说出删了什么、为什么删，以及听众在哪里听到落点。练习二：在副歌前分别用过门和半小节留白，比较两种进入。验收：能说明留白为什么比加码更有理由。练习三：用持续音托住一处空白，避免硬切。验收：能听出空白不是断线，且下一段进入自然。三项全过，才算把留白当成可以主动使用的编曲材料。
+
+## 相关条目
+
+进一步对照：[[glossary:phrase]]、[[glossary:spacing]]、[[glossary:dynamics]]、[[instrument:piano]]。
 :::
 
 ::: en
@@ -138,4 +145,8 @@ Case one, mutopia-001411: Satie's first Gymnopedie leaves long gaps between chor
 
 ## Exercises and acceptance criteria
 Exercise one: mark the breathing points of an eight-bar passage and remove the matching events in the accompaniment. Pass: you can say what you removed, why, and where the listener hears the landing point. Exercise two: try both a fill and half a bar of space before a chorus and compare the two entries. Pass: you can explain why space gives the next section more reason to arrive than addition. Exercise three: hold one gap with a sustained tone and avoid a hard cut. Pass: you can hear that the gap is not a broken connection and that the next entry feels natural. Pass all three and you have treated space as a material you can actively use.
+
+## Related entries
+
+See also: [[glossary:phrase]], [[glossary:spacing]], [[glossary:dynamics]], [[instrument:piano]].
 :::

@@ -29,9 +29,12 @@ instances:
 sources:
   - 厂商公开的型号划分、校准功能与摆位建议；官方页面是主要依据。
   - 房间模式与监听距离的关系——依据来自声学惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Genelec%20Monitors · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -115,6 +118,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A2","E3","A3","C4","E4","C4","A3","E3"],"label":"宽动态的钢琴","label_en":"A piano with wide dynamics","hint":"听低音区的下潜与中音的密度，小箱子会在这里露出边界","hint_en":"Listen to the low register and midrange density; a small box shows its limits here"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:nearfield-monitor]]、[[glossary:monitoring]]、[[glossary:room-mode]]。
 :::
 
 ::: en
@@ -197,4 +204,8 @@ Close with four sentences. What it is: the specific job this page helps with, no
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A2","E3","A3","C4","E4","C4","A3","E3"],"label":"宽动态的钢琴","label_en":"A piano with wide dynamics","hint":"听低音区的下潜与中音的密度，小箱子会在这里露出边界","hint_en":"Listen to the low register and midrange density; a small box shows its limits here"}
 ```
+
+## Related entries
+
+See also: [[glossary:nearfield-monitor]], [[glossary:monitoring]], [[glossary:room-mode]].
 :::

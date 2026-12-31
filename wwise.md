@@ -24,7 +24,6 @@ instances:
 sources:
   - Wwise 的 Event、Actor-Mixer 与 Interactive Music 结构——依据来自Audiokinetic 公开文档。
   - 状态、开关与 RTPC 的分工，对照游戏音频实现资料整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Wwise · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: middleware
 tool_vendor: Audiokinetic
 tool_form: 桌面应用
@@ -33,6 +32,10 @@ tool_price: 按量
 tool_jobs: [游戏音频, 交互音乐, 声音设计, 实现]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -112,6 +115,10 @@ FMOD 在中小项目上更快，学习曲线更短；Unity 内置音频与 MetaS
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":140,"label":"战斗状态的密度","label_en":"The density of a combat state","hint":"先听八分脉冲，再想它怎样从探索段的稀疏淡入","hint_en":"Hear the eighth-note pulse, then imagine it fading in from a sparser exploration state"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:sound-design]]、[[glossary:stems]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -192,4 +199,8 @@ Exercise one: build a state switch on two layers on oga-000004. Pass when the sw
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":140,"label":"The density of a combat state","label_en":"The density of a combat state","hint":"Hear the eighth-note pulse, then imagine it fading in from a sparser exploration state","hint_en":"Hear the eighth-note pulse, then imagine it fading in from a sparser exploration state"}
 ```
+
+## Related entries
+
+See also: [[glossary:sound-design]], [[glossary:stems]], [[instrument:drum-kit]].
 :::

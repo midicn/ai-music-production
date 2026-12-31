@@ -22,8 +22,11 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, fader balance chapter.
   - David Gibson, The Art of Mixing, visual mapping of level and pan.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Level%20Balance · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -107,6 +110,10 @@ updated: 2026-12-18
 练习三：在稀疏段落与转换处用自动化调整。验收标准是你能说明为什么满编段落的平衡不能直接套用，并指出调整落在哪个声部。
 
 完成这三步后，面对新素材你应该先确定前景，再建立静态平衡，然后做可重复的对照。如果第一反应是去找"占混音八成"的数字，回到排查表从确定前景重新走一遍。
+
+## 相关条目
+
+进一步对照：[[glossary:bus]]、[[glossary:automation]]、[[instrument:voice]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -191,4 +198,8 @@ Exercise two: make A and a B that changes only one relationship, then listen bli
 Exercise three: use automation on sparse sections and transitions. You pass when you can say why a full-arrangement balance cannot be copied and name the part you adjusted.
 
 With these done, new material should first prompt a foreground decision, then a static balance, then a repeatable comparison. If your first move is to search for an "eighty percent of the mix" number, go back to the check table and start from the foreground.
+
+## Related entries
+
+See also: [[glossary:bus]], [[glossary:automation]], [[instrument:voice]], [[instrument:drum-kit]].
 :::

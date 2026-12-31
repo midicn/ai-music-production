@@ -15,6 +15,10 @@ links: ["[[glossary:timbre]]", "[[glossary:stems]]", "[[glossary:midi-protocol]]
 instances: ["groove-000006 | 节奏网格与分轨编辑的入口，适合检查事件是否可逐项修改", "groove-000007 | 同一节奏材料的不同演绎，用于比较微时序与人性化", "mutopia-000622 | 旋律与结构参照，用于说明符号素材进入音频制作前的编辑价值"]
 sources: ["https://huggingface.co/facebook/musicgen-small", "https://elevenlabs.io/docs/overview/capabilities/music"]
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -88,6 +92,10 @@ updated: "2026-11-28"
 ```
 
 <div data-instances></div>
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:stems]]、[[glossary:midi-protocol]]。
 :::
 
 ::: en
@@ -161,4 +169,8 @@ Generate three times per candidate from the same input, logging version, prompt,
 ```
 
 <div data-instances></div>
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:stems]], [[glossary:midi-protocol]].
 :::

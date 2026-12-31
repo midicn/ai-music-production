@@ -28,9 +28,12 @@ instances:
 sources:
   - 厂商公开的指向性、输出电平与开关功能说明——依据来自官方页面。
   - 低灵敏度动圈与话放增益的匹配，对照录音惯例整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Shure%20SM7%20Series · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -107,6 +110,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["D3","F3","A3","C4","A3","F3"],"label":"近讲的人声","label_en":"A voice close to the microphone","hint":"听中频的厚度与齿音的克制，距离一变，低频就跟着变","hint_en":"Listen to midrange weight and restrained sibilance; move away and the low end goes with it"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:dynamic-microphone]]、[[glossary:preamp]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -184,4 +191,8 @@ Judge actions, not claims. One: say what "keeping the room out through housing a
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["D3","F3","A3","C4","A3","F3"],"label":"近讲的人声","label_en":"A voice close to the microphone","hint":"听中频的厚度与齿音的克制，距离一变，低频就跟着变","hint_en":"Listen to midrange weight and restrained sibilance; move away and the low end goes with it"}
 ```
+
+## Related entries
+
+See also: [[glossary:dynamic-microphone]], [[glossary:preamp]], [[instrument:voice]].
 :::

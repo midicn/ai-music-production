@@ -20,6 +20,10 @@ sources:
 updated: "2026-12-31"
 example_mode: "references"
 example_basis: "MV 规格、字幕同步、已修复问题与画面边界依据 music-studio/README.md 与 batches/batch-01/验收报告.md；工作台步骤依据 workbench/src/app.js（2026-12-31）。"
+reviewed_on: 2026-12-31
+next_review: 2027-06-29
+freshness: current
+source_level: B
 ---
 
 ::: zh

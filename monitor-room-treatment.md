@@ -21,8 +21,11 @@ instances:
 sources:
   - 吸声与扩散的频率特性——依据来自声学公开资料。
   - 监听位置与反射点的关系，对照录音室设计惯例整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Monitor%20Room%20Treatment · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +87,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A2","A3","A4","A5","A4","A3","A2","A1"],"label":"低音区的驻波","label_en":"Standing waves in the low register","hint":"同一架钢琴在不同音高上厚度不均，多半是房间在作怪","hint_en":"Uneven weight across pitches on one piano usually means the room, not the instrument"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:room-treatment]]、[[glossary:nearfield-monitor]]、[[glossary:monitoring]]。
 :::
 
 ::: en
@@ -145,4 +152,8 @@ Judge actions, not claims. One: say where low-end build-up, early reflections an
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A2","A3","A4","A5","A4","A3","A2","A1"],"label":"Standing waves in the low register","label_en":"Standing waves in the low register","hint":"Uneven weight across pitches on one piano usually means the room, not the instrument","hint_en":"Uneven weight across pitches on one piano usually means the room, not the instrument"}
 ```
+
+## Related entries
+
+See also: [[glossary:room-treatment]], [[glossary:nearfield-monitor]], [[glossary:monitoring]].
 :::

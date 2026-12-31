@@ -27,8 +27,11 @@ sources:
   - Samuel Adler, The Study of Orchestration, W. W. Norton, 铜管声部与平衡章节
   - Philip Farkas, The Art of Brass Playing, Wind Music, 圆号的耐力与音区
   - Nikolay Rimsky-Korsakov, Principles of Orchestration, 铜管和弦的排列
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Voicing%20the%20Brass%20Section · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

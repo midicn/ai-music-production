@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Bass（Oxford University Press），用于核对低音声部的功能
   - Walter Piston, Harmony, 5th ed.（W. W. Norton, 1987），用于核对低音进行与外声部关系
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bass%20Line%20Design · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -83,6 +86,10 @@ updated: 2026-12-18
 每次练习留两份对照文件：一条只有低音与底鼓，一条是完整混音，都从同一零点开始，便于逐小节对齐。核对时先看第三拍的落点有没有提前指向下一小节的和弦，再听底鼓是否落在低音的空隙。若一段里找不到任何经过音，说明这段还在点根音，回到第二步重写。写完后隔一天再听一遍，避免被刚写完的熟悉感误导。
 
 复核时把落点表摊开，逐小节写下第一拍与第三拍的音名，再回听一遍。凡是表里写了落点却听不出方向的，回到第三步重选运动方式。把每次练习的低音线单独导出，按段落命名归档，下次做同类曲子时拿来对照，能看出自己是否总在同一处用跳进。若连续两段都只有持续音而没有级进推进，说明段落之间缺少方向，补一条接近下一根音的短句再听。另留一份底鼓落点表，与低音落点表上下对齐：同一拍上两者都发声的位置标出来，逐个改成错开。改完把两条轨一起播放，确认和声方向没有被底鼓盖住。两份表随工程归档，交付时一并给出，对方不用猜你为什么这样写低音。
+
+## 相关条目
+
+进一步对照：[[glossary:pedal-point]]、[[glossary:continuo]]、[[instrument:cello]]、[[instrument:double-bass]]。
 :::
 
 ::: en
@@ -138,4 +145,8 @@ The common failure is not writing too little but writing too much. First, a root
 ## Practice and acceptance criteria
 
 Practise on a four-bar harmonic loop and write one bass line using the five steps, then self-check against three conditions: solo the bass and sing it from start to finish without looking at the score; play the whole song and name, before each chord change, whether the bass gave advance warning; solo the kick and the bass separately and confirm they do not land together on the same beat for long. If all three hold, the bass carries direction and weight rather than being a list of roots. If one fails, return to that step instead of covering the problem with more bass level.
+
+## Related entries
+
+See also: [[glossary:pedal-point]], [[glossary:continuo]], [[instrument:cello]], [[instrument:double-bass]].
 :::

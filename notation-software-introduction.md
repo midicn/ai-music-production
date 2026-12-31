@@ -22,8 +22,11 @@ instances:
 sources:
   - MusicXML 与 SMuFL 的谱面结构与符号定义（公开规范）。
   - 常见记谱软件的录入、回放与交换设置，参考公开文档。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Introduction%20to%20Notation%20Software · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -102,6 +105,10 @@ updated: 2026-12-18
 练习三：在 atepp-001875 上检查回放与导出后的连奏。验收标准是能听出软件做了哪些量化，并指出连线丢失的具体表现。
 
 练习四：为一份谱安排翻页与谱表大小。验收标准是能以演奏者第一遍读谱能否找到拍点、气口与下一页作为判断依据。
+
+## 相关条目
+
+进一步对照：[[glossary:score]]、[[glossary:midi-protocol]]、[[glossary:daw]]。
 :::
 
 ::: en
@@ -180,4 +187,8 @@ Exercise two: export the same passage as MusicXML and as MIDI and compare what s
 Exercise three: check playback and export legato on atepp-001875. The acceptance criterion is hearing the quantisation the software applied and naming the concrete sign of a lost slur.
 
 Exercise four: plan page turns and staff size for a score. The acceptance criterion is using the reader's first-pass ability to find beat, breath and next page as the test.
+
+## Related entries
+
+See also: [[glossary:score]], [[glossary:midi-protocol]], [[glossary:daw]].
 :::

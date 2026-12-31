@@ -25,8 +25,11 @@ sources:
   - Avid Pro Tools Reference Guide，片段、文件与导出命名规则（产品文档）
   - DDEX ERN 标准，电子发行元数据字段与版本（标准）
   - EBU Tech 3293 EBUCore，音视频元数据与标识（标准）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=File%20Naming%20Conventions · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -128,6 +131,10 @@ v01、v02 是修改次数，MIX、STM、MST 是文件性质，两者不能互相
 练习四：让陌生人只看文件名回答哪首、哪段、哪一版、什么性质。验收标准是四个问题都能答出；答不出就改命名再测。
 
 完成这些后，你应该能让文件名在交接中真正代替口头解释。做不到时，回到字段顺序重新统一整批。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:bus]]、[[glossary:isrc]]、[[glossary:daw]]。
 :::
 
 ::: en
@@ -226,4 +233,8 @@ Exercise three: package a delivery and open the archive to check it. You pass wh
 Exercise four: ask a stranger to name the song, section, version and kind of file from names alone. You pass when all four answers are correct; otherwise rename and test again.
 
 After these, your filenames should replace verbal explanation during handoff. If not, go back to field order and unify the whole batch.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:bus]], [[glossary:isrc]], [[glossary:daw]].
 :::

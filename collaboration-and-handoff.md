@@ -21,8 +21,11 @@ instances:
 sources:
   - 工程交接与并轨、冻结的做法；DAW 文档是主要依据。
   - 分轨与工程说明的交付惯例——依据来自影视与唱片后期流程惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Collaboration%20and%20Handoff · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +88,10 @@ updated: 2026-12-18
 练习时准备一个含虚拟乐器与插件的工程，按五步做一次交接，再按三条验收：在只有原厂插件的机器上打开，所有轨都能出声且平衡没变；逐组独奏，标记落在正确的小节，尾音仍在；把工程与分轨交给另一位合作者，对方不用提问就能说出速度、调性与参考曲。三条都过，说明交接能自己说明白。不过关时回到对应步骤，先补清单与说明，再谈音色细节。
 
 复核时把工程在第二天重新打开一次，按说明页逐项对照：采样率、速度、拍号、调性、参考曲都要能在工程里找到对应位置。若有一项对不上，当场改说明页，不要等对方来问。把插件清单、分轨列表与标记表一起归档，作为交付记录的一部分。另请一位合作者只看说明页就接手五分钟，记录他提问的次数；提问超过一次，说明说明页还缺项，回到第三步补写。把每次交接的提问记录留档，下一版说明页按记录增删。每次只改一处，改完隔一天再看一遍，说明页仍能独立读懂才算过。分轨从同一零点导出的结论要用波形对齐来核对，不靠文件名声称。冻结后的 MIDI 与音频要成对存放，名字只差一个后缀，避免下次拿错版本。每次复核只补说明页里被问到的那一项，改完把新旧版本并排，确认其余条目没有跟着变。若合作者仍在问同一类问题，先查说明页是不是写得太笼统，再决定是否补例子。归档时附上提问记录，隔周回看能看出哪些信息反复缺失。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:stems]]、[[glossary:plugin]]。
 :::
 
 ::: en
@@ -145,4 +152,8 @@ The first failure is missing plug-ins and samples, leaving the other person to a
 ## Practice and acceptance criteria
 
 Practise a handoff on a session with virtual instruments and plug-ins using the five steps, then self-check against three conditions: open it on a machine with only stock plug-ins and every track sounds with the balance intact; solo each group and the markers land on the right bars with tails preserved; hand the session and stems to a collaborator who can state tempo, key and reference without asking. If all three hold, the handoff explains itself. If one fails, return to that step and complete the list and note before worrying about tone.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:stems]], [[glossary:plugin]].
 :::

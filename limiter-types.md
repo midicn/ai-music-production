@@ -23,9 +23,12 @@ sources:
   - Giannoulis, Massberg and Reiss, Digital Dynamic Range Compressor Design, JAES 2012.
   - ITU-R BS.1770-4, Algorithms to Measure Audio Programme Loudness and True-peak Level.
   - FabFilter, Pro-L 2 user manual, limiting styles and oversampling.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Limiter%20Types · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
 order: 460
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -113,6 +116,10 @@ order: 460
 练习三：导出一份有损编码再解码，测编码后真峰值。验收标准是真峰值在交付规范内，且你能说明余量来自 ceiling 而不是整体拉低输出。
 
 完成这三步后，你应该能按交付规范与素材表现选择峰值处理，而不是按类型名称。做不到时，回到排查表按顺序重来。
+
+## 相关条目
+
+进一步对照：[[glossary:limiter]]、[[glossary:true-peak-limiter]]、[[glossary:clipping]]、[[glossary:lufs]]。
 :::
 
 ::: en
@@ -201,4 +208,8 @@ Exercise two: compare light limiting with clipping on a dynamic passage and reco
 Exercise three: export a lossy encode, decode it and measure the true peak. You pass when the encoded true peak is inside the delivery specification and you can explain that the margin came from the ceiling rather than from pulling the output down.
 
 After these three, you should choose a peak processor from the delivery spec and the material rather than from the type name. If you cannot, go back to the check table in order.
+
+## Related entries
+
+See also: [[glossary:limiter]], [[glossary:true-peak-limiter]], [[glossary:clipping]], [[glossary:lufs]].
 :::

@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Part-writing（Oxford University Press），用于核对声部进行规则
   - Walter Piston, Harmony, 5th ed.（W. W. Norton, 1987），用于核对四声部写作与内声部处理
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Part%20Assignment · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -94,6 +97,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：给一段四声部和弦写出声部分配，标出谁拿旋律、谁填内声部、谁负责低音、谁休止。验收：能说明每条线的音高由谁负责，并指出休止也是一种安排。练习二：在同一组和弦上分别用同向与反向写两条内声部。验收：能听出哪一种让线条更清楚，并用运动方向解释原因。练习三：在 musicnet-000069 上跟住主题移交的那一拍。验收：能说出内声部在交接时做了什么，而不是只说哪个声部更好听。练习四：在 mutopia-000546 上单独听钢琴声部与人声进入后的钢琴声部。验收：能说明伴奏如何让出频段，并判断它是否抢了旋律。四项全过，才说明你能把声部安排当成可核查的编曲决定。
+
+## 相关条目
+
+进一步对照：[[glossary:voicing]]、[[glossary:inner-voice]]、[[glossary:counter-melody]]、[[instrument:violin]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ Case one, the slow movement of Beethoven's String Quartet No. 15, where the them
 ## Exercises and acceptance criteria
 
 Exercise one: write a part assignment for a passage of four-part harmony, marking who takes the melody, who fills the inner parts, who holds the bass and who rests. Pass: you can say which pitch each line is responsible for and that rest is itself an assignment. Exercise two: write two inner parts on the same chords, once in similar motion and once in contrary. Pass: you can hear which makes the lines clearer and explain it through direction. Exercise three: follow the handover beat in musicnet-000069. Pass: you can say what the inner parts did at the handover rather than naming a nicer-sounding part. Exercise four: listen to the piano line alone and then after the voice enters in mutopia-000546. Pass: you can explain how the accompaniment yields its band and judge whether it stole the melody. Pass all four and you can treat part assignment as a checkable arranging decision.
+
+## Related entries
+
+See also: [[glossary:voicing]], [[glossary:inner-voice]], [[glossary:counter-melody]], [[instrument:violin]].
 :::

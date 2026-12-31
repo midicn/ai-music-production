@@ -26,6 +26,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论语音增强与修复的取舍，需要按原件噪声类型、可编辑范围和上传条件核对当前产品用途与处理记录；合成 MIDI 不含原录音底噪，无法评判降噪质量或授权边界，故不作为证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -83,6 +87,10 @@ example_basis: "本页讨论语音增强与修复的取舍，需要按原件噪�
 ## 练习与验收标准
 
 取一段带底噪的采访录音，按七个步骤完成一次修复选型，交付原件副本、噪声标注表、处理链记录和发行版说明。验收标准是：原件未被覆盖；目标与允许改动程度写明；六项硬门逐项有结论；每一步只有一件事且有等电平 A/B；档案版与发行版分开；分离轨的授权状态有明确记录；不写法律保证。做到这些，修的是可解释的问题，而不是把素材磨成一版更好听的假象。
+
+## 相关条目
+
+进一步对照：[[glossary:headroom]]、[[glossary:monitoring]]、[[glossary:mastering]]。
 :::
 
 ::: en
@@ -140,4 +148,8 @@ A twenty-minute interview carried air-conditioner noise from 3:10 to 6:40. The s
 ## Exercise and acceptance criteria
 
 Take a noisy interview and complete one restoration selection through the seven steps. Submit a working copy, a noise map, a processing chain and a release note. Pass when the original is untouched; the target and allowed degree of change are written; all six gates have conclusions; each pass changes one thing with a level-matched A/B; archive and release files differ; the rights state of separated stems is recorded; and no legal guarantee is written. Then you are repairing explainable problems instead of polishing the material into a convincing falsehood.
+
+## Related entries
+
+See also: [[glossary:headroom]], [[glossary:monitoring]], [[glossary:mastering]].
 :::

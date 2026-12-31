@@ -22,8 +22,11 @@ instances:
 sources:
   - David Gibson, The Art of Mixing, stereo field chapter.
   - Huber and Runstein, Modern Recording Techniques, panning and monitoring.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Panning%20and%20Stereo%20Width · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +90,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：取一段多声部素材，先定主线与低频位置，再逐条移动其他声部并补偿电平差。练习二：用真实双轨、立体声音源与短延迟三种方式分别制造宽度，比较单声道折叠后的稳定性。练习三：为人声与钢琴做一版居中加钢琴展宽的布局，按作品意图判断宽度是否合适。验收标准是：能区分声像与宽度；能说明为什么主线与低频要先定；能描述从定位到单声道复核的顺序；看到越宽越好的说法时，能指出中心必须成立这个前提。四项都做到，这一节就算读完。
+
+## 相关条目
+
+进一步对照：[[glossary:bus]]、[[instrument:piano]]、[[instrument:drum-kit]]、[[period:classical]]。
 :::
 
 ::: en
@@ -150,4 +157,8 @@ That wider is better; that every instrument needs its own position; that mono ch
 ## Practice and acceptance criteria
 
 Practice one: take a multi-part programme, set the lead and low-end positions, then move other parts one at a time with level compensation. Practice two: create width by double-tracking, a stereo source and a short delay, then compare stability after folding to mono. Practice three: build a centred vocal with widened piano and judge whether the width fits the piece. Acceptance: you can distinguish panning from width; you can say why lead and low end come first; you can describe the order from positioning to mono check; and when someone claims wider is better, you can name the requirement that the centre must hold. All four mean this section is done.
+
+## Related entries
+
+See also: [[glossary:bus]], [[instrument:piano]], [[instrument:drum-kit]], [[period:classical]].
 :::

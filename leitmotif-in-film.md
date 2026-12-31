@@ -21,8 +21,11 @@ instances:
 sources:
   - Bribitzer-Stull, Matthew，Understanding the Leitmotif（Cambridge University Press）— 动机变形与叙事功能章节核对，未引用
   - Grove Music Online 的 Leitmotif 条目 — 瓦格纳用法与电影移植核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Leitmotif%20in%20Film · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

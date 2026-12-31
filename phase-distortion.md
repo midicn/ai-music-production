@@ -22,8 +22,11 @@ instances:
 sources:
   - Casio CZ-101 Owner's Manual.
   - Curtis Roads, The Computer Music Tutorial.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Phase%20Distortion · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -105,6 +108,10 @@ updated: 2026-12-18
 练习三：给失真量加一条从大到小的包络。验收标准是能听出音头硬、尾巴圆的过渡，并说明如果没有包络会怎样。
 
 练习四：在 oga-000270 里对照金属铺底与常规锯齿。验收标准是能说明硬亮边缘来自不规整的高次谐波，而不是靠滤波扫出来的。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:synthesizer]]、[[instrument:software-synth]]、[[period:modern]]。
 :::
 
 ::: en
@@ -187,4 +194,8 @@ Exercise two: move the break to three positions in the cycle and listen once eac
 Exercise three: add a falling envelope to the amount. The acceptance criterion is hearing a hard attack turn into a round tail and saying what would happen without the envelope.
 
 Exercise four: compare the metallic pad with a conventional saw in oga-000270. The acceptance criterion is explaining that the hard edge comes from irregular high partials rather than a filter sweep.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:synthesizer]], [[instrument:software-synth]], [[period:modern]].
 :::

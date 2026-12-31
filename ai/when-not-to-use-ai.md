@@ -17,6 +17,10 @@ sources: ["https://elevenlabs.io/use-policy", "https://suno.com/privacy/"]
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论制作路线的决策框架，需要依据项目控制要求、授权与隐私证据、运行时验收和原始资料判断；生成一段音乐不能证明素材可上传、输出可商用或来源可核验。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -99,6 +103,10 @@ example_basis: "本页讨论制作路线的决策框架，需要依据项目控�
 - [ ] 使用范围、披露方式和条款核对日是否已记录？
 
 任何答案停在“不知道”，就先补证据或换路线。不用 AI 不是失败，而是承认不同工具掌握不同控制面。把精确交给 MIDI，把现场交给经过测试的系统，把表达交给有权决定的人，把生成留给真正能节省返工的环节。
+
+## 相关条目
+
+进一步对照：[[glossary:music-copyright]]、[[glossary:public-domain]]、[[glossary:master-rights]]。
 :::
 
 ::: en
@@ -181,4 +189,8 @@ Provenance credentials document process but do not prove ownership or accuracy. 
 - [ ] Are the use scope, disclosure method and terms check date recorded?
 
 If any answer is “we do not know,” gather evidence or change routes. Not using AI is not a failure; it recognises that different tools provide different control. Leave precision to MIDI, live operation to a tested system, expression to the people entitled to decide, and generation to the places where it genuinely reduces rework.
+
+## Related entries
+
+See also: [[glossary:music-copyright]], [[glossary:public-domain]], [[glossary:master-rights]].
 :::

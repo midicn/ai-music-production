@@ -24,7 +24,6 @@ sources:
   - ACX 音频提交要求（Audible/ACX 官方）— 响度、峰值、底噪与文件格式的验收口径。
   - AES TD1008《Recommendations for Loudness of Internet Audio Streaming and On-Demand Distribution》（2021）— 语音类内容的响度目标。
   - Adobe Audition 官方文档 — Match Loudness 与 Diagnostics 面板的测量与批处理用法。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Producing%20an%20Audiobook · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: guide
 tool_vendor: —
 tool_form: 流程
@@ -33,6 +32,10 @@ tool_price: 不适用
 tool_jobs: [流程]
 tool_verified: 2026-10-31
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -112,6 +115,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：为一章写出音乐位置表，标明头、尾与是否垫底。验收：正文段只留干声或给出低于人声 25 dB 的垫底方案。练习二：录一章并留环境声，再用它填一处剪辑缝。验收：接缝处底噪连续。练习三：按交付清单核对一个章节文件。验收：文件名、采样率、响度与峰值四项全对。三项全过，才说明你把有声书当成了一张可核查的交付清单。
+
+## 相关条目
+
+进一步对照：[[glossary:loudness-normalization]]、[[glossary:noise-floor]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -188,4 +195,8 @@ Case one, music at a chapter opening. Starting point: one statement of a theme s
 ## Exercises and acceptance criteria
 
 Exercise one: write a music placement table for one chapter, marking head, tail and whether a bed is used. Pass: the body is dry or has a bed at least 25 dB below the voice. Exercise two: record a chapter with room tone and use it to fill one edit. Pass: the noise floor stays continuous across the seam. Exercise three: check one chapter file against the delivery list. Pass: name, sample rate, loudness and peak are all correct. Pass all three and you are reading an audiobook as a checkable delivery checklist.
+
+## Related entries
+
+See also: [[glossary:loudness-normalization]], [[glossary:noise-floor]], [[instrument:voice]].
 :::

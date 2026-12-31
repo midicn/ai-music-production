@@ -22,8 +22,11 @@ instances:
 sources:
   - Gordon Reid, Sound On Sound Synth Secrets.
   - Curtis Roads, The Computer Music Tutorial.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Mono%20and%20Poly · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +87,10 @@ updated: 2026-12-18
 ## 练习与验收标准：怎么听出来、哪里容易错
 
 练习从盲听开始：听三条旋律，分别处于单音、单音加滑音、复音模式，说出各是哪一个，再核对设置。第二步是声部压力测试：在固定声部数下逐音加入和弦，预测第几个音会触发偷音，再试听验证。验收标准写具体：能解释声部数为什么会被释放尾音占用，能说明滑音与连奏的区别，能说出分频式复音的同音名限制。哪里容易错，就错在把复音数当和弦上限、以为单音简单、忽略长释放吃声部；这三点说清，本条即达标。
+
+## 相关条目
+
+进一步对照：[[glossary:portamento]]、[[instrument:minimoog]]、[[instrument:polysynth]]、[[period:modern]]。
 :::
 
 ::: en
@@ -144,4 +151,8 @@ Work by symptom: mode first, voice occupancy second.
 ## Exercises and acceptance: how to hear it and where it goes wrong
 
 Start blind: hear three lines in mono, mono with glide, and poly, name each, then check the setting. Next, stress voices: at a fixed count, add chord notes one by one and predict which note triggers stealing, then verify by listening. Acceptance is concrete: you can explain why release tails occupy voices, distinguish glide from legato, and state the no-repeat rule of octave-divider polyphony. The places to go wrong are treating voice count as a chord ceiling, assuming mono is simple, and ignoring long releases eating voices. Get those three right and this entry is learned.
+
+## Related entries
+
+See also: [[glossary:portamento]], [[instrument:minimoog]], [[instrument:polysynth]], [[period:modern]].
 :::

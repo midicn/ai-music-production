@@ -24,7 +24,6 @@ sources:
   - 厂商公开的产品说明、版本分层与插件格式——（2026-10 复核）。
   - 事件、图层与母带页的功能范围，对照官方文档与音频工程教材整理。
   - 工程交换与版本兼容的限制（DAW 文档）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Studio%20One · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
 tool_kind: daw
 tool_vendor: PreSonus
@@ -33,6 +32,10 @@ tool_platforms: [macOS, Windows]
 tool_price: 买断
 tool_jobs: [编曲, 录音, 混音, 母带]
 tool_verified: 2026-10-30
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -112,6 +115,10 @@ tool_verified: 2026-10-30
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q e e q q e e","bpm":100,"label":"100 BPM 的流行骨架","label_en":"A pop skeleton at 100 BPM","hint":"先听四拍落点，再想哪一层该留白让主唱进来","hint_en":"Hear the four-beat pulse, then leave room for the vocal"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:mastering]]、[[instrument:software-synth]]。
 :::
 
 ::: en
@@ -190,4 +197,8 @@ Exercise one: build an eight-bar skeleton by dragging on groove-000006. Pass whe
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q e e q q e e","bpm":100,"label":"A pop skeleton at 100 BPM","label_en":"A pop skeleton at 100 BPM","hint":"Hear the four-beat pulse, then leave room for the vocal","hint_en":"Hear the four-beat pulse, then leave room for the vocal"}
 ```
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:mastering]], [[instrument:software-synth]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - Collins, Karen，Game Sound（MIT Press）— 自适应与交互音乐分类核对，未引用
   - Marks, Aaron，The Complete Guide to Game Audio（Focal Press）— 分层与过渡实现核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Interactive%20and%20Adaptive%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +94,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：为一段关卡列出状态表与触发参数。验收：每个状态都有唯一可听辨的层组合。练习二：把同一段音乐分三层写出进入与退出门槛。验收：进出门槛不同，边界不会来回触发。练习三：闭眼听三段自适应片段，说出当前状态。验收：三段都说对，且能说出靠哪一层判断。三项全过，才说明你把自适应音乐当成了一张可核查的状态表。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:automation]]、[[glossary:cue]]。
 :::
 
 ::: en
@@ -159,4 +166,8 @@ Case one, a vertically layered battle cue. Starting point: drums and bass hold t
 ## Exercises and acceptance criteria
 
 Exercise one: list a state table and trigger parameters for a level. Pass: every state has a unique audible layer combination. Exercise two: write enter and exit thresholds for three layers of the same piece. Pass: the two thresholds differ and the boundary cannot retrigger. Exercise three: listen to three adaptive excerpts with eyes closed and name the state. Pass: all three correct, with the deciding layer named. Pass all three and you are reading adaptive music as a checkable state table.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:automation]], [[glossary:cue]].
 :::

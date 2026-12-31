@@ -21,8 +21,11 @@ instances:
 sources:
   - 音频轨与 MIDI 轨的数据结构差异；MIDI 规范与数字音频教材是主要依据。
   - 切片、冻结与延迟补偿的做法——依据来自 DAW 文档。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Audio%20and%20MIDI%20Tracks · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +88,10 @@ MIDI 不是声音，只是指令。音频轨也不是不能量化，切片之后
 练习时选一段钢琴，分别存成音频与 MIDI，按五步各做一次处理，再按三条验收：在 MIDI 里改一个音高后回放正确，音频轨改同样内容需要重录或变调，两者差异能说清；冻结后同时留有音频与 MIDI，MIDI 仍能改；打开延迟补偿后，两种轨的首尾对齐，听不出错拍。三条都过，说明选轨是按后续修改需求做的。
 
 复核时把两种轨并排放在时间线上，零点对齐后单独播放各自的开头与结尾，确认听不出错拍。在 MIDI 事件表里找出三处可改项：音高、力度与踏板，逐项改完回听，确认回放跟着变；在音频上找对应的三处，记录哪些需要重录或变调。每次只改一处，改完隔一天复听，差异仍然成立才算过。把冻结前的 MIDI 与冻结后的音频成对命名归档，名字只差一个后缀，避免下次拿错版本。另留一份延迟补偿关闭的对照，与开启版交替播放，确认补偿确实消除了错拍而不是掩盖了别的问题。把对照文件与选轨理由一起随工程交付，对方能直接看出哪些轨还可以改。选轨理由写成一句话，注明后面还要改什么，写不出来的声部先按音频处理。每次复核只改事件表里记录的那一处，改完把新旧版本并排，确认其余事件没有跟着变。若两种轨的听感同时变了，先查是不是延迟补偿被误改，再决定是否继续。归档时附上当天的对比结论，隔周回看能看出判断有没有漂移。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[glossary:velocity]]、[[glossary:sample-rate]]。
 :::
 
 ::: en
@@ -145,4 +152,8 @@ The first failure is treating MIDI as sound, so it falls silent without an instr
 ## Practice and acceptance criteria
 
 Practise with one piano passage stored both as audio and as MIDI, process each using the five steps, then self-check against three conditions: changing a pitch in MIDI plays back correctly while the same change in audio needs a re-record or shift, and you can explain the difference; after freezing you hold both audio and MIDI with the MIDI still editable; with delay compensation on, both tracks align at the head and tail with no audible timing error. If all three hold, the track choice followed the editing need.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[glossary:velocity]], [[glossary:sample-rate]].
 :::

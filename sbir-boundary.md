@@ -24,8 +24,11 @@ sources:
   - Everest, F. Alton，Master Handbook of Acoustics（McGraw-Hill）— 扬声器边界干涉与低频抵消
   - Newell, Philip，Recording Studio Design（Focal Press）— 控制室低频与扬声器嵌入
   - Toole, Floyd，Sound Reproduction（Focal Press）— 房间边界与低频响应
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Boundary%20Interference%20%28SBIR%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -109,6 +112,10 @@ updated: 2026-12-18
 练习三：找一处不随移动而变化的凹陷，列出至少两种非边界原因。验收标准是你能说出房间模式、分频响应或桌面反射，并说明为什么此时挪墙不是优先项。
 
 完成这三步后，遇到低频塌陷你应该先算频率、再移动验证、最后才谈处理。如果第一反应是打开均衡去提升那个凹陷，回到排查表从谷是否移动那一行重新开始。
+
+## 相关条目
+
+进一步对照：[[glossary:comb-filtering]]、[[glossary:nearfield-monitor]]、[[glossary:room-mode]]、[[instrument:double-bass]]。
 :::
 
 ::: en
@@ -193,4 +200,8 @@ Exercise two: move the speakers ten or so centimetres and listen to the same bas
 Exercise three: find a dip that does not move and list at least two non-boundary causes. You pass when you can name a room mode, a crossover response or a desk reflection, and explain why moving the wall is not the priority.
 
 With these done, a collapsed low band should first prompt a frequency calculation, then a movement test, and only then treatment. If your first move is to open an EQ and boost the dip, return to the check table and start at the "does it travel" row.
+
+## Related entries
+
+See also: [[glossary:comb-filtering]], [[glossary:nearfield-monitor]], [[glossary:room-mode]], [[instrument:double-bass]].
 :::

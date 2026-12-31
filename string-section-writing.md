@@ -22,8 +22,11 @@ instances:
 sources:
   - 通行配器教材所述弦乐声部、弓法与分奏原则，用于事实核对，未引用原文
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "String instruments".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Writing%20for%20the%20String%20Section · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ updated: 2026-12-18
 练习三：对 mutopia-000497 的齐奏段与分奏段各写一段听感描述。验收标准是能指出哪一段合成一块、哪一段听出内部流动。
 
 练习四：把一个四声部片段先写成五部再减回四部，两版都导出回听。验收标准是能说出减掉哪一部之后更清楚，并用音区拥挤来解释原因。
+
+## 相关条目
+
+进一步对照：[[glossary:string-quartet]]、[[glossary:voice-crossing]]、[[instrument:violin]]、[[instrument:cello]]。
 :::
 
 ::: en
@@ -169,4 +176,8 @@ Exercise two: find one place in musicnet-000067 where the viola supports the mel
 Exercise three: write two listening descriptions of the unison and divisi passages in mutopia-000497. The acceptance criterion is identifying which fuses into one body and which reveals inner motion.
 
 Exercise four: write a four-part passage first as five parts, then reduce it back to four, and export both. The acceptance criterion is saying which part was better removed and explaining it through register crowding.
+
+## Related entries
+
+See also: [[glossary:string-quartet]], [[glossary:voice-crossing]], [[instrument:violin]], [[instrument:cello]].
 :::

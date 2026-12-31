@@ -21,8 +21,11 @@ instances:
 sources:
   - Bartlett, Practical Recording Techniques, multitrack and overdub chapters
   - Ballou, Handbook for Sound Engineers, 5th ed., tracking and monitoring chapters
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Multitrack%20Recording · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -101,6 +104,10 @@ updated: 2026-12-18
 练习三：在叠录后做单轨与合听两轮检查，写出串音与律动各出现了什么问题。验收标准是能分别用两种听法定位问题，并给出先改摆位还是先重录的判断依据。
 
 练习四：在 groove-000010 或 musicnet-000067 上重做一次叠录，比较过度对齐与保留呼吸两种版本。验收标准是能指出对齐到什么程度开始失去律动，并用听感而非拖动距离作为判断依据。
+
+## 相关条目
+
+进一步对照：[[glossary:gain-staging]]、[[glossary:headroom]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -180,4 +187,8 @@ Exercise two: run through the setup from clock to gain following the executable 
 Exercise three: after overdubbing, do a solo pass and a full pass and write down the bleed and groove problems found. The acceptance criterion is locating each problem with the right listening mode and deciding whether to change placement or re-record.
 
 Exercise four: re-record one overdub on groove-000010 or musicnet-000067 and compare an over-aligned version with one that keeps the breath. The acceptance criterion is naming where alignment begins to cost the groove, using the ear rather than drag distance as evidence.
+
+## Related entries
+
+See also: [[glossary:gain-staging]], [[glossary:headroom]], [[instrument:drum-kit]].
 :::

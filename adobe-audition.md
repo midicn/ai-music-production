@@ -32,6 +32,10 @@ tool_price: 订阅
 tool_jobs: [播客, 对白后期, 修复, 音频编辑]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -109,6 +113,9 @@ Adobe Audition 提供波形编辑、多轨混音、频谱处理和音频后期�
 
 练习四：拿一条素材走完导入、处理、导出与重新打开四个环节。验收标准是能列出格式、通道与起点三项核对结果，并说明缺了哪一项会怎样影响交接。
 
+## 相关条目
+
+进一步对照：[[glossary:de-esser]]、[[glossary:noise-floor]]、[[glossary:signal-to-noise]]。
 :::
 
 ::: en
@@ -186,4 +193,7 @@ Exercise three: choose a delivery spec, match the loudness of one dialogue passa
 
 Exercise four: take one asset through import, processing, export and reopening. The acceptance criterion is listing the checks for format, channels and time origin and stating what breaks when one is missing.
 
+## Related entries
+
+See also: [[glossary:de-esser]], [[glossary:noise-floor]], [[glossary:signal-to-noise]].
 :::

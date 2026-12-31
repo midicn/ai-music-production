@@ -22,8 +22,11 @@ instances:
 sources:
   - Passman, Donald S.，All You Need to Know About the Music Business（Simon & Schuster）— 同步与母带授权章节核对，未引用
   - Grove Music Online 的 Copyright 条目 — 作品权与录音权区分核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20Rights%20and%20Sync%20Licensing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +90,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：给一段素材列出使用方式清单，逐项写出需要清的权利。验收：能说清三层权利分别由谁收费。练习二：选一份公有领域总谱和一个具体录音，分别判断授权状态。验收：能说明公有领域不等于录音免费。练习三：对同一主题比较不同录音，判断授权对象。验收：能指出换演奏者与录音就换了授权对象。三项全过，才算把清权当成按使用方式展开的清单，而不是一句话的许可。
+
+## 相关条目
+
+进一步对照：[[glossary:sync-license]]、[[glossary:royalty]]、[[glossary:music-copyright]]、[[glossary:opera]]。
 :::
 
 ::: en
@@ -150,4 +157,8 @@ Case one, pdmx-000269: the score of Scheherazade is in the public domain and sui
 
 ## Exercises and acceptance criteria
 Exercise one: make a use checklist for a passage and write which rights must be cleared in each case. Pass: you can say who collects each of the three layers. Exercise two: take a public-domain score and a particular recording and judge each one's status. Pass: you can explain that public domain does not free the recording. Exercise three: compare different recordings of one theme and identify the licensed object. Pass: you can point out that another player and recording become a different licensed object. Pass all three and you have treated clearance as a checklist organised by use rather than a one-line permission.
+
+## Related entries
+
+See also: [[glossary:sync-license]], [[glossary:royalty]], [[glossary:music-copyright]], [[glossary:opera]].
 :::

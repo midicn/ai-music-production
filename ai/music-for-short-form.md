@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "短视频音乐要同时核验片段入口、平台音乐使用范围和视频发布方式；孤立播放一段旋律不能证明它适合具体画面或已经取得跨平台许可。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -73,6 +77,10 @@ example_basis: "短视频音乐要同时核验片段入口、平台音乐使用�
 ## 练习与验收标准
 
 选一条三十秒短视频，按上面七步做三个版本并各投一次，交付规格单、时间线、三版音轨、授权记录与完播对照。验收标准是：钩子在第一秒内；前奏已剪；时长在十五到三十秒；结尾可循环或干净收尾；口播留白与品牌落点标到秒；手机外放可听；授权覆盖商业账号与投放；平台规则与响度目标按核验日记录。做到这些，你交付的是能在信息流里活过两秒的音乐，而不是一段完整的曲子。
+
+## 相关条目
+
+进一步对照：[[glossary:sync-license]]、[[glossary:loudness-normalization]]。
 :::
 
 ::: en
@@ -127,4 +135,8 @@ A thirty-second vertical ad needs a hook in the first two seconds. The generated
 ## Exercise and acceptance criteria
 
 Take one thirty-second short video, make three versions through the seven steps and post each once. Submit the spec sheet, timeline, three audio tracks, clearance record and completion comparison. Pass when the hook is inside the first second; the intro is cut; duration is fifteen to thirty seconds; the ending loops or closes cleanly; narration gaps and brand hits are marked to the second; the hook is audible on a phone speaker; clearance covers a commercial account and posting; and platform rules and loudness targets carry a verification date. Then you are delivering music that survives two seconds in a feed, not a complete piece.
+
+## Related entries
+
+See also: [[glossary:sync-license]], [[glossary:loudness-normalization]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - 贴片剪辑的常用手法，参考影视后期公开资料。
   - 乐句落点与画面切换的对位关系；配乐实践惯例是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20Editing%20to%20Picture · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -99,6 +102,10 @@ updated: 2026-12-18
 练习三：做一个不可避免的切口，分别用硬切和淡入淡出处理。验收标准是能听出切口是否落在重音上，并用听感判断哪一种更容易被忽略。
 
 练习四：关掉画面听一遍，再关掉音乐看一遍。验收标准是两边都能独立成立，而不是靠其中一边掩盖另一边的破损。
+
+## 相关条目
+
+进一步对照：[[glossary:tempo]]、[[glossary:stems]]、[[glossary:dynamics]]。
 :::
 
 ::: en
@@ -176,4 +183,8 @@ Exercise two: shorten and lengthen the same passage once each, logging what was 
 Exercise three: make an unavoidable cut and treat it once hard and once with a fade. The acceptance criterion is hearing whether the cut sits on an accent and judging which version is easier to ignore.
 
 Exercise four: listen without picture, then watch without music. The acceptance criterion is that both stand alone rather than one masking damage in the other.
+
+## Related entries
+
+See also: [[glossary:tempo]], [[glossary:stems]], [[glossary:dynamics]].
 :::

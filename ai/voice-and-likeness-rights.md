@@ -17,6 +17,10 @@ sources: ["https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Pa
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "声音与肖像权需要确认法域、当事人许可及服务使用规则，声音像不像只是事实之一；播放克隆声音不能证明有权使用其身份或录音。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh

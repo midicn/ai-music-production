@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "训练数据与同意须查模型披露、素材来源与适用法律边界，不能由听感反推训练集；任何一首音乐的播放都不能证明权利人已同意训练，也不构成法律意见。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +90,10 @@ example_basis: "训练数据与同意须查模型披露、素材来源与适用�
 ## 练习与验收标准
 
 选一个正在使用的生成工具，按四个问题写一封问询，并把答复整理成一张六项核验表。交付问询原文、答复快照、核验表和一项阻断决定。验收标准是：训练数据与时间范围有明确结论或标为待确认；过滤与退出机制有链接和日期；输入用途可关闭且记录了影响；商用范围含地区与渠道；条款快照保存了版本日期；至少一项因未知而被阻断。做到这些，你得到的是可追溯的采购判断，而不是一句"应该没问题"。
+
+## 相关条目
+
+进一步对照：[[glossary:public-domain]]、[[glossary:music-copyright]]、[[glossary:sample-clearance]]。
 :::
 
 ::: en
@@ -153,4 +161,8 @@ The tool was usable for the project, but material with unclear performer consent
 ## Exercise and acceptance criteria
 
 Pick a generation tool you use, write an inquiry with the four questions and organise the answers into a six-item checklist. Submit the inquiry, answer snapshots, checklist and one blocking decision. Pass when categories and dates have a clear result or are marked pending; filtering and opt-out have a link and date; input use can be disabled with impacts recorded; commercial scope includes territory and channels; the terms snapshot has a version date; and at least one item is blocked for being unknown. Then you have a traceable procurement judgement rather than a confident guess.
+
+## Related entries
+
+See also: [[glossary:public-domain]], [[glossary:music-copyright]], [[glossary:sample-clearance]].
 :::

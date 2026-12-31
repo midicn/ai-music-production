@@ -22,8 +22,11 @@ instances:
 sources:
   - 通行配器教材所述音域、移调与平衡原则，用于事实核对，未引用原文
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Instrumentation".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Principles%20of%20Instrumental%20Combination · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +94,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：给两件乐器写四小节组合，标出主线、让路方式与间距。验收：满足三条准则中的至少两条。练习二：把同度改成三度或六度后听，写出清晰度的变化。验收：能用间距解释。练习三：听一段层次混乱的录音，列出先查的三项。验收：主线、频段、节奏顺序排在换音色之前。三项全过，你就能把组合写成可核查的关系表；关系写清后，换一批乐器也能照表复现，这比反复试音色省时间。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:spacing]]、[[glossary:doubling]]、[[instrument:bassoon]]。
 :::
 
 ::: en
@@ -159,4 +166,8 @@ Case one, the First Brandenburg Concerto: three oboes, bassoon, two horns and st
 ## Exercises and acceptance criteria
 
 Exercise one: write four bars for two instruments, marking the lead, the yielding method and the spacing. Pass: at least two of the three rules are met. Exercise two: change a unison to a third or a sixth and write what changes in clarity. Pass: you explain it through spacing. Exercise three: hear a muddled passage and list the first three checks. Pass: lead, band and rhythm come before changing timbre. Pass all three and you can write combination as a checkable relationship table; once the relationships are written, another set of instruments can reproduce them from the table, which is faster than trying colours repeatedly.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:spacing]], [[glossary:doubling]], [[instrument:bassoon]].
 :::

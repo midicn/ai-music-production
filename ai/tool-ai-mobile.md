@@ -26,6 +26,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "移动端工具要核对机型、导出路径和监听延迟，并在设备上实测；音乐能播放并不证明手机可以无延迟跟录或把可编辑工程完整迁移。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -74,6 +78,10 @@ example_basis: "移动端工具要核对机型、导出路径和监听延迟，�
 
 ## 练习与验收标准
 用手机完成一段三十秒草稿并迁移到桌面，交付草稿音频、导出设置记录、授权摘录与备份文件清单。验收标准是：已实测延迟与麦克风；导出为未压缩格式；循环与生成内容商用范围已核对；分轨与 MIDI 已备份；桌面精修后平衡重新确认。相关条目见 [调用成本与配额](../ai-api-cost-map/)。
+
+## 相关条目
+
+进一步对照：[[glossary:latency]]、[[glossary:microphone]]、[[glossary:headphone-mix]]、[[glossary:loudness-normalization]]。
 :::
 
 ::: en
@@ -122,4 +130,8 @@ An eight-bar hum is captured on a headset mic during the commute, four bars of h
 
 ## Exercise and acceptance criteria
 Finish a thirty-second sketch on a phone and migrate it to a desktop. Submit the sketch audio, an export-setting record, a licence extract and a backup file list. Pass when latency and mic were measured, export is uncompressed, commercial scope of loops and generated content was checked, stems and MIDI were backed up, and the balance was rechecked after desktop refinement. See [API cost and quotas](../ai-api-cost-map/).
+
+## Related entries
+
+See also: [[glossary:latency]], [[glossary:microphone]], [[glossary:headphone-mix]], [[glossary:loudness-normalization]].
 :::

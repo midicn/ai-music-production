@@ -24,8 +24,11 @@ sources:
   - Walter Piston, Orchestration（W. W. Norton）关于人声与伴奏平衡的章节
   - The New Grove Dictionary of Music and Musicians 中 art song 与 accompaniment 条目
   - Bobby Owsinski, The Mixing Engineer's Handbook 关于人声与伴奏频段分配的章节
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Arranging%20Around%20a%20Vocal · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -94,6 +97,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习从一首带主唱的短曲开始，按上面的五步做一遍，然后自检。验收标准有三条：把主唱独轨与混音后的人声交替播放，副歌里每个字头都能辨出；逐条静音伴奏声部，确认没有任何一层与人声在同一音区长时间密集齐奏；主歌、预副歌、副歌三段各自听一遍，能指出哪一层进了、哪一层撤了。三条都过，说明让位发生在编曲而非混音。若某条不过，回到对应步骤重做，不要靠整体提升人声音量掩盖。
+
+## 相关条目
+
+进一步对照：[[glossary:tessitura]]、[[glossary:voicing]]、[[glossary:doubling]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -162,4 +169,8 @@ Three failures cover most of it, and the checks should run in order. First, buri
 ## Practice and acceptance criteria
 
 Practise on one short song with a lead vocal, work through the five steps, then self-check. Acceptance has three conditions: alternate the solo vocal track with the mixed vocal and confirm every consonant in the chorus is legible; mute each backing part in turn and confirm none shares a dense, sustained register with the voice; listen to verse, pre-chorus and chorus separately and name which layer entered and which left. If all three hold, the yielding happened at the arranging stage. If one fails, return to that step rather than masking the problem by raising the overall vocal level.
+
+## Related entries
+
+See also: [[glossary:tessitura]], [[glossary:voicing]], [[glossary:doubling]], [[instrument:voice]].
 :::

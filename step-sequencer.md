@@ -21,8 +21,11 @@ instances:
 sources:
   - 步进音序的格子模型与连步用法；鼓机与音序软件说明是主要依据。
   - 步长、重音与概率触发的参数范围——依据来自电子音乐制作惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Step%20Sequencer · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +89,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：用十六格写一段鼓型，标出重音在第几步。验收：能数出十六格并听出重音位置。练习二：改一次速度，检查步距是否仍按拍走。验收：能说明按秒计时的后果。练习三：关掉踩镲听骨架，再打开检查密度。验收：能判断骨架是否成立，且密度没有盖过人声。三项全过，才算把步进当成可以精确重复的写法，而不是一个电子音色。
+
+## 相关条目
+
+进一步对照：[[instrument:sequencer]]、[[glossary:sequence]]、[[glossary:tempo]]。
 :::
 
 ::: en
@@ -149,4 +156,8 @@ Case one, groove-000000: this funk drum pattern is laid out across sixteen steps
 
 ## Exercises and acceptance criteria
 Exercise one: write a drum pattern in sixteen cells and mark which step carries the accent. Pass: you can count sixteen cells and hear the accent's position. Exercise two: change the tempo once and check that step spacing still follows beats. Pass: you can explain what second-based timing would do. Exercise three: mute the hats to hear the skeleton, then restore them and check density. Pass: you can judge whether the skeleton holds and whether density crowds the vocal. Pass all three and you have treated the step sequencer as a way of writing precise repetition rather than an electronic sound.
+
+## Related entries
+
+See also: [[instrument:sequencer]], [[glossary:sequence]], [[glossary:tempo]].
 :::

@@ -22,8 +22,11 @@ instances:
 sources:
   - Gordon Reid, Sound On Sound Synth Secrets.
   - Curtis Roads, The Computer Music Tutorial.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20ADSR%20Envelope · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -93,6 +96,10 @@ updated: 2026-12-18
 练习三：找一个尾音被截断的预设，只调释放与复音相关设置去修正。验收标准是能说明尾音是被截断还是自然结束，并给出修正前后的一句对比。
 
 练习四：在同一音色上分别做出音头独立与音头融入持续两种效果，写出衰减时间的差别。验收标准是能用音头是否被单独听见作为判断依据，而不是只写毫秒数。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:velocity]]、[[instrument:organ]]、[[period:modern]]。
 :::
 
 ::: en
@@ -163,4 +170,8 @@ Exercise two: compare bells and organ on oga-000143 and describe in words what h
 Exercise three: find a preset whose tail is cut off and fix it using release and polyphony settings only. The acceptance criterion is stating whether the tail was truncated or ended naturally, plus one sentence of comparison before and after.
 
 Exercise four: on one patch make two versions, one with a separate attack and one where the attack merges into sustain, and write down the difference in decay time. The acceptance criterion is using whether the attack is heard on its own as evidence, rather than only listing milliseconds.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:velocity]], [[instrument:organ]], [[period:modern]].
 :::

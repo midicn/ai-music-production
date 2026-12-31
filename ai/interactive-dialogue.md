@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论对白触发与音乐让位，需要在实际事件、路由与侧链处理中检查响应；无对白轨的固定 MIDI 不能证明 ducking 或状态切换正确，因此用可核查的状态表、操作步骤与自绘图说明，不以曲目试听或合成音作证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +89,10 @@ example_basis: "本页讨论对白触发与音乐让位，需要在实际事件�
 ## 练习与验收标准
 
 设计一个含探索、对话、战斗三态的六十秒场景，写出状态表并设置 ducking，交付参数记录、切换点表与一次试听结论。验收标准是：状态表含职责与切换方式；ducking 写明分贝数、频段、启动与释放；切换点落在小节线或有不断层；对白前留半拍、结束后等一到两秒；合成对白按六项清单核验且无阻断项；失败能归到触发、参数、接缝或授权中的一类。做到这些，台词才真的清楚，而不是把音乐拧小了事。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:loudness-normalization]]、[[glossary:cue]]。
 :::
 
 ::: en
@@ -151,4 +159,8 @@ Record tool capability in three categories: official statements come from engine
 ## Exercise and acceptance criteria
 
 Design a sixty-second scene with exploration, conversation and combat states, write the state table and set up ducking, then submit a parameter record, a transition-point table and a listening verdict. Pass when the state table gives each state's job and transition; ducking states decibels, band, attack and release; transitions land on bar lines or keep a continuous layer; half a beat precedes dialogue and one to two seconds follow it; synthetic dialogue passes the six checks with no blocker; and every failure is classified as a trigger, parameter, seam or rights problem. Then the line is genuinely clear, not just accompanied by quieter music.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:loudness-normalization]], [[glossary:cue]].
 :::

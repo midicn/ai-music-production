@@ -24,6 +24,10 @@ sources:
   - https://help.apple.com/itc/videoaudioassetguide/en.lproj/static.html
   - https://podcasters.apple.com/support/893-audio-requirements
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -118,6 +122,10 @@ QC 报告绑定实际交付文件，而不是 DAW 里的预览。除了无损母
 ## 十、回到可核验的资料
 
 测量算法与交付要求分层核对：ITU-R BS.1770-5 负责测量，EBU R128 负责播送目标，Spotify 帮助页说明其播放与母带建议，Apple 的素材指南与播客规范分别约束不同交付族。正文没有把其中任何一个数字写成所有音乐的通用目标。引用时记录标准版本、页面标题和核对日；平台更新后重新验证，不沿用旧截图或二手汇总。
+
+## 相关条目
+
+进一步对照：[[glossary:lufs]]、[[glossary:true-peak]]、[[glossary:loudness-normalization]]。
 :::
 
 ::: en
@@ -212,4 +220,8 @@ The browser-synthesized phrase below is only a prompt for noticing accents and s
 ## 10. Return to verifiable sources
 
 Keep measurement and delivery requirements separate. ITU-R BS.1770-5 defines measurement, EBU R128 defines broadcast targets, Spotify’s help page explains its playback and mastering guidance, and Apple’s asset guide and podcast specification govern different delivery families. None of their numbers is presented here as a universal goal for all music. Record standard version, page title and verification date when citing them; recheck platform changes rather than reusing an old screenshot or secondary summary.
+
+## Related entries
+
+See also: [[glossary:lufs]], [[glossary:true-peak]], [[glossary:loudness-normalization]].
 :::

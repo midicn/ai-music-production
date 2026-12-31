@@ -20,8 +20,11 @@ instances:
 sources:
   - WAV、AIFF、FLAC 的容器与编码结构，参考格式公开规范。
   - 有损编码在低码率下的表现；公开听测资料是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Audio%20File%20Formats · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

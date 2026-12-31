@@ -24,8 +24,11 @@ sources:
   - Katz, Bob，Mastering Audio（Focal Press）— 黑胶预母带、刻片电平与低频处理章节。
   - AES（Audio Engineering Society）关于黑胶刻片与纹槽几何的公开论文 — 刻片头运动与高频过热的依据。
   - RIAA 均衡曲线（Recording Industry Association of America）— 刻片与回放的低频补偿口径。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Vinyl%20Cutting · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -100,6 +103,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：为一面专辑排曲序并算出时长。验收：能说明超过容量时为什么先决定拆面或删曲。练习二：检查一条低频密集轨的相位。验收：能判断何时该把一百赫兹以下收成单声道。练习三：把流媒体母带与黑胶预母带对齐响度后对照。验收：能指出动态与峰值余量的差别，而不是只说哪个更响。练习四：听一张试刻的每面最后一首内圈。验收：能说出内圈失真该从曲序还是母带去找原因。四项全过，才说明你能把黑胶当成有物理边界的交付流程，而不是换一种文件格式。
+
+## 相关条目
+
+进一步对照：[[glossary:headroom]]、[[glossary:lufs]]、[[glossary:limiter]]、[[glossary:phase]]。
 :::
 
 ::: en
@@ -174,4 +181,8 @@ Case one: the dense timpani and low strings of Beethoven's Fifth. Start by check
 ## Exercises and acceptance criteria
 
 Exercise one: sequence one side of a record and calculate its timing. Pass: you can say why a side over capacity forces a split or a drop before cutting. Exercise two: check the phase of a low-end-heavy track. Pass: you can say when below a hundred hertz should be summed. Exercise three: compare a streaming master and a vinyl pre-master at matched loudness. Pass: you can name the difference in dynamics and peak margin rather than just which is louder. Exercise four: listen to the inner groove of the last track on each side of a test cut. Pass: you can say whether to look at the running order or the master. Pass all four and you can treat vinyl as a delivery process with physical boundaries rather than another file format.
+
+## Related entries
+
+See also: [[glossary:headroom]], [[glossary:lufs]], [[glossary:limiter]], [[glossary:phase]].
 :::

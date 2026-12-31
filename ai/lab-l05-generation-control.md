@@ -18,6 +18,10 @@ sources:
   - https://github.com/ace-step/ACE-Step
   - https://github.com/Stability-AI/stable-audio-tools
 updated: "2026-12-17"
+reviewed_on: 2026-12-17
+next_review: 2027-06-15
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -23,7 +23,6 @@ instances:
 sources:
   - 均衡、压缩与混响的参数分工；音频工程教材是主要依据。
   - 插件的授权、格式与过采样做法——依据来自厂商公开文档。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Choosing%20Plug-ins%20by%20Task · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: guide
 tool_vendor: —
 tool_form: 流程
@@ -32,6 +31,10 @@ tool_price: 不适用
 tool_jobs: [选型, 混音]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

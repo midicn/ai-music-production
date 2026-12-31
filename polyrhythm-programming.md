@@ -24,8 +24,11 @@ sources:
   - Peter Magadini, Polyrhythms — The Musician's Guide（教材）
   - Toussaint, The Geometry of Musical Rhythm（节奏结构教材）
   - Ableton Live 用户手册，网格分辨率与连音符（软件文档）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Programming%20Polyrhythms%3A%20Three%20Against%20Four%20and%20Layered%20Counterpoint · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -101,6 +104,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：用十二格画出 3 对 4 的两层，并回听。验收：能说明三的那层每隔四格、四的那层每隔三格落一次，并在第十二格重合。练习二：在 atepp-001261 上分别单独听右手与左手，再合起来听。验收：能指出哪一层负责锚点，并说明为什么先分开再合起来。练习三：在 atepp-000492 上用六格公共网格重做一次。验收：能说明 3 对 2 为何比 5 对 4 更容易听清，并给出判断比例复杂程度的依据。练习四：在 abcmisc-000743 上按 2+2+2+3 分组画格。验收：能说明三拍组与二拍组如何在小节内交错，而不把配器差异当成节奏对位。四项全过，才说明你能把复节奏编程当成可核查的编写决定。
+
+## 相关条目
+
+进一步对照：[[glossary:polyrhythm]]、[[glossary:cross-rhythm]]、[[glossary:hemiola]]、[[glossary:tuplet]]。
 :::
 
 ::: en
@@ -177,4 +184,8 @@ Case one, Chopin's "Fantaisie-Impromptu", right-hand sixteenths against left-han
 ## Exercises and acceptance criteria
 
 Exercise one: draw two layers of three against four on twelve steps and listen. Pass: you can say the three layer lands every four steps, the four layer every three, and they realign at the twelfth. Exercise two: hear the right and left hands alone and then together in atepp-001261. Pass: you can name the anchoring layer and explain why you hear alone before together. Exercise three: redo three against two on six steps in atepp-000492. Pass: you can say why 3 against 2 is easier to hear than 5 against 4 and give a criterion for complexity. Exercise four: draw 2+2+2+3 groups in abcmisc-000743. Pass: you can explain how three-beat and two-beat groups interleave in one bar without mistaking orchestration for counterpoint. Pass all four and you can treat polyrhythm programming as a checkable writing decision.
+
+## Related entries
+
+See also: [[glossary:polyrhythm]], [[glossary:cross-rhythm]], [[glossary:hemiola]], [[glossary:tuplet]].
 :::

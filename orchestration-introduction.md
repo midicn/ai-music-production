@@ -22,8 +22,11 @@ instances:
 sources:
   - 通行配器教材所述音域、移调与平衡原则，用于事实核对，未引用原文
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Orchestration".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Introduction%20to%20Orchestration · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -105,6 +108,10 @@ updated: 2026-12-18
 练习三：找出一段两条线互相掩蔽的乐句，用错开八度与简化其中一方各改一次。验收标准是能听出哪种改法更清楚，并解释原因。
 
 练习四：在 mutopia-000497 里核对定音鼓的进入点。验收标准是能说明重音层怎样不与旋律抢线条，并指出删掉它之后失去的是什么。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:register]]、[[glossary:score]]、[[instrument:french-horn]]。
 :::
 
 ::: en
@@ -187,4 +194,8 @@ Exercise two: split one of your piano passages into three roles and list two can
 Exercise three: find a passage where two lines mask each other and revise it once by octave shift and once by simplification. The acceptance criterion is hearing which remedy clears the texture better and saying why.
 
 Exercise four: check the timpani entry in mutopia-000497. The acceptance criterion is explaining how the accent layer avoids competing with the melody and what is lost if it is removed.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:register]], [[glossary:score]], [[instrument:french-horn]].
 :::

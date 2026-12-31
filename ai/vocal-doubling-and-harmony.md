@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "叠录与和声需比较真实声部的时间、音高和声道关系，并检查单声道求和；现成音乐播放不能区分真实重唱、复制延迟与生成声部。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +91,10 @@ example_basis: "叠录与和声需比较真实声部的时间、音高和声道�
 ## 练习与验收标准
 
 选一条八小节人声，做一条主唱、两条 double 和一条三度和声，逐层做单声道检查并写一张层次表。交付工程、单声道记录与最终 A/B 结论。验收标准是：主唱居中无宽度；double 有延迟、失谐与电平记录；和声优先三度六度且无小二度碰撞；每加一层都有单声道结果；塌陷层被删除而不是被掩盖；A/B 已做响度对齐。做到这些，你得到的是一条更厚的旋律，而不是一团互相打架的声音。
+
+## 相关条目
+
+进一步对照：[[glossary:doubling]]、[[glossary:phase-check]]、[[glossary:voicing]]。
 :::
 
 ::: en
@@ -155,4 +163,8 @@ Thickness came from two doubles plus one harmony; the third double was deleted, 
 ## Exercise and acceptance criteria
 
 Take an eight-bar vocal, build one lead, two doubles and a third-above harmony, run a mono check after each layer and write a layer sheet. Submit the session, mono record and final A/B conclusion. Pass when the lead is centred with no width; delays, detune and levels are recorded for doubles; harmony uses thirds and sixths with no minor-second collision; every layer has a mono result; collapsed layers were deleted rather than masked; and A/B was loudness-matched. Then you have one thicker melody, not a set of parts fighting each other.
+
+## Related entries
+
+See also: [[glossary:doubling]], [[glossary:phase-check]], [[glossary:voicing]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - 冻结与离线渲染的差别（DAW 文档）。
   - 导出位深、余量与尾音检查的做法，参考数字音频工程教材。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Freeze%20and%20Render · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -98,6 +101,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 找一个含三条以上插件链的工程，冻结其中一条，做冻结前后 A/B 并记录三处听感差异；再渲染一段三十秒的片段，核对长度、尾音与采样率。验收标准：A/B 中音乐性无差别；侧链与发送在冻结前后保持一致；成品长度与工程一致且峰值有余量；解冻后插件链与自动化完整恢复。若任一项失败，先查依赖与设置，再考虑工具问题。练习测的是流程可控，不是速度。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:bit-depth]]、[[glossary:stems]]。
 :::
 
 ::: en
@@ -173,4 +180,8 @@ A/B around the freeze and listen to three things. First, the transient: the harp
 ## Exercises and acceptance criteria
 
 Take a session with at least three plug-in chains, freeze one, A/B it and note differences in the three listening areas; then render a thirty-second excerpt and check length, tail and sample rate. Acceptance criteria: no musical difference in A/B; side-chain and sends unchanged across the freeze; deliverable length matches the session with headroom to spare; unfreezing restores the full chain and automation. If any item fails, inspect dependencies and settings before blaming the tool. The exercise tests a controllable process, not speed.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:bit-depth]], [[glossary:stems]].
 :::

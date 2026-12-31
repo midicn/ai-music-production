@@ -21,8 +21,11 @@ instances:
 sources:
   - MIDI 力度与音源响度、音色的映射关系，对照 MIDI 规范整理。
   - 人性化时差与力度范围的操作惯例（数字音频工作流惯例）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Velocity%20and%20Humanising · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -94,6 +97,10 @@ MIDI 力度是 1 到 127 的整数，音源把它映射为响度与音色亮度�
 ## 练习与验收标准
 
 练习一：给一段程序化和弦画力度曲线，让旋律浮出。验收：不看数值也能听出旋律比伴奏重。练习二：把同一鼓型分别先量化后人性化、先人性化后量化。验收：能说出微差在哪一次被吸回去。练习三：给同一和弦做四次重复，比较强弱走向。验收：走向一致，随机没有盖住重音。练习四：把时差从起点值逐步拉大。验收：能指出从哪一刻起齐奏散掉，并把范围收回。四项全过，才说明你能把力度与人性化当成有逻辑的演奏设计，而不是一层随机噪声。
+
+## 相关条目
+
+进一步对照：[[glossary:velocity]]、[[glossary:midi-protocol]]、[[glossary:daw]]。
 :::
 
 ::: en
@@ -165,4 +172,8 @@ Case one: the Goldberg aria has a clear hierarchy between melody and accompanime
 ## Exercises and acceptance criteria
 
 Exercise one: draw a velocity curve on a programmed chord so the melody floats. Pass: you can hear the melody outweigh the accompaniment without looking at numbers. Exercise two: quantise then humanise one groove, and humanise then quantise another. Pass: you can say which pass pulled the offsets back in. Exercise three: repeat one chord four times and compare the weight pattern. Pass: the pattern stays consistent and randomness has not covered the accents. Exercise four: widen the offsets from the starting value step by step. Pass: you can name the point where the unison falls apart and bring the range back. Pass all four and you can treat velocity and humanising as a designed performance rather than a layer of random noise.
+
+## Related entries
+
+See also: [[glossary:velocity]], [[glossary:midi-protocol]], [[glossary:daw]].
 :::

@@ -22,7 +22,6 @@ instances:
 sources:
   - 播客片头长度、口播落点与纯音乐版的交付做法；播客制作惯例是主要依据。
   - 播客响度与真峰值目标——依据来自播交流程。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=A%20Podcast%20Intro · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: guide
 tool_vendor: —
 tool_form: 流程
@@ -31,6 +30,10 @@ tool_price: 不适用
 tool_jobs: [流程]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -97,6 +100,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：为一条十到二十秒的片头写出节目名落在哪一拍。验收：落在重拍或留白上。练习二：从同一工程导出口播版与纯音乐版。验收：两版等长、同起点，响度差不超过 1 LU。练习三：用手机外放听第一句口播并核对结尾。验收：字头清楚，结尾两拍内收住。三项全过，才说明你把播客片头当成了一张可核查的验收表。
+
+## 相关条目
+
+进一步对照：[[glossary:loudness-normalization]]、[[instrument:polysynth]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ Case one, the name on an accent. Starting point: a three-note motif whose third 
 ## Exercises and acceptance criteria
 
 Exercise one: write which beat carries the show name in a ten-to-twenty-second intro. Pass: it lands on an accent or in a gap. Exercise two: export a voiced and an instrumental version from one session. Pass: equal length, same start, and no more than 1 LU apart. Exercise three: listen to the first spoken line on a phone speaker and check the ending. Pass: consonants are clear and the ending closes within two beats. Pass all three and you are reading a podcast intro as a checkable acceptance table.
+
+## Related entries
+
+See also: [[glossary:loudness-normalization]], [[instrument:polysynth]].
 :::

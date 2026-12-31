@@ -20,6 +20,10 @@ sources:
 example_mode: "references"
 example_basis: "本页用固定任务、填写记录与可复核的算式作证据，不以曲目试听或合成器演示推断成本；单价与档位按核验日快照填写，不承诺长期不变。"
 updated: "2026-11-29"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

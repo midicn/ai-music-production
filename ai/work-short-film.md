@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "短片配乐须对照锁定画面的时间码、cue 表与接收方混音规范验收；离开画面播放音乐不能验证逐帧同步，也不能代表电影节版与网络版都合格，证据只取画面、规范与自绘时间线。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -80,6 +84,10 @@ example_basis: "短片配乐须对照锁定画面的时间码、cue 表与接收
 ## 练习与验收标准
 
 为一支短片做六段 cue，交付电影节版、网络版、分轨、cue 表与授权文件。验收标准是：每段 cue 起止与时间码误差不超过一帧；对白段音乐低于对白至少 6 dB、字头清楚且单声道不抵消；全片最响与最轻段差不少于 12 dB；电影节版 -23 LUFS、网络版 -14 LUFS、真峰值不高于 -1 dBTP；分轨、cue 表与授权文件齐全且覆盖报名、展映与线上发行；每份文件写片名与版本号。做到这些，你交付的是能直接进后期的配乐，而不是一段脱离画面的音乐。
+
+## 相关条目
+
+进一步对照：[[glossary:cue]]、[[glossary:sync-license]]、[[glossary:dynamics]]。
 :::
 
 ::: en
@@ -141,4 +149,8 @@ Figures are a teaching example from an editor-tested workflow; the receiving par
 ## Exercise and acceptance criteria
 
 Score six cues for a short film and deliver a festival version, an online version, stems, a cue sheet and a licence note. Pass when every cue starts and ends within one frame of its timecode; under dialogue music sits at least 6 dB below speech with clear consonants and no phase loss in mono; the loudest and quietest passages differ by at least 12 dB; the festival version is -23 LUFS and the online version -14 LUFS with true peak no higher than -1 dBTP; stems, cue sheet and licence are complete and cover submission, screenings and online release; and every file carries the film title and version. Then you have a score ready for post, not music detached from picture.
+
+## Related entries
+
+See also: [[glossary:cue]], [[glossary:sync-license]], [[glossary:dynamics]].
 :::

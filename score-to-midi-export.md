@@ -23,8 +23,11 @@ instances:
 sources:
   - MIDI 1.0 规范中音符、速度与控制器消息的定义（MMA 公开规范）。
   - 制谱软件导出 MIDI 的反复、装饰音与力度选项，参考公开文档。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Exporting%20MIDI%20from%20a%20Score · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -109,6 +112,10 @@ MIDI 能保留所有记号；音色选对就等于还原；量化越细越忠实
 练习三：导出一段含装饰音与反复的乐谱，逐项核对展开次数与装饰音时值。验收标准是你能说明反复是否展开、装饰音占多少 tick，并把结论限定在这份谱面与这组设置。
 
 完成这三步后，面对一次谱面导出你应该先确认设置、再核对事件、最后才判断听感。如果第一反应是导入后听一下就够了，回到排查表从事件是否齐全那一行重新开始。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[glossary:tempo]]、[[glossary:velocity]]、[[glossary:rubato]]。
 :::
 
 ::: en
@@ -194,4 +201,8 @@ Exercise two: export a phrase with clear articulation using too fine a grid and 
 Exercise three: export a score with grace notes and repeats and check the unfold count and grace note ticks item by item. You pass when you can state whether repeats unfolded and how many ticks grace notes took, and limit the conclusion to this score and these settings.
 
 With these done, a score export should first prompt a settings check, then an event check, and only then a listening judgement. If your first move is to import and listen once, return to the check table and start at whether events are present.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[glossary:tempo]], [[glossary:velocity]], [[glossary:rubato]].
 :::

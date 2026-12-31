@@ -25,6 +25,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页介绍 Google 音乐生成研究与服务，证据来自官方模型页、模型卡与可复算的试用记录；普通 MIDI 不是相关模型输出，不能证明当前人声、长度或控制功能，故用核对表与自绘图而非曲目试听。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +95,10 @@ example_basis: "本页介绍 Google 音乐生成研究与服务，证据来自�
 ## 版本、许可与替代
 
 证据口径：官方声明只取官方模型页与模型卡的当前文字，编辑推断只给使用建议，本页不声称已对当前版本做实测；价格、许可与隐私状态核验日 2026-11-29。商用与再分发范围随产品与云服务条款变化，逐项核对，不从另一个产品推定；平台许可不等于著作权，也不等于不侵权。替代与比较可参考 [模型卡怎么读](../model-cards/) 和 [按任务选工具](../choosing-a-tool/)；需要更像草稿机的整曲可看 [DiffRhythm](../model-diffrhythm/)。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[instrument:violin]]、[[period:contemporary]]。
 :::
 
 ::: en
@@ -157,4 +165,8 @@ Take a fictional fifteen-second short film, write one fixed brief, generate thre
 ## Version, licence and alternatives
 
 Evidence key: official statements here are limited to current official model pages and cards, editorial inferences are advice only, and no fresh hands-on test of the current version is claimed; price, licence and privacy states were verified on 2026-11-28. Commercial and redistribution scope changes with product and cloud terms, so check item by item and infer nothing from another product; a platform licence is not copyright ownership and not a guarantee of non-infringement. For route comparison see [how to read a model card](../model-cards/) and [choose by task](../choosing-a-tool/); for a faster sketch-style full song see [DiffRhythm](../model-diffrhythm/).
+
+## Related entries
+
+See also: [[glossary:timbre]], [[instrument:violin]], [[period:contemporary]].
 :::

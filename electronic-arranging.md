@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Electronic Music（Oxford University Press），用于核对电子音色与分层概念
   - Curtis Roads, The Computer Music Tutorial（MIT Press, 1996），用于核对循环、滤波与电平操作
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Electronic%20Arranging · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -83,6 +86,10 @@ updated: 2026-12-18
 每次练习存两份对照：一份只有鼓与贝斯，一份是完整两段循环，都从第一拍对齐。先听骨架版确认低频没有多件乐器重叠，再听完整版数一数每八小节改了哪一层。把滤波截止的自动化曲线截图随工程存档，下一轮按图核对，避免凭记忆说不清段落是怎么做出来的。
 
 复核时把每八小节一行写进表格，列出该段改了哪一层：加铺底、换滤波或加打击，只记一项。回听时按表逐段核对，若某一段表里没写改动而听起来有变化，说明有别的参数被误改，回到该段检查自动化。把滤波曲线与层表一起归档，下一轮按表复盘，不必凭记忆重做。每次只改一项，改完隔一天再听，段落差异仍清楚才算成立。另留一份没有滤波只有干声的对照版，与完成版交替播放，确认亮度变化来自滤波而不是音色本身换了。若干声版已经听起来不同，说明换错了音色，回到第一步重选。
+
+## 相关条目
+
+进一步对照：[[glossary:ostinato]]、[[glossary:timbre]]、[[instrument:polysynth]]、[[instrument:electronic-drums]]。
 :::
 
 ::: en
@@ -138,4 +145,8 @@ The first failure is that every section sounds the same, because loops keep stac
 ## Practice and acceptance criteria
 
 Practise with an eight-bar loop and make two sections using the five steps, then self-check against three conditions: solo the lead and hear brightness change as the filter opens and closes; solo the low end and confirm nothing but kick and sub occupies sub-bass for long; listen to the two sections with the screen hidden and name which layer entered and which left. If all three hold, section identity comes from layering and filtering. If one fails, return to that step and change layers and filtering rather than adding more notes.
+
+## Related entries
+
+See also: [[glossary:ostinato]], [[glossary:timbre]], [[instrument:polysynth]], [[instrument:electronic-drums]].
 :::

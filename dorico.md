@@ -23,7 +23,6 @@ instances:
 sources:
   - Dorico 的 Flow、Condensing 与 Engrave 模式，对照Steinberg 公开文档整理。
   - 总谱与分谱的版面规则（制谱与出版资料）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Dorico · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: notation
 tool_vendor: Steinberg
 tool_form: 桌面应用
@@ -32,6 +31,10 @@ tool_price: 买断
 tool_jobs: [制谱, 排版, 管弦乐, 影视配乐]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -117,6 +120,10 @@ Dorico 的目标不是把音符画上去，而是让一份总谱在改过十次�
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["G3","D4","A4","E5"],"label":"一条要被读成乐句的旋律","label_en":"One line that must read as a phrase","hint":"听四个音之间的连接，再想它在谱上要写成怎样的连线与分句","hint_en":"Hear how the four notes connect, then picture the slurs and phrasing on the page"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:score]]、[[glossary:full-score]]、[[glossary:clef]]。
 :::
 
 ::: en
@@ -202,4 +209,8 @@ Close with four sentences. What it is: the specific job this page helps with, no
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["G3","D4","A4","E5"],"label":"One line that must read as a phrase","label_en":"One line that must read as a phrase","hint":"Hear how the four notes connect, then picture the slurs and phrasing on the page","hint_en":"Hear how the four notes connect, then picture the slurs and phrasing on the page"}
 ```
+
+## Related entries
+
+See also: [[glossary:score]], [[glossary:full-score]], [[glossary:clef]].
 :::

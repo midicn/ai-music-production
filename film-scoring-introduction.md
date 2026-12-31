@@ -21,8 +21,11 @@ instances:
 sources:
   - Kalinak, Kathryn，Film Music — A Very Short Introduction（Oxford University Press）— 配乐功能与工业流程章节核对，未引用
   - Grove Music Online 的 Film music 条目 — 早期配乐与戏剧配乐的渊源核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Introduction%20to%20Film%20Scoring · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -98,6 +101,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 取一段无声短片，先写三处音乐：一处同步、一处对位、一处留白。然后逐处静音，记录画面是否少了信息。验收标准：每处都能用一句话说清画面缺什么；动机在正反两种语境下都能成立；至少一处留白保持到成片；没有任何一段是在重复旁白。若某项失败，回到剧本标注重做。练习的重点不是写出好听的旋律，而是让每一处音乐都有叙事理由。
+
+## 相关条目
+
+进一步对照：[[glossary:incidental-music]]、[[glossary:program-music]]、[[period:romantic]]。
 :::
 
 ::: en
@@ -173,4 +180,8 @@ Three layers. First, landing: do the accents coincide with the action, or delibe
 ## Exercises and acceptance criteria
 
 Take a silent scene and write three cues: one synchronized, one contrapuntal, one silence. Mute each in turn and record whether the image lost information. Acceptance criteria: each cue has a one-sentence account of what the picture lacks; the motive works in both positive and negative contexts; at least one silence survives into the final cut; no cue duplicates narration. If any item fails, go back to the script marks. The point is not a beautiful melody but a narrative reason for every cue.
+
+## Related entries
+
+See also: [[glossary:incidental-music]], [[glossary:program-music]], [[period:romantic]].
 :::

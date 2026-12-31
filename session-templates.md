@@ -21,8 +21,11 @@ instances:
 sources:
   - 工程模板的组成与保存方式——依据来自 DAW 文档。
   - 模板中的路由、监听与导出设置，对照音乐制作工作流惯例整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Session%20Templates · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -107,6 +110,10 @@ updated: 2026-12-18
 练习三：清理一份用了半年的模板，删除不再用的插件与轨道后重新新建工程验证。验收标准是启动更快、设置仍按预期继承，且你没有为一次性项目保留骨架。
 
 完成这三步后，面对新项目你应该先选对模板，再验证设置，最后才开工。如果第一反应是为每个项目新建一个模板，回到排查表从模板是否含素材那一行重新开始。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:bus]]、[[glossary:stems]]。
 :::
 
 ::: en
@@ -192,4 +199,8 @@ Exercise two: play the same electric-piano phrase in an empty project and in the
 Exercise three: clean a template that has been in use for months, then create a new session to verify. You pass when startup is faster, settings inherit correctly and you kept no skeleton for a one-off project.
 
 With these done, a new project should first prompt choosing the right template, then verifying settings, and only then starting work. If your first move is to create a new template for every project, return to the check table and start at whether the template holds material.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:bus]], [[glossary:stems]].
 :::

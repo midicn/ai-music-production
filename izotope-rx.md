@@ -31,6 +31,10 @@ sources:
   - iZotope 官方产品页的模块与独立应用说明（公开资料）。
   - 谱减降噪、去嗡与去咔嗒的常见做法，参考修复惯例。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -112,6 +116,10 @@ RX 的处理对象必须是获授权的实际录音，库里的曲目是音符�
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["G4","A4","B4","D5","B4","A4","G4"],"label":"弦乐音符参照","label_en":"String-note reference","hint":"这里没有带噪录音或RX处理。应使用获授权的实际录音，检查修复前后被保留和被损伤的细节。","hint_en":"There is no noisy recording or RX processing here. Use authorised actual recordings to assess detail retained or damaged by restoration."}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:noise-floor]]、[[glossary:transient-shaper]]、[[glossary:phase]]。
 :::
 
 ::: en
@@ -193,4 +201,8 @@ Close with four sentences. What it is: the specific job this page helps with, no
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["G4","A4","B4","D5","B4","A4","G4"],"label":"String-note reference","label_en":"String-note reference","hint":"There is no noisy recording or RX processing here. Use authorised actual recordings to assess detail retained or damaged by restoration.","hint_en":"There is no noisy recording or RX processing here. Use authorised actual recordings to assess detail retained or damaged by restoration."}
 ```
+
+## Related entries
+
+See also: [[glossary:noise-floor]], [[glossary:transient-shaper]], [[glossary:phase]].
 :::

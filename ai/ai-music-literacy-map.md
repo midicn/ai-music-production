@@ -21,6 +21,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "本页是术语速查，词义须按官方文档与具体入口核对；普通曲目试听不能定义术语边界，也不能证明某产品能力，因此以流程分组、定义与核验步骤为证据，不用曲目试听作证据。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

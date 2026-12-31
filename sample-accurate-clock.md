@@ -21,8 +21,11 @@ instances:
 sources:
   - 采样间隔与 MIDI 消息传输时间的换算；数字音频与 MIDI 规范是主要依据。
   - 叠层对齐与采样级淡化的做法——依据来自混音工程惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sample-Accurate%20Clock · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +94,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：叠两条相同底鼓，在对齐与错开几个采样时各听一次。验收：能说明发闷来自相位抵消而不是音色。练习二：在波形上放大第一个峰，做一次采样级对齐。验收：能指出对齐前后低频厚度的变化。练习三：分别改动采样率与缓冲区，判断它们是否改变 MIDI 时间精度。验收：能说明采样精度描述的是音频网格，不是所有输入。三项全过，才说明你能把采样精度当成可验证的对齐工具，而不是一个越高越好的数字。
+
+## 相关条目
+
+进一步对照：[[glossary:sample-rate]]、[[glossary:automation]]、[[glossary:midi-protocol]]。
 :::
 
 ::: en
@@ -159,4 +166,8 @@ Case one, groove-001104: a disco electronic kit with four-on-the-floor hits on t
 ## Exercises and acceptance criteria
 
 Exercise one: stack two identical kicks and listen aligned and a few samples apart. Pass: you can say that dullness comes from phase cancellation rather than timbre. Exercise two: zoom into the first peak in the waveform and perform a sample-level alignment. Pass: you can point out the change in low-end weight before and after. Exercise three: change the sample rate and the buffer separately and decide whether either changes MIDI timing precision. Pass: you can explain that sample accuracy describes the audio grid, not every input. Pass all three and you can treat sample accuracy as a verifiable alignment tool rather than a number that is always better when higher.
+
+## Related entries
+
+See also: [[glossary:sample-rate]], [[glossary:automation]], [[glossary:midi-protocol]].
 :::

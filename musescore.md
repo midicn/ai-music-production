@@ -24,7 +24,6 @@ instances:
 sources:
   - MuseScore Studio 的音符输入、谱表类型与导出格式，对照官方文档整理。
   - MuseScore.com 与桌面应用的服务边界（官方说明）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=MuseScore · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: notation
 tool_vendor: MuseScore
 tool_form: 桌面应用
@@ -33,6 +32,10 @@ tool_price: 免费
 tool_jobs: [制谱, 教学, 改编, 分谱]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -110,6 +113,10 @@ Dorico 的免费版功能受限，但版面能力更强，值得在正式出版�
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["E3","A3","C4","E4","A4"],"label":"六线谱上的一条分解和弦","label_en":"An arpeggio as it sits on a tab staff","hint":"听每个音的落点，再想它在六线谱上是第几弦第几品","hint_en":"Hear where each note lands, then picture the string and fret on a tab staff"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:tablature]]、[[glossary:lead-sheet]]、[[instrument:classical-guitar]]。
 :::
 
 ::: en
@@ -187,4 +194,8 @@ Judge actions, not claims. One: enter an eight-bar melody with key and time sign
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["E3","A3","C4","E4","A4"],"label":"六线谱上的一条分解和弦","label_en":"An arpeggio as it sits on a tab staff","hint":"听每个音的落点，再想它在六线谱上是第几弦第几品","hint_en":"Hear where each note lands, then picture the string and fret on a tab staff"}
 ```
+
+## Related entries
+
+See also: [[glossary:tablature]], [[glossary:lead-sheet]], [[instrument:classical-guitar]].
 :::

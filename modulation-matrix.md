@@ -22,8 +22,11 @@ instances:
 sources:
   - Gordon Reid, Sound On Sound Synth Secrets.
   - Curtis Roads, The Computer Music Tutorial.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Modulation%20Matrix · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +87,10 @@ updated: 2026-12-18
 ## 练习与验收标准：怎么听出来、哪里容易错
 
 练习从单条路由开始：只设 LFO 推截止，盲听后说出目标；再换成力度推截止，比较重音与轻音。第二步是负值练习：把深度取反，确认自己能在播放前预测运动方向。验收标准写具体：能说出常见源与目标各三类，能解释负深度的作用，能说明叠加为什么要留余量。哪里容易错，就错在把调制当效果器、忽略负深度、把源越多当越好；这三点说清，本条即达标。
+
+## 相关条目
+
+进一步对照：[[glossary:synthesizer]]、[[instrument:moog-modular]]、[[instrument:prophet-5]]、[[period:modern]]。
 :::
 
 ::: en
@@ -144,4 +151,8 @@ Work back by symptom: confirm the route exists before discussing depth and direc
 ## Exercises and acceptance: how to hear it and where it goes wrong
 
 Start with a single route: set only LFO to cutoff, name the destination blind, then swap to velocity to cutoff and compare loud against soft. Next, invert depth and predict the direction before playing. Acceptance is concrete: you can name three common sources and destinations, explain negative depth, and state why summing needs headroom. The places to go wrong are treating modulation as an effect, ignoring negative depth, and assuming more sources are better. Get those three right and this entry is learned.
+
+## Related entries
+
+See also: [[glossary:synthesizer]], [[instrument:moog-modular]], [[instrument:prophet-5]], [[period:modern]].
 :::

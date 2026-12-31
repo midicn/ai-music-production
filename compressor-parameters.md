@@ -22,8 +22,11 @@ instances:
 sources:
   - Giannoulis, Massberg and Reiss, Digital Dynamic Range Compressor Design, JAES 2012.
   - Huber and Runstein, Modern Recording Techniques, dynamics chapter.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Five%20Compressor%20Settings · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -105,6 +108,10 @@ updated: 2026-12-18
 练习三：把 9 dB 静态例子自己算一遍，再说明为什么真实启动阶段的读数不会严格等于 6 dB。验收标准是你能区分静态曲线算术与实际时间响应。
 
 完成这三步后，你应该能在不看预设的情况下，从旁通状态出发，用不超过六次调整得到可解释的设置。做不到时，回到排查表按顺序重来，不要继续叠加旋钮。
+
+## 相关条目
+
+进一步对照：[[glossary:compressor]]、[[glossary:sidechain]]、[[glossary:bus]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -187,4 +194,8 @@ Exercise two: hold ratio and knee fixed and use threshold alone to compress the 
 Exercise three: work through the 9 dB static example yourself, then explain why a real attack stage will not read exactly 6 dB. You pass when you can separate static curve arithmetic from actual time response.
 
 After these three, you should be able to start from bypass and reach an explainable setting in no more than six moves without looking at a preset. If you cannot, go back to the check table in order instead of stacking more controls.
+
+## Related entries
+
+See also: [[glossary:compressor]], [[glossary:sidechain]], [[glossary:bus]], [[instrument:drum-kit]].
 :::

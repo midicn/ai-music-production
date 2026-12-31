@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "种子与可复现性要连同模型版本、随机状态、设备及生成参数记录并重复运行；只播放一次结果无法证明相同输入能复现相同波形。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -83,6 +87,10 @@ example_basis: "种子与可复现性要连同模型版本、随机状态、设�
 ## 练习与验收标准
 
 选一个生成任务，交付两次运行的日志对照表、一份单变量复测记录，以及一条导出成可编辑资产的结论。验收标准是：日志含日期、工具版本、模型名、种子、步数、引导强度、时长、提示原文、参考文件与输出名；日志与采纳版放在同一目录；重生成一次只动一个变量；设备与批次长度已标注；服务无种子时有筛选记录；满意结果已导出为分轨或 MIDI；失败能归到版本、提示、设备、长度或服务更新中的一类。做到这些，你得到的是一组可核查的状态，而不是一个被神化的种子数字。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:midi-protocol]]、[[glossary:stems]]。
 :::
 
 ::: en
@@ -147,4 +155,8 @@ Record tool capability in three categories: official statements come from servic
 ## Exercise and acceptance criteria
 
 Take one generation task and submit a two-run log comparison, a single-variable retest record and a conclusion about exporting an editable asset. Pass when the log contains date, tool version, model name, seed, steps, guidance strength, duration, verbatim prompt, reference file and output name; the log sits with the accepted take; only one variable moved per regeneration; device and batch length are flagged; a selection record exists when no seed is offered; the liked result was exported as stems or MIDI; and each failure is classified as version, prompt, device, length or service update. Then you hold a set of checkable states rather than a deified seed number.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:midi-protocol]], [[glossary:stems]].
 :::

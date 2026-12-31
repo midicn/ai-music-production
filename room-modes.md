@@ -22,8 +22,11 @@ instances:
 sources:
   - Everest, F. Alton，Master Handbook of Acoustics（McGraw-Hill）— 房间模式章节核对，未引用
   - Newell, Philip，Recording Studio Design（Focal Press）— 小房间低频处理章节核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Room%20Modes%20and%20Standing%20Waves · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -90,6 +93,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：量房间尺寸并算出三个方向的轴向模式，列出最低的三个频率。验收：能说明频率与间距的关系。练习二：用扫频找出轰头的音，并在三个位置比较响度。验收：能说明响度变化来自位置，而不是音源。练习三：比较薄棉与厚陷阱的处理思路，判断哪种对几十赫兹有效。验收：能说明为什么薄棉无效、均衡难填谷。三项全过，才说明你能把驻波当成可估算、可验证的空间问题，而不是音箱的毛病。
+
+## 相关条目
+
+进一步对照：[[glossary:room-mode]]、[[glossary:bass-trap]]、[[glossary:room-treatment]]、[[instrument:double-bass]]。
 :::
 
 ::: en
@@ -157,4 +164,8 @@ Case one, cyberhymnal-000527: the bass line of the hymn "Veni Emmanuel" has sust
 ## Exercises and acceptance criteria
 
 Exercise one: measure the room, estimate axial modes in three directions and list the three lowest frequencies. Pass: you can explain the relation between frequency and spacing. Exercise two: use a sweep to find the booming note and compare its loudness at three positions. Pass: you can say the level change comes from position rather than the source. Exercise three: compare thin foam with a thick trap and decide which works at tens of hertz. Pass: you can explain why thin foam fails and why EQ rarely fills a null. Pass all three and you can treat standing waves as an estimable, verifiable spatial problem rather than a speaker fault.
+
+## Related entries
+
+See also: [[glossary:room-mode]], [[glossary:bass-trap]], [[glossary:room-treatment]], [[instrument:double-bass]].
 :::

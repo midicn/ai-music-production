@@ -21,8 +21,11 @@ instances:
 sources:
   - Bristow-Johnson, Cookbook Formulae for Audio EQ Biquad Filter Coefficients.
   - Udo Zölzer, DAFX.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Q%20of%20an%20EQ · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -104,6 +107,10 @@ Q 的排查顺序建议为：先确认滤波器类型，再确认增益量，最
 练习三：在一个窄切版本上找出尾音是否变长，再用宽 Q 重做一次。验收标准是你能区分幅度切削和时域振铃，不把后者当成前者导致的音质改善。
 
 完成这三步后，面对新的素材你应该先问要影响多宽的一段频谱，再决定 Q 的数值。如果第一反应仍是越高越精确，回到排查表从滤波器类型重新走一遍。
+
+## 相关条目
+
+进一步对照：[[glossary:eq]]、[[instrument:piano]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -186,4 +193,8 @@ Exercise two: use Q alone to make one resonance audible and then inaudible, and 
 Exercise three: on a narrow cut, find out whether the tail grew longer, then redo it with a wider Q. You pass when you can separate amplitude cutting from time-domain ringing and do not call the latter an improvement in tone.
 
 With these done, a new piece of material should first prompt the question of how wide a stretch you want to affect, and only then a Q value. If your first thought is still that higher is more precise, go back to the check table and start from filter type.
+
+## Related entries
+
+See also: [[glossary:eq]], [[instrument:piano]], [[instrument:voice]].
 :::

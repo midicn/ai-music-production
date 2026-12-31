@@ -24,8 +24,11 @@ sources:
   - MuseScore Studio Handbook，音符输入、分谱与导出章节（官方文档）。
   - Elaine Gould, Behind Bars, Faber，基础版面规则。
   - MusicXML 4.0 规范，跨软件交换的字段定义。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=A%20MuseScore%20Workflow · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -112,6 +115,10 @@ New Score 里选模板，再逐件加乐器；模板缺的声部手动补，别�
 练习三：按任务对照表检查一份谱的建谱、分谱、排版与交付。验收标准是能指出每一步最容易错在哪里，并给出排查动作。
 
 练习四：比较内置音源与 DAW 回放。验收标准是能说明内置音源适合校对还是成品，以及复杂总谱的边界在哪里。
+
+## 相关条目
+
+进一步对照：[[glossary:tablature]]、[[glossary:lead-sheet]]、[[instrument:classical-guitar]]。
 :::
 
 ::: en
@@ -198,4 +205,8 @@ Exercise two: set linked standard and tab staves on mutopia-000005 and edit one 
 Exercise three: check a score's creation, parts, layout and delivery against the task table. The acceptance criterion is naming each step's most likely error and its troubleshooting action.
 
 Exercise four: compare built-in playback with a DAW rendering. The acceptance criterion is saying whether built-in sounds suit proofing or a finished result and where the dense-score limit lies.
+
+## Related entries
+
+See also: [[glossary:tablature]], [[glossary:lead-sheet]], [[instrument:classical-guitar]].
 :::

@@ -24,7 +24,6 @@ sources:
   - 厂商公开的产品说明、平台与版本要求（2026-10 复核）。
   - 轨道、区域与工程结构的功能范围——依据来自官方文档与音频工程教材。
   - 插件格式与工程交换的限制，对照 DAW 文档整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Logic%20Pro · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
 tool_kind: daw
 tool_vendor: Apple
@@ -33,6 +32,10 @@ tool_platforms: [macOS, iPadOS]
 tool_price: 买断
 tool_jobs: [编曲, 录音, 混音, 母带, 影视配乐]
 tool_verified: 2026-10-30
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -110,6 +113,10 @@ tool_verified: 2026-10-30
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"h q q h q q","bpm":96,"label":"96 BPM 的二分与四分交替","label_en":"Alternating halves and quarters at 96 BPM","hint":"先听重音落在哪里，再想编曲里哪一层该跟着这个落点","hint_en":"Hear where the accents fall, then decide which layer should follow them"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:mastering]]、[[instrument:piano]]。
 :::
 
 ::: en
@@ -188,4 +195,8 @@ Judge actions, not claims. One: point to a recorded track, an instrument track a
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"h q q h q q","bpm":96,"label":"96 BPM 的二分与四分交替","label_en":"Alternating halves and quarters at 96 BPM","hint":"先听重音落在哪里，再想编曲里哪一层该跟着这个落点","hint_en":"Hear where the accents fall, then decide which layer should follow them"}
 ```
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:mastering]], [[instrument:piano]].
 :::

@@ -22,8 +22,11 @@ instances:
 sources:
   - Gordon Reid, Sound On Sound Synth Secrets.
   - Curtis Roads, The Computer Music Tutorial.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Introduction%20to%20Synthesis · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ updated: 2026-12-18
 练习三：用 oga-000286 的锯齿主音与合成贝斯，做一次只改截止的对照。验收标准是能描述高频退去的速度，而不是只说变闷。
 
 练习四：把一条信号链的三个参数各改一次，每次只改一个。验收标准是能把一处听感变化归因到具体参数；若归因不了，按上表检查是否同时动了其他参数。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:synthesizer]]、[[instrument:minimoog]]、[[period:modern]]。
 :::
 
 ::: en
@@ -169,4 +176,8 @@ Exercise two: compare the drawbar organ's additive harmonics with the tubular be
 Exercise three: on the saw lead and synth bass of oga-000286, run one comparison changing only the cutoff. The acceptance criterion is describing how fast the top disappears, not only saying "it got dull".
 
 Exercise four: change each of three parameters on one signal chain, one at a time. The acceptance criterion is attributing a change in sound to a specific parameter; if you cannot, check the table above for a second simultaneous edit.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:synthesizer]], [[instrument:minimoog]], [[period:modern]].
 :::

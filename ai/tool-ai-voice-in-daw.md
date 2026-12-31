@@ -26,6 +26,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "人声接入需核对宿主同步、音符与音素编辑以及渲染路径；播放现成歌声不能证明桥接插件能够同步，也不能代替声音模型授权核验。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -73,6 +77,10 @@ example_basis: "人声接入需核对宿主同步、音符与音素编辑以及�
 
 ## 练习与验收标准
 用合成人声做一条导唱并交付音素修改记录、表情曲线截图、授权摘录与混音对照。验收标准是：宿主同步已确认；音素逐字校对；表情按乐句调整；模型与引擎版本已记录；商用与署名范围已核对；发布级主唱已安排真人。相关条目见 [盲听测试](../blind-listening-tests/) 与 [调用成本与配额](../ai-api-cost-map/)。
+
+## 相关条目
+
+进一步对照：[[glossary:vibrato]]、[[glossary:portamento]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -120,4 +128,8 @@ In a Chinese guide vocal, rhotication and dense consonants blur; word-by-word ph
 
 ## Exercise and acceptance criteria
 Make a guide vocal with a synthetic voice and submit a phoneme-edit record, an expression-curve screenshot, a licence extract and a mix comparison. Pass when host sync was confirmed, phonemes were checked word by word, expression was drawn per phrase, model and engine versions were recorded, commercial and credit scope were checked, and a singer is booked for the release lead. See [blind listening tests](../blind-listening-tests/) and [API cost and quotas](../ai-api-cost-map/).
+
+## Related entries
+
+See also: [[glossary:vibrato]], [[glossary:portamento]], [[instrument:voice]].
 :::

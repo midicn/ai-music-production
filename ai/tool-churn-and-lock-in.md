@@ -22,6 +22,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页证据来自服务条款、导出文件与可复算的迁移检查；播放某条 MIDI 无法证明平台能导出、可迁移或备份仍在，因此不用曲目试听作证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -90,6 +94,10 @@ example_basis: "本页证据来自服务条款、导出文件与可复算的迁�
 ## 练习与验收标准
 
 选一个已完成的项目，导出平台实际提供的全部文件，写一张迁移检查表，并在另一台机器上做一次离线回放。交付清单、条款快照、校验值记录和对照结论。验收标准是：导出清单逐项写明有或没有；四项硬门各有结论；至少两份异地实体副本；离线回放完成且与参考混音对齐后比对；每项专有功能都有替代做法；没有把临时链接当备份。做到这些，你才真正拥有自己的作品。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:midi-protocol]]、[[glossary:stems]]。
 :::
 
 ::: en
@@ -158,4 +166,8 @@ The music is deliverable but not deeply editable, so later projects should reque
 ## Exercise and acceptance criteria
 
 Pick a finished project, export everything the platform actually provides, write a migration checklist and replay it offline on another machine. Submit the manifest, terms snapshot, checksum record and comparison conclusion. Pass when the manifest marks every item present or absent; all four gates have a verdict; at least two physical copies exist in different places; the offline replay was completed and compared after loudness matching; every proprietary feature has a replacement; and no temporary link was treated as a backup. Then you actually own the work.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:midi-protocol]], [[glossary:stems]].
 :::

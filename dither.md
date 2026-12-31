@@ -22,6 +22,10 @@ sources:
   - "https://downloads.izotope.com/docs/rx6/39-dither/index.html"
   - Lipschitz 与 Vanderkooy 关于抖动的公开论文.
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -107,6 +111,10 @@ updated: 2026-12-18
 练习四：确认一处抖动之后没有任何处理级。验收标准是你能在信号流里指出抖动的位置，并解释为什么限幅或增益不能再放到它后面。
 
 完成这些后，你应该能按交付场景决定抖动的开关、位置与整形档位。做不到时，回到排查表按顺序重来。
+
+## 相关条目
+
+进一步对照：[[glossary:dither]]、[[glossary:bit-depth]]、[[glossary:noise-floor]]。
 :::
 
 ::: en
@@ -193,4 +201,8 @@ Exercise three: inspect a delivery file's bit depth, dither status and true-peak
 Exercise four: confirm that no processing stage follows the dither. You pass when you can point to dither's position in the signal flow and explain why limiting or gain cannot come after it.
 
 After these, you should decide dither's on/off state, position and shaping from the delivery case. If not, go back to the check table in order.
+
+## Related entries
+
+See also: [[glossary:dither]], [[glossary:bit-depth]], [[glossary:noise-floor]].
 :::

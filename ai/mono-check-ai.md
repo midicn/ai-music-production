@@ -15,6 +15,10 @@ links: ["[[glossary:phase-check]]", "[[glossary:stereo-technique]]", "[[glossary
 instances: ["groove-000006 | 固定鼓组可导成左右同相与反相版本，供练习低频折叠；曲库 MIDI 本身不是 AI 相位证据", "groove-000007 | 第二组固定节奏用于重复折叠测试，比较底鼓与军鼓在单声道中的稳定性", "mutopia-000818 | 声乐与钢琴材料用于练习主旋律、伴奏和折叠后可懂度；播放本身不证明生成素材兼容"]
 sources: ["https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/", "https://www.ableton.com/en/live-manual/11/audio-fact-sheet/"]
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -90,6 +94,10 @@ AI 分轨还有另一类风险：它们常是从成品估计的声部，不是�
 三种设备各有任务。耳机检查立体声细节、中心稳定性和折叠后的空洞；手机检查主唱、军鼓和记忆点是否还在，不拿它判断超低频；电视以中低音量检查对白式人声、中频拥挤和实际播放链路。先匹配听音音量，再比较版本；不要因为手机没有低音就把贝斯推得过响。验收时记录设备、片段、症状和结论，交付规范见[交付前检查](../delivery-qc/)。
 
 练习选一段有权使用的 8–16 小节生成素材，完成三轮：第一轮只做折叠测试并列出抵消点；第二轮按修复顺序处理低频、人声和宽度；第三轮在三种设备上做响度匹配的随机 A/B。每轮保存 A0、B1、B2，并导出同长度立体声与单声道 WAV、时间点清单和处理记录。文末曲库材料只是制作受控版本的起点，不能代替真实 AI 分轨检查。通过标准是另一人能在手机或单声道条件下听出主唱、节奏和主题，同时耳机版本仍保留有意的宽度。
+
+## 相关条目
+
+进一步对照：[[glossary:phase-check]]、[[glossary:stereo-technique]]、[[glossary:comb-filtering]]。
 :::
 
 ::: en
@@ -165,4 +173,8 @@ The mistakes are treating an average reading as the cause, applying polarity rep
 Each device has a job. Headphones reveal stereo detail, centre stability and hollow fold-downs; a phone checks whether lead vocal, snare and hook survive without judging sub-bass; a TV at modest volume checks speech-like vocal clarity, midrange congestion and the real playback chain. Match listening level before comparing versions. Do not over-compensate for a phone’s missing low end by making the bass excessively loud. Record device, passage, symptom and decision, and follow [delivery QC](../delivery-qc/).
 
 Choose 8–16 bars of authorised generated material and complete three passes. Pass one performs the fold-down test and lists cancellation points. Pass two repairs low end, vocal and width in order. Pass three runs loudness-matched randomised A/B checks on three devices. Save A0, B1 and B2 after each pass, then export equal-length stereo and mono WAV files, a timecoded issue list and a processing log. The catalogue tracks below are only starting material for controlled versions; they cannot replace testing real AI stems. Pass when another listener can identify vocal, rhythm and motif on a phone or in mono while the headphone version retains intentional width.
+
+## Related entries
+
+See also: [[glossary:phase-check]], [[glossary:stereo-technique]], [[glossary:comb-filtering]].
 :::

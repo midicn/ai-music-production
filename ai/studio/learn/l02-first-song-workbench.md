@@ -20,6 +20,10 @@ sources:
 updated: "2026-12-31"
 example_mode: "references"
 example_basis: "步骤、按钮、校验与导出行为依据 workbench/src/app.js 与线上 studio.midicn.com/workbench（2026-12-31 复核）。"
+reviewed_on: 2026-12-31
+next_review: 2027-06-29
+freshness: current
+source_level: B
 ---
 
 ::: zh

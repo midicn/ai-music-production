@@ -21,8 +21,11 @@ instances:
 sources:
   - 采样库命名、标签与去重的做法；采样管理惯例是主要依据。
   - 授权信息随素材保存的惯例——依据来自采样清权流程惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Organizing%20Samples%20and%20Loops · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +94,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：给一条鼓循环命名，写出速度、调性与角色。验收：能说明为什么这三项写进文件名。练习二：在两个副本上做去重，分别用文件名与内容哈希判断。验收：能说明为什么文件名不可靠。练习三：把一组素材按用途而不是来源建目录，并建一份短收藏清单。验收：能说清收藏清单怎样减少搜索成本。三项全过，才说明你能把素材库当成可检索、可维护的系统，而不是一个不断变大的文件夹。
+
+## 相关条目
+
+进一步对照：[[glossary:sampler]]、[[glossary:tempo]]、[[glossary:sample-clearance]]。
 :::
 
 ::: en
@@ -159,4 +166,8 @@ Case one, groove-000000: a drum loop labelled with tempo and time signature, ide
 ## Exercises and acceptance criteria
 
 Exercise one: name a drum loop with its tempo, key and role. Pass: you can say why those three belong in the filename. Exercise two: deduplicate two copies, judging once by filename and once by content hash. Pass: you can explain why filenames are unreliable. Exercise three: build directories for a set of samples by use rather than source, and make a short favourites list. Pass: you can explain how the list reduces search cost. Pass all three and you can treat a sample library as a searchable, maintainable system rather than an ever-growing folder.
+
+## Related entries
+
+See also: [[glossary:sampler]], [[glossary:tempo]], [[glossary:sample-clearance]].
 :::

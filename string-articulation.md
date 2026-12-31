@@ -25,8 +25,11 @@ sources:
   - Samuel Adler, The Study of Orchestration, W. W. Norton, 弦乐弓法与分奏章节
   - Norman Del Mar, Anatomy of the Orchestra, Faber, 弦乐组的弓法处理
   - Elaine Gould, Behind Bars, Faber, 弦乐奏法与连音线记谱
-  - "https://en.wikipedia.org/wiki/Special:Search?search=String%20Articulation%20and%20Notation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

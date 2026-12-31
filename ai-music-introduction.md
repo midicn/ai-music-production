@@ -22,8 +22,11 @@ instances:
 sources:
   - 符号音乐生成与音频生成的综述结论（ISMIR 公开论文）。
   - 生成式音乐工具的输入条件与输出形态，参考公开文档。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Introduction%20to%20AI%20Music · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -97,6 +100,9 @@ AI 会作曲；听起来像就等于合法；一次生成就能交付。工具�
 
 练习四：为一次生成写可复现记录，包含版本、提示与条件、人工修改项。验收标准是另一人照记录能定位到同一版候选。
 
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[glossary:sampler]]、[[glossary:music-copyright]]。
 :::
 
 ::: en
@@ -170,4 +176,7 @@ Exercise three: compare layers against oga-000033, then listen to breathing in a
 
 Exercise four: write a reproducibility record for one generation with version, prompt, conditions and human edits. The acceptance criterion is that another person can locate the same candidate from your record.
 
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[glossary:sampler]], [[glossary:music-copyright]].
 :::

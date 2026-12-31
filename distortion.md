@@ -21,8 +21,11 @@ instances:
 sources:
   - Udo Zölzer, DAFX.
   - Julius O. Smith, Physical Audio Signal Processing, nonlinear distortion sections.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Distortion%20and%20Overdrive · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -106,6 +109,10 @@ Distortion、overdrive与fuzz通常指不同设计和风格的非线性效果，
 练习三：为一段低频素材搭一条干声加失真的并行支路，并做延迟对齐。验收标准是你能否在不看参数的情况下说明为什么不对整条信号高通，以及对齐前后听感差在哪里。
 
 完成这三步后，你应该能用一条可控的处理链讨论失真，而不是用预设名字替代判断。做不到时，回到单音和旁通比较重新建立基线。
+
+## 相关条目
+
+进一步对照：[[glossary:harmonics]]、[[glossary:clipping]]、[[instrument:electric-guitar]]。
 :::
 
 ::: en
@@ -190,4 +197,8 @@ Exercise two: listen to the same material as a single note, two notes and a chor
 Exercise three: build a parallel low-end chain of dry plus distorted and align its delay. You pass when you can explain, without reading settings, why the whole signal must not be high-passed and what changes after alignment.
 
 After these, you should discuss distortion through a controllable chain rather than preset names. If not, go back to a single note and a bypass comparison to rebuild the baseline.
+
+## Related entries
+
+See also: [[glossary:harmonics]], [[glossary:clipping]], [[instrument:electric-guitar]].
 :::

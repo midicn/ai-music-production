@@ -21,8 +21,11 @@ instances:
 sources:
   - LTC 与 MTC 的帧格式和帧率定义；时间码与 MIDI 规范是主要依据。
   - 影视配乐的追逐与触发同步方式——依据来自后期制作惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Timecode%2C%20LTC%20and%20MTC · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -94,6 +97,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：为一段画面写出时、分、秒、帧的地址，并标注帧率。验收：能说明为什么帧率必须与画面完全一致。练习二：把同一工程分别设为 chase 与 trigger，各跑一遍同步点。验收：能说出连续跟随与跳转对齐的差别。练习三：检查一条 LTC 轨是否经过时间处理。验收：能指出拉伸或变调会怎样破坏地址。练习四：用二十九点九七素材分别设丢帧与不丢帧，跑过十分钟后对照。验收：能判断漂移来自设置而不是演奏。四项全过，才说明你能把时间码当成可核查的对齐工具，而不是设备上的一盏灯。
+
+## 相关条目
+
+进一步对照：[[glossary:tempo]]、[[glossary:midi-protocol]]、[[glossary:daw]]。
 :::
 
 ::: en
@@ -165,4 +172,8 @@ Case one: a ninety-second level cue needs sync points on picture. Start by writi
 ## Exercises and acceptance criteria
 
 Exercise one: write an hours-minutes-seconds-frames address for a passage and note the rate. Pass: you can say why the rate must match picture exactly. Exercise two: run one pass in chase and one in trigger and compare sync points. Pass: you can describe continuous following versus alignment on jumps. Exercise three: check whether an LTC track has undergone time processing. Pass: you can say how stretching or pitch changes break the address. Exercise four: set twenty-nine point nine seven once with drop frames and once without, and compare after ten minutes. Pass: you can attribute drift to the setting rather than to the performance. Pass all four and you can treat timecode as a checkable alignment tool rather than a light on a device.
+
+## Related entries
+
+See also: [[glossary:tempo]], [[glossary:midi-protocol]], [[glossary:daw]].
 :::

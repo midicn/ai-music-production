@@ -22,8 +22,11 @@ instances:
 sources:
   - Zölzer, Udo，DAFX — Digital Audio Effects（Wiley）— 磁带饱和与抖晃建模章节核对，未引用
   - Sound On Sound, tape emulation explained — 速度、偏磁与高频损失描述核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Tape%20Emulation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -107,6 +110,10 @@ updated: 2026-12-18
 练习三：只改噪声电平做一次对照。验收标准是你能说出噪声应低于素材本底，并能听出额外嘶声出现的临界点。
 
 完成这三步后，面对新素材你应该先把磁带拆成四组判断，再决定要哪几项。如果第一反应是套一个复古预设，回到排查表从对齐响度重新走一遍。
+
+## 相关条目
+
+进一步对照：[[instrument:tape-music]]、[[glossary:noise-floor]]、[[glossary:harmonics]]、[[glossary:headroom]]。
 :::
 
 ::: en
@@ -191,4 +198,8 @@ Exercise two: compare once changing only wow depth. You pass when you can say sl
 Exercise three: compare once changing only noise level. You pass when you can say noise should sit below the source floor and hear the point where extra hiss appears.
 
 With these done, new material should first prompt four separate judgements before you decide which tape elements you want. If your first move is to load a vintage preset, go back to the check table and start from matched loudness.
+
+## Related entries
+
+See also: [[instrument:tape-music]], [[glossary:noise-floor]], [[glossary:harmonics]], [[glossary:headroom]].
 :::

@@ -22,8 +22,11 @@ instances:
 sources:
   - Miller Puckette, The Theory and Technique of Electronic Music.
   - Curtis Roads, The Computer Music Tutorial.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Formant%20Synthesis · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +94,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：用锯齿波加两个峰做出啊与呜，写出各自的峰位起点。验收：只动第二峰就能从啊转到呜。练习二：把带宽从窄调到宽，记录听感从机器念字到哼哼的转折点。验收：能用带宽解释清晰度。练习三：听一段形式合成与一段声码器，说出控制方式的区别。验收：能指出谁控制滤波器。三项全过，你就能用峰位与带宽写出可核查的判据；三项记录齐全后，同一条音色可以在另一台合成器上复查。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:synthesizer]]、[[instrument:vocoder]]、[[period:contemporary]]。
 :::
 
 ::: en
@@ -159,4 +166,8 @@ Case one, a choir pad: it seems to hold words without saying them; as a starting
 ## Exercises and acceptance criteria
 
 Exercise one: make ah and oo from a sawtooth plus two peaks and write the peak starting points for each. Pass: moving only the second peak turns ah into oo. Exercise two: sweep bandwidth from narrow to wide and note where machine speech becomes humming. Pass: you explain it through bandwidth. Exercise three: hear a formant passage and a vocoder passage and state the control difference. Pass: you can say which side controls the filters. Pass all three and you can write formants as checkable peak and bandwidth values; with all three recorded, the same tone can be rechecked on another synthesizer.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:synthesizer]], [[instrument:vocoder]], [[period:contemporary]].
 :::

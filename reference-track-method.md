@@ -21,8 +21,11 @@ instances:
 sources:
   - 参考曲目的选择与电平匹配方法，对照混音教材与听感训练惯例整理。
   - 响度匹配与 A/B 切换的做法（母带与监听惯例）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Working%20with%20Reference%20Tracks · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +94,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：选两到三首参考曲并说明为什么同类型、制作可靠。验收：能说清跨类型比较为什么没有可比性。练习二：把参考与目标匹配到同一 LUFS，在副歌处切换并只比一个维度。验收：能写出一条具体差异，而不是更好或更差。练习三：把一条差异翻译成自己工程里的一个参数并调整，再切回参考核对。验收：能说明听觉差异与参数变化的对应关系。三项全过，才说明你能把参考曲目当成一把可校准的尺子，而不是凭当天心情的偏好。
+
+## 相关条目
+
+进一步对照：[[glossary:lufs]]、[[glossary:eq]]、[[glossary:compressor]]。
 :::
 
 ::: en
@@ -159,4 +166,8 @@ Case one, mutopia-001411: Satie's Gymnopédie No. 1, with its soft playing and s
 ## Exercises and acceptance criteria
 
 Exercise one: choose two or three reference tracks and explain why they share the genre and are reliably made. Pass: you can say why cross-genre comparison is not comparable. Exercise two: match the reference and target to the same LUFS, switch at the chorus and compare one dimension. Pass: you can write one concrete difference rather than "better" or "worse". Exercise three: translate one difference into a parameter in your project, adjust it, then check against the reference. Pass: you can explain the correspondence between the heard difference and the parameter change. Pass all three and you can treat a reference track as a calibratable ruler rather than a mood-based preference.
+
+## Related entries
+
+See also: [[glossary:lufs]], [[glossary:eq]], [[glossary:compressor]].
 :::

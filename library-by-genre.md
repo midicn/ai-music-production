@@ -23,7 +23,6 @@ instances:
 sources:
   - 管弦、流行、游戏与民族采样库的录音方式与授权范围——依据来自厂商公开资料。
   - 演奏法、麦克风位与流式读取的取舍，对照采样制作惯例整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Choosing%20Sample%20Libraries%20by%20Genre · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: guide
 tool_vendor: —
 tool_form: 流程
@@ -32,6 +31,10 @@ tool_price: 不适用
 tool_jobs: [选型, 音源]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -116,6 +119,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["C4","E4","G4","C5"],"label":"同一支小号，三套库的连奏不同","label_en":"One trumpet line, three libraries, three legatos","hint":"听音与音之间有没有气息，再想试听曲里藏掉了什么","hint_en":"Hear the air between notes, then ask what the demo mix concealed"}
 ```
+
+## 相关条目
+
+进一步对照：[[instrument:violin]]、[[instrument:drum-kit]]、[[instrument:erhu]]。
 :::
 
 ::: en
@@ -200,4 +207,8 @@ Close with four sentences. What it is: the specific job this page helps with, no
 ```audiolab
 {"type":"instrument","gm":"Trumpet","synth":"brass","phrase":["C4","E4","G4","C5"],"label":"One trumpet line, three libraries, three legatos","label_en":"One trumpet line, three libraries, three legatos","hint":"Hear the air between notes, then ask what the demo mix concealed","hint_en":"Hear the air between notes, then ask what the demo mix concealed"}
 ```
+
+## Related entries
+
+See also: [[instrument:violin]], [[instrument:drum-kit]], [[instrument:erhu]].
 :::

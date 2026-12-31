@@ -22,7 +22,6 @@ instances:
 sources:
   - 现场演出的工程准备、备份与试场做法；现场演出惯例是主要依据。
   - 主输出余量、真峰值与限制器的用法——依据来自现场扩声惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=An%20Electronic%20Live%20Set · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: guide
 tool_vendor: —
 tool_form: 流程
@@ -31,6 +30,10 @@ tool_price: 不适用
 tool_jobs: [流程]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -97,6 +100,10 @@ DAW 或现场宿主、控制器与限制器就够；这里的工程模板与响�
 ## 练习与验收标准
 
 练习一：把一套节目拆成场景表，标出每首的切换点与尾段。验收：切换点都落在节拍上，尾段可循环。练习二：写一页交接清单，包括主输出、分轨、节目单与响度目标。验收：场地方照单能直接接线。练习三：做一次断电演练并记录接管时间。验收：五分钟内从第一首恢复。三项全过，才说明你把电子现场当成了一张可核查的演出清单。
+
+## 相关条目
+
+进一步对照：[[glossary:headroom]]、[[instrument:polysynth]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ Case one, template and scenes. Starting point: split each track into four scenes
 ## Exercises and acceptance criteria
 
 Exercise one: split a set into a scene table with a switch point and a tail for each track. Pass: all switch points fall on beats and tails loop. Exercise two: write a one-page handover list with master, stems, setlist and loudness targets. Pass: the venue can wire from the list alone. Exercise three: run a power-cut rehearsal and log the takeover time. Pass: the first track resumes within five minutes. Pass all three and you are reading a live set as a checkable show checklist.
+
+## Related entries
+
+See also: [[glossary:headroom]], [[instrument:polysynth]].
 :::

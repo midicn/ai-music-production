@@ -15,6 +15,10 @@ links: ["[[glossary:cue]]", "[[glossary:sync-license]]", "[[glossary:loudness-no
 instances: ["groove-000006 | 用于练习节奏点与画面切换对齐", "groove-000007 | 用于比较律动和剪辑弹性", "mutopia-000622 | 作为主题动机与结构参照，不冒充生成输出"]
 sources: ["https://helpx.adobe.com/premiere/desktop/add-audio-effects/apply-audio-effects/remix-in-premiere.html", "https://tech.ebu.ch/docs/r/r128s1.pdf", "https://help.suno.com/en/"]
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -101,6 +105,10 @@ Brief 写用途、受众、情绪、曲风、配器、速度、结构、人声�
 5. 规格、QC、来源与权利记录。
 
 通过标准：每个版本与画面版本对应；口播在手机与单声道下可懂；品牌落点可定位；所有文件实际打开；权利疑问被明确标记。做到这些，AI 才成为可交付的配乐工作流，而不是一次灵感来源。
+
+## 相关条目
+
+进一步对照：[[glossary:cue]]、[[glossary:sync-license]]、[[glossary:loudness-normalization]]。
 :::
 
 ::: en
@@ -187,4 +195,8 @@ Deliver one 30–60-second score with:
 5. Specifications, QC, provenance and rights records.
 
 Pass when every version maps to a picture version, narration remains intelligible on phone and mono, the brand hit is locatable, every file opens and rights questions are explicit. Then AI becomes a deliverable scoring workflow rather than a source of one-off inspiration.
+
+## Related entries
+
+See also: [[glossary:cue]], [[glossary:sync-license]], [[glossary:loudness-normalization]].
 :::

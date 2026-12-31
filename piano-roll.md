@@ -21,8 +21,11 @@ instances:
 sources:
   - 钢琴卷帘的坐标、力度条与吸附设置，参考 DAW 文档。
   - 音符时值、连奏与多轨叠加的编辑方法；数字音频工作流惯例是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Piano%20Roll · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -93,6 +96,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：在 atepp-001997 上检查分解和弦的横条左端是否对齐，并回听。验收：能说清卷帘的整齐与听感上的整齐不是一回事。练习二：在 pdmx-000373 上分别量左手长音与右手旋律的横条长度。验收：能指出时值差别如何在图上读出，并确认长音是否被切断。练习三：在网格设为十六分与八分三连两种情况下编辑同一段。验收：能说明为什么网格要按实际最短音值来定，而不是越细越好。练习四：在 oga-000018 上用另一轨的浅色音符作参照检查重叠。验收：能说出卷帘如何暴露声部交叉，并说明它不是乐谱的替代、看不到连线与分句。四项全过，才说明你能把钢琴卷帘当成可核查的编辑工具。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[glossary:velocity]]、[[glossary:daw]]。
 :::
 
 ::: en
@@ -163,4 +170,8 @@ Case one, atepp-001997, where the intro's broken chord appears as a row of tidy 
 ## Exercises and acceptance criteria
 
 Exercise one: on atepp-001997, check whether the broken chord's bar left edges align and then listen. Pass: you can say visual tidiness in the roll is not the same as audible tidiness. Exercise two: on pdmx-000373, compare the bar lengths of the left-hand long note and the right-hand melody. Pass: you can read the length difference from the graph and say whether the long note is cut. Exercise three: edit the same passage with a sixteenth grid and an eighth-triplet grid. Pass: you can explain why the grid follows the shortest note value rather than being as fine as possible. Exercise four: on oga-000018, use a ghosted track to check overlap. Pass: you can say how the roll exposes voice crossing and that it is not a substitute for notation, where slurs and phrasing are absent. Pass all four and you can treat the piano roll as a checkable editing tool.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[glossary:velocity]], [[glossary:daw]].
 :::

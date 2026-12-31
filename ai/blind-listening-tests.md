@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页证据来自主观听测方法标准与可复算的操作步骤；固定播放某条 MIDI 无法随机化、等电平或去标识，不能证明盲听是否成立。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -78,6 +82,10 @@ example_basis: "本页证据来自主观听测方法标准与可复算的操作�
 ## 练习与验收标准
 
 选两条同一段落的候选，按上面八个步骤做一次盲听，交付一份流程记录、一张十次试验表和一段对照结论。验收标准是：样本起点与长度一致；写明积分响度目标值；文件名中性且元数据已清除；顺序由他人随机；每对十次且有对照；结论只在听得出与听不出之间二选一，不掺入偏好；全程不超过二十分钟。做到这些，你得到的答案才关于声音本身。
+
+## 相关条目
+
+进一步对照：[[glossary:loudness-normalization]]、[[glossary:reference-track]]、[[glossary:timbre]]。
 :::
 
 ::: en
@@ -137,4 +145,8 @@ Compare two thirty-second candidates. First match them to one integrated-loudnes
 ## Exercise and acceptance criteria
 
 Pick two candidates from the same section and run one blind test through the eight steps. Submit a protocol record, a ten-trial table and a control conclusion. Pass when the sample start and length match; the integrated-loudness target is written down; filenames are neutral and metadata is stripped; order was shuffled by someone else; ten trials and a control exist; the conclusion chooses only between audible and inaudible, with no preference mixed in; and the whole session stayed under twenty minutes. Then your answer is about the sound itself.
+
+## Related entries
+
+See also: [[glossary:loudness-normalization]], [[glossary:reference-track]], [[glossary:timbre]].
 :::

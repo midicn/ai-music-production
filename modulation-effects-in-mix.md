@@ -21,8 +21,11 @@ instances:
 sources:
   - Zölzer, Udo，DAFX — Digital Audio Effects（Wiley）— 调制延迟与梳状滤波章节核对，未引用
   - Sound On Sound, chorus, flanger and phaser explained — 参数与听感描述核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Modulation%20Effects%20in%20the%20Mix · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +89,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：取一段弦乐长音，从较低的干湿比起点逐步增加，记录音头从哪一步开始变钝。练习二：在同一素材上分别试镶边与相位器，按延迟级数与反馈说出差别，而不查插件名字。练习三：给一段含人声与贝斯的节目加宽，折叠单声道后确认中心是否还在。验收标准是：能说明一到十毫秒与十五到三十五毫秒各自对应什么效果；能解释宽度为何来自左右差异；能描述从干声到单声道检查的完整顺序；看到调制是万能加宽器的说法时，能指出它加的是差异而非信息。四项都做到，这一节就算读完。
+
+## 相关条目
+
+进一步对照：[[glossary:modulation]]、[[glossary:delay]]、[[glossary:stereo-technique]]。
 :::
 
 ::: en
@@ -149,4 +156,8 @@ Treating modulation as a universal widener. It adds difference, not information;
 ## Practice and acceptance criteria
 
 Practice one: take a sustained string note, raise wet level gradually from a low start and note when the attack begins to dull. Practice two: try flanging and phasing on the same material and describe their difference by delay stages and feedback, without reading the plug-in name. Practice three: widen a programme with vocal and bass, fold to mono and confirm the centre survives. Acceptance: you can say what one-to-ten milliseconds and fifteen-to-thirty-five milliseconds each produce; you can explain why width comes from left-right difference; you can describe the order from dry sound to mono check; and when someone calls modulation a universal widener, you can say it adds difference rather than information. All four mean this section is done.
+
+## Related entries
+
+See also: [[glossary:modulation]], [[glossary:delay]], [[glossary:stereo-technique]].
 :::

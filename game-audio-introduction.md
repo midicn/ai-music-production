@@ -21,8 +21,11 @@ instances:
 sources:
   - Marks, Aaron，The Complete Guide to Game Audio（Focal Press）— 循环与状态切换章节核对，未引用
   - Collins, Karen，Game Sound（MIT Press）— 游戏音乐的历史与功能核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Introduction%20to%20Game%20Audio · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -98,6 +101,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 为一个假想关卡画状态图，写一条三十二小节循环、两条过渡和一条两秒提示音，然后按状态串接测试。验收标准：循环接缝听不出跳变；每条过渡都收在预定位置；提示音两秒内完成且有结束感；串接测试中最突兀的一处能被定位到具体过渡。若某项失败，先改过渡再改循环。练习测的是系统思维，不是写出多好听的主题。
+
+## 相关条目
+
+进一步对照：[[glossary:sound-design]]、[[glossary:stems]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -173,4 +180,8 @@ Four passes. Pass one, the loop seam: does the ending join the start without a p
 ## Exercises and acceptance criteria
 
 Draw a state chart for a hypothetical level, write a 32-bar loop, two transitions and a two-second sting, then run the chained test. Acceptance criteria: the seam is inaudible; each transition lands where planned; the sting finishes within two seconds; the most abrupt point in the chain can be traced to a specific transition. If any item fails, fix the transition before the loop. The exercise tests systems thinking, not how attractive the theme sounds.
+
+## Related entries
+
+See also: [[glossary:sound-design]], [[glossary:stems]], [[instrument:drum-kit]].
 :::

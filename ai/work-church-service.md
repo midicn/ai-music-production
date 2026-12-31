@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "教会音乐使用需区分现场、录制、直播及所处地区的许可产品，目录范围也要逐曲核验；播放一首宗教音乐不代表直播或录音分发已获许可。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -77,6 +81,10 @@ example_basis: "教会音乐使用需区分现场、录制、直播及所处地�
 ## 练习与验收标准
 
 为一列礼拜写出完整流程单、起头信号表、逐曲权利表与一份走台检查记录。验收标准是：每首歌有调性、速度、长度与起头人；会众音域写明并可现场降调；现场、直播、录制三类许可分别有据；备份伴奏与钢琴方案都经过走台；直播回放中人声与会众比例清楚；权利清单注明核验日且不作法律保证。权利边界见[署名与披露](../attribution-and-disclosure/)。做到这些，你交付的是可复现的礼拜音频，而不是一段好听的现场录音。
+
+## 相关条目
+
+进一步对照：[[glossary:public-domain]]、[[glossary:sync-license]]、[[glossary:performing-rights-organization]]、[[instrument:organ]]。
 :::
 
 ::: en
@@ -135,4 +143,8 @@ For a six-item service, the prelude runs three to five minutes to establish the 
 ## Exercise and acceptance criteria
 
 Write a complete run sheet, start-cue table, per-song rights table and rehearsal checklist for one service. Pass when each song carries key, tempo, length and starter; the congregational range is written and can be transposed live; live, streamed and recorded permissions each have evidence; backups and piano fallback were rehearsed; voice-to-congregation balance is clear in replay; and the rights list carries a verification date and no legal guarantee. See [attribution and disclosure](../attribution-and-disclosure/) for the rights boundary. Then you are delivering reproducible service audio, not one pleasant live recording.
+
+## Related entries
+
+See also: [[glossary:public-domain]], [[glossary:sync-license]], [[glossary:performing-rights-organization]], [[instrument:organ]].
 :::

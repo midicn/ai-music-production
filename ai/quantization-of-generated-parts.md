@@ -20,6 +20,10 @@ sources:
   - https://www.ableton.com/en/live-manual/11/editing-midi-notes-and-velocities/
   - https://www.ableton.com/en/live-manual/12/using-grooves/
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -71,6 +75,10 @@ updated: "2026-11-28"
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"T t T t T t T t","bpm":116,"label":"合成节奏示意","label_en":"Synthesized rhythm","hint":"浏览器合成示意；不是模型输出或处理前后对比。","hint_en":"A browser-synthesized exercise, not model output or a processing comparison."}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:tempo]]、[[glossary:rubato]]、[[glossary:midi-protocol]]。
 :::
 
 ::: en
@@ -122,4 +130,8 @@ If round three loses ornaments while round two keeps them, full strength is exce
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"T t T t T t T t","bpm":116,"label":"Synthesized rhythm","label_en":"Synthesized rhythm","hint":"A browser-synthesized exercise, not model output or a processing comparison.","hint_en":"A browser-synthesized exercise, not model output or a processing comparison."}
 ```
+
+## Related entries
+
+See also: [[glossary:tempo]], [[glossary:rubato]], [[glossary:midi-protocol]].
 :::

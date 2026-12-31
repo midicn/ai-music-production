@@ -22,8 +22,11 @@ instances:
 sources:
   - 通行配器教材所述音区、音域与声部安排原则，用于事实核对，未引用原文
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Range".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Register%20Overlap · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -105,6 +108,10 @@ updated: 2026-12-18
 练习三：在 pdmx-000210 里听圆号与双簧管怎样分开。验收标准是能判断两者是否用了相同音型，并解释为什么相同音型会掩蔽。
 
 练习四：在 pdmx-001156 里核对低中音区的交接。验收标准是能说明低频重叠为什么更危险，以及让路的一方如何退出。
+
+## 相关条目
+
+进一步对照：[[glossary:register]]、[[glossary:voice-crossing]]、[[glossary:tessitura]]、[[instrument:french-horn]]。
 :::
 
 ::: en
@@ -187,4 +194,8 @@ Exercise two: revise a same-register passage three ways: octave shift, rhythmic 
 Exercise three: hear how horn and oboe separate in pdmx-000210. The acceptance criterion is judging whether they use identical figures and explaining why identical figures mask.
 
 Exercise four: check the low-middle handover in pdmx-001156. The acceptance criterion is explaining why low-frequency overlap is more dangerous and how the yielding part exits.
+
+## Related entries
+
+See also: [[glossary:register]], [[glossary:voice-crossing]], [[glossary:tessitura]], [[instrument:french-horn]].
 :::

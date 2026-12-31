@@ -28,9 +28,12 @@ instances:
 sources:
   - 厂商公开的驱动支持周期与内部混音功能说明（官方页面）。
   - 缓冲大小与监听延迟的换算，参考数字音频惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=RME%20Audio%20Interfaces · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -107,6 +110,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["G3","D4","G4","B4","D5","B4","G4","D4"],"label":"四重奏的四个声部","label_en":"Four parts of a quartet","hint":"听四个声部叠在一起时的密度，接口要留得住这种余量","hint_en":"Listen to the density of four parts at once; an interface has to hold that headroom"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:preamp]]、[[glossary:buffer-size]]、[[glossary:latency]]。
 :::
 
 ::: en
@@ -184,4 +191,8 @@ Judge actions, not claims. One: say what stable drivers and internal routing eac
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["G3","D4","G4","B4","D5","B4","G4","D4"],"label":"四重奏的四个声部","label_en":"Four parts of a quartet","hint":"听四个声部叠在一起时的密度，接口要留得住这种余量","hint_en":"Listen to the density of four parts at once; an interface has to hold that headroom"}
 ```
+
+## Related entries
+
+See also: [[glossary:preamp]], [[glossary:buffer-size]], [[glossary:latency]].
 :::

@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论局部替换与上下文接续，需要依据实际局部编辑功能并检查输入输出边界；固定播放某条 MIDI 未经局部生成，不能用它判断替换接缝或修复是否成功，因此用可核查的操作步骤与自绘图说明，不以曲目试听或合成音作证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -79,6 +83,10 @@ example_basis: "本页讨论局部替换与上下文接续，需要依据实际�
 ## 练习与验收标准
 
 选一段含瑕疵的八小节音频，做一次一小节的局部替换，交付选区说明、上下文长度、接缝核对表与是否通过的结论。验收标准是：选区落在小节线或乐句尾；上下文前后各留一小节；响度有匹配记录；相位与尾音有处理记录；接缝前后两秒连贯；失败可归到选区、上下文、电平或尾音中的一类；每次只改一个变量并保留上一版。做到这些，你交付的才是一次可解释的修补，而不是碰运气。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:phrase]]、[[glossary:midi-protocol]]。
 :::
 
 ::: en
@@ -139,4 +147,8 @@ Record tool capability in three categories: official statements come from tool d
 ## Exercise and acceptance criteria
 
 Take an eight-bar passage with a flaw and perform one one-bar local replacement. Submit the selection note, the context length, a seam-check table and a pass verdict. Pass when the selection lands on a bar line or phrase end; context includes a bar on each side; level matching is recorded; phase and tail treatment are recorded; two seconds across the join are continuous; failures are classified as selection, context, level or tail; and one variable was changed at a time with the last version kept. Then you have delivered an explainable repair, not a lucky guess.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:phrase]], [[glossary:midi-protocol]].
 :::

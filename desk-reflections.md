@@ -24,8 +24,11 @@ sources:
   - Everest, F. Alton，Master Handbook of Acoustics（McGraw-Hill）— 早期反射与梳状滤波
   - Newell, Philip，Recording Studio Design（Focal Press）— 控制室台面与调音台反射
   - Genelec，Monitor Setup Guide（厂商文档）— 桌面摆放与声学处理建议
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Desk%20Reflections · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -92,6 +95,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：在中央听音位播短音，分别记下抬头与低头时的中频变化。验收：能说清哪个音忽厚忽薄，并解释路径差在变。练习二：只用抬高音箱这一处改动，比较前后凹陷位置。验收：能说明凹陷移动证明是反射。练习三：对照四个面，写出各自症状与处理。验收：判断与排查表一致，且能说出保持对称的原因。练习四：用均衡与改路径两种方式处理同一个谷。验收：能说明为什么均衡压不掉时间差造成的谷。四项全过，才说明你能把桌面反射当成可核查的摆位问题。
+
+## 相关条目
+
+进一步对照：[[glossary:comb-filtering]]、[[glossary:nearfield-monitor]]、[[glossary:monitoring]]、[[instrument:digital-piano]]。
 :::
 
 ::: en
@@ -159,4 +166,8 @@ Case one, a single-voice folk song with one vocal line, where the desk-reflectio
 
 ## Exercises and acceptance criteria
 Exercise one: play short notes at the centre and note the midrange with your head up and down. Pass: you can say which note thickens and thins and explain the changing path. Exercise two: make one change only — raising the speakers — and compare the notch before and after. Pass: you can say a moving notch proves reflection. Exercise three: list each of the four surfaces with its symptom and treatment. Pass: your judgement matches the table and you can say why symmetry matters. Exercise four: treat one notch with EQ and then by changing the path. Pass: you can explain why EQ cannot remove a time-based notch. Pass all four and you can treat desk reflection as a checkable placement problem.
+
+## Related entries
+
+See also: [[glossary:comb-filtering]], [[glossary:nearfield-monitor]], [[glossary:monitoring]], [[instrument:digital-piano]].
 :::

@@ -22,6 +22,10 @@ sources:
 example_mode: "references"
 example_basis: "本页是贯穿路径，按交付顺序串接各专题的可核查判据、验收清单与条款证据，不靠曲目试听或合成器示意替代结论。"
 updated: "2026-12-01"
+reviewed_on: 2026-12-01
+next_review: 2027-05-30
+freshness: current
+source_level: B
 ---
 
 ::: zh

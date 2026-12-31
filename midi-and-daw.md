@@ -21,8 +21,11 @@ instances:
 sources:
   - SMF 规范对格式 0 与格式 1 的区分（MMA 公开规范）。
   - DAW 导入导出时的轨与通道路由规则，参考软件文档。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=MIDI%20and%20the%20DAW · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -111,6 +114,10 @@ SMF 0 把所有事件塞进一条轨，SMF 1 按轨分装再共享时间轴。DA
 练习三：导出格式 1 与格式 0 各一份，重新导入后核对通道表与速度事件。验收标准是你能在两份文件里都找到相同的通道与速度信息，并说明各自适合什么用途。
 
 完成这三步后，你应该能把轨、通道、端口与 Tempo Map 分开核查，而不是靠轨道外观判断。做不到时，回到排查表按顺序重来。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[instrument:sequencer]]、[[glossary:midi-protocol]]。
 :::
 
 ::: en
@@ -200,4 +207,8 @@ Exercise two: locate the drum channel, change the mapping once and play back. Yo
 Exercise three: export format 1 and format 0, re-import both and check the channel table and tempo events. You pass when both files contain the same channel and tempo information and you can say which format suits which purpose.
 
 After these three, you should separate track, channel, port and tempo map when checking a file instead of judging by its appearance. If you cannot, go back to the check table in order.
+
+## Related entries
+
+See also: [[glossary:daw]], [[instrument:sequencer]], [[glossary:midi-protocol]].
 :::

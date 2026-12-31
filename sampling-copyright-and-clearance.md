@@ -22,8 +22,11 @@ instances:
 sources:
   - U.S. Copyright Office, Copyright Law of the United States — 用于核对作品权与录音权的分层。
   - Creative Commons, About CC Licenses — 用于核对署名与相同方式共享条款。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sampling%20Copyright%20and%20Clearance · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -108,6 +111,10 @@ updated: 2026-12-18
 练习三：为一件假想发行做一张清权清单，包含素材、来源、许可、义务与期限五列。验收标准是你能逐行核对商业用途与地域范围，并对条款模糊的一项给出换素材的决定。
 
 完成这三步后，面对一段想用的采样，你应该先拆两层权利，再查许可条款，最后才判断可辨认度。如果第一反应是处理后就安全，回到排查表从作品权那一栏重新开始。
+
+## 相关条目
+
+进一步对照：[[glossary:sample-clearance]]、[[glossary:music-copyright]]、[[glossary:fair-use]]、[[glossary:creative-commons]]。
 :::
 
 ::: en
@@ -193,4 +200,8 @@ Exercise two: transpose and slice a melody, then compare side by side with the s
 Exercise three: draft a clearance list for a hypothetical release with columns for material, source, licence, obligations and term. You pass when you can check commercial use and territory row by row and decide to replace any item with unclear terms.
 
 With these done, a sample you want to use should first be split into two rights layers, then checked against the licence, and only then judged for recognisability. If your first move is to assume processing makes it safe, return to the check table and start at the composition row.
+
+## Related entries
+
+See also: [[glossary:sample-clearance]], [[glossary:music-copyright]], [[glossary:fair-use]], [[glossary:creative-commons]].
 :::

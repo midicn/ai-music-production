@@ -22,8 +22,11 @@ instances:
 sources:
   - Everest, Master Handbook of Acoustics, room modes and reverberation chapters
   - Ballou, Handbook for Sound Engineers, 5th ed., studio acoustics chapters
-  - "https://en.wikipedia.org/wiki/Special:Search?search=How%20the%20Room%20Shapes%20a%20Recording · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -92,6 +95,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：在同一房间用三个摆位录同一短句，比较直达声与低频突出位置。验收：能说出哪个位置的低频更干净，并说明与墙面的关系。练习二：拍手与说话各做一次，记录颤动回声与低频嗡嗡。验收：能区分回声与驻波两类问题。练习三：给一条 MIDI 音色短句，判断哪些听感来自音源、哪些来自房间。验收：能说明为什么不能用音源尾音测 RT60。三项全过，才说明你能把房间声学当成可摆位、可处理、可核查的变量，而不是换话筒的理由。
+
+## 相关条目
+
+进一步对照：[[glossary:room-mode]]、[[glossary:room-treatment]]、[[glossary:reverb]]、[[instrument:organ]]。
 :::
 
 ::: en
@@ -161,4 +168,8 @@ Case one, mutopia-001411: a scored piano texture, not a microphone recording of 
 ## Exercises and acceptance criteria
 
 Exercise one: record the same short phrase at three placements in one room and compare direct sound and where bass stands out. Pass: you can say which placement has cleaner bass and relate it to the walls. Exercise two: clap and speak once each, logging flutter echo and low-frequency boom. Pass: you can tell echo from modes as two different problems. Exercise three: given a MIDI timbre phrase, decide which impressions come from the source and which from the room. Pass: you can explain why a source tail cannot measure RT60. Pass all three and you can treat room acoustics as a variable you can place, treat and check rather than a reason to buy a microphone.
+
+## Related entries
+
+See also: [[glossary:room-mode]], [[glossary:room-treatment]], [[glossary:reverb]], [[instrument:organ]].
 :::

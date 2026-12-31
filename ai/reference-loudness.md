@@ -17,6 +17,10 @@ sources:
   - https://www.itu.int/rec/R-REC-BS.1770-5-202311-I/
   - https://tech.ebu.ch/publications/r128
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -89,6 +93,10 @@ updated: "2026-11-28"
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","B4","G4","E4","C4"],"label":"固定乐句的复听练习","label_en":"Fixed-phrase replay exercise","hint":"浏览器合成示意；只练习回到同一乐句，不是模型输出、响度测量或处理前后对比。","hint_en":"A browser-synthesized phrase for returning to the same passage; it is not model output, a loudness measurement or a before-and-after processing comparison."}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:reference-track]]、[[glossary:lufs]]、[[glossary:loudness-normalization]]。
 :::
 
 ::: en
@@ -161,4 +169,8 @@ For practice, choose two of your exports and hold a fifteen-second passage const
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","B4","G4","E4","C4"],"label":"固定乐句的复听练习","label_en":"Fixed-phrase replay exercise","hint":"浏览器合成示意；只练习回到同一乐句，不是模型输出、响度测量或处理前后对比。","hint_en":"A browser-synthesized phrase for returning to the same passage; it is not model output, a loudness measurement or a before-and-after processing comparison."}
 ```
+
+## Related entries
+
+See also: [[glossary:reference-track]], [[glossary:lufs]], [[glossary:loudness-normalization]].
 :::

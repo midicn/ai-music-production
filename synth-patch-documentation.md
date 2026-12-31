@@ -25,8 +25,11 @@ sources:
   - Sequential Circuits，Prophet-5 用户手册（厂商文档）— 预设保存与调用
   - MIDI Association，MIDI 1.0 Detailed Specification — 控制器与音色消息
   - Gordon Reid，Sound On Sound Synth Secrets — 参数与调制路由
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Documenting%20a%20Patch · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -103,6 +106,10 @@ updated: 2026-12-18
 练习三：用 oga-000327 的密集弯音做一次复现，改一次控制器编号后再对固定 MIDI。验收标准是能指出丢掉的是哪一段表情。
 
 练习四：为 oga-000329 写一条文件名与一行改动说明，换机重开后交替播放固定 MIDI。验收标准是音头与两秒后的亮度都与存档前一致；若不一致，按上表逐行排查后再交。
+
+## 相关条目
+
+进一步对照：[[glossary:synthesizer]]、[[instrument:prophet-5]]、[[instrument:software-synth]]、[[glossary:midi-protocol]]。
 :::
 
 ::: en
@@ -179,4 +186,8 @@ Exercise two: make a modulation matrix table for the reverb and chorus depths of
 Exercise three: recall the dense bends of oga-000327, remap one controller number, and compare against the fixed MIDI. The acceptance criterion is naming which passage of expression was lost.
 
 Exercise four: write a file name and one change note for oga-000329, reopen on another machine and alternate the fixed MIDI. The acceptance criterion is that the attack and the brightness two seconds in match the archive; if not, work down the table above before handing it in.
+
+## Related entries
+
+See also: [[glossary:synthesizer]], [[instrument:prophet-5]], [[instrument:software-synth]], [[glossary:midi-protocol]].
 :::

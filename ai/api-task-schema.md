@@ -20,6 +20,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "本页给出 API 任务字段、状态机与重试规则的核对清单，须按当前接口文档与实测响应验证；普通曲目试听不能证明任务状态、幂等或数据处理方式，因此以接口说明、流程步骤与自绘图为证据。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

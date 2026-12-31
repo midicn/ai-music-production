@@ -17,6 +17,10 @@ sources: ["https://facebookresearch.github.io/audiocraft/api_docs/audiocraft/mod
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "提示排错需固定模型、输入与可控随机条件，再逐项改变参数；单个音乐结果无法区分提示冲突、采样波动与模型能力限制。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -123,6 +127,10 @@ example_basis: "提示排错需固定模型、输入与可控随机条件，再�
 日志至少含运行编号、日期、入口、模型版本、完整提示、输入文件名或哈希、时长、种子、参数、候选数、费用、故障时间点和结论。客户素材只记必要定位信息，不复制敏感内容。参见[提示词结构](../prompt-anatomy/)与[评估生成结果](../evaluating-generations/)。
 
 交付时保留可回退基线、测试记录、未解决限制和下一步。排错完成的标准是知道问题在哪、为什么这样修、何时必须停，而不是提示更长。
+
+## 相关条目
+
+进一步对照：[[glossary:reference-track]]、[[glossary:tempo]]、[[glossary:texture]]。
 :::
 
 ::: en
@@ -229,4 +237,8 @@ Submit the hypothesis, sole change, controlled conditions, sample count, target 
 Log run ID, date, entry point, model version, full prompt, input filename or hash, duration, seed, settings, candidate count, cost, fault timestamp and conclusion. Record only necessary locators for client material. See [prompt structure](../prompt-anatomy/) and [evaluating generations](../evaluating-generations/).
 
 Retain a rollback baseline, test log, unresolved limits and next action. Debugging is complete when you know where the fault lies, why the repair works and when to stop—not when the prompt grows longer.
+
+## Related entries
+
+See also: [[glossary:reference-track]], [[glossary:tempo]], [[glossary:texture]].
 :::

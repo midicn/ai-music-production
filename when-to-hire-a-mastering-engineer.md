@@ -21,8 +21,11 @@ instances:
 sources:
   - 专业母带在发行、专辑与影视流程中的角色——依据来自母带与发行惯例。
   - 混音未定稿时先回混音的原则，对照后期制作流程整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=When%20to%20Hire%20a%20Mastering%20Engineer · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -95,6 +98,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：为一首准备发行的作品写出外包判断清单。验收：能说明它到了哪个节点、为什么需要外部耳朵。练习二：听一段有明显频段冲突的混音。验收：能判断该退回混音，而不是送母带补救。练习三：写一份参考曲与交付说明。验收：他人读后能复述你想保留的比例与用途。练习四：把同一份样带在音箱、手机与耳机上各听一遍。验收：能说出动态与音色的变化，而不只是哪版更响。四项全过，才说明你能把专业母带当成有边界的合作，而不是把问题留到最后一站。
+
+## 相关条目
+
+进一步对照：[[glossary:maximizer]]、[[glossary:lufs]]、[[glossary:true-peak-limiter]]。
 :::
 
 ::: en
@@ -167,4 +174,8 @@ Case one: the length and wide dynamics of Beethoven's "Eroica". Start by judging
 ## Exercises and acceptance criteria
 
 Exercise one: write a checklist for a release-bound track. Pass: you can name the stage it reached and why an outside ear is worth it. Exercise two: listen to a passage with a clear frequency clash. Pass: you can send it back to mixing rather than to mastering. Exercise three: write reference tracks and delivery notes. Pass: another person can restate the proportions and intended use after reading them. Exercise four: hear one sample on speakers, a phone and headphones. Pass: you can describe changes in dynamics and tone rather than only which is louder. Pass all four and you can treat professional mastering as a collaboration with boundaries rather than a place to leave problems until last.
+
+## Related entries
+
+See also: [[glossary:maximizer]], [[glossary:lufs]], [[glossary:true-peak-limiter]].
 :::

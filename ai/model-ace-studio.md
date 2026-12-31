@@ -30,6 +30,10 @@ sources:
   - https://docs.acestudio.ai/
   - https://docs.acestudio.ai/daw-integration/ace-bridge-2.md
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -83,6 +87,10 @@ updated: "2026-11-28"
 ```audiolab
 {"type":"instrument","gm":"Synth Choir","synth":"vocal","phrase":["D4","F4","A4","G4","F4","E4","D4"],"label":"演唱旋律参照","label_en":"Vocal-melody reference","hint":"这段合成合唱不唱歌词，也未使用 ACE 声音；只听音高走向，不据此判断咬字或换气。","hint_en":"This synthetic choir sings no lyrics and uses no ACE voice; hear pitch direction without treating it as diction or breathing evidence."}
 ```
+
+## 相关条目
+
+进一步对照：[[instrument:voice]]、[[glossary:vibrato]]、[[glossary:timbre]]。
 :::
 
 ::: en
@@ -136,4 +144,8 @@ Take an eight-bar melody with lyrics and run one generation-and-edit cycle. Subm
 ```audiolab
 {"type":"instrument","gm":"Synth Choir","synth":"vocal","phrase":["D4","F4","A4","G4","F4","E4","D4"],"label":"Vocal-melody reference","label_en":"Vocal-melody reference","hint":"This synthetic choir sings no lyrics and uses no ACE voice; hear pitch direction without treating it as diction or breathing evidence.","hint_en":"This synthetic choir sings no lyrics and uses no ACE voice; hear pitch direction without treating it as diction or breathing evidence."}
 ```
+
+## Related entries
+
+See also: [[instrument:voice]], [[glossary:vibrato]], [[glossary:timbre]].
 :::

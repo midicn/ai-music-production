@@ -29,8 +29,11 @@ instances:
 sources:
   - FabFilter 官方产品页的频段、动态处理与相位模式说明，参考公开资料。
   - 参量均衡与动态均衡的常见用法；混音惯例是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Pro-Q%20%28Dynamic%20EQ%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -112,6 +115,10 @@ TDR Nova 也有动态段，免费档就能做窄带控制；需要更多段数�
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C3","G3","C4","E4","G4"],"label":"待分段的钢琴和弦","label_en":"A piano chord to divide into bands","hint":"先听低音区的堆积，再想哪一段该用动态、哪一段只需静态衰减","hint_en":"Hear the low-mid build-up first, then decide which band needs dynamics and which needs a static cut"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:dynamic-eq]]、[[glossary:eq]]、[[glossary:sidechain]]。
 :::
 
 ::: en
@@ -192,4 +199,8 @@ Close with four sentences. What it is: the specific job this page helps with, no
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C3","G3","C4","E4","G4"],"label":"待分段的钢琴和弦","label_en":"A piano chord to divide into bands","hint":"先听低音区的堆积，再想哪一段该用动态、哪一段只需静态衰减","hint_en":"Hear the low-mid build-up first, then decide which band needs dynamics and which needs a static cut"}
 ```
+
+## Related entries
+
+See also: [[glossary:dynamic-eq]], [[glossary:eq]], [[glossary:sidechain]].
 :::

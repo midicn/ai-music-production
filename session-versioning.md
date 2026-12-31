@@ -21,8 +21,11 @@ instances:
 sources:
   - 工程快照、分支与命名规则——依据来自软件工程版本管理惯例与 DAW 文档。
   - 交付版本的响度与文件归档做法，对照母带与交付规范惯例整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Session%20Versioning · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -107,6 +110,10 @@ updated: 2026-12-18
 练习三：用同一主题的两个演奏版本做 A/B 对照，把速度、力度与混响差别写成变更说明。验收标准是你能说明哪一版更好及理由，并把结论限定在这两个版本。
 
 完成这三步后，面对重要改动你应该先存快照、再动手、最后用 A/B 对照决定去留。如果第一反应是直接覆盖保存，回到排查表从关键节点有没有快照那一行重新开始。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:stems]]、[[glossary:lufs]]。
 :::
 
 ::: en
@@ -192,4 +199,8 @@ Exercise two: save a version before and after a mix, deliberately break one and 
 Exercise three: A/B two performances of the same theme and write tempo, dynamics and reverb differences as a change note. You pass when you can say which is better and why, and limit the conclusion to those two versions.
 
 With these done, an important edit should first prompt a snapshot, then the edit, and finally an A/B decision. If your first move is to overwrite the current file, return to the check table and start at whether a snapshot exists at the key point.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:stems]], [[glossary:lufs]].
 :::

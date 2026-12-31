@@ -24,8 +24,11 @@ sources:
   - Bob Katz, Mastering Audio：The Art and the Science（Focal Press）监听与多系统重放章节
   - Bobby Owsinski, The Mixing Engineer's Handbook（Cengage）监听与参考曲章节
   - Gary Davis and Ralph Jones, Sound Reinforcement Handbook（Hal Leonard）重放系统与房间相互作用章节
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Mix%20Translation%20Across%20Phones%2C%20Cars%2C%20Headphones%20and%20Speakers · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -90,6 +93,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Electric Bass (finger)","synth":"plucked","phrase":["E1","G1","A1","C2"],"label":"低音线在手机与车里的差别","label_en":"A bass line heard on a phone and in a car","hint":"先在手机外放听一遍，再换耳机；注意哪几个音只剩点击声","hint_en":"Play it on a phone speaker, then on headphones; notice which notes survive only as a click"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:monitoring]]、[[glossary:reference-track]]、[[glossary:lufs]]、[[glossary:nearfield-monitor]]。
 :::
 
 ::: en
@@ -154,4 +161,8 @@ Three systems passing and the fourth differing only in tone is enough to deliver
 ```audiolab
 {"type": "instrument", "gm": "Electric Bass (finger)", "synth": "plucked", "phrase": ["E1", "G1", "A1", "C2"], "label": "A bass line heard on a phone and in a car", "label_en": "A bass line heard on a phone and in a car", "hint": "Play it on a phone speaker, then on headphones; notice which notes survive only as a click", "hint_en": "Play it on a phone speaker, then on headphones; notice which notes survive only as a click"}
 ```
+
+## Related entries
+
+See also: [[glossary:monitoring]], [[glossary:reference-track]], [[glossary:lufs]], [[glossary:nearfield-monitor]].
 :::

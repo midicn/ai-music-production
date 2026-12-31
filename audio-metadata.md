@@ -20,8 +20,11 @@ instances:
 sources:
   - ID3v2、Vorbis comment 与 MP4 原子的字段结构，对照公开规范整理。
   - 归档元数据的最小字段集（档案与图书馆惯例）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Audio%20Metadata · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

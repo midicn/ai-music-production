@@ -20,6 +20,10 @@ sources:
 updated: "2026-12-31"
 example_mode: "references"
 example_basis: "发布数字、修复条数与站点状态来自 batch-01/summary.json、site-data/downloads.json、library.json、mvs.json、GitHub Release studio-batch-01 与 2026-12-31 工作台发布记录。"
+reviewed_on: 2026-12-31
+next_review: 2027-06-29
+freshness: current
+source_level: B
 ---
 
 ::: zh

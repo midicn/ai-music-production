@@ -23,7 +23,6 @@ instances:
 sources:
   - stems 与分轨、总线的区别；影视声音与母带交付惯例是主要依据。
   - 命名、等长起点、真峰值与抖动惯例——依据来自后期交付规范。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Delivering%20Stems%20and%20a%20Master · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: guide
 tool_vendor: —
 tool_form: 流程
@@ -32,6 +31,10 @@ tool_price: 不适用
 tool_jobs: [流程]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -104,6 +107,10 @@ stems 相加与混音在电平和相位上一致；WAV 与 stems 等长、同起
 ## 常见返工原因
 
 stems 带着母带限制器，相加后动态被压两次；把 stems 与分轨混为一谈，对方收到几十条单轨；文件长度不一，影视或现场对不上；采样率混用，导入后速度错；只交 WAV，平台上传要 MP3；命名含空格与中文，服务器识别失败；没有说明，母带师不知道有没有做总线处理；忘交伴奏版，发行前临时补；校验和对不上，传输中途已经损坏。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:dither]]、[[glossary:headroom]]。
 :::
 
 ::: en
@@ -176,4 +183,8 @@ Clear rights and files separately before delivery. You sign your own material; i
 ## Why work gets sent back
 
 Stems carry the master limiter and the dynamics are squashed twice when summed. Files differ in length and do not line up in film or live use. Sample rates are mixed and everything plays at the wrong speed. Only WAV is delivered when the platform wants MP3. Names contain spaces and Chinese punctuation and the server rejects them. No note says whether bus processing was applied. The instrumental is forgotten and has to be made before release. Checksums do not match because the transfer was already damaged.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:dither]], [[glossary:headroom]].
 :::

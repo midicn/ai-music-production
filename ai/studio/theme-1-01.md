@@ -21,6 +21,10 @@ sources:
 updated: "2026-12-30"
 example_mode: "references"
 example_basis: "全部数字、音频片段、视频预告与封面来自 music-studio/themes/01-mandarin-pop/1-01 及 previews/1-01；主数据来自 review/compare.json、review/best-pick.json、review/lyric-check.json、mv/qa.json 与 batch-01 summary（2026-12-30）。"
+reviewed_on: 2026-12-30
+next_review: 2027-06-28
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -132,6 +136,9 @@ $ms = '<repo>\music-studio'
 
 本主题的歌词为原创，未使用现成歌曲、歌手名或版权旋律；曲目与封面/画面建议标注“AI 生成”，各模型许可均不保证输出独占版权。站内延伸阅读：[AI 生成内容与许可](../../licensing-ai-output/)、[许可地图](../../lab-l13-licence-map/)、[署名与披露](../../attribution-and-disclosure/)、[工坊流程与门禁](../how-it-works/)。
 
+## 相关条目
+
+进一步对照：[[glossary:loudness-normalization]]、[[glossary:true-peak]]、[[glossary:mastering]]、[[glossary:sync-license]]。
 :::
 
 ::: en
@@ -243,4 +250,7 @@ $ms = '<repo>\music-studio'
 
 The lyrics are original and use no existing song, artist name or copyrighted melody. Mark tracks, cover art and visuals as “AI-generated” where appropriate; none of the model licences guarantees exclusivity of output. Further reading: [AI-generated content and licences](../../licensing-ai-output/), [Licence map](../../lab-l13-licence-map/), [Attribution and disclosure](../../attribution-and-disclosure/), [Studio pipeline and gates](../how-it-works/).
 
+## Related entries
+
+See also: [[glossary:loudness-normalization]], [[glossary:true-peak]], [[glossary:mastering]], [[glossary:sync-license]].
 :::

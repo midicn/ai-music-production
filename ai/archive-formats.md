@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "归档格式是否可用，需要依据档案机构的格式说明并对实际文件做校验与重开测试；普通 MIDI 回放只能证明当前能播放，不能证明无损容器、冻结分轨或工程依赖在十年后仍可打开。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -83,6 +87,10 @@ WAV 与 FLAC 的解码器到处都有，工程文件依赖 DAW 版本，插件�
 ## 练习与验收标准
 
 为一个十轨项目做一份归档包，交付格式表、SHA-256 清单、两份拷贝的记录与一张抽读表。验收标准是：四类文件各有首选与可接受格式；工程包带冻结分轨与插件清单；分轨为 24 位 WAV 或 FLAC；生成记录是纯文本或 CSV；清单在包第一层且写明核验日；两份拷贝在不同介质且一份异地；抽读与迁移周期写明；权利快照随包保存。打包流程见[存档](../archiving-ai-work/)，导出清单见[交付清单](../delivery-manifest-template/)。做到这些，十年后你还能回答这是什么、怎么做的、能不能用。
+
+## 相关条目
+
+进一步对照：[[glossary:bit-depth]]、[[glossary:sample-rate]]、[[glossary:master-rights]]。
 :::
 
 ::: en
@@ -147,4 +155,8 @@ An ad package was recalled three years after delivery. It held 24-bit WAV stems 
 ## Exercise and acceptance criteria
 
 Build an archive package for a ten-track project. Submit a format table, a SHA-256 manifest, records for two copies and a sample-read sheet. Pass when each of the four file types has a preferred and an acceptable format; the session package includes frozen stems and a plug-in list; stems are 24-bit WAV or FLAC; the generation log is plain text or CSV; the manifest sits at the top level with a verification date; two copies are on different media with one offsite; read and migration cycles are written down; and the rights snapshot is stored with the package. See [archiving the work](../archiving-ai-work/) for packaging and the [delivery manifest](../delivery-manifest-template/) for exports. Then, ten years from now, you can still answer what this is, how it was made and whether it can be used.
+
+## Related entries
+
+See also: [[glossary:bit-depth]], [[glossary:sample-rate]], [[glossary:master-rights]].
 :::

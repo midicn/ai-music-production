@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "风格模仿需区分一般风格、具体表达、声音人格与现成录音，并按适用法域核验权利；播放风格相似的音乐不能证明没有复制受保护表达，本页不构成法律意见。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -78,6 +82,10 @@ example_basis: "风格模仿需区分一般风格、具体表达、声音人格�
 ## 练习与验收标准
 
 选一条你写得最像某位艺人的提示词，把姓名全部替换成手法描述，生成一版三十秒片段，交付提示词新旧对照、一份四项比对记录（旋律、节奏、音色、宣传措辞）和一份权利核验表。验收标准是：提示词与元数据里没有在世艺人的姓名；手法描述具体到可调的参数；相近段落有明确处理或放弃说明；宣传材料没有授权暗示；作品、录音、声音、地域期限逐项标注“已查／待确认／阻断”与核验日期；结论中不出现“保证不侵权”一类措辞。做到这些，你交付的是可追溯的核验过程，而不是一句没有依据的承诺。
+
+## 相关条目
+
+进一步对照：[[glossary:fair-use]]、[[glossary:public-domain]]、[[glossary:music-copyright]]。
 :::
 
 ::: en
@@ -137,4 +145,8 @@ A client asks for a thirty-second ad cue “in the style of a living singer”. 
 ## Exercise and acceptance criteria
 
 Take the prompt you wrote that most resembles a particular artist, replace every name with a device description, generate a thirty-second piece, and submit the old and new prompts, a four-part comparison record (melody, rhythm, timbre, promotional wording) and a rights checklist. Pass when no living artist's name remains in the prompt or metadata; the device description is specific enough to adjust; close passages have an explicit fix or an explicit abandonment; promotional material implies no endorsement; work, recording, voice, territory and term are each marked checked, pending or blocking with a date; and the conclusion contains no promise of non-infringement. Then you are delivering a traceable verification process rather than an unsupported claim.
+
+## Related entries
+
+See also: [[glossary:fair-use]], [[glossary:public-domain]], [[glossary:music-copyright]].
 :::

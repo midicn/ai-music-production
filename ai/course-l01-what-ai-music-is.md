@@ -17,6 +17,10 @@ sources:
   - https://stability.ai/guides/stable-audio-3-prompt-guide
   - https://github.com/facebookresearch/audiocraft
 updated: "2026-12-12"
+reviewed_on: 2026-12-12
+next_review: 2027-06-10
+freshness: current
+source_level: B
 ---
 
 ::: zh

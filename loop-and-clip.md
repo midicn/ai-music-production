@@ -21,8 +21,11 @@ instances:
 sources:
   - 工程循环与片段循环的差别——依据来自 DAW 文档。
   - 循环接缝的尾音与渲染处理，对照数字音频工作流惯例整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Loops%20and%20Clips · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

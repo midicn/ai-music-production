@@ -28,6 +28,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "作品集维护要靠权利状态表、可重开的工程与可复核的归档来证明；一段能播放的样片不能说明授权仍有效、工程依赖齐全或条款已更新，因此本页用可核查的维护流程与清单作依据。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -82,6 +86,10 @@ example_basis: "作品集维护要靠权利状态表、可重开的工程与可�
 ## 练习与验收标准
 
 从你手上挑十二个项目，按本页建立状态表并完成一轮复核与一次重开抽检。交给一位没参与维护的人，让对方只凭状态表与归档回答三件事：哪些项目授权即将到期、哪一条样片被下架及原因、如何取回某个项目的签收版。验收标准是十二行记录字段齐全，每行对应九件文件，合计一百零八个文件且命名与清单逐项对上；规格为 48 kHz、24 bit，母版 -16 LUFS 正负 0.5、真峰值不高于 -1 dBTP；四项权利复核与两次到期续期（P04、P09）有日期与执行人；抽样重开三个项目，其中 P07 有迁移说明与只读原始副本；十二条样片中十一条与签收版版本键一致，一条下架有原因与日期；全部记录随归档只读保存且可复核。对方若需要问你才能回答，说明作品集维护还没通过。
+
+## 相关条目
+
+进一步对照：[[glossary:master-rights]]、[[glossary:licensing]]、[[glossary:work-for-hire]]、[[glossary:termination-right]]。
 :::
 
 ::: en
@@ -136,4 +144,8 @@ A maintainer holds twelve projects, P01 through P12, nine items each for one hun
 ## Exercise and acceptance criteria
 
 Choose twelve projects of your own, build the status sheet, and complete one rights review plus one reopen sample. Hand it to someone who did not maintain the work and ask them to answer, using only the sheet and archive, which licences are nearing expiry, which demo was taken down and why, and how to retrieve a project's signed version. Pass when twelve rows are complete, each maps to nine items for one hundred and eight files whose names match the list, the format is 48 kHz at 24 bit with masters at -16 LUFS plus or minus 0.5 and true peak no higher than -1 dBTP, four quarterly reviews and two renewals (P04 and P09) carry dates and executors, three sampled projects reopen with P07 holding a migration note and a read-only original, eleven of twelve demos match signed version keys with one takedown recording a reason and date, and all records are read-only and verifiable beside the archive. Any question back to you means the portfolio maintenance has not passed.
+
+## Related entries
+
+See also: [[glossary:master-rights]], [[glossary:licensing]], [[glossary:work-for-hire]], [[glossary:termination-right]].
 :::

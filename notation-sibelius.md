@@ -24,8 +24,11 @@ sources:
   - Avid Sibelius Reference Guide，Dynamic Parts、Magnetic Layout 与 Review 章节（官方文档）。
   - Elaine Gould, Behind Bars, Faber，分谱与总谱的版面规则。
   - MusicXML 4.0 规范，导入导出的字段定义。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=A%20Sibelius%20Workflow · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -115,6 +118,10 @@ Magnetic Layout 负责避让，关掉它会得到更多自由，也会得到更�
 练习三：分别调整 Magnetic Layout、House Style 与 Document Setup，记录各自的用途。验收标准是能说明三个开关管的是局部碰撞、全局样式还是页面骨架。
 
 练习四：为一份谱做交付前核对。验收标准是把分谱当独立文件读一遍，并确认字体与间距在对方机器上不会变样。
+
+## 相关条目
+
+进一步对照：[[glossary:score]]、[[glossary:full-score]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -204,4 +211,8 @@ Exercise two: make one score edit on musicnet-000248 and review every part. The 
 Exercise three: adjust Magnetic Layout, House Style and Document Setup and log each one's purpose. The acceptance criterion is saying whether each controls local collisions, global styling or the page skeleton.
 
 Exercise four: perform a pre-delivery check on a score. The acceptance criterion is reading each part as a separate document and confirming fonts and spacing survive on another machine.
+
+## Related entries
+
+See also: [[glossary:score]], [[glossary:full-score]], [[instrument:voice]].
 :::

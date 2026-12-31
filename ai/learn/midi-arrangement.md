@@ -21,6 +21,10 @@ sources:
 example_mode: "references"
 example_basis: "本页依据 MIDI 规范、音乐分析工具与宿主编辑手册梳理可核查的编曲工作流，以事件编辑、音色映射与导出检查为验证手段，不把某条 MIDI 的试听当成方法有效性的证据。"
 updated: "2026-12-01"
+reviewed_on: 2026-12-01
+next_review: 2027-05-30
+freshness: current
+source_level: B
 ---
 
 ::: zh

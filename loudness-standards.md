@@ -22,8 +22,11 @@ instances:
 sources:
   - ITU-R BS.1770 与 EBU R128 的响度与真峰值定义（公开标准文本）。
   - 有损编码前留真峰值余量的做法，参考母带交付惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Loudness%20Standards%20and%20True%20Peak · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -112,6 +115,10 @@ LUFS 不是峰值表，读数相同不代表波形一样。-14 LUFS 也不是法
 练习三：导出一份有损版本并测编码后真峰值。验收标准是真峰值没有超过交付规范，且你能说明余量从哪里来。
 
 完成这三步，你应该能在不依赖预设数字的情况下，按交付规范给出可解释的响度设置。做不到时，回到排查表按顺序重来。
+
+## 相关条目
+
+进一步对照：[[glossary:lufs]]、[[glossary:true-peak-limiter]]、[[glossary:loudness-normalization]]、[[glossary:limiter]]。
 :::
 
 ::: en
@@ -201,4 +208,8 @@ Exercise two: process the same mix in 1 dB steps and record the loudness and tru
 Exercise three: export a lossy version and measure its encoded true peak. You pass when the true peak stays inside the delivery specification and you can explain where the margin came from.
 
 After these three, you should reach an explainable loudness setting from the delivery specification without relying on a preset number. If you cannot, go back to the check table in order.
+
+## Related entries
+
+See also: [[glossary:lufs]], [[glossary:true-peak-limiter]], [[glossary:loudness-normalization]], [[glossary:limiter]].
 :::

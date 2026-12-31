@@ -21,8 +21,11 @@ instances:
 sources:
   - 交换格式能携带与不能携带的内容；DAW 文档是主要依据。
   - 时间码、帧率与媒体嵌入的交付做法——依据来自影视后期流程惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Session%20Interchange%20Formats · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -107,6 +110,10 @@ updated: 2026-12-18
 练习三：分别用嵌入与引用导出同一工程，比较文件大小与在另一台机器上的可用性。验收标准是你能说明什么时候该嵌入、什么时候该引用，并判断素材大且共用盘的情形。
 
 完成这三步后，面对一次跨宿主转移你应该先问对方要改什么，再选格式并处理并轨与媒体，最后逐组对比。如果第一反应是导出后能打开就算完成，回到排查表从时间基准那一行重新开始。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:stems]]、[[glossary:automation]]。
 :::
 
 ::: en
@@ -192,4 +199,8 @@ Exercise two: null-test two matching stems to see whether the transfer changed t
 Exercise three: export the same session twice, embedded and referenced, and compare file size and usability on another machine. You pass when you can say when to embed and when to reference, including the case of large files on a shared drive.
 
 With these done, a cross-host transfer should first prompt a question about what must change, then format choice plus printing and media handling, and finally a group-by-group comparison. If your first move is to assume an opened file means a finished transfer, return to the check table and start at the time base row.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:stems]], [[glossary:automation]].
 :::

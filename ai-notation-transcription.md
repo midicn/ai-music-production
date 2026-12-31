@@ -23,8 +23,11 @@ instances:
 sources:
   - 自动音乐转写的音高、起音与量化流程；公开论文是主要依据。
   - 乐谱语义与 MusicXML 交换格式——依据来自公开规范。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=AI%20Transcription%20and%20Scoring · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -98,6 +101,9 @@ updated: 2026-12-18
 
 练习四：导出一份 MusicXML 并在制谱软件里修正，写出模型给的和你改的清单。验收标准是清单能逐条对应到谱面位置。
 
+## 相关条目
+
+进一步对照：[[glossary:score]]、[[glossary:rubato]]、[[glossary:velocity]]、[[glossary:midi-protocol]]。
 :::
 
 ::: en
@@ -171,4 +177,7 @@ Exercise three: inspect pedal overlap and voice splitting in atepp-000075, then 
 
 Exercise four: export a MusicXML, correct it in notation software, and list what the model gave versus what you changed. The acceptance criterion is that every listed item maps to a place on the score.
 
+## Related entries
+
+See also: [[glossary:score]], [[glossary:rubato]], [[glossary:velocity]], [[glossary:midi-protocol]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - Buhler, Nevelsteen and Deemer，Hearing the Movies（Oxford）— 混合配乐与音色分层章节核对，未引用
   - Collins, Karen，Game Sound（MIT Press）— 电子与管弦混合编制章节核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Electronic%20and%20Hybrid%20Scoring · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +87,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：为一段混合配乐画分工表，标出五个角色的主承担者。验收：没有两个角色落在同一层。练习二：独奏低频组，说出哪件在定义音高。验收：能指出唯一主人与让位方案。练习三：撤掉电子层听一遍，写出管弦是否仍成立的两条理由。验收：能说出频段与动态两条。三项全过，才说明你把混合配乐当成了一张可核查的分工表。
+
+## 相关条目
+
+进一步对照：[[glossary:sound-design]]、[[instrument:software-synth]]、[[glossary:texture]]。
 :::
 
 ::: en
@@ -146,4 +153,8 @@ Case one, synth bass underneath plus orchestral mid-highs. Starting point: the s
 ## Exercises and acceptance criteria
 
 Exercise one: draw a role table for a hybrid cue and mark one owner per role. Pass: no two roles land on the same layer. Exercise two: solo the low group and name the part defining the pitch. Pass: you identify one owner and a yielding plan. Exercise three: mute the electronic layer and write two reasons the orchestra still stands. Pass: you name both a frequency and a dynamic reason. Pass all three and you are reading a hybrid score as a checkable role table.
+
+## Related entries
+
+See also: [[glossary:sound-design]], [[instrument:software-synth]], [[glossary:texture]].
 :::

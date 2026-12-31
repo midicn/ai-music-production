@@ -21,8 +21,11 @@ instances:
 sources:
   - 轮替采样与奏法切换的实现方式——依据来自采样器公开文档。
   - 乐器奏法对起音与衰减的影响，对照配器惯例整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Round%20Robin%20and%20Articulation%20Switching · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +88,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：用同一音连打四次，分别在有轮替和无轮替时听。验收：能说出机械感来自哪里。练习二：在连奏与断奏之间做切换，比较硬切与渐变。验收：能听出音量跳变或音色断层是否消失。练习三：为一段重复音分配力度层与轮替组，并检查各组音量。验收：能说明三层机制各自解决了什么问题。三项全过，才说明你能把采样演奏当成可检查的拟真流程，而不是换一个音色碰运气。
+
+## 相关条目
+
+进一步对照：[[glossary:sampler]]、[[glossary:velocity]]、[[instrument:violin]]。
 :::
 
 ::: en
@@ -148,4 +155,8 @@ Case one, thesession-006629: an Irish tune with legato and staccato, where artic
 ## Exercises and acceptance criteria
 
 Exercise one: play the same note four times with and without round robin and listen to both. Pass: you can say where the mechanical feel comes from. Exercise two: switch between legato and staccato and compare a hard cut with a crossfade. Pass: you can hear whether the level jump or timbre break disappeared. Exercise three: assign velocity layers and round-robin groups to a repeated passage and check group levels. Pass: you can explain what each of the three mechanisms solves. Pass all three and you can treat sampled playing as a checkable realism process rather than swapping sounds and hoping.
+
+## Related entries
+
+See also: [[glossary:sampler]], [[glossary:velocity]], [[instrument:violin]].
 :::

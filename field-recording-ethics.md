@@ -21,8 +21,11 @@ instances:
 sources:
   - American Folklore Society, Statement on Ethics — 用于核对田野采集的知情同意。
   - UNESCO, Convention for the Safeguarding of the Intangible Cultural Heritage — 用于核对传统音乐采集与社区参与。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ethics%20of%20Field%20Recording · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 找一个你自己的环境录音，按上面的四遍听法做一次标注，列出所有可辨认信息。再写一份一页的授权说明，假设你要把它用在可下载的作品里。验收标准：说明里用途、平台、期限、署名、撤回五项齐全；标注里至少指出一处你原本没注意的背景信息；能说清曲调无主与这次录音无主的区别。若三项都做不到，不要发布素材，先补流程。这一练习的目的不是考记忆，而是让先问再录变成肌肉反应。
+
+## 相关条目
+
+进一步对照：[[glossary:sample-clearance]]、[[glossary:public-domain]]、[[glossary:creative-commons]]。
 :::
 
 ::: en
@@ -169,4 +176,8 @@ Four passes over your own recording. Pass one, listen only to the background for
 ## Exercises and acceptance criteria
 
 Take one of your own ambience recordings, mark it with the four-pass method, and list every identifiable detail. Then write a one-page authorisation note assuming the file will be used in a downloadable piece. Acceptance criteria: the note covers purpose, platform, duration, credit and withdrawal; the marking finds at least one background detail you had missed; you can explain the difference between a tune being ownerless and this recording being ownerless. If any item fails, do not publish the material — fix the process first. The point is not memorisation but making ask-before-record a reflex.
+
+## Related entries
+
+See also: [[glossary:sample-clearance]], [[glossary:public-domain]], [[glossary:creative-commons]].
 :::

@@ -24,7 +24,6 @@ sources:
   - 厂商公开的产品说明、版本与平台要求（2026-10 复核）。
   - 会话与编曲双视图的功能范围；官方文档与音频工程教材是主要依据。
   - 工程交换与插件格式的限制——依据来自 DAW 文档。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ableton%20Live · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
 tool_kind: daw
 tool_vendor: Ableton
@@ -33,6 +32,10 @@ tool_platforms: [macOS, Windows]
 tool_price: 买断
 tool_jobs: [编曲, 现场演出, 声音设计]
 tool_verified: 2026-10-30
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -112,6 +115,10 @@ tool_verified: 2026-10-30
 
 
 > 所属路径：[全站学习路径中心 · 8 条跨站路线](https://midicn.com/learning-paths/)
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:automation]]、[[instrument:groovebox]]。
 :::
 
 ::: en
@@ -192,4 +199,8 @@ Exercise four: prepare a handoff copy of oga-000057, collect material, and open 
 
 
 > Part of: [Cross-site Learning Paths](https://midicn.com/en/learning-paths/)
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:automation]], [[instrument:groovebox]].
 :::

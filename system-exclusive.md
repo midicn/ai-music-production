@@ -24,6 +24,10 @@ sources:
   - MIDI 1.0 规范对系统专用消息的结构定义；MMA 公开规范是主要依据。
   - GM System On 与 Roland GS 复位的字节序列，由本地文件解析核对
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -98,6 +102,10 @@ SysEx 不是音频。不是所有设备都响应。校验和也不是加密。
 练习三：把 musicnet-000302 的复位消息移到音符之后导出一次。验收标准是能听出混响尾巴的差别，并说明时序为什么重要。
 
 练习四：在一个多端口工程里逐端口发复位，再导出重开。验收标准是确认每条端口的 SysEx 都保留下来，而不是只看当前端口。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[glossary:daw]]、[[instrument:timpani]]。
 :::
 
 ::: en
@@ -172,4 +180,8 @@ Exercise two: run a before-and-after listening comparison on musicnet-000301. Th
 Exercise three: move the reset in musicnet-000302 to after a note and export again. The acceptance criterion is hearing the difference in the reverb tail and explaining why timing matters.
 
 Exercise four: send the reset port by port in a multi-port project, then export and reopen. The acceptance criterion is confirming SysEx survived on every port, not just the current one.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[glossary:daw]], [[instrument:timpani]].
 :::

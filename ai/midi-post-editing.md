@@ -17,6 +17,10 @@ sources:
   - https://www.ableton.com/en/manual/editing-midi/
   - https://helpcenter.celemony.com/M5/doc/melodyneAssistant5/en/M5tour_QuickStart_assistant?env=live
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -93,6 +97,10 @@ CC1 调制、CC7 音量、CC11 表情、CC64 踏板和 CC10 声像按功能清�
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","D4","E4","G4","E4","D4","C4","G3"],"label":"固定钢琴短句参照","label_en":"Fixed piano phrase reference","hint":"浏览器合成示意；不是模型输出或处理前后对比。","hint_en":"A browser-synthesized exercise, not model output or a processing comparison."}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:velocity]]、[[glossary:rubato]]、[[glossary:legato]]。
 :::
 
 ::: en
@@ -169,4 +177,8 @@ Deliver the source, A–D MIDI files, round-tripped MIDI, three audio renders an
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","D4","E4","G4","E4","D4","C4","G3"],"label":"固定钢琴短句参照","label_en":"Fixed piano phrase reference","hint":"浏览器合成示意；不是模型输出或处理前后对比。","hint_en":"A browser-synthesized exercise, not model output or a processing comparison."}
 ```
+
+## Related entries
+
+See also: [[glossary:velocity]], [[glossary:rubato]], [[glossary:legato]].
 :::

@@ -22,8 +22,11 @@ instances:
 sources:
   - Everest, F. Alton，Master Handbook of Acoustics（McGraw-Hill）— 吸声与扩散章节核对，未引用
   - Newell, Philip，Recording Studio Design（Focal Press）— 控制室处理章节核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Absorption%20and%20Diffusion · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -79,6 +82,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：在房间里拍手并录音，标出颤动回声出现的时段，再加一处第一反射点处理重录。验收：能说清加处理前后回声段的变化，而不是只写"变好"。练习二：用同一段人声在三种处理状态下比较齿音与尾巴，写出每次动了哪一处。验收：判断与处理顺序一致，且能说出为什么每次只加一处。练习三：听一段持续和弦，判断低频是被吸收还是被房间模态抬高。验收：能区分发闷与发轰，并给出对应的两类处理。三项全过，才说明你能把"吸音还是扩散"当成一个可核查的选择，而不是贴材料的习惯。
+
+## 相关条目
+
+进一步对照：[[glossary:absorption]]、[[glossary:diffusion]]、[[glossary:room-treatment]]、[[glossary:bass-trap]]。
 :::
 
 ::: en
@@ -135,4 +142,8 @@ Case one, the single-voice song "Yangguan": the source is clean, ideal for heari
 
 ## Exercises and acceptance criteria
 Exercise one: clap and record in the room, mark where the flutter echo appears, then add one reflection-point treatment and record again. Pass: you can state how the echo section changed, rather than only writing "better". Exercise two: compare sibilance and tail on the same voice under three treatment states and write down what you changed each time. Pass: your judgement matches the order of changes and you can say why only one change was made at a time. Exercise three: listen to a sustained chord and decide whether bass was absorbed or raised by a room mode. Pass: you can tell dullness from boominess and give the corresponding treatment for each. Pass all three and you can treat "absorption or diffusion" as a checkable choice rather than a habit of sticking up material.
+
+## Related entries
+
+See also: [[glossary:absorption]], [[glossary:diffusion]], [[glossary:room-treatment]], [[glossary:bass-trap]].
 :::

@@ -23,8 +23,11 @@ sources:
   - Spitfire Audio 的 UACC 说明（官方文档），统一控制器切换奏法的约定。
   - Steinberg Cubase 的 Expression Maps 文档（官方文档）。
   - Elaine Gould, Behind Bars, Faber，奏法与记谱的对应。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Articulation%20Switching%20in%20Practice · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -98,6 +101,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：在同一音上做出连与断两组，把切换点分别放在音头上与换气处。验收：能说清哪一种保住了音头，并解释采样器为什么需要提前知道。练习二：分别为键位、CC32、映射表做一小节，写出各自的风险。验收：能指出换库或换宿主时哪一条路径会失效。练习三：把一段长连奏里的切换从长音中间移到换气处，比较前后。验收：能说明"像两件乐器"的原因，而不是只写"更顺"。练习四：把一个工程导成 MIDI 给另一台机器，检查奏法是否保留。验收：能说明映射表与键位在导出上的差别。四项全过，才说明你能把奏法切换当成可核查的工程决定。
+
+## 相关条目
+
+进一步对照：[[glossary:staccato]]、[[glossary:sampler]]、[[instrument:violin]]。
 :::
 
 ::: en
@@ -171,4 +178,8 @@ Case one, the first movement of Beethoven's String Quartet No. 8, where separate
 
 ## Exercises and acceptance criteria
 Exercise one: make legato and staccato on one note, placing the switch once on the attack and once at a breath. Pass: you can say which preserves the attack and why the sampler needs advance notice. Exercise two: make one bar each with keyswitch, CC32 and a mapping table, writing down each route's risk. Pass: you can name which route fails when the library or host changes. Exercise three: move a switch in a long legato passage from the middle of a note to a breath and compare. Pass: you can explain the "two instruments" effect rather than just writing "smoother". Exercise four: export a project to MIDI and open it on another machine to check whether articulation survives. Pass: you can explain the export difference between a mapping table and keyswitches. Pass all four and you can treat articulation switching as a checkable engineering decision.
+
+## Related entries
+
+See also: [[glossary:staccato]], [[glossary:sampler]], [[instrument:violin]].
 :::

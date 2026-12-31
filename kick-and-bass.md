@@ -22,8 +22,11 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, low-end chapter.
   - Huber and Runstein, Modern Recording Techniques, rhythm section mixing.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Kick%20and%20Bass · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +88,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 验收看可复述的动作。第一，能说清底鼓与贝斯各自负责什么，并指出两者基频是否重叠。第二，能用一次静音让另一条声部重新清楚，并据此判断谁该让位。第三，能在贝斯上做两到三分贝的窄衰减，而不是去推高主角。第四，能设置一次侧链，并说明触发点与恢复时机；若恢复过晚，能说出该调释放而不是阈值。第五，能解释为什么底鼓尾巴过长要先改包络而不是靠均衡硬切。第六，能在小音量与手机上确认两者都还在。六项里独立做到五项，就可以把这套流程用到自己的工程；做不到的回到对应那一节。
+
+## 相关条目
+
+进一步对照：[[glossary:eq]]、[[glossary:sidechain]]、[[glossary:compressor]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -146,4 +153,8 @@ That more low end means more power; that sidechain always beats EQ; that kick an
 ## Practice and acceptance criteria
 
 Judge by actions you can repeat. One: state what the kick and bass each carry, and whether their fundamentals overlap. Two: use one mute to bring the other part back and decide who should give way. Three: make a two-to-three dB narrow cut on the bass instead of pushing the lead. Four: set one sidechain and name its trigger and recovery point; if recovery is late, say why you adjust release rather than threshold. Five: explain why a long kick tail calls for an envelope change rather than a hard EQ cut. Six: confirm on low volume and on a phone that both parts survive. Manage five of the six independently and the routine is ready for your own sessions; revisit the relevant section for the rest.
+
+## Related entries
+
+See also: [[glossary:eq]], [[glossary:sidechain]], [[glossary:compressor]], [[instrument:drum-kit]].
 :::

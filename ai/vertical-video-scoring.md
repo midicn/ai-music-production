@@ -20,6 +20,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "竖屏配乐需在实际画幅与剪辑中核对入口、转场和音乐使用方式；只播放音频看不到字幕与按钮遮挡，也不能验证平台版本的节奏适配。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -89,6 +93,10 @@ example_basis: "竖屏配乐需在实际画幅与剪辑中核对入口、转场�
 ## 练习与验收标准
 
 选一条二十秒竖屏画面，导出带字幕的成片，做一版音乐并准备两版对比，交付发布清单与授权记录。验收标准是：第一秒出现动机或明确音色；前奏已剪掉或本来没有；字幕段有避让记录；结尾能无缝接回开头；手机外放能听到钩子；授权覆盖商业账号与投放；提示词与生成记录已留存；同画面有两版音乐。做到这些，你的配乐才在竖屏的真实条件下成立，而不是只在耳机里好听。
+
+## 相关条目
+
+进一步对照：[[glossary:loudness-normalization]]、[[glossary:sync-license]]、[[glossary:cue]]。
 :::
 
 ::: en
@@ -158,4 +166,8 @@ The cost of vertical scoring is structural recutting rather than polish; the lic
 ## Exercise and acceptance criteria
 
 Choose twenty seconds of vertical footage, export a cut with captions, score one version and prepare two for comparison, then submit the pre-post checklist and licence record. Pass when a motif or clear timbre appears in the first second; the intro is cut or was never there; caption ducking is recorded; the end joins the opening seamlessly; the hook is audible on a phone speaker; the licence covers commercial account and placement; the prompt and generation record are kept; and two music versions exist for the same footage. Then your score works under real vertical conditions, not only in headphones.
+
+## Related entries
+
+See also: [[glossary:loudness-normalization]], [[glossary:sync-license]], [[glossary:cue]].
 :::

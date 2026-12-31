@@ -24,6 +24,10 @@ sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, vocal sibilance and de-essing.
   - David Gibson, The Art of Mixing, vocal consonant preservation.
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

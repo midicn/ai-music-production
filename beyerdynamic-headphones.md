@@ -28,9 +28,12 @@ instances:
 sources:
   - 厂商公开的型号划分、阻抗版本与结构说明——依据来自官方页面。
   - 耳机监听与音箱判断的差异，对照监听惯例整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Monitoring%20Headphones · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -108,6 +111,9 @@ updated: 2026-12-18
 
 练习四：为一版自己的混音写复核清单，包含参照曲、电平与音箱复核项。验收标准是低频决定最终是在音箱上确认的。
 
+## 相关条目
+
+进一步对照：[[glossary:headphone-mix]]、[[glossary:monitoring]]、[[glossary:reference-monitor]]。
 :::
 
 ::: en
@@ -186,4 +192,7 @@ Exercise three: compare closed and open wear on thesession-000000 and write down
 
 Exercise four: write a re-check list for one of your mixes with reference, level and speaker check. The acceptance criterion is that the bass decision was confirmed on speakers.
 
+## Related entries
+
+See also: [[glossary:headphone-mix]], [[glossary:monitoring]], [[glossary:reference-monitor]].
 :::

@@ -23,8 +23,11 @@ instances:
 sources:
   - 美国版权局关于 AI 生成材料登记政策的公开说明；官方文件是主要依据。
   - 知识共享许可 4.0 的署名与再分发条款——依据来自官方文本。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Copyright%20and%20Training%20Data · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -98,6 +101,9 @@ updated: 2026-12-18
 
 练习四：把一段明确模仿某首作品的提示改写成风格参照提示，并说明改了什么。验收标准是能说清风格与具体作品的分界，且不再指向那一首。
 
+## 相关条目
+
+进一步对照：[[glossary:music-copyright]]、[[glossary:public-domain]]、[[glossary:fair-use]]、[[glossary:creative-commons]]。
 :::
 
 ::: en
@@ -171,4 +177,7 @@ Exercise three: write a checklist for one commercial delivery covering platform 
 
 Exercise four: rewrite a prompt that explicitly imitates a work into a style-reference prompt and say what changed. The acceptance criterion is explaining the boundary between style and a specific work, with no pointer to that work remaining.
 
+## Related entries
+
+See also: [[glossary:music-copyright]], [[glossary:public-domain]], [[glossary:fair-use]], [[glossary:creative-commons]].
 :::

@@ -28,9 +28,12 @@ instances:
 sources:
   - 厂商公开的高音结构、系列划分与背面调节说明；官方页面是主要依据。
   - 近场监听距离与高频判断的关系——依据来自监听惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=ADAM%20Audio%20Monitors · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -108,6 +111,9 @@ Genelec 的取向更中性，适合长时间判断；Focal 在中频的呈现不
 
 练习四：为一版自己的混音写一份跨系统复核清单，列出参照曲、电平与房间位置。验收标准是另一人照清单能重复出同样的判断。
 
+## 相关条目
+
+进一步对照：[[glossary:nearfield-monitor]]、[[glossary:reference-track]]、[[glossary:room-treatment]]。
 :::
 
 ::: en
@@ -185,4 +191,7 @@ Exercise three: listen to the three high layers of oga-000003, then re-check on 
 
 Exercise four: write a cross-system check list for one of your mixes with reference, level and room position. The acceptance criterion is that another person can reproduce the same judgement from your list.
 
+## Related entries
+
+See also: [[glossary:nearfield-monitor]], [[glossary:reference-track]], [[glossary:room-treatment]].
 :::

@@ -26,6 +26,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "自动母带需检查具体服务的处理范围，再测量同一混音处理后的响度与真峰值；普通曲目播放不能证明助手改善了该混音或满足目标交付标准。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -73,6 +77,10 @@ example_basis: "自动母带需检查具体服务的处理范围，再测量同�
 
 ## 练习与验收标准
 选一首你自己的混音，做一次自动母带并交付输入测量表、输出测量表、盲听记录与交付清单。验收标准是：混音已定稿；目标响度与真峰值写明；有参考曲对照；限幅后瞬态与低频已检查；交付项按平台规格齐全；动态作品已转人工复核。方法见 [盲听测试](../blind-listening-tests/) 与 [调用成本与配额](../ai-api-cost-map/)。
+
+## 相关条目
+
+进一步对照：[[glossary:mastering]]、[[glossary:lufs]]、[[glossary:limiter]]。
 :::
 
 ::: en
@@ -120,4 +128,8 @@ For a six-track EP, the six mixes are first brought to -14 LUFS and -1 dBTP. Aft
 
 ## Exercise and acceptance criteria
 Take one of your mixes, run an automatic master and submit an input measurement sheet, an output measurement sheet, a blind-listening record and a delivery checklist. Pass when the mix is final, loudness and true-peak targets are written down, a reference comparison exists, transients and low end were checked after limiting, deliverables match the platform spec, and wide-dynamics work was sent for human review. See [blind listening tests](../blind-listening-tests/) and [API cost and quotas](../ai-api-cost-map/).
+
+## Related entries
+
+See also: [[glossary:mastering]], [[glossary:lufs]], [[glossary:limiter]].
 :::

@@ -22,8 +22,11 @@ instances:
 sources:
   - Gordon Reid, Sound On Sound Synth Secrets.
   - Udo Zölzer, DAFX.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Subtractive%20Synthesis · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -94,6 +97,10 @@ updated: 2026-12-18
 练习三：找一个发闷的预设，只用截止、包络量、键盘跟踪三个控制去修正。验收标准是能定位到其中至少一个控制并说明修正前后听感的差别；做不到时回到失败案例表对照。
 
 练习四：把一条锯齿音从起音到释放听完，写下你的截止、共振与包络量设置，再说明如果关掉键盘跟踪，高音区会出现什么问题。验收标准是能把键盘跟踪与截止位置联系起来，并给出一句可回听的验证方法。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:eq]]、[[instrument:minimoog]]、[[period:modern]]。
 :::
 
 ::: en
@@ -165,4 +172,8 @@ Exercise two: run through the executable steps on oga-000163 and write down the 
 Exercise three: take a dull preset and correct it using only cutoff, envelope amount and key tracking. The acceptance criterion is locating at least one of those controls and describing the difference before and after; if you cannot, go back to the failure table.
 
 Exercise four: listen to one sawtooth note from attack to release, write down your cutoff, resonance and envelope amount, then say what happens in the high register if key tracking is switched off. The acceptance criterion is linking key tracking to cutoff position and giving one verification method you can re-listen to.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:eq]], [[instrument:minimoog]], [[period:modern]].
 :::

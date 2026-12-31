@@ -21,8 +21,11 @@ instances:
 sources:
   - 轨道命名与总线对应的做法，参考 DAW 文档。
   - 颜色分组与可读性的经验；音乐制作工作流惯例是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Track%20Naming%20and%20Colour · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -94,6 +97,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：给一条新轨写出角色加来源的名字。验收：他人不看说明也能说出这条轨做什么。练习二：为一个二十轨工程配五到六种颜色。验收：独奏任意一色时，眼睛能先于名字找到整组。练习三：核对总线名与子轨的对应关系。验收：每组听起来像一件事，没有送错组的子轨。练习四：把备用 take 加前缀并移出主流程。验收：三秒内能找到任意正常轨，且不会误选试听版。四项全过，才说明你能把命名与配色当成工程的索引，而不是收尾时的美化。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:bus]]、[[glossary:stems]]。
 :::
 
 ::: en
@@ -165,4 +172,8 @@ Case one: a march with many parts suits naming and colouring by instrument famil
 ## Exercises and acceptance criteria
 
 Exercise one: write a role-plus-source name for a new track. Pass: another person can say what it does without extra explanation. Exercise two: colour a twenty-track session with five or six colours. Pass: you can find a whole group by colour before reading any name. Exercise three: check bus names against child tracks. Pass: each group sounds like one thing and nothing routes to the wrong group. Exercise four: prefix alternate takes and move them out of the main flow. Pass: you can find any normal track in three seconds without picking an audition. Pass all four and you can treat naming and colouring as the index of a session rather than final decoration.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:bus]], [[glossary:stems]].
 :::

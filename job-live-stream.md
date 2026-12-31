@@ -24,7 +24,6 @@ sources:
   - OBS Studio 官方文档 — Audio Mixer、Audio Filters 与 Audio Monitoring 三节。
   - Twitch Music Guidelines — 直播、回放与剪辑片段的音乐使用边界。
   - EBU R 128 — 响度与真峰值的测量口径。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Live%20Stream%20Audio · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: guide
 tool_vendor: —
 tool_form: 流程
@@ -33,6 +32,10 @@ tool_price: 不适用
 tool_jobs: [流程]
 tool_verified: 2026-10-31
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -112,6 +115,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：画出自己直播的信号链，标出每路的名字与前后推子。验收：监听只有一条路径。练习二：做聊天、游戏、休息三个场景并存一套音量。验收：切换时音乐先降再开麦。练习三：用手机外放听一段，写出字头是否清楚。验收：每个字都听得清，床不抢话。三项全过，才说明你把直播音频当成了一张可核查的场景表。
+
+## 相关条目
+
+进一步对照：[[glossary:loudness-normalization]]、[[glossary:headroom]]、[[instrument:polysynth]]。
 :::
 
 ::: en
@@ -188,4 +195,8 @@ Case one, a talk scene. Starting point: the voice has a high-pass at 80–100 Hz
 ## Exercises and acceptance criteria
 
 Exercise one: draw your own signal chain with a name and pre/post-fader setting for every path. Pass: only one monitoring route. Exercise two: build talk, game and break scenes and save a level set for each. Pass: the music drops before the microphone opens on every switch. Exercise three: listen to a stretch on a phone speaker and write whether the consonants survive. Pass: every word is clear and the bed does not talk over you. Pass all three and you are reading stream audio as a checkable scene table.
+
+## Related entries
+
+See also: [[glossary:loudness-normalization]], [[glossary:headroom]], [[instrument:polysynth]].
 :::

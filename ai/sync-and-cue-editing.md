@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "同步与 cue 剪辑依赖画面帧率、时间码、标记和实际切点，需要对同一段画面与音乐做受控对齐；离开视频只播放音乐，不能验证命中点、时长或改版后的同步关系。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -76,6 +80,10 @@ example_basis: "同步与 cue 剪辑依赖画面帧率、时间码、标记和�
 ## 练习与验收标准
 
 取一段三十秒画面和一段可编辑音乐，交付一份落点表（含帧号与乐句位置）、一份 tempo map、一段带画面的复听结论和一份 brief 修订记录。验收标准是：帧率与时间码起点写明；每个切点都有乐句依据且避开重音与长混响；rubato 段落有逐段落点；长度变化采用删整句或复制段而非拉伸尾音；带画面从头复听一遍且三个落点都通过；切点理由进 brief，下一版可复现。做到这些，改版时就不用重新猜切点在哪里。
+
+## 相关条目
+
+进一步对照：[[glossary:tempo]]、[[glossary:cue]]。
 :::
 
 ::: en
@@ -133,4 +141,8 @@ A thirty-second ad needs landings at five, seventeen and twenty-nine seconds. Th
 ## Exercise and acceptance criteria
 
 Take thirty seconds of picture and an editable cue, and submit a landing table with frame numbers and phrase positions, a tempo map, a review conclusion with picture and a brief revision record. Pass when frame rate and timecode start are stated; every cut has a phrase reason and avoids accents and long reverb; rubato passages have per-section points; length changes delete or repeat whole phrases rather than stretching the tail; a full picture review passes all three landings; and the reasons are in the brief so the next version can be reproduced. Then a revision no longer means guessing where the cuts go.
+
+## Related entries
+
+See also: [[glossary:tempo]], [[glossary:cue]].
 :::

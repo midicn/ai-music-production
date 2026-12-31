@@ -26,6 +26,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "DAW 内置功能须分别核对伴奏生成、对齐与分轨功能的版本、输入及本地或云端边界；播放任意曲目不能证明这些功能在当前工程里可用、可逆或已获授权。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -94,6 +98,10 @@ example_basis: "DAW 内置功能须分别核对伴奏生成、对齐与分轨功
 ## 练习与验收标准
 
 选一条三十到六十秒的音频，在宿主里完成一次对齐、一次分离和一次旁通 A/B，并写清每项功能是本地还是云端。交付处理前后的工程、A/B 记录和一段无助手的手工复核结论。验收标准是：原轨未被覆盖；每项功能有核验日与来源类别；A/B 已做响度对齐；旧版协作者的替代文件已导出；分离伪影有具体处理；手工复核通过。做到这些，内置助手才是省时间的工具，而不是新的锁定点。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:stems]]、[[glossary:tempo]]。
 :::
 
 ::: en
@@ -162,4 +170,8 @@ Alignment is usable but the tempo shifts need human confirmation, and an older c
 ## Exercise and acceptance criteria
 
 Take a thirty-to-sixty-second audio clip, run one alignment, one separation and one bypass A/B in the host, and state whether each feature is local or cloud. Submit the before and after sessions, the A/B record and a no-assistant manual review conclusion. Pass when the original track is untouched; every feature has a verification date and source category; A/B was loudness-matched; alternative files exist for an older collaborator; separation artefacts have a concrete fix; and manual review passes. Then built-in assistants save time without becoming a new lock-in.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:stems]], [[glossary:tempo]].
 :::

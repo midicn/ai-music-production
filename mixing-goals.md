@@ -22,8 +22,11 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, balance and monitoring chapters.
   - David Gibson, The Art of Mixing, visual mapping of clarity and balance.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Goals%20of%20Mixing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +90,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：在一段多声部素材上写出三句目标，再请一位听众只听副歌八小节，说出他认为的主线，与你的句子比对。练习二：旁通全部处理做静态平衡，隔一天后在低音量下复听，记录层次是否还在。练习三：做一版只提高响度、一版制造真实段落落差的版本，匹配响度后比较哪版更有情绪。验收标准是：能说明三个目标的排序理由；能用三句话落定领唱、支撑与缝隙声部；能描述从静态平衡到空间与自动化的顺序；看到更响就更有情绪的说法时，能指出它混淆了响度与落差。四项都做到，这一节就算读完。
+
+## 相关条目
+
+进一步对照：[[glossary:bus]]、[[glossary:panning]]、[[instrument:drum-kit]]、[[period:contemporary]]。
 :::
 
 ::: en
@@ -150,4 +157,8 @@ That the goal is to make every instrument clear; that louder means more emotion;
 ## Practice and acceptance criteria
 
 Practice one: write three goal sentences for a multi-part passage and have a listener who hears only eight chorus bars name the lead, then compare. Practice two: make a static-balance version with processing bypassed and, the next day, check at low volume whether hierarchy survives. Practice three: make one version that only raises level and one that creates real section contrast, then compare at matched loudness. Acceptance: you can justify the order of the three goals; you can name the lead, support and gap parts in three sentences; you can describe the order from static balance to space and automation; and when someone claims louder is more emotional, you can name the confusion between level and contrast. All four mean this section is done.
+
+## Related entries
+
+See also: [[glossary:bus]], [[glossary:panning]], [[instrument:drum-kit]], [[period:contemporary]].
 :::

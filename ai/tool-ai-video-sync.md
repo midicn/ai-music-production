@@ -26,6 +26,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "视频配乐辅助需区分自动重排现有音乐和从画面生成新音乐，再检查帧率与时间码；脱离画面播放音乐不能证明系统读取了剪辑点。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -71,6 +75,10 @@ example_basis: "视频配乐辅助需区分自动重排现有音乐和从画面�
 
 ## 练习与验收标准
 为一支三十秒片段做一版临时配乐并交付帧率时间码记录、命中点表、候选比较记录与授权摘录。验收标准是：帧率与起始时间码写明；命中点已手动核对；在实际对白下检查过混音；生成结果明确标为 temp score；最终交付已换成清权音乐。相关条目见 [同步与 cue 剪辑](../sync-and-cue-editing/) 与 [调用成本与配额](../ai-api-cost-map/)。
+
+## 相关条目
+
+进一步对照：[[glossary:sync-license]]、[[glossary:cue]]、[[glossary:incidental-music]]。
 :::
 
 ::: en
@@ -116,4 +124,8 @@ A thirty-second trailer uses Remix to fit existing music to the target duration,
 
 ## Exercise and acceptance criteria
 Score a thirty-second clip with a temp track and submit a frame-rate and timecode record, a hit-point sheet, a candidate comparison record and a licence extract. Pass when frame rate and start timecode are written down, hit points were checked by hand, the mix was assessed against real dialogue, output is explicitly marked as a temp score, and final delivery uses cleared music. See [sync and cue editing](../sync-and-cue-editing/) and [API cost and quotas](../ai-api-cost-map/).
+
+## Related entries
+
+See also: [[glossary:sync-license]], [[glossary:cue]], [[glossary:incidental-music]].
 :::

@@ -30,6 +30,10 @@ sources:
   - https://stability.ai/stable-audio
   - https://stability.ai/
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +91,10 @@ Stable Audio 是包含不同代际与用途的模型和服务系列，不能把�
 ## 练习与验收标准
 
 用三段 C1 曲目各做一次导出与编辑验收，交付版本记录、导出属性表、结构比对表、循环接缝记录与许可核对表。验收标准是：写明具体模型、入口、版本与核验日；三组实例各有具体检查理由；导出格式、采样率与允许输出逐项核对；关键音符和段落逐段比对；首尾接缝单独试听；许可按具体模型与入口记录；结论只针对当前版本，不写成整个系列的永久属性。做到这些，你比较的是能进工程的素材，而不是系列名称带来的预期。
+
+## 相关条目
+
+进一步对照：[[glossary:sampler]]、[[instrument:polysynth]]、[[glossary:reverb]]。
 :::
 
 ::: en
@@ -144,4 +152,8 @@ The target is a thirty-second instrumental bed, generated to that duration again
 ## Exercise and acceptance criteria
 
 Run one export and edit acceptance on each of the three C1 tracks. Submit version records, export-property tables, structure comparisons, seam logs and licence checks. Pass when the exact model, entry, version and verification date are written down; each of the three instances has a concrete reason; format, sample rate and allowed outputs are checked item by item; important notes and sections are compared segment by segment; the seam is auditioned separately; licences are recorded for the exact model and entry; and the conclusion applies only to the current version rather than as a permanent property of the whole family. Then you are comparing material that can enter a session, not expectations carried by a family name.
+
+## Related entries
+
+See also: [[glossary:sampler]], [[instrument:polysynth]], [[glossary:reverb]].
 :::

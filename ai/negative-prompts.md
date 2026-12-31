@@ -20,6 +20,10 @@ sources:
   - https://arxiv.org/abs/1706.03825
   - https://huggingface.co/docs/diffusers/main/en/using-diffusers/conditional_image_generation
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +88,10 @@ updated: "2026-11-28"
 ## 练习与验收标准
 
 选一个目标编制，先写清正向描述，再在支持排除项的平台上做"有无排除项"的对照，一次只改一项并保留前后输出。验收标准是：先确认了平台能力并如实记录；正向描述在两次生成中完全一致；只改一个排除项；记录了目标是否下降与其他声部是否受损；随机不可固定时用多条样本比较；无负面条件时改用正向编制与筛选并核对权利。把提示、输出与判定放在一起，交给另一位读者只凭记录复述你的结论；若对方需要追问哪一项起了作用，就说明对照还不够干净。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:tempo]]、[[glossary:daw]]。
 :::
 
 ::: en
@@ -148,4 +156,8 @@ If rounds two and three both damage other parts, the exclusion is imprecise or t
 ## Exercise and acceptance criteria
 
 Pick a target ensemble, write the positive description first, then run a with-and-without-exclusion comparison on a platform that supports exclusions, changing one item at a time and keeping both outputs. Criteria: capability was confirmed and recorded honestly; the positive description is identical in both runs; only one exclusion changed; the record notes whether the target decreased and whether other parts suffered; several samples were compared where randomness could not be fixed; and without a negative feature a positive arrangement plus filtering was used with permissions checked. Keep prompts, outputs and the verdict together, and ask another reader to restate your conclusion from the record alone; if they must ask which item had the effect, the comparison is not clean enough.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:tempo]], [[glossary:daw]].
 :::

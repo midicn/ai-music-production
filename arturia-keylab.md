@@ -29,9 +29,12 @@ instances:
 sources:
   - 厂商公开的键盘规格、控制器数量与随附软件说明——依据来自官方页面。
   - MIDI 力度、触后与控制器映射的通识，对照 MIDI 规范整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Arturia%20KeyLab · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -109,6 +112,9 @@ updated: 2026-12-18
 
 练习四：为 mutopia-000046 建一份可换机打开的工程，检查映射是否保留。验收标准是能列出需要重新设置的项与原因。
 
+## 相关条目
+
+进一步对照：[[instrument:midi-controller]]、[[instrument:virtual-instruments]]、[[glossary:velocity]]。
 :::
 
 ::: en
@@ -187,4 +193,7 @@ Exercise three: trigger pad and synth parts separately on oga-000004 and record 
 
 Exercise four: prepare a project for mutopia-000046 that opens on another machine and check the mapping. The acceptance criterion is listing what must be reset and why.
 
+## Related entries
+
+See also: [[instrument:midi-controller]], [[instrument:virtual-instruments]], [[glossary:velocity]].
 :::

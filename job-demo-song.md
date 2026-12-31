@@ -22,7 +22,6 @@ instances:
 sources:
   - Demo 的结构、粗混与导出做法——依据来自音乐制作流程惯例。
   - 参考曲与手机外放判断的用法，对照混音教学惯例整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Finishing%20a%20Demo · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: guide
 tool_vendor: —
 tool_form: 流程
@@ -31,6 +30,10 @@ tool_price: 不适用
 tool_jobs: [流程]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -100,6 +103,10 @@ updated: 2026-12-18
 ## 常见返工原因
 
 先做音色后做结构，八小节会一直循环；编曲塞满，人声没有位置；导出前没在手机与耳机各听一次，低频或齿音在别的系统上翻车；版本命名混乱，对方听的是旧文件；把 Demo 当成品混，时间花在母带而不是段落上；未完成的段落也发出去，对方听到的其实是半成品。
+
+## 相关条目
+
+进一步对照：[[glossary:reference-track]]、[[instrument:popular-voice]]。
 :::
 
 ::: en
@@ -169,4 +176,8 @@ Check rights and files separately before delivery. You sign your own melody, lyr
 ## Why work gets sent back
 
 Sound design comes before structure, so the eight bars loop forever. The arrangement is full and the vocal has nowhere to sit. Nobody checked on a phone and on headphones, so the low end or the sibilance fails elsewhere. Version names are a mess and the listener opens an old file. The demo is mixed like a master, with time spent on limiting instead of sections.
+
+## Related entries
+
+See also: [[glossary:reference-track]], [[instrument:popular-voice]].
 :::

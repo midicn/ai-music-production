@@ -24,8 +24,11 @@ sources:
   - Huber & Runstein, Modern Recording Techniques, vocal tracking chapter
   - Bartlett, Practical Recording Techniques, vocal miking section
   - Shure, Microphone Techniques for Recording（厂商文档）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Vocal%20Miking · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -104,6 +107,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：按三个数字摆好话筒并录一句带 s 与 p 的句子。验收：能听出摆位先解决了多少齿音与爆破。练习二：把防喷罩从贴嘴唇移到网罩外五厘米。验收：能说出为什么位置比有无防喷罩更关键。练习三：在同一房间分别用心形与全指向录同一句。验收：能指出房间反射的差别，并说明何时全指向值得用。练习四：用近讲与半米距离各录一段大动态句子。验收：能判断哪一段保住了强弱，并说明房间不好时该怎么办。四项全过，才说明你能把人声拾音当成按症状分诊的流程，而不是不断换话筒。
+
+## 相关条目
+
+进一步对照：[[instrument:voice]]、[[glossary:polar-pattern]]、[[glossary:condenser-microphone]]、[[glossary:noise-floor]]。
 :::
 
 ::: en
@@ -179,4 +186,8 @@ Case one: "Erlkönig" switches between narration and characters, from whisper to
 ## Exercises and acceptance criteria
 
 Exercise one: set up from the three numbers and record a line containing s and p. Pass: you can hear how much placement alone removed. Exercise two: move the pop filter from the lips to about five centimetres off the grille. Pass: you can say why position matters more than presence. Exercise three: record the same line in cardioid and in omni in one room. Pass: you can describe the difference in room reflections and when omni is worth using. Exercise four: record a wide-dynamic line close and at half a metre. Pass: you can tell which keeps the dynamics and what to do when the room is poor. Pass all four and you can treat vocal miking as triage by symptom rather than an endless search for a different microphone.
+
+## Related entries
+
+See also: [[instrument:voice]], [[glossary:polar-pattern]], [[glossary:condenser-microphone]], [[glossary:noise-floor]].
 :::

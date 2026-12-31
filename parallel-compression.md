@@ -22,8 +22,11 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, parallel compression section.
   - Huber and Runstein, Modern Recording Techniques, dynamics processing.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Parallel%20Compression · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +88,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 验收看能否独立建成一条干净的并行链。第一，能说明并行压缩与串联压缩各自适用什么目标。第二，能在两路都不处理时做增益匹配，并核对延迟补偿与极性。第三，能从支路静音开始逐格混入，并说出持续声与背景声的变化。第四，能判断支路高通是否必要，并说明它可能影响相位关系。第五，能在整段里匹配响度旁通比较，区分更响与更密。第六，能指出至少一种不适合并行压缩的素材，并给出改用串联的理由。六项里独立做到五项，就可以把这套流程用到自己的工程；做不到的回到对应那一节。
+
+## 相关条目
+
+进一步对照：[[glossary:compressor]]、[[glossary:bus]]、[[instrument:drum-kit]]、[[period:contemporary]]。
 :::
 
 ::: en
@@ -146,4 +153,8 @@ That parallel compression is parallel EQ; that more compressed signal is better;
 ## Practice and acceptance criteria
 
 Judge whether you can build a clean parallel chain on your own. One: state what parallel and serial compression each suit. Two: match gain with both paths unprocessed and check delay compensation and polarity. Three: bring the branch up from silence a little at a time and describe what happens to sustain and background. Four: decide whether a branch high-pass is needed and explain how it can affect phase. Five: bypass and compare in the full section at matched loudness, separating louder from denser. Six: name one source that does not suit parallel compression and justify using serial instead. Manage five of the six independently and the routine is ready for your own sessions; revisit the relevant section for the rest.
+
+## Related entries
+
+See also: [[glossary:compressor]], [[glossary:bus]], [[instrument:drum-kit]], [[period:contemporary]].
 :::

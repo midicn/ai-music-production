@@ -21,8 +21,11 @@ instances:
 sources:
   - MusicXML 的设计目标与常见丢失项，对照公开格式文档整理。
   - 记谱软件与 DAW 之间的往返流程（软件公开说明）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Score%20Exchange%20Formats · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -99,6 +102,10 @@ MusicXML 用结构化标签描述音符、休止、连音、力度、歌词与�
 练习三：在 musicnet-000068 上做一次往返，核对小节数、声部数与首尾音。验收标准是能说明为什么整理声部与拍号要放在回谱之前。
 
 练习四：为一段谱准备交付包。验收标准是同时给出 PDF 与源文件，并写明交换目的与所用格式，让接收方有选择。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:tempo]]、[[glossary:timbre]]。
 :::
 
 ::: en
@@ -175,4 +182,8 @@ Exercise two: import thesession-015842 with quantisation and compare ornament le
 Exercise three: do one round trip on musicnet-000068 and check bar count, voice count and first and last notes. The acceptance criterion is explaining why voices and time signatures are tidied before returning to notation.
 
 Exercise four: prepare a delivery package for a passage. The acceptance criterion is providing both a PDF and a source file, with the purpose and format stated so the recipient has a choice.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:tempo]], [[glossary:timbre]].
 :::

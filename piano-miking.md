@@ -24,8 +24,11 @@ sources:
   - Eargle, The Microphone Book, 3rd ed., piano chapters
   - Everest, Master Handbook of Acoustics, low-frequency treatment in small rooms
   - DPA Microphones, 钢琴拾音指南（厂商文档）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Piano%20Miking · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：在同一架琴上分别用全开、短撑、闭盖各录一小段。验收：能说出盖板如何改变亮度、宽度与隔离，并说明为什么先定盖板再谈话筒。练习二：用间隔摆法相距六十到一百厘米录一遍，再按单声道听。验收：能说出间距与时间差的关系，并解释为什么间距越大中频掉得越早。练习三：把话筒从正对弦槌偏到十到二十度。验收：能听出锤头、琴弦与音板比例的变化，而不是只说声音更柔和。练习四：在 giantmidi-003263 上分别按独奏与伴奏两种身份判断踏板声。验收：能说明同样的机械声为何在一种情况下属于演奏、在另一种情况下是噪声。四项全过，才说明你能把钢琴拾音当成可核查的录音决定。
+
+## 相关条目
+
+进一步对照：[[instrument:piano]]、[[glossary:stereo-technique]]、[[glossary:phase]]、[[glossary:room-treatment]]。
 :::
 
 ::: en
@@ -163,4 +170,8 @@ Case one, atepp-000075, Scriabin's "Poème-fantaisie" slow movement, where low a
 ## Exercises and acceptance criteria
 
 Exercise one: record a short passage on the same piano with the lid fully open, half stick and closed. Pass: you can say how the lid changes brightness, width and isolation, and why it is decided before the microphones. Exercise two: record with a spaced pair 60 to 100 cm apart and then listen in mono. Pass: you can relate spacing to time difference and explain why a wider pair drops more midrange. Exercise three: move the mics from facing the hammers to 10 to 20 degrees off axis. Pass: you can hear the change in the balance of hammer, string and soundboard rather than just saying it sounds softer. Exercise four: judge pedal sound in giantmidi-003263 both as a solo and as a backing. Pass: you can explain why the same mechanical sound belongs to the performance in one case and is noise in the other. Pass all four and you can treat piano miking as a checkable recording decision.
+
+## Related entries
+
+See also: [[instrument:piano]], [[glossary:stereo-technique]], [[glossary:phase]], [[glossary:room-treatment]].
 :::

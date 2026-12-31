@@ -21,8 +21,11 @@ instances:
 sources:
   - 速度映射与自由速度的处理方式——依据来自 DAW 公开文档。
   - 演奏速度变化与记谱的关系，对照表演实践惯例整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Tempo%20Mapping · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -88,6 +91,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：给一段自由钢琴录音标出三个速度节点并画出过渡。验收：回放时听不到折角，句尾松开自然。练习二：把同一段用固定网格与速度映射各量化一次。验收：能指出固定网格把哪一处推拉削掉了。练习三：复制一个带速度曲线的段落，再听对齐。验收：复制段的呼吸与原段一致，第一拍就对齐。练习四：让一条虚拟乐器轨分别按固定拍与映射走，与人声对照。验收：能听出映射版更贴合，并说明为什么。四项全过，才说明你能把速度映射当成演奏的描述，而不是多画几条线。
+
+## 相关条目
+
+进一步对照：[[glossary:tempo]]、[[glossary:daw]]、[[glossary:velocity]]。
 :::
 
 ::: en
@@ -153,4 +160,8 @@ Case one: the freely moving ballade. Start by hearing the whole take and marking
 ## Exercises and acceptance criteria
 
 Exercise one: mark three tempo points on a free piano take and draw the transitions. Pass: no stumble is audible and the ending relaxes naturally. Exercise two: quantise the same passage once to a fixed grid and once to a map. Pass: you can name what the fixed grid removed. Exercise three: copy a section with its tempo curve and listen for alignment. Pass: the copy breathes like the original and lines up from beat one. Exercise four: run a virtual track on a fixed beat and then on the map, against a voice. Pass: you can hear which sits better and say why. Pass all four and you can treat a tempo map as a description of a performance rather than extra lines on a graph.
+
+## Related entries
+
+See also: [[glossary:tempo]], [[glossary:daw]], [[glossary:velocity]].
 :::

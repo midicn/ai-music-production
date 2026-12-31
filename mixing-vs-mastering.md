@@ -21,8 +21,11 @@ instances:
 sources:
   - 混音交母带的余量、采样率与是否含总线处理的惯例——依据来自后期制作惯例。
   - 母带只做全局判断而不重混的原则，对照母带工程教材惯例整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Mixing%20versus%20Mastering · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

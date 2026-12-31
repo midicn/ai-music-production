@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Form（Oxford University Press），用于核对段落与张力分布
   - Leonard B. Meyer, Emotion and Meaning in Music（University of Chicago Press, 1956），用于核对期待与解决的情绪机制
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Emotional%20Arc · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -83,6 +86,10 @@ updated: 2026-12-18
 每次练习留一张节点表：起点、转折、落点各写一行，注明当时三条线各自的状态。回放时在转折和落点处暂停，确认顶点之后至少有一条线已经开始回落。隔一天再听，若节点位置依然清楚，曲线才成立。把节点表随工程存档，下一轮修改时按表核对，不要凭印象重新安排。若某段的能量与表里写的不一致，先改段落本身，不要只调音量。
 
 复核时把节点表与时间线叠看：起点、转折、落点三处都应有可听的变化，若某处只是音量动了一下，回到第二步重画那条线。把三次练习的节点表并排，看自己是否总把顶点放在同一位置，必要时试着提前或推后一小段再听。每次只改一处，改完隔一天复听，节点仍清楚才算过。另做一版把顶点削平两格的对照，与完成版交替听，确认顶点确实由密度或音区造成，而不是响度堆出来的。把对照版与节点表一起归档，下一轮按表核对谁动了哪条线。每次复核只动表里写明的那一条线，改完把新旧节点表并排，确认其余节点位置没变。若两张表整体都移了，先查是不是只调了音量，再决定是否继续。归档时附上当天的听感备注，隔周回看能看出判断有没有漂移。
+
+## 相关条目
+
+进一步对照：[[glossary:harmony]]、[[glossary:phrase]]、[[glossary:cadence]]、[[period:romantic]]。
 :::
 
 ::: en
@@ -138,4 +145,8 @@ The first failure is that every section pushes, so the curve flattens; check whe
 ## Practice and acceptance criteria
 
 Practise on a short piece with a clear close, draw the three lines using the five steps, then self-check against three conditions: with volume changes flattened, you can still place the peak near two thirds; after the peak you can name which line falls first; the ending feels closed without a forced fade. If all three hold, the curve is built from tension and release. If one fails, return to that step and adjust nodes and layers rather than covering the problem with an overall crescendo.
+
+## Related entries
+
+See also: [[glossary:harmony]], [[glossary:phrase]], [[glossary:cadence]], [[period:romantic]].
 :::

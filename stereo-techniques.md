@@ -21,8 +21,11 @@ instances:
 sources:
   - Streicher and Dooley, Basic Stereo Microphone Perspectives, AES preprint
   - Eargle, The Microphone Book, 3rd ed., stereo array chapters
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Stereo%20Techniques · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +89,10 @@ XY 夹角 90 至 135 度，对准声源中心。ORTF 保持 17 厘米与 110 度
 
 ## 练习与验收标准
 练习一：用同一声源分别摆 XY、ORTF、AB、MS，记录各自的宽度。验收：能说出四种制式各靠什么产生宽度。练习二：每种制式切到单声道，记录中央与低频的变化。验收：能判断哪种制式在当前声源上兼容最好。练习三：让声源左右移动，听是否连续。验收：能说明移动不连续时应调整间距还是角度。三项全过，才算把制式当成一组取舍，而不是一个越宽越好的排名。
+
+## 相关条目
+
+进一步对照：[[glossary:stereo-technique]]、[[glossary:phase]]、[[instrument:choir-scoring]]。
 :::
 
 ::: en
@@ -150,4 +157,8 @@ Case one, pdmx-000166: an orchestral passage with widely spread sections suits c
 
 ## Exercises and acceptance criteria
 Exercise one: set XY, ORTF, AB and MS on the same source and record each one's width. Pass: you can say what produces width in each technique. Exercise two: switch each technique to mono and record the changes in the centre and low end. Pass: you can judge which array is most compatible on this source. Exercise three: move the source across the image and listen for continuity. Pass: you can say whether a broken movement calls for a change of spacing or of angle. Pass all three and you have treated techniques as a set of trade-offs rather than a ranking where wider is always better.
+
+## Related entries
+
+See also: [[glossary:stereo-technique]], [[glossary:phase]], [[instrument:choir-scoring]].
 :::

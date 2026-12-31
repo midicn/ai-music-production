@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Overture（Oxford University Press），用于核对引子与过渡的功能
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Coda（Oxford University Press），用于核对尾奏的收束方式
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Intro%2C%20Transition%20and%20Outro · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +90,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：为一段曲子写出引子、过渡与尾奏各一句功能说明。验收：每句只含一个元素或一个参数。练习二：把生硬的过渡改成只改一个参数的版本。验收：能说出改的是音区、和声还是密度。练习三：把突然停止的尾奏改成有落点的版本。验收：能说出解决发生在哪一拍。三项全过，才说明你把段落当成了一张可核查的功能表。
+
+## 相关条目
+
+进一步对照：[[glossary:overture]]、[[glossary:coda]]、[[glossary:prelude]]、[[period:baroque]]。
 :::
 
 ::: en
@@ -150,4 +157,8 @@ Case one, the French overture. Starting point: a dotted slow intro turns into a 
 ## Exercises and acceptance criteria
 
 Exercise one: write one line of function for the intro, transition and outro of a piece. Pass: each line names one element or one parameter. Exercise two: rewrite a stiff transition so it changes only one parameter. Pass: you can say whether it is register, harmony or density. Exercise three: turn an abrupt outro into one with a landing point. Pass: you can name the beat on which the resolution happens. Pass all three and you are reading sections as a checkable function table.
+
+## Related entries
+
+See also: [[glossary:overture]], [[glossary:coda]], [[glossary:prelude]], [[period:baroque]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - MIDI 时钟的二十四拍分辨率与字时钟定义——依据来自MIDI 规范。
   - 主从同步链路与漂移的排查方法，对照录音棚工程惯例整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Clock%20Source%20and%20Master-Slave · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +89,10 @@ MIDI 时钟不传音频，字时钟也不传音符。设备越多不代表同步
 
 ## 练习与验收标准
 练习一：画出一套三设备链路的主从关系，标出谁发脉冲、谁跟随。验收：能说明为什么只能有一个主时钟。练习二：把 DAW 分别从内部时钟与外部时钟启动，比较一分钟后的对齐情况。验收：能说清漂移是缓慢积累的，而不是立刻出现。练习三：听同一段节拍在同步与漂移两种状态下的高频与声像。验收：能指出摆动来自不同步，而不是音色本身。练习四：用分配器并联两台从设备，与串联版本比较。验收：能说明链路长度与抖动的关系。四项全过，才说明你能把主从同步当成可核查的工程问题。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[glossary:sample-rate]]、[[instrument:sequencer]]。
 :::
 
 ::: en
@@ -149,4 +156,8 @@ Case one, the steady four-beat disco pulse: use it as an audible reference for a
 
 ## Exercises and acceptance criteria
 Exercise one: draw a three-device chain and mark who sends the pulse and who follows. Pass: you can say why only one master is allowed. Exercise two: start the DAW once on internal clock and once on external clock and compare alignment after a minute. Pass: you can explain that drift builds slowly rather than appearing at once. Exercise three: hear the same beat material locked and drifting, and compare highs and image. Pass: you can attribute sway to sync rather than tone. Exercise four: connect two slaves in parallel with a distributor and compare with the serial version. Pass: you can describe the link between chain length and jitter. Pass all four and you can treat master-slave sync as a checkable engineering problem.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[glossary:sample-rate]], [[instrument:sequencer]].
 :::

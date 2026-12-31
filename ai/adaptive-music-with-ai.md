@@ -20,6 +20,10 @@ sources:
   - https://www.audiokinetic.com/
   - https://www.fmod.com/
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +89,10 @@ updated: "2026-11-28"
 ## 练习与验收标准
 
 做四小节骨架，生成三条强度层，按上面七步接进中间件，交付骨架说明、三层导出表与一张对照表。验收标准是：调、速度、每小节和弦写明；各层 BPM 与起始小节齐全；切换点量化到小节且淡入不超过半拍；转场单独成段；三层同时与逐层试听都无调性或相位冲突；三条 C1 曲目各有一条对照结论；合成节奏只作数拍用途。分层资产的处理见[交互分层](../interactive-layers/)，导出规格见[交付到引擎](../delivering-to-engine/)。做到这些，你交付的是能在引擎里跑的资产，而不是四条互不相干的曲子。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:tempo]]。
 :::
 
 ::: en
@@ -150,4 +158,8 @@ These three C1 tracks are reference material for checking whether the process ho
 ## Exercise and acceptance criteria
 
 Build a four-bar skeleton, generate three intensity layers, wire them into middleware through the seven steps, and submit the skeleton note, a three-layer export table and a comparison sheet. Pass when key, tempo and per-bar chords are written down; BPM and start bar appear on every layer; switches are quantized to the bar with fades under half a beat; transitions stand on their own two bars; all-layers and one-at-a-time listening show no key or phase clash; each C1 track has a comparison conclusion; and the synthesized rhythm is used only for counting. See [interactive layers](../interactive-layers/) for layering work and [delivering to engine](../delivering-to-engine/) for export specifications. Then you are delivering an asset that runs in an engine, not four unrelated songs.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:tempo]].
 :::

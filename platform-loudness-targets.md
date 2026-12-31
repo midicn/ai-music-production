@@ -23,6 +23,10 @@ sources:
   - Spotify、Apple Music 与 YouTube 的响度归一目标——依据来自平台公开帮助文档。
   - 流媒体与广播响度目标的差异，对照交付与母带惯例整理。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -93,6 +97,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：用 pdmx-000995 做固定增益对照，只改整体电平。验收：能说明增益调整不等于动态压缩，并解释为什么内部强弱比例不能被误读。练习二：在 mutopia-001411 上比较两种增益，注意底噪与尾音以实际渲染为准。验收：能区分处理效果与音源本身的差异。练习三：在 essen-000024 上测整段 LUFS 与真峰值，再按一个假设的发行要求生成版本。验收：能说明为什么要按当前规范生成，而不是套用单一数值。练习四：在匹配响度下比较两版母带的音色与瞬态。验收：能说清音色与动态由母带决定、归一不会修复压坏的瞬态。四项全过，才说明你能把平台响度目标当成可核查的交付判断。
+
+## 相关条目
+
+进一步对照：[[glossary:lufs]]、[[glossary:loudness-normalization]]、[[glossary:true-peak-limiter]]。
 :::
 
 ::: en
@@ -163,4 +171,8 @@ Case one, pdmx-000995, where contrasting sections can be used for a loudness exp
 ## Exercises and acceptance criteria
 
 Exercise one: make a fixed-gain comparison on pdmx-000995, changing only overall level. Pass: you can say gain adjustment is not dynamic compression and explain why internal dynamics must not be misread. Exercise two: compare two gain settings on mutopia-001411, keeping source noise and tails tied to the actual render. Pass: you can separate processing effects from the source itself. Exercise three: measure integrated LUFS and true peak on essen-000024 and produce a version for an assumed delivery requirement. Pass: you can explain why the version follows a current specification rather than a single number. Exercise four: compare two masters at matched loudness for timbre and transients. Pass: you can say timbre and dynamics come from the master and normalisation does not restore crushed transients. Pass all four and you can treat platform loudness targets as a checkable delivery judgement.
+
+## Related entries
+
+See also: [[glossary:lufs]], [[glossary:loudness-normalization]], [[glossary:true-peak-limiter]].
 :::

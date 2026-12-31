@@ -17,6 +17,10 @@ sources: ["https://stability.ai/guides/stable-audio-3-prompt-guide", "https://ww
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页提示为原创教学需求，不代表任何模型的实测输出；控制能力、参数名称和导出规格须按所用模型官方文档及实际账户核验。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -113,6 +117,10 @@ TrackType: Music, restrained warm indie electronic instrumental, about 96 BPM, D
 选一个30秒短片任务，先写八层需求单，只保留三项硬约束；复制歌曲或配乐提示，生成三条候选。按结构、歌词或旁避让、音质、可编辑性四项打分，任何硬项失败即淘汰。选一条只改配器，再生成三条；随机盲听比较，最后导出并检查真实时长、开头、结尾和文件可打开性。
 
 通过标准是留下六条原始音频、两版完整提示、一张带时间点的评分表和一个失败修复记录；能说明哪项修改有效、哪项未证实。下一步用[项目需求单](../music-brief-template/)固定交付，用[提示模板](../prompt-templates/)保存有效骨架。
+
+## 相关条目
+
+进一步对照：[[glossary:tempo]]、[[glossary:timbre]]、[[glossary:daw]]。
 :::
 
 ::: en
@@ -209,4 +217,8 @@ Different symptoms need different actions. For tempo drift, measure BPM before c
 Choose a thirty-second film task and write the eight-layer brief with only three hard constraints. Copy the song or score prompt and generate three candidates. Score structure, lyrics or narration clearance, audio quality, and editability; reject any hard failure. Select one result, change only instrumentation, and generate three more. Randomize and blind-listen, then export and check actual duration, opening, ending, and file integrity.
 
 Pass criteria: six original audio files, two complete prompts, one timestamped score sheet, and one documented repair. Explain which change helped and which remained unconfirmed. Next, freeze the deliverable with the [music brief template](../music-brief-template/) and save the working skeleton with [prompt templates](../prompt-templates/).
+
+## Related entries
+
+See also: [[glossary:tempo]], [[glossary:timbre]], [[glossary:daw]].
 :::

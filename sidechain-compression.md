@@ -22,8 +22,11 @@ instances:
 sources:
   - Giannoulis, Massberg and Reiss, Digital Dynamic Range Compressor Design, JAES 2012.
   - Bobby Owsinski, The Mixing Engineer's Handbook, sidechain section.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sidechain%20Compression · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +88,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 验收看能否独立走完一次设置。第一，能说清谁触发、谁让位、让位持续多久。第二，能用检测监听确认侧链输入来自预期的轨道，而不是靠猜。第三，能把阈值设到只有目标击打才触发，并用增益衰减曲线核对。第四，能说明恢复太晚该调释放而不是阈值，并说出过快动作可能带来的调制失真。第五，能在整段里匹配响度比较开关两种状态，而不是凭响度差下结论。第六，能说出至少一个改用动态均衡或自动化的理由。六项里独立做到五项，就可以把这套流程用到自己的工程；做不到的回到对应那一节。
+
+## 相关条目
+
+进一步对照：[[glossary:sidechain]]、[[glossary:compressor]]、[[glossary:bus]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -146,4 +153,8 @@ That sidechain belongs only to dance music; that a shorter release is tighter; t
 ## Practice and acceptance criteria
 
 Judge whether you can complete a setup on your own. One: state who triggers, who gives way and for how long. Two: confirm with detector audition that the sidechain input comes from the intended track, not by guessing. Three: set the threshold so only the intended hits trigger, and verify it on the gain-reduction curve. Four: explain why late recovery calls for a release change rather than a threshold change, and name the distortion a too-fast action can cause. Five: compare sidechain off and on in the full section at matched loudness rather than from a level difference. Six: give one reason to use dynamic EQ or automation instead. Manage five of the six independently and the routine is ready for your own sessions; revisit the relevant section for the rest.
+
+## Related entries
+
+See also: [[glossary:sidechain]], [[glossary:compressor]], [[glossary:bus]], [[instrument:drum-kit]].
 :::

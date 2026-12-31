@@ -26,6 +26,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "DAW 内分轨需要实际宿主版本、硬件与分离轨结果的核对；未经分离的音乐播放无法证明串音、伪影或轨道重组后的相位关系。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -73,6 +77,10 @@ DAW 内分轨把工程里的成品拆成可单独处理的轨，先问分离痕�
 
 ## 练习与验收标准
 对一段你有权处理的音频做分轨并交付原曲对照、A/B 记录、相位与单声道检查记录、使用说明。验收标准是：授权已确认；原曲保留；伪影与串音有记录；相加后相位已检查；分离轨作为音色层使用；伴奏版在手机喇叭复核。相关条目见 [盲听测试](../blind-listening-tests/) 与 [调用成本与配额](../ai-api-cost-map/)。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:phase]]、[[glossary:mixdown]]。
 :::
 
 ::: en
@@ -120,4 +128,8 @@ A drum loop separated from a reference still carries residual vocal bleed when s
 
 ## Exercise and acceptance criteria
 Separate a piece of audio you are allowed to process and submit the original comparison, an A/B record, a phase and mono check record, and a usage note. Pass when rights were confirmed, the original was kept, artefacts and bleed were documented, phase was checked after summing, stems were used as a texture layer, and the backing track was rechecked on a phone speaker. See [blind listening tests](../blind-listening-tests/) and [API cost and quotas](../ai-api-cost-map/).
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:phase]], [[glossary:mixdown]].
 :::

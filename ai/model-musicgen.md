@@ -25,6 +25,10 @@ links: ["[[glossary:melody]]", "[[glossary:midi-protocol]]", "[[instrument:piano
 instances: ["mutopia-000059", "abcmisc-001329", "groove-000002", "oga-000005"]
 sources: ["https://github.com/facebookresearch/audiocraft", "https://github.com/facebookresearch/audiocraft/blob/main/docs/MUSICGEN.md", "https://github.com/facebookresearch/audiocraft/blob/main/model_cards/MUSICGEN_MODEL_CARD.md", "https://github.com/facebookresearch/audiocraft/blob/main/LICENSE_weights", "https://github.com/facebookresearch/audiocraft/blob/main/CHANGELOG.md", "https://github.com/facebookresearch/audiocraft/blob/main/docs/MUSICGEN_STYLE.md", "https://github.com/facebookresearch/audiocraft/blob/main/model_cards/MUSICGEN_STYLE_MODEL_CARD.md", "2026-11-28 核对 Meta AudioCraft 官方文档、模型卡、权重许可与更新记录；未执行模型推理、微调、商用授权或音质实测，练习为复现协议。"]
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -139,6 +143,10 @@ MusicGen、MusicGen-Style、JASCO 和 AudioGen 同属 AudioCraft，但不是同�
 6. 归档原始 WAV、DAW 工程、输入、参数、评分和失败样本；在冻结环境重跑一次，比较差异来源。
 
 验收标准是记录完整、候选可对应、失败可解释、工程可重新打开、权利用途不越界。未运行的步骤写“未执行”，不把文档能力冒充实测结果。
+
+## 相关条目
+
+进一步对照：[[glossary:melody]]、[[glossary:midi-protocol]]、[[instrument:piano]]。
 :::
 
 ::: en
@@ -253,4 +261,8 @@ A seed is only one part of a random process; bit-identical output across hardwar
 6. Archive original WAVs, the DAW project, inputs, parameters, scores and failures. Rerun once in the frozen environment and compare sources of difference.
 
 Acceptance means complete records, traceable candidates, explainable failures, a reopenable project and no rights-purpose overreach. Mark unperformed steps “not executed”; never present documented capability as a measured result.
+
+## Related entries
+
+See also: [[glossary:melody]], [[glossary:midi-protocol]], [[instrument:piano]].
 :::

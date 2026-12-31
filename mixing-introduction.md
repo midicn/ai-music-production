@@ -22,8 +22,11 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, balance and monitoring chapters.
   - Huber and Runstein, Modern Recording Techniques, mixdown chapter.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Introduction%20to%20Mixing · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +90,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：在三首不同编制的素材上各写一句主线句，并让一位听众只听副歌八小节，说出他认为的主线，看是否与你的句子一致。练习二：旁通全部处理做一版静态平衡，隔一天后再听，记下你当天没注意到的两个问题。练习三：用参考曲只校准整体频段，不修改任何单轨音色，比较前后是否仍有自己的性格。验收标准是：能说出三个目标的顺序及理由；能在低音量下指出主线；能描述从静态平衡到空间与自动化的完整顺序；看到混音就是加效果的说法时，能说明它漏掉的关系问题。四项都做到，这一节就算读完。
+
+## 相关条目
+
+进一步对照：[[glossary:bus]]、[[glossary:automation]]、[[instrument:drum-kit]]、[[period:contemporary]]。
 :::
 
 ::: en
@@ -150,4 +157,8 @@ That mixing means adding effects; that a good solo means a good mix; that louder
 ## Practice and acceptance criteria
 
 Practice one: write a goal sentence for three arrangements of different sizes and have a listener who hears only eight chorus bars name the lead, then compare with your sentence. Practice two: make a static-balance version with all processing bypassed and, the next day, note two problems you missed. Practice three: use a reference only for overall spectrum, change no track timbre, and compare whether the piece keeps its character. Acceptance: you can name the three goals in order and why; you can identify the lead at low volume; you can describe the full order from static balance to space and automation; and when someone says mixing means adding effects, you can name the relationship problem it omits. All four mean this section is done.
+
+## Related entries
+
+See also: [[glossary:bus]], [[glossary:automation]], [[instrument:drum-kit]], [[period:contemporary]].
 :::

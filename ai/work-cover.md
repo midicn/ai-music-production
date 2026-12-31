@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "翻唱需要区分重录的词曲许可与引用原录音，并按发行地区和服务规则核对；播放一首翻唱不能证明歌词改写、采样或视频用途已获授权。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -79,6 +83,10 @@ example_basis: "翻唱需要区分重录的词曲许可与引用原录音，并�
 ## 练习与验收标准
 
 选一首自己有权分析的歌，做出成品、伴奏与清唱三条，并写出四条许可状态。验收标准是：词曲与录音许可分开记录；歌词旋律未改或已按改编取得授权；伴奏无原录音片段；三条文件从同一工程导出且电平匹配；时长、调性、速度与响度都有实测值；署名含原曲作者；平台规则注明核验日且不作法律保证。权利清单用法见[署名与披露](../attribution-and-disclosure/)。做到这些，你交付的是权利链清楚的翻唱，而不是一段可能下架的音频。
+
+## 相关条目
+
+进一步对照：[[glossary:melody]]、[[glossary:key]]、[[glossary:timbre]]。
 :::
 
 ::: en
@@ -139,4 +147,8 @@ For a three-minute pop cover, the finished track stays within five seconds of th
 ## Exercise and acceptance criteria
 
 Choose a song you can analyse, produce a full mix, backing and a cappella, and write the status of four permissions. Pass when composition and master licences are recorded separately; lyrics and melody are unchanged or derivative permission exists; the backing has no original recording; all three files come from one session with matched levels; duration, key, tempo and loudness are measured; credits name the writers; and platform rules carry a verification date with no legal guarantee. See [attribution and disclosure](../attribution-and-disclosure/) for how to use the checklist. Then you are delivering a cover with a clear rights chain, not audio that may be taken down.
+
+## Related entries
+
+See also: [[glossary:melody]], [[glossary:key]], [[glossary:timbre]].
 :::

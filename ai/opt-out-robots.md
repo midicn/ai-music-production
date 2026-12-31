@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "退出抓取与平台数据处理依赖协议规则、账户设置和适用条款；一段音频的播放结果无法显示爬虫是否遵守规则或数据是否用于训练，故用可核查的规则、设置步骤与自绘清单作证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -81,6 +85,10 @@ robots.txt 写清哪些路径不希望被抓，但遵守与否取决于对方。
 ## 练习与验收标准
 
 为一首已发布的作品写一套退出方案：一份 robots.txt、一张逐平台训练开关记录表、一条合同训练条款，并模拟一次发现抓取后的处理流程。验收标准是：robots.txt 按 RFC 写法点名路径与 UA；三种退出分别约束平台、爬虫与合作方；每个平台有带日期的截图；合同条款写明训练、地域、期限与再分发；处理流程有可保存的证据；全文写明清单不构成法律保证。
+
+## 相关条目
+
+进一步对照：[[glossary:music-copyright]]、[[glossary:sample-clearance]]、[[glossary:public-domain]]。
 :::
 
 ::: en
@@ -143,4 +151,8 @@ Suppose a crawler repeatedly fetches your release page. First check whether robo
 ## Exercise and acceptance criteria
 
 Write an opt-out plan for one released track: a robots.txt, a per-platform training-switch log, a contract training clause, and a simulated response to a detected crawl. Pass when robots.txt names paths and user agents per RFC 9309; the three opt-outs are shown to constrain platform, crawler and partner separately; every platform has a dated screenshot; the contract states training, territory, term and redistribution; the response preserves evidence; and the text states that the checklist is not legal advice.
+
+## Related entries
+
+See also: [[glossary:music-copyright]], [[glossary:sample-clearance]], [[glossary:public-domain]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - 歌曲从动机到成品的阶段划分（音乐制作流程惯例）。
   - 参考曲与完成度判断的做法，参考编曲与混音教学惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=From%20Idea%20to%20Finished%20Track · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +94,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：把一个八小节循环按上面的阶段推到完整编曲，每阶段留一版粗混。验收：结构跑通前没有换过音色。练习二：用手机外放低音量听粗混，说出主歌与副歌的区别。验收：不靠音色也能说出两处不同。练习三：完成后隔一天再听，写出最想改的一处。验收：只改一处而不是全曲重做。三项全过，才说明你把成品当成了一条可核查的流程。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:reference-track]]、[[glossary:texture]]。
 :::
 
 ::: en
@@ -159,4 +166,8 @@ Case one, phone sketch to skeleton. Starting point: record a hummed line first, 
 ## Exercises and acceptance criteria
 
 Exercise one: carry an eight-bar loop through the stages to a complete arrangement, keeping a rough bounce at each. Pass: no sound was swapped before the structure ran end to end. Exercise two: play the rough on a phone at low volume and name the difference between verse and chorus. Pass: you name two differences without using timbre. Exercise three: listen a day after finishing and write the one thing you most want to change. Pass: you change one thing rather than redoing the whole track. Pass all three and you are reading a finished track as a checkable path.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:reference-track]], [[glossary:texture]].
 :::

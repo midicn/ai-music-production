@@ -17,6 +17,10 @@ sources: ["https://docs.acestudio.ai/ai-vocal-synth/creating-ai-vocals/editing-l
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论歌词、音节与旋律配合，需要查看歌词编辑机制并实际演唱或合成核对；固定无歌词MIDI不能说明韵脚、辅音与字词唱出效果。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -131,6 +135,10 @@ example_basis: "本页讨论歌词、音节与旋律配合，需要查看歌词�
 做五个练习。第一，一句话写主题，再用六个名词写场景，禁用“梦想、命运、永远”。第二，把十四字长句拆成两句，各留气口，说明删了什么。第三，给八行标音节、重音和韵脚，按 70、85、100 BPM 试唱，记录首次唱不顺处。第四，把一句中文改成英文，不逐字对应，重排重音与换气，请母语者回听。第五，为示例歌列出文本作者、编曲、演唱者、声音来源、参考素材和发布平台，任何一项不清楚就暂停交付。
 
 交付前逐项打勾：主题能否一句话复述；主歌有具体动作；副歌听一遍能记住；每句唱过；气口和字尾合格；多语言经母语审听；标签符合工具支持；修改留版；歌词、声音和参考素材的权利分别核对。声音权利包括词曲授权、人声克隆或模仿同意、采样与参考音频许可、平台条款和披露要求；生成结果可用不等于可商用，凭证也不等于所有权。详见[训练数据与同意](../training-data-and-consent/)与[平台条款](../platform-terms/)。这里不构成法律意见，不确定时咨询权利人或专业顾问。
+
+## 相关条目
+
+进一步对照：[[glossary:text-painting]]、[[glossary:ornaments]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -247,4 +255,8 @@ The English above is a semantic companion for this example, not a drop-in replac
 Do five short exercises. First, state the theme in one sentence and build the scene from six nouns without using “dream,” “fate” or “forever.” Second, split a fourteen-syllable line into two breathable phrases and name what you removed. Third, mark syllables, stresses and rhymes on eight lines, then sing at 70, 85 and 100 BPM and record the first breakdown. Fourth, adapt one Chinese line into English without word-for-word correspondence, redesign its stress and breath, and ask at least one native speaker to review it. Fifth, list the text author, arranger, performer, voice source, reference materials and release platform for one example; pause delivery when any item is unclear.
 
 Before delivery, confirm each point: the theme can be repeated in one sentence; verses contain concrete actions; the chorus is memorable after one listen; every line has been sung; breaths are sufficient; endings are clear; multilingual material has native review; labels match tool support; revisions are retained; and rights for lyrics, voices and references are checked separately. Voice rights include word and music permission, consent for cloning or imitation, sample and reference licences, platform terms and disclosure requirements. Availability does not equal commercial permission, and provenance does not equal ownership. See [Training Data and Consent](../training-data-and-consent/) and [Platform Terms](../platform-terms/). This is not legal advice; ask the rightsholder or a qualified adviser when uncertain.
+
+## Related entries
+
+See also: [[glossary:text-painting]], [[glossary:ornaments]], [[instrument:voice]].
 :::

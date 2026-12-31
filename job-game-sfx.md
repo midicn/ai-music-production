@@ -24,7 +24,6 @@ sources:
   - Audiokinetic Wwise Help（官方文档）— 音频文件导入、Event 与 Sound SFX 的组织方式。
   - Marks, Aaron. The Complete Guide to Game Audio（Focal Press）— 事件、变体与交互音频实务。
   - Unity Asset Store Submission Guidelines — Audio 分类对峰值、切片与首尾静音的要求。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Game%20Sound%20Effects · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: guide
 tool_vendor: —
 tool_form: 流程
@@ -33,6 +32,10 @@ tool_price: 不适用
 tool_jobs: [流程]
 tool_verified: 2026-10-31
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -114,6 +117,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：为一个小关卡列事件表，写出触发条件与重复频率。验收：每条事件都有变体条数与长度起点。练习二：做三条命中变体，只改起音、尾音与长度。验收：三条听感不同且没有变调感。练习三：把一个循环导入引擎，在监听里找接缝。验收：接缝听不出来，峰值留有余量。三项全过，才说明你把游戏音效当成了一张可核查的事件表。
+
+## 相关条目
+
+进一步对照：[[glossary:sound-design]]、[[glossary:headroom]]、[[instrument:electronic-drums]]。
 :::
 
 ::: en
@@ -192,4 +199,8 @@ Case one, UI clicks. Starting point: 60–200 ms with 2–3 variants, a clear at
 ## Exercises and acceptance criteria
 
 Exercise one: list an event table for a small level with trigger conditions and repeat rates. Pass: every event has a variant count and a starting length. Exercise two: make three impact variants changing only attack, tail and length. Pass: all three differ without a pitch-shift feel. Exercise three: import a loop into the engine and find its seam while listening. Pass: the seam is inaudible and headroom remains. Pass all three and you are reading game audio as a checkable event table.
+
+## Related entries
+
+See also: [[glossary:sound-design]], [[glossary:headroom]], [[instrument:electronic-drums]].
 :::

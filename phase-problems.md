@@ -23,6 +23,10 @@ sources:
   - AES Convention paper on comb filtering and microphone arrays
   - Eargle, The Microphone Book, 3rd ed., multi-microphone phase chapters
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -94,6 +98,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：用 groove-000010 做同一录音的延迟副本对照。验收：能说明为什么要用同一录音，而不是两次不同演奏。练习二：在 atepp-003869 上做等增益延迟副本，听抵消是否随频率变化。验收：能说明极性乘以负一与延迟的频率相关相位变化不是一回事。练习三：在两支话筒上分别试极性反转与移动几厘米。验收：能指出哪一种解决了抵消、哪一种破坏了空间关系，并说明为什么要保留未移位版本。练习四：在 musicnet-000067 上先独奏再合奏。验收：能区分配器差异与话筒相位证据，不把前者当成后者。四项全过，才说明你能把相位问题当成可核查的录音判断。
+
+## 相关条目
+
+进一步对照：[[glossary:phase]]、[[glossary:phase-check]]、[[glossary:stereo-technique]]。
 :::
 
 ::: en
@@ -166,4 +174,8 @@ Case one, groove-000010, where the kit can be rendered and a delayed copy of the
 ## Exercises and acceptance criteria
 
 Exercise one: make a delayed copy of groove-000010 from one recording. Pass: you can say why the same recording is needed rather than two different performances. Exercise two: make an equal-gain delayed copy on atepp-003869 and hear whether cancellation varies by frequency. Pass: you can say inversion by −1 and frequency-dependent phase from delay are not the same thing. Exercise three: try polarity inversion and a few-centimetre move on two microphones. Pass: you can say which fixed the cancellation and which damaged intended space, and why an unshifted version was kept. Exercise four: solo and then sum parts on musicnet-000067. Pass: you can tell orchestration differences from mic-phase evidence and do not confuse the two. Pass all four and you can treat phase problems as a checkable recording judgement.
+
+## Related entries
+
+See also: [[glossary:phase]], [[glossary:phase-check]], [[glossary:stereo-technique]].
 :::

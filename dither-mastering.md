@@ -24,8 +24,11 @@ sources:
   - Pohlmann, Principles of Digital Audio（McGraw-Hill）— 量化、抖动与噪声整形章节。
   - Lipschitz 与 Vanderkooy 在 AES 会议上关于量化与抖动噪声的论文 — 误差去相关与噪声整形的依据。
   - ITU-R BS.1770 与 EBU R128 — 真峰值与交付余量的计量口径。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Dither%20in%20Mastering · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -121,6 +124,10 @@ updated: 2026-12-18
 练习三：检查一份交付文件的位深、抖动状态与真峰值余量。验收标准是你能在不打开插件界面的情况下，说出这份文件是否需要抖动以及余量是否满足交付规范。
 
 完成这三步后，你应该能按交付场景决定抖动的开关与位置，而不是套用固定设置。做不到时，回到排查表按顺序重来。
+
+## 相关条目
+
+进一步对照：[[glossary:dither]]、[[glossary:bit-depth]]、[[glossary:noise-floor]]、[[glossary:true-peak-limiter]]。
 :::
 
 ::: en
@@ -217,4 +224,8 @@ Exercise two: export one version at each shaping setting from light to heavy and
 Exercise three: inspect a delivery file's bit depth, dither status and true-peak margin. You pass when you can say whether that file needs dither and whether its margin meets the delivery specification without opening a plug-in interface.
 
 After these three, you should decide dither on and position from the delivery case rather than from a fixed setting. If you cannot, go back to the check table in order.
+
+## Related entries
+
+See also: [[glossary:dither]], [[glossary:bit-depth]], [[glossary:noise-floor]], [[glossary:true-peak-limiter]].
 :::

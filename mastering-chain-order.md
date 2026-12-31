@@ -23,9 +23,12 @@ sources:
   - Bob Katz, Mastering Audio.
   - iZotope, Ozone 11 documentation, signal chain and module order.
   - ITU-R BS.1770-4, Algorithms to Measure Audio Programme Loudness and True-peak Level.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Mastering%20Chain%20Order · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
 order: 452
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -123,6 +126,10 @@ order: 452
 练习三：导出一份 16 位版本，把抖动分别放在链尾和限制器之前，比较弱奏尾音。验收标准是只有链尾那版噪声整形保留下来，且真峰值没有超限。
 
 完成这三步后，你应该能从全旁路状态出发，用一条固定混音搭出可解释的链。做不到时，回到排查表按顺序重来，不要继续叠加环节。
+
+## 相关条目
+
+进一步对照：[[glossary:limiter]]、[[glossary:compressor]]、[[glossary:true-peak]]、[[glossary:lufs]]。
 :::
 
 ::: en
@@ -221,4 +228,8 @@ Exercise two: on one dense passage, produce EQ-then-compress and compress-then-E
 Exercise three: export a 16-bit version with dither at the end and another with dither before the limiter, then compare the soft decay. You pass when only the end-of-chain version keeps its noise shaping and the true peak stays within the target.
 
 After these three, you should be able to start from full bypass and build an explainable chain on one fixed mix. If you cannot, go back to the check table in order instead of stacking more stages.
+
+## Related entries
+
+See also: [[glossary:limiter]], [[glossary:compressor]], [[glossary:true-peak]], [[glossary:lufs]].
 :::

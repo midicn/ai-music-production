@@ -22,8 +22,11 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, reverb and depth.
   - David Gibson, The Art of Mixing, front-to-back placement.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Space%20and%20Reverb · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -107,6 +110,10 @@ updated: 2026-12-18
 练习三：在安静段落做一次发送量自动化，再匹配响度重听。验收标准是你能确认尾巴没有盖住下一句，且单声道下低频没有变薄。
 
 完成这三步后，面对新素材你应该先建立共享总线，再分配远近，而不是先挑一个混响程序。如果第一反应是给每条轨单独挂混响，回到排查表从共用总线重新走一遍。
+
+## 相关条目
+
+进一步对照：[[glossary:reverb]]、[[glossary:eq]]、[[instrument:cello]]、[[period:romantic]]。
 :::
 
 ::: en
@@ -191,4 +198,8 @@ Exercise two: hold send level fixed and compare once changing only vocal pre-del
 Exercise three: write a send automation move on a quiet passage, then listen again at matched loudness. You pass when you can confirm the tail no longer covers the next line and the low end does not thin out in mono.
 
 With these done, a new passage should first prompt a shared bus and an assignment of distance, not the choice of a reverb program. If your first move is to insert reverb on every track, go back to the check table and start from the shared bus.
+
+## Related entries
+
+See also: [[glossary:reverb]], [[glossary:eq]], [[instrument:cello]], [[period:romantic]].
 :::

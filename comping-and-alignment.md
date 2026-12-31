@@ -21,8 +21,11 @@ instances:
 sources:
   - AES Convention paper on edit-point perception and crossfade length
   - Eargle, Handbook of Recording Engineering, editing and assembly chapters
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Comping%20and%20Alignment · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +89,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 验收看动作，不看说法。第一，能说出按表现取舍与按准确度取舍的区别，并各举一个例子。第二，能把切点放在字头之前或换气处，并解释为什么避开长音中间。第三，能从五到二十毫秒的起点范围里按素材疏密选淡化长度。第四，能用循环两秒的方法依次检查咔嗒、突然安静、音色跳变和呼吸断裂。第五，能用单声道回听发现相位问题，再用整段播放检查力度走向。第六，能在表格八种症状里认出至少三种并给出动作。六项里独立做到五项，就可以把这套流程用到自己的工程；做不到的回到对应那一节。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:latency-compensation]]、[[instrument:acoustic-guitar]]。
 :::
 
 ::: en
@@ -150,4 +157,8 @@ Comping only removes wrong notes → it chooses interpretation, not just accurac
 ## Practice and acceptance criteria
 
 Judge actions, not claims. One: explain the difference between choosing by performance and by accuracy, with an example of each. Two: place an edit before a consonant or inside a breath and explain why the middle of a long note is avoided. Three: choose a fade length from the five-to-twenty-millisecond starting range according to the material. Four: use the two-second loop to check in order for clicks, sudden silence, tone jumps and broken breath. Five: hear a phase problem in mono and a dynamic break in full playback. Six: recognise at least three of the eight symptoms and give an action for each. Manage five of the six independently and the routine is ready for your sessions; revisit the relevant section for the rest.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:latency-compensation]], [[instrument:acoustic-guitar]].
 :::

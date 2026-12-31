@@ -24,8 +24,11 @@ sources:
   - Bobby Owsinski，The Recording Engineer's Handbook（Bobby Owsinski Media Group）— 吉他音箱与木吉他录音
   - Eargle, John，The Microphone Book（Focal Press）— 纸盆位置与双话筒相位
   - Shure，Microphone Techniques for Recording（厂商文档）— 乐器摆位与相位
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Guitar%20Miking · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -93,6 +96,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (steel)","synth":"plucked","phrase":["E3","B3","E4","G#4","B4","E4"],"label":"十二品与音孔之间的音色","label_en":"Tone between the 12th fret and the soundhole","hint":"先听起音里的指甲与琴弦，再想话筒移向音孔后低频会多出什么","hint_en":"Hear nail and string in the attack, then imagine the low end as the mic moves to the soundhole"}
 ```
+
+## 相关条目
+
+进一步对照：[[instrument:electric-guitar]]、[[instrument:acoustic-guitar]]、[[glossary:phase]]、[[glossary:comb-filtering]]。
 :::
 
 ::: en
@@ -160,4 +167,8 @@ Judge actions, not claims. One: explain why the source is fixed before the point
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (steel)","synth":"plucked","phrase":["E3","B3","E4","G#4","B4","E4"],"label":"十二品与音孔之间的音色","label_en":"Tone between the 12th fret and the soundhole","hint":"先听起音里的指甲与琴弦，再想话筒移向音孔后低频会多出什么","hint_en":"Hear nail and string in the attack, then imagine the low end as the mic moves to the soundhole"}
 ```
+
+## Related entries
+
+See also: [[instrument:electric-guitar]], [[instrument:acoustic-guitar]], [[glossary:phase]], [[glossary:comb-filtering]].
 :::

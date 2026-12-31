@@ -21,8 +21,11 @@ instances:
 sources:
   - Katz, Bob，Mastering Audio（Focal Press）— 参考监听与比较方法章节核对，未引用
   - Toole, Floyd，Sound Reproduction（Focal Press）— 听感训练与偏好形成章节核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Reference%20Listening%20Training · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -89,6 +92,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：选三首参考曲并列出各自覆盖的维度，写出为什么选它们。验收：能说清人声、低频、动态、瞬态分别由哪首承担。练习二：把参考与目标匹配响度后，在同一片段上比较一个维度并写出具体描述。验收：描述里出现频段或时间量，而不是只有好听或闷。练习三：在一周内重复同一片段的比较三次，记录结论是否稳定。验收：能说明记忆靠重复建立，且结论与前两次一致。三项全过，才说明你能把参考听感当成可重复的判断流程，而不是凭当天心情。
+
+## 相关条目
+
+进一步对照：[[glossary:reference-track]]、[[glossary:headphone-mix]]、[[glossary:monitoring]]。
 :::
 
 ::: en
@@ -156,4 +163,8 @@ Case one, pdmx-000269: its orchestral dynamics and full ensemble suit training l
 ## Exercises and acceptance criteria
 
 Exercise one: choose three reference tracks, list the dimension each covers and write why you chose them. Pass: you can state which track carries voice, bass, dynamics and transients. Exercise two: match levels, compare one dimension on the same excerpt and write a concrete description. Pass: the description contains a frequency band or a time quantity, not only "good" or "dull". Exercise three: repeat the same comparison three times in a week and record whether the verdict holds. Pass: you can explain that memory builds through repetition and that the verdict matches the earlier two. Pass all three and you can treat reference listening as a repeatable judgement process rather than a mood of the day.
+
+## Related entries
+
+See also: [[glossary:reference-track]], [[glossary:headphone-mix]], [[glossary:monitoring]].
 :::

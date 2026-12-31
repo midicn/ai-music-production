@@ -23,8 +23,11 @@ instances:
 sources:
   - 传统雕版与当代制谱软件的间距、连线与分页规则（公开规范）。
   - 总谱与分谱的版面惯例，参考出版与制谱资料。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Engraving%20and%20Layout%20Rules · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -109,6 +112,10 @@ updated: 2026-12-18
 练习三：从一份总谱抽取分谱，检查行号、休止符与翻页是否适合单人演奏。验收标准是你能说明分谱为什么不能从总谱直接裁切，并列出至少两处需要重排的地方。
 
 完成这三步后，面对一份谱面你应该先查碰撞、再查间距、最后查分页与缩略可读性。如果第一反应是页数越少越好，回到排查表从纵向碰撞那一行重新开始。
+
+## 相关条目
+
+进一步对照：[[glossary:score]]、[[glossary:full-score]]、[[glossary:clef]]、[[glossary:ledger-line]]。
 :::
 
 ::: en
@@ -194,4 +201,8 @@ Exercise two: shrink a vocal score to seventy percent and read it along with slo
 Exercise three: extract a part from a full score and check system numbers, rests and page turns for a single player. You pass when you can explain why a part cannot simply be cut from the full score and list at least two things that need relaying out.
 
 With these done, a score should first prompt a collision check, then spacing, then pagination and legibility at reduced size. If your first move is to minimise page count, return to the check table and start at the vertical collision row.
+
+## Related entries
+
+See also: [[glossary:score]], [[glossary:full-score]], [[glossary:clef]], [[glossary:ledger-line]].
 :::

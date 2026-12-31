@@ -20,6 +20,10 @@ sources:
 updated: "2026-12-31"
 example_mode: "references"
 example_basis: "本页数字取自公开仓库 music-studio 的 taxonomy、catalog、batch-01 summary 与验收报告；工作台与工具站入口依据 studio.midicn.com 与 2026-12-31 工作台 2.0 发布记录；220 主题是路线目标，当前已落地并验收的是 batch-01 的 10 个试点主题。"
+reviewed_on: 2026-12-31
+next_review: 2027-06-29
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +88,9 @@ example_basis: "本页数字取自公开仓库 music-studio 的 taxonomy、catal
 - **与横评专栏的分工**：[本地 AI 音乐模型横评（2026-12）](../local-music-model-bench-2026-12/)与[榜单与选型](../music-model-leaderboards-2026-12/)回答“这几个模型在一次严格实验里谁更适合什么”；本工坊回答“持续生产时每个主题怎么比、素材去哪拿、怎样复现”。个人 MV 的 [本地实战管线](../pipeline/index/)继续只放个人作品案例，不混用许可口径。
 - **全部本地**：音乐、关键帧、视频与歌词检查均在本机完成，不调用在线音乐或视频生成 API；唯一的非本地动作是把文本与小型预览投影到静态站点。
 
+## 相关条目
+
+进一步对照：[[glossary:loudness-normalization]]、[[glossary:true-peak]]、[[glossary:mastering]]、[[glossary:sync-license]]。
 :::
 
 ::: en
@@ -148,4 +155,7 @@ Shared wording: **the model licences allow commercial use under conditions + AI-
 - **Split from the benchmark column**: [Local AI Music Model Benchmark (Dec 2026)](../local-music-model-bench-2026-12/) and [Leaderboards and selection](../music-model-leaderboards-2026-12/) answer which model suits what under one strict experiment; this studio answers how each theme is compared in continuous production, where assets live and how to reproduce them. The personal-MV [Local Production Pipelines](../pipeline/index/) column keeps personal work and its separate licence framing.
 - **All local**: music, keyframes, video and lyric checks run on the local machine; no online music or video generation API is called. The only non-local step is projecting text and small previews to the static site.
 
+## Related entries
+
+See also: [[glossary:loudness-normalization]], [[glossary:true-peak]], [[glossary:mastering]], [[glossary:sync-license]].
 :::

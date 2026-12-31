@@ -21,8 +21,11 @@ instances:
 sources:
   - 影视与游戏配乐的分轨交付惯例——依据来自后期制作公开资料。
   - 响度与真峰值的交付标准，对照流媒体与广播规范说明整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Score%20Delivery%20and%20Stems · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -101,6 +104,10 @@ updated: 2026-12-18
 练习三：处理一段含极弱段落的素材，分别做归一化与保留动态两个版本。验收标准是你能听出归一化压平了动态，并说明为什么交付要保留动态、让响度按整段目标设定。
 
 完成这三步后，面对一次交付你应该先确认清单、再核对相加一致性、最后才处理命名与响度。如果第一反应是只导出一个立体声文件，回到排查表从分轨相加那一行重新开始。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:lufs]]、[[glossary:headroom]]。
 :::
 
 ::: en
@@ -179,4 +186,8 @@ Exercise two: rename a batch of stems with title, cue, version and date, then as
 Exercise three: process a passage with a quiet section twice, once normalised and once with dynamics preserved. You pass when you can hear normalisation flatten the dynamics and explain why delivery keeps them and sets loudness for the whole passage.
 
 With these done, a delivery should first prompt a confirmed list, then a summing check, and only then naming and loudness. If your first move is to export a single stereo file, return to the check table and start at the summing row.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:lufs]], [[glossary:headroom]].
 :::

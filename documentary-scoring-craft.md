@@ -24,8 +24,11 @@ sources:
   - Nichols, Bill，Introduction to Documentary（Indiana University Press）— 纪录片叙事与声音功能章节。
   - Kalinak, Kathryn，Film Music — A Very Short Introduction（Oxford University Press）— 配乐与对白让位关系章节。
   - Grove Music Online 的 Film music 条目 — 纪录片与新闻片配乐的早期做法核对。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Scoring%20Documentary · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -92,6 +95,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：为一段采访做 spotting，只标句读、环境声缝隙与年代。验收：能说明为什么不标戏剧转折。练习二：把一段铺底压到旁白下面，用侧链与不用各试一次。验收：能指出字清楚来自中频让位。练习三：按场景算一段铺底的长度，并做一次随时退出的试听。验收：能说明长度按场景而不是乐句。练习四：在一个情绪转折处只加厚一次，与连续推的版本比较。验收：能说明为什么音乐不该替画面下结论。四项全过，才说明你能把纪录片配乐当成可核查的叙事决定。
+
+## 相关条目
+
+进一步对照：[[glossary:cue]]、[[glossary:texture]]、[[glossary:ostinato]]、[[glossary:incidental-music]]。
 :::
 
 ::: en
@@ -158,4 +165,8 @@ Case one, Einaudi's "i giorni", with its fixed figure and slow harmonic change, 
 
 ## Exercises and acceptance criteria
 Exercise one: spot an interview passage marking only sentence rhythm, ambience gaps and period. Pass: you can say why dramatic turns are not marked. Exercise two: lay a bed under narration with and without a sidechain. Pass: you can attribute clarity to a cleared midrange. Exercise three: measure a bed's length by scene and make a version that can leave at any moment. Pass: you can say length follows the scene rather than the phrase. Exercise four: thicken only once at an emotional turn and compare with continuous pushing. Pass: you can explain why music should not reach a verdict for the image. Pass all four and you can treat documentary scoring as a checkable narrative decision.
+
+## Related entries
+
+See also: [[glossary:cue]], [[glossary:texture]], [[glossary:ostinato]], [[glossary:incidental-music]].
 :::

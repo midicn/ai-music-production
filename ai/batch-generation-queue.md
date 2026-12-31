@@ -20,6 +20,10 @@ sources:
   - https://elevenlabs.io/docs/api-reference/music/compose
   - https://docs.stability.ai/api-reference/stable-audio/audio-to-audio.md
 updated: "2026-11-29"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

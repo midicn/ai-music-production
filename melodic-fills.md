@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Ornamentation（Oxford University Press），用于核对装饰与加花的类型
   - Robert Gauldin, Harmonic Practice in Tonal Music, 2nd ed.（W. W. Norton, 2004），用于核对旋律变奏与句法关系
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Melodic%20Fills · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

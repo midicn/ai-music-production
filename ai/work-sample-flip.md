@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "采样再创作需区分采样库许可与现成唱片权利，并在实际切片上检查切点与变调；播放成品不能证明采样来源合法或允许单独再分发原始素材，证据只取许可文件、操作步骤与自绘清单。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -80,6 +84,10 @@ example_basis: "采样再创作需区分采样库许可与现成唱片权利，�
 ## 练习与验收标准
 
 用一段有明确许可的采样做一个新 beat，交付成品、分轨、工程与来源许可记录。验收标准是：来源与许可写在交付文档里；可识别的老唱片样本已清权或替换；原始采样未作为单独文件再分发；切片点无咔哒、变调后共振峰自然；工程速度与切片速度一致、触发延迟低于 10 ms；成品 -14 LUFS、真峰值不高于 -1 dBTP；分轨与工程齐全。做到这些，你交付的是来源清楚、可发行的 beat，而不是一段来源不明的切片练习。
+
+## 相关条目
+
+进一步对照：[[glossary:rhythm]]、[[glossary:tempo]]、[[glossary:stems]]。
 :::
 
 ::: en
@@ -141,4 +149,8 @@ Figures are a teaching example from an editor-tested workflow; the licence concl
 ## Exercise and acceptance criteria
 
 Build a new beat from a sample with clear permission and deliver the master, stems, the session and a source-and-licence record. Pass when source and licence are written into the delivery document; any recognisable record sample is cleared or replaced; the raw sample is never redistributed as a standalone file; slices trigger without clicks and pitch shifts keep natural formants; project tempo matches slice playback with latency under 10 ms; the master sits at -14 LUFS with true peak no higher than -1 dBTP; and stems and session are included. Then you have a releasable beat with a clear source, not a slice exercise of unknown origin.
+
+## Related entries
+
+See also: [[glossary:rhythm]], [[glossary:tempo]], [[glossary:stems]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - 量化的网格分辨率与强度混合，对照音序软件说明整理。
   - 音频切片量化的边界处理（数字音频工作流惯例）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Quantise · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -93,6 +96,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：在 groove-000664 上用十六分网格与一半强度量化一遍。验收：能说明为什么强度从一半开始、百分之百贴格不是标准答案。练习二：在 atepp-000195 上比较量化前后的呼吸。验收：能说明只量化音头、保留尾音为什么重要，并指出量化不能自动产生律动。练习三：在 groove-000725 上专门听踩镲与底鼓的关系。验收：能指出微差如何暴露过度量化，并说明军鼓稍微靠后为何更有推力。练习四：对三连音材料分别用直网格与八分三连网格。验收：能说明为什么三连音材料不要用直网格，以及网格要能容纳最短音值。四项全过，才说明你能把量化当成可核查的编辑决定。
+
+## 相关条目
+
+进一步对照：[[glossary:tempo]]、[[glossary:velocity]]、[[instrument:sequencer]]。
 :::
 
 ::: en
@@ -163,4 +170,8 @@ Case one, groove-000664, a second-line New Orleans drum pattern with a clear rhy
 ## Exercises and acceptance criteria
 
 Exercise one: quantise groove-000664 with a sixteenth grid at half strength. Pass: you can say why strength starts at half and full snapping is not the goal. Exercise two: compare the breath before and after quantising atepp-000195. Pass: you can say why quantising onsets and keeping tails matters and that quantisation cannot create groove. Exercise three: listen specifically to the hat-to-kick relation in groove-000725. Pass: you can name how micro-differences expose over-quantising and why a slightly late snare adds push. Exercise four: quantise triplet material with a straight grid and an eighth-triplet grid. Pass: you can explain why triplets must not go on a straight grid and that the grid must hold the shortest note value. Pass all four and you can treat quantisation as a checkable editing decision.
+
+## Related entries
+
+See also: [[glossary:tempo]], [[glossary:velocity]], [[instrument:sequencer]].
 :::

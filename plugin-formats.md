@@ -21,8 +21,11 @@ instances:
 sources:
   - VST3、AU、AAX 与 CLAP 的定位（各格式公开规范）。
   - 工程交接中的插件缺失问题，参考制作实务惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Plug-in%20Formats · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -106,6 +109,10 @@ AAX 的定位常被误读为"更专业的音质"，它实际只是 Pro Tools 的
 练习三：找同一插件的两个格式版本，对齐预设与默认参数后做一次对照。验收标准是你能说明听到的差别来自版本或默认参数，而不是格式本身。
 
 完成这三步后，面对交付你应该先拿出清单，再谈兼容。如果第一反应是"文件能打开就没问题"，回到排查表从清单重新走一遍。
+
+## 相关条目
+
+进一步对照：[[glossary:plugin]]、[[glossary:daw]]、[[instrument:software-synth]]。
 :::
 
 ::: en
@@ -190,4 +197,8 @@ Exercise two: deliberately disable one plug-in on a copy and listen track by tra
 Exercise three: take two formats of the same plug-in, align presets and defaults, then compare. You pass when you can say the difference came from version or defaults rather than the format itself.
 
 With these done, a handover should start with the list, not with compatibility claims. If your first move is "the file opens, so it is fine", go back to the check table and start from the list.
+
+## Related entries
+
+See also: [[glossary:plugin]], [[glossary:daw]], [[instrument:software-synth]].
 :::

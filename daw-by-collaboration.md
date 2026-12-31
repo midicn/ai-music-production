@@ -23,7 +23,6 @@ instances:
 sources:
   - AAF、OMF 与 MusicXML 能携带的内容——依据来自 DAW 与制谱文档。
   - 声像法则、采样率与时间码对交换的影响，对照后期流程资料整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Choosing%20a%20DAW%20by%20Collaboration%20and%20Exchange · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: guide
 tool_vendor: —
 tool_form: 流程
@@ -32,6 +31,10 @@ tool_price: 不适用
 tool_jobs: [选型, 协作]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -110,6 +113,9 @@ updated: 2026-12-18
 
 练习四：为一版真实交付写一页确认单，含版本、插件、帧率与起点。验收标准是另一团队照单能复核全部四项。
 
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:stems]]、[[glossary:automation]]。
 :::
 
 ::: en
@@ -188,4 +194,7 @@ Exercise three: deliver separate parts for musicnet-000248, then check tempo and
 
 Exercise four: write a one-page confirmation for a real delivery with version, plug-ins, frame rate and time origin. The acceptance criterion is that another team can verify all four from your note.
 
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:stems]], [[glossary:automation]].
 :::

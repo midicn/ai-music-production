@@ -20,6 +20,10 @@ sources:
 updated: "2026-12-31"
 example_mode: "references"
 example_basis: "BYOK 字段、测试连接、上传回填与 Key 存储行为依据 workbench/src/app.js 与 Studio 工作台页面（2026-12-31）；不推广任何特定服务商。"
+reviewed_on: 2026-12-31
+next_review: 2027-06-29
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -21,8 +21,11 @@ instances:
 sources:
   - MIDI 1.0 规范的控制器编号表，对照 MMA 公开规范整理。
   - CC 与 RPN 的实际用法（合成器文档）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Control%20Change · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -111,6 +114,10 @@ CC 不等于自动化曲线，曲线只是编辑界面。CC7 不是力度。同�
 练习三：用 100、101、6、38 写一个 RPN，再改成先写值后选参数，比较两次结果。验收标准是你能说明为什么顺序颠倒不生效。
 
 完成这三步后，你应该能用通道、编号、数值三元组定位一条 CC，并解释它在回放里的作用。做不到时，回到排查表按顺序重来。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[glossary:velocity]]、[[instrument:violin]]。
 :::
 
 ::: en
@@ -200,4 +207,8 @@ Exercise two: send CC64 alone and confirm the sustain boundary is at 64. You pas
 Exercise three: write an RPN with 100, 101, 6 and 38, then write one with the value before the selection and compare. You pass when you can explain why the reversed order has no effect.
 
 After these three, you should locate any CC by its channel, number and value triple and explain its effect in playback. If you cannot, go back to the check table in order.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[glossary:velocity]], [[instrument:violin]].
 :::

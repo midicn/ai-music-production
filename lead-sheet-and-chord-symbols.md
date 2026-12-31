@@ -21,8 +21,11 @@ instances:
 sources:
   - 领谱与和弦记号的书写惯例，对照爵士教材公开说明整理。
   - 和弦延伸音与变化音的标记差异（和声学惯例）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Lead%20Sheets%20and%20Chord%20Symbols · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +88,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：把一段八小节旋律写成领谱，标出调、曲式与速度。验收：反复与结尾都清楚。练习二：核对一条领谱的和弦记号与实际和声。验收：经过和弦没有被简化记号掩盖。练习三：让两位演奏者分别弹同一条领谱。验收：两人骨架一致，织体可以不同。三项全过，才说明你把领谱当成了一张可核查的检查表。
+
+## 相关条目
+
+进一步对照：[[glossary:chord]]、[[glossary:score]]、[[glossary:tempo]]。
 :::
 
 ::: en
@@ -147,4 +154,8 @@ Case one, a jazz standard. Starting point: one melody line with symbols such as 
 ## Exercises and acceptance criteria
 
 Exercise one: write an eight-bar melody as a lead sheet with key, form and tempo. Pass: repeats and endings are clear. Exercise two: check the chord symbols of a lead sheet against the actual harmony. Pass: no passing chord is hidden behind a simplification. Exercise three: ask two players to play the same lead sheet separately. Pass: their skeletons match while textures may differ. Pass all three and you are reading a lead sheet as a checkable checklist.
+
+## Related entries
+
+See also: [[glossary:chord]], [[glossary:score]], [[glossary:tempo]].
 :::

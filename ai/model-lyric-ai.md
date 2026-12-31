@@ -25,6 +25,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论歌词辅助与演唱编辑，证据来自官方歌词编辑文档与可复算的试唱核对；固定 MIDI 不含生成歌词，不能证明候选文字、韵脚或可唱性质量，故用核对表与自绘图而非曲目试听。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -90,6 +94,10 @@ example_basis: "本页讨论歌词辅助与演唱编辑，证据来自官方歌�
 ## 版本、许可与替代
 
 证据口径：官方声明只取歌词编辑文档的当前文字，编辑推断只给使用建议，本页不声称已对当前版本做实测；价格、许可与隐私状态核验日 2026-11-29。输出可否商用、是否署名、输入是否用于训练、模仿在世词作者的限制与训练语料中的歌词授权都要按各服务条款核对；平台许可不等于著作权，也不等于不侵权。替代：只要韵脚候选用押韵词典；要在同一界面出成品用 [ACE Studio](../model-ace-studio/) 的歌词功能或歌曲生成平台；要可信语气、叙事与个人经验仍得找人合写。
+
+## 相关条目
+
+进一步对照：[[glossary:text-painting]]、[[glossary:melody]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -155,4 +163,8 @@ Write ten chorus directions for a sixty-second song, filter them through the six
 ## Version, licence and alternatives
 
 Evidence key: official statements here are limited to current lyric-editing documentation, editorial inferences are advice only, and no fresh hands-on test of the current version is claimed; price, licence and privacy states were verified on 2026-11-28. Commercial use, credit, training of input, imitation of living writers and licence of lyrics in training data must all be checked against each service's terms; a platform licence is not copyright ownership and not a guarantee of non-infringement. Alternatives: a rhyming dictionary for rhyme candidates only; [ACE Studio](../model-ace-studio/) lyric features or a song platform when you want a finished track in one interface; a human co-writer when you need a credible voice, narrative and lived detail.
+
+## Related entries
+
+See also: [[glossary:text-painting]], [[glossary:melody]], [[instrument:voice]].
 :::

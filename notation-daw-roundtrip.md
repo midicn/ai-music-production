@@ -22,8 +22,11 @@ instances:
 sources:
   - MusicXML 与标准 MIDI 文件在符号与事件上的差异，参考公开规范。
   - 制谱软件与 DAW 之间交换工程的通行做法；公开文档是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Score%20and%20DAW%20Round%20Trips · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -102,6 +105,10 @@ MusicXML 保存符号与版面，MIDI 保存事件与时间。连奏在谱上是
 练习三：在 atepp-000369 上听重音与呼吸有没有移位。验收标准是能说明自由速度在转换中最容易丢什么，以及为什么量化不能替代分句。
 
 练习四：为一次交付制定冻结流程。验收标准是在最后一刻改动后能重做核对，并说明总谱与分谱为什么要分开管理。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:score]]、[[glossary:tempo]]。
 :::
 
 ::: en
@@ -180,4 +187,8 @@ Exercise two: compare legato before and after on atepp-001875 and write down wha
 Exercise three: listen for shifted accents and breaths on atepp-000369. The acceptance criterion is stating what free timing most easily loses in conversion and why quantisation cannot replace phrasing.
 
 Exercise four: design a freeze procedure for a delivery. The acceptance criterion is redoing the check after a last-minute change and explaining why full and part scores are kept separate.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:score]], [[glossary:tempo]].
 :::

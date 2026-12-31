@@ -23,7 +23,6 @@ instances:
 sources:
   - 翻唱与改编的定调、伴奏与交付做法（音乐制作惯例）。
   - 词曲、录音与同步权的授权对象，参考版权惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Covers%20and%20Derivative%20Work · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: guide
 tool_vendor: —
 tool_form: 流程
@@ -32,6 +31,10 @@ tool_price: 不适用
 tool_jobs: [流程]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -103,6 +106,10 @@ updated: 2026-12-18
 ## 常见返工原因
 
 调定得太高，副歌靠喊；伴奏照搬原版又没拿到授权；只交混音，演出方要伴奏时得重做；人声修得太平，听起来像合成器；权利没理清，发布后被下架；元数据里漏了原作者，平台分账对不上；伴奏比人声早做一版，调没定就开录，最后全部重来；改编幅度太大，听众认不出原曲，却又仍按翻唱宣传。
+
+## 相关条目
+
+进一步对照：[[glossary:mechanical-license]]、[[glossary:master-rights]]、[[instrument:popular-voice]]。
 :::
 
 ::: en
@@ -174,4 +181,8 @@ Clear rights and files in two separate columns before delivery. Composition righ
 ## Why work gets sent back
 
 The key is too high and the chorus is shouted. The backing copies the original without a licence. Only a mix is delivered, so the performance needs a new session. The vocal is tuned so flat that it sounds like a synth. Rights are unclear and the release is taken down. The original writer is missing from the metadata and royalties cannot be matched. The rework drifts so far that listeners cannot recognise the song, yet it is still promoted as a cover.
+
+## Related entries
+
+See also: [[glossary:mechanical-license]], [[glossary:master-rights]], [[instrument:popular-voice]].
 :::

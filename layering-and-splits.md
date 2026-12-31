@@ -22,8 +22,11 @@ instances:
 sources:
   - Gordon Reid, Sound On Sound Synth Secrets.
   - Curtis Roads, The Computer Music Tutorial.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Layering%20and%20Splits · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +94,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：为一个键写两层分工，标出主层、副层电平与起音偏差起点。验收：副层低六到十分贝且偏差不超过五毫秒。练习二：设一个分键点并演奏一条跨越它的旋律。验收：句中没有换音色。练习三：叠四层后数每个音消耗的声部数，写出余量。验收：预留一半给尾音。三项全过，你就能把分层与分键写成可核查的参数表；分层与分键都要写在面板上，否则换人演奏时设置会丢失。
+
+## 相关条目
+
+进一步对照：[[glossary:synthesizer]]、[[instrument:polysynth]]、[[instrument:organ]]、[[period:modern]]。
 :::
 
 ::: en
@@ -159,4 +166,8 @@ Case one, organ, chimes and a whistle each in its own range, with layering and s
 ## Exercises and acceptance criteria
 
 Exercise one: write a two-layer plan for one key with main layer, secondary level and attack offset starting points. Pass: the secondary is 6 to 10 dB down with under five milliseconds of offset. Exercise two: set a split and play a line that crosses it. Pass: no timbre change inside the phrase. Exercise three: stack four layers, count voices per note and write the remaining headroom. Pass: half is reserved for tails. Pass all three and you can write layering and splits as a checkable parameter table; write both settings on the patch sheet, or another player will lose them.
+
+## Related entries
+
+See also: [[glossary:synthesizer]], [[instrument:polysynth]], [[instrument:organ]], [[period:modern]].
 :::

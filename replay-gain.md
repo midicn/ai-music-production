@@ -21,8 +21,11 @@ instances:
 sources:
   - ReplayGain 的测量与标签机制（公开规范与播放器文档）。
   - EBU R128 响度测量的通识，参考公开标准资料。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=ReplayGain · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -106,6 +109,10 @@ updated: 2026-12-18
 练习三：改过标签后重新扫描，再复核落差。验收标准是你能说明扫描前后的差别来自标签更新，而不是素材本身变化。
 
 完成这三步后，面对播放列表你应该先确认模式与标签，再判断落差。如果第一反应是"开了就都一样响"，回到排查表从功能开启重新走一遍。
+
+## 相关条目
+
+进一步对照：[[glossary:loudness-normalization]]、[[glossary:lufs]]、[[glossary:loudness-war]]。
 :::
 
 ::: en
@@ -190,4 +197,8 @@ Exercise two: play the same batch in track mode and album mode. You pass when yo
 Exercise three: rescan after editing a tag and recheck the jump. You pass when you can say the difference came from the tag update rather than a change in the material.
 
 With these done, a playlist should first prompt a check of mode and tags, then a judgement of the jump. If your first move is "on means equally loud", go back to the check table and start from whether the feature is enabled.
+
+## Related entries
+
+See also: [[glossary:loudness-normalization]], [[glossary:lufs]], [[glossary:loudness-war]].
 :::

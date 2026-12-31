@@ -24,8 +24,11 @@ sources:
   - Steinberg Dorico 操作手册，Setup、Write、Engrave 与 Condensing 章节（官方文档）。
   - Elaine Gould, Behind Bars, Faber，总谱与分谱的版面规则。
   - MusicXML 4.0 规范，谱面交换的字段定义。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=A%20Dorico%20Workflow · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -115,6 +118,10 @@ Dorico 的分谱由总谱派生，改总谱后分谱跟着变。分谱里手动�
 练习三：给一份分谱单独设版面，并与总谱比较。验收标准是能说明为什么总谱整齐不代表分谱好读，以及手动覆盖为什么不跨文件传递。
 
 练习四：用 MusicXML 导入一份外部谱，列出带过来与带不过来的内容。验收标准是能区分语义信息与手动坐标，并解释顺序错在哪里。
+
+## 相关条目
+
+进一步对照：[[glossary:score]]、[[glossary:full-score]]、[[glossary:clef]]。
 :::
 
 ::: en
@@ -204,4 +211,8 @@ Exercise two: change the ensemble once on musicnet-000248 and perform the three 
 Exercise three: give one part its own layout and compare it with the score. The acceptance criterion is explaining why a tidy score does not guarantee a readable part and why manual overrides do not cross files.
 
 Exercise four: import an external score through MusicXML and list what survived and what did not. The acceptance criterion is distinguishing semantic information from manual coordinates and locating where the order went wrong.
+
+## Related entries
+
+See also: [[glossary:score]], [[glossary:full-score]], [[glossary:clef]].
 :::

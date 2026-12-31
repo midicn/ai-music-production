@@ -25,6 +25,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页介绍MusicLM研究与MusicCaps数据，需要依据作者论文和发布数据说明核对研究范围；普通MIDI不是该研究模型输出，不能证明文本条件生成或研究评测结果。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -78,6 +82,10 @@ example_basis: "本页介绍MusicLM研究与MusicCaps数据，需要依据作者
 ## 练习与验收标准
 
 选一篇论文与一个公开评测集，按上面七步做一次分层核对，交付分层图、对照记录、评测方法与商业说明标注表。验收标准是：论文版本与日期齐全；语义与声学 token 职责分开；续写与从零生成各有时间点；结构、歌词、长曲分别记录失败；评测集不被当作音质排名；演示条款与论文分开归档；权利按论文与演示当前说明记录，不写永久承诺。做到这些，你读到的是研究边界，而不是产品宣传的回声。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:reference-track]]、[[period:impressionist]]。
 :::
 
 ::: en
@@ -131,4 +139,8 @@ Take one atmosphere description and prepare an audio-prefix continuation plus a 
 ## Exercise and acceptance criteria
 
 Pick one paper and one public evaluation set and run a hierarchy check through the seven steps. Submit the hierarchy diagram, control record, evaluation method and annotated commercial claims. Pass when the paper version and date are complete; semantic and acoustic token roles are separated; continuation and from-scratch each have time points; structure, lyrics and long form each record a failure; the evaluation set is not used as a quality ranking; demo terms and paper are archived apart; and rights follow current paper and demo statements with no permanent promises. Then you are reading research boundaries rather than echoing product marketing.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:reference-track]], [[period:impressionist]].
 :::

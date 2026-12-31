@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "人声修音要比较同一录音的音高、音高过渡和时序变化，并观察编辑参数；普通歌声播放不能证明修音幅度合理或共振峰得到保留。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +91,10 @@ example_basis: "人声修音要比较同一录音的音高、音高过渡和时�
 ## 练习与验收标准
 
 选一条三十到六十秒的人声，先修时间再修音高，分三段设置参数，并把一条生成人声按曲线逐音处理。交付处理前后曲线截图、参数记录和干声 A/B 结论。验收标准是：时间先于音高；修正速度在三十到五十毫秒；长音保留十到二十音分漂移；颤音与滑音在曲线上可见；元音未改变；每段参数有记录；A/B 已做。做到这些，修音才是把音高放回该在的位置，而不是把人声变成一条直线。
+
+## 相关条目
+
+进一步对照：[[glossary:pitch]]、[[glossary:vibrato]]、[[instrument:auto-tune]]。
 :::
 
 ::: en
@@ -155,4 +163,8 @@ Per-section settings beat one global setting; fast zero-tolerance correction is 
 ## Exercise and acceptance criteria
 
 Take a thirty-to-sixty-second vocal, fix timing before pitch, set parameters in three passes and treat one generated vocal note by note from its curve. Submit before and after curve screenshots, the parameter record and a dry A/B conclusion. Pass when timing precedes pitch; correction speed is thirty to fifty milliseconds; long notes keep ten to twenty cents of drift; vibrato and slides are visible in the curve; vowels are unchanged; each pass has a record; and A/B was performed. Then tuning puts pitch back where it belongs instead of turning a voice into a straight line.
+
+## Related entries
+
+See also: [[glossary:pitch]], [[glossary:vibrato]], [[instrument:auto-tune]].
 :::

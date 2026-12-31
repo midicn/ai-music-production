@@ -30,8 +30,11 @@ instances:
 sources:
   - 捆绑包版本分层与所含产品，参考厂商公开页面。
   - Native Access 授权与升级方式；厂商文档是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Native%20Instruments%20Komplete · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -103,6 +106,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Electric Piano 1","synth":"struck","phrase":["C3","E3","G3","B3","D4"],"label":"综合包里的一架电钢","label_en":"An electric piano from the bundle","hint":"先听音头与衰减，再想它该被当成钢琴还是当成音色层","hint_en":"Hear the attack and decay, then decide whether it is a piano or a layer"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:sampler]]、[[instrument:software-synth]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -173,4 +180,8 @@ Judge actions, not claims. One: say what breadth and depth each cost. Two: sweep
 ```audiolab
 {"type":"instrument","gm":"Electric Piano 1","synth":"struck","phrase":["C3","E3","G3","B3","D4"],"label":"综合包里的一架电钢","label_en":"An electric piano from the bundle","hint":"先听音头与衰减，再想它该被当成钢琴还是当成音色层","hint_en":"Hear the attack and decay, then decide whether it is a piano or a layer"}
 ```
+
+## Related entries
+
+See also: [[glossary:sampler]], [[instrument:software-synth]], [[instrument:drum-kit]].
 :::

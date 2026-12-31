@@ -21,8 +21,11 @@ instances:
 sources:
   - Curtis Roads, The Computer Music Tutorial — 用于核对键区与力度区的映射做法。
   - MIDI Association, General MIDI 1 Sound Set — 用于核对鼓组键位范围。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Key%20and%20Velocity%20Zones · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -93,6 +96,10 @@ updated: 2026-12-18
 练习三：找一处轻弹重弹只变响的映射，只改力度区设置去修正。验收标准是能说明换样本与改音量的区别，并给出修正前后的一句对比。
 
 练习四：在一台采样器上先关掉力度层再打开，比较同一段渐强的变化。验收标准是能说明力度层换了样本而不是只改了音量，并写出一处你听到的分界。
+
+## 相关条目
+
+进一步对照：[[glossary:pitch]]、[[glossary:velocity]]、[[instrument:samplers]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ Exercise two: on pdmx-002097 listen to a fast high-register passage and mark the
 Exercise three: find a mapping where soft and hard only change level and fix it using velocity-zone settings only. The acceptance criterion is explaining swapped samples versus level change, plus one sentence of comparison before and after.
 
 Exercise four: on a sampler turn velocity layers off and then on, and compare the same crescendo. The acceptance criterion is saying that velocity layers swap samples rather than only level, plus one split you could hear.
+
+## Related entries
+
+See also: [[glossary:pitch]], [[glossary:velocity]], [[instrument:samplers]].
 :::

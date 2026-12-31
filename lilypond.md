@@ -23,8 +23,11 @@ sources:
   - LilyPond 官方 Notation Reference，音乐变量、谱表装配与版面设置章节
   - Mutopia Project 的公开乐谱源文件，LilyPond 源与导出 MIDI 可对照
   - Elaine Gould, Behind Bars, Faber Music，总谱与分谱排版的一般规范
-  - "https://en.wikipedia.org/wiki/Special:Search?search=LilyPond%20and%20Text-Based%20Notation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

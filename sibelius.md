@@ -23,7 +23,6 @@ instances:
 sources:
   - Sibelius 的 Dynamic Parts、Magnetic Layout 与 Review 模式；Avid 公开文档是主要依据。
   - 分谱与教学用谱的版面惯例——依据来自制谱与音乐教育资料。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sibelius · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: notation
 tool_vendor: Avid
 tool_form: 桌面应用
@@ -32,6 +31,10 @@ tool_price: 订阅
 tool_jobs: [制谱, 分谱, 教学, 管弦乐]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -112,6 +115,10 @@ Dorico 在自动分谱与弹性间距上更强，新项目值得比较；MuseSco
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["C4","E4","G4","C5"],"label":"四个声部同唱一个和弦","label_en":"Four voices on one chord","hint":"听四个音是否齐，再想它们在分谱上要各自成页","hint_en":"Hear whether the four notes align, then picture each voice on its own part"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:score]]、[[glossary:full-score]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -192,4 +199,8 @@ Exercise one: enter a four-part passage with the Keypad on cyberhymnal-000005. P
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["C4","E4","G4","C5"],"label":"Four voices on one chord","label_en":"Four voices on one chord","hint":"Hear whether the four notes align, then picture each voice on its own part","hint_en":"Hear whether the four notes align, then picture each voice on its own part"}
 ```
+
+## Related entries
+
+See also: [[glossary:score]], [[glossary:full-score]], [[instrument:voice]].
 :::

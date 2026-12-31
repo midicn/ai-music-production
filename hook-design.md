@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Motif（Oxford University Press），用于核对动机的重复与变形
   - Jack Perricone, Melody in Songwriting（Berklee Press, 2000），用于核对记忆点与旋律轮廓
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Hook%20Design · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +90,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：写一条四到八拍的短句，关掉伴奏哼三遍。验收：三遍的音高轮廓一致。练习二：把同一短句写三次回来，第一次留白、第二次加和声、第三次换音色。验收：每次只改一个参数，轮廓不变。练习三：在一段密集伴奏里找出被埋掉的记忆点，写出让它突出的两处改动。验收：能指出音区与频段两处。三项全过，才说明你把记忆点当成了一张可核查的清单。
+
+## 相关条目
+
+进一步对照：[[glossary:motive]]、[[glossary:theme]]、[[glossary:sequence]]、[[instrument:piano]]。
 :::
 
 ::: en
@@ -150,4 +157,8 @@ Case one, the Ode to Joy theme. Starting point: a stepwise contour runs through 
 ## Exercises and acceptance criteria
 
 Exercise one: write a four-to-eight-beat phrase and hum it three times with the accompaniment off. Pass: the pitch contour matches on all three. Exercise two: write three returns of the same phrase, the first with space, the second with harmony, the third with a new timbre. Pass: each changes only one parameter and the contour holds. Exercise three: find a hook buried in dense accompaniment and write two changes that bring it out. Pass: you name both register and frequency band. Pass all three and you are reading a hook as a checkable checklist.
+
+## Related entries
+
+See also: [[glossary:motive]], [[glossary:theme]], [[glossary:sequence]], [[instrument:piano]].
 :::

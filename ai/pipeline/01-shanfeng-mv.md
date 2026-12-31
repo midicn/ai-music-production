@@ -24,6 +24,10 @@ sources:
 updated: "2026-12-29"
 example_mode: "references"
 example_basis: "本页数字全部来自公开复现仓库的运行日志、横评记录与最终校验文件：耗时、帧数、响度与哈希都可逐项复核，不依赖转述或听感。"
+reviewed_on: 2026-12-29
+next_review: 2027-06-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -179,6 +183,9 @@ example_basis: "本页数字全部来自公开复现仓库的运行日志、横�
 
 本页是「管线实战」专栏的第一篇，01 就是基线：第一次把歌曲、关键帧、镜头、逐帧合成到成片的全链路连同日志一起留档。后续案例会在本节列出与上一支的差异——换了哪个模型、时长与镜头数怎么变、哪一段更费机时、许可有没有变。版本记录：2026-12-17 成片产出；2026-12-27 复现仓库打包并通过逐字节复跑；2026-12-28 案例页上线，加入在线试听；2026-12-29 页面内嵌 MV 720p 预览在线播放。
 
+## 相关条目
+
+进一步对照：[[glossary:loudness-normalization]]、[[glossary:true-peak]]、[[glossary:mastering]]、[[glossary:sync-license]]。
 :::
 
 ::: en
@@ -334,4 +341,7 @@ Every entry point is in the GitHub repository [midicn/local-ai-lyrics-song-music
 
 This page is the first entry in the Production pipelines column, so 01 is the baseline: the first time the whole song → keyframes → shots → per-frame assembly chain was archived together with its logs. Later cases will list their differences from the previous film here — which model changed, how duration and shot count moved, which stage costs more machine time, whether the licence changed. Version log: 17 December 2026 film delivered; 27 December 2026 reproduction repository packaged and byte-identical rerun verified; 28 December 2026 case page published with online listening; 29 December 2026 the 720p MV preview embedded for online playback.
 
+## Related entries
+
+See also: [[glossary:loudness-normalization]], [[glossary:true-peak]], [[glossary:mastering]], [[glossary:sync-license]].
 :::

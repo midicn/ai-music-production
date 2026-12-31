@@ -17,6 +17,10 @@ sources: ["https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng", "https://replicat
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论素材上传、保留和跨境处理，需要核对适用法规、服务保留政策及实际部署；普通MIDI回放不能证明数据存储地点或隐私措施。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -112,6 +116,10 @@ example_basis: "本页讨论素材上传、保留和跨境处理，需要核对�
 选一个真实项目，不填客户姓名或未公开曲名。用一页记录六列：数据类别、来源授权、处理主体、存储访问地区、保留删除期限、训练共享状态。未知项写“待确认”，指定负责人和截止日，不写“应该没问题”。
 
 再模拟成员离队，列出账号、密钥、应用和链接；模拟供应商删约，说明本地保留、云端清除和备份处理。让同事只凭记录判断能否上传；若无法判断，记录就未完成。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:licensing]]、[[glossary:public-domain]]。
 :::
 
 ::: en
@@ -207,4 +215,8 @@ After delivery, recheck share links, project visibility, departed members, downl
 Choose a real project without entering client names or unpublished titles. Complete six columns: data category, source and permission, processing party, storage and access regions, retention and deletion periods, and training or sharing status. Mark unknowns “to be confirmed,” with an owner and deadline; do not write “probably fine.”
 
 Then simulate a team member's departure: list accounts, keys, apps and links to revoke. Simulate vendor termination: state what remains local, when cloud copies clear and how backups are handled. Finally, ask a colleague to decide whether upload is permitted using only the record. If they cannot decide, the record is unfinished.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:licensing]], [[glossary:public-domain]].
 :::

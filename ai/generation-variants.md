@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页说明实际制作流程与文件核验方法，工作表示例为虚拟教学项目；须以工具说明和自己的输出文件核对，普通 MIDI 或合成试听不能证明生成服务的效果。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -76,6 +80,10 @@ example_basis: "本页说明实际制作流程与文件核验方法，工作表�
 ## 练习与验收标准
 
 为一首三十秒短曲生成两组候选并完成一次筛选。交付候选工作表、原始文件、选择理由与一次对照结论。验收标准是：每条候选有编号与输出文件；必存字段齐全，选存字段按实际支持填写；至少记录一条反复出现的问题；随机抽取与编辑控制分开记录；只改一个主要变量；选择理由写成可核对的条件问题；交付前有一次盲听复核。做到这些，你留下的是可判断的证据，而不是一堆抽卡结果。成本口径见[调用成本与配额](../ai-api-cost-map/)。
+
+## 相关条目
+
+进一步对照：[[glossary:tempo]]、[[glossary:timbre]]、[[glossary:midi-protocol]]。
 :::
 
 ::: en
@@ -133,4 +141,8 @@ Fictional decision: candidate A has the right form but a cut-off tail; candidate
 ## Exercise and acceptance criteria
 
 Generate two sets of candidates for a thirty-second piece and complete one selection. Submit a candidate worksheet, original files, choice reasons and one comparison conclusion. Pass when every candidate has a number and an output file; always-record fields are complete and optional fields follow actual support; at least one recurring problem is logged; random draws and editing controls are recorded separately; one main variable changed at a time; choice reasons are checkable condition problems; and a blind-listening recheck happened before delivery. Then you have kept evidence you can judge rather than a pile of lottery tickets. For cost basis see [API cost and quotas](../ai-api-cost-map/).
+
+## Related entries
+
+See also: [[glossary:tempo]], [[glossary:timbre]], [[glossary:midi-protocol]].
 :::

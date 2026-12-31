@@ -28,6 +28,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "第一段曲子要能交付而不是自我欣赏：本页用冻结的需求、候选记录、测量值和文件清单作证据，说明每一步都能被第三方复核，而不是靠试听的主观印象判断完成。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -81,6 +85,10 @@ example_basis: "第一段曲子要能交付而不是自我欣赏：本页用冻�
 ## 练习与验收标准
 
 选一段三十秒素材，按上面的规格表走完整流程，交给一位没参与制作的人。验收标准是八个文件数量与命名逐项对上；采样率 48 kHz、位深 24 bit；母版整合响度在 -16 LUFS 上下 0.5 LU 内、真峰值不高于 -1 dBTP；分轨相加与母版差不超过 0.1 dB；单声道不塌陷；候选记录含四个种子与工具版本；改动记录写明唯一变量；权利说明含用途、地域、期限；校验值可复核。对方若需要问你才能打开工程或复现改动，就不算通过。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:lufs]]、[[glossary:true-peak]]。
 :::
 
 ::: en
@@ -134,4 +142,8 @@ The specification table states thirty seconds, 48 kHz, 24 bit stereo, four candi
 ## Exercise and acceptance criteria
 
 Take a thirty-second piece and run the whole flow against the specification above, then hand it to someone outside production. Pass when eight files match the list in count and name; sample rate is 48 kHz and bit depth 24 bit; the master is within 0.5 LU of -16 LUFS integrated with true peak no higher than -1 dBTP; stems sum to the master within 0.1 dB; mono does not collapse; candidate records contain four seeds and the tool version; the change record names a single variable; the rights note states use, territory and term; and the checksum verifies. If that person must ask you to open the session or reproduce the change, the package has not passed.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:lufs]], [[glossary:true-peak]].
 :::

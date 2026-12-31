@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "克隆同意涉及主体身份、授权范围、样本来源与撤回机制，只能靠可核验的条款和记录判断；听到相似声音既不能证明本人同意，也不能证明授权覆盖发行，故用可查资料与步骤说明。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -76,6 +80,10 @@ example_basis: "克隆同意涉及主体身份、授权范围、样本来源与�
 ## 练习与验收标准
 
 练习：为一个三十秒广告里的合成人声写一页同意记录，覆盖主体、用途、范围、期限、撤回与标注六项，并列出四类阻断条件的自查结果。交付同意记录、样本来源表和一页标注方案。验收标准是：每一项都有证据或明确写未知；主体身份与签字日期可查；用途之外没有推定授权；撤回路径含下架时限；平台许可没有被写成著作权或不侵权保证。做到这些，你得到的是一份可复核的流程记录，而不是一句听起来安心的承诺。
+
+## 相关条目
+
+进一步对照：[[instrument:voice]]、[[instrument:popular-voice]]、[[glossary:sample-clearance]]。
 :::
 
 ::: en
@@ -133,4 +141,8 @@ The four blocking conditions are an unclear subject, unclear provenance, use bey
 ## Exercise and acceptance criteria
 
 Exercise: write a one-page consent record for a synthetic vocal in a thirty-second advertisement, covering subject, use, scope, term, withdrawal and labelling, plus a self-check of the four blockers. Submit the consent record, a sample-provenance table and a one-page labelling plan. Pass when every item has evidence or is explicitly marked unknown, the signer and date are traceable, nothing beyond the stated use is presumed authorised, the withdrawal route includes a takedown deadline, and platform permission is never written as copyright ownership or non-infringement. You then hold a reviewable process record, not a reassuring promise.
+
+## Related entries
+
+See also: [[instrument:voice]], [[instrument:popular-voice]], [[glossary:sample-clearance]].
 :::

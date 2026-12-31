@@ -15,6 +15,10 @@ links: ["[[glossary:texture]]", "[[glossary:register]]", "[[glossary:voicing]]"]
 instances: ["groove-000006 | 138 BPM 的四四拍鼓组，可先建立节奏骨架，再练习声部增减；鼓组 MIDI 不包含配器音色", "groove-000007 | 65 BPM 的慢速摇滚鼓组，事件较少，适合观察留白与节奏层密度", "mutopia-000622 | 人声与钢琴符号素材 Sally in Our Alley，可对照主旋律、伴奏和分组关系；不是 AI 编曲输出"]
 sources: ["https://www.orch-idea.org/intro/", "https://www.ableton.com/en/manual/editing-midi/"]
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -108,6 +112,10 @@ updated: "2026-11-28"
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q h q e e q q","bpm":100,"label":"编曲密度节奏练习","label_en":"Arrangement-density rhythm exercise","hint":"浏览器合成八拍，用前四拍稀疏、后四拍细分练习密度变化；不是模型输出或配器示范。","hint_en":"Eight browser-synthesized beats contrast a sparse first bar with subdivision in the second; not model output or orchestration audio."}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:texture]]、[[glossary:register]]、[[glossary:voicing]]。
 :::
 
 ::: en
@@ -201,4 +209,8 @@ Deliver the role sheet, register map, entry/exit table, A–D sessions, four equ
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q h q e e q q","bpm":100,"label":"编曲密度节奏练习","label_en":"Arrangement-density rhythm exercise","hint":"浏览器合成八拍，用前四拍稀疏、后四拍细分练习密度变化；不是模型输出或配器示范。","hint_en":"Eight browser-synthesized beats contrast a sparse first bar with subdivision in the second; not model output or orchestration audio."}
 ```
+
+## Related entries
+
+See also: [[glossary:texture]], [[glossary:register]], [[glossary:voicing]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - MIDI 2.0 规范对 UMP、能力询问与协议协商的定义，参考 MMA 公开规范。
   - MIDI 2.0 与 MIDI 1.0 的兼容层设计；公开技术说明是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=MIDI%202.0 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -83,6 +86,10 @@ MIDI 2.0 不是新接口，DIN 与 USB 都能承载。它不是音频协议。UM
 ## 练习与验收标准：怎么听出来、哪里容易错
 
 练习从对比听开始：选一段很慢的渐强，先听 1.0 导出的版本，再听 2.0 版本，说出台阶感是在哪一段消失的；说不出就换更小的变化幅度再来一次。第二步是查协商：把链路重建一次，重新读取结果，确认自己能在播放前判断两端最终说的哪种语言。验收标准写具体：能说出 UMP 的 32 位字与 SMF 容器不是一回事，能解释为什么 16 位力度不等于更响，能指出 32 位控制器的两段数据缺一不可。哪里容易错，就错在把位数当成音量、把新协议当成新接口、把协商当成永久有效；这三点说清，本条即达标。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[instrument:midi-controller]]、[[glossary:latency]]。
 :::
 
 ::: en
@@ -143,4 +150,8 @@ List faults by symptom and confirm negotiation before discussing resolution — 
 ## Exercises and acceptance: how to hear it and where it goes wrong
 
 Start with a comparison: play a very slow crescendo in the 1.0 export and then the 2.0 version, and name where the staircase disappears; if you cannot, reduce the movement and try again. Next, rebuild the link and re-read the negotiation result, so you can predict which language both ends speak before playback. Acceptance is concrete: you can say why a UMP 32-bit word is not an SMF container, why 16-bit velocity is not louder, and why both halves of a 32-bit controller are needed. The places to go wrong are treating bit depth as volume, the new protocol as a new connector, and negotiation as permanent. Get those three right and this entry is learned.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[instrument:midi-controller]], [[glossary:latency]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - Chion, Michel，Audio-Vision — Sound on Screen（Columbia University Press）— 音画关系与同步概念核对，未引用
   - Kalinak, Kathryn，Film Music — A Very Short Introduction（Oxford University Press）— 对位与反差写法核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Music%20and%20Picture · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -101,6 +104,10 @@ updated: 2026-12-18
 练习三：在 oga-000024 的循环上试一次对位、一次反差，各写一句效果说明。验收标准是能举出画面没有说而音乐说了的信息，或两者互相质疑的具体时刻。
 
 练习四：关画面听、关音乐看各一遍。验收标准是两边都能独立成立，并能指出换掉参考曲后需要重写而不是硬贴的地方。
+
+## 相关条目
+
+进一步对照：[[glossary:cue]]、[[glossary:program-music]]、[[period:romantic]]。
 :::
 
 ::: en
@@ -179,4 +186,8 @@ Exercise two: treat the same cut once with hard sync and once with soft sync, de
 Exercise three: try one counterpoint and one contrast on the oga-000024 loop, writing a sentence on each effect. The acceptance criterion is naming what the image does not say but the music does, or a moment where the two question each other.
 
 Exercise four: listen without picture and watch without music. The acceptance criterion is that both stand alone and that you can point to where a replaced temp track needs rewriting rather than hard fitting.
+
+## Related entries
+
+See also: [[glossary:cue]], [[glossary:program-music]], [[period:romantic]].
 :::

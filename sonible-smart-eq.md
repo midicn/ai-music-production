@@ -25,7 +25,6 @@ sources:
   - sonible 官方 smart:EQ 4 产品页与用户手册，profile、smart:filter 与 group 说明（产品文档）
   - sonible 官方教程，smart:EQ 在混音与母带中的用法（厂商资料）
   - Sound on Sound 对 sonible smart 系列的公开评测（行业媒体）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=sonible%20smart%3AEQ · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
 tool_kind: plugin
 tool_vendor: sonible
@@ -34,6 +33,10 @@ tool_platforms: [macOS, Windows]
 tool_price: 买断（单插件与套装分档，以官方为准）
 tool_jobs: [混音, 母带, 现场]
 tool_verified: 2026-10-31
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -117,6 +120,10 @@ profile 的选项按人声、鼓、贝斯、钢琴、弦乐等类型划分；选
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C3","G3","C4","E4","G4"],"label":"低音区偏厚的和弦","label_en":"A chord with a thick low end","hint":"先听低音区的堆积，再想自动曲线会先削哪一段、你又想留下哪一段","hint_en":"Hear the low-mid build-up, then guess which band the auto curve cuts first and which you would keep"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:eq]]、[[glossary:dynamic-eq]]、[[glossary:plugin]]、[[glossary:mixdown]]。
 :::
 
 ::: en
@@ -197,4 +204,7 @@ Use groove-001086 (an 86 BPM hip-hop loop) to test the auto curve: low end and h
 
 Exercise one: pick the right profile on groove-001086 and accept the start curve. Pass when low end and hats survive and the kit's skeleton is intact. Exercise two: compare the auto curve with a parametric EQ on atepp-001115. Pass when the body of the low register is preserved. Exercise three: assign roles in group on musicnet-000067. Pass when the four instruments no longer mask one another and each still holds up in solo. All three mean the auto curve has become a starting point.
 
+## Related entries
+
+See also: [[glossary:eq]], [[glossary:dynamic-eq]], [[glossary:plugin]], [[glossary:mixdown]].
 :::

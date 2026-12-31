@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "本页用固定种子与参数的重复生成记录作证据，比较波形与文件哈希是否一致；不把合成器示意当模型输出，也不承诺跨版本结果完全相同。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

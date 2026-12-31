@@ -23,6 +23,10 @@ sources:
   - Udo Zölzer, DAFX.
   - Sound On Sound, synthesizer filter primer.
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -108,6 +112,10 @@ EQ 通常是在已有频谱上做局部增减，滤波器则是决定允许哪�
 练习四：为一段鼓素材决定高通截止。验收标准是你能否在 80–120 Hz 的起点区间找到不伤底座的位置，并说明判断来自渲染后的音频。
 
 完成这些后，你应该能按"让哪一段通过"选滤波器，而不是照搬预设。做不到时，回到宽频扫频重新确认问题在哪一端。
+
+## 相关条目
+
+进一步对照：[[glossary:eq]]、[[instrument:organ]]、[[glossary:automation]]。
 :::
 
 ::: en
@@ -194,4 +202,8 @@ Exercise three: notch out a narrow resonance. You pass when you can describe the
 Exercise four: choose a high-pass cutoff for a drum passage. You pass when you find a position in the 80 to 120 Hz starting range that preserves the floor and cite the rendered audio as evidence.
 
 After these, you should choose a filter by which band may pass rather than by preset. If not, return to a broadband sweep and confirm which end changes first.
+
+## Related entries
+
+See also: [[glossary:eq]], [[instrument:organ]], [[glossary:automation]].
 :::

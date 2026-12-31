@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "克隆工具应区分短样本条件生成与专门训练，并核对平台禁止用途；示范声音播放既不能证明模型经过训练，也不能证明参考录音可合法使用，本页不构成法律保证。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +91,10 @@ example_basis: "克隆工具应区分短样本条件生成与专门训练，并�
 ## 练习与验收标准
 
 为一个虚构的本地化项目写出完整授权链：声音来源、书面同意、原始录音、用途、标注方式与平台快照。交付授权文件、用途说明与一张阻断/放行表。验收标准是：来源类别明确；书面同意含用途、期限与撤回方式；原始录音已存档；用途在同意范围内；合成结果有标注；平台禁止用途已逐条核对；至少一项因来源不明被阻断。做到这些，你得到的是可追溯的授权判断，而不是一句"技术上没问题"。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[instrument:voice]]、[[glossary:monitoring]]。
 :::
 
 ::: en
@@ -155,4 +163,8 @@ The tool was usable and the risk contained; substituting a public figure's recor
 ## Exercise and acceptance criteria
 
 Write a complete consent chain for a fictional localisation project: voice source, written consent, original recording, use, labelling and platform snapshot. Submit the consent file, use statement and a block/release table. Pass when the source category is explicit; written consent names use, term and withdrawal; the original recording is archived; use stays within consent; the synthetic result is labelled; prohibited uses were checked item by item; and at least one item is blocked for an unknown source. Then you have a traceable authorisation judgement rather than a confident claim that it works technically.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[instrument:voice]], [[glossary:monitoring]].
 :::

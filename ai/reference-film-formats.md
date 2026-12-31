@@ -22,6 +22,10 @@ sources:
   - https://www.ableton.com/en/manual/managing-files-and-sets/
 updated: "2026-11-29"
 tool_verified: "2026-11-29"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

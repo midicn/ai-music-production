@@ -23,6 +23,10 @@ sources:
   - Ken C. Pohlmann, Principles of Digital Audio — 用于核对量化噪声与位深的换算。
   - Stanley Lipshitz, John Vanderkooy, Quantization and Dither — 用于核对抖动与噪声整形的结论。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +88,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：用同一段低电平淡出导出两种位深，各听一遍并写出尾音差别。验收：能说明源与处理链相同，差异只来自导出位深。练习二：对同一低位深版本分别加与不加抖动，比较尾音与频谱。验收：能指出量化误差的相关性，而不是只写"更干净"。练习三：听一段低音区持续音，列出至少两种非量化的噪声来源。验收：判断与排查表一致，不给素材下确定性结论。练习四：把已有 16 位文件放进浮点工程再导出，比较前后。验收：能说明浮点有助于计算但不会恢复已损失的信息。四项全过，才说明你能把位深当成可核查的对照，而不是一个升级口号。
+
+## 相关条目
+
+进一步对照：[[glossary:bit-depth]]、[[glossary:dither]]、[[glossary:noise-floor]]。
 :::
 
 ::: en
@@ -146,4 +154,8 @@ Case one, piano notes and velocities: make a reduced-depth fade experiment from 
 
 ## Exercises and acceptance criteria
 Exercise one: export one low-level fade at two depths, listen to each and write down the difference in the tail. Pass: you can state that the source and chain were identical and the difference came only from export depth. Exercise two: compare dithered and undithered versions of the same reduced-depth render, ear and spectrum. Pass: you can point to the correlation in quantisation error rather than only writing "cleaner". Exercise three: listen to a sustained bass note and list at least two non-quantisation noise sources. Pass: your judgement matches the troubleshooting table and gives no certain conclusion from the material. Exercise four: load an existing 16-bit file into a floating-point session and export again. Pass: you can explain that floating point helps computation but restores no lost information. Pass all four and you can treat bit depth as a checkable comparison rather than an upgrade slogan.
+
+## Related entries
+
+See also: [[glossary:bit-depth]], [[glossary:dither]], [[glossary:noise-floor]].
 :::

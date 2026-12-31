@@ -45,6 +45,10 @@ sources:
 updated: "2026-12-30"
 example_mode: "references"
 example_basis: "本页先按 2026-12-30 复核的许可条款给 8 类公开测试来源分级（可署名二次发布 / 仅有限引用 / 仅原站链接 / 厂商自报），再用可公开复用的 Music Arena CC BY 4.0 数据、WildSongBench 有限摘录、GroovaScore 定性摘要、官方价格与本机实测做 10 模型 × 8 维能力矩阵；成本折算用本机 2026-12-28 三引擎 30 首实测的首版通过率（11/30）作示例，并明示样本很小。"
+reviewed_on: 2026-12-30
+next_review: 2027-06-28
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -243,6 +247,10 @@ GroovaScore（inclusionAI，原题 MusicJudge；arXiv:2612.11348，2026-12）评
 - **SongEval**：CC BY-NC-SA 4.0（HF 数据卡，已更正旧版 3.0 记述）；**SongBench**：Tencent SongBench License Terms 仅学术/研究、禁止商业；**MusicEval**：CC BY-NC-SA 4.0；**MusicPrefs**：HF 卡未标明确许可；以上均只引方法，不转载数据。
 - **本机实测与自绘图表**：10 首同词、3 引擎、单机单时段，样本小；2.7 倍重抽系数只用于预算留余量，不是行业常数。矩阵与五步图由 midicn 自绘，CC BY 4.0。
 - 站内延伸：[本地 AI 音乐模型横评（2026-12）](../local-music-model-bench-2026-12/)、[模型横向对照](../ai-model-matrix/)、[本地实战管线](../pipeline/index/)。
+
+## 相关条目
+
+进一步对照：[[glossary:licensing]]、[[glossary:stems]]、[[glossary:sync-license]]。
 :::
 
 ::: en
@@ -441,4 +449,8 @@ Subscription equivalents assume the plan is used in full (price ÷ songs include
 - **SongEval**: CC BY-NC-SA 4.0 (HF card; old 3.0 note corrected); **SongBench**: Tencent SongBench License Terms, academic/research only and commercial prohibited; **MusicEval**: CC BY-NC-SA 4.0; **MusicPrefs**: no explicit licence on the HF card; all are method citations only, with no data republishing.
 - **Our runs and charts**: ten same-lyric songs, three engines, one machine and one time window — a small sample; the 2.7× reroll factor is only a budget buffer, not an industry constant. Matrix and five-step diagram are original midicn charts under CC BY 4.0.
 - On this site: [Local AI Music Model Benchmark (Dec 2026)](../local-music-model-bench-2026-12/), [Model comparison matrix](../ai-model-matrix/), [Local Production Pipelines](../pipeline/index/).
+
+## Related entries
+
+See also: [[glossary:licensing]], [[glossary:stems]], [[glossary:sync-license]].
 :::

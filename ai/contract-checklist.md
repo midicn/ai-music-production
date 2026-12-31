@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页给出合同谈判与交付验收的可核查清单，结论来自条款结构、交付规格与版本记录；固定曲目试听不能证明授权范围、赔偿条款或验收规则有效。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -90,6 +94,10 @@ AI 让制作变快，合同却常常还是旧模板。本页把容易发生歧�
 ## 练习与验收标准
 
 选一个虚拟的 30 秒广告项目，按六个条款各写一行，再附一张验收表与一条中止条款。验收标准是：范围、披露、权利、修改、责任、退出各有明确文字；每条都指明证据来源；至少有一行标注核验日期；修改轮次有可判定标准；未知项明确写「待确认」而不是留空；结论只写通过、待确认或阻断，不写法律保证。做到这些，清单才是一份能在项目里用的文件。
+
+## 相关条目
+
+进一步对照：[[glossary:sync-license]]、[[glossary:termination-right]]、[[glossary:work-for-hire]]。
 :::
 
 ::: en
@@ -161,4 +169,8 @@ The table splits "can we use it" into six rows: five checkable, one pending, so 
 ## Exercise and acceptance criteria
 
 Take a fictional thirty-second ad and write one line for each of the six clauses, plus an acceptance sheet and a termination clause. Pass when scope, disclosure, rights, revisions, liability and exit each have explicit wording; every clause names its evidence; at least one row carries a verification date; revision rounds have a testable definition; unknown items say "pending" rather than being left blank; and the verdict is only pass, pending or blocked, with no legal guarantee attached. Then the checklist is usable in a real project.
+
+## Related entries
+
+See also: [[glossary:sync-license]], [[glossary:termination-right]], [[glossary:work-for-hire]].
 :::

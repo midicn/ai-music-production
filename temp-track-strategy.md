@@ -21,8 +21,11 @@ instances:
 sources:
   - Davis, Richard，Complete Guide to Film Scoring（Berklee Press）— 临时音轨与导演沟通章节核对，未引用
   - Chion, Michel，Audio-Vision — Sound on Screen（Columbia University Press）— 参考音轨的听感影响核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Temp%20Tracks%20and%20Reference%20Strategy · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +94,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：拿一段追逐画面，列出临时轨的三项功能与三项材料。验收：能把速度与主题的连奏音型分进不同栏。练习二：按功能写八小节原创，不引用临时轨的旋律。验收：盲听时能说出能量曲线相似而主题不同。练习三：把《在山妖大厅中》的 build 换成另一套配器实现。验收：听得出爬升还在，且没有被原旋律牵着走。练习四：为一页对照表补上版权核查项，确认试映用途。验收：能说明为什么暂时使用不等于无需清权。四项全过，才说明你能把临时轨当成需求翻译工具，而不是抄写对象。
+
+## 相关条目
+
+进一步对照：[[glossary:cue]]、[[glossary:tempo]]、[[glossary:program-music]]。
 :::
 
 ::: en
@@ -159,4 +166,8 @@ Case one: "Flight of the Bumblebee" is often placed under a chase. What it suppl
 ## Exercises and acceptance criteria
 
 Exercise one: take a chase passage and list three functions and three pieces of material in the temp. Pass: you can file speed and the running theme in different columns. Exercise two: write eight bars by function without quoting the temp's melody. Pass: a blind listener hears a similar energy curve and a different theme. Exercise three: realise the build of "In the Hall of the Mountain King" with another set of instruments. Pass: the climb is audible and the original melody no longer leads you. Exercise four: add a rights-check item to the sheet and confirm the intended screening use. Pass: you can explain why temporary use does not mean no clearance. Pass all four and you can treat a temp track as a tool for translating a request rather than a model to copy.
+
+## Related entries
+
+See also: [[glossary:cue]], [[glossary:tempo]], [[glossary:program-music]].
 :::

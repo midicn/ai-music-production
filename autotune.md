@@ -30,8 +30,11 @@ instances:
 sources:
   - Antares 官方产品页的实时修音、共振峰与音阶说明，参考公开资料。
   - 音高检测与共振峰补偿的常见做法；人声制作惯例是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Auto-Tune%20%28Pitch%20Correction%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -113,6 +116,9 @@ Melodyne 更适合逐音精细编辑与多声部素材；Waves Tune Real-Time �
 
 练习四：用 mutopia-000546 检查经过音，再做一次去齿音复核。验收标准是能说明音阶设错与齿音比例变化是两类不同问题。
 
+## 相关条目
+
+进一步对照：[[glossary:pitch]]、[[instrument:popular-voice]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -195,4 +201,7 @@ Exercise three: compare fast and slow retune on mutopia-000795 and write down th
 
 Exercise four: check passing tones on mutopia-000546 and then re-check sibilance. The acceptance criterion is telling a wrong scale apart from a changed sibilance balance.
 
+## Related entries
+
+See also: [[glossary:pitch]], [[instrument:popular-voice]], [[instrument:voice]].
 :::

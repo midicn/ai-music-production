@@ -30,8 +30,11 @@ instances:
 sources:
   - 产品定位、核心库与扩展包结构（厂商公开页面）。
   - 授权与许可转移方式，参考厂商授权说明。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Toontrack%20EZdrummer · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -105,6 +108,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","drum":"38","synth":"perc","phrase":["36","38","42","36","38","42","38","46"],"label":"一条预制鼓律动","label_en":"A mix-ready drum pattern","hint":"先听军鼓与踩镲的力度差，再想真人鼓手会怎么改","hint_en":"Hear the level difference between snare and hats, then ask how a drummer would change it"}
 ```
+
+## 相关条目
+
+进一步对照：[[instrument:drum-kit]]、[[glossary:velocity]]、[[glossary:sampler]]。
 :::
 
 ::: en
@@ -178,4 +185,8 @@ Exercise one: find a groove for groove-000000 and turn it into an eight-bar test
 ```audiolab
 {"type":"instrument","drum":"38","synth":"perc","phrase":["36","38","42","36","38","42","38","46"],"label":"一条预制鼓律动","label_en":"A mix-ready drum pattern","hint":"先听军鼓与踩镲的力度差，再想真人鼓手会怎么改","hint_en":"Hear the level difference between snare and hats, then ask how a drummer would change it"}
 ```
+
+## Related entries
+
+See also: [[instrument:drum-kit]], [[glossary:velocity]], [[glossary:sampler]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - Udo Zölzer, DAFX.
   - Curtis Roads, The Computer Music Tutorial, delay and comb filtering sections.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Flanging · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -108,6 +111,10 @@ rate 0.1–2 Hz 适合缓慢扫过整段；depth 决定扫动范围；feedback �
 练习四：开启立体声反向扫动后切单声道。验收标准是你能否说明中央变薄的原因，并给出不使用反相的替代做法。
 
 完成这些后，你应该能把镶边当作可控的梳状扫动，而不是一个预设名字。做不到时，回到干湿各半与闭镲素材重新确认凹陷。
+
+## 相关条目
+
+进一步对照：[[glossary:comb-filtering]]、[[glossary:modulation]]、[[instrument:electric-guitar]]。
 :::
 
 ::: en
@@ -194,4 +201,8 @@ Exercise three: compare fast and slow rates on a long tone. You pass when you ca
 Exercise four: enable opposite-direction stereo sweeps and check mono. You pass when you can explain why the centre thins and give a non-inverted alternative.
 
 After these, you should treat flanging as a controllable comb sweep rather than a preset name. If not, return to equal blend and closed hats to confirm the dips.
+
+## Related entries
+
+See also: [[glossary:comb-filtering]], [[glossary:modulation]], [[instrument:electric-guitar]].
 :::

@@ -17,6 +17,10 @@ sources: ["https://docs.stability.ai/api-reference/stable-audio/audio-to-audio.m
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页说明实际制作流程与文件核验方法，工作表示例为虚拟教学项目；须以工具说明和自己的输出文件核对，普通MIDI或合成试听不能证明生成服务的效果。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -85,6 +89,10 @@ example_basis: "本页说明实际制作流程与文件核验方法，工作表�
 每个候选保存输入文件及其校验值、来源与许可证据位置、参考起止时间、预处理步骤、完整文字、模型显示名与版本、全部参数、日期、随机种子和原始输出。再保存评分表、失败原因、最终选择与后期修改。许可证据按权限单独存放，不把敏感合同或个人数据塞进公开交付包；上传素材的保留与删除也要按约定执行。普通 MIDI 回放或合成试听不能证明某个生成服务的效果，归档必须包含真实输入与输出。更完整的方法见[过程记录](../documentation-of-process/)。
 
 练习：选一个支持音频条件的当前工具，用自己录制的短句做有参考与无参考两组实验，每组三条。保持其他变量不变，随机盲听并按六个维度评分。通过标准是留下六条原始输出、完整参数、至少一个失败修复记录和权利核对结论；能说明哪项变化有效、哪项未证实。若工具不支持音频条件，改用文字或 MIDI 完成同样的对照，并明确记录这条能力边界。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:tempo]]、[[glossary:stems]]。
 :::
 
 ::: en
@@ -153,4 +161,8 @@ Write failures as “symptom—single change—result—next step,” not “thi
 For every candidate, save the input and checksum, source and permission-evidence location, reference in/out points, preprocessing, complete text, displayed model name and version, all settings, date, seed, and raw output. Add the score sheet, failure reason, final selection, and later edits. Store permission evidence with appropriate access controls rather than placing contracts or personal data in a public delivery folder; follow agreed retention and deletion rules for uploaded material. MIDI playback or a synthesizer audition cannot prove how a generation service behaved, so the archive must contain the real input and output. See [Documentation of Process](../documentation-of-process/) for the fuller method.
 
 Exercise: choose a current tool that supports audio conditioning and run reference versus no-reference groups with three generations each using a short self-recorded phrase. Keep every other variable fixed, randomise the files, blind-listen, and score six dimensions. Pass criteria are six raw outputs, complete settings, at least one documented repair, and a rights review. Explain which change helped and which remained unconfirmed. If the tool does not support audio conditioning, run the same comparison with text or MIDI and record that capability boundary explicitly.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:tempo]], [[glossary:stems]].
 :::

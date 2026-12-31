@@ -26,6 +26,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论影视配乐路线选型，需要核对画面同步落点、交付规格与权利范围并测试实际导出文件；曲库试听只能说明某段音乐好听，不能证明工具能精确同步或覆盖同步许可，故不作为证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +88,10 @@ example_basis: "本页讨论影视配乐路线选型，需要核对画面同步�
 ## 练习与验收标准
 
 给一段六十秒画面做一次完整选型，交付落点表、硬门筛选表、一条对齐后的草图与一份交付清单。验收标准是：落点写到时间码与误差；六种硬门逐项有结论；生成只用于草稿的判定有理由；导出与画面同长；响度、真峰值、cue sheet、许可文件四项齐备；不写永久性的权利承诺，也不把平台条款当作著作权证明。做到这些，你选的就是能交片的路线，不是听起来最快的那条。
+
+## 相关条目
+
+进一步对照：[[glossary:sync-license]]、[[glossary:incidental-music]]、[[glossary:lufs]]。
 :::
 
 ::: en
@@ -142,4 +150,8 @@ A ninety-second trailer needs hits at 12, 47 and 78 seconds with a two-frame tol
 ## Exercise and acceptance criteria
 
 Score a sixty-second picture once through the full route. Submit a hit-point sheet, a hard-gate table, one aligned sketch and a delivery checklist. Pass when hits carry timecode and tolerance; all six gates have a conclusion; the decision to use generation only for drafts is reasoned; the export matches picture length; loudness, true peak, cue sheet and licence paperwork are present; and no permanent rights promise appears in the notes. Then you have chosen a route that can deliver, not merely the one that sounds quickest.
+
+## Related entries
+
+See also: [[glossary:sync-license]], [[glossary:incidental-music]], [[glossary:lufs]].
 :::

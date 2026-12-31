@@ -24,7 +24,6 @@ sources:
   - 厂商公开的产品说明、平台与授权方式（2026-10 复核）。
   - 路由、take 与动作系统的功能范围，参考官方文档与用户手册。
   - 工程交换与插件兼容的限制；DAW 文档是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=REAPER · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
 tool_kind: daw
 tool_vendor: Cockos
@@ -33,6 +32,10 @@ tool_platforms: [Windows, macOS, Linux]
 tool_price: 买断
 tool_jobs: [录音, 剪辑, 混音, 现场录音]
 tool_verified: 2026-10-30
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -109,6 +112,10 @@ tool_verified: 2026-10-30
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":140,"label":"140 BPM 的连续八分","label_en":"A run of eighths at 140 BPM","hint":"先听它是否均匀，再想旧机器上加大缓冲会先牺牲什么","hint_en":"Hear whether it stays even, then ask what a larger buffer costs on an old machine"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:buffer-size]]、[[instrument:virtual-instruments]]。
 :::
 
 ::: en
@@ -186,4 +193,8 @@ Judge actions, not claims. One: say when "deeply customisable" is an advantage. 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":140,"label":"140 BPM 的连续八分","label_en":"A run of eighths at 140 BPM","hint":"先听它是否均匀，再想旧机器上加大缓冲会先牺牲什么","hint_en":"Hear whether it stays even, then ask what a larger buffer costs on an old machine"}
 ```
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:buffer-size]], [[instrument:virtual-instruments]].
 :::

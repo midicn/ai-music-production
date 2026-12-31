@@ -25,6 +25,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页介绍 ElevenLabs 音乐与接口，证据来自官方文档、产品页与可复算的调用核对；普通曲库回放不是服务输出，不能测评实际音质、生成时长或接口行为，故用清单与自绘图而非曲目试听。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +95,10 @@ example_basis: "本页介绍 ElevenLabs 音乐与接口，证据来自官方文�
 ## 版本、许可与替代
 
 证据口径：本页的官方声明只取官方文档与产品页当前文字，编辑推断只给使用建议，不声称已对当前版本做实测；版本、价格、许可与隐私状态核验日 2026-11-29。平台许可不等于著作权，也不等于不侵权；生成音效能否作为音效库再分发，必须按订阅条款单独核对。替代：要成段音乐换 [Stable Audio](../model-stable-audio/)；要逐字控制唱法的人声换 [ACE Studio](../model-ace-studio/)；要按硬门比较路线见 [模型卡怎么读](../model-cards/)。本工具适合声音素材要快、要能批量的活。
+
+## 相关条目
+
+进一步对照：[[glossary:sync-license]]、[[instrument:voice]]、[[glossary:reverb]]。
 :::
 
 ::: en
@@ -157,4 +165,8 @@ Take a thirty-second short film, write concrete descriptions for four effect cat
 ## Version, licence and alternatives
 
 Evidence key: official statements here are limited to current official documentation and product pages, editorial inferences are advice only, and no fresh hands-on test of the current version is claimed; price, licence and privacy states were verified on 2026-11-28. A platform licence is not copyright ownership and not a guarantee of non-infringement; redistribution of generated effects as a library must be checked against the subscription terms separately. Alternatives: [Stable Audio](../model-stable-audio/) for longer music; [ACE Studio](../model-ace-studio/) for syllable-level vocal control; and [how to read a model card](../model-cards/) for a gate-based route comparison. This tool fits work where sound assets must be fast and batchable.
+
+## Related entries
+
+See also: [[glossary:sync-license]], [[instrument:voice]], [[glossary:reverb]].
 :::

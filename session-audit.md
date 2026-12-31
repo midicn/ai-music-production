@@ -24,8 +24,11 @@ sources:
   - AES（Audio Engineering Society）关于工程交换、会话文档与归档的会议文献
   - Avid Pro Tools 与 Apple Logic Pro 官方用户指南中关于 I/O 设置、冻结与工程备份的章节
   - Bob Katz, Mastering Audio（Focal Press）关于增益结构与电平表的章节
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Auditing%20a%20Session · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -118,6 +121,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["D3","A3","D4","F4","A4","F4","D4","A3"],"label":"三条弦乐轨，还是一条","label_en":"Three string tracks or one","hint":"听内声部有没有被盖住，再决定合并还是让路","hint_en":"Listen for a buried inner line before merging or clearing space"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:gain-staging]]、[[glossary:bus]]、[[glossary:plugin]]、[[glossary:patchbay]]。
 :::
 
 ::: en
@@ -211,4 +218,8 @@ This string passage lets you hear whether an inner line is buried before merging
 ```audiolab
 {"type": "instrument", "gm": "String Ensemble 1", "synth": "bowed", "phrase": ["D3", "A3", "D4", "F4", "A4", "F4", "D4", "A3"], "label": "Three string tracks or one", "label_en": "Three string tracks or one", "hint": "Listen for a buried inner line before merging or clearing space", "hint_en": "Listen for a buried inner line before merging or clearing space"}
 ```
+
+## Related entries
+
+See also: [[glossary:gain-staging]], [[glossary:bus]], [[glossary:plugin]], [[glossary:patchbay]].
 :::

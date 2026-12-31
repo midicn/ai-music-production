@@ -22,8 +22,11 @@ instances:
 sources:
   - Curtis Roads, The Computer Music Tutorial.
   - Udo Zölzer, DAFX.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Noise%20Sources · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +87,10 @@ updated: 2026-12-18
 ## 练习与验收标准：怎么听出来、哪里容易错
 
 练习从盲听开始：在相同响度下放白、粉红、棕三种噪声，说出各是哪种，再核对设置。第二步是共振测试：缓慢扫动带通中心频率，指出音高感出现的位置，并说明它来自共振而非基频。验收标准写具体：能说出三种噪声每倍频程的功率变化方向，能解释为什么实际噪声必须带限，能说明颜色与形状是两个独立变量。哪里容易错，就错在把共振当基频、把噪声当纯特效、把远近只归于滤波；这三点说清，本条即达标。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:eq]]、[[instrument:drum-kit]]、[[period:modern]]。
 :::
 
 ::: en
@@ -144,4 +151,8 @@ Work back by symptom: colour first, filtering and envelope second.
 ## Exercises and acceptance: how to hear it and where it goes wrong
 
 Start blind: play white, pink and brown noise at equal loudness, name each, then check the setting. Next, resonance test: sweep a band-pass centre slowly, name where the pitch impression appears, and say it comes from resonance rather than a fundamental. Acceptance is concrete: you can state the power-change direction per octave for all three colours, explain why real noise must be band-limited, and say why colour and shape are independent variables. The places to go wrong are treating resonance as a fundamental, noise as pure effect, and distance as filtering alone. Get those three right and this entry is learned.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:eq]], [[instrument:drum-kit]], [[period:modern]].
 :::

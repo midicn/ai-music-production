@@ -21,6 +21,10 @@ sources:
 example_mode: "references"
 example_basis: "本页用可核查的歌词校对表、修音记录、授权链与交付清单作证据，不以曲目试听或浏览器合成示意冒充 AI 人声制作结论。"
 updated: "2026-12-01"
+reviewed_on: 2026-12-01
+next_review: 2027-05-30
+freshness: current
+source_level: B
 ---
 
 ::: zh

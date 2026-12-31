@@ -24,8 +24,11 @@ sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook（Cengage）修订与客户沟通章节
   - Avid, Pro Tools Reference Guide 中 playlists、markers 与 comments 章节
   - Apple, Logic Pro User Guide 中 alternatives 与 project versions 章节
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Mix%20Revisions%3A%20Turning%20Notes%20into%20Session%20Changes · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -100,6 +103,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：把一条形容词意见改写成含时间点、参数、幅度与验收句的修改单一行，并请对方复述确认。练习二：做一版只改电平、一版改音色的对照，匹配响度后让第三个人判断差别。练习三：为一个工程建立版本号、日期、快照与交付文件夹，检查被否版本是否可找回。验收标准是：能说出修改单的四个字段；能描述一轮修改的闭环顺序；能说明对齐电平在 A/B 中的作用；遇到会破坏可懂度的意见时，能先说明代价再给替代方案。四项都做到，这一节就算读完。
+
+## 相关条目
+
+进一步对照：[[glossary:reference-track]]、[[glossary:mixdown]]、[[glossary:stems]]、[[glossary:automation]]。
 :::
 
 ::: en
@@ -174,4 +181,8 @@ If a note hurts intelligibility, breaks the delivery spec or comes only from a p
 ## Practice and acceptance criteria
 
 Practice one: rewrite an adjective note as one sheet row with time, parameter, amount and acceptance sentence, and have the other party repeat it back. Practice two: make one level-only and one tone-only version, match loudness and ask a third person to name the difference. Practice three: set up version numbers, dates, snapshots and a delivery folder for a session, and check that a rejected version can still be found. Acceptance: you can name the four fields of a revision sheet; you can describe a full round; you can explain why levels must be matched in A/B; and when a note would hurt intelligibility, you can explain the cost and offer an alternative. All four mean this section is done.
+
+## Related entries
+
+See also: [[glossary:reference-track]], [[glossary:mixdown]], [[glossary:stems]], [[glossary:automation]].
 :::

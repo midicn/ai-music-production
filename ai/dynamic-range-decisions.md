@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论实际音频的动态和响度描述，需要结合处理链、表计与真实段落检查；普通 MIDI 试听不能证明压缩量、母带动态或节目响度达标。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -76,6 +80,10 @@ AI 生成的音乐常常从头到尾一样满。主歌和副歌的差别只在�
 ## 练习与验收标准
 
 取一段 AI 生成的三段式素材，写出段落自动化并对齐响度范围。交付一份工程、一张段落电平表、一次低音量复听结论。验收标准是：每段相对电平写明具体 LU 值；过渡为两到四小节渐变；鼓组峰均比在 2 到 4 dB；总线压缩衰减不超过 2 dB；响度范围落在目标区间并有表计记录；低音量复听落差仍在。做到这些，你留下的就是有意选择的动态，而不是默认值。电平基础见[AI 分轨的增益结构](../gain-staging-ai/)。
+
+## 相关条目
+
+进一步对照：[[glossary:dynamics]]、[[glossary:compressor]]、[[glossary:loudness-war]]。
 :::
 
 ::: en
@@ -133,4 +141,8 @@ Take a three-minute pop song with a target loudness range of 6 LU. Set the verse
 ## Exercise and acceptance criteria
 
 Take a three-section AI-generated piece, write section automation and align the loudness range. Submit a session, a section-level table and a low-level listening conclusion. Pass when each section has explicit LU values; transitions are two-to-four-bar ramps; drum crest factor sits at 2 to 4 dB; bus reduction stays under 2 dB; loudness range is on target with meter evidence; and the gap survives low-level listening. Then you have kept dynamics you chose rather than defaults. For level fundamentals see [gain staging AI stems](../gain-staging-ai/).
+
+## Related entries
+
+See also: [[glossary:dynamics]], [[glossary:compressor]], [[glossary:loudness-war]].
 :::

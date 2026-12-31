@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "本页给出音效分类与任务单的可执行写法，证据来自需求核对与文字任务单核查；曲库试听、浏览器合成音或模型宣传页都不能证明某类音效该由哪种工具完成。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

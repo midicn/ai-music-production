@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "演奏表情要比较同一演奏在量化、力度和音高编辑前后的变化，并记录参数；无关曲目的播放不能证明某次处理保留或损失了表情，故用可核查的参数对照与自绘图作证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -74,6 +78,10 @@ example_basis: "演奏表情要比较同一演奏在量化、力度和音高编�
 ## 练习与验收标准
 
 取一段自己演奏或生成的八小节素材，做全自动、轻度、手动修三个版本，写出每个版本的参数并把三版并排盲听，记录你选择哪一版及理由。验收标准是：三版来自同一素材且参数可复算；明确指出时间、力度、噪声三类偏差各保留了多少；rubato 有借有还；换气与指法噪声未被全部抹掉；用到歌声路线时记录了署名与授权；结论来自并排听感而不是默认值。
+
+## 相关条目
+
+进一步对照：[[glossary:rubato]]、[[glossary:vibrato]]、[[glossary:dynamics]]。
 :::
 
 ::: en
@@ -129,4 +137,8 @@ Take one eight-bar vocal and process it three ways, judging by side-by-side list
 ## Exercise and acceptance criteria
 
 Take an eight-bar passage you played or generated, make fully automatic, light and manually repaired versions, write each version's parameters and blind-compare the three side by side, then record which you chose and why. Pass when all three come from the same material with reproducible parameters; you state how much of each deviation class, time, dynamics and noise, was kept; rubato both borrows and repays; breaths and finger noise are not fully erased; voice routes have recorded credit and licence; and the conclusion comes from side-by-side listening rather than defaults.
+
+## Related entries
+
+See also: [[glossary:rubato]], [[glossary:vibrato]], [[glossary:dynamics]].
 :::

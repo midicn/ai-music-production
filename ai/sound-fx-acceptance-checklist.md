@@ -19,6 +19,10 @@ sources:
 updated: "2026-12-01"
 example_mode: "references"
 example_basis: "本页给出可逐项核对的验收工作表，判据来自响度标准与中间件术语，不以曲目试听或合成器示意代替交付检查。"
+reviewed_on: 2026-12-01
+next_review: 2027-05-30
+freshness: current
+source_level: B
 ---
 
 ::: zh

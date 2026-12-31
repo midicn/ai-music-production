@@ -20,6 +20,10 @@ sources:
   - https://www.audiokinetic.com/
   - https://www.fmod.com/
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +89,10 @@ updated: "2026-11-28"
 ## 练习与验收标准
 
 为一个菜单状态和一个战斗状态各做一条循环与一条 stinger，按上面七步完成，交付状态表、裁切记录、导出表与一张对照表。验收标准是：每状态的长度与触发条件写明；循环点落在采样上且首尾电平对齐；各层 BPM、拍号、循环长度齐全；整组响度按平台规范统一；同状态重复回放二十遍无接缝问题；stinger 尾音不越界；三条 C1 曲目各有一条对照结论；合成节奏只作数拍用途。循环结构见[自适应音乐](../adaptive-music-with-ai/)，交付规格见[交付到引擎](../delivering-to-engine/)。做到这些，你交付的是引擎里能长期运行的资产，而不是一首好听的展示曲。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:loudness-normalization]]。
 :::
 
 ::: en
@@ -150,4 +158,8 @@ These three C1 tracks are reference material for the process, not AI model outpu
 ## Exercise and acceptance criteria
 
 Build one loop and one stinger each for a menu state and a combat state through the seven steps. Submit a state table, an edit record, an export table and a comparison sheet. Pass when length and trigger conditions are written for each state; loop points land on samples with matched seam levels; BPM, meter and loop length appear on every export; loudness follows the platform spec across the set; twenty repeats show no seam problem; stinger tails do not cross states; each C1 track has a comparison conclusion; and the synthesized rhythm is used only for counting. See [adaptive music](../adaptive-music-with-ai/) for loop structure and [delivering to engine](../delivering-to-engine/) for export specifications. Then you are delivering assets that run for a long time in an engine, not one pleasing demo cue.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:loudness-normalization]].
 :::

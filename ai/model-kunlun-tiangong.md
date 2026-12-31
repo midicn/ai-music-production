@@ -25,6 +25,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页介绍天工相关音乐服务，证据来自平台文档、条款与可复算的试用记录；普通 MIDI 并非服务输出，无法验证当前生成规格、编辑能力或产出使用范围，故用核对表与自绘图而非曲目试听。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +95,10 @@ example_basis: "本页介绍天工相关音乐服务，证据来自平台文档�
 ## 版本、许可与替代
 
 证据口径：官方声明只取平台文档与条款当前文字，编辑推断只给使用建议，本页不声称已对当前版本做实测；价格、许可与隐私状态核验日 2026-11-29。生成歌曲的使用、商用与发行按天工与 Mureka 当前条款，参考曲版权责任单独核对；平台许可不等于著作权，也不等于不侵权，公测期免费不代表现在的授权。替代：要更长整曲换 [YuE](../model-yue/) 或 [MiniMax Music](../model-minimax-music/)；要分轨换腾讯音乐天琴；要网页端多风格快速试听换 Suno。路线比较见 [按任务选工具](../choosing-a-tool/)。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[instrument:pipa]]、[[glossary:binary-form]]。
 :::
 
 ::: en
@@ -157,4 +165,8 @@ Take a fictional short-video event and generate four candidates through the six 
 ## Version, licence and alternatives
 
 Evidence key: official statements here are limited to current platform documentation and terms, editorial inferences are advice only, and no fresh hands-on test of the current version is claimed; price, licence and privacy states were verified on 2026-11-28. Use, commercial release and distribution of generated songs follow current Tiangong and Mureka terms, and reference-track responsibility is checked separately; a platform licence is not copyright ownership and not a guarantee of non-infringement, and free beta access does not describe current rights. Alternatives: [YuE](../model-yue/) or [MiniMax Music](../model-minimax-music/) for longer songs; TME Tianqin for stems; Suno for quick browser auditions. Route comparison: [choose by task](../choosing-a-tool/).
+
+## Related entries
+
+See also: [[glossary:timbre]], [[instrument:pipa]], [[glossary:binary-form]].
 :::

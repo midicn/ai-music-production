@@ -30,8 +30,11 @@ instances:
 sources:
   - 产品定位、Kit 与行结构与订阅方式——依据来自厂商公开页面。
   - 循环的使用与再分发限制，对照厂商许可说明整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Output%20Arcade · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -108,6 +111,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Synth Bass 1","synth":"plucked","phrase":["C2","C2","G2","A2","C3"],"label":"一条可循环的低音动机","label_en":"A loopable bass motif","hint":"先听重复两遍是否接得住，再想这一行该让出多少频段","hint_en":"Hear whether the repeat joins cleanly, then decide how much low end this row should leave"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:sampler]]、[[glossary:tempo]]、[[instrument:samplers]]。
 :::
 
 ::: en
@@ -185,4 +192,8 @@ Judge actions, not claims. One: say where a loop player ends and a sampler begin
 ```audiolab
 {"type":"instrument","gm":"Synth Bass 1","synth":"plucked","phrase":["C2","C2","G2","A2","C3"],"label":"一条可循环的低音动机","label_en":"A loopable bass motif","hint":"先听重复两遍是否接得住，再想这一行该让出多少频段","hint_en":"Hear whether the repeat joins cleanly, then decide how much low end this row should leave"}
 ```
+
+## Related entries
+
+See also: [[glossary:sampler]], [[glossary:tempo]], [[instrument:samplers]].
 :::

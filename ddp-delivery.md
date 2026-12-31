@@ -24,8 +24,11 @@ sources:
   - Red Book（IEC 60908）— CD-DA 的采样率、位深与通道规格。
   - DDP 2.0 规范与唱片厂交付惯例 — 映像、PQ 与校验文件的组成。
   - ISRC 与 CD-Text 的登记与写入规则 — 对照 IFPI 与国家 ISRC 管理机构的公开说明整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=DDP%20Delivery · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ DDP 不是音频格式而是交付容器，它把连续音频、起点与索引�
 
 ## 练习与验收标准
 练习一：列出交付包四项，并说出各自负责什么。验收：能说明映像、PQ、元数据、校验不能互相替代。练习二：在一个 attacca 段落上做出零间隙与插静音两版。验收：能说清标记该落在乐句交界。练习三：把 DDP 当真 CD 完整听一遍，记录起点、间隙与末首尾音的问题。验收：能指出至少一处边界问题并给出修正。练习四：核对一份回执上的 ISRC 与曲序。验收：能说明为什么不能只看文件名，且能说出 DDP 不是唯一归档。四项全过，才说明你能把 DDP 当成可核查的交付流程。
+
+## 相关条目
+
+进一步对照：[[glossary:lufs]]、[[glossary:mastering]]、[[glossary:headroom]]。
 :::
 
 ::: en
@@ -166,4 +173,8 @@ Case one, the first movement of Beethoven's Op. 27 No. 1, which opens Andante an
 
 ## Exercises and acceptance criteria
 Exercise one: list the four items in the delivery set and say what each carries. Pass: you can explain why image, PQ, metadata and checksum cannot replace one another. Exercise two: make zero-gap and silent versions of an attacca passage. Pass: you can say why the mark belongs at the phrase boundary. Exercise three: audition a DDP as a real CD and note problems at starts, gaps and the final tail. Pass: you can identify at least one edge problem and its fix. Exercise four: check ISRCs and track numbers against a receipt. Pass: you can explain why file names are not enough and that the DDP is not the only archive. Pass all four and you can treat DDP as a checkable delivery process.
+
+## Related entries
+
+See also: [[glossary:lufs]], [[glossary:mastering]], [[glossary:headroom]].
 :::

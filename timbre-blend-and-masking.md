@@ -22,8 +22,11 @@ instances:
 sources:
   - 通行配器教材所述音色融合与平衡原则，用于事实核对，未引用原文
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Timbre".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Timbre%20Blending%20and%20Masking · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ updated: 2026-12-18
 练习三：用 pdmx-000166 做一次竖笛与弦乐的交替对照。验收标准是能说出交替为什么比长时间同响更清楚。
 
 练习四：人为制造一次低频拥挤，再分别用移开八度、改节奏密度、让一方退出三种办法处理。验收标准是能写出哪一种在这个例子里最有效，而不是统一加音量。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:register]]、[[instrument:oboe]]、[[instrument:clarinet]]。
 :::
 
 ::: en
@@ -169,4 +176,8 @@ Exercise two: find one same-register crossing in pdmx-000210. The acceptance cri
 Exercise three: run an alternation comparison on pdmx-000166 between recorders and strings. The acceptance criterion is explaining why alternation is clearer than long overlap.
 
 Exercise four: create a crowded bass passage and treat it three ways: moving an octave, changing rhythmic density and dropping a part. The acceptance criterion is writing down which worked best in this case instead of turning everything up.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:register]], [[instrument:oboe]], [[instrument:clarinet]].
 :::

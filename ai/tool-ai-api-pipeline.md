@@ -24,6 +24,10 @@ sources: ["https://platform.stability.ai/", "https://elevenlabs.io/docs/eleven-a
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "接口流水线需要查看真实端点的请求、返回、鉴权与错误处理约定；一段音频能播放不代表任务轮询、重试、限流和成本记录已经实现。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -206,6 +210,10 @@ def receive_webhook(request):
 用沙箱或本地假适配器提交六条任务：同一 Brief、三个种子各跑两次，保存每次输入与输出。随后依次注入 429、供应商已接受但客户端超时、重复且乱序 Webhook、损坏下载、无效鉴权和预算超限。验收时检查：同键同内容只产生一个任务，同键不同内容返回 409；暂时错误按退避重试，永久错误直接停止；未知结果先对账；重复回调不重复归档；损坏文件被隔离；超限任务不继续调用。
 
 最后让另一位评审盲听并批准一条候选，导出 manifest、死信记录、监控截图和成本账本。通过标准是另一台机器能按记录重放流程、每个失败都有确定状态、每条批准交付都能追溯到输入与供应商用量，并且总成本可以对上账。练习方法可配合[接口与应用](../api-vs-app/)与[调用成本与配额](../ai-api-cost-map/)；先跑通这个小闭环，再扩大批量。
+
+## 相关条目
+
+进一步对照：[[glossary:latency]]、[[glossary:bit-depth]]、[[glossary:sample-rate]]。
 :::
 
 ::: en
@@ -388,4 +396,8 @@ Rotate secrets, apply least privilege and isolate tenants server-side. Restrict 
 Submit six jobs through a sandbox or local fake adapter: one brief, three seeds and two runs each, preserving every input and output. Inject 429, provider acceptance followed by a client timeout, duplicate and out-of-order webhooks, a corrupt download, invalid authentication and a budget overrun. Verify that the same key and content create one job while the same key with different content returns 409; transient errors back off; permanent errors stop; unknown outcomes reconcile first; duplicate callbacks do not duplicate archives; corrupt files are quarantined; and over-budget jobs make no further calls.
 
 Ask another reviewer to blind-listen and approve one candidate, then export the manifest, dead-letter record, monitoring evidence and cost ledger. Pass when another machine can replay the process from the records, every failure has a deterministic state, every approved deliverable traces to its input and provider usage, and total cost reconciles. Pair the exercise with [API versus app](../api-vs-app/) and [API cost and quotas](../ai-api-cost-map/). Prove this small loop before increasing batch size.
+
+## Related entries
+
+See also: [[glossary:latency]], [[glossary:bit-depth]], [[glossary:sample-rate]].
 :::

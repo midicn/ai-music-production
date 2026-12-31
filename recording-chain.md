@@ -21,8 +21,11 @@ instances:
 sources:
   - Ballou, Handbook for Sound Engineers, 5th ed., signal flow and recording chapters
   - AES recommended practice for professional audio, level and interconnection terminology
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Recording%20Chain · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +94,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：录一段说话并回放，写出尾巴、齿音、底噪三项的听感，再移动话筒十厘米重录。验收：能说清移动前后低频厚度与声像稳定度的变化，而不是只写变好。练习二：用同一段钢琴，在三个增益设置下各录一次，找出峰值落在 -12 至 -6 dBFS 的那一次。验收：能听出底噪是否随增益变大，并说明为什么增益要最后定。练习三：对照一条人声与钢琴同录的片段，判断电平差来自声源还是增益分配。验收：能给出先动距离、再动高度角度、最后动增益的调整顺序。三项全过，才说明你能把录音链当成一个按序排查的流程，而不是一堆设备的清单。
+
+## 相关条目
+
+进一步对照：[[glossary:gain-staging]]、[[glossary:microphone]]、[[instrument:piano]]。
 :::
 
 ::: en
@@ -160,4 +167,8 @@ Case one, atepp-003869: this solo piano has a wide dynamic range and shows which
 ## Exercises and acceptance criteria
 
 Exercise one: record a spoken passage, write down the tail, sibilance and hiss you hear, then move the microphone ten centimetres and record again. Pass: you can state how low-end weight and image stability changed, rather than only writing "better". Exercise two: record the same piano at three gain settings and find the one where the peak sits between -12 and -6 dBFS. Pass: you can hear whether hiss rises with gain and explain why gain is set last. Exercise three: compare a voice-and-piano take and decide whether the level gap comes from the sources or from gain allocation. Pass: you can give the order — distance first, then height and angle, gain last. Pass all three and you can treat the recording chain as an ordered checklist rather than a pile of equipment.
+
+## Related entries
+
+See also: [[glossary:gain-staging]], [[glossary:microphone]], [[instrument:piano]].
 :::

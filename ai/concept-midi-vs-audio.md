@@ -21,6 +21,10 @@ updated: "2026-11-29"
 tool_verified: "2026-11-29"
 example_mode: "references"
 example_basis: "本页依据 MIDI 规范、宿主编辑手册与中间件文档解释两种表示方式的控制面差异，判别靠可核查的编辑测试与导出检查；固定曲目试听不能证明哪种表示更适合某项任务。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

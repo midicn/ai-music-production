@@ -32,6 +32,10 @@ tool_price: 不适用
 tool_jobs: [流程]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -98,6 +102,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：为一盘磁带写出转录前的评估清单。验收：包含载体状态与重放安全两项。练习二：对同一片段做一次与多次降噪对照。验收：能说出哪一版伪影更少。练习三：为一份修复版写处理日志。验收：每步可回退，且记下机器与设置。三项全过，才说明你把老录音修复当成了一张可核查的存档清单。
+
+## 相关条目
+
+进一步对照：[[glossary:noise-floor]]、[[glossary:sample-rate]]、[[glossary:dither]]。
 :::
 
 ::: en
@@ -165,4 +173,8 @@ Case one, a stable tape transfer. Starting point: verify speed, track format, eq
 ## Exercises and acceptance criteria
 
 Exercise one: write a pre-transfer assessment checklist for one tape. Pass: it names both carrier condition and replay safety. Exercise two: compare one and several denoising passes on the same excerpt. Pass: you can say which version has fewer artifacts. Exercise three: write a processing log for one restoration. Pass: every step is reversible and the machine settings are recorded. Pass all three and you are reading tape restoration as a checkable archive checklist.
+
+## Related entries
+
+See also: [[glossary:noise-floor]], [[glossary:sample-rate]], [[glossary:dither]].
 :::

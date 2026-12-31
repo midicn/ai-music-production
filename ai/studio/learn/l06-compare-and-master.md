@@ -21,6 +21,10 @@ sources:
 updated: "2026-12-30"
 example_mode: "references"
 example_basis: "阈值与规则来自 music-studio/core/{qa_audio,lyric_check,review_theme}.py 与 batch-01 验收报告（2026-12-30）。"
+reviewed_on: 2026-12-30
+next_review: 2027-06-28
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -65,6 +69,9 @@ example_basis: "阈值与规则来自 music-studio/core/{qa_audio,lyric_check,re
 
 之后到 [第 07 课：完整 MV](../l07-make-a-mv/) 看这些门禁如何延续到画面与字幕；也可以读 [AI 音乐工坊的 S0–S6 流程](../../how-it-works/) 了解完整命令。
 
+## 相关条目
+
+进一步对照：[[glossary:loudness-normalization]]、[[glossary:true-peak]]、[[glossary:mastering]]。
 :::
 
 ::: en
@@ -109,4 +116,7 @@ In batch-01, theme 19-01's automated pick was ACE Music V1 Flash but its public 
 
 Next, [Lesson 07: a full MV](../l07-make-a-mv/) follows these gates into visuals and subtitles; for full commands read [the S0–S6 pipeline](../../how-it-works/).
 
+## Related entries
+
+See also: [[glossary:loudness-normalization]], [[glossary:true-peak]], [[glossary:mastering]].
 :::

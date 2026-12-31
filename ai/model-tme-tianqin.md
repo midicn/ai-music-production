@@ -25,6 +25,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页介绍腾讯音乐天琴工具链，应核对官方入口和公司公开说明中的功能范围；普通MIDI不是平台分离、分析或修音输出，不能验证当前工具效果或导出能力。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +90,10 @@ example_basis: "本页介绍腾讯音乐天琴工具链，应核对官方入口�
 ## 练习与验收标准
 
 选一首有权上传的中文歌，按上面七步做一次分离与 MIR 验收，交付逐轨检查表、分析对照表、导出属性表与权利确认记录。验收标准是：上传前权利已确认；分轨逐轨打开并记录互带与残渣；分析值用已知曲子核对并标出转调错误；曲谱不冒充总谱；导出格式、采样率与命名逐项记录；导入 DAW 后复开成功；账号类型与授权范围按当前条款和核验日记录。做到这些，你拿到的是可用的素材，而不是被平台格式困住的死文件。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[instrument:erhu]]、[[glossary:sample-rate]]。
 :::
 
 ::: en
@@ -147,4 +155,8 @@ Upload a Chinese pop song and run separation first: the vocal keeps reverb resid
 ## Exercise and acceptance criteria
 
 Choose a Chinese song you are allowed to upload and run one separation and MIR check through the seven steps. Submit a per-stem checklist, an analysis comparison, an export-properties table and a rights-confirmation record. Pass when rights were confirmed before upload; every stem was opened with bleed and residue recorded; analysis values were checked against a known song with modulation errors marked; tab is not passed off as a full score; format, sample rate and naming are recorded; the files reopen in a DAW; and account type and permissions follow current terms with a verification date. Then you hold usable material rather than a dead file trapped by platform formats.
+
+## Related entries
+
+See also: [[glossary:stems]], [[instrument:erhu]], [[glossary:sample-rate]].
 :::

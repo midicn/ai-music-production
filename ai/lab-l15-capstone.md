@@ -18,6 +18,10 @@ sources:
   - https://www.itu.int/rec/R-REC-BS.1770/en
   - https://www.copyright.gov/ai/
 updated: "2026-12-17"
+reviewed_on: 2026-12-17
+next_review: 2027-06-15
+freshness: current
+source_level: B
 ---
 
 ::: zh

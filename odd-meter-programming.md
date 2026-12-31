@@ -25,8 +25,11 @@ sources:
   - Cooper & Meyer, The Rhythmic Structure of Music（节奏结构教材）
   - Kostka, Payne & Almén, Tonal Harmony，拍号与非对称拍章节（和声教材）
   - Ableton Live 用户手册，拍号、节拍器与网格设置（软件文档）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Programming%20Odd%20Meters%3A%20Grouping%2C%20Accent%20and%20Grid · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -114,6 +117,10 @@ updated: 2026-12-18
 练习三：在 abcmisc-000800 上设网格与循环，检查接缝。验收标准是能按小节而不是秒数设循环，并说明为什么 11/8 需要更细的网格。
 
 练习四：把一段 4/4 素材改成奇数拍。验收标准是能说明为什么先改拍号再重录，以及量化为什么不能替代重新演奏。
+
+## 相关条目
+
+进一步对照：[[glossary:meter]]、[[glossary:additive-rhythm]]、[[glossary:accent]]、[[glossary:beat]]。
 :::
 
 ::: en
@@ -202,4 +209,8 @@ Exercise two: count the same bar of abcmisc-000748 as 3+2 and as 2+3. The accept
 Exercise three: set grid and loop on abcmisc-000800 and check the seam. The acceptance criterion is setting the loop in bars rather than seconds and explaining why 11/8 needs a finer grid.
 
 Exercise four: turn a 4/4 passage into an odd meter. The acceptance criterion is explaining why the meter changes before re-recording and why quantise cannot replace playing it again.
+
+## Related entries
+
+See also: [[glossary:meter]], [[glossary:additive-rhythm]], [[glossary:accent]], [[glossary:beat]].
 :::

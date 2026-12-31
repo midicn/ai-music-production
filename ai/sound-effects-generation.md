@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "音效生成应对应具体动作、持续时间和输出格式，并检查生成结果与画面事件的关系；器乐曲播放不能作为拟音真实性或同步精度的证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -83,6 +87,10 @@ example_basis: "音效生成应对应具体动作、持续时间和输出格式�
 ## 练习与验收标准
 
 选一段三十秒画面，交付一组音效的分类表、逐条 QC 记录和一次对白叠放检查。验收标准是：有明确动作的音效优先实录；每条写清动作、时长与输出格式；瞬态、尾巴、单声道、直流偏移与峰值逐项检查；尾巴按画面另加房间而非沿用生成混响；命名、采样率、电平与静音头统一；每条听过开头和结尾三秒；失败能归到瞬态、尾巴、相位或格式中的一类。做到这些，你交付的是贴画面的音效，而不是听起来像但用不上的文件。
+
+## 相关条目
+
+进一步对照：[[glossary:sample-rate]]、[[glossary:timbre]]。
 :::
 
 ::: en
@@ -147,4 +155,8 @@ Record tool capability in three categories: official statements come from servic
 ## Exercise and acceptance criteria
 
 Take thirty seconds of picture and submit a classification table for a set of effects, a per-file QC record and a dialogue-layering check. Pass when actions with a clear counterpart were recorded first; each effect states action, duration and output format; transient, tail, mono, DC offset and peak were checked one by one; the tail was replaced by a room chosen from the picture; naming, sample rate, level and leading silence are uniform; each file was heard at the start and end for three seconds; and each failure is classified as transient, tail, phase or format. Then you are delivering effects that sit on picture, not files that merely sound right.
+
+## Related entries
+
+See also: [[glossary:sample-rate]], [[glossary:timbre]].
 :::

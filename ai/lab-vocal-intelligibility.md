@@ -20,6 +20,10 @@ sources:
   - https://help.suno.com/en/
   - https://github.com/facebookresearch/demucs
 updated: "2026-11-29"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

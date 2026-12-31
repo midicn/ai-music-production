@@ -21,8 +21,11 @@ instances:
 sources:
   - Zölzer, Udo，DAFX — Digital Audio Effects（Wiley）— 音高移位与共振峰处理章节核对，未引用
   - Sound On Sound, pitch correction explained — 硬调与软调听感描述核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Pitch%20Correction · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -106,6 +109,10 @@ updated: 2026-12-18
 练习三：在一条人声长音上保留十到二十音分偏差，再做一版归零对照。验收标准是你能说明哪一版更自然，并指出自然偏差留在哪里。
 
 完成这三步后，面对新素材你应该先确定"听不出修过"这个目标，再回头调参数。如果第一反应是把表头全部拉到零，回到排查表从共振峰重新走一遍。
+
+## 相关条目
+
+进一步对照：[[instrument:auto-tune]]、[[glossary:pitch]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -190,4 +197,8 @@ Exercise two: hold speed fixed and compare once changing only formant following.
 Exercise three: on one long note, keep ten to twenty cents of deviation and compare with a zeroed version. You pass when you can say which sounds more natural and point to where the deviation sits.
 
 With these done, a new passage should first prompt the goal "the correction is inaudible", then a return to the controls. If your first move is to drag every display to zero, go back to the check table and start from formants.
+
+## Related entries
+
+See also: [[instrument:auto-tune]], [[glossary:pitch]], [[instrument:voice]].
 :::

@@ -22,9 +22,12 @@ sources:
   - Michael Vorländer, Auralization.
   - Kendall, The Decorrelation of Audio Signals and Its Impact on Spatial Imagery, Computer Music Journal.
   - Valhalla DSP, ValhallaVintageVerb user manual.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Reverb%20Width · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
 order: 444
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -117,6 +120,10 @@ order: 444
 练习三：对侧声道做高通后再折叠。验收标准是你能说明低频回到中央、折叠后不再消失，且中高频宽度保留。
 
 完成这三步后，面对新素材你应该先按单声道确认相关性，再决定要不要加宽。如果第一反应是把宽度推满，回到排查表从单声道检查重新走一遍。
+
+## 相关条目
+
+进一步对照：[[glossary:reverb]]、[[glossary:stereo-technique]]、[[glossary:mid-side]]。
 :::
 
 ::: en
@@ -210,4 +217,8 @@ Exercise two: compare once changing only diffusion and modulation, then once onl
 Exercise three: high-pass the side and fold to mono. You pass when you can say the low end returned to the centre, survives folding, and mid-high width remains.
 
 With these done, a new passage should first prompt a mono correlation check, then a decision about widening. If your first move is to push width to maximum, go back to the check table and start from the mono check.
+
+## Related entries
+
+See also: [[glossary:reverb]], [[glossary:stereo-technique]], [[glossary:mid-side]].
 :::

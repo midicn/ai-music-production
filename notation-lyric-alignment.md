@@ -24,8 +24,11 @@ sources:
   - Dorico 官方文档的歌词章节，音节输入、连字符与延长线
   - Sibelius 官方文档的歌词与分节歌设置
   - Elaine Gould, Behind Bars, Faber Music，歌词与音节对齐的通行规范
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Lyric%20Alignment · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -112,6 +115,10 @@ updated: 2026-12-18
 练习三：在 mutopia-001435 上改动一处旋律，再重新核对歌词归属。验收标准是能指出插入音符后哪一段会整体后移，并确认是否挂错声部。
 
 练习四：找一处谱面数对却唱不顺的地方。验收标准是能判断问题在时值与气口，并说明为什么改节奏而不是改词。
+
+## 相关条目
+
+进一步对照：[[glossary:lied]]、[[glossary:strophic-form]]、[[glossary:slur]]、[[glossary:tie]]。
 :::
 
 ::: en
@@ -198,4 +205,8 @@ Exercise two: mark one passage in each of the three cases — one-note-one-sylla
 Exercise three: make one melodic edit on mutopia-001435 and recheck lyric ownership. The acceptance criterion is identifying which stanza shifts after an inserted note and confirming no text attached to the wrong voice.
 
 Exercise four: find a place where the page counts correctly but singing is cramped. The acceptance criterion is diagnosing note values and breath and explaining why the rhythm, not the words, should change.
+
+## Related entries
+
+See also: [[glossary:lied]], [[glossary:strophic-form]], [[glossary:slur]], [[glossary:tie]].
 :::

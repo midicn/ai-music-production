@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论音频资产进入引擎后的事件、循环和构建，需要按中间件文档与实际运行测试检查；普通 MIDI 回放不能证明编码、状态切换或引擎交付成功。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +90,10 @@ example_basis: "本页讨论音频资产进入引擎后的事件、循环和构�
 ## 练习与验收标准
 
 取一组四条虚拟循环素材，写一份交付表并在中间件里试听。验收标准是：采样率、位深与声道数写明且与工程一致；循环点落在整数采样并标注 BPM 与拍号；响度按整组统一而非逐条归一化；命名字段顺序固定；状态切换与中断重启都测过；目标设备上复听过；每条不通过都有具体退回原因；结论区分官方声明、编辑实测与编辑推断并写明核验日期。做到这些，交付才算完成，而不是把文件发出去等对方发现。
+
+## 相关条目
+
+进一步对照：[[glossary:sample-rate]]、[[glossary:loudness-normalization]]、[[glossary:stem-mastering]]。
 :::
 
 ::: en
@@ -153,4 +161,8 @@ Two of four pass and two return. The second needs a seam repair; the third break
 ## Exercise and acceptance criteria
 
 Take a fictional set of four loops, write a delivery table and audition them in middleware. Pass when sample rate, bit depth and channels are stated and match the project; loop points sit on whole samples with BPM and meter; loudness is unified across the set rather than per file; naming fields follow one order; state changes and interrupt-restart were tested; the target device was checked; every failure has a concrete return reason; and the conclusion distinguishes official statement, editorial test and editorial inference with a verification date. Then the delivery is finished, not merely sent.
+
+## Related entries
+
+See also: [[glossary:sample-rate]], [[glossary:loudness-normalization]], [[glossary:stem-mastering]].
 :::

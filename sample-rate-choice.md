@@ -23,6 +23,10 @@ sources:
   - Pohlmann, Principles of Digital Audio, sampling and conversion chapters
   - AES recommended practice for sampling frequency and studio interchange
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +95,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：为一个音乐成品与一个视频项目分别设定采样率并说明依据。验收：能说清 44.1 与 48 各自对应的流程。练习二：设计一次采样率比较，写出源文件、转换设置与电平匹配三项。验收：能说明为什么不能用不同录音互比。练习三：用 audiolab 的镲片音色说明它为什么不能替代采样率测试。验收：能区分换音色与受控音频导出。三项全过，才说明你能把采样率选择当成与用途匹配的决定，而不是越高越好的数字。
+
+## 相关条目
+
+进一步对照：[[glossary:sample-rate]]、[[glossary:bit-depth]]、[[instrument:cymbals]]。
 :::
 
 ::: en
@@ -160,4 +168,8 @@ Case one, groove-001062: a percussion instrumentation reference from which MIDI 
 ## Exercises and acceptance criteria
 
 Exercise one: set a rate for a music release and for a video project and explain the basis for each. Pass: you can say which workflow 44.1 and 48 each belong to. Exercise two: design a rate comparison writing down the source, conversion settings and level matching. Pass: you can explain why different recordings must not be compared. Exercise three: use the audiolab's cymbal sound to explain why it cannot replace a rate test. Pass: you can distinguish changing timbre from a controlled audio export. Pass all three and you can treat sample-rate choice as a decision matched to the use rather than a number that is always better when higher.
+
+## Related entries
+
+See also: [[glossary:sample-rate]], [[glossary:bit-depth]], [[instrument:cymbals]].
 :::

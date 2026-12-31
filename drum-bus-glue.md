@@ -24,8 +24,11 @@ sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook（Cengage）鼓总线压缩章节
   - Michael Stavrou, Mixing with Your Mind（Flux Research）鼓组与并行处理章节
   - Universal Audio, API 2500 Bus Compressor 官方使用说明
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Drum%20Bus%20Glue%3A%20Compression%2C%20Saturation%20and%20Parallel · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -125,6 +128,10 @@ updated: 2026-12-18
 练习四：对一段已知已经符合目标的鼓素材决定不处理。验收标准是你能否给出不处理的理由，而不是默认每条鼓总线都要挂压缩。
 
 完成这些后，你应该能按缺口选工具，而不是把三种效果全部叠上。做不到时，回到纯旁通重新确认目标。
+
+## 相关条目
+
+进一步对照：[[glossary:bus]]、[[glossary:compressor]]、[[glossary:parallel-compression]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -225,4 +232,8 @@ Exercise three: draw a routing diagram with main bus, parallel send and return, 
 Exercise four: decide not to process a drum passage that already meets its goal. You pass when you can justify the decision instead of assuming every drum bus needs compression.
 
 After these, you should choose the tool from the missing ingredient rather than stacking all three. If not, return to pure bypass and restate the goal.
+
+## Related entries
+
+See also: [[glossary:bus]], [[glossary:compressor]], [[glossary:parallel-compression]], [[instrument:drum-kit]].
 :::

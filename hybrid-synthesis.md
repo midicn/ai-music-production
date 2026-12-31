@@ -22,8 +22,11 @@ instances:
 sources:
   - Curtis Roads, The Computer Music Tutorial.
   - Udo Zölzer, DAFX.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Hybrid%20Synthesis · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +94,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：给一段采样与一段合成写分工表，标出音头层、持续层与交叉时间点。验收：交点电平相等。练习二：把两层起音错开十毫秒后听，写出听到的变化。验收：能指出两个音头出现的位置。练习三：听一段混合贝斯，判断采样层与合成层各管哪一段。验收：能用音头与尾音解释。三项全过，你就能把混合写成可核查的分工表。
+
+## 相关条目
+
+进一步对照：[[glossary:synthesizer]]、[[glossary:sampler]]、[[instrument:dx7-fm]]、[[period:contemporary]]。
 :::
 
 ::: en
@@ -159,4 +166,8 @@ Case one, a piano sample layered with a pad: the piano gives the attack and the 
 ## Exercises and acceptance criteria
 
 Exercise one: write a division table for a sample and a synth with attack layer, sustain layer and crossing time. Pass: levels are equal at the crossing. Exercise two: offset the attacks by ten milliseconds and write what you hear. Pass: you can name where the two attacks appear. Exercise three: hear a hybrid bass and say which layer owns which part. Pass: you explain it through attack and tail. Pass all three and you can write a hybrid as a checkable division table.
+
+## Related entries
+
+See also: [[glossary:synthesizer]], [[glossary:sampler]], [[instrument:dx7-fm]], [[period:contemporary]].
 :::

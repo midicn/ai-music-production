@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "存档是否可用，需要检查格式说明、收集外部媒体并重开项目来验证；固定曲目试听只能证明当前能听，不能证明工程依赖、权利证据与可恢复性在三年后仍成立。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -77,6 +81,10 @@ example_basis: "存档是否可用，需要检查格式说明、收集外部媒�
 ## 练习与验收标准
 
 为一个已交付的小项目建一份存档包，交付目录清单、格式表、校验清单、抽读记录与权利证据表。验收标准是：作品名加年份命名且清单在第一层；母带为 24 位 WAV 并保留采样率；分轨、MIDI、工程、生成记录、条款快照与授权文件齐全；DAW 与插件版本写明；每个文件有校验值与核验日；两份拷贝在不同介质且一份异地；保留期覆盖作品使用周期；平台许可与著作权、不侵权明确区分，未确认的用途标为待确认。格式取舍见[归档格式](../archive-formats/)，交付流程见[交付前检查](../quality-checklists/)。做到这些，三年后的重剪、授权与举证才有依据。
+
+## 相关条目
+
+进一步对照：[[glossary:bit-depth]]、[[glossary:master-rights]]、[[glossary:public-domain]]。
 :::
 
 ::: en
@@ -135,4 +143,8 @@ A production-music client asked for a fifteen-second cut and a new-platform lice
 ## Exercise and acceptance criteria
 
 Build an archive package for a small delivered project. Submit a directory list, a format table, a checksum manifest, a sample-read record and a rights-evidence table. Pass when the package is named with work and year with the manifest at the top level; the master is a 24-bit WAV at the project rate; stems, MIDI, session, generation records, terms snapshot and licences are present; DAW and plug-in versions are written down; every file has a checksum and verification date; two copies are on different media with one offsite; retention covers the use period; and platform permission is explicitly distinguished from copyright and non-infringement, with unresolved uses marked pending. See [archiving formats](../archive-formats/) for format choices and [quality checklists](../quality-checklists/) for the delivery flow. Then a re-edit, a licence and a claim all have something to stand on.
+
+## Related entries
+
+See also: [[glossary:bit-depth]], [[glossary:master-rights]], [[glossary:public-domain]].
 :::

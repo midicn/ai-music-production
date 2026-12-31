@@ -26,6 +26,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "音频转谱应检查检测出的音高、起音与音符，再与原录音逐段校订；播放原曲不能证明自动声部分配、节奏记谱或导出结果准确。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -73,6 +77,10 @@ example_basis: "音频转谱应检查检测出的音高、起音与音符，再�
 
 ## 练习与验收标准
 选一段六十秒单声部旋律做自动转谱并校订，交付 tempo map、转换后的 MusicXML、校订记录与最终谱面。验收标准是：速度变化已标注；声部分配正确；逐小节对照有记录；装饰音与记谱习惯已人工补；谱面在记谱软件中可打印。相关条目见 [调用成本与配额](../ai-api-cost-map/)。
+
+## 相关条目
+
+进一步对照：[[glossary:score]]、[[glossary:ornaments]]、[[glossary:midi-protocol]]。
 :::
 
 ::: en
@@ -120,4 +128,8 @@ In a two-minute piano solo, the system merges the left-hand accompaniment with t
 
 ## Exercise and acceptance criteria
 Transcribe a sixty-second monophonic melody and proofread it. Submit the tempo map, the converted MusicXML, a proofreading record and the final score. Pass when tempo changes are marked, voice assignment is correct, a bar-by-bar comparison exists, ornaments and notation practice were added by hand, and the score prints from notation software. See [API cost and quotas](../ai-api-cost-map/).
+
+## Related entries
+
+See also: [[glossary:score]], [[glossary:ornaments]], [[glossary:midi-protocol]].
 :::

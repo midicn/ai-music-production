@@ -21,8 +21,11 @@ instances:
 sources:
   - Ballou, Handbook for Sound Engineers, grounding and shielding chapters
   - AES Convention paper on hum, ground loops and balanced interconnection
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Noise%20and%20Hum · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -102,6 +105,10 @@ updated: 2026-12-18
 练习三：设计一次信号与底噪的混合练习，比较处理前后。验收标准是能判断嗡声是否变小，以及有用低频有没有被一起损伤。
 
 练习四：写一份不得断开保护地线的操作说明。验收标准是能说明这样做的风险，以及供电问题应交由谁处理。
+
+## 相关条目
+
+进一步对照：[[glossary:noise-floor]]、[[glossary:signal-to-noise]]、[[instrument:organ]]。
 :::
 
 ::: en
@@ -182,4 +189,8 @@ Exercise two: change gain and connections one at a time following the executable
 Exercise three: design a signal/noise mixing exercise and compare before and after. The acceptance criterion is judging whether hum decreased and whether useful bass was damaged as well.
 
 Exercise four: write a short instruction on why protective earth must not be lifted. The acceptance criterion is stating the risk and who should handle a power fault.
+
+## Related entries
+
+See also: [[glossary:noise-floor]], [[glossary:signal-to-noise]], [[instrument:organ]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - Curtis Roads, The Computer Music Tutorial — 用于核对相位声码器与颗粒合成的说明。
   - Jean Laroche, Mark Dolson, Improved Phase Vocoder Time-Scale Modification — 用于核对瞬态处理的结论。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Time%20Stretching%20and%20Pitch%20Shifting · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -93,6 +96,10 @@ updated: 2026-12-18
 练习三：找一段鼓点变黏糊的处理结果，只改瞬态模式与切片对齐去修正。验收标准是能说明瞬态被抹开与颗粒重复的区别，并给出修正前后的一句对比。
 
 练习四：对同一段人声分别做保留共振峰与不保留共振峰的同样变调，写出哪一次更像换音高。验收标准是能说明共振峰是否跟随音高移动是判断依据。
+
+## 相关条目
+
+进一步对照：[[glossary:pitch]]、[[glossary:octave]]、[[glossary:timbre]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ Exercise two: compare shifting with formant preservation on and off on mutopia-0
 Exercise three: find a treatment whose drums turned mushy and fix it using transient mode and slice alignment only. The acceptance criterion is explaining smeared transients versus granular repetition, plus one sentence of comparison before and after.
 
 Exercise four: apply the same pitch shift to one voice with formants preserved and with them not preserved, and write down which sounds more like a pitch change. The acceptance criterion is saying that whether formants follow the pitch is the evidence.
+
+## Related entries
+
+See also: [[glossary:pitch]], [[glossary:octave]], [[glossary:timbre]].
 :::

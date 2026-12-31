@@ -26,6 +26,10 @@ sources:
   - Ken C. Pohlmann, Principles of Digital Audio，量化、抖动与噪声整形（教材）
   - BBC 交付技术规范，音频交付文件的位深与文件形态要求（机构规范）
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

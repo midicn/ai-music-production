@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Counterpoint（Oxford University Press），用于核对对位类型与写法
   - Kent Kennan, Counterpoint, 4th ed.（Prentice-Hall, 1999），用于核对声部独立与节奏错位
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Contrapuntal%20Arranging · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -82,6 +85,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：写一条八小节主线，确认它能单独唱完，再写一条能单独唱的反向线。验收：能证明拿掉任一条后另一条仍成立。练习二：把两条线的节奏错开，做出一动一静的版本。验收：能听出两条线而不是一团节奏。练习三：把中声部改成长音，与全部密集运动版本比较。验收：能说明中声部为何最容易糊。练习四：在一段赋格式段落里数清主题进入次数与音区。验收：能说出每次进入落在哪个声部。四项全过，才说明你能把对位式编曲当成可核查的写作判据。
+
+## 相关条目
+
+进一步对照：[[glossary:counterpoint]]、[[glossary:fugue]]、[[glossary:invertible-counterpoint]]、[[period:baroque]]。
 :::
 
 ::: en
@@ -140,4 +147,8 @@ Case one, the sixth fugue of Bach's Well-Tempered Clavier, whose subject enters 
 
 ## Exercises and acceptance criteria
 Exercise one: write an eight-bar main line that sings on its own, then a contrary line that also stands alone. Pass: you can show both survive without the other. Exercise two: offset the two lines' rhythms into a version where one moves and one holds. Pass: you can hear two lines rather than a mass of rhythm. Exercise three: change the middle voice to long notes and compare with an all-dense version. Pass: you can explain why the middle blurs most easily. Exercise four: count subject entries and registers in a fugue passage. Pass: you can name which voice each entry lands in. Pass all four and you can treat contrapuntal arranging as checkable writing criteria.
+
+## Related entries
+
+See also: [[glossary:counterpoint]], [[glossary:fugue]], [[glossary:invertible-counterpoint]], [[period:baroque]].
 :::

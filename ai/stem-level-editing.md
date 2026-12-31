@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "分轨级编辑需保留混音原件，对比实际分离轨及重组后的相位和音量；普通音乐播放不能展示分离残留，也不能证明编辑后能够还原原混音。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -83,6 +87,10 @@ example_basis: "分轨级编辑需保留混音原件，对比实际分离轨及�
 ## 练习与验收标准
 
 选一段带分离杆的混音，交付总和校验记录、一条轨的问题说明与一次替换对照表。验收标准是：保留混音原件；做了四条相加与原混音的 A/B；相位与响度已确认；每次只解决写下的一个问题；串音先用门限或动态均衡；替换对齐起音并匹配响度与混响；处理顺序为节奏、和声、主奏；改完在低音量下复听且总和 A/B 通过；失败能归到串音、相位、平衡或替换对齐中的一类。做到这些，你的每次改动都是带着目的的编辑，而不是把近似分轨越清越远。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:stem-mastering]]、[[glossary:midi-protocol]]。
 :::
 
 ::: en
@@ -147,4 +155,8 @@ Record tool capability in three categories: official statements come from model 
 ## Exercise and acceptance criteria
 
 Take a mix with separated stems and submit a sum-check record, a one-problem note for one stem and a replacement comparison table. Pass when the original mix is kept; a sum A/B against the original was made; phase and level were confirmed; only the written problem was addressed; bleed was treated with a gate or dynamic EQ; the replacement was aligned to onsets and matched in level and reverb; work ran from rhythm to harmony to lead; the low-level listen and sum A/B both pass; and each failure is classified as bleed, phase, balance or replacement alignment. Then every edit is purposeful rather than cleaning an approximation further and further away.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:stem-mastering]], [[glossary:midi-protocol]].
 :::

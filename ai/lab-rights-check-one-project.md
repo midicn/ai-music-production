@@ -19,6 +19,10 @@ sources:
 example_mode: "references"
 example_basis: "本页用单一项目的可核查流程、条款快照与填写记录作证据，不靠曲目试听证明权利；每次结论都要回到原始素材、书面同意与核验日。"
 updated: "2026-11-29"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

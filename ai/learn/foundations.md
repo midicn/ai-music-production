@@ -21,6 +21,10 @@ sources:
 example_mode: "references"
 example_basis: "本页用可核查的能力边界判据、单变量对照记录与决策表作证据，不以曲目试听或合成器示意代替原理结论。"
 updated: "2026-11-29"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -27,8 +27,11 @@ sources:
   - Samuel Adler, The Study of Orchestration, W. W. Norton, 木管组合与加倍章节
   - Nikolay Rimsky-Korsakov, Principles of Orchestration, 木管声部的叠置
   - Cecil Forsyth, Orchestration, 木管音区与发音方式
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Woodwind%20Doubling%3A%20Pairs%20and%20Registers · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

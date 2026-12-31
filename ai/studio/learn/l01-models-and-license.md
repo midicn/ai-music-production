@@ -20,6 +20,10 @@ sources:
 updated: "2026-12-30"
 example_mode: "references"
 example_basis: "四个模型的许可状态、营收门槛、署名要求与 batch-01 统计来自 licenses.json、library.json 与 summary.json（2026-12-30）；不构成法律意见。"
+reviewed_on: 2026-12-30
+next_review: 2027-06-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -21,8 +21,11 @@ instances:
 sources:
   - 母带链中均衡、压缩与限制的分工——依据来自母带工程惯例。
   - 流媒体响度归一与真峰值交付惯例，对照平台公开说明整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=What%20Mastering%20Is · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -95,6 +98,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：听一段大动态作品，标出最弱与最强的参照点。验收：能说出母带有没有压扁起伏。练习二：把同一首分别做轻与重两种限制量。验收：能指出起音与尾音从哪一种开始被吃掉。练习三：按目标导出后再转有损格式。验收：能确认没有削波，并说明真峰值余量的作用。练习四：在监听、手机与车里各听同一版。验收：能判断比例与情绪是否在各系统都站得住，而不是只比响度。四项全过，才说明你能把母带当成可重复、可交付的最后一道判断，而不是一个限制器预设。
+
+## 相关条目
+
+进一步对照：[[glossary:lufs]]、[[glossary:limiter]]、[[glossary:maximizer]]。
 :::
 
 ::: en
@@ -167,4 +174,8 @@ Case one: the wide dynamic span of Beethoven's Fifth, first movement. Start by m
 ## Exercises and acceptance criteria
 
 Exercise one: mark references at the quietest and loudest points of a wide-dynamic piece. Pass: you can say whether the arc was flattened. Exercise two: limit the same song lightly and heavily. Pass: you can name the point at which attack and tail begin to disappear. Exercise three: export to target, then encode lossily. Pass: you can confirm no clipping and explain what true-peak margin buys. Exercise four: hear one version on monitors, a phone and in a car. Pass: you can judge whether proportions and feeling hold everywhere rather than comparing loudness. Pass all four and you can treat mastering as a repeatable, deliverable final judgement rather than a limiter preset.
+
+## Related entries
+
+See also: [[glossary:lufs]], [[glossary:limiter]], [[glossary:maximizer]].
 :::

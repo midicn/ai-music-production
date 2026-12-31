@@ -27,6 +27,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "本页依据固定随机种子、单变量对照与预测数据保留说明建立版本链；可核查的是记录与候选文件本身，不靠曲目试听充当模型能力证据。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +100,10 @@ example_basis: "本页依据固定随机种子、单变量对照与预测数据�
 ## 练习与第三方复核验收
 
 用三首短曲做六版十八条候选的练习，每版固定种子 11、22、33，改版只改一个变量，填齐六份版本记录后交给一位没参与的人。对方只凭归档要能复述四件事：六份记录的编号对应关系、P003 与 P004 的唯一差别、种子 22 那条候选如何复现、复核人为何是两名且各写了什么拒绝理由。验收标准是版本数为 6 且编号连续；候选数为 18 且每条有校验值；变量槽为 8 项且逐项填齐；每次改动栏只有一项；两个种子配对组各有盲听记录；权利未知项未进入交付；模型快照与参数可核对；第三方复现出同一条候选。对方若需要问你才能复述，版本链就还没通过。
+
+## 相关条目
+
+进一步对照：[[glossary:tempo]]、[[glossary:timbre]]。
 :::
 
 ::: en
@@ -165,4 +173,8 @@ All six records use the same table; a missing field means the version is incompl
 ## Exercise and third-party acceptance
 
 Take three short pieces through six versions and eighteen candidates, keep seeds 11, 22 and 33 per version, change one variable per revision, fill six version records and hand the archive to someone who did not take part. Using only the archive, that person should restate four things: how the six records map to the songs, the single difference between P003 and P004, how the seed-22 candidate is reproduced, and why two reviewers were used and what rejection reasons each wrote. Pass when there are six consecutively numbered versions; eighteen candidates each with a checksum; all eight variable slots filled; one item only in every change column; blind records for both seed-paired groups; no unknown rights item in delivery; a checkable model snapshot and parameters; and a third party reproducing the same candidate. If that person needs to ask you before restating the result, the version chain has not passed.
+
+## Related entries
+
+See also: [[glossary:tempo]], [[glossary:timbre]].
 :::

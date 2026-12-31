@@ -21,8 +21,11 @@ instances:
 sources:
   - 积分响度、短时响度与动态范围的关系；响度测量与母带惯例是主要依据。
   - 压缩与限制对瞬态和乐句起伏的影响——依据来自动态处理教材惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Dynamic%20Range%20and%20Perception · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -110,6 +113,10 @@ crest factor 看的是峰值与平均能量之间的距离，LRA 看的是响段
 练习三：把处理前后版本都拿到手机小音量下听，记录弱处是否还有内容。验收标准是小音量下仍能听出乐句起伏，而不是只剩一层平均响度。
 
 完成这三步后，你应该能在不追求某个目标数字的情况下，按风格给出可解释的动态设置。做不到时，回到排查表按顺序重来，不要继续叠加处理。
+
+## 相关条目
+
+进一步对照：[[glossary:lufs]]、[[glossary:limiter]]、[[glossary:maximizer]]。
 :::
 
 ::: en
@@ -198,4 +205,8 @@ Exercise two: make two versions of the same mix, one pressed throughout and one 
 Exercise three: listen to both versions at low volume on a phone and note whether quiet passages still hold content. You pass when the phrase shape is still audible at low volume rather than a single averaged level.
 
 After these three, you should reach an explainable dynamic setting for the genre without chasing a target number. If you cannot, go back to the check table in order instead of stacking more processing.
+
+## Related entries
+
+See also: [[glossary:lufs]], [[glossary:limiter]], [[glossary:maximizer]].
 :::

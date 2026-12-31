@@ -23,8 +23,11 @@ instances:
 sources:
   - 符号音乐表示与 token 化方法的公开研究，参考ISMIR 论文。
   - 音乐生成评估中和声、动机与节奏的常用判据；公开论文是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Symbolic%20Music%20Generation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -100,6 +103,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["C4","E4","G4","C5","G4","E4","C4"],"label":"一个可被模仿的动机","label_en":"A motif that invites imitation","hint":"听完这段，试着在心里接一句相似的答句，再想模型会不会只换音高不换节奏","hint_en":"After the phrase, imagine a matching answer, then ask whether a model would change pitch but keep the rhythm"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[glossary:score]]、[[glossary:counterpoint]]、[[glossary:motive]]。
 :::
 
 ::: en
@@ -175,4 +182,8 @@ Exercise one: generate a four-part continuation on m21-000000. Pass when cadence
 ```audiolab
 {"type": "instrument", "gm": "Harpsichord", "synth": "plucked", "phrase": ["C4", "E4", "G4", "C5", "G4", "E4", "C4"], "label": "A motif that invites imitation", "label_en": "A motif that invites imitation", "hint": "听完这段，试着在心里接一句相似的答句，再想模型会不会只换音高不换节奏", "hint_en": "After the phrase, imagine a matching answer, then ask whether a model would change pitch but keep the rhythm"}
 ```
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[glossary:score]], [[glossary:counterpoint]], [[glossary:motive]].
 :::

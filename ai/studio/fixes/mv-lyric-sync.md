@@ -20,6 +20,10 @@ sources:
 updated: "2026-12-30"
 example_mode: "references"
 example_basis: "现象、根因与修复来自 music-studio/README.md 第 5 节、batch-01 验收报告与 feedback/ledger.jsonl（2026-12-30）。"
+reviewed_on: 2026-12-30
+next_review: 2027-06-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

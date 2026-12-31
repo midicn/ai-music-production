@@ -25,6 +25,10 @@ sources:
   - MPE 规范对 Zone、主通道与成员通道的约定，对照 MMA 公开规范整理。
   - 每音弯音与 RPN 6 的配置方式（公开实现文档）。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +89,10 @@ MPE 不是新协议，仍是 MIDI 1.0 消息。它不是复音触后的别名。
 ## 练习与验收标准：怎么听出来、哪里容易错
 
 练习从对比开始：先用普通模式弹一个四音和弦，只弯其中一个音，听整条通道一起移动；再切到 MPE 模式重复，确认只有目标音移动。第二步是压力测试，给四个音不同压力，说出亮度是否各自变化，并回查它们所在的通道。验收标准写具体：能说明 MPE 仍是 MIDI 1.0 消息，能解释为什么成员通道数不等于复音数，能说出 RPN 6 的作用。哪里容易错，就错在把 MPE 当新协议、把成员通道当复音数、把通道压力当复音触后；这三点说清，本条即达标。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[instrument:violin]]、[[instrument:midi-controller]]。
 :::
 
 ::: en
@@ -145,4 +153,8 @@ Work by symptom: mode and range first, expression curve second.
 ## Exercises and acceptance: how to hear it and where it goes wrong
 
 Start with a comparison: in ordinary mode bend one note of a four-note chord and hear the whole channel move; switch to MPE and repeat, confirming only the target moves. Next, pressure test: give four notes different pressures, say whether brightness changes individually, and check their channels. Acceptance is concrete: you can state that MPE is still MIDI 1.0, explain why member channels are not polyphony, and say what RPN 6 does. The places to go wrong are treating MPE as a new protocol, member channels as polyphony, and channel pressure as poly aftertouch. Get those three right and this entry is learned.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[instrument:violin]], [[instrument:midi-controller]].
 :::

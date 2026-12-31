@@ -23,7 +23,6 @@ instances:
 sources:
   - 短片配乐的贴片、hit point 与 stems 交付做法，参考影视配乐惯例。
   - 配乐与画面同步、帧率与响度目标的处理；后期制作惯例是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Scoring%20a%20One-Minute%20Film · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: guide
 tool_vendor: —
 tool_form: 流程
@@ -32,6 +31,10 @@ tool_price: 不适用
 tool_jobs: [流程]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -104,6 +107,10 @@ updated: 2026-12-18
 ## 常见返工原因
 
 从 0:00 写起，没对画面；情绪从头到尾一个强度，转场没有落点；音乐压住台词；只交一条混音，混音师无法单独调整；stems 从不同起点导出，相加对不上；速度图没写，改一版画面就要整段重做；把未锁定的画面当最终版，剪辑一改就全乱；把参考曲的旋律写进去，发行时才发现权利问题。
+
+## 相关条目
+
+进一步对照：[[glossary:cue]]、[[glossary:sync-license]]、[[period:romantic]]。
 :::
 
 ::: en
@@ -176,4 +183,8 @@ Clear rights and files in separate columns before delivery. You sign music you w
 ## Why work gets sent back
 
 The cue starts at 0:00 without checking picture. The emotion stays at one level and transitions have no landing. Music covers dialogue. Only a stereo mix is delivered, so the mixer cannot rebalance. Stems start at different points and do not sum. No tempo map exists, so a new picture cut means starting over. A reference melody is copied and the rights problem appears at release.
+
+## Related entries
+
+See also: [[glossary:cue]], [[glossary:sync-license]], [[period:romantic]].
 :::

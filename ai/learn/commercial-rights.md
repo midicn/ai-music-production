@@ -17,6 +17,10 @@ sources: ["https://www.copyright.gov/ai/", "https://suno.com/terms", "https://el
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论用途、授权、合同与交付证据，不以音乐试听代替权利核验；具体结论必须回到当前条款、原始素材、书面同意与司法辖区。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -105,6 +109,10 @@ AI 音乐的商业交付不是“文件能下载”就结束。你要证明输�
 6. 交付包、披露与验收记录。
 
 通过标准：每项素材都能追溯到来源；未知权利会阻断；平台许可与著作权结论分开；客户知道 AI 参与范围；工程可接管；争议时有据可查。做到这些，AI 音乐才从一次生成变成可负责的商业交付。
+
+## 相关条目
+
+进一步对照：[[glossary:music-copyright]]、[[glossary:master-rights]]、[[glossary:sync-license]]。
 :::
 
 ::: en
@@ -193,4 +201,8 @@ For one real or fictional client, complete:
 6. Delivery package, disclosure and acceptance record.
 
 Pass when every asset traces to a source, unknown rights block delivery, platform permission and copyright conclusions stay separate, the client understands AI involvement, the session can be taken over and dispute records exist. Then AI music becomes accountable commercial delivery rather than one generation.
+
+## Related entries
+
+See also: [[glossary:music-copyright]], [[glossary:master-rights]], [[glossary:sync-license]].
 :::

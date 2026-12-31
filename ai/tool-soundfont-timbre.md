@@ -19,6 +19,10 @@ sources:
 updated: "2026-12-01"
 example_mode: "references"
 example_basis: "本页讲音色选择的工作流程，判据来自 MIDI 规范与可核查的 SoundFont 目录字段，不以曲目试听或合成器示意充当音色适配的证据。"
+reviewed_on: 2026-12-01
+next_review: 2027-05-30
+freshness: current
+source_level: B
 ---
 
 ::: zh

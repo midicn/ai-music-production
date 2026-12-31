@@ -21,8 +21,11 @@ instances:
 sources:
   - 速度图与拍号变化的编辑方式；DAW 文档是主要依据。
   - 自由速度与固定网格的取舍——依据来自配乐与指挥实践惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Tempo%20and%20Meter%20Maps · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -94,6 +97,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：给一段自由演奏标出三个速度节点并画出过渡。验收：节拍器贴着演奏走，在同一处不再反复对不上。练习二：给一段稳定进行曲设固定网格，检查小节线与重拍。验收：能说明这里为什么不需要速度图。练习三：在一段三拍子里把一小节改成四拍，只在小节线上改。验收：能听出拍数变了而速度没变，后面小节没有错位。练习四：把同一段音频分别用固定速度与速度图量化。验收：能指出固定网格削掉了哪一处推拉，并说明保留自由处理的理由。四项全过，才说明你能把速度图当成描述演奏的工具，而不是另一种量化。
+
+## 相关条目
+
+进一步对照：[[glossary:tempo]]、[[glossary:meter]]、[[glossary:rubato]]。
 :::
 
 ::: en
@@ -165,4 +172,8 @@ Case one: the freely moving ballade suits learning to map by phrase. Start by he
 ## Exercises and acceptance criteria
 
 Exercise one: mark three tempo points on a free take and draw the transitions. Pass: the click tracks the player and no longer disagrees at the same spot. Exercise two: set a fixed grid on a steady march and check bar lines against downbeats. Pass: you can say why no tempo map is needed there. Exercise three: change one bar of a 3/4 passage to 4/4, changing meter only on the bar line. Pass: you hear the beat count change while the speed stays, with no later shift. Exercise four: quantise the same audio twice, once to fixed tempo and once to a map. Pass: you can name what the fixed grid removed and why the free treatment is worth keeping. Pass all four and you can treat a tempo map as a description of a performance rather than another form of quantisation.
+
+## Related entries
+
+See also: [[glossary:tempo]], [[glossary:meter]], [[glossary:rubato]].
 :::

@@ -29,8 +29,11 @@ instances:
 sources:
   - Valhalla DSP 官方产品页的算法类型与参数说明（公开资料）。
   - 板式、房间与厅堂混响的听感差异，参考录音惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Valhalla%20Reverbs · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -109,6 +112,10 @@ FabFilter Pro-R 2 的频率相关衰减更细；Eventide Blackhole 适合更极�
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"reed","phrase":["C3","G3","C4","E4","G4"],"label":"管风琴长音与尾音","label_en":"An organ chord and its tail","hint":"先听干声的泛音，再想衰减加长后哪些泛音会先被吸收","hint_en":"Hear the dry overtones first, then imagine which of them the tail absorbs first"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:reverb]]、[[glossary:delay]]、[[instrument:organ]]。
 :::
 
 ::: en
@@ -187,4 +194,8 @@ Exercise one: adjust decay on mutopia-000038. Pass when long notes have space bu
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"reed","phrase":["C3","G3","C4","E4","G4"],"label":"管风琴长音与尾音","label_en":"An organ chord and its tail","hint":"先听干声的泛音，再想衰减加长后哪些泛音会先被吸收","hint_en":"Hear the dry overtones first, then imagine which of them the tail absorbs first"}
 ```
+
+## Related entries
+
+See also: [[glossary:reverb]], [[glossary:delay]], [[instrument:organ]].
 :::

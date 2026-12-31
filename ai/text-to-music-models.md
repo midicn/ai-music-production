@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "文本生成音乐的条件输入、采样参数和模型架构应查研究原文与官方接口，播放曲库曲目不能证明任何模型能力；本页用可核查资料与逐步核验流程替代曲目试听。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -76,6 +80,10 @@ example_basis: "文本生成音乐的条件输入、采样参数和模型架构�
 ## 练习与验收标准
 
 练习：写一条包含风格、乐器、速度与排除项的提示，固定种子生成多条候选，只改乐器描述再生成一组。交付一份条件记录、两张对照表和一页筛选结论。验收标准是：种子与版本可追溯；两组差异能用单变量解释；每条路线都写清核验日；不把曲库播放当作模型能力证据；不把平台许可写成著作权或不侵权保证。做到这些，你比较的是可复现的流程，而不是一次偶然的好听样本。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:tempo]]、[[glossary:daw]]。
 :::
 
 ::: en
@@ -133,4 +141,8 @@ A table narrows the choice but does not replace terms review. If the decision re
 ## Exercise and acceptance criteria
 
 Exercise: write one prompt covering style, instrument, tempo and exclusions, generate several candidates at a fixed seed, then generate another set changing only the instrument description. Submit one condition record, two comparison tables and a one-page screening conclusion. Pass when seed and version are traceable, each difference is explained by one variable, every route carries a verification date, library playback is never used as evidence of model capability, and platform permission is never written as copyright ownership or non-infringement. You are then comparing a reproducible process, not one lucky pleasing sample.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:tempo]], [[glossary:daw]].
 :::

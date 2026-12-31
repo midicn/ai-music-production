@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "参考匹配需要同响度对照相同段落，并把频谱、动态和空间分别比较；无关曲目直接播放会混入电平与编配差异，不能证明匹配效果，故用可核查的测量对比与自绘决策图。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -77,6 +81,10 @@ example_basis: "参考匹配需要同响度对照相同段落，并把频谱、�
 ## 练习与验收标准
 
 选一条成品与一首同类型参考，用响度表对齐到 0.1 dB 以内，在副歌处做三次十秒切换，每次只判断一个维度，把结论写成一句话并回工程各改一个参数，改完重新对齐复听。验收标准是：参考密度接近且响度对齐有测量记录；切换点固定且每次十秒；每轮只判断一个维度；每条结论是一句话；每次只动一个参数并复听；明确写出不抄的部分；三轮都有前后对比。做到这些，参考才是尺子而不是模板。
+
+## 相关条目
+
+进一步对照：[[glossary:reference-track]]、[[glossary:lufs]]、[[glossary:eq]]。
 :::
 
 ::: en
@@ -135,4 +143,8 @@ Change one parameter per round, realign the reference and your track, then liste
 ## Exercise and acceptance criteria
 
 Pick a track and a reference of the same genre, align them within 0.1 dB using a loudness meter, make three ten-second switches at the chorus judging one dimension each, write each finding as one sentence and change one parameter per finding, then realign and re-listen. Pass when the reference is close in density with a measured alignment record; the switch point is fixed at ten seconds; one dimension per round; each finding is a single sentence; one parameter changed and re-listened per round; what you will not copy is written down; and all three rounds have before-and-after comparisons. Then the reference is a ruler, not a template.
+
+## Related entries
+
+See also: [[glossary:reference-track]], [[glossary:lufs]], [[glossary:eq]].
 :::

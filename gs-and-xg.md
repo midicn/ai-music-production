@@ -21,8 +21,11 @@ instances:
 sources:
   - Roland GS 复位与 Yamaha XG System On 的字节序列——依据来自公开规范。
   - GM System On 与库选择控制器的约定，对照通用 MIDI 规范整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=GS%20and%20XG%20Extensions · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +94,10 @@ GS 不是 GM 的同义词。XG 不是 GS 的升级。复位只改设置，不改
 ## 练习与验收标准
 
 练习一：写出 GM、GS、XG 三条复位序列各自的字节，并说出哪一条属于哪一家。验收：三条不混用。练习二：给一段含 Program Change 的文件补写库选择，使弦乐落在指定号段。验收：CC0 与 CC32 成对出现。练习三：在两套设备间迁移一段文件，列出先查的三项。验收：复位、库号、鼓组编号齐全。三项全过，你就能把扩展文件当作可核查的消息序列。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[instrument:digital-piano]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -159,4 +166,8 @@ Case one, a file that opens with GM System On followed immediately by the GS res
 ## Exercises and acceptance criteria
 
 Exercise one: write the byte sequences of the GM, GS and XG resets and say which maker each belongs to. Pass: the three are not interchanged. Exercise two: add bank selection to a file containing Program Change so strings fall in the required range. Pass: CC0 and CC32 appear as a pair. Exercise three: migrate a passage between two devices and list the first three checks. Pass: reset, bank number and kit number are all present. Pass all three and you can read an extension file as a checkable message sequence.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[instrument:digital-piano]], [[instrument:drum-kit]].
 :::

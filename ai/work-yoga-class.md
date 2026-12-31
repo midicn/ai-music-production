@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "瑜伽课音乐要核对营业场所的使用许可，并在实际教室测量声压与暴露时间；文件播放响度不能直接推出课堂声压，也不能证明商业课程使用已获许可，证据只取许可、现场测量与自绘流程。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -79,6 +83,10 @@ example_basis: "瑜伽课音乐要核对营业场所的使用许可，并在实�
 ## 练习与验收标准
 
 为一节六十分钟瑜伽课做一条连续播放文件，交付段落表、音量计划、离线备份与许可说明。验收标准是：五段结构和分钟数写明；相邻段落音量差不超过 3 dB；整条 -20 到 -18 LUFS；循环点三遍无呼吸感；教室实测中间不超过 75 dBA 且教练口令清晰；备用文件存本地；授权写明工作室商业使用范围并标核验日。做到这些，你交付的是能在教室稳定工作的一节课音乐，而不是一段听起来舒服但会出状况的播放列表。
+
+## 相关条目
+
+进一步对照：[[glossary:reverb]]、[[glossary:lufs]]、[[glossary:true-peak]]。
 :::
 
 ::: en
@@ -139,4 +147,8 @@ The middle of the room measured 73 dBA, with the teacher's voice comfortably abo
 ## Exercise and acceptance criteria
 
 Build one continuous file for a sixty-minute yoga class and deliver the segment sheet, level plan, offline backup and licence note. Pass when the five sections and their minutes are written; adjacent sections stay within 3 dB; the whole file sits at -20 or -18 LUFS; the loop point is breath-free over three passes; the room measures no more than 75 dBA in the middle with the teacher's voice clear; the backup is local; and the licence states studio commercial use with a verification date. Then you have music that works reliably in the room, not a pleasant playlist that will fail mid-class.
+
+## Related entries
+
+See also: [[glossary:reverb]], [[glossary:lufs]], [[glossary:true-peak]].
 :::

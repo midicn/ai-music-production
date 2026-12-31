@@ -24,7 +24,6 @@ sources:
   - SMPTE ST 12-1 — 时间码（Time and Control Code）的帧率与同步口径。
   - Vanessa Theme Ament, The Foley Grail：The Art of Performing Sound for Film, Games, and Animation（Focal Press）— 拟音棚、道具与表演方法。
   - iZotope RX 官方文档 — De-noise、De-click 与频谱修复的使用边界。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Foley · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: guide
 tool_vendor: —
 tool_form: 流程
@@ -33,6 +32,10 @@ tool_price: 不适用
 tool_jobs: [流程]
 tool_verified: 2026-10-31
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -106,6 +109,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：看一段锁定画面列出动作表，标出每个动作的道具与同步点。验收：每个动作都有道具与帧位置。练习二：走三遍同一段路，每遍改一个参数。验收：三遍的重量或节奏都不同。练习三：听自己录的一条，指出底噪与对白轨的关系。验收：底噪低于对白，且细碎声还在。三项全过，才说明你把拟音当成了一张可核查的同步清单。
+
+## 相关条目
+
+进一步对照：[[glossary:sound-design]]、[[glossary:reverb]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -176,4 +183,8 @@ Case one, a footsteps passage. Starting point: walk the same stretch three times
 ## Exercises and acceptance criteria
 
 Exercise one: list an action sheet from a locked picture with a prop and sync point for each. Pass: every action has a prop and a frame position. Exercise two: walk the same stretch three times, changing one parameter each pass. Pass: weight or pace differs on all three. Exercise three: listen to one of your takes and describe its floor against the dialogue track. Pass: the floor sits below the dialogue and the fine detail remains. Pass all three and you are reading Foley as a checkable sync checklist.
+
+## Related entries
+
+See also: [[glossary:sound-design]], [[glossary:reverb]], [[instrument:drum-kit]].
 :::

@@ -24,8 +24,11 @@ sources:
   - Elaine Gould, Behind Bars, Faber, 合唱记谱与歌词对齐
   - The Cambridge Companion to Choral Music, Cambridge University Press, 声部写作与合唱传统
   - Handbook of the International Phonetic Association, Cambridge University Press, 元音与辅音的分类
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Writing%20for%20Choir · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

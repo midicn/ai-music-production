@@ -25,8 +25,11 @@ sources:
   - Ableton Live 用户手册，Groove Pool 与 warp 标记（厂商文档）
   - Magenta, Groove MIDI Dataset 数据说明（公开数据集文档）
   - Bernard Purdie 关于 half-time shuffle 的公开访谈
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Groove%20Templates · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -106,6 +109,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 从一段稳定录音里量出五个量，建紧、松两个变体，再把它套到另一首不同速度的曲子上并做 A/B。验收标准：五个量都有记录且注明是起点；两个变体听感可区分；换速后按毫秒差缩放过；换编制后尾巴与力度仍成立；能说清模板不能替代编曲的哪一部分。若某项失败，回到测量步骤重做。练习测的是提取与迁移能力，不是软件操作。
+
+## 相关条目
+
+进一步对照：[[glossary:velocity]]、[[glossary:beat]]、[[glossary:tempo]]、[[glossary:agogic-accent]]。
 :::
 
 ::: en
@@ -181,4 +188,8 @@ Four A/B passes around the template. Pass one, straight versus swung: are sixtee
 ## Exercises and acceptance criteria
 
 Measure five quantities from a steady recording, build tight and loose variants, then apply one to a song at a different tempo and A/B it. Acceptance criteria: all five quantities recorded and marked as starting points; the two variants are audibly distinct; offsets were scaled after the tempo change; tails and velocity still work after instrumentation change; you can name one part of arrangement a template cannot replace. If any item fails, return to measurement. The exercise tests extraction and migration, not software operation.
+
+## Related entries
+
+See also: [[glossary:velocity]], [[glossary:beat]], [[glossary:tempo]], [[glossary:agogic-accent]].
 :::

@@ -26,6 +26,10 @@ sources:
   - 生成服务的接口与应用的能力差异，参考公开文档。
   - 自动化批处理的成本与风险；工程实践惯例是主要依据。
 updated: 2026-11-28
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -126,6 +130,9 @@ updated: 2026-11-28
 {"type":"rhythm","sig":"4/4","pattern":"q q q q q q q q","bpm":120,"label":"流水线节奏练习","label_en":"Pipeline rhythm exercise","hint":"浏览器合成节奏，只用于练习结构化事件和重复任务；它不是 API 输出。","hint_en":"A browser-synthesized grid for practising structured events and repeated tasks; it is not API output."}
 ```
 
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:stems]]、[[glossary:monitoring]]。
 :::
 
 ::: en
@@ -226,4 +233,7 @@ Submit one decision table, twenty job records, three failure-recovery logs, one 
 {"type":"rhythm","sig":"4/4","pattern":"q q q q q q q q","bpm":120,"label":"流水线节奏练习","label_en":"Pipeline rhythm exercise","hint":"浏览器合成节奏，只用于练习结构化事件和重复任务；它不是 API 输出。","hint_en":"A browser-synthesized grid for practising structured events and repeated tasks; it is not API output."}
 ```
 
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:stems]], [[glossary:monitoring]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - 母带交付的位深、采样率与真峰值规格——依据来自发行与母带交付惯例。
   - 元数据、命名与 DDP 的用途，对照唱片制作与发行流程整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Master%20Delivery%20Formats · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

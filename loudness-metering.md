@@ -23,6 +23,10 @@ sources:
   - ITU-R BS.1770 响度测量方法的用途，参考公开标准说明。
   - 真峰值与采样峰值之差；数字音频惯例是主要依据。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +90,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：取一段节目完整播放，记录整体响度、采样峰值与真峰值，并注明测量范围与平台要求。练习二：做一版只降增益、一版改变压缩，匹配响度后描述段落关系的不同。练习三：在导出文件上复测真峰值，说明它与工程内部读数为何可能不同。验收标准是：能分清三类读数各自描述什么；能说明三秒窗口与整体积分的区别；能给出一套完整播放与记录的流程；看到命中某个 LUFS 就一定合格的说法时，能指出测量范围与动态代价这两个前提。四项都做到，这一节就算读完。
+
+## 相关条目
+
+进一步对照：[[glossary:lufs]]、[[glossary:headroom]]、[[glossary:meter]]。
 :::
 
 ::: en
@@ -149,4 +157,8 @@ Treating the loudness number as a quality score; treating sample peak as true pe
 ## Practice and acceptance criteria
 
 Practice one: play a programme from start to finish, log integrated loudness, sample peak and true peak, and note the scope and platform requirement. Practice two: make a gain-only version and a compressed version, then describe the difference in sectional relationships at matched loudness. Practice three: re-measure true peak on the export and explain why it may differ from the session reading. Acceptance: you can say what each of the three readings describes; you can explain the difference between a three-second window and an integrated measure; you can describe a full playback and logging workflow; and when someone claims one LUFS value guarantees success, you can name the missing scope and dynamic-cost premises. All four mean this section is done.
+
+## Related entries
+
+See also: [[glossary:lufs]], [[glossary:headroom]], [[glossary:meter]].
 :::

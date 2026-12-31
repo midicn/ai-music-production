@@ -26,6 +26,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "游戏中间件要核对事件、参数、循环和过渡调度，并在引擎中触发状态测试；线性音乐播放不能证明运行时切换逻辑或内存预算合格。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +89,10 @@ example_basis: "游戏中间件要核对事件、参数、循环和过渡调度�
 ## 练习与验收标准
 
 为一个有两级状态切换的小关卡建三层音乐，交付素材规范说明、事件与参数表、固定种子的触发日志、三十分钟长跑记录和平台预算实测表。验收标准是：素材可循环且标出循环点；切换量化到小节并有过渡；尾音与混响不在边界叠加；随机种子与时间戳齐全；长跑无可听接缝；目标平台的内存、CPU 与并发解码数达标；平台认证与素材商用范围分别标注核验日期且不写永久承诺。做到这些，你交付的是引擎里可用的音频，而不是一段只在编辑器里好听的展示版。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:cue]]、[[glossary:latency]]。
 :::
 
 ::: en
@@ -144,4 +152,8 @@ A level has exploration, combat and victory states. The generation tools produce
 ## Exercise and acceptance criteria
 
 Build three layers for a small level with two-state switching and submit asset-spec notes, an event and parameter table, a fixed-seed trigger log, a thirty-minute long-run record and a platform budget measurement table. Pass when assets loop with points marked; switches are bar-quantised with transitions; tails and reverb do not stack at boundaries; seeds and timestamps are complete; no seams are audible in the long run; memory, CPU and concurrent decoders meet target-platform limits; and certification and asset commercial scope carry verification dates with no permanent promises. Then you are delivering audio that works in-engine, not a demo that only sounds good in the editor.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:cue]], [[glossary:latency]].
 :::

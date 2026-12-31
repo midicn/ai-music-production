@@ -25,6 +25,10 @@ sources:
   - Apple Logic Pro User Guide, 量化与时间校正
   - Steinberg Cubase Operation Manual, 量化面板与迭代量化
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -30,8 +30,11 @@ instances:
 sources:
   - Vital 官方产品页的振荡器、频谱变换与授权档位说明；公开资料是主要依据。
   - 波表合成与调制矩阵的常见做法——依据来自合成惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Vital%20%28Free%20Wavetable%20Synth%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -115,6 +118,10 @@ Serum 的波表编辑与预设生态更成熟；Surge XT 同样免费且偏减�
 ```audiolab
 {"type":"instrument","gm":"Pad 2 (warm)","synth":"bowed","phrase":["C3","G3","D4","E4"],"label":"一层待变形的铺底","label_en":"A pad waiting to be warped","hint":"先听它的静态谐波，再想频谱拉伸后哪一段会变亮","hint_en":"Hear the static harmonics first, then imagine which region brightens when the spectrum is stretched"}
 ```
+
+## 相关条目
+
+进一步对照：[[instrument:wavetable-synthesis]]、[[instrument:software-synth]]、[[glossary:synthesizer]]。
 :::
 
 ::: en
@@ -198,4 +205,8 @@ Exercise one: make one pad layer on oga-000009. Pass when slow modulation has no
 ```audiolab
 {"type":"instrument","gm":"Pad 2 (warm)","synth":"bowed","phrase":["C3","G3","D4","E4"],"label":"一层待变形的铺底","label_en":"A pad waiting to be warped","hint":"先听它的静态谐波，再想频谱拉伸后哪一段会变亮","hint_en":"Hear the static harmonics first, then imagine which region brightens when the spectrum is stretched"}
 ```
+
+## Related entries
+
+See also: [[instrument:wavetable-synthesis]], [[instrument:software-synth]], [[glossary:synthesizer]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Arrangement（Oxford University Press），用于核对编曲与作曲的分工
   - Walter Piston, Orchestration（W. W. Norton, 1955），用于核对素材与配器改写的界线
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Arranging%20Versus%20Composition · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -80,6 +83,10 @@ updated: 2026-12-18
 练习时选一首有现成改编的曲子，先列两张清单，再做身份检查，然后按三条验收：把改编版与原版交替播放，能指出主题在哪些段落仍认得出；清单上每一项改动都能归入素材或实现其中一类，没有含糊项；把清单交给另一位合作者，对方能复述哪些改动已获同意。三条都过，说明界线落到了可核查的清单上，而不是靠感觉。
 
 复核时把两张清单并排摊开，逐条看有没有哪一项同时出现在素材与实现两栏：有就说明分类含糊，回到第三步重做身份检查。把改编版与原版按段落对齐，在主题仍认得出的段落旁打勾，认不出的段落旁边写明改了哪处骨架。每次只处理一处争议，改完隔一天再听，身份判断不变才算过。把清单、对照版与身份检查结果一起归档，并注明每轮谁同意了哪些改动。下次合作时直接按归档记录接力，不必从头争论范围。若对方对某一项归类有异议，先回到换载体后的听感，而不是先争定义。清单上每一项都要能指向一个可听的位置，写不出位置的条目删掉重写。每次复核只处理清单上被质疑的那一项，改完把新旧清单并排，确认其余归类没有跟着变。若两张清单整体都改了，先查是不是把实现层的改动误记成了素材层。归档时注明当天的判断依据，隔周回看能看出归类有没有漂移。
+
+## 相关条目
+
+进一步对照：[[glossary:texture]]、[[instrument:organ]]、[[period:baroque]]。
 :::
 
 ::: en
@@ -135,4 +142,8 @@ The first failure is treating every part as untouchable, so arranging shrinks to
 ## Practice and acceptance criteria
 
 Practise on a piece with an existing transcription, write both lists and run the identity check, then self-check against three conditions: alternate the transcription with the original and name the sections where the theme remains recognisable; every change on the list fits either the material or the realisation category with no ambiguous item; hand the list to a collaborator who can restate which changes were agreed. If all three hold, the boundary rests on a verifiable list rather than a feeling.
+
+## Related entries
+
+See also: [[glossary:texture]], [[instrument:organ]], [[period:baroque]].
 :::

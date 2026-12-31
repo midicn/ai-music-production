@@ -24,6 +24,10 @@ sources:
   - SMF 1.0 规范对 MThd 与 MTrk 的结构定义（MMA 公开规范）。
   - format 0、1、2 与 division 的用法，参考音序器文档。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +88,10 @@ updated: 2026-12-18
 ## 练习与验收标准：怎么听出来、哪里容易错
 
 练习从读头开始：打开一个 format 1 文件，只看 MThd 就说出 format、ntrks 和 division 单位；再导出成 format 0，确认 ntrks 变成 1 而通道数不变。第二步是变速对照：找一首有多次变速的文件，静音所有声部，只听速度变化，确认自己能指出变化落在哪条轨的哪个事件上。验收标准写具体：能解释 14 字节的头里各字段的作用，能说出 0x2F 只结束当前轨，能区分轨道数与通道数。哪里容易错，就错在把 format 2 当多轨同步、把扩展名当音色保证、把 MTrk 当成整首曲子；这三点说清，本条即达标。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[glossary:sample-rate]]、[[glossary:daw]]。
 :::
 
 ::: en
@@ -144,4 +152,8 @@ Work by symptom: header first, timeline second, note content last.
 ## Exercises and acceptance: how to hear it and where it goes wrong
 
 Start by reading headers: open a format 1 file and state its format, ntrks and division unit from MThd alone, then export it as format 0 and confirm ntrks becomes 1 while channel count does not change. Next, compare tempo: mute all parts in a file with several tempo changes and listen only to the speed shifts, naming which event on which track causes each. Acceptance is concrete: you can explain the fields in the 14-byte header, say that 0x2F closes only the current track, and distinguish track count from channel count. The places to go wrong are treating format 2 as synchronized tracks, the extension as a timbre guarantee, and MTrk as the whole song. Get those three right and this entry is learned.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[glossary:sample-rate]], [[glossary:daw]].
 :::

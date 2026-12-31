@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "有声书交付需按章测量编码、峰值、底噪和实际投稿准入；ACX 未经授权禁止合成朗读，普通音乐播放不能证明这些条件得到满足。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -78,6 +82,10 @@ example_basis: "有声书交付需按章测量编码、峰值、底噪和实际�
 ## 练习与验收标准
 
 选一段三分钟文本，按上面七步做出两个章节，交付章节表、发音表、响度测量表与授权说明。验收标准是：文件只含一章且首尾有 room tone；底噪、响度与峰值三项都有实测值；整本书按同一目标响度对齐；人名读法与发音表一致；垫乐无人声且授权覆盖发行；平台要求按核验日重新核对。权利与许可边界见[署名与披露](../attribution-and-disclosure/)。做到这些，你交付的是能连播几十分钟的章节，而不是一条听起来不错的样带。
+
+## 相关条目
+
+进一步对照：[[glossary:loudness-normalization]]、[[glossary:stems]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -137,4 +145,8 @@ For chapter one, first check silence for a noise floor below -60 dB with no hum 
 ## Exercise and acceptance criteria
 
 Take a three-minute text and produce two chapters through the seven steps. Submit the chapter list, pronunciation sheet, loudness table and rights note. Pass when each file contains one chapter with head and tail room tone; noise, loudness and peak each have measured values; the whole book shares one loudness target; names match the sheet; beds are instrumental and licensed for release; and platform requirements are rechecked against the verification date. See [attribution and disclosure](../attribution-and-disclosure/) for the rights boundary. Then you are delivering chapters that play for tens of minutes, not one pleasing sample.
+
+## Related entries
+
+See also: [[glossary:loudness-normalization]], [[glossary:stems]], [[instrument:voice]].
 :::

@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论语音增强与分离伪影，需要对真实处理输入输出及相应工具限制核验；普通 MIDI 不包含原录音噪声或分离过程，不能证明伪影修复效果。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -76,6 +80,10 @@ example_basis: "本页讨论语音增强与分离伪影，需要对真实处理�
 ## 练习与验收标准
 
 取一份带伪影的分轨，完成一次定位、一次就地修复与一次重生成对照。交付干声定位记录、处理前后文件、频谱截图和整体复听结论。验收标准是：伪影按来源归类并写明时间点；干声在关掉混响与压缩后定位到单层；就地修复只动小范围；重生成只改一个条件；导出干声的频谱尖峰已消失或明确标注仍存；整体复听确认乐句未被牺牲。做到这些，你修复的是证据指向的问题，而不是凭感觉乱动。分轨来源核对见[分轨分离工具](../stem-separation-tools/)。
+
+## 相关条目
+
+进一步对照：[[glossary:reverb]]、[[glossary:noise-floor]]、[[glossary:stems]]。
 :::
 
 ::: en
@@ -133,4 +141,8 @@ Case one: a vocal stem clicks at the start of every phrase. With reverb off, the
 ## Exercise and acceptance criteria
 
 Take a stem with an artefact and complete one location pass, one local repair and one regeneration comparison. Submit a dry-signal location record, before-and-after files, a spectrogram and a full-listen conclusion. Pass when the artefact is classified by source with timestamps; the dry signal was located with reverb and compression off; the local repair touched a small region; regeneration changed one condition; spectrogram spikes are gone or explicitly marked as remaining; and the full listen confirms the phrase was not sacrificed. Then you are fixing what the evidence points to rather than guessing. For stem provenance checks see [stem separation tools](../stem-separation-tools/).
+
+## Related entries
+
+See also: [[glossary:reverb]], [[glossary:noise-floor]], [[glossary:stems]].
 :::

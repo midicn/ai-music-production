@@ -28,6 +28,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "歌词视频需要逐句核对时间码、字幕布局及音乐使用权；单独播放音乐没有字幕轨和画幅信息，不能证明词级对齐或视频授权已经完成。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -74,6 +78,10 @@ example_basis: "歌词视频需要逐句核对时间码、字幕布局及音乐�
 
 ## 练习与验收标准
 选一首你有词曲与录音书面许可的歌，做一版竖屏歌词视频，交付歌词文本、逐句时间码表、样式清单与授权记录。验收标准是：时间码逐句可复算；中文按语义分行；副歌反复处无错贴；字幕避开平台按钮；字体与素材有许可记录；改词后已重跑对齐。相关方法见 [同步与 cue 剪辑](../sync-and-cue-editing/) 与 [署名与披露](../attribution-and-disclosure/)。
+
+## 相关条目
+
+进一步对照：[[glossary:sync-license]]、[[glossary:music-copyright]]、[[glossary:master-rights]]、[[glossary:phrase]]。
 :::
 
 ::: en
@@ -120,4 +128,8 @@ For a three-and-a-half-minute Chinese song, an LRC import yields thirty-six line
 
 ## Exercise and acceptance criteria
 Choose a song for which you hold written composition and recording permission and make a vertical lyric video. Submit the lyric text, line-by-line timecode sheet, style list and rights record. Pass when timecodes are reproducible per line, Chinese lines break by meaning, repeated choruses have no wrong pastes, captions clear platform buttons, fonts and footage have licence records, and alignment was re-run after any lyric change. See [sync and cue editing](../sync-and-cue-editing/) and [attribution and disclosure](../attribution-and-disclosure/).
+
+## Related entries
+
+See also: [[glossary:sync-license]], [[glossary:music-copyright]], [[glossary:master-rights]], [[glossary:phrase]].
 :::

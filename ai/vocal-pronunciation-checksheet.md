@@ -15,6 +15,10 @@ updated: "2026-11-28"
 instances: ["groove-000006 | 用于练习乐句与节奏网格的对齐，不证明任何歌声模型发音", "groove-000007 | 用于比较同乐句不同微时序下的听感", "mutopia-000622 | 作为旋律与歌词结构参照，不冒充合成人声"]
 sources: ["https://docs.acestudio.ai/ai-vocal-synth/creating-ai-vocals/vocal-parameters", "https://docs.acestudio.ai/project/file-management/export-files", "https://help.suno.com/en/"]
 links: ["[[glossary:timbre]]", "[[glossary:tempo]]", "[[instrument:voice]]"]
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -102,6 +106,10 @@ L03 / 00:18.4–00:22.0
 **案例二：发音对了，权利错了。**声音很像某位歌手，却没有同意。立即停止使用该声线，改为描述音区、气声和力度，或取得覆盖用途的书面同意。
 
 **练习：**选四句歌词，建立母版，生成或合成两版，逐句记录时间码、音节、重音、气口和问题。每轮只改一个变量，保存旧版，最后导出并放回伴奏复测。通过标准：每个问题都能定位；每个修改都有回退；关键词在独听和合听中都可懂；权利与工具能力边界写清。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:tempo]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -189,4 +197,8 @@ Retest fields include:
 **Case two: pronunciation right, rights wrong.** The voice resembles a real singer without consent. Stop using that voice, describe register, breathiness and dynamics instead, or obtain written consent covering the use.
 
 **Exercise:** choose four lyric lines, build a master, generate or synthesize two versions, and log timecode, syllables, stress, breath and problems per phrase. Change one variable per round, retain old versions, export and retest with accompaniment. Pass when every problem is locatable, every edit has rollback, keywords are intelligible solo and in the mix, and rights plus tool capability boundaries are explicit.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:tempo]], [[instrument:voice]].
 :::

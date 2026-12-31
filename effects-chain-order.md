@@ -22,8 +22,11 @@ instances:
 sources:
   - Pirkle, Designing Audio Effect Plugins in C++.
   - Huber and Runstein, Modern Recording Techniques, effects and signal processing chapter.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Effect%20Chain%20Order · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -109,6 +112,10 @@ updated: 2026-12-18
 练习四：把一条混响从插入改为发送，再听一次。验收标准是你能否说明干湿信号是否被同一个压缩器处理，以及路由变化带来什么听感差别。
 
 完成这些后，你应该能从目的和路由推导顺序，而不是照抄固定的链。做不到时，回到路由图重新确认信号实际经过的路径。
+
+## 相关条目
+
+进一步对照：[[glossary:gain-staging]]、[[glossary:eq]]、[[glossary:compressor]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -195,4 +202,8 @@ Exercise three: compare two orders of distortion and EQ. You pass when you can e
 Exercise four: change a reverb from insert to send and listen again. You pass when you can say whether one compressor handles dry and wet together and what the routing change did to the sound.
 
 After these, you should derive order from purpose and routing rather than copying a fixed chain. If not, return to the diagram and confirm the path the signal takes.
+
+## Related entries
+
+See also: [[glossary:gain-staging]], [[glossary:eq]], [[glossary:compressor]], [[instrument:voice]].
 :::

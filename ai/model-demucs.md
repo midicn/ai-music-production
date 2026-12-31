@@ -25,6 +25,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页介绍 Demucs 源分离项目，需核对官方代码、研究论文与版本功能；固定曲目试听或浏览器合成音没有经过模型分离，不能证明分离速度、声部质量或残余特征，因此以可核查仓库、操作步骤与自绘图为依据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -76,6 +80,9 @@ example_basis: "本页介绍 Demucs 源分离项目，需核对官方代码、�
 
 取一条自己的混音，批量分离一次，交付原混音、四条分轨、一份对齐检查记录和一份结论。验收标准是：代码许可与权重许可分别记录并标核验日；权重版本写入工程；人声、贝斯、底鼓与镲片逐项听检；叠加回原轨前完成对齐；低频问题回原始分轨而不是用均衡硬补；官方声明、编辑实测与编辑推断分开写；交付说明写明分轨仍受原录音版权约束。做到这些，开源分轨才是可用的草稿工具，而不是被误当成成品。
 
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:phase]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -126,4 +133,8 @@ Questions to check: do the code licence and the pretrained weight licence agree?
 ## Exercise and acceptance criteria
 
 Take one of your mixes, run one batch separation, and submit the original mix, four stems, an alignment record and a conclusion. Pass when the code licence and weight licence are recorded separately with a verification date; the weight version is written into the session; vocals, bass, kick and cymbals are each auditioned; alignment is completed before summing against the original; low-end problems return to source stems rather than being forced with EQ; official statements, editorial tests and editorial inference are separated; and the delivery note states that stems remain bound by the original recording's copyright. Then open-source separation is a usable drafting tool rather than a mistaken finished product.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:phase]], [[instrument:drum-kit]].
 :::

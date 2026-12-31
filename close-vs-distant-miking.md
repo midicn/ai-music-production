@@ -21,8 +21,11 @@ instances:
 sources:
   - Eargle, The Microphone Book, 3rd ed., close and distant pickup chapters
   - Everest, Master Handbook of Acoustics, direct and reverberant field chapters
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Close%20and%20Distant%20Miking · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +88,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 验收看动作，不看说法。第一，能针对一段素材写出一句"要细节还是要空间"的判断。第二，能说出人声、木吉他、鼓皮各一档起点距离，并解释为什么它们是起点而不是定值。第三，能在匹配电平的前提下对比同一乐句的两次录音，指出低频厚度与瞬态边缘各发生了什么变化。第四，能解释临界距离附近发生了什么，以及为什么它随房间变化。第五，能说出至少两种距离带来的副作用并给出对应动作。第六，能说明为什么不建议用混响器替代退远录空间。六项里独立做到五项，就可以把这套流程用到自己的工程；做不到的回到对应那一节。
+
+## 相关条目
+
+进一步对照：[[glossary:room-treatment]]、[[glossary:reverb]]、[[instrument:classical-guitar]]。
 :::
 
 ::: en
@@ -148,4 +155,8 @@ Close microphones still capture reflections, depending on pattern and room. Dist
 ## Practice and acceptance criteria
 
 Judge actions, not claims. One: write a one-sentence judgement of whether a passage needs detail or space. Two: name one starting distance each for voice, acoustic guitar and drum head, and explain why they are starting points rather than fixed values. Three: compare two takes of the same phrase at matched level and state what happened to low-end weight and transient edge. Four: explain what happens near the critical distance and why it moves with the room. Five: name two side effects of distance changes and an action for each. Six: explain why a reverb plugin is a poor substitute for recording distance. Manage five of the six independently and the routine is ready for your sessions; revisit the relevant section for the rest.
+
+## Related entries
+
+See also: [[glossary:room-treatment]], [[glossary:reverb]], [[instrument:classical-guitar]].
 :::

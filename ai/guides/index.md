@@ -1,0 +1,327 @@
+---
+id: guides/index
+site: ai
+cat: GUIDE
+title: AI 音乐专题导读索引
+title_en: AI Music Topic Guide Index
+summary: 146 篇 AI 音乐专题导读的索引，按主题串联站内已有条目
+summary_en: Index of 146 AI music topic guides linking existing site entries
+level: page
+tags: [索引, 专题, 导航]
+tags_en: [index, topic, navigation]
+order: 950
+sources:
+  - 本页为站内专题索引，链接目标均为已发布条目（2026-12-31 核对）。
+  - 子条目由站内生成脚本写入并保留各自 sources 字段，可在对应页面逐条复核。
+updated: 2026-12-31
+reviewed_on: 2026-12-31
+next_review: 2027-06-29
+freshness: current
+source_level: B
+---
+
+::: zh
+
+本页列出 146 篇 AI 音乐专题导读，每篇串联站内已有条目的真实标题与摘要，并给出学习目标、误区、练习与资料边界。
+
+- [专题导读 001：AI 音乐课 · 从零起步（目录）及相邻条目](../guide-001/) — 串联 AI 音乐课 · 从零起步（目录） 等 5 个已有条目的学习导读
+- [专题导读 002：调用成本与配额及相邻条目](../guide-002/) — 串联 调用成本与配额 等 5 个已有条目的学习导读
+- [专题导读 003：模型选型对照实验及相邻条目](../guide-003/) — 串联 模型选型对照实验 等 5 个已有条目的学习导读
+- [专题导读 004：影视 cue 选型及相邻条目](../guide-004/) — 串联 影视 cue 选型 等 5 个已有条目的学习导读
+- [专题导读 005：归档格式及相邻条目](../guide-005/) — 串联 归档格式 等 5 个已有条目的学习导读
+- [专题导读 006：编曲控制及相邻条目](../guide-006/) — 串联 编曲控制 等 5 个已有条目的学习导读
+- [专题导读 007：自适应音乐及相邻条目](../guide-007/) — 串联 自适应音乐 等 5 个已有条目的学习导读
+- [专题导读 008：口音与语言及相邻条目](../guide-008/) — 串联 口音与语言 等 5 个已有条目的学习导读
+- [专题导读 009：描述配器及相邻条目](../guide-009/) — 串联 描述配器 等 5 个已有条目的学习导读
+- [专题导读 010：署名与披露及相邻条目](../guide-010/) — 串联 署名与披露 等 5 个已有条目的学习导读
+- [专题导读 011：平衡与遮蔽及相邻条目](../guide-011/) — 串联 平衡与遮蔽 等 5 个已有条目的学习导读
+- [专题导读 012：API 流水线及相邻条目](../guide-012/) — 串联 API 流水线 等 5 个已有条目的学习导读
+- [专题导读 013：第 3 课 · 主流模型巡礼及相邻条目](../guide-013/) — 串联 第 3 课 · 主流模型巡礼 等 5 个已有条目的学习导读
+- [专题导读 014：AI 音乐能力边界及相邻条目](../guide-014/) — 串联 AI 音乐能力边界 等 5 个已有条目的学习导读
+- [专题导读 015：Demucs 系分轨模型及相邻条目](../guide-015/) — 串联 Demucs 系分轨模型 等 5 个已有条目的学习导读
+- [专题导读 016：采样包选型及相邻条目](../guide-016/) — 串联 采样包选型 等 5 个已有条目的学习导读
+- [专题导读 017：客户审阅及相邻条目](../guide-017/) — 串联 客户审阅 等 5 个已有条目的学习导读
+- [专题导读 018：DAW导入检查单：让素材回到工程及相邻条目](../guide-018/) — 串联 DAW导入检查单：让素材回到工程 等 5 个已有条目的学习导读
+- [专题导读 019：配乐时间表：把画面事件写成音乐任务及相邻条目](../guide-019/) — 串联 配乐时间表：把画面事件写成音乐任务 等 5 个已有条目的学习导读
+- [专题导读 020：人机混合演奏及相邻条目](../guide-020/) — 串联 人机混合演奏 等 5 个已有条目的学习导读
+- [专题导读 021：提示词单变量对照及相邻条目](../guide-021/) — 串联 提示词单变量对照 等 5 个已有条目的学习导读
+- [专题导读 022：跨境使用与权利及相邻条目](../guide-022/) — 串联 跨境使用与权利 等 5 个已有条目的学习导读
+- [专题导读 023：动态范围取舍及相邻条目](../guide-023/) — 串联 动态范围取舍 等 5 个已有条目的学习导读
+- [专题导读 024：游戏中间件里的 AI及相邻条目](../guide-024/) — 串联 游戏中间件里的 AI 等 5 个已有条目的学习导读
+- [专题导读 025：第 6 课 · 风格、配器与参考及相邻条目](../guide-025/) — 串联 第 6 课 · 风格、配器与参考 等 5 个已有条目的学习导读
+- [专题导读 026：退出与迁移及相邻条目](../guide-026/) — 串联 退出与迁移 等 5 个已有条目的学习导读
+- [专题导读 027：ElevenLabs 音乐与声音及相邻条目](../guide-027/) — 串联 ElevenLabs 音乐与声音 等 5 个已有条目的学习导读
+- [专题导读 028：三十秒广告及相邻条目](../guide-028/) — 串联 三十秒广告 等 5 个已有条目的学习导读
+- [专题导读 029：交付前检查及相邻条目](../guide-029/) — 串联 交付前检查 等 5 个已有条目的学习导读
+- [专题导读 030：生成变体及相邻条目](../guide-030/) — 串联 生成变体 等 5 个已有条目的学习导读
+- [专题导读 031：游戏音频交付表及相邻条目](../guide-031/) — 串联 游戏音频交付表 等 5 个已有条目的学习导读
+- [专题导读 032：人声清晰度实测及相邻条目](../guide-032/) — 串联 人声清晰度实测 等 5 个已有条目的学习导读
+- [专题导读 033：项目需求单：先把交付写清楚及相邻条目](../guide-033/) — 串联 项目需求单：先把交付写清楚 等 5 个已有条目的学习导读
+- [专题导读 034：单项目权利核验及相邻条目](../guide-034/) — 串联 单项目权利核验 等 5 个已有条目的学习导读
+- [专题导读 035：分轨相加核对及相邻条目](../guide-035/) — 串联 分轨相加核对 等 5 个已有条目的学习导读
+- [专题导读 036：移动端音乐工具及相邻条目](../guide-036/) — 串联 移动端音乐工具 等 5 个已有条目的学习导读
+- [专题导读 037：第 9 课 · 导入 DAW 与 MIDI 编辑及相邻条目](../guide-037/) — 串联 第 9 课 · 导入 DAW 与 MIDI 编辑 等 5 个已有条目的学习导读
+- [专题导读 038：批量生成与队列及相邻条目](../guide-038/) — 串联 批量生成与队列 等 5 个已有条目的学习导读
+- [专题导读 039：昆仑万维天工 SkyMusic及相邻条目](../guide-039/) — 串联 昆仑万维天工 SkyMusic 等 5 个已有条目的学习导读
+- [专题导读 040：翻唱及相邻条目](../guide-040/) — 串联 翻唱 等 5 个已有条目的学习导读
+- [专题导读 041：生成结果评估量表及相邻条目](../guide-041/) — 串联 生成结果评估量表 等 5 个已有条目的学习导读
+- [专题导读 042：种子复现实测及相邻条目](../guide-042/) — 串联 种子复现实测 等 5 个已有条目的学习导读
+- [专题导读 043：游戏状态切换表及相邻条目](../guide-043/) — 串联 游戏状态切换表 等 5 个已有条目的学习导读
+- [专题导读 044：样本生成及相邻条目](../guide-044/) — 串联 样本生成 等 5 个已有条目的学习导读
+- [专题导读 045：提示词结构及相邻条目](../guide-045/) — 串联 提示词结构 等 5 个已有条目的学习导读
+- [专题导读 046：音乐人生计及相邻条目](../guide-046/) — 串联 音乐人生计 等 5 个已有条目的学习导读
+- [专题导读 047：混 AI 分轨及相邻条目](../guide-047/) — 串联 混 AI 分轨 等 5 个已有条目的学习导读
+- [专题导读 048：采样生成器及相邻条目](../guide-048/) — 串联 采样生成器 等 5 个已有条目的学习导读
+- [专题导读 049：第 12 课 · 母带与响度及相邻条目](../guide-049/) — 串联 第 12 课 · 母带与响度 等 5 个已有条目的学习导读
+- [专题导读 050：何时不该用 AI及相邻条目](../guide-050/) — 串联 何时不该用 AI 等 5 个已有条目的学习导读
+- [专题导读 051：Magenta及相邻条目](../guide-051/) — 串联 Magenta 等 5 个已有条目的学习导读
+- [专题导读 052：做游戏预告片及相邻条目](../guide-052/) — 串联 做游戏预告片 等 5 个已有条目的学习导读
+- [专题导读 053：成本与返工估算及相邻条目](../guide-053/) — 串联 成本与返工估算 等 5 个已有条目的学习导读
+- [专题导读 054：MIDI 交付检查单：让数据能被重新演奏及相邻条目](../guide-054/) — 串联 MIDI 交付检查单：让数据能被重新演奏 等 5 个已有条目的学习导读
+- [专题导读 055：交互分层及相邻条目](../guide-055/) — 串联 交互分层 等 5 个已有条目的学习导读
+- [专题导读 056：AI 声音设计及相邻条目](../guide-056/) — 串联 AI 声音设计 等 5 个已有条目的学习导读
+- [专题导读 057：多语言提示及相邻条目](../guide-057/) — 串联 多语言提示 等 5 个已有条目的学习导读
+- [专题导读 058：来源凭证与 C2PA及相邻条目](../guide-058/) — 串联 来源凭证与 C2PA 等 5 个已有条目的学习导读
+- [专题导读 059：参考曲匹配及相邻条目](../guide-059/) — 串联 参考曲匹配 等 5 个已有条目的学习导读
+- [专题导读 060：人声合成接入及相邻条目](../guide-060/) — 串联 人声合成接入 等 5 个已有条目的学习导读
+- [专题导读 061：第 15 课 · 评估与交付及相邻条目](../guide-061/) — 串联 第 15 课 · 评估与交付 等 5 个已有条目的学习导读
+- [专题导读 062：能力边界判别实验及相邻条目](../guide-062/) — 串联 能力边界判别实验 等 5 个已有条目的学习导读
+- [专题导读 063：MusicGen及相邻条目](../guide-063/) — 串联 MusicGen 等 5 个已有条目的学习导读
+- [专题导读 064：直播配乐与音效及相邻条目](../guide-064/) — 串联 直播配乐与音效 等 5 个已有条目的学习导读
+- [专题导读 065：客户改稿与版本管理及相邻条目](../guide-065/) — 串联 客户改稿与版本管理 等 5 个已有条目的学习导读
+- [专题导读 066：生成结果的量化及相邻条目](../guide-066/) — 串联 生成结果的量化 等 5 个已有条目的学习导读
+- [专题导读 067：短视频音乐及相邻条目](../guide-067/) — 串联 短视频音乐 等 5 个已有条目的学习导读
+- [专题导读 068：瞬态与尾音验收及相邻条目](../guide-068/) — 串联 瞬态与尾音验收 等 5 个已有条目的学习导读
+- [专题导读 069：参考音频与文字的分工及相邻条目](../guide-069/) — 串联 参考音频与文字的分工 等 5 个已有条目的学习导读
+- [专题导读 070：声音与肖像权及相邻条目](../guide-070/) — 串联 声音与肖像权 等 5 个已有条目的学习导读
+- [专题导读 071：平衡与遮蔽及相邻条目](../guide-071/) — 串联 平衡与遮蔽 等 5 个已有条目的学习导读
+- [专题导读 072：有声书工具及相邻条目](../guide-072/) — 串联 有声书工具 等 5 个已有条目的学习导读
+- [专题导读 073：第 0 课 · 开始之前：硬件、目录与授权底线及相邻条目](../guide-073/) — 串联 第 0 课 · 开始之前：硬件、目录与授权底线 等 5 个已有条目的学习导读
+- [专题导读 074：本地 AI 音乐模型横评（2026-12）及相邻条目](../guide-074/) — 串联 本地 AI 音乐模型横评（2026-12） 等 5 个已有条目的学习导读
+- [专题导读 075：配器辅助模型及相邻条目](../guide-075/) — 串联 配器辅助模型 等 5 个已有条目的学习导读
+- [专题导读 076：重混及相邻条目](../guide-076/) — 串联 重混 等 5 个已有条目的学习导读
+- [专题导读 077：质量清单及相邻条目](../guide-077/) — 串联 质量清单 等 5 个已有条目的学习导读
+- [专题导读 078：种子与可复现及相邻条目](../guide-078/) — 串联 种子与可复现 等 5 个已有条目的学习导读
+- [专题导读 079：游戏循环格式对照及相邻条目](../guide-079/) — 串联 游戏循环格式对照 等 5 个已有条目的学习导读
+- [专题导读 080：人声修音及相邻条目](../guide-080/) — 串联 人声修音 等 5 个已有条目的学习导读
+- [专题导读 081：从想法到母带及相邻条目](../guide-081/) — 串联 从想法到母带 等 5 个已有条目的学习导读
+- [专题导读 082：AI 输出与版权及相邻条目](../guide-082/) — 串联 AI 输出与版权 等 5 个已有条目的学习导读
+- [专题导读 083：动态范围取舍及相邻条目](../guide-083/) — 串联 动态范围取舍 等 5 个已有条目的学习导读
+- [专题导读 084：歌词视频工具及相邻条目](../guide-084/) — 串联 歌词视频工具 等 5 个已有条目的学习导读
+- [专题导读 085：第 3 课 · 本地模型与云端工具的混合工作流及相邻条目](../guide-085/) — 串联 第 3 课 · 本地模型与云端工具的混合工作流 等 5 个已有条目的学习导读
+- [专题导读 086：音乐模型榜单与选型指南（2026-12）及相邻条目](../guide-086/) — 串联 音乐模型榜单与选型指南（2026-12） 等 5 个已有条目的学习导读
+- [专题导读 087：Stable Audio及相邻条目](../guide-087/) — 串联 Stable Audio 等 5 个已有条目的学习导读
+- [专题导读 088：给演示文稿配乐及相邻条目](../guide-088/) — 串联 给演示文稿配乐 等 5 个已有条目的学习导读
+- [专题导读 089：分轨命名规范及相邻条目](../guide-089/) — 串联 分轨命名规范 等 5 个已有条目的学习导读
+- [专题导读 090：段落结构控制及相邻条目](../guide-090/) — 串联 段落结构控制 等 5 个已有条目的学习导读
+- [专题导读 091：预告片音乐及相邻条目](../guide-091/) — 串联 预告片音乐 等 5 个已有条目的学习导读
+- [专题导读 092：换气与句读及相邻条目](../guide-092/) — 串联 换气与句读 等 5 个已有条目的学习导读
+- [专题导读 093：迭代修改及相邻条目](../guide-093/) — 串联 迭代修改 等 5 个已有条目的学习导读
+- [专题导读 094：算力与环境及相邻条目](../guide-094/) — 串联 算力与环境 等 5 个已有条目的学习导读
+- [专题导读 095：分轨相加核对及相邻条目](../guide-095/) — 串联 分轨相加核对 等 5 个已有条目的学习导读
+- [专题导读 096：记谱与音频转谱及相邻条目](../guide-096/) — 串联 记谱与音频转谱 等 5 个已有条目的学习导读
+- [专题导读 097：第 6 课 · 人声、歌词、发音、换气与可编辑导出及相邻条目](../guide-097/) — 串联 第 6 课 · 人声、歌词、发音、换气与可编辑导出 等 5 个已有条目的学习导读
+- [专题导读 098：第一段可验证曲及相邻条目](../guide-098/) — 串联 第一段可验证曲 等 5 个已有条目的学习导读
+- [专题导读 099：Udio及相邻条目](../guide-099/) — 串联 Udio 等 5 个已有条目的学习导读
+- [专题导读 100：视频背景乐及相邻条目](../guide-100/) — 串联 视频背景乐 等 5 个已有条目的学习导读
+- [专题导读 101：归档格式及相邻条目](../guide-101/) — 串联 归档格式 等 5 个已有条目的学习导读
+- [专题导读 102：和弦锁定及相邻条目](../guide-102/) — 串联 和弦锁定 等 5 个已有条目的学习导读
+- [专题导读 103：影视配乐及相邻条目](../guide-103/) — 串联 影视配乐 等 5 个已有条目的学习导读
+- [专题导读 104：音色选择及相邻条目](../guide-104/) — 串联 音色选择 等 5 个已有条目的学习导读
+- [专题导读 105：为 AI 写词及相邻条目](../guide-105/) — 串联 为 AI 写词 等 5 个已有条目的学习导读
+- [专题导读 106：模型卡怎么读及相邻条目](../guide-106/) — 串联 模型卡怎么读 等 5 个已有条目的学习导读
+- [专题导读 107：混 AI 分轨及相邻条目](../guide-107/) — 串联 混 AI 分轨 等 5 个已有条目的学习导读
+- [专题导读 108：DAW 内分轨及相邻条目](../guide-108/) — 串联 DAW 内分轨 等 5 个已有条目的学习导读
+- [专题导读 109：第 9 课 · 混音、母带、响度与交付格式及相邻条目](../guide-109/) — 串联 第 9 课 · 混音、母带、响度与交付格式 等 5 个已有条目的学习导读
+- [专题导读 110：文本生成音乐模型及相邻条目](../guide-110/) — 串联 文本生成音乐模型 等 5 个已有条目的学习导读
+- [专题导读 111：模型选型对照实验及相邻条目](../guide-111/) — 串联 模型选型对照实验 等 5 个已有条目的学习导读
+- [专题导读 112：修复选型及相邻条目](../guide-112/) — 串联 修复选型 等 5 个已有条目的学习导读
+- [专题导读 113：客户审阅及相邻条目](../guide-113/) — 串联 客户审阅 等 5 个已有条目的学习导读
+- [专题导读 114：续写与接续及相邻条目](../guide-114/) — 串联 续写与接续 等 5 个已有条目的学习导读
+- [专题导读 115：交付到引擎及相邻条目](../guide-115/) — 串联 交付到引擎 等 5 个已有条目的学习导读
+- [专题导读 116：咬字清晰度及相邻条目](../guide-116/) — 串联 咬字清晰度 等 5 个已有条目的学习导读
+- [专题导读 117：提示词版本管理及相邻条目](../guide-117/) — 串联 提示词版本管理 等 5 个已有条目的学习导读
+- [专题导读 118：平台条款及相邻条目](../guide-118/) — 串联 平台条款 等 5 个已有条目的学习导读
+- [专题导读 119：参考曲匹配及相邻条目](../guide-119/) — 串联 参考曲匹配 等 5 个已有条目的学习导读
+- [专题导读 120：DAW 内置 AI 功能及相邻条目](../guide-120/) — 串联 DAW 内置 AI 功能 等 5 个已有条目的学习导读
+- [专题导读 121：第 12 课 · 失败模式与修复手册及相邻条目](../guide-121/) — 串联 第 12 课 · 失败模式与修复手册 等 5 个已有条目的学习导读
+- [专题导读 122：人声克隆工具及相邻条目](../guide-122/) — 串联 人声克隆工具 等 5 个已有条目的学习导读
+- [专题导读 123：Demucs 系分轨模型及相邻条目](../guide-123/) — 串联 Demucs 系分轨模型 等 5 个已有条目的学习导读
+- [专题导读 124：人声 Demo 选型及相邻条目](../guide-124/) — 串联 人声 Demo 选型 等 5 个已有条目的学习导读
+- [专题导读 125：交付前检查及相邻条目](../guide-125/) — 串联 交付前检查 等 5 个已有条目的学习导读
+- [专题导读 126：和声控制及相邻条目](../guide-126/) — 串联 和声控制 等 5 个已有条目的学习导读
+- [专题导读 127：游戏音频运行时预算及相邻条目](../guide-127/) — 串联 游戏音频运行时预算 等 5 个已有条目的学习导读
+- [专题导读 128：让采样听起来真实及相邻条目](../guide-128/) — 串联 让采样听起来真实 等 5 个已有条目的学习导读
+- [专题导读 129：提示语法与结构标记及相邻条目](../guide-129/) — 串联 提示语法与结构标记 等 5 个已有条目的学习导读
+- [专题导读 130：训练数据与同意及相邻条目](../guide-130/) — 串联 训练数据与同意 等 5 个已有条目的学习导读
+- [专题导读 131：平衡与遮蔽及相邻条目](../guide-131/) — 串联 平衡与遮蔽 等 5 个已有条目的学习导读
+- [专题导读 132：网页生成工具及相邻条目](../guide-132/) — 串联 网页生成工具 等 5 个已有条目的学习导读
+- [专题导读 133：第 15 课 · 毕业项目：从 brief 到成品交付及相邻条目](../guide-133/) — 串联 第 15 课 · 毕业项目：从 brief 到成品交付 等 5 个已有条目的学习导读
+- [专题导读 134：模型横向对照及相邻条目](../guide-134/) — 串联 模型横向对照 等 5 个已有条目的学习导读
+- [专题导读 135：ElevenLabs 音乐与声音及相邻条目](../guide-135/) — 串联 ElevenLabs 音乐与声音 等 5 个已有条目的学习导读
+- [专题导读 136：礼拜与教会活动配乐及相邻条目](../guide-136/) — 串联 礼拜与教会活动配乐 等 5 个已有条目的学习导读
+- [专题导读 137：生成结果评估量表及相邻条目](../guide-137/) — 串联 生成结果评估量表 等 5 个已有条目的学习导读
+- [专题导读 138：局部返修单：把“不满意”变成可操作修改及相邻条目](../guide-138/) — 串联 局部返修单：把“不满意”变成可操作修改 等 5 个已有条目的学习导读
+- [专题导读 139：游戏预告片音乐及相邻条目](../guide-139/) — 串联 游戏预告片音乐 等 5 个已有条目的学习导读
+- [专题导读 140：AI 空间音频及相邻条目](../guide-140/) — 串联 AI 空间音频 等 5 个已有条目的学习导读
+- [专题导读 141：参考音频条件及相邻条目](../guide-141/) — 串联 参考音频条件 等 5 个已有条目的学习导读
+- [专题导读 142：AI 合同清单及相邻条目](../guide-142/) — 串联 AI 合同清单 等 5 个已有条目的学习导读
+- [专题导读 143：动态范围取舍及相邻条目](../guide-143/) — 串联 动态范围取舍 等 5 个已有条目的学习导读
+- [专题导读 144：自动母带服务及相邻条目](../guide-144/) — 串联 自动母带服务 等 5 个已有条目的学习导读
+- [专题导读 145：第 2 课 · 工具地图与选型方法及相邻条目](../guide-145/) — 串联 第 2 课 · 工具地图与选型方法 等 5 个已有条目的学习导读
+- [专题导读 146：工具地图及相邻条目](../guide-146/) — 串联 工具地图 等 5 个已有条目的学习导读
+
+:::
+
+::: en
+
+This page lists 146 AI music topic guides; each links existing entries by title and summary and adds goals, pitfalls, practice and source boundaries.
+
+- [Study guide 001: AI Music Course · From Zero (Catalogue) and neighbouring entries](../guide-001/) — A study guide connecting 5 published entries
+- [Study guide 002: API Cost and Quotas and neighbouring entries](../guide-002/) — A study guide connecting 5 published entries
+- [Study guide 003: Model Selection Lab and neighbouring entries](../guide-003/) — A study guide connecting 5 published entries
+- [Study guide 004: Choosing a Tool for a Film Cue and neighbouring entries](../guide-004/) — A study guide connecting 5 published entries
+- [Study guide 005: Archiving Formats and neighbouring entries](../guide-005/) — A study guide connecting 5 published entries
+- [Study guide 006: Controlling Arrangement and neighbouring entries](../guide-006/) — A study guide connecting 5 published entries
+- [Study guide 007: Adaptive Music with AI and neighbouring entries](../guide-007/) — A study guide connecting 5 published entries
+- [Study guide 008: Accent and Language and neighbouring entries](../guide-008/) — A study guide connecting 5 published entries
+- [Study guide 009: Describing Instrumentation and neighbouring entries](../guide-009/) — A study guide connecting 5 published entries
+- [Study guide 010: Attribution and Disclosure and neighbouring entries](../guide-010/) — A study guide connecting 5 published entries
+- [Study guide 011: Balance and Masking and neighbouring entries](../guide-011/) — A study guide connecting 5 published entries
+- [Study guide 012: API Pipelines and neighbouring entries](../guide-012/) — A study guide connecting 5 published entries
+- [Study guide 013: Lesson 3 · Mainstream Model Tour and neighbouring entries](../guide-013/) — A study guide connecting 5 published entries
+- [Study guide 014: Capability Boundaries of AI Music and neighbouring entries](../guide-014/) — A study guide connecting 5 published entries
+- [Study guide 015: Demucs-Family Stem Separation and neighbouring entries](../guide-015/) — A study guide connecting 5 published entries
+- [Study guide 016: Choosing Tools for a Sample Pack and neighbouring entries](../guide-016/) — A study guide connecting 5 published entries
+- [Study guide 017: Client Review and neighbouring entries](../guide-017/) — A study guide connecting 5 published entries
+- [Study guide 018: DAW Import Checklist and neighbouring entries](../guide-018/) — A study guide connecting 5 published entries
+- [Study guide 019: A Music Spotting Sheet and neighbouring entries](../guide-019/) — A study guide connecting 5 published entries
+- [Study guide 020: Hybrid Human and AI Performance and neighbouring entries](../guide-020/) — A study guide connecting 5 published entries
+- [Study guide 021: Prompt One-variable Test and neighbouring entries](../guide-021/) — A study guide connecting 5 published entries
+- [Study guide 022: Cross-Border Rights and neighbouring entries](../guide-022/) — A study guide connecting 5 published entries
+- [Study guide 023: Choosing a Dynamic Range and neighbouring entries](../guide-023/) — A study guide connecting 5 published entries
+- [Study guide 024: AI Inside Game Audio Middleware and neighbouring entries](../guide-024/) — A study guide connecting 5 published entries
+- [Study guide 025: Lesson 6 · Style, Instrumentation and Reference and neighbouring entries](../guide-025/) — A study guide connecting 5 published entries
+- [Study guide 026: Leaving a Vendor and neighbouring entries](../guide-026/) — A study guide connecting 5 published entries
+- [Study guide 027: ElevenLabs Music and Sound and neighbouring entries](../guide-027/) — A study guide connecting 5 published entries
+- [Study guide 028: A Thirty-Second Ad and neighbouring entries](../guide-028/) — A study guide connecting 5 published entries
+- [Study guide 029: Delivery QC and neighbouring entries](../guide-029/) — A study guide connecting 5 published entries
+- [Study guide 030: Generating Variants and neighbouring entries](../guide-030/) — A study guide connecting 5 published entries
+- [Study guide 031: Game Audio Handoff Sheet and neighbouring entries](../guide-031/) — A study guide connecting 5 published entries
+- [Study guide 032: Vocal Intelligibility Test and neighbouring entries](../guide-032/) — A study guide connecting 5 published entries
+- [Study guide 033: A Project Brief: Define the Deliverable and neighbouring entries](../guide-033/) — A study guide connecting 5 published entries
+- [Study guide 034: Rights Check for One Project and neighbouring entries](../guide-034/) — A study guide connecting 5 published entries
+- [Study guide 035: Stem Sum Check and neighbouring entries](../guide-035/) — A study guide connecting 5 published entries
+- [Study guide 036: Mobile Music Apps and neighbouring entries](../guide-036/) — A study guide connecting 5 published entries
+- [Study guide 037: Lesson 9 · Importing to a DAW and MIDI Editing and neighbouring entries](../guide-037/) — A study guide connecting 5 published entries
+- [Study guide 038: Batch Generation and Queues and neighbouring entries](../guide-038/) — A study guide connecting 5 published entries
+- [Study guide 039: Kunlun Tiangong SkyMusic and neighbouring entries](../guide-039/) — A study guide connecting 5 published entries
+- [Study guide 040: A Cover Version and neighbouring entries](../guide-040/) — A study guide connecting 5 published entries
+- [Study guide 041: An Evaluation Rubric and neighbouring entries](../guide-041/) — A study guide connecting 5 published entries
+- [Study guide 042: Seed Reproducibility Test and neighbouring entries](../guide-042/) — A study guide connecting 5 published entries
+- [Study guide 043: Game State Transition Map and neighbouring entries](../guide-043/) — A study guide connecting 5 published entries
+- [Study guide 044: Sample Generation and neighbouring entries](../guide-044/) — A study guide connecting 5 published entries
+- [Study guide 045: The Anatomy of a Prompt and neighbouring entries](../guide-045/) — A study guide connecting 5 published entries
+- [Study guide 046: Musician Livelihood and neighbouring entries](../guide-046/) — A study guide connecting 5 published entries
+- [Study guide 047: Mixing AI Stems and neighbouring entries](../guide-047/) — A study guide connecting 5 published entries
+- [Study guide 048: Sample Generators and neighbouring entries](../guide-048/) — A study guide connecting 5 published entries
+- [Study guide 049: Lesson 12 · Mastering and Loudness and neighbouring entries](../guide-049/) — A study guide connecting 5 published entries
+- [Study guide 050: When Not to Use AI and neighbouring entries](../guide-050/) — A study guide connecting 5 published entries
+- [Study guide 051: Magenta and neighbouring entries](../guide-051/) — A study guide connecting 5 published entries
+- [Study guide 052: Cut a Game Trailer and neighbouring entries](../guide-052/) — A study guide connecting 5 published entries
+- [Study guide 053: Cost and Rework Estimation and neighbouring entries](../guide-053/) — A study guide connecting 5 published entries
+- [Study guide 054: MIDI Delivery Checklist and neighbouring entries](../guide-054/) — A study guide connecting 5 published entries
+- [Study guide 055: Interactive Layers and neighbouring entries](../guide-055/) — A study guide connecting 5 published entries
+- [Study guide 056: Sound Design with AI and neighbouring entries](../guide-056/) — A study guide connecting 5 published entries
+- [Study guide 057: Prompting Across Languages and neighbouring entries](../guide-057/) — A study guide connecting 5 published entries
+- [Study guide 058: Provenance and Content Credentials and neighbouring entries](../guide-058/) — A study guide connecting 5 published entries
+- [Study guide 059: Matching a Reference and neighbouring entries](../guide-059/) — A study guide connecting 5 published entries
+- [Study guide 060: Synthetic Vocals in the Session and neighbouring entries](../guide-060/) — A study guide connecting 5 published entries
+- [Study guide 061: Lesson 15 · Evaluation and Delivery and neighbouring entries](../guide-061/) — A study guide connecting 5 published entries
+- [Study guide 062: Capability Boundary Lab and neighbouring entries](../guide-062/) — A study guide connecting 5 published entries
+- [Study guide 063: MusicGen and neighbouring entries](../guide-063/) — A study guide connecting 5 published entries
+- [Study guide 064: Music and SFX for Live Streams and neighbouring entries](../guide-064/) — A study guide connecting 5 published entries
+- [Study guide 065: Client Revisions and Version Control and neighbouring entries](../guide-065/) — A study guide connecting 5 published entries
+- [Study guide 066: Quantizing Generated Parts and neighbouring entries](../guide-066/) — A study guide connecting 5 published entries
+- [Study guide 067: Music for Short Form and neighbouring entries](../guide-067/) — A study guide connecting 5 published entries
+- [Study guide 068: Transient and Tail Acceptance and neighbouring entries](../guide-068/) — A study guide connecting 5 published entries
+- [Study guide 069: Reference Audio vs Description and neighbouring entries](../guide-069/) — A study guide connecting 5 published entries
+- [Study guide 070: Voice and Likeness Rights and neighbouring entries](../guide-070/) — A study guide connecting 5 published entries
+- [Study guide 071: Balance and Masking and neighbouring entries](../guide-071/) — A study guide connecting 5 published entries
+- [Study guide 072: Audiobook Tools and neighbouring entries](../guide-072/) — A study guide connecting 5 published entries
+- [Study guide 073: Lesson 0 · Before You Start: Hardware, Folders and Licence Bottom Lines and neighbouring entries](../guide-073/) — A study guide connecting 5 published entries
+- [Study guide 074: Local AI Music Model Benchmark (Dec 2026) and neighbouring entries](../guide-074/) — A study guide connecting 5 published entries
+- [Study guide 075: Orchestration Assistants and neighbouring entries](../guide-075/) — A study guide connecting 5 published entries
+- [Study guide 076: A Remix and neighbouring entries](../guide-076/) — A study guide connecting 5 published entries
+- [Study guide 077: The Quality Gate and neighbouring entries](../guide-077/) — A study guide connecting 5 published entries
+- [Study guide 078: Seeds and Reproducibility and neighbouring entries](../guide-078/) — A study guide connecting 5 published entries
+- [Study guide 079: Game Loop Format Reference and neighbouring entries](../guide-079/) — A study guide connecting 5 published entries
+- [Study guide 080: Tuning Vocals and neighbouring entries](../guide-080/) — A study guide connecting 5 published entries
+- [Study guide 081: From Idea to Master and neighbouring entries](../guide-081/) — A study guide connecting 5 published entries
+- [Study guide 082: Copyright in AI Output and neighbouring entries](../guide-082/) — A study guide connecting 5 published entries
+- [Study guide 083: Choosing a Dynamic Range and neighbouring entries](../guide-083/) — A study guide connecting 5 published entries
+- [Study guide 084: Lyric Video Tools and neighbouring entries](../guide-084/) — A study guide connecting 5 published entries
+- [Study guide 085: Lesson 3 · Hybrid Workflows: Local Models and Cloud Tools and neighbouring entries](../guide-085/) — A study guide connecting 5 published entries
+- [Study guide 086: Music Model Leaderboards and Selection Guide (Dec 2026) and neighbouring entries](../guide-086/) — A study guide connecting 5 published entries
+- [Study guide 087: Stable Audio and neighbouring entries](../guide-087/) — A study guide connecting 5 published entries
+- [Study guide 088: Music for Presentations and neighbouring entries](../guide-088/) — A study guide connecting 5 published entries
+- [Study guide 089: Stem Naming and neighbouring entries](../guide-089/) — A study guide connecting 5 published entries
+- [Study guide 090: Controlling Song Structure and neighbouring entries](../guide-090/) — A study guide connecting 5 published entries
+- [Study guide 091: Trailer Music with AI and neighbouring entries](../guide-091/) — A study guide connecting 5 published entries
+- [Study guide 092: Breath and Phrasing and neighbouring entries](../guide-092/) — A study guide connecting 5 published entries
+- [Study guide 093: Iterative Refinement and neighbouring entries](../guide-093/) — A study guide connecting 5 published entries
+- [Study guide 094: Compute and Environment and neighbouring entries](../guide-094/) — A study guide connecting 5 published entries
+- [Study guide 095: Stem Sum Check and neighbouring entries](../guide-095/) — A study guide connecting 5 published entries
+- [Study guide 096: Notation and Audio-to-Score and neighbouring entries](../guide-096/) — A study guide connecting 5 published entries
+- [Study guide 097: Lesson 6 · Vocals, Lyrics, Pronunciation, Phrasing and Editable Exports and neighbouring entries](../guide-097/) — A study guide connecting 5 published entries
+- [Study guide 098: A First Verifiable Track and neighbouring entries](../guide-098/) — A study guide connecting 5 published entries
+- [Study guide 099: Udio and neighbouring entries](../guide-099/) — A study guide connecting 5 published entries
+- [Study guide 100: Background Music for Video and neighbouring entries](../guide-100/) — A study guide connecting 5 published entries
+- [Study guide 101: Archiving Formats and neighbouring entries](../guide-101/) — A study guide connecting 5 published entries
+- [Study guide 102: Locking Harmony and neighbouring entries](../guide-102/) — A study guide connecting 5 published entries
+- [Study guide 103: AI for Film Scoring and neighbouring entries](../guide-103/) — A study guide connecting 5 published entries
+- [Study guide 104: Choosing Instrumental Timbres and neighbouring entries](../guide-104/) — A study guide connecting 5 published entries
+- [Study guide 105: Writing Lyrics for AI and neighbouring entries](../guide-105/) — A study guide connecting 5 published entries
+- [Study guide 106: Reading a Model Card and neighbouring entries](../guide-106/) — A study guide connecting 5 published entries
+- [Study guide 107: Mixing AI Stems and neighbouring entries](../guide-107/) — A study guide connecting 5 published entries
+- [Study guide 108: Stem Separation Inside the DAW and neighbouring entries](../guide-108/) — A study guide connecting 5 published entries
+- [Study guide 109: Lesson 9 · Mixing, Mastering, Loudness and Delivery Formats and neighbouring entries](../guide-109/) — A study guide connecting 5 published entries
+- [Study guide 110: Text-to-Music Models and neighbouring entries](../guide-110/) — A study guide connecting 5 published entries
+- [Study guide 111: Model Selection Lab and neighbouring entries](../guide-111/) — A study guide connecting 5 published entries
+- [Study guide 112: Choosing Tools for Restoration and neighbouring entries](../guide-112/) — A study guide connecting 5 published entries
+- [Study guide 113: Client Review and neighbouring entries](../guide-113/) — A study guide connecting 5 published entries
+- [Study guide 114: Extending and Continuing and neighbouring entries](../guide-114/) — A study guide connecting 5 published entries
+- [Study guide 115: Delivering to the Engine and neighbouring entries](../guide-115/) — A study guide connecting 5 published entries
+- [Study guide 116: Lyric Intelligibility and neighbouring entries](../guide-116/) — A study guide connecting 5 published entries
+- [Study guide 117: Prompt Versioning Project and neighbouring entries](../guide-117/) — A study guide connecting 5 published entries
+- [Study guide 118: Platform Terms and neighbouring entries](../guide-118/) — A study guide connecting 5 published entries
+- [Study guide 119: Matching a Reference and neighbouring entries](../guide-119/) — A study guide connecting 5 published entries
+- [Study guide 120: AI Features Built into DAWs and neighbouring entries](../guide-120/) — A study guide connecting 5 published entries
+- [Study guide 121: Lesson 12 · Failure Modes and Repair Handbook and neighbouring entries](../guide-121/) — A study guide connecting 5 published entries
+- [Study guide 122: Voice Cloning Tools and neighbouring entries](../guide-122/) — A study guide connecting 5 published entries
+- [Study guide 123: Demucs-Family Stem Separation and neighbouring entries](../guide-123/) — A study guide connecting 5 published entries
+- [Study guide 124: Choosing a Tool for a Vocal Demo and neighbouring entries](../guide-124/) — A study guide connecting 5 published entries
+- [Study guide 125: Delivery QC and neighbouring entries](../guide-125/) — A study guide connecting 5 published entries
+- [Study guide 126: Controlling Harmony and neighbouring entries](../guide-126/) — A study guide connecting 5 published entries
+- [Study guide 127: Game Audio Runtime Budget and neighbouring entries](../guide-127/) — A study guide connecting 5 published entries
+- [Study guide 128: Making Samples Sound Real and neighbouring entries](../guide-128/) — A study guide connecting 5 published entries
+- [Study guide 129: Prompt Grammar and Section Tags and neighbouring entries](../guide-129/) — A study guide connecting 5 published entries
+- [Study guide 130: Training Data and Consent and neighbouring entries](../guide-130/) — A study guide connecting 5 published entries
+- [Study guide 131: Balance and Masking and neighbouring entries](../guide-131/) — A study guide connecting 5 published entries
+- [Study guide 132: Browser-Based Generators and neighbouring entries](../guide-132/) — A study guide connecting 5 published entries
+- [Study guide 133: Lesson 15 · Capstone: From Brief to Finished Delivery and neighbouring entries](../guide-133/) — A study guide connecting 5 published entries
+- [Study guide 134: A Model Comparison Matrix and neighbouring entries](../guide-134/) — A study guide connecting 5 published entries
+- [Study guide 135: ElevenLabs Music and Sound and neighbouring entries](../guide-135/) — A study guide connecting 5 published entries
+- [Study guide 136: Music for Church Services and neighbouring entries](../guide-136/) — A study guide connecting 5 published entries
+- [Study guide 137: An Evaluation Rubric and neighbouring entries](../guide-137/) — A study guide connecting 5 published entries
+- [Study guide 138: A Local Revision Plan and neighbouring entries](../guide-138/) — A study guide connecting 5 published entries
+- [Study guide 139: Music for Game Trailers and neighbouring entries](../guide-139/) — A study guide connecting 5 published entries
+- [Study guide 140: AI Spatial Audio and neighbouring entries](../guide-140/) — A study guide connecting 5 published entries
+- [Study guide 141: Reference Audio Conditioning and neighbouring entries](../guide-141/) — A study guide connecting 5 published entries
+- [Study guide 142: AI Contract Checklist and neighbouring entries](../guide-142/) — A study guide connecting 5 published entries
+- [Study guide 143: Choosing a Dynamic Range and neighbouring entries](../guide-143/) — A study guide connecting 5 published entries
+- [Study guide 144: Automated Mastering Services and neighbouring entries](../guide-144/) — A study guide connecting 5 published entries
+- [Study guide 145: Lesson 2 · Tool Map and Selection Method and neighbouring entries](../guide-145/) — A study guide connecting 5 published entries
+- [Study guide 146: A Map of the Tools and neighbouring entries](../guide-146/) — A study guide connecting 5 published entries
+
+:::

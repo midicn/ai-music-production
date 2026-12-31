@@ -26,6 +26,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "游戏循环必须在运行时验证循环区域、过渡和尾音行为；线性播放一段音乐无法证明首尾无缝、状态切换正确或引擎事件配置有效，因此本页以可核查的工程步骤为证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -75,6 +79,10 @@ example_basis: "游戏循环必须在运行时验证循环区域、过渡和尾�
 ## 练习与验收标准
 
 做一段八小节循环，拆成三层，并在中间件里设置两个状态。验收标准是循环长度为整小节、BPM 与策划一致；连续二十遍无咔哒、接缝无可闻断层；每层单独播放成立且相位对齐；层数不超过四层；切换淡入淡出在 0.5 到 2 秒；状态间响度差不超过 2 LU；导出格式与采样率符合引擎要求；授权覆盖游戏本体与后续更新。再用十分钟的试玩记录检查是否有延迟、断音或状态卡住；任何一项不满足就回到对应步骤，而不是在成品上继续叠加效果。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:tempo]]、[[glossary:reverb]]。
 :::
 
 ::: en
@@ -124,4 +132,8 @@ An exploration scene uses four layers: kick and bass, pad, plucks and light perc
 ## Exercise and acceptance criteria
 
 Build an eight-bar loop, split it into three layers and define two states in middleware. Pass when the loop is a whole number of bars at the agreed tempo; twenty passes produce no click; every layer stands alone and stays phase-aligned; there are no more than four layers; transitions fade over 0.5 to 2 seconds; states differ by no more than 2 LU; exported format and rate match the engine; and the licence covers the game and later updates. Then run a ten-minute play session and check for latency, dropouts or stuck states. If any item fails, return to the corresponding step instead of stacking more effects on the finished mix.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:tempo]], [[glossary:reverb]].
 :::

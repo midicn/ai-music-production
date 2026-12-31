@@ -21,8 +21,11 @@ instances:
 sources:
   - Adler, Samuel，The Study of Orchestration（Norton）— 音色与角色分配章节核对，未引用
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Orchestration".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Timbre%20as%20Drama · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +88,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：给三个角色各选一件乐器与一条音区带，画出频段是否重叠。验收：任意两条带不重叠。练习二：把同一条四小节旋律写两版，一版只换音色，一版只改旋律，听后说出哪版还认得出是同一个人。验收：判断与角色的音色设定一致。练习三：听一段换色频繁的录音，列出换色点是否落在句法边界。验收：能指出至少一处句中换色并给出修正位置。三项全过，你就能把戏剧性写成可核查的分配表。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:register]]、[[period:romantic]]。
 :::
 
 ::: en
@@ -148,4 +155,8 @@ Case one, In the Steppes of Central Asia: the English horn states the theme befo
 ## Exercises and acceptance criteria
 
 Exercise one: give three characters an instrument and a register band each, and draw whether bands overlap. Pass: no two bands overlap. Exercise two: write the same four-bar melody twice, changing only colour in one and only melody in the other, and say which still reads as the same person. Pass: your answer matches the colour setting. Exercise three: hear a colour-heavy passage and check whether changes fall on phrase boundaries. Pass: you name at least one mid-phrase change and its corrected position. Pass all three and you can write drama as a checkable allocation table.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:register]], [[period:romantic]].
 :::

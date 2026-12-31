@@ -24,6 +24,10 @@ sources:
   - 块大小与欠载的关系；音频接口与宿主公开文档是主要依据。
   - Pohlmann, Principles of Digital Audio, real-time processing sections.
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

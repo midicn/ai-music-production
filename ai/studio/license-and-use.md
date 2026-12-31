@@ -23,6 +23,10 @@ sources:
 updated: "2026-12-31"
 example_mode: "references"
 example_basis: "许可名称、条件、营收门槛与署名词来自 music-studio/models/model-registry.json、visual-tools-registry.json 及 licenses/ 目录内的官方许可快照（音频 2026-12-29 抓取、2026-12-30 核对；视觉/工具 2026-12-31 补齐）。"
+reviewed_on: 2026-12-31
+next_review: 2027-06-29
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -100,6 +104,9 @@ AI 音乐工坊只用本地模型，但“本地跑”不等于“随便用”�
 - [署名与披露](../../attribution-and-disclosure/)：给出可复制的署名模板与 AI 披露写法。
 - [本地 AI 音乐模型横评（2026-12）](../../local-music-model-bench-2026-12/)：模型选型与实测表现；本页与[工坊首页](../)解释这些模型在素材库里的使用条件。
 
+## 相关条目
+
+进一步对照：[[glossary:sync-license]]、[[glossary:mastering]]。
 :::
 
 ::: en
@@ -177,4 +184,7 @@ The status is not permanent: after a licence review confirms credits and downloa
 - [Attribution and disclosure](../../attribution-and-disclosure/): copyable credit templates and AI disclosure wording.
 - [Local AI Music Model Benchmark (Dec 2026)](../../local-music-model-bench-2026-12/): model selection and measured performance; this page and the [studio home](../) explain how those models may be used in the asset library.
 
+## Related entries
+
+See also: [[glossary:sync-license]], [[glossary:mastering]].
 :::

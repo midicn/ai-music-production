@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论生成任务的资源与环境影响，需要依据能耗研究和实际任务测量记录；音乐时长或编制试听不能代替硬件功耗、运行时间和碳强度数据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh

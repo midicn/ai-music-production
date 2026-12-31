@@ -21,8 +21,11 @@ instances:
 sources:
   - MIDI 1.0 规范的通道消息与端口概念，对照 MMA 公开规范整理。
   - GM 对第 10 通道的鼓组约定（通用 MIDI 规范）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=MIDI%20Channels%20and%20Ports · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -111,6 +114,10 @@ updated: 2026-12-18
 练习三：在两个端口上配置相同通道号，分别回放确认互不干扰。验收标准是你能在工程里指出端口与通道组合，并说明为什么同号通道在不同端口上不冲突。
 
 完成这三步后，你应该能把轨道、通道与端口分开核查，并解释通道不够时该拆端口而不是共用。做不到时，回到排查表按顺序重来。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[glossary:daw]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -200,4 +207,8 @@ Exercise two: create two tracks on one channel, push CC7 to hear the crosstalk, 
 Exercise three: configure the same channel number on two ports and play each separately. You pass when you can point to the port-and-channel pair in the project and explain why the same number on different ports does not collide.
 
 After these three, you should separate track, channel and port when checking a project and explain why a full set of channels calls for another port rather than sharing. If you cannot, go back to the check table in order.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[glossary:daw]], [[instrument:drum-kit]].
 :::

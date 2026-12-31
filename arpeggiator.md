@@ -21,8 +21,11 @@ instances:
 sources:
   - 琶音器的排序模式与门限参数，对照合成器与音序软件说明整理。
   - 实时琶音与手写琶音的差别（键盘演奏惯例）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Arpeggiator · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +89,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：按住同一个和弦，分别用上行、下行、上下行三种模式各走一遍，写出音序。验收：能说出三种模式在端点上的差别，而不是只说"方向不同"。练习二：只改门限，做出有呼吸与铺底两种听感，写出门限区间。验收：能指出是哪一处设置让音型连成一片。练习三：用 latch 开与关各录一小节，比较现场换和弦的可行性。验收：能说明 latch 适合什么场合、不适合什么场合。练习四：把琶音器输出录成 MIDI，停掉琶音器后改一个重音再听。验收：能说明输出只是一串音符，可改性来自落盘。四项全过，才说明你能把琶音器当成可核查的工具，而不是一个固定音效。
+
+## 相关条目
+
+进一步对照：[[glossary:arpeggio]]、[[instrument:sequencer]]、[[glossary:midi-protocol]]。
 :::
 
 ::: en
@@ -149,4 +156,8 @@ Case one, the C major prelude from Book One of the Well-Tempered Clavier: the wh
 
 ## Exercises and acceptance criteria
 Exercise one: hold one chord and run up, down and up-down patterns once each, writing out the note order. Pass: you can state how the three differ at the endpoints, not merely that "direction differs". Exercise two: change only the gate and make a breathing version and a pad version, writing down the gate range. Pass: you can name which setting fused the figure. Exercise three: record one bar with latch on and one with it off and compare live chord changes. Pass: you can say which situations suit latch and which do not. Exercise four: record the arpeggiator output to MIDI, stop it, edit one accent and listen again. Pass: you can explain that the output is just a string of notes and that editability comes from recording. Pass all four and you can treat an arpeggiator as a checkable tool rather than a fixed effect.
+
+## Related entries
+
+See also: [[glossary:arpeggio]], [[instrument:sequencer]], [[glossary:midi-protocol]].
 :::

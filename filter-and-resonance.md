@@ -22,8 +22,11 @@ instances:
 sources:
   - Gordon Reid, Sound On Sound Synth Secrets.
   - Udo Zölzer, DAFX.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Filters%20and%20Resonance · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -93,6 +96,10 @@ updated: 2026-12-18
 练习三：找两层叠起来变薄的预设，只改斜率与截止去修正。验收标准是能说明相位抵消与单纯音色调别的区别，并给出修正后的一句听感对比。
 
 练习四：固定截止位置不动，只把共振从零推到你能接受的最高点，写下某个音开始突出的位置。验收标准是能说明共振抬的是截止附近而不是整个频谱，并给出一句回听方法。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[instrument:minimoog]]、[[instrument:moog-modular]]、[[period:modern]]。
 :::
 
 ::: en
@@ -163,4 +170,8 @@ Exercise two: on oga-000286 raise resonance from zero to too high and note the m
 Exercise three: find a preset whose layers thin out and fix it by changing slope and cutoff only. The acceptance criterion is explaining phase cancellation versus plain tone colour, plus one sentence of comparison after the fix.
 
 Exercise four: hold the cutoff fixed and raise resonance from zero only as far as you can accept, noting where one note starts to stand out. The acceptance criterion is saying that resonance lifts the region near the cutoff rather than the whole spectrum, plus one way to re-listen.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[instrument:minimoog]], [[instrument:moog-modular]], [[period:modern]].
 :::

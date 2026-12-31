@@ -21,8 +21,11 @@ instances:
 sources:
   - Owsinski, Bobby，The Mixing Engineer's Handbook（Cengage）— 混音常见问题章节核对，未引用
   - Katz, Bob，Mastering Audio（Focal Press）— 单声道检查与动态判断章节核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Hearing%20Common%20Mix%20Mistakes · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +87,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 验收按下面的清单逐条勾，能稳定复述才算掌握。第一，听到一段混音，能在三十秒内说出症状属于四类里的哪一类，并说出至少一个可能成因。第二，能用旁通或静音做一个动作，让症状按预期变化；若做了三个动作症状都没变，说明分类错了，退回第一步。第三，能在响度匹配的前提下，和参考曲比较后指出一处真实差异，而不是一句整体更好。第四，能完成一次单声道折叠，并解释关闭一只音箱为什么不等价。第五，能说出至少一种改编曲优于改插件的情形。第六，能解释为什么频谱上的坑不必填平。六项里能独立做到五项，就可以把这套流程用到自己的工程里；做不到的部分，回到对应的那一节重读。
+
+## 相关条目
+
+进一步对照：[[glossary:mixdown]]、[[glossary:phase-check]]、[[glossary:headroom]]。
 :::
 
 ::: en
@@ -145,4 +152,8 @@ That loud is good — loudness fools the ear, and no comparison counts until lev
 ## Practice and acceptance criteria
 
 Tick the list below; knowing it means being able to do it. One: hear a passage and name its symptom within thirty seconds, with at least one plausible cause. Two: perform one bypass or mute that changes the symptom as predicted; if three actions change nothing, reclassify and start over. Three: compare with a loudness-matched reference and point to one concrete difference, not a vague overall improvement. Four: do a mono fold-down and explain why switching off one speaker is not equivalent. Five: describe a case where changing the arrangement beats changing a plug-in. Six: explain why a gap in a spectrum display does not need filling. Manage four of the six independently and the routine is ready for your own sessions; revisit the relevant section for the rest.
+
+## Related entries
+
+See also: [[glossary:mixdown]], [[glossary:phase-check]], [[glossary:headroom]].
 :::

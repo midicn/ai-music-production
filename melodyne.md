@@ -30,8 +30,11 @@ instances:
 sources:
   - Celemony 官方产品页的音符编辑、多声部识别与 ARA 说明，参考公开资料。
   - 音频转 MIDI 与共振峰编辑的常见做法；编辑惯例是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Melodyne%20%28Pitch%20and%20Timing%20Editing%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -113,6 +116,10 @@ Auto-Tune 更适合实时与快速修音；ReVoice Pro 擅长对白与双轨对�
 ```audiolab
 {"type":"instrument","gm":"Flute","synth":"blown","phrase":["D4","E4","F4","A4","G4","F4","D4"],"label":"一条待拆音符的旋律","label_en":"A line to split into notes","hint":"先听每个音的起音，再想时值拉伸后气口会落在哪里","hint_en":"Hear each onset first, then imagine where the breath lands after timing is stretched"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:pitch]]、[[instrument:voice]]、[[instrument:popular-voice]]。
 :::
 
 ::: en
@@ -195,4 +202,8 @@ Judge actions, not claims. One: say how a note object differs from a waveform sl
 ```audiolab
 {"type":"instrument","gm":"Flute","synth":"blown","phrase":["D4","E4","F4","A4","G4","F4","D4"],"label":"一条待拆音符的旋律","label_en":"A line to split into notes","hint":"先听每个音的起音，再想时值拉伸后气口会落在哪里","hint_en":"Hear each onset first, then imagine where the breath lands after timing is stretched"}
 ```
+
+## Related entries
+
+See also: [[glossary:pitch]], [[instrument:voice]], [[instrument:popular-voice]].
 :::

@@ -23,6 +23,10 @@ sources:
   - 通用 MIDI 规范对打击通道与键号的映射（MMA 公开规范）。
   - 本库鼓轨的键号统计，由本地 SMF 解析脚本核对，数值随文件而定
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -90,6 +94,10 @@ GM 把第十通道固定为鼓组，键号三十五到八十一各对应一件�
 ## 练习与验收标准
 
 练习一：写一条四小节鼓型，用三十六、三十八、四十二、四十六，并在谱边标数值键号。验收：四键顺序与本页 audiolab 一致。练习二：在两套音源上播放同一条鼓轨，列出行为差异。验收：至少指出止音与力度层各一项。练习三：拿到一条含键号二十二的鼓轨，写出迁移到 GM 的起点方案。验收：能说明为什么它不在标准表内。三项全过，你就能把鼓轨当作一张可核查的映射表。
+
+## 相关条目
+
+进一步对照：[[instrument:drum-kit]]、[[glossary:midi-protocol]]、[[glossary:velocity]]。
 :::
 
 ::: en
@@ -157,4 +165,8 @@ Case one, a drum track with closed hat 42 struck 128 times, where kick 36 and sn
 ## Exercises and acceptance criteria
 
 Exercise one: write a four-bar pattern using 36, 38, 42 and 46 with numeric keys at the edge of the score. Pass: the key order matches the audiolab. Exercise two: play the same drum track on two instruments and list behavioural differences. Pass: you name at least choking and velocity layers. Exercise three: take a track containing key 22 and write a starting plan to migrate it to GM. Pass: you can say why it is outside the standard table. Pass all three and you can read a drum track as a checkable map.
+
+## Related entries
+
+See also: [[instrument:drum-kit]], [[glossary:midi-protocol]], [[glossary:velocity]].
 :::

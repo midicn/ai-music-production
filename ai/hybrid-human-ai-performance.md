@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论真人演奏与生成声部的时间衔接，需要核对实际速度图、音符与演奏录音；固定播放某条 MIDI 无法证明跟随演奏或同步成功，因此用可复算的操作步骤与自绘图说明，不以曲目试听或合成音作证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -77,6 +81,10 @@ example_basis: "本页讨论真人演奏与生成声部的时间衔接，需要�
 ## 练习与验收标准
 
 录一条三十到六十秒、不带节拍器的独奏，提取速度图，让生成声部跟随，交付参考录音、速度图、对齐前后对照与演奏者试听结论。验收标准是：明确写出谁定拍；速度图保留段落伸缩；先重音后音符对齐；真人十到三十毫秒的提前与延后被保留；生成声部低三到六分贝且共用同一混响；演奏者没有「被拖着走」的感觉；没有用压缩或延迟掩盖时间错误。做到这些，合奏才真的在一起。
+
+## 相关条目
+
+进一步对照：[[glossary:rubato]]、[[glossary:tempo]]、[[glossary:dynamics]]。
 :::
 
 ::: en
@@ -135,4 +143,8 @@ Record tool capability in three categories: official statements come from DAW an
 ## Exercise and acceptance criteria
 
 Record a thirty-to-sixty-second click-free solo, extract a tempo map, and make the generated part follow it. Submit the reference take, the map, a before-and-after alignment and the player's listening verdict. Pass when you state who sets the pace; the map preserves section-level stretch; accents precede note onsets; ten to thirty milliseconds of push and drag survive; the generated part sits three to six decibels lower in one shared reverb; the player never feels dragged; and no compression or delay hides a timing error. Then the ensemble really sits together.
+
+## Related entries
+
+See also: [[glossary:rubato]], [[glossary:tempo]], [[glossary:dynamics]].
 :::

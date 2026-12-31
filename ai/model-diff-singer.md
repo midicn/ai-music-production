@@ -29,6 +29,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "DiffSinger 的声库、分支与许可必须按官方仓库和版本记录核验；合成合唱试听只代表旋律，无法证明音素推理、声库权属或训练同意，故本页用可查资料与操作步骤说明。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +90,10 @@ example_basis: "DiffSinger 的声库、分支与许可必须按官方仓库和�
 ## 练习与验收标准
 
 练习：选一句四到八秒的自有歌词，固定一个分支与声库版本，跑两次，一次原样，一次只改一个控制参数。交付一张版本记录表、两份干声和一页授权清单。验收标准是：版本可追溯到提交号；两次差异能用单变量解释；声库许可与演唱者同意各有证据；不把社区声库音色当作可商用许可；所有易变事实都带核验日。做到这些，你判断的是可复现的流水线，而不是一段听起来像歌的音频。
+
+## 相关条目
+
+进一步对照：[[instrument:voice]]、[[glossary:pitch]]、[[glossary:vibrato]]。
 :::
 
 ::: en
@@ -143,4 +151,8 @@ Finish one or two short lines before scaling to a thirty-to-sixty-second passage
 ## Exercise and acceptance criteria
 
 Exercise: choose a four-to-eight-second original lyric, pin one fork and one voice version, and run twice, once unchanged and once with a single control parameter altered. Submit a version record, two dry renders and a one-page permissions list. Pass when the version traces to a commit hash, the difference is explained by one variable, both voice licence and performer consent have evidence, a community timbre is never treated as a commercial licence, and every volatile fact carries a verification date. You are then judging a reproducible pipeline, not a piece of audio that merely sounds like a song.
+
+## Related entries
+
+See also: [[instrument:voice]], [[glossary:pitch]], [[glossary:vibrato]].
 :::

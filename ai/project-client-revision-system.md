@@ -27,6 +27,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "改稿要靠版本键、签收记录与可回退工程来证明哪一轮被接受；重复播放同一条成品无法说明改动范围、确认归属或回退路径，因此本页用可核查的版本流程与清单作依据。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -81,6 +85,10 @@ example_basis: "改稿要靠版本键、签收记录与可回退工程来证明�
 ## 练习与验收标准
 
 选一段你做过的三十秒素材，设一个两轮修改的练习范围，按本页流程从 v1.0 走到 v1.2，再人为提出一个第三轮请求。交给一位没参与的人，让对方只凭记录回答三件事：每一轮改了什么、哪一轮被签收、如何取回 v1.0。验收标准是每轮目录含七个音频加 readme 与授权说明共九个文件，命名与清单逐项对上；采样率为 48 kHz、24 bit，响度为 -16 LUFS 正负 0.5、真峰值不高于 -1 dBTP，分轨相加与母版差不超过 0.1 dB；每轮记录含意见原文、时间码、改动、版本键、执行人、签收人与日期；签收版与归档版本键一致；旧版可原样重开且校验值可复核。对方若需要问你才能回答，说明版本系统还没通过。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:lufs]]、[[glossary:true-peak]]、[[glossary:master-rights]]。
 :::
 
 ::: en
@@ -135,4 +143,8 @@ Version v1.0 was delivered on 2026-11-03: a thirty-second master, a backing, fou
 ## Exercise and acceptance criteria
 
 Pick a thirty-second piece you made, set a two-round scope, and follow this page from v1.0 to v1.2, then introduce a third-round request deliberately. Hand it to someone who did not make it and ask them to answer, using only the records, what changed in each round, which round was signed, and how to retrieve v1.0. Pass when each round's directory holds seven audio files plus a readme and a rights note for nine files, names match the list item by item, sample rate is 48 kHz at 24 bit, loudness is -16 LUFS plus or minus 0.5 with true peak no higher than -1 dBTP, stems sum to the master within 0.1 dB, every record holds the original note, time code, change, version key, executor, sign-off person and date, the signed version matches the archive key, and old versions reopen with a verifiable checksum. Any question back to you means the revision system has not passed.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:lufs]], [[glossary:true-peak]], [[glossary:master-rights]].
 :::

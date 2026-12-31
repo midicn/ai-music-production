@@ -24,7 +24,6 @@ sources:
   - 厂商公开的产品说明、授权方式与插件格式（2026-10 复核）。
   - 播放列表、总线与工程交换的功能范围——依据来自官方文档与录音工程教材。
   - AAF 与 OMF 的交换范围，对照后期流程文档整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Pro%20Tools · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
 tool_kind: daw
 tool_vendor: Avid
@@ -33,6 +32,10 @@ tool_platforms: [macOS, Windows]
 tool_price: 订阅
 tool_jobs: [录音, 剪辑, 混音, 工程交换, 影视后期]
 tool_verified: 2026-10-30
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -111,6 +114,10 @@ tool_verified: 2026-10-30
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q q q","bpm":120,"label":"录音棚的参考点击","label_en":"A studio reference click at 120 BPM","hint":"先听四拍是否稳，再想乐手跟着它进棚时该听到什么","hint_en":"Hear whether the four beats hold, then imagine what a player needs in the phones"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:stems]]、[[glossary:mixdown]]。
 :::
 
 ::: en
@@ -190,4 +197,8 @@ Judge actions, not claims. One: say how playlists relate to comping. Two: comp a
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q q q","bpm":120,"label":"录音棚的参考点击","label_en":"A studio reference click at 120 BPM","hint":"先听四拍是否稳，再想乐手跟着它进棚时该听到什么","hint_en":"Hear whether the four beats hold, then imagine what a player needs in the phones"}
 ```
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:stems]], [[glossary:mixdown]].
 :::

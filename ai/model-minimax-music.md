@@ -25,6 +25,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页介绍MiniMax音乐服务，需要核对模型版本、API账户开放范围与部署路线；普通MIDI不是服务输出，也不能证明当前接口可向新用户开放或实际生成规格。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +88,10 @@ example_basis: "本页介绍MiniMax音乐服务，需要核对模型版本、API
 ## 练习与验收标准
 
 用一段有权使用的歌词，在上述三条路线中选一条做一次短样验收，交付需求单、参数记录、逐句核对表与文件属性表。验收标准是：路线与账号权限对应；写明实际模型标识与核验日；逐句问题有时间点；分轨或 MIDI 逐文件核验；原始返回与交付文件分开归档；权利与隐私按当前条款记录，不写永久承诺。做到这些，你比较的才是当前可用入口，而不是旧教程里的默认假设。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:tempo]]、[[instrument:polysynth]]。
 :::
 
 ::: en
@@ -143,4 +151,8 @@ A thirty-second Chinese pop sample uses Chinese lyrics. First confirm the accoun
 ## Exercise and acceptance criteria
 
 Using lyrics you are allowed to use, run one short-sample acceptance on one of the three routes. Submit the brief, parameter record, line-by-line check and file properties. Pass when the route matches account eligibility; the actual model identifier and verification date are written down; each line problem has a time point; stems or MIDI are checked file by file; original responses and delivery files are archived separately; and rights and privacy follow current terms with no permanent promises. Then you are comparing the entry actually available today, not the default assumption in an old tutorial.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:tempo]], [[instrument:polysynth]].
 :::

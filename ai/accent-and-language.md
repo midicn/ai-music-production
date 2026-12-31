@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论合成人声的语种、口音与音素时序，应核对具体声库与发音编辑说明；普通 MIDI 不含演唱歌词，试听一段旋律不能证明口音或语言可懂度，因此以可核查资料、操作步骤与自绘图为证据，不把语法判断寄托在合成音上。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -77,6 +81,10 @@ example_basis: "本页讨论合成人声的语种、口音与音素时序，应�
 ## 练习与验收标准
 
 选一句含至少两种语言的歌词，按上面七步做一次审听，交付原文标注、两位听者的圈错记录、错误归类和一张返工表。验收标准是：语言与变体写明；伴奏已降到最低；错误归到音素、重音或节奏三类之一；每次只改一个变量；母语者复听通过才留用；未覆盖的变体明确交真人；工具版本与核验日有记录。相关路线对比见[保留人味](../preserving-human-expression/)与[人声修音](../vocal-tuning-ai/)。做到这些，你判断的是可懂度，不是音色偏好。
+
+## 相关条目
+
+进一步对照：[[instrument:voice]]、[[glossary:timbre]]、[[glossary:legato]]。
 :::
 
 ::: en
@@ -135,4 +143,8 @@ A thirty-second demo joins an English verse to a French bridge. With the backing
 ## Exercise and acceptance criteria
 
 Pick a line with at least two languages and run the seven steps once. Submit the marked source text, two listeners' error marks, a classification and a rework table. Pass when the language and variety are written down; the backing was lowered; each error is classed as phoneme, stress or rhythm; one variable changed per pass; native re-review approves before reuse; uncovered varieties are explicitly assigned to a human; and the tool version and verification date are recorded. Compare routes in [preserving human expression](../preserving-human-expression/) and [vocal tuning](../vocal-tuning-ai/). Then you are judging intelligibility, not timbre preference.
+
+## Related entries
+
+See also: [[instrument:voice]], [[glossary:timbre]], [[glossary:legato]].
 :::

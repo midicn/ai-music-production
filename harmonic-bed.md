@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Accompaniment（Oxford University Press），用于核对伴奏织体与和声背景
   - Walter Piston, Harmony, 5th ed.（W. W. Norton, 1987），用于核对和弦连接与声部保持
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Harmonic%20Bed · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -94,6 +97,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 写一段八小节旋律，配一版铺底，分别试每小节换与每两小节换，再做一次减法测试。验收标准：铺底与旋律不同时换音；内声部以级进为主；频段避开中高频敏感区；静音铺底后旋律确实失去支撑；静音旋律后铺底不喧宾夺主。若某项失败，先改换和弦时机与音区，再改音色。练习测的是主次判断，不是音色选择。
+
+## 相关条目
+
+进一步对照：[[glossary:voicing]]、[[glossary:close-position]]、[[glossary:texture]]、[[instrument:organ]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ Four passes. Pass one, timing: when do chords change, per bar or per two bars, a
 ## Exercises and acceptance criteria
 
 Write eight bars of melody with a bed, try changing chords per bar and per two bars, then do a subtraction test. Acceptance criteria: bed and melody never change together; inner parts mostly stepwise; register avoids the sensitive upper-mid; muting the bed costs the melody support; muting the melody does not make the bed the lead. If any item fails, fix chord timing and register before changing the sound. The exercise tests judgement of hierarchy, not sound selection.
+
+## Related entries
+
+See also: [[glossary:voicing]], [[glossary:close-position]], [[glossary:texture]], [[instrument:organ]].
 :::

@@ -22,8 +22,11 @@ instances:
 sources:
   - Everest, F. Alton，Master Handbook of Acoustics（McGraw-Hill）— 相位与梳状滤波章节核对，未引用
   - Howard, David M. & Angus, Jamie，Acoustics and Psychoacoustics（Focal Press）— 延迟与听觉章节核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Phase%20and%20Delay · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -92,6 +95,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：用 pdmx-000237 做零延迟与 1 毫秒延迟的等增益求和。验收：能说出第一处抵消在 500 赫兹附近、梳齿间隔 1000 赫兹，并解释它来自公式。练习二：在 essen-000517 上分别做极性反转与延迟对照。验收：能说明极性翻转是乘以负一、延迟是频率相关的相位变化，两者不能互换。练习三：移动一支话筒几厘米，听音色是否变空。验收：能用每米约 2.9 毫秒解释变化，而不是只说位置变了。练习四：在 mutopia-000497 上固定音色与声部，只改变一路延迟。验收：能区分目标空间与意外空洞，并说明为什么测量、路由与目标音色要一起考虑。四项全过，才说明你能把相位与延迟当成可核查的判断。
+
+## 相关条目
+
+进一步对照：[[glossary:phase]]、[[glossary:comb-filtering]]、[[glossary:delay]]、[[glossary:monitoring]]。
 :::
 
 ::: en
@@ -161,4 +168,8 @@ Case one, pdmx-000237, where one audio source can be rendered and duplicated to 
 ## Exercises and acceptance criteria
 
 Exercise one: sum pdmx-000237 at equal gain with zero delay and with 1 ms delay. Pass: you can say the first null sits near 500 Hz with teeth 1000 Hz apart and explain that this comes from the formula. Exercise two: make separate polarity and delay comparisons on essen-000517. Pass: you can say inversion multiplies by minus one while delay is frequency-dependent phase, and that the two are not interchangeable. Exercise three: move one mic a few centimetres and hear whether the tone hollows. Pass: you can explain the change with roughly 2.9 ms per metre rather than just saying the position changed. Exercise four: on mutopia-000497, fix timbre and parts and change only one path's delay. Pass: you can tell intended space from an accidental hole and explain why measurement, routing and target sound must be considered together. Pass all four and you can treat phase and delay as a checkable judgement.
+
+## Related entries
+
+See also: [[glossary:phase]], [[glossary:comb-filtering]], [[glossary:delay]], [[glossary:monitoring]].
 :::

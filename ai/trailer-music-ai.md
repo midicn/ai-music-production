@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "预告片音乐须按锁定画面的 hit point 表、版本时长与投放响度规格验收，三段结构并非普遍规则；脱离画面的音乐播放无法证明落点或短版交付合格。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -88,6 +92,10 @@ example_basis: "预告片音乐须按锁定画面的 hit point 表、版本时�
 ## 练习与验收标准
 
 选一段三十秒带切点的画面，自制一张 hit point 表，用生成素材做一版配乐并交付 30 秒与 15 秒两个版本。交付落点表、能量曲线截图、响度记录与两版文件。验收标准是：每个重音在切点前一到两帧；爆发前有留白；片名处干净终止；对白段中频有避让记录；短版切点可复述且动机完整；响度按客户规格实测达标。做到这些，你交付的是对得上画面的配乐，而不是一段听起来很燃的音频。
+
+## 相关条目
+
+进一步对照：[[glossary:sync-license]]、[[glossary:cue]]。
 :::
 
 ::: en
@@ -157,4 +165,8 @@ Generated material serves as an element library, while the final structure is de
 ## Exercise and acceptance criteria
 
 Choose thirty seconds of picture with cuts, make your own hit point sheet, score one version from generated material and deliver 30-second and 15-second versions. Submit the hit point sheet, energy-curve screenshots, loudness record and both files. Pass when every accent lands one or two frames before its cut; silence precedes the drop; the title has a clean cadence; the dialogue section has a documented midrange duck; cutdown edit points are explainable with an intact motif; and loudness meets the client spec in measurement. Then you deliver music that fits picture, not just an exciting audio file.
+
+## Related entries
+
+See also: [[glossary:sync-license]], [[glossary:cue]].
 :::

@@ -22,8 +22,11 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, midrange and vocal clarity.
   - David Gibson, The Art of Mixing, midrange density and listener fatigue.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Midrange%20Is%20the%20Battlefield · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +90,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：取一段人声加伴奏素材，在低音量下判断可懂度，再对竞争声部做窄带小幅衰减，记录变化。练习二：对同一素材分别做宽浅与窄深两种衰减，听哪一种把乐器掏空。练习三：用一段节奏组素材做十秒与十分钟两种聆听，记录疲劳出现的位置。验收标准是：能说明八百到五千赫兹为何是信息区；能区分刺与清楚、厚与有力量；能描述先定主角再处理竞争者的顺序；看到中频越满越有力量的说法时，能指出主次分明这个前提。四项都做到，这一节就算读完。
+
+## 相关条目
+
+进一步对照：[[glossary:eq]]、[[glossary:compressor]]、[[instrument:voice]]、[[period:contemporary]]。
 :::
 
 ::: en
@@ -150,4 +157,8 @@ That the midrange is just nasality and should be cut away; that brighter highs m
 ## Practice and acceptance criteria
 
 Practice one: take a vocal plus accompaniment passage, judge intelligibility at low volume, make narrow small cuts to the competitor and record the change. Practice two: apply a wide shallow cut and a narrow deep cut to the same material and hear which one hollows the instrument. Practice three: use a rhythm section for ten-second and ten-minute listens and note where fatigue appears. Acceptance: you can say why eight hundred to five thousand hertz carries information; you can tell sharpness from clarity and thickness from strength; you can describe the order of owner first, competitors second; and when someone claims a fuller middle is more powerful, you can name clear hierarchy as the missing premise. All four mean this section is done.
+
+## Related entries
+
+See also: [[glossary:eq]], [[glossary:compressor]], [[instrument:voice]], [[period:contemporary]].
 :::

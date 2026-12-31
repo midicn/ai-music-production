@@ -21,8 +21,11 @@ instances:
 sources:
   - 噪声暴露的时长与声压级关系，参考职业听力保护惯例。
   - 监听电平与休息间隔的做法；录音与混音教学惯例是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ear%20Protection%20and%20Monitoring%20Hygiene · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -88,6 +91,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：用声级计把监听电平固定下来，并写出混音与录音各自的起点设置。验收：能说明为什么不能靠感觉。练习二：记录一次三小时监听，按小时休息并比较前后判断。验收：能说清固定电平让判断可比。练习三：在连续强奏前后各听一次正常谈话。验收：能指出疲劳的听觉信号，并决定停止工作。练习四：用低音量复核一段混音，确认细节是否还在。验收：能说明小声更能听出平衡，并给出当天的时长记录。四项全过，才说明你能把监听卫生当成可核查的工作习惯。
+
+## 相关条目
+
+进一步对照：[[glossary:monitoring]]、[[glossary:headphone-mix]]、[[glossary:loudness-war]]。
 :::
 
 ::: en
@@ -153,4 +160,8 @@ Case one, the loud opening of a symphony: it suits judging dynamic headroom at o
 
 ## Exercises and acceptance criteria
 Exercise one: fix monitoring level with a meter and write the starting setting for mixing and tracking. Pass: you can say why feeling is not enough. Exercise two: log a three-hour session with hourly breaks and compare judgement before and after. Pass: you can explain why a fixed level makes decisions comparable. Exercise three: listen to normal conversation before and after continuous loud playing. Pass: you can name the audible sign of fatigue and decide to stop. Exercise four: recheck a mix at low volume and confirm detail remains. Pass: you can say quiet monitoring reveals balance and provide the day's duration record. Pass all four and you can treat monitoring hygiene as a checkable work habit.
+
+## Related entries
+
+See also: [[glossary:monitoring]], [[glossary:headphone-mix]], [[glossary:loudness-war]].
 :::

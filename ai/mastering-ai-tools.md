@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论自动母带助手的工作方式与人工审查，需核对官方功能说明、处理前后对照与响度测量口径；固定曲目试听或浏览器合成音不是助手输出，无法评价建议或音质，因此以可核查资料与自绘图为证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -70,6 +74,10 @@ example_basis: "本页讨论自动母带助手的工作方式与人工审查，�
 ## 练习与验收标准
 
 选一条小样和一条宽动态曲目，各跑一次自动母带，交付未处理版、两到三个候选、一张等响对照表和一份采用或退回的结论。验收标准是：混音平衡且留有余量；目标响度写明场景与数值；候选一次只改一个主变量；处理前后在等响条件下比较；动态段落有明确听感记录；退回时写明改目标还是转人工；工具名称、版本与当时条款已记录。做到这些，工具给出的是可挑选的候选，而不是替你做完决定。
+
+## 相关条目
+
+进一步对照：[[glossary:lufs]]、[[glossary:headroom]]、[[glossary:compressor]]。
 :::
 
 ::: en
@@ -121,4 +129,8 @@ The same tool with the same settings processes two pieces. The first is a demo w
 ## Exercise and acceptance criteria
 
 Take one demo and one wide-dynamic piece, run each through automated mastering, and submit the unprocessed version, two or three candidates, a level-matched comparison table and an accept-or-reject conclusion. Pass when the mix is balanced with headroom; the loudness target names its context and value; each candidate changes one main variable; before and after are compared at matched level; dynamic passages have explicit listening notes; a rejection states whether the target changed or the job moved to human mastering; and the tool name, version and applicable terms are recorded. Then the tool produces candidates to choose from rather than making the decision for you.
+
+## Related entries
+
+See also: [[glossary:lufs]], [[glossary:headroom]], [[glossary:compressor]].
 :::

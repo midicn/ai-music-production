@@ -21,8 +21,11 @@ instances:
 sources:
   - MIDI 1.0 规范对物理层、串行速率与消息格式的定义——依据来自 MMA 公开规范。
   - 1983 年规范发布前后的行业协作背景，对照公开技术史料整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=How%20MIDI%20Began · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -83,6 +86,10 @@ MIDI 不是音频，线里没有声音。MIDI 文件也不是波形文件。1983
 ## 练习与验收标准：怎么听出来、哪里容易错
 
 练习从接线开始：按 OUT 对 IN 接两台设备，只发音符消息，确认响应后再加时钟与控制器；每加一种消息都重听一次，记录哪一步开始出问题。第二步是换音源：拿同一份演奏数据换一台音源，说出哪些没变、哪些变了，并把「动作」与「声音」分列。验收标准写具体：能解释 31250 比特每秒与三字节消息的关系，能说出最高位怎样区分状态与数据，能说明 16 个通道是地址而非线数。哪里容易错，就错在把协议当音质、把通道当线、把新版当另起炉灶；这三点说清，本条即达标。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[glossary:synthesizer]]、[[period:contemporary]]。
 :::
 
 ::: en
@@ -143,4 +150,8 @@ Work by symptom: wiring and clock first, message type second.
 ## Exercises and acceptance: how to hear it and where it goes wrong
 
 Start with wiring: connect two devices OUT to IN, send notes only, confirm response, then add clock and controllers, listening after each addition and recording where trouble starts. Next, change sources with the same performance data and say what stayed and what changed, listing "action" and "sound" separately. Acceptance is concrete: you can explain 31,250 bits per second against a three-byte message, say how the top bit separates status from data, and state that sixteen channels are addresses, not wires. The places to go wrong are treating protocol as sound quality, channels as wires, and the new version as a fresh start. Get those three right and this entry is learned.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[glossary:synthesizer]], [[period:contemporary]].
 :::

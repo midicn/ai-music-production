@@ -26,6 +26,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "插件条目要核对修音与母带助手的实际控制范围，并在宿主里比较旁通与处理结果；普通音频播放不能证明插件格式、授权或处理延迟。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -72,6 +76,10 @@ example_basis: "插件条目要核对修音与母带助手的实际控制范围�
 
 ## 练习与验收标准
 选一条人声做一次插件修音并交付原始轨、旁通 A/B 记录、渲染结果与相位检查记录。验收标准是：格式与授权已核对；原始轨保留；A/B 在同电平下比较；实时与离线路径分工明确；渲染后单声道与相位已检查；预设与版本已存档。相关条目见 [盲听测试](../blind-listening-tests/) 与 [调用成本与配额](../ai-api-cost-map/)。
+
+## 相关条目
+
+进一步对照：[[glossary:plugin]]、[[glossary:stems]]、[[glossary:latency]]。
 :::
 
 ::: en
@@ -118,4 +126,8 @@ A vocal is tuned with a plug-in; bypass A/B shows the vibrato flattened and sibi
 
 ## Exercise and acceptance criteria
 Tune one vocal with a plug-in and submit the original track, a bypass A/B record, a render and a phase-check record. Pass when format and authorisation were checked, the original is kept, A/B was compared at matched level, real-time and offline paths are separated, mono and phase were checked after rendering, and presets and versions are archived. See [blind listening tests](../blind-listening-tests/) and [API cost and quotas](../ai-api-cost-map/).
+
+## Related entries
+
+See also: [[glossary:plugin]], [[glossary:stems]], [[glossary:latency]].
 :::

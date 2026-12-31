@@ -21,8 +21,11 @@ instances:
 sources:
   - 接口的通道、话放与监听通路，参考厂商公开规格。
   - 缓冲与延迟的换算关系；数字音频惯例是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Audio%20Interface · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

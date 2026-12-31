@@ -17,6 +17,10 @@ sources:
   - https://www.copyright.gov/ai/
   - https://help.suno.com/en/
 updated: "2026-12-17"
+reviewed_on: 2026-12-17
+next_review: 2027-06-15
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -61,6 +65,11 @@ updated: "2026-12-17"
 
 每课末尾有「本课验收」，做完再进入下一课。不确定从哪开始，就从[第 1 课](../course-l01-what-ai-music-is/)读起；想直接动手，跳到[第 4 课](../course-l04-first-track/)做第一段可验证曲。
 
+
+<!-- section-hubs-20261231 -->
+
+延伸阅读：[146 篇 AI 音乐专题导读索引](../guides/index/)。
+
 :::
 
 ::: en
@@ -104,4 +113,9 @@ This course starts from zero and needs no programming or music theory. The 16 le
 The four stages form one main line. **Stage 1** builds the map: what AI can do, how to choose tools, meeting the models, and making a first verifiable track. **Stage 2** practises prompting and generation control: eight prompt layers, reference division, single-variable iteration and structure control. **Stage 3** moves from generation to a finished product: importing to a DAW, stem mixing, vocals and SFX, mastering and loudness. **Stage 4** handles rights and delivery: the rights map, attribution and contracts, evaluation and delivery — ending with a **capstone** that runs the whole course end to end.
 
 Each lesson ends with a self-check; complete it before moving on. Not sure where to start? Begin with [Lesson 1](../course-l01-what-ai-music-is/); want to get hands-on right away, jump to [Lesson 4](../course-l04-first-track/) for your first verifiable track.
+
+<!-- section-hubs-20261231 -->
+
+Further reading: [index of 146 AI music topic guides](../guides/index/).
+
 :::

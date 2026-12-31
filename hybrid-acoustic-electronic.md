@@ -24,8 +24,11 @@ sources:
   - Buhler, Nevelsteen and Deemer, Hearing the Movies（Oxford University Press）关于混合配乐与音色分层的章节
   - Karen Collins, Game Sound（MIT Press）关于电子与管弦混合编制的章节
   - Curtis Roads, The Computer Music Tutorial（MIT Press）关于合成音色与空间处理的章节
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Hybrid%20Acoustic%20and%20Electronic%20Scoring · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -100,6 +103,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：为一段混合编制列出五角色表，标出每件乐器的主承担者。验收：没有两个角色标在同一件乐器上。练习二：独奏低频组，说出哪件在定义音高。验收：能指出唯一主人并说出让位方案。练习三：撤掉全部合成器听一遍，再撤掉全部真乐器听一遍。验收：两种情形都能说出缺了什么。三项全过，才说明你把混合编制当成了一张可核查的角色表。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:sidechain]]、[[glossary:texture]]、[[instrument:software-synth]]。
 :::
 
 ::: en
@@ -174,4 +181,8 @@ Case one, synth bass plus real bass. Starting point: the synth defines the pitch
 ## Exercises and acceptance criteria
 
 Exercise one: list the five roles for a hybrid passage and mark the owner of each. Pass: no two roles point to the same instrument. Exercise two: solo the low group and name the part defining the pitch. Pass: you identify one owner and a yielding plan. Exercise three: mute all synths, then mute all real instruments, and listen to each. Pass: you can say what is missing in both cases. Pass all three and you are reading a hybrid ensemble as a checkable role table.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:sidechain]], [[glossary:texture]], [[instrument:software-synth]].
 :::

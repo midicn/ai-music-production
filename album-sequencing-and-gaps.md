@@ -21,8 +21,11 @@ instances:
 sources:
   - 专辑曲序、间隔与尾音处理的做法——依据来自唱片制作与母带惯例。
   - 流媒体无缝播放与曲间静音的关系，对照平台播放说明整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Album%20Sequencing%20and%20Gaps · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +89,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：把十首曲目按能量排两版不同的顺序，各连播一遍，写出哪一版有弧线。验收：能指出弧线的起点、高点、落点，而不是只说"好听"。练习二：为一首安静尾奏与一首强收结尾分别设定间隔，并写出为什么两者不同。验收：能说明间隔服务于尾音，而不是统一秒数。练习三：在一首标 attacca 的套曲段落上做出零间隙过渡，再与加了静音的版本比较。验收：能说清哪一种保留了乐句交界。练习四：导出整盘与单曲两个版本并互相核对。验收：能说出两者用途不同、间隙设置已被记录。四项全过，才说明你能把曲序与间隔当成可核查的决定。
+
+## 相关条目
+
+进一步对照：[[glossary:lufs]]、[[glossary:loudness-normalization]]、[[glossary:maximizer]]。
 :::
 
 ::: en
@@ -149,4 +156,8 @@ Case one, the quiet opening of Beethoven's Symphony No. 5 second movement: it su
 
 ## Exercises and acceptance criteria
 Exercise one: order ten tracks in two different sequences, play each through, and write which version has an arc. Pass: you can name the arc's opening, high point and landing rather than only saying "sounds good". Exercise two: set gaps for one quiet ending and one strong ending and explain why they differ. Pass: you can say the gap serves the tail rather than a fixed number. Exercise three: make a zero-gap transition on an attacca passage and compare it with a version that has silence. Pass: you can say which preserves the phrase boundary. Exercise four: export album and single-track versions and cross-check them. Pass: you can explain their different uses and show that gap settings were recorded. Pass all four and you can treat order and gaps as checkable decisions.
+
+## Related entries
+
+See also: [[glossary:lufs]], [[glossary:loudness-normalization]], [[glossary:maximizer]].
 :::

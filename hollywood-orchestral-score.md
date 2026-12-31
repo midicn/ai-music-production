@@ -22,8 +22,11 @@ instances:
 sources:
   - Adler, Samuel，The Study of Orchestration（W. W. Norton）— 铜管与打击乐写法章节核对，未引用
   - Kalinak, Kathryn，Film Music — A Very Short Introduction（Oxford University Press）— 好莱坞配乐风格源流核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Hollywood%20Orchestral%20Score · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -99,6 +102,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 写一段十六小节配乐，主题放高音区，中频留白，铜管只用两次，并做一次打开对白轨的 A/B。验收标准：主题在避开人声的音区且可辨认；中频有明确留白；铜管只出现在转折与揭示；对白轨打开后主题仍在；低频给爆炸与脚步留了空间。若某项失败，先减配器与收窄频带，再加音量。练习测的是频率与动态管理，不是编制大小。
+
+## 相关条目
+
+进一步对照：[[instrument:french-horn]]、[[instrument:timpani]]、[[period:romantic]]、[[glossary:register]]。
 :::
 
 ::: en
@@ -174,4 +181,8 @@ Four passes. Pass one, theme: is it in a register clear of the voice and recogni
 ## Exercises and acceptance criteria
 
 Write sixteen bars of scoring with the theme high, the midrange open and brass used only twice, then A/B with the dialogue track open. Acceptance criteria: the theme sits clear of the voice and stays recognisable; the midrange has deliberate gaps; brass appears only at turns and reveals; the theme survives with dialogue open; the low end leaves room for explosions and footsteps. If any item fails, thin the scoring and narrow bands before raising the level. The exercise tests frequency and dynamic management, not orchestral size.
+
+## Related entries
+
+See also: [[instrument:french-horn]], [[instrument:timpani]], [[period:romantic]], [[glossary:register]].
 :::

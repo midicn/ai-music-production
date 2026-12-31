@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页介绍模型卡与数据说明的阅读方式，需核对研究原文对用途、数据与局限的定义；固定曲目试听或浏览器合成音不能验证训练信息、许可或评测口径，因此以可核查论文、字段清单与自绘图为依据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -70,6 +74,10 @@ example_basis: "本页介绍模型卡与数据说明的阅读方式，需核对�
 ## 练习与验收标准
 
 选两个候选模型，读完各自的模型卡后做一份对照表，并用五到十条自己的素材做小基准，交付表格、失败记录和一份选用结论。验收标准是：训练数据追问到构成而不是数量；限制写到具体编制、长度与人声；评测口径标明是谁评的、几人、参考是什么；六项权利核验逐项有结论或待确认标记；未评估项没有被当成缺陷或保证；平台许可、著作权与不侵权三者分开写；结论只针对自己的素材成立。做到这些，模型卡才是筛选器而不是广告。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:midi-protocol]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -121,4 +129,8 @@ Check six items: use, material source, voice consent, model terms, credit and di
 ## Exercise and acceptance criteria
 
 Choose two candidate models, write a comparison table after reading their cards, then run a small benchmark on five to ten of your own pieces. Submit the table, a failure record and a selection conclusion. Pass when training data is examined for composition rather than count; limitations name specific ensembles, lengths and vocal styles; evaluation basis states who rated, how many and against what reference; all six rights checks have a conclusion or an unconfirmed marker; unevaluated items are not treated as defects or guarantees; platform permission, copyright ownership and non-infringement are written separately; and the conclusion applies only to your own material. Then the model card is a filter rather than an advertisement.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:midi-protocol]], [[instrument:voice]].
 :::

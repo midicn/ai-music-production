@@ -29,6 +29,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "批量生成的风险在可复现与可追溯：本页用任务协议、版本键、缓存命中记录与逐任务日志作证据，说明同一输入能复现同一输出，而不是展示某一次好听的结果。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

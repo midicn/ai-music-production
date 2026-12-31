@@ -21,8 +21,11 @@ instances:
 sources:
   - mid-side 处理与单声道兼容的判断，对照立体声与母带惯例整理。
   - 低频保持中置、侧向信号谨慎提升的做法（母带工程惯例）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Stereo%20Enhancement · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +89,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：把一段混音折成单声道，记录中心三项的表现。验收：能说清掉电平或变音色意味着什么。练习二：用 M/S 工具做 1 到 2 dB 的 side 提升，再折回单声道。验收：能判断宽度是否安全，且中心没有散。练习三：试一次 Haas 延迟，控制在三十毫秒以内和以外各听一次。验收：能听出哪一版变成回声。三项全过，才算把宽度当成有边界的整理，而不是越宽越好的旋钮。
+
+## 相关条目
+
+进一步对照：[[glossary:lufs]]、[[glossary:limiter]]、[[glossary:maximizer]]。
 :::
 
 ::: en
@@ -149,4 +156,8 @@ Case one, mutopia-000514: the orchestral layering in Beethoven's Seventh, first 
 
 ## Exercises and acceptance criteria
 Exercise one: fold a mix to mono and record the three centre qualities. Pass: you can say what losing level or changing tone means. Exercise two: lift the side by 1 to 2 dB with an M/S tool and fold back to mono. Pass: you can judge whether the width is safe and the centre has not scattered. Exercise three: try a Haas delay inside and outside thirty milliseconds. Pass: you can hear which version becomes an echo. Pass all three and you have treated width as a bounded tidy-up rather than a knob where wider is always better.
+
+## Related entries
+
+See also: [[glossary:lufs]], [[glossary:limiter]], [[glossary:maximizer]].
 :::

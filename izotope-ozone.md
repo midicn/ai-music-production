@@ -29,8 +29,11 @@ instances:
 sources:
   - iZotope 官方产品页的模块、参考匹配与响度说明，对照公开资料整理。
   - 母带链顺序与响度标准的常见做法（母带惯例）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Ozone%20%28Mastering%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -114,6 +117,10 @@ Ozone 把母带常用模块排成可重排的链，信号自上而下经过。EQ
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["C3","G3","D4","A4","E4","C4"],"label":"一段弦乐，待做母带","label_en":"A string passage headed for mastering","hint":"先听渐强的顶，再想限幅器会把哪一段削平、宽度处理会不会让低频变薄","hint_en":"Hear the top of the crescendo first, then imagine where the limiter flattens it and whether width processing thins the low end"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:mastering]]、[[glossary:limiter]]、[[glossary:headroom]]。
 :::
 
 ::: en
@@ -197,4 +204,8 @@ Close with four sentences. What it is: the specific job this page helps with, no
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["C3","G3","D4","A4","E4","C4"],"label":"一段弦乐，待做母带","label_en":"A string passage headed for mastering","hint":"先听渐强的顶，再想限幅器会把哪一段削平、宽度处理会不会让低频变薄","hint_en":"Hear the top of the crescendo first, then imagine where the limiter flattens it and whether width processing thins the low end"}
 ```
+
+## Related entries
+
+See also: [[glossary:mastering]], [[glossary:limiter]], [[glossary:headroom]].
 :::

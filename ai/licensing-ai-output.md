@@ -17,6 +17,10 @@ sources: ["https://www.wipo.int/web-publications/rights-clearance-a-guide-for-in
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论创作者能许可的权利层次，需要核对实际合同、地区规则和人类贡献；普通曲目试听不能证明输出已取得录音、表演和作品层面的全部授权。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -92,6 +96,9 @@ AI 纯生成部分是否受保护，各司法辖区判断不同。重写旋律�
 
 最后，常见和声听起来熟悉，既不能证明侵权，也不能证明有权独占。授权仍要回到输入、贡献、条款、范围和证据。
 
+## 相关条目
+
+进一步对照：[[glossary:sync-license]]、[[glossary:mechanical-license]]、[[glossary:master-rights]]。
 :::
 
 ::: en
@@ -167,4 +174,7 @@ Archive at least the brief and use case, input files and hashes, sample and refe
 
 Finally, familiar harmony proves neither infringement nor a right to exclusivity. Licensing still depends on inputs, contribution, terms, scope and evidence.
 
+## Related entries
+
+See also: [[glossary:sync-license]], [[glossary:mechanical-license]], [[glossary:master-rights]].
 :::

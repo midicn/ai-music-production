@@ -30,8 +30,11 @@ instances:
 sources:
   - Toontrack 官方产品页的鼓组、混音台与 MIDI 库说明（公开资料）。
   - 多麦鼓录音与串音的常见处理，参考录音惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Drum%20Samplers%20%28Superior%20Drummer%20and%20Peers%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -115,6 +118,10 @@ EZdrummer 更轻、上手更快，同厂跨级可升级；BFD3 的鼓件与混�
 ```audiolab
 {"type":"instrument","drum":"36","phrase":["36","38","42","38","36","42","38"],"label":"一组基本鼓点","label_en":"A basic kit pattern","hint":"先听底鼓与军鼓的力度差，再想房间麦加多少会改变前后距离","hint_en":"Hear the level difference between kick and snare first, then imagine how much room mic changes the front-to-back distance"}
 ```
+
+## 相关条目
+
+进一步对照：[[instrument:drum-kit]]、[[glossary:drum-machine]]、[[glossary:phase]]。
 :::
 
 ::: en
@@ -198,4 +205,8 @@ Exercise one: adjust the room-mic ratio on groove-000007. Pass when front-to-bac
 ```audiolab
 {"type":"instrument","drum":"36","phrase":["36","38","42","38","36","42","38"],"label":"一组基本鼓点","label_en":"A basic kit pattern","hint":"先听底鼓与军鼓的力度差，再想房间麦加多少会改变前后距离","hint_en":"Hear the level difference between kick and snare first, then imagine how much room mic changes the front-to-back distance"}
 ```
+
+## Related entries
+
+See also: [[instrument:drum-kit]], [[glossary:drum-machine]], [[glossary:phase]].
 :::

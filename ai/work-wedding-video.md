@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "婚礼视频需区分现场录制、后期配乐与公开视频的许可范围并按所在地核对；播放一首适合婚礼的音乐不能证明作品集或平台发布已获授权，证据只取许可文件、操作步骤与自绘流程。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -79,6 +83,10 @@ example_basis: "婚礼视频需区分现场录制、后期配乐与公开视频�
 ## 练习与验收标准
 
 为一支五分钟精华片做六段情绪曲线，交付精华片、仪式记录、三十秒社媒版、分轨、cue 表与授权说明。验收标准是：六段结构与入点出点写在 cue 表上，入点约在动作后半秒、出点留两秒混响；誓言段留白或极轻垫并做闪避；精华片 -14 LUFS、真峰值不高于 -1 dBTP，仪式记录保持现场动态；三版齐全且写片名与版本号；授权写明私人分享、作品集与平台范围、是否允许改配乐并标核验日。做到这些，你交付的是能清楚交代权利与版本的成片，而不是一首好听但说不清来源的婚礼歌。
+
+## 相关条目
+
+进一步对照：[[glossary:sync-license]]、[[glossary:public-domain]]、[[glossary:music-copyright]]。
 :::
 
 ::: en
@@ -139,4 +147,8 @@ Clients usually cry at the vows and the parents' shots, not at the loudest momen
 ## Exercise and acceptance criteria
 
 Build a six-section emotional curve for a five-minute highlight and deliver the highlight, the ceremony record, a thirty-second social cut, stems, a cue sheet and a licence note. Pass when the six sections and their in/out points are on the sheet, with in points about half a second after an action and two seconds of reverb at out points; the vows keep silence or a very light bed with ducking; the highlight is -14 LUFS with true peak no higher than -1 dBTP and the ceremony keeps dynamics; all three cuts exist with title and version; and the licence states private, portfolio and platform scopes plus re-edit permission with a verification date. Then you have a finished film whose rights and versions are clear, not a wedding song of uncertain origin.
+
+## Related entries
+
+See also: [[glossary:sync-license]], [[glossary:public-domain]], [[glossary:music-copyright]].
 :::

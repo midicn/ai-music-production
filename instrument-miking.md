@@ -22,8 +22,11 @@ instances:
 sources:
   - Eargle, The Microphone Book, 3rd ed., instrument miking chapters
   - Bartlett, Practical Recording Techniques, acoustic instrument chapters
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Miking%20Instruments · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +90,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 验收看动作，不看说法。第一，能说出选点、距离、指向的顺序，并解释为什么不能颠倒。第二，能按起点摆好钢琴、木吉他、军鼓与人声四档位置。第三，能用五厘米步长录三次并描述音头与木质、金属比例的变化。第四，能解释为什么双话筒要先查极性再谈比例。第五，能在表格八种症状里认出至少三种并给出动作。第六，能说出至少两种"问题在拾音点而不在设备"的情形。六项里独立做到五项，就可以把这套流程用到自己的录音；做不到的回到对应那一节。
+
+## 相关条目
+
+进一步对照：[[instrument:piano]]、[[instrument:drum-kit]]、[[instrument:classical-guitar]]、[[glossary:microphone]]。
 :::
 
 ::: en
@@ -151,4 +158,8 @@ One microphone suits every instrument → the pickup point cannot be shared acro
 ## Practice and acceptance criteria
 
 Judge actions, not claims. One: state the order of point, distance and pattern and explain why it cannot be reversed. Two: set the four starting positions for piano, acoustic guitar, snare and voice. Three: record three takes in five-centimetre steps and describe what happened to the attack and the wood/metal balance. Four: explain why polarity comes before blend with two microphones. Five: recognise at least three of the eight symptoms and give an action for each. Six: name two cases where the fault is the pickup point rather than the equipment. Manage five of the six independently and the routine is ready for your sessions; revisit the relevant section for the rest.
+
+## Related entries
+
+See also: [[instrument:piano]], [[instrument:drum-kit]], [[instrument:classical-guitar]], [[glossary:microphone]].
 :::

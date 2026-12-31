@@ -20,8 +20,11 @@ instances:
 sources:
   - 各类 DAW 的编辑模型与路由差异——依据来自软件文档。
   - 声像法则与增益结构造成的听感差别，对照音频工程教材整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Comparing%20DAWs · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +87,10 @@ updated: 2026-12-18
 练习时用同一段素材在两个宿主里各做一遍三件实测任务，再按三条验收：八小节合成与十六轨模板都能在两边完成，步骤能写清；同设置下硬声像轨的电平差在对齐声像法则后消失；把工程交给合作者，对方能直接打开并继续。三条都过，说明工具与工作方式一致。不过关时回到对应任务，先改设置与流程，不要急着归因于音质。
 
 复核时把三件实测任务的操作步骤写成清单，两边各存一份：步骤数差太多，说明其中一个宿主不适配这类任务，不是功能少。把同设置下的电平差记录成表，声像法则对齐后重测一次，确认差异消失。每次只换一个设置，改完隔一天重测，结论不变才算过。把两个宿主里导出的同一段音频等响度交替播放，确认听感差异只在电平而不在音色；若音色仍有差别，回到增益结构检查推子与发送，不急着归因于宿主。把实测清单、电平记录与导出文件一起归档，下一次选型时直接按清单复盘。副宿主至少每年打开一次，确认交换流程仍然可用。每次复核只换一个设置，改完把新旧电平记录并排，确认其余设置没有跟着变。若两次结论相反，先查是不是声像法则没对齐，再决定是否继续。归档时附上当天的操作记录，隔周回看能看出结论有没有漂移。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:midi-protocol]]。
 :::
 
 ::: en
@@ -144,4 +151,8 @@ The first failure is choosing from a feature checklist and ending up with a tool
 ## Practice and acceptance criteria
 
 Practise the three tests in two hosts with the same source, then self-check against three conditions: the eight-bar comp and the sixteen-track template can be completed in both, with the steps written down; at equivalent settings the level difference on a hard-panned track disappears once pan laws are matched; a collaborator can open the exchanged session and continue. If all three hold, the tool matches the way you work. If one fails, return to that test and fix settings and workflow before blaming the sound.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:midi-protocol]].
 :::

@@ -30,8 +30,11 @@ instances:
 sources:
   - Xfer Records 官方产品页的振荡器、波表编辑与调制说明；公开资料是主要依据。
   - 波表合成与减法合成的区别——依据来自合成惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Serum%20%28Wavetable%20Synth%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -114,6 +117,10 @@ Vital 免费且调制方式接近；Pigments 的合成引擎更多；Massive X �
 ```audiolab
 {"type":"instrument","gm":"Synth Bass 1","synth":"bowed","phrase":["C2","G2","C2","E2","G2","C2"],"label":"合成贝斯的目标音色","label_en":"A target tone for a synth bass","hint":"先听基频的稳定，再想波表位置移动时中频会多出什么","hint_en":"Hear the steady fundamental first, then imagine what moves into the midrange as the wavetable position shifts"}
 ```
+
+## 相关条目
+
+进一步对照：[[instrument:wavetable-synthesis]]、[[instrument:software-synth]]、[[glossary:synthesizer]]。
 :::
 
 ::: en
@@ -197,4 +204,8 @@ Judge actions, not claims. One: say what wavetable position and filtering each c
 ```audiolab
 {"type":"instrument","gm":"Synth Bass 1","synth":"bowed","phrase":["C2","G2","C2","E2","G2","C2"],"label":"合成贝斯的目标音色","label_en":"A target tone for a synth bass","hint":"先听基频的稳定，再想波表位置移动时中频会多出什么","hint_en":"Hear the steady fundamental first, then imagine what moves into the midrange as the wavetable position shifts"}
 ```
+
+## Related entries
+
+See also: [[instrument:wavetable-synthesis]], [[instrument:software-synth]], [[glossary:synthesizer]].
 :::

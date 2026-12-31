@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Orchestration（Oxford University Press），用于核对音区与频段分工
   - David M. Howard and Jamie Angus, Acoustics and Psychoacoustics, 4th ed.（Focal Press, 2013），用于核对频段与掩蔽的基本数据
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Frequency%20Allocation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -94,6 +97,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 取一段自己排的编曲，列出每个声源的角色与频段，用单声道听四遍并记下掩蔽点；然后做一次减法，静音一层后重听。验收标准：同一带没有两个同等重要的持续声源；底鼓与贝斯在时间上错开；旋律在所有音上都可辨；减法后能说清哪一层该让路。若某项失败，回到上游改编曲，不要先动 EQ。练习测的是分配判断，不是插件技巧。
+
+## 相关条目
+
+进一步对照：[[glossary:spacing]]、[[glossary:register]]、[[glossary:tessitura]]、[[instrument:double-bass]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ Listen in mono or on one speaker. Pass one, low end: do kick and bass occupy sep
 ## Exercises and acceptance criteria
 
 Take an arrangement of your own, list each source's role and band, listen in mono four times and note masking points, then mute one layer and listen again. Acceptance criteria: no band has two equally important sustained sources; kick and bass are separated in time; the melody is audible on every note; after subtraction you can name the layer that should yield. If any item fails, change the arrangement upstream before touching EQ. The exercise tests allocation judgement, not plug-in skill.
+
+## Related entries
+
+See also: [[glossary:spacing]], [[glossary:register]], [[glossary:tessitura]], [[instrument:double-bass]].
 :::

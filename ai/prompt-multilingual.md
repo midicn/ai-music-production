@@ -17,6 +17,10 @@ sources: ["https://dreamtonics.com/svstudio-resources/", "https://www.w3.org/TR/
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "多语言提示与歌词需分别核对语言支持、音素和发音控制；普通器乐播放不包含语言辨识证据，更不能证明声调、重音或连读正确。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -123,6 +127,10 @@ We will find another way
 选一段 16—20 秒歌词，设置一个主语言、一个第二语言和一次切换。写清行号、音节数、重音、气口与专名读法，生成两条候选；先做母语审听，再比较切换接缝。交付时保留完整提示、模型与日期、语言表、发音表、两条原始音频和逐时间点审听记录。
 
 通过标准：没有语义性错词；主语言与第二语言可辨认；重音没有系统性倒置；切换不抢拍、不吞辅音；专名读法经过确认；所用版本的能力有当日依据。下一步可用[提示排错](../prompt-debugging/)定位问题，用[迭代修改](../iterative-refinement/)保留基线，再把有效结构存进[提示模板](../prompt-templates/)。
+
+## 相关条目
+
+进一步对照：[[glossary:phrase]]、[[glossary:word-painting]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -229,4 +237,8 @@ Record “timestamp—intended word—heard word—severity—action.” A diffe
 Choose 16—20 seconds of lyrics with one lead language, one second language and one switch. Specify line numbers, syllable counts, stress, breaths and proper-name readings, then generate two candidates. Complete native review before comparing the switch join. Keep the full prompt, model and date, language map, pronunciation sheet, two original audio files and a timestamped review log.
 
 Pass criteria: no meaning-changing word errors; both languages are identifiable; stress is not systematically displaced; the switch does not rush or swallow consonants; proper-name readings are confirmed; and the version's capabilities have a same-day basis. Next, use [prompt debugging](../prompt-debugging/) to locate the fault, [iterative refinement](../iterative-refinement/) to preserve the baseline, and [prompt templates](../prompt-templates/) to save the working structure.
+
+## Related entries
+
+See also: [[glossary:phrase]], [[glossary:word-painting]], [[instrument:voice]].
 :::

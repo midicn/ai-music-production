@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "重混要核对原录音与词曲两套授权，并在实际分轨上检查拉伸与移调结果；普通播放无法区分获准的 remix 与未授权的原录音使用，证据只取授权文件、操作步骤与自绘清单。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -79,6 +83,10 @@ example_basis: "重混要核对原录音与词曲两套授权，并在实际分�
 ## 练习与验收标准
 
 做一版基于授权分轨的重混，交付俱乐部版、流媒体版、分轨、工程与 credit 记录。验收标准是：人声与新网格误差不超过 10 ms 且咬字不变形；移调不超过三个半音并记录调性关系；钩子至少出现两次；俱乐部版 -8 到 -9 LUFS、流媒体版 -14 LUFS、真峰值不高于 -0.5 dBTP；授权覆盖发行与平台；credit 写明原作者与重混者；工程保留原曲参考轨并标注 BPM 与版本；分轨与工程齐全。做到这些，你交付的是有授权、能核查的重混，而不是一段身份不明的改编。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:tempo]]、[[glossary:key]]。
 :::
 
 ::: en
@@ -139,4 +147,8 @@ Figures are a teaching example from an editor-tested workflow; the rights conclu
 ## Exercise and acceptance criteria
 
 Produce a remix from authorised stems and deliver a club version, a streaming version, stems, the session and a credit record. Pass when the vocal sits within 10 ms of the new grid without distorted diction; transposition stays within three semitones with the key relationship documented; the hook appears at least twice; the club version is -8 to -9 LUFS and the streaming version -14 LUFS with true peak no higher than -0.5 dBTP; the licence covers release and platforms; credits name the original writers and the remixer; the session keeps a reference track with BPM and version noted; and stems and session are complete. Then you have a licensed, verifiable remix, not an adaptation of unclear identity.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:tempo]], [[glossary:key]].
 :::

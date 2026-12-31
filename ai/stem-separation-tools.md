@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "分轨结论必须来自模型类别、可分离声部、计算条件、参数记录与对同一素材的受控试听；播放未经过该工具处理的曲目，无法证明分离质量、串音程度或输出轨数。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -79,6 +83,10 @@ example_basis: "分轨结论必须来自模型类别、可分离声部、计算�
 ## 练习与验收标准
 
 选一段你有权处理的三十秒混音，把用途定为“听清贝斯线”，用两种工具各跑一次四轨分离，交付参数记录、盲听对照表、逐轨问题清单和权利核对结论。验收标准是：写清工具版本、模型类别与可分离声部；同素材等电平对照，文件名中性；每条输出都有残留与串音的具体描述；能说明哪条够用、哪条需要细化、哪条不该用；用途、来源、授权、地域期限逐项登记，且没有把分离当授权。做到这些，你判断的就是分离质量本身，而不是工具名气。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:timbre]]、[[glossary:monitoring]]。
 :::
 
 ::: en
@@ -139,4 +147,8 @@ Make an instrumental from a thirty-second pop excerpt. Tool A returns four stems
 ## Exercise and acceptance criteria
 
 Take a thirty-second mix you are permitted to process, set the purpose to “hear the bass line clearly”, run a four-stem separation with two tools, and submit a parameter record, a blind-comparison table, a per-stem issue list and a rights conclusion. Pass when tool version, model class and separable parts are written down; the comparison uses the same material at matched level with neutral filenames; each output has a specific description of residue and bleed; you state which stem is usable, which needs refinement and which should not be used; and use, source, authorisation and territory are logged without treating separation as a licence. Then your judgement concerns separation quality, not a tool's reputation.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:timbre]], [[glossary:monitoring]].
 :::

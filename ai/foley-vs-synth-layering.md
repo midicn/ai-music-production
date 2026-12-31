@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "本页用可执行的层叠流程与核对清单说明拟音与合成如何分工，证据来自实际工程与参数记录；曲库试听或浏览器合成音不能证明某层的来源或模型能力。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

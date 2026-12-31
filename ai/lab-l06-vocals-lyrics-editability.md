@@ -18,6 +18,10 @@ sources:
   - https://github.com/openai/whisper
   - https://github.com/facebookresearch/demucs
 updated: "2026-12-17"
+reviewed_on: 2026-12-17
+next_review: 2027-06-15
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -20,6 +20,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "本页讨论 AI 音乐何时让位于传统工具或人工流程，需要按具体交付物核对事件控制、权利、隐私与稳定性；普通曲目试听只能说明成品好听，不能证明某个边界成立，因此以官方文档、流程步骤与自绘图为证据。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

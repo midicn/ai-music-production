@@ -22,8 +22,11 @@ instances:
 sources:
   - 通行配器教材所述加倍、音区与平衡原则，用于事实核对，未引用原文
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Orchestration".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Doubling%20and%20Thickening · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -90,6 +93,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：给一条八小节旋律写两种加倍方案，同度与八度，各标一件乐器与音区。验收：能说出每种方案解决的是响度还是颜色。练习二：听过单簧管进入前后两版后，指出轮廓变化发生在句首还是句尾。验收：判断与所写方案一致。练习三：把一段低音区旋律加倍后听，写出变糊的原因与排查顺序。验收：先查音区再查件数。三项全过，你就能把加倍写成一行可核查的判据。
+
+## 相关条目
+
+进一步对照：[[glossary:doubling]]、[[glossary:register]]、[[glossary:spacing]]、[[instrument:clarinet]]。
 :::
 
 ::: en
@@ -157,4 +164,8 @@ Case one, clarinet and viola on the same line: play the viola first, then bring 
 ## Exercises and acceptance criteria
 
 Exercise one: write two doubling plans for an eight-bar line, unison and octave, naming an instrument and register for each. Pass: you can say which plan answers volume and which answers colour. Exercise two: hear the clarinet before and after it enters and say whether the contour changes at the start or the end. Pass: your answer matches the plan. Exercise three: double a low-register line, listen, and write the cause of the blur and the order of checks. Pass: register before count. Pass all three and you can write doubling as one checkable line.
+
+## Related entries
+
+See also: [[glossary:doubling]], [[glossary:register]], [[glossary:spacing]], [[instrument:clarinet]].
 :::

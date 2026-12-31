@@ -21,8 +21,11 @@ instances:
 sources:
   - 六线谱与五线谱的表达差异——依据来自吉他教学公开资料。
   - 和弦谱在流行与爵士实践中的用法，对照公开教材说明整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Tablature%20and%20Chord%20Charts · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -79,6 +82,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：给同一段旋律分别写五线谱、六线谱与和弦谱，列出各自省略了什么。验收：能说明三种写法的信息量与自由度如何变化。练习二：给一份六线谱补上节奏、调弦与变调夹。验收：能说明数字的含义为什么依赖这些信息。练习三：给一份和弦谱补上转位与延伸音，并附总谱或录音。验收：能判断演奏者是否还需要猜。三项全过，才算把谱型当成按读者分配信息的工具，而不是一种固定的写法。
+
+## 相关条目
+
+进一步对照：[[glossary:chord]]、[[instrument:acoustic-guitar]]、[[glossary:tempo]]。
 :::
 
 ::: en
@@ -135,4 +142,8 @@ Case one, thesession-006629: an Irish fiddle tune whose ornament becomes a speci
 
 ## Exercises and acceptance criteria
 Exercise one: notate the same melody as staff, tablature and a chord chart and list what each omits. Pass: you can describe how information and freedom change across the three formats. Exercise two: add rhythm, tuning and capo to a tablature page. Pass: you can explain why the numbers depend on that information. Exercise three: add inversions and extensions to a chord chart and attach a score or recording. Pass: you can judge whether the player still needs to guess. Pass all three and you have treated notation as a tool for allocating information by reader rather than a fixed way of writing.
+
+## Related entries
+
+See also: [[glossary:chord]], [[instrument:acoustic-guitar]], [[glossary:tempo]].
 :::

@@ -22,8 +22,11 @@ instances:
 sources:
   - 音源分离的时频掩码与深度模型方法，对照公开论文整理。
   - 分离轨的伪影与串音评估（音乐信息检索资料）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Source%20Separation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -99,6 +102,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Pad 2 (warm)","synth":"bowed","phrase":["C3","G3","C4","E4","G4"],"label":"一层厚垫音，听各音能否被分开","label_en":"A thick pad, hear whether its notes can be pulled apart","hint":"先听整体，再试着只跟踪最低的那个音，分离算法面对的就是这件事","hint_en":"Hear the whole first, then follow only the lowest note; that is the task given to a separation model"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:mix-bus]]、[[glossary:timbre]]。
 :::
 
 ::: en
@@ -174,4 +181,8 @@ Exercise one: separate the vocal on mutopia-000439. Pass when sibilance and the 
 ```audiolab
 {"type": "instrument", "gm": "Pad 2 (warm)", "synth": "bowed", "phrase": ["C3", "G3", "C4", "E4", "G4"], "label": "A thick pad, hear whether its notes can be pulled apart", "label_en": "A thick pad, hear whether its notes can be pulled apart", "hint": "先听整体，再试着只跟踪最低的那个音，分离算法面对的就是这件事", "hint_en": "Hear the whole first, then follow only the lowest note; that is the task given to a separation model"}
 ```
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:mix-bus]], [[glossary:timbre]].
 :::

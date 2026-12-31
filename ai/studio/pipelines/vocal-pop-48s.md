@@ -20,6 +20,10 @@ sources:
 updated: "2026-12-31"
 example_mode: "references"
 example_basis: "管线定义、模型槽位、耗时范围与输出规格来自 content/ai-music-studio/data/pipelines.json 与 batch-01 验收报告；工作台复现步骤依据 workbench/src/app.js（2026-12-31）。"
+reviewed_on: 2026-12-31
+next_review: 2027-06-29
+freshness: current
+source_level: B
 ---
 
 ::: zh

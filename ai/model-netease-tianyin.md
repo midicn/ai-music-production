@@ -25,6 +25,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页介绍网易天音服务，应以当前官方工作台和服务协议核对功能及可用范围；普通曲库MIDI并非天音输出，不能证明咬字、导出档位或服务许可状态。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +89,10 @@ example_basis: "本页介绍网易天音服务，应以当前官方工作台和�
 ## 练习与验收标准
 
 用一句主题和四行歌词做一首三十秒初稿，交付三段工作区的修改记录、逐句咬字表、导出文件属性表与发行信息清单。验收标准是：作词、编曲、演唱各有一处具体修改；每次只改一个变量且留有改前改后；咬字问题标到时间点；导出格式与分轨权限逐文件核对；署名、AI 标识与版权信息齐全；价格、档位与授权按当前条款和核验日记录。做到这些，你交付的是能接着修的初稿，而不是看起来完整的死文件。
+
+## 相关条目
+
+进一步对照：[[glossary:strophic-form]]、[[instrument:zheng]]、[[glossary:mechanical-license]]。
 :::
 
 ::: en
@@ -145,4 +153,8 @@ Enter one theme line and four lyric lines, generate a whole draft, then return t
 ## Exercise and acceptance criteria
 
 Make a thirty-second draft from one theme line and four lyric lines. Submit the revision record for all three areas, a line-by-line diction table, an export-properties table and a release-data checklist. Pass when each area has one concrete revision; each round changes one variable with before and after kept; diction problems carry time points; formats and stem permissions are checked file by file; credits, AI disclosure and rights data are complete; and prices, tiers and permissions follow current terms with a verification date. Then you are delivering a draft that can still be repaired, not a dead file that merely looks finished.
+
+## Related entries
+
+See also: [[glossary:strophic-form]], [[instrument:zheng]], [[glossary:mechanical-license]].
 :::

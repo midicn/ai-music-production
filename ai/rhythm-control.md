@@ -17,6 +17,10 @@ sources:
   - https://www.ableton.com/en/live-manual/12/using-grooves/
   - https://www.ableton.com/en/manual/editing-midi/
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -108,6 +112,10 @@ updated: "2026-11-28"
 ```
 
 这个合成组件只提供固定音符与等强度回放，用来辨认基本脉冲。它不能演示音源差异，也不包含前后版本；请把自己的 A–D 练习作为实际对照材料。
+
+## 相关条目
+
+进一步对照：[[glossary:syncopation]]、[[glossary:tempo]]、[[glossary:midi-protocol]]。
 :::
 
 ::: en
@@ -199,4 +207,8 @@ Make C by moving only the perceived snare onset on beats two and four about 8 ms
 ```
 
 This component supplies only fixed notes and equal-strength playback for identifying the basic pulse. It does not demonstrate library differences or include before-and-after versions; use your own A–D exercise as the actual comparison material.
+
+## Related entries
+
+See also: [[glossary:syncopation]], [[glossary:tempo]], [[glossary:midi-protocol]].
 :::

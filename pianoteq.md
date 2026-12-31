@@ -30,8 +30,11 @@ instances:
 sources:
   - 建模方式、版本分层与扩展乐器，对照厂商公开页面整理。
   - 授权与系统要求（厂商文档）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Pianoteq · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -103,6 +106,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","B4","C5"],"label":"模型钢琴的一条短句","label_en":"A short line on the modelled piano","hint":"先听弱到强的过渡是否连续，再想采样库会在哪里断层","hint_en":"Hear whether the soft-to-loud transition is continuous, then ask where samples would step"}
 ```
+
+## 相关条目
+
+进一步对照：[[instrument:piano]]、[[instrument:digital-piano]]、[[glossary:velocity]]。
 :::
 
 ::: en
@@ -173,4 +180,8 @@ Judge actions, not claims. One: say how modelling and sampling differ at soft-ve
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","B4","C5"],"label":"模型钢琴的一条短句","label_en":"A short line on the modelled piano","hint":"先听弱到强的过渡是否连续，再想采样库会在哪里断层","hint_en":"Hear whether the soft-to-loud transition is continuous, then ask where samples would step"}
 ```
+
+## Related entries
+
+See also: [[instrument:piano]], [[instrument:digital-piano]], [[glossary:velocity]].
 :::

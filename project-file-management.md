@@ -21,8 +21,11 @@ instances:
 sources:
   - 工程目录与相对路径的做法（DAW 文档与音频工程教材）。
   - 素材、导出与备份的分层惯例，参考后期交付流程惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Project%20and%20File%20Management · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -93,6 +96,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：用 pdmx-000922 走一遍工程、素材、导出、备份四层结构。验收：能说明工程文件里没有声音，拷走工程文件不等于交付。练习二：在 oga-000001 上做一次从素材拷入到相对路径导入的完整流程。验收：能说明为什么绝对路径换机器就会断。练习三：在 groove-000010 上处理被多次引用的长循环。验收：能确认同一素材只存一份、多条轨引用同一位置，并逐轨独奏验证。练习四：把工程搬到另一台机器逐轨独奏。验收：能说明缺文件往往不报错而是静音，并指出备份必须整夹复制。四项全过，才说明你能把工程与文件管理当成可核查的工作流。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:stems]]、[[glossary:bit-depth]]。
 :::
 
 ::: en
@@ -163,4 +170,8 @@ Case one, oga-000001, a scoring session with many audio files and samples suited
 ## Exercises and acceptance criteria
 
 Exercise one: walk pdmx-000922 through the four layers of project, media, exports and backups. Pass: you can say a project file holds no audio and copying it is not a delivery. Exercise two: run the full flow from copying media in to importing with relative paths on oga-000001. Pass: you can explain why absolute paths break on the next machine. Exercise three: handle the repeatedly referenced long loop in groove-000010. Pass: you can confirm the media exists once, several tracks reference one location, and every track plays when soloed. Exercise four: move the project to another machine and solo every track. Pass: you can say missing media often fails silently as silence and that a backup must copy the whole folder. Pass all four and you can treat project and file management as a checkable workflow.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:stems]], [[glossary:bit-depth]].
 :::

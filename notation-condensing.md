@@ -25,8 +25,11 @@ sources:
   - Dorico 官方文档的 Condensing 章节，缩编组、分裂与合并规则
   - Samuel Adler, The Study of Orchestration, W. W. Norton，木管与铜管的加倍写法
   - Elaine Gould, Behind Bars, Faber Music，总谱布局与分谱标记
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Condensing%20a%20Full%20Score · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -116,6 +119,10 @@ updated: 2026-12-18
 练习三：在 oga-000052 上比较自动缩编与手动锁定的结果。验收标准是能识别声部交叉与单边休止处的反复分合，并给出锁定方案。
 
 练习四：从一份缩编谱导出分谱并逐行核对。验收标准是确认力度、提示音符与排练号都在各自声部上，而不是留在合并行里。
+
+## 相关条目
+
+进一步对照：[[glossary:full-score]]、[[glossary:short-score]]、[[glossary:doubling]]、[[glossary:part]]、[[glossary:rehearsal-mark]]。
 :::
 
 ::: en
@@ -205,4 +212,8 @@ Exercise two: design a two-stave fold for horns 1 to 4 on mutopia-000497 with dy
 Exercise three: compare automatic condensing with a manually locked version on oga-000052. The acceptance criterion is identifying repeated splits at voice crossings and one-sided rests and proposing a lock.
 
 Exercise four: extract parts from a condensed score and check them staff by staff. The acceptance criterion is confirming dynamics, cues and rehearsal marks sit on each voice, not on the merged staff.
+
+## Related entries
+
+See also: [[glossary:full-score]], [[glossary:short-score]], [[glossary:doubling]], [[glossary:part]], [[glossary:rehearsal-mark]].
 :::

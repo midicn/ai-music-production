@@ -25,6 +25,10 @@ sources:
   - MIDI 1.0 串行速率与 USB MIDI 类帧长的公开定义——依据来自规范。
   - 本库文件的音符落点统计，由本地 SMF 解析脚本核对，数值随文件而定
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +89,10 @@ updated: 2026-12-18
 ## 练习与验收标准：怎么听出来、哪里容易错
 
 练习从测量开始：搭一次回环，记录发送、接收与音频输出三个时刻，重复多次，把偏移画成一列，说出它是集中还是散开。第二步是听辨：准备同一段鼓素材的三个版本，原样、固定偏移、随机分散，盲听后指出哪一个是哪一种。验收标准写具体：能解释 DIN 串行速率与三字节消息的关系，能说出直接监听对软件音源无效的原因，能说明时间戳不等于采样位置。哪里容易错，就错在把抖动当延迟补偿、把谱面表达当设备故障、把补偿后的时间线当真实听感；这三点说清，本条即达标。
+
+## 相关条目
+
+进一步对照：[[glossary:latency]]、[[glossary:midi-protocol]]、[[glossary:latency-compensation]]、[[instrument:software-synth]]。
 :::
 
 ::: en
@@ -145,4 +153,8 @@ Work by symptom: decide offset or spread first, then choose compensation or a sm
 ## Exercises and acceptance: how to hear it and where it goes wrong
 
 Start with measurement: build one loopback, record send, receive and audio-output instants, repeat, then say whether the offsets cluster or scatter. Next, listening: prepare three versions of one drum passage — as-is, fixed offset, random spread — and identify each blind. Acceptance is concrete: you can explain DIN serial rate against a three-byte message, say why direct monitoring does not reach software sources, and state that a timestamp is not a sample position. The places to go wrong are compensating jitter as latency, reading expression as a fault, and treating a compensated timeline as real listening. Get those three right and this entry is learned.
+
+## Related entries
+
+See also: [[glossary:latency]], [[glossary:midi-protocol]], [[glossary:latency-compensation]], [[instrument:software-synth]].
 :::

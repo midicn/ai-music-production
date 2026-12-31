@@ -20,6 +20,10 @@ sources:
   - https://docs.pytorch.org/docs/2.15/notes/randomness.html
   - https://www.tensorflow.org/api_docs/python/tf/config/experimental/enable_op_determinism
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -88,6 +92,10 @@ AI 音乐的复现要求应先写清：是输出文件完全相同、同一环�
 ## 练习与验收标准
 
 选一个你能控制参数的工具，预设"同环境三次输出的长度与段落边界一致"为验收条件，按配方做三次并归档。验收标准是：开工前写下了条件；配方含版本、检查点、完整输入与可见设置；三次输出都留存且有校验值；未公开的项标为未知而非猜测；比对结论对照原条件判定；若结构漂移则明确改用冻结音频并记录原因。把配方、三次输出、判定和条件放在同一目录，交给另一位读者，只凭这些材料重做一次并得到同一结论；若对方需要追问你才能判定，就说明记录还不够。
+
+## 相关条目
+
+进一步对照：[[glossary:diffusion]]、[[glossary:sample-rate]]。
 :::
 
 ::: en
@@ -156,4 +164,8 @@ If all three checksums match, record bit identity; if checksums differ but lengt
 ## Exercise and acceptance criteria
 
 Pick a tool whose parameters you control, set "length and section boundaries match across three same-environment runs" as the acceptance condition, run three times from the recipe and archive them. Criteria: the condition was written before starting; the recipe contains version, checkpoint, complete inputs and visible settings; all three outputs are retained with checksums; undisclosed items are marked unknown rather than guessed; the verdict is judged against the original condition; and if structure drifts, frozen audio is chosen with the reason recorded. Keep the recipe, three outputs, verdict and condition together, and hand them to another reader who redoes the run using only those materials and reaches the same verdict; if they must ask you to decide, the record is not yet sufficient.
+
+## Related entries
+
+See also: [[glossary:diffusion]], [[glossary:sample-rate]].
 :::

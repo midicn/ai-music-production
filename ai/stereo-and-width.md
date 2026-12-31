@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "声场宽度涉及通道差异、极性与单声道求和，必须对同一音频做受控对照和相位测量；曲库音乐的宽窄听感不能证明某种扩宽算法在目标回放系统上兼容。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -79,6 +83,10 @@ AI 素材戴耳机时很宽，切到单声道，人声变薄、鼓组塌在中�
 ## 练习与验收标准
 
 取一段你自己制作的宽立体声混音，交付一份单声道检查记录、一张逐轨相位问题表、一张处理前后对照表和一次单只音箱的复核结论。验收标准是：写清相关系数读数与出现问题的段落；低频归中后底鼓与贝斯稳定；宽度处理全部可回退且以真实声像为主；中侧处理幅度有限且没有削中声道低频；单声道、单只音箱与耳机三种回放都通过。做到这些，你的宽度才经得起不同设备，而不是只在一副耳机里成立。
+
+## 相关条目
+
+进一步对照：[[glossary:stereo-technique]]、[[glossary:panning]]、[[glossary:phase-check]]。
 :::
 
 ::: en
@@ -139,4 +147,8 @@ If the same processing makes another mix worse in mono, the source is polarity o
 ## Exercise and acceptance criteria
 
 Take a wide stereo mix of your own and submit a mono-check record, a per-track phase issue table, a before-and-after comparison and a one-speaker review conclusion. Pass when correlation readings and the affected passages are written down; kick and bass hold after the lows are centred; every width change is reversible and built on real panning; mid-side movement is small and the mid lows survive; and mono, one speaker and headphones all pass. Then your width survives different playback systems instead of existing only in one pair of headphones.
+
+## Related entries
+
+See also: [[glossary:stereo-technique]], [[glossary:panning]], [[glossary:phase-check]].
 :::

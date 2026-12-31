@@ -18,6 +18,10 @@ instances:
   - openscore-000270 | 《Ich hab’ ein glühend Messer》的声乐与钢琴声部，适合分析密集文本下的重音和气口；不证明真人发音
 sources: ["https://docs.acestudio.ai/ai-vocal-synth/creating-ai-vocals/editing-lyrics.md", "https://docs.acestudio.ai/ai-vocal-synth/creating-ai-vocals/vocal-parameters"]
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -104,6 +108,10 @@ updated: "2026-11-28"
 做六个练习。第一，用有权使用的真人录音核对 b/p、d/t、g/k 最小对立对，记录每个词尾；没有授权录音就改做朗读自测，不冒充真人证据。第二，给英文 `-s/-t/-k` 各写一句，在相同音高上比较保留与删除词尾。第三，把15音节句放到76、92、108 BPM，标出首次唱不顺处并删一个低信息字。第四，给一句英文标主重音、弱读和连读，再请目标口音审听者核对。第五，做“人声 Solo／加军鼓／加铺底”三轮遮蔽定位。第六，选一个失败句做两条局部候选，交付 A0/B1/B2 和逐句记录。
 
 验收必须同时满足：歌词无错字、漏字、添字和重复；辅音与字尾可辨；声调、重音和词义正确；气口不破坏句法；局部接缝自然；完整歌曲无新问题；在匹配响度、耳机、单声道和手机外放下关键词仍清楚。语言或口音结论要有目标语言审听者签注，签注针对实际导出文件。最后重新打开交付文件，核对版本、起点和尾音，再进入[交付前检查](../delivery-qc/)。
+
+## 相关条目
+
+进一步对照：[[instrument:voice]]、[[instrument:popular-voice]]、[[glossary:legato]]。
 :::
 
 ::: en
@@ -190,4 +198,8 @@ Return to A0. Determine whether the fault came from synthesis or masking, remove
 Complete six exercises. First, check Mandarin b/p, d/t and g/k minimal pairs with authorised human recordings and log every ending; without permission, use self-read practice and do not present it as human evidence. Second, write one English sentence for each of `-s`, `-t` and `-k`, comparing retained and deleted endings at the same pitch. Third, place a fifteen-syllable sentence at 76, 92 and 108 BPM, mark the first breakdown and delete one low-information character. Fourth, mark primary stress, weak forms and liaison in an English sentence, then ask a target-accent reviewer to check it. Fifth, diagnose masking in three passes: vocal solo, add snare, add pad. Sixth, create two local candidates for one failed line and deliver A0/B1/B2 with the line-by-line record.
 
 Acceptance requires correct lyrics with no omissions, additions or repetitions; distinguishable consonants and endings; correct tone, stress and meaning; breaths that preserve syntax; natural local seams; no new full-song faults; and clear keywords at matched loudness on headphones, in mono and on a phone speaker. Language or accent findings need a target-language reviewer's note tied to the actual export. Reopen the delivered file, verify version, origin and tail, then proceed to [Delivery QC](../delivery-qc/).
+
+## Related entries
+
+See also: [[instrument:voice]], [[instrument:popular-voice]], [[glossary:legato]].
 :::

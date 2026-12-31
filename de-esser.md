@@ -23,6 +23,10 @@ sources:
   - Udo Zölzer, DAFX.
   - Huber and Runstein, Modern Recording Techniques, vocal processing chapter.
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

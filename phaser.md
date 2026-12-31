@@ -21,8 +21,11 @@ instances:
 sources:
   - Vadim Zavalishin, The Art of VA Filter Design.
   - Udo Zölzer, DAFX.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Phaser · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +89,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：在温暖铺底上从 4 级与低速起点开始，逐步增加级数与反馈，记录陷波数量与尖锐度的变化。练习二：用同一素材分别做相位器与镶边，描述扫动宽度、速度与金属边的差别。练习三：在爵士鼓循环上提高速率，检查踩镲声像是否漂移。验收标准是：能说明全通滤波器怎样形成陷波；能解释级数、反馈与速率各自的作用；能描述从干声到与镶边对照的听音顺序；看到相位器会改变声像的说法时，能指出它的作用机制并不以此为目的。四项都做到，这一节就算读完。
+
+## 相关条目
+
+进一步对照：[[glossary:phase]]、[[glossary:modulation]]、[[instrument:polysynth]]。
 :::
 
 ::: en
@@ -149,4 +156,8 @@ That a phaser changes stereo position; that more stages are always better; that 
 ## Practice and acceptance criteria
 
 Practice one: on a warm pad, start from four stages and a low rate, raise stages and feedback gradually and record how notch count and sharpness change. Practice two: apply a phaser and a flanger to the same material and describe differences in width, speed and metallic edge. Practice three: raise the rate on a jazz-funk loop and check whether the hi-hat's stereo position drifts. Acceptance: you can explain how all-pass stages create notches; you can name what stages, feedback and rate each do; you can describe the order from dry sound to flanger comparison; and when someone claims a phaser changes stereo position, you can point out that this is not its mechanism. All four mean this section is done.
+
+## Related entries
+
+See also: [[glossary:phase]], [[glossary:modulation]], [[instrument:polysynth]].
 :::

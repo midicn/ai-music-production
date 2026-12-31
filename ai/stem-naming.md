@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "分轨命名属于交付与资产管理，具体规则须按接收方的声轨或章节文件要求核对；音乐播放不会显示文件名、起点、版本和元数据是否一致。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -82,6 +86,10 @@ example_basis: "分轨命名属于交付与资产管理，具体规则须按接�
 ## 练习与验收标准
 
 选一个交付项目，交付三套命名表、一张旧名到新名的 CSV 映射，以及一次单文件上传测试记录。验收标准是：三套各有字段顺序且字段能互相对上；全部小写 ASCII、下划线分隔、版本两位补零；速度与调性在固定位置；跨版本只改版本号；分轨名与 DAW 轨名一致；改名之前有映射表并冻结版本；交付说明附映射；平台限制已用单文件验证；失败能归到对轨、字符、版本、映射或术语中的一类。做到这些，你交付的是能复现的项目，而不是一堆各自好看的文件名。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:stem-mastering]]、[[glossary:sample-rate]]。
 :::
 
 ::: en
@@ -145,4 +153,8 @@ Record tool capability in three categories: official statements come from platfo
 ## Exercise and acceptance criteria
 
 Take one delivery project and submit three naming tables, an old-to-new CSV map and a single-file upload test record. Pass when each scheme has a field order and the fields correspond; names are lowercase ASCII with underscores and two-digit versions; tempo and key sit in a fixed position; only the version number changes across versions; stem names match DAW tracks; a map exists and the version was frozen before renaming; the delivery note includes the map; platform limits were verified with one file; and each failure is classified as relinking, characters, version, mapping or terminology. Then you are delivering a reproducible project, not a pile of individually attractive filenames.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:stem-mastering]], [[glossary:sample-rate]].
 :::

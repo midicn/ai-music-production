@@ -27,6 +27,10 @@ sources:
   - https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/
   - https://tech.ebu.ch/publications/r128
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -82,6 +86,10 @@ updated: "2026-11-28"
 ## 练习与验收标准
 
 为一个虚构品牌写三个形容词与三条禁用词，做一条四音动机的五秒标识，再派生十五秒版。验收标准是标识为三到五秒整，广告歌为十五秒整；品牌名在首尾各出现一次并能被听写复述；手机外放能听出旋律轮廓；网络版 -16 LUFS、广播版 -23 LUFS，真峰值不高于 -1 dBTP；所有版本从同一工程导出；授权写明买断、媒介、地区与期限；无人声版与纯音乐版齐全。把自检记录随包交付，任何一项需要你口头解释才算通过，都说明验收还没完成。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:loudness-normalization]]、[[glossary:true-peak]]。
 :::
 
 ::: en
@@ -137,4 +145,8 @@ The following phrase is generated in the browser for a timbre and register exerc
 ## Exercise and acceptance criteria
 
 For a fictional brand, write three adjectives and three forbidden words, then make a five-second logo from a four-note motif and a fifteen-second cut. Pass when the logo runs exactly three to five seconds and the jingle exactly fifteen; the brand name appears at the start and end and survives dictation; the outline is audible on a phone speaker; online is -16 LUFS and broadcast -23 LUFS with true peak no higher than -1 dBTP; all versions come from one session; the licence states buyout, media, territory and term; and no-voice and instrumental versions are included. Submit the self-check with the package. If any result needs your verbal explanation to count as passing, acceptance is not complete.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:loudness-normalization]], [[glossary:true-peak]].
 :::

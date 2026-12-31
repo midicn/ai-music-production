@@ -24,8 +24,11 @@ sources:
   - Marks, Aaron，The Complete Guide to Game Audio（Focal Press）— 过场、循环与状态切换章节。
   - Collins, Karen，Game Sound（MIT Press）— 游戏叙事与音乐功能章节。
   - AES（Audio Engineering Society）关于游戏音频与交互音乐的公开论文 — 过场与可玩段衔接的做法核对。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Game%20Cinematics · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -103,6 +106,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 取一段自制过场，写出状态表、四段音乐与可跳过短版，然后模拟完整观看、中途跳过与加载延迟三种情形。验收标准：主题三秒内可辨认；对话段不抢台词；QTE 落点与画面一致；退出收在强拍或一秒内淡化；可跳过版尾音干净且与完整版同起点。若某项失败，先改状态表与退出点，再加配器。练习测的是交互可靠性，不是配乐华丽程度。
+
+## 相关条目
+
+进一步对照：[[glossary:cue]]、[[glossary:stems]]、[[glossary:texture]]、[[glossary:sound-design]]。
 :::
 
 ::: en
@@ -180,4 +187,8 @@ Four passes. Pass one, entry: is the theme recognisable within three seconds rat
 ## Exercises and acceptance criteria
 
 Take a self-made cinematic, write a state table, four sections and a skippable short version, then simulate full viewing, mid-way skip and loading delay. Acceptance criteria: the theme is recognisable within three seconds; dialogue stays clear; QTE landing matches the picture; the exit resolves on a beat or fades within a second; the skippable tail is clean and shares the full version's start. If any item fails, fix the state table and exit point before adding more scoring. The exercise tests interaction reliability, not orchestral richness.
+
+## Related entries
+
+See also: [[glossary:cue]], [[glossary:stems]], [[glossary:texture]], [[glossary:sound-design]].
 :::

@@ -20,8 +20,11 @@ instances:
 sources:
   - 心理声学模型与掩蔽阈值的通识；音频编码教材是主要依据。
   - Opus 与 AAC 的公开测试资料——依据来自规范与听测报告。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=How%20Lossy%20Compression%20Works · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +88,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：从同一份无损母版生成两版候选，匹配时间与电平后做一次盲听，写下四处检查位置的差异。练习二：用一段密集音型与一段单声部分别对照，说明为什么同一设置给出不同结论。练习三：把一段有损文件转存为无损格式后再听，确认已丢信息没有回来，并写出你的判断依据。验收标准是：能说明掩蔽、变换与量化各自扮演的角色；能区分预回声、带宽变化与调制伪影；能描述一套从母版到盲听的完整流程；看到某个码率必然透明的说法时，能指出它缺少的素材与监听前提。四项都做到，这一节就算读完。
+
+## 相关条目
+
+进一步对照：[[glossary:sample-rate]]、[[glossary:monitoring]]。
 :::
 
 ::: en
@@ -148,4 +155,8 @@ Saving decoded lossy audio in a lossless format can avoid another coding generat
 ## Practice and acceptance criteria
 
 Practice one: generate two candidates from one master, match time and level, listen blind and describe differences at four positions. Practice two: compare a dense figure with a single line and explain why one setting yields different conclusions. Practice three: re-wrap a lossy file as lossless, confirm the discarded information did not return, and write down your reasoning. Acceptance: you can name the roles of masking, transforms and quantisation; you can distinguish pre-echo, bandwidth change and modulation artifacts; you can describe a full workflow from master to blind listening; and when someone claims a bitrate is always transparent, you can name the missing material and monitoring premises. All four mean this section is done.
+
+## Related entries
+
+See also: [[glossary:sample-rate]], [[glossary:monitoring]].
 :::

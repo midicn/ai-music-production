@@ -24,6 +24,10 @@ sources:
   - Eargle, The Microphone Book, 3rd ed., transducer and directivity chapters
   - Olson, Acoustical Engineering, pressure and pressure-gradient microphone theory
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

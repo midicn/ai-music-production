@@ -26,6 +26,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "直播配乐涉及现场音源路由、闪避设置以及直播和回放两条许可线，必须在推流工程中测试；普通音乐播放不能证明路由正确或 VOD 使用权有效，因此本页以可核查的场景表与回放测试为证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -75,6 +79,10 @@ example_basis: "直播配乐涉及现场音源路由、闪避设置以及直播�
 ## 练习与验收标准
 
 为一场六十分钟的虚构直播设计五个场景，做两条六十秒循环与四条三秒内触发音，并设置闪避。验收标准是循环长度为整小节、连续二十遍无咔哒；触发音不超过三秒且独立轨道；说话时音乐下降量可测；耳机与手机外放两条路径都清楚；十分钟测试回放无静音或替换；离线备份在项目中断网后能恢复；授权说明分别覆盖直播与回放并写明地区、期限与核验日期。把场景表、测试回放记录与授权说明一起交；任何一项需要现场口头补充说明，都说明这套预设还没通过。
+
+## 相关条目
+
+进一步对照：[[glossary:sync-license]]、[[glossary:music-copyright]]、[[glossary:loudness-normalization]]。
 :::
 
 ::: en
@@ -124,4 +132,8 @@ Waiting uses a sparse loop with a welcome trigger at -26 LUFS. The main segment 
 ## Exercise and acceptance criteria
 
 Design five scenes for a fictional sixty-minute stream with two sixty-second loops and four triggers under three seconds, including ducking. Pass when loops are whole-bar and click-free over twenty passes; triggers stay under three seconds on their own track; ducking is measurable; headphones and phone speaker both sound clear; a ten-minute test replay has no muting or replacement; the offline backup restores after a simulated disconnect; and the rights note covers live and on-demand with territory, term and verification date. Submit the scene table, replay record and rights note. If any item needs live verbal explanation to count as passing, the preset has not passed.
+
+## Related entries
+
+See also: [[glossary:sync-license]], [[glossary:music-copyright]], [[glossary:loudness-normalization]].
 :::

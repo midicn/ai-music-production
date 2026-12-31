@@ -22,8 +22,11 @@ instances:
 sources:
   - Huber and Runstein, Modern Recording Techniques, equalisation chapter.
   - Sound On Sound, EQ Explained by Hugh Robjohns.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Three%20Shapes%20of%20EQ · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -109,6 +112,10 @@ updated: 2026-12-18
 练习四：为一段弦乐决定用搁架还是参量。验收标准是你能否按"整体亮度"与"局部发亮"区分两者，并说明选择依据。
 
 完成这些后，你应该能按问题的形状选 EQ 形态，而不是把三种界面当成一回事。做不到时，回到干声重新归类问题。
+
+## 相关条目
+
+进一步对照：[[glossary:eq]]、[[glossary:bus]]、[[instrument:piano]]、[[period:classical]]。
 :::
 
 ::: en
@@ -195,4 +202,8 @@ Exercise three: use a high-Q parametric band on the Satie material to test colou
 Exercise four: choose shelf or parametric for a string passage. You pass when you can distinguish overall brightness from a local glow and justify the choice.
 
 After these, you should choose the EQ shape from the shape of the problem rather than treating three interfaces as one. If not, return to the dry material and reclassify the problem.
+
+## Related entries
+
+See also: [[glossary:eq]], [[glossary:bus]], [[instrument:piano]], [[period:classical]].
 :::

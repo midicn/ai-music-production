@@ -18,6 +18,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讲 DAW 导入与文件核验，证据来自官方手册和可复查的操作步骤；固定 MIDI 或合成试听无法证明生成服务输出的文件结构，也不能替代在 DAW 中逐项检查的结果。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh

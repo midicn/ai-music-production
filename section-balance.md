@@ -21,8 +21,11 @@ instances:
 sources:
   - 配器中音区与密度的平衡原则，对照配器教材公开说明整理。
   - 乐器音量与音区的关系（管弦乐法惯例）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Section%20Balance · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -104,6 +107,10 @@ updated: 2026-12-18
 练习三：在 musicnet-000090 里听四件乐器是否各有位置。验收标准是能说出哪两件最接近，以及音区图上如何体现。
 
 练习四：在 atepp-005385 里逐个数极弱织体的每个音。验收标准是能指出多余的声部，并解释为什么弱奏段落里加力度无效。
+
+## 相关条目
+
+进一步对照：[[glossary:register]]、[[glossary:dynamics]]、[[glossary:timbre]]。
 :::
 
 ::: en
@@ -185,4 +192,8 @@ Exercise two: draw a register map for a passage. The acceptance criterion is mar
 Exercise three: hear whether four instruments each hold a place in musicnet-000090. The acceptance criterion is naming the closest pair and showing it on the map.
 
 Exercise four: count every note of the quiet texture in atepp-005385. The acceptance criterion is identifying a redundant part and explaining why added volume fails in soft passages.
+
+## Related entries
+
+See also: [[glossary:register]], [[glossary:dynamics]], [[glossary:timbre]].
 :::

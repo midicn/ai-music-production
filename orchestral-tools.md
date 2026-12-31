@@ -30,8 +30,11 @@ instances:
 sources:
   - 产品线、单件售卖方式与录音场地，对照厂商公开页面整理。
   - SINE 播放器的功能范围与授权条款（厂商文档）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Orchestral%20Tools · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -103,6 +106,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 2","synth":"bowed","phrase":["C3","G3","C4","E4","G4"],"label":"柏林弦乐的中低音区","label_en":"Berlin strings in the lower middle","hint":"先听房间与近场的比例，再想这一句该用哪支麦克风","hint_en":"Hear the room against the close mic, then choose which signal the line needs"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:legato]]、[[instrument:cello]]、[[instrument:timpani]]。
 :::
 
 ::: en
@@ -173,4 +180,8 @@ Judge actions, not claims. One: say what "a tighter room than AIR" means for sel
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 2","synth":"bowed","phrase":["C3","G3","C4","E4","G4"],"label":"柏林弦乐的中低音区","label_en":"Berlin strings in the lower middle","hint":"先听房间与近场的比例，再想这一句该用哪支麦克风","hint_en":"Hear the room against the close mic, then choose which signal the line needs"}
 ```
+
+## Related entries
+
+See also: [[glossary:legato]], [[instrument:cello]], [[instrument:timpani]].
 :::

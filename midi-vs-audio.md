@@ -21,8 +21,11 @@ instances:
 sources:
   - MIDI 1.0 的传输速率与消息长度；MMA 公开规范是主要依据。
   - 数字音频采样率与量化的定义——依据来自数字音频教材。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=MIDI%20versus%20Audio · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -83,6 +86,10 @@ MIDI 不是压缩音频。MIDI 轨也能发声，但声音来自音源。音频�
 ## 练习与验收标准：怎么听出来、哪里容易错
 
 练习从选择开始：给三个场景，独唱带房间、需要反复改音高的旋律、要换鼓组的节奏，分别判断该录 MIDI 还是音频，并写出不可再生元素。第二步是听辨：把同一段旋律的 MIDI 与音频版本加速一成，说出哪一个变调、哪一个不变。验收标准写具体：能说明 44.1 kHz 与 3125 字节每秒描述的不是同一件事，能解释 MIDI 重复段为何逐字相同，能说出混音阶段 MIDI 最终要变成音频。哪里容易错，就错在把 MIDI 当压缩音频、把文件小当音质差、把两种轨当成互斥；这三点说清，本条即达标。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[glossary:sampler]]、[[instrument:piano]]。
 :::
 
 ::: en
@@ -143,4 +150,8 @@ Work back by need: decide what to record before discussing treatment.
 ## Exercises and acceptance: how to hear it and where it goes wrong
 
 Start with selection: for three scenarios — a sung vocal with room, a melody whose pitch will change repeatedly, a rhythm needing a new drum kit — decide MIDI or audio and list the non-recreatable elements. Next, listening: speed up MIDI and audio versions of one melody by a tenth and say which shifts pitch and which does not. Acceptance is concrete: you can explain that 44.1 kHz and 3,125 bytes per second describe different things, why repeated MIDI phrases are identical, and why MIDI must become audio by mix time. The places to go wrong are treating MIDI as compressed audio, small files as poor sound, and the two tracks as mutually exclusive. Get those three right and this entry is learned.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[glossary:sampler]], [[instrument:piano]].
 :::

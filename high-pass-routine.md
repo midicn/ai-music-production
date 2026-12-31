@@ -22,8 +22,11 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, EQ chapter.
   - Udo Zölzer, DAFX.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=High-Pass%20in%20Daily%20Practice · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -109,6 +112,10 @@ updated: 2026-12-18
 练习四：处理一段旋律与钢琴低音重叠的素材。验收标准是你能否让钢琴继续提供底座，而不是把两者一起切薄。
 
 完成这些后，你应该能把高通当作按声部定制的日常动作，而不是每轨必做的机械步骤。做不到时，回到扫频重新找该声部的底。
+
+## 相关条目
+
+进一步对照：[[glossary:eq]]、[[glossary:bus]]、[[instrument:voice]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -195,4 +202,8 @@ Exercise three: make a level-matched bypass comparison. You pass when you can te
 Exercise four: process a melody with overlapping piano bass. You pass when the piano still provides a floor instead of both parts being thinned together.
 
 After these, you should treat a high-pass as a part-by-part daily action rather than a compulsory step on every track. If not, return to the sweep and find the part's floor again.
+
+## Related entries
+
+See also: [[glossary:eq]], [[glossary:bus]], [[instrument:voice]], [[instrument:drum-kit]].
 :::

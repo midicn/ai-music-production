@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论训练语料构成与适用范围，需要依据模型卡及研究的数据说明核对；普通曲库 MIDI 不是训练数据统计，也不能证明模型在某传统或语言上的偏差。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +90,10 @@ example_basis: "本页讨论训练语料构成与适用范围，需要依据模�
 ## 练习与验收标准
 
 选一个你不熟悉的传统与一段虚拟项目需求，做一次十条的抽样核对表，并写一段对外说明。验收标准是：三类偏差各有一行证据；区分官方声明、编辑实测与编辑推断；记录模型版本与核验日期；至少两条由人工顾问校对；每项不通过都有具体处理；社群限制写「待确认」而非默认可用；对外说明分清工具生成与人工修订；结尾声明不构成法律保证。做到这些，你得到的不是「模型懂这个传统」的结论，而是一张能继续核对的偏差表。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -153,4 +161,8 @@ Only a minority passes, so without human review the output cannot represent the 
 ## Exercise and acceptance criteria
 
 Choose a tradition you are unfamiliar with and a fictional brief, then produce a ten-item review table and a public description. Pass when each of the three bias sources has a row of evidence; official statements, editorial tests and editorial inference are labelled separately; model version and verification date are recorded; at least two items were reviewed by a human consultant; every failure has a concrete action; community restrictions say "pending" rather than assumed clear; the public description separates generated from revised parts; and the closing note states the work is not legal advice. Then you have a bias table to keep checking, not a claim that the model understands the tradition.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[instrument:voice]].
 :::

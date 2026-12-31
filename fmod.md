@@ -24,7 +24,6 @@ instances:
 sources:
   - FMOD Studio 的 Event、参数、Snapshot 与 Live Update，对照Firelight 公开文档整理。
   - 运行时的 bank 加载与引擎集成（官方集成文档）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=FMOD · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: middleware
 tool_vendor: Firelight Technologies
 tool_form: 桌面应用
@@ -33,6 +32,10 @@ tool_price: 按量
 tool_jobs: [游戏音频, 交互音乐, 声音设计, 实现]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -117,6 +120,10 @@ Wwise 适合复杂状态与多平台大团队；Unity 内置音频够原型与�
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e e q e e q q","bpm":110,"label":"随强度参数变化的脉冲","label_en":"A pulse that follows an intensity parameter","hint":"先听这个节奏型，再想参数升高时哪一层先加进来","hint_en":"Hear the pattern, then decide which layer enters first as the parameter rises"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:sound-design]]、[[glossary:automation]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -201,4 +208,8 @@ Close with four sentences. What it is: the specific job this page helps with, no
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e e q e e q q","bpm":110,"label":"A pulse that follows an intensity parameter","label_en":"A pulse that follows an intensity parameter","hint":"Hear the pattern, then decide which layer enters first as the parameter rises","hint_en":"Hear the pattern, then decide which layer enters first as the parameter rises"}
 ```
+
+## Related entries
+
+See also: [[glossary:sound-design]], [[glossary:automation]], [[instrument:drum-kit]].
 :::

@@ -26,6 +26,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "多语言版本需要核对各语言音素、歌词分句与字幕时间码，并逐语言交给母语者确认；只播放一段音乐无法证明声调、重音与文本同步准确，因此以可核查的对齐流程为证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -75,6 +79,10 @@ example_basis: "多语言版本需要核对各语言音素、歌词分句与字�
 ## 练习与验收标准
 
 选一首你有伴奏的歌，做两到三个语言的短版本，并为每个语言写一份字幕。验收标准是各版本时长差不超过一秒、段落与伴奏完全对齐；调性与速度一致；音节与旋律一一对应且重音不落弱拍；版本间响度差不超过 0.5 LU；字幕与演唱逐字一致；每个语言的授权与地区范围分别写明；文件名带语言代码；母语者通听后确认没有错读。把版本表与审校记录一起交，若还需要你解释某句为什么这样唱，就说明还没通过。
+
+## 相关条目
+
+进一步对照：[[glossary:melody]]、[[glossary:tempo]]、[[glossary:key]]。
 :::
 
 ::: en
@@ -124,4 +132,8 @@ The original is ninety seconds with a finished arrangement. The Chinese lyric is
 ## Exercise and acceptance criteria
 
 Take a song for which you have the backing and make two or three short language versions with subtitles for each. Pass when durations differ by no more than one second and align exactly with the backing; key and tempo match; syllables map to melody with stress off weak beats; loudness differs by no more than 0.5 LU; subtitles match the sung words character by character; each language has its own licence and territory note; file names carry language codes; and a native reviewer confirms no misreadings. Submit the version sheet and review notes. If you still need to explain why a line is sung that way, the version has not passed.
+
+## Related entries
+
+See also: [[glossary:melody]], [[glossary:tempo]], [[glossary:key]].
 :::

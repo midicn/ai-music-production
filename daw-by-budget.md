@@ -23,7 +23,6 @@ instances:
 sources:
   - 各家 DAW 的授权方式与教育版条件，参考官方销售页面。
   - 订阅与买断的长期成本结构；公开授权说明是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Choosing%20a%20DAW%20by%20Budget · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: guide
 tool_vendor: —
 tool_form: 流程
@@ -32,6 +31,10 @@ tool_price: 不适用
 tool_jobs: [选型, 预算]
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -109,6 +112,9 @@ updated: 2026-12-18
 
 练习四：用 pdmx-000600 做一次完整交付，写出这笔预算实际覆盖了什么。验收标准是能说明哪一笔是必需、哪一笔可以延后。
 
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:plugin]]、[[instrument:piano]]。
 :::
 
 ::: en
@@ -186,4 +192,7 @@ Exercise three: cost subscription and perpetual for mutopia-000497 over three ye
 
 Exercise four: complete one delivery with pdmx-000600 and write what the budget actually covered. The acceptance criterion is separating the necessary purchases from those that can wait.
 
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:plugin]], [[instrument:piano]].
 :::

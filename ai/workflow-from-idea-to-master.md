@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讲各阶段产物与回退判据，依据官方手册与可复查的操作记录；固定 MIDI 或合成试听无法证明某生成服务的流程效果，也不能替代逐阶段核对。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -79,6 +83,10 @@ example_basis: "本页讲各阶段产物与回退判据，依据官方手册与�
 练习：为一段三十秒片头走完六步，每步保存一份产物和一句验收结论，再故意制造一个结构问题和一个规格问题，分别写出应回到的阶段。
 
 验收标准：六个阶段都有对应产物；每轮只改一个变量，且有可回退版本；试听记录带时间点；失败项能按类型回到正确阶段；交付清单含文件、版本与说明，并在新位置打开验证通过。不要把流程写成步骤就当成保证，也不要用一次性漂亮结果代替可继续修改的资料。做到这些，你就有了一条可复用的制作路径。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:stems]]、[[glossary:lufs]]。
 :::
 
 ::: en
@@ -139,4 +147,8 @@ If music masks the words, decide whether editing or available stems can solve th
 Exercise: take a thirty-second intro through all six steps, saving one output and one acceptance conclusion per step. Then deliberately create one structural and one specification problem and write which stage each should return to.
 
 Pass when all six stages have an output; each round changed one variable with a reversible version; the listening log carries timestamps; failures map by type to the correct stage; and the delivery manifest lists files, version and notes and opens successfully in a new location. A written workflow is no guarantee, and a one-off pretty result cannot replace editable records. Then you have a reusable production path.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:stems]], [[glossary:lufs]].
 :::

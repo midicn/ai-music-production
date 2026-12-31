@@ -24,6 +24,10 @@ sources:
   - Eargle, The Microphone Book, 3rd ed., directivity and proximity chapters
   - Olson, Acoustical Engineering, pressure-gradient microphone theory
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -95,6 +99,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：用 m21-000602 规划一次合唱阵列，再用实际话筒录音验证。验收：能说明为什么指向性比较需要实际录音，而不能只看理想图形。练习二：在 openscore-000008 上固定话筒、只改距离录声乐。验收：能听出近讲效应，并说明理想压力式全指向仍可能受声场与结构影响。练习三：在 groove-000003 上绕话筒走一圈拍手，再把心形转到 180 度。验收：能区分方向响应、近讲效应与后向抑制三种变化。练习四：用8字形隔离一个旁边声源。验收：能说明为什么要用侧面零点、不能把后瓣当隔离区，并确认前后输出极性相反。四项全过，才说明你能把指向性当成可核查的摆位判断。
+
+## 相关条目
+
+进一步对照：[[glossary:polar-pattern]]、[[glossary:microphone]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -167,4 +175,8 @@ Case one, m21-000602, where choral texture helps plan arrays and part layout whi
 ## Exercises and acceptance criteria
 
 Exercise one: plan a choral array on m21-000602 and verify it with real microphone recordings. Pass: you can say why pattern comparison needs real recordings rather than an ideal plot. Exercise two: on openscore-000008, fix the mic and change only distance on vocal material. Pass: you can hear proximity effect and explain that an ideal pressure omni can still be affected by field and construction. Exercise three: on groove-000003, clap around the mic and then turn a cardioid to 180 degrees. Pass: you can separate direction response, proximity effect and rear rejection. Exercise four: isolate an adjacent source with a figure-eight. Pass: you can explain why the side null is used and the rear lobe is not, and confirm the front and rear outputs have opposite polarity. Pass all four and you can treat polar patterns as a checkable placement judgement.
+
+## Related entries
+
+See also: [[glossary:polar-pattern]], [[glossary:microphone]], [[instrument:drum-kit]].
 :::

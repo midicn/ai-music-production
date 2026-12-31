@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "本页用空间音频的设置步骤与监听核对作证据，说明定位线索如何落地；示意合成与曲库试听不能证明模型具备空间渲染能力，工具能力须按版本核验。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

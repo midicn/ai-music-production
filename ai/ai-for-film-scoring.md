@@ -20,6 +20,10 @@ sources:
   - https://www.aes.org/
   - https://www.soundonsound.com/
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +89,10 @@ updated: "2026-11-28"
 ## 练习与验收标准
 
 选一段两分钟的片场，按上面七步做出 temp、定稿拆分与一条短 cue，交付时间线、参数表、修订记录和一张对照表。验收标准是：每场入点出点与长度写明；temp 与定稿目录分离；导演参考已翻译成四项参数；主题由人写或人改；短 cue 长度在十秒到一分钟；每条反馈都有小节位置；三条 C1 曲目各有一条对照结论；合成短句只作听辨用途。流程拆分见[配乐时间表](../cue-sheet-template/)，分轨交付见[给客户交付](../work-deliver-client/)。做到这些，你交付的是有结构关系的配乐，而不是一段好听的孤曲。
+
+## 相关条目
+
+进一步对照：[[glossary:cue]]、[[glossary:stems]]。
 :::
 
 ::: en
@@ -150,4 +158,8 @@ These three C1 tracks are reference material for the process, not AI model outpu
 ## Exercise and acceptance criteria
 
 Take a two-minute scene and produce a temp, a final split and one short cue through the seven steps. Submit a timeline, a parameter sheet, a revision log and a comparison sheet. Pass when in, out and length are written for every scene; temp and final folders are separate; each reference is translated into four parameters; the theme is written or revised by a person; the short cue runs ten seconds to a minute; each note has a bar position; each C1 track has a comparison conclusion; and the synthesized phrase is used only for listening practice. See the [cue sheet](../cue-sheet-template/) for the breakdown and [delivering to a client](../work-deliver-client/) for stems. Then you are delivering a score with structural relationships, not one pleasing isolated cue.
+
+## Related entries
+
+See also: [[glossary:cue]], [[glossary:stems]].
 :::

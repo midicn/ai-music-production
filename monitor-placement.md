@@ -22,8 +22,11 @@ instances:
 sources:
   - Toole, Floyd，Sound Reproduction（Focal Press）— 监听摆位与房间章节核对，未引用
   - Newell, Philip，Recording Studio Design（Focal Press）— 控制室几何章节核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Monitor%20Placement · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +88,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5"],"label":"单声道中心测试","label_en":"Mono centre test","hint":"播这条单声道短句，声音应稳定停在两只音箱中间；偏了先查对称与角度。","hint_en":"Play this mono phrase; it should stay centred between the speakers. If it pulls, check symmetry and angle first."}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:nearfield-monitor]]、[[glossary:monitoring]]、[[glossary:comb-filtering]]、[[instrument:piano]]。
 :::
 
 ::: en
@@ -147,4 +154,8 @@ Judge actions, not claims. One: explain what boundary gain, comb filtering and a
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5"],"label":"Mono centre test","label_en":"Mono centre test","hint":"Play this mono phrase; it should stay centred between the speakers. If it pulls, check symmetry and angle first.","hint_en":"Play this mono phrase; it should stay centred between the speakers. If it pulls, check symmetry and angle first."}
 ```
+
+## Related entries
+
+See also: [[glossary:nearfield-monitor]], [[glossary:monitoring]], [[glossary:comb-filtering]], [[instrument:piano]].
 :::

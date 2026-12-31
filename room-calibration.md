@@ -23,8 +23,11 @@ instances:
 sources:
   - Toole, Floyd，Sound Reproduction（Focal Press）— 房间校正与听觉章节核对，未引用
   - Everest, F. Alton，Master Handbook of Acoustics（McGraw-Hill）— 测量与均衡章节核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Room%20Calibration · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +94,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：测五个位置并取平均，标出一个峰与一个谷，判断哪个能修。验收：能说明谷多为抵消、不应硬提。练习二：校准前后播同一段并匹配响度，比较人声与低频。验收：能说出人声是否变薄、低频是否变空。练习三：用单声道检查校准后的声像。验收：能判断声像是否变散，并给出回到摆位的理由。三项全过，才说明你能把房间校准当成有边界的流程，而不是把曲线拉平的按钮。
+
+## 相关条目
+
+进一步对照：[[glossary:room-treatment]]、[[glossary:room-mode]]、[[glossary:reference-track]]、[[glossary:monitoring]]。
 :::
 
 ::: en
@@ -158,4 +165,8 @@ Case one, pdmx-002760: "Corcovado" for piano and nylon guitar, a small ensemble 
 ## Exercises and acceptance criteria
 
 Exercise one: measure five positions, average them, mark one peak and one null and decide which can be fixed. Pass: you can explain that nulls are usually cancellation and must not be boosted. Exercise two: play the same passage before and after calibration at matched loudness and compare voice and bass. Pass: you can say whether the voice thinned or the bass hollowed. Exercise three: check the calibrated image in mono. Pass: you can tell whether the image drifted and give a reason to return to placement. Pass all three and you can treat room calibration as a process with boundaries, not a button that straightens a curve.
+
+## Related entries
+
+See also: [[glossary:room-treatment]], [[glossary:room-mode]], [[glossary:reference-track]], [[glossary:monitoring]].
 :::

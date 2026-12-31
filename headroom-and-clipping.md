@@ -21,8 +21,11 @@ instances:
 sources:
   - 浮点与定点满刻度的差别，对照数字音频惯例整理。
   - 增益结构的分级做法（录音工程公开资料）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Headroom%20and%20Clipping · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -108,6 +111,10 @@ Headroom是信号离下一个环节可接受上限的余量。定点文件与转
 练习四：在渐强段上比较采样峰值与真峰值检查。验收标准是你能否按交付要求判断哪一版需要重导，而不是只看表头颜色。
 
 完成这些后，你应该能把余量问题定位到具体一级，而不是靠加限制器碰运气。做不到时，回到逐级基线重新测一遍。
+
+## 相关条目
+
+进一步对照：[[glossary:headroom]]、[[glossary:bit-depth]]、[[glossary:compressor]]。
 :::
 
 ::: en
@@ -194,4 +201,8 @@ Exercise three: compare lowering gain at a float node with lowering gain after a
 Exercise four: check sample peak and true peak on a crescendo. You pass when you can decide from delivery requirements which version needs re-export rather than from meter colour.
 
 After these, you should locate headroom problems at a specific stage rather than adding limiters by guesswork. If not, rebuild the staged baseline and measure again.
+
+## Related entries
+
+See also: [[glossary:headroom]], [[glossary:bit-depth]], [[glossary:compressor]].
 :::

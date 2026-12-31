@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论对白与画面下的音乐编辑，需要在真实画面、对白和混音轨中确认进出点；普通 MIDI 没有采访录音和视频，不能证明纪录片对白被正确让位。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -81,6 +85,10 @@ example_basis: "本页讨论对白与画面下的音乐编辑，需要在真实�
 ## 练习与验收标准
 
 取一段虚拟的十分钟纪录片结构，做一张至少六行的段落表，并完成一次采访让位测试。验收标准是：每段都有时长、职责、密度与进出方式；高密度段落在全片只出现一次；采访前收与句尾复位都写明时间；接缝尾音已清理；多受访者共用一条音乐线；历史质感不含过量噪声；结论区分官方声明、编辑实测与编辑推断并写明核验日期。做到这些，音乐才能托住信息而不是替信息说话。
+
+## 相关条目
+
+进一步对照：[[glossary:cue]]、[[glossary:dynamics]]、[[glossary:incidental-music]]。
 :::
 
 ::: en
@@ -143,4 +151,8 @@ Only forty seconds of ten minutes are high density; the rest is held by timbre a
 ## Exercise and acceptance criteria
 
 Take a fictional ten-minute structure, produce a section table of at least six rows and run one interview-ducking test. Pass when each section has duration, job, density and entry or exit; the high-density section occurs once; ducking and restore times are stated in seconds; seam tails were cleaned; several subjects share one musical thread; period texture is not overloaded with noise; and the conclusion distinguishes official statement, editorial test and editorial inference with a verification date. Then the music carries the information rather than speaking in its place.
+
+## Related entries
+
+See also: [[glossary:cue]], [[glossary:dynamics]], [[glossary:incidental-music]].
 :::

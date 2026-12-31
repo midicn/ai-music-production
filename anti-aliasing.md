@@ -23,6 +23,10 @@ sources:
   - Ken C. Pohlmann, Principles of Digital Audio — 用于核对混叠与过采样的机制。
   - Julius O. Smith III, Digital Audio Resampling — 用于核对重采样滤波与过渡带的说明。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +88,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：用单频正弦在固定采样率下做一次越界测试，记录输入频率、采样率与频谱上线移动的方向。验收：能用采样率算出折返后的频率，而不是只写"听起来怪"。练习二：同一降采样器在抗混叠开与关两种状态下各渲染一次，写出高频段新增分量。验收：能说明滤波必须在采样前工作。练习三：对一段含非线性失真的素材比较过采样与带限选项。验收：能指出哪一处设置改变了新生成高频，而不是改了音量。练习四：听复杂音乐里的金属声，列出至少两种非混叠的可能来源。验收：判断与排查表一致，且不给素材下确定性诊断。四项全过，才说明你能把抗混叠当成可核查的测试，而不是一个形容词。
+
+## 相关条目
+
+进一步对照：[[glossary:sample-rate]]、[[glossary:harmonics]]、[[glossary:timbre]]。
 :::
 
 ::: en
@@ -146,4 +154,8 @@ Case one, drum material: render the same drums with and without band limiting, s
 
 ## Exercises and acceptance criteria
 Exercise one: run a single sine past the boundary at a fixed sample rate, recording input frequency, rate and the direction the spectral line moves. Pass: you can calculate the folded frequency rather than only writing "sounds odd". Exercise two: render the same downsampler with anti-alias on and off and list extra components in the high band. Pass: you can say the filter must work before sampling. Exercise three: compare oversampling with band-limited mode on a distorted passage. Pass: you can name which setting changed the new highs, not the volume. Exercise four: hear metallic sound in complex music and list at least two non-aliasing sources. Pass: your judgement matches the troubleshooting table and you give no certain diagnosis from the material alone. Pass all four and you can treat anti-aliasing as a checkable test rather than an adjective.
+
+## Related entries
+
+See also: [[glossary:sample-rate]], [[glossary:harmonics]], [[glossary:timbre]].
 :::

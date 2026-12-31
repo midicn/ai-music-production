@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论时间定位反馈与修改闭环，需要检查审阅记录、版本与已完结意见是否可追溯；普通音乐回放不能证明客户确认、评论归属或修改范围，因此只用可核查的操作步骤与自绘流程图。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -75,6 +79,10 @@ example_basis: "本页讨论时间定位反馈与修改闭环，需要检查审�
 ## 练习与验收标准
 
 为一个三十秒项目设计一次完整审阅，交付阶段表、四问反馈表、两轮确认邮件模板与交付清单。验收标准是：每阶段选项不超过三个且按意图命名；草图等电平、同起点；反馈包含保留、去掉、时间码、参考四项；合同写明包含两轮与换方向定义；至少一次手机或电视复听；每轮有已改与未改的确认记录；权利事项单独核而不写永久承诺。做到这些，你管理的是决策，不是文件数量。
+
+## 相关条目
+
+进一步对照：[[glossary:reference-track]]、[[glossary:sync-license]]。
 :::
 
 ::: en
@@ -131,4 +139,8 @@ A thirty-second advertising cue had two revisions in the contract. The direction
 ## Exercise and acceptance criteria
 
 Design one complete review for a thirty-second project. Submit a stage table, a four-question feedback form, two confirmation-email templates and a delivery checklist. Pass when each stage has at most three intent-named options; sketches are level-matched with the same start; feedback covers keep, remove, timecode and reference; the contract states two included revisions and defines a new direction; at least one phone or television listen is planned; each round records what changed and what did not; and rights are checked separately with no permanent promise. Then you are managing decisions, not file counts.
+
+## Related entries
+
+See also: [[glossary:reference-track]], [[glossary:sync-license]].
 :::

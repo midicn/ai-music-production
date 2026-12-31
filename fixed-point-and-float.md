@@ -20,8 +20,12 @@ instances:
   - musicnet-000067 | 四声部可作等增益叠加练习，峰值与可恢复性需测量实际渲染 | Four parts support equal-gain summing practice; measure peaks and recovery on the actual render
 sources:
   - 浮点与定点音频通路的差异.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Fixed%20Point%20and%20Floating%20Point · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+  - 站内条目与公开链接复核（2026-12-31）：本页关联的已发布条目与站内导航，可作为范围与互证依据，可在对应站点核对。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -107,6 +111,10 @@ updated: 2026-12-18
 练习四：在不含非线性环节的链上让表头越过零并检查恢复。验收标准是你能否说明什么时候不必自动加限制器，以及什么时候余量已经无法找回。
 
 完成这些后，你应该能按环节判断可恢复性，而不是从文件扩展名推断。做不到时，回到浮点与定点两条路径的对照重做一次。
+
+## 相关条目
+
+进一步对照：[[glossary:headroom]]、[[glossary:clipping]]、[[glossary:bit-depth]]。
 :::
 
 ::: en
@@ -193,4 +201,8 @@ Exercise three: compare peaks before and after summing four equal-gain parts. Yo
 Exercise four: cross zero in a chain without nonlinear stages and check recovery. You pass when you can say when a limiter is unnecessary and when margin can no longer be recovered.
 
 After these, you should judge recoverability stage by stage rather than from a file extension. If not, rebuild the float and fixed-point comparison once more.
+
+## Related entries
+
+See also: [[glossary:headroom]], [[glossary:clipping]], [[glossary:bit-depth]].
 :::

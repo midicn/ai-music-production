@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论任务、模型设置与修改记录，需要核对真实服务任务及随机状态的记录方式；重复播放固定 MIDI 不能说明模型参数已完整记录或推理可重现。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -77,6 +81,10 @@ example_basis: "本页讨论任务、模型设置与修改记录，需要核对�
 ## 练习与验收标准
 
 选一段已有音频，补做一条完整记录并交给同事复现。交付一份 CSV 日志、一份提示词与参数快照、一份改动说明。验收标准是：每行都有日期、工具与精确版本；提示词原文与种子单独存档；至少一条失败尝试写了具体理由；参考素材的授权状态有证据或标为待确认；输出文件有校验值；同事只凭记录能做出一个结构一致的结果。做到这些，你的记录才从“做过”变成“可辩护”。方法对比见[盲听测试](../blind-listening-tests/)，成本口径见[调用成本与配额](../ai-api-cost-map/)。
+
+## 相关条目
+
+进一步对照：[[glossary:diffusion]]、[[glossary:midi-protocol]]、[[glossary:daw]]。
 :::
 
 ::: en
@@ -135,4 +143,8 @@ For a thirty-second opener, a row might read: date 2026-11-28, operator A, tool 
 ## Exercise and acceptance criteria
 
 Take an existing piece and write one complete record for it, then hand it to a colleague to reproduce. Submit one CSV log, one prompt-and-settings snapshot and one change note. Pass when every row has a date and exact tool version; the verbatim prompt and seed are stored separately; at least one failed attempt has a concrete reason; reference material has licence evidence or is marked pending; outputs have hashes; and the colleague can produce a structurally consistent result from the record alone. Then your record has moved from “done” to “defensible”. For comparison methods see [blind listening tests](../blind-listening-tests/), and for cost basis see [API cost and quotas](../ai-api-cost-map/).
+
+## Related entries
+
+See also: [[glossary:diffusion]], [[glossary:midi-protocol]], [[glossary:daw]].
 :::

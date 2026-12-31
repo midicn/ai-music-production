@@ -30,8 +30,11 @@ instances:
 sources:
   - 引擎结构、双层与调制功能，对照厂商公开页面整理。
   - 授权与安装方式（厂商授权说明）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Spectrasonics%20Omnisphere · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -105,6 +108,10 @@ STEAM 引擎把采样与合成揉在一起：两层音色、滤波器、调制�
 ```audiolab
 {"type":"instrument","gm":"Pad 2 (warm)","synth":"bowed","phrase":["C3","G3","C4","E4","G4"],"label":"一层合成铺底","label_en":"A synth pad layer","hint":"先听它的高频在不在动，再想这一层该盖住谁、让开谁","hint_en":"Hear whether the top end moves, then decide what this layer covers and what it leaves"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:sound-design]]、[[glossary:texture]]、[[instrument:polysynth]]。
 :::
 
 ::: en
@@ -178,4 +185,8 @@ Exercise one: make an eight-bar bed with one layer on oga-000033. Pass when stat
 ```audiolab
 {"type":"instrument","gm":"Pad 2 (warm)","synth":"bowed","phrase":["C3","G3","C4","E4","G4"],"label":"一层合成铺底","label_en":"A synth pad layer","hint":"先听它的高频在不在动，再想这一层该盖住谁、让开谁","hint_en":"Hear whether the top end moves, then decide what this layer covers and what it leaves"}
 ```
+
+## Related entries
+
+See also: [[glossary:sound-design]], [[glossary:texture]], [[instrument:polysynth]].
 :::

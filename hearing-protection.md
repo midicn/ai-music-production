@@ -21,8 +21,11 @@ instances:
 sources:
   - 噪声暴露与听力损伤的关系，参考职业健康公开资料。
   - 监听音量与暴露时长的换算；音频行业惯例是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Hearing%20Protection · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +87,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":86,"label":"持续的低频律动","label_en":"A steady low pulse","hint":"这类声音不刺耳，却最容易让人忘记控制音量与时长","hint_en":"This kind of sound never feels harsh, which is why level and duration slip"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:monitoring]]、[[glossary:nearfield-monitor]]、[[glossary:headroom]]。
 :::
 
 ::: en
@@ -146,4 +153,8 @@ Judge actions, not claims. One: explain why level and duration must be managed t
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":86,"label":"A steady low pulse","label_en":"A steady low pulse","hint":"This kind of sound never feels harsh, which is why level and duration slip","hint_en":"This kind of sound never feels harsh, which is why level and duration slip"}
 ```
+
+## Related entries
+
+See also: [[glossary:monitoring]], [[glossary:nearfield-monitor]], [[glossary:headroom]].
 :::

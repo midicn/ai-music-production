@@ -18,6 +18,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讲导出规格、分轨结构与交付命名，须以工具导出选项和实际文件清单核对；固定曲目试听无法证明是否提供独立声部或完整工程依赖。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +88,10 @@ example_basis: "本页讲导出规格、分轨结构与交付命名，须以工�
 练习：为一首六十秒曲子设计交付包，按只听、再编辑、归档三种用途分别列出文件清单，写出命名规则与说明文件内容，并用虚构规格填一张八项清单，标出每项对应的验收证据。
 
 验收标准：清单按用途分组，不是简单堆文件；分轨按总线而非一件乐器一轨；采样率、位深与余量写明且未被虚标；命名全为 ASCII、无空格、版本号补零；说明含速度、调性、文件版本与插件；接收方 DAW 打开后轨道数、起点和采样率一致。做到这些，交付包才真正让对方能接着做。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:sample-rate]]、[[glossary:bit-depth]]。
 :::
 
 ::: en
@@ -150,4 +158,8 @@ Name files as project, track, version, stem, tempo and date in ASCII without spa
 Exercise: design a delivery package for a sixty-second song. List files separately for listen-only, further-editing and archiving uses, write the naming rule and readme content, and fill an eight-item checklist with fictional specs, marking the evidence for each item.
 
 Pass when the list is grouped by use rather than dumped as files; stems are bus-grouped rather than one instrument per track; sample rate, bit depth and headroom are stated without inflation; naming is all ASCII with no spaces and zero-padded versions; the readme includes tempo, key, file versions and plug-ins; and the recipient's DAW opens the package with matching track count, start point and sample rate. Then the package truly lets someone continue.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:sample-rate]], [[glossary:bit-depth]].
 :::

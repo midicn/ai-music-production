@@ -21,8 +21,11 @@ instances:
 sources:
   - MIDI 1.0 规范对 Note On 力度与两类触后的定义，参考 MMA 公开规范。
   - 本库 C1 文件的力度分布与复音触后统计，由本地 SMF 解析脚本核对，数值随文件而定
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Velocity%20and%20Aftertouch · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -97,6 +100,10 @@ Note On 的状态字节是 0x9n，后跟键号与力度，力度取 1 到 127，
 练习三：用 groove-000693 做一次镲片止音对照。验收标准是能听出压力从高值跳到 0 的那一刻，并说出它对应哪个键号。
 
 练习四：对一条弦乐长音分别用通道压力、每音压力与 CC1 做三版表情。验收标准是能说出三者作用范围的不同，并在换键盘后重校一次曲线。
+
+## 相关条目
+
+进一步对照：[[glossary:velocity]]、[[glossary:midi-protocol]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -171,4 +178,8 @@ Exercise two: listen to soft and loud passages in musicnet-000315 and describe t
 Exercise three: run a cymbal-choke comparison on groove-000693. The acceptance criterion is hearing the moment pressure jumps from high to zero and naming the key number it lands on.
 
 Exercise four: make three expression versions of a sustained string note using channel pressure, per-note pressure and CC1. The acceptance criterion is explaining the different scope of each and recalibrating the curve after switching keyboards.
+
+## Related entries
+
+See also: [[glossary:velocity]], [[glossary:midi-protocol]], [[instrument:drum-kit]].
 :::

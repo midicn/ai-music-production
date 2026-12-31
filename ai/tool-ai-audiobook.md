@@ -26,6 +26,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "有声书工具涉及发音标记、分章与平台准入，ACX 对未经授权的合成朗读另有限制；普通音频播放不能证明全文发音合格或具备投稿资格。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +89,10 @@ example_basis: "有声书工具涉及发音标记、分章与平台准入，ACX 
 ## 练习与验收标准
 
 取一章约三千字的文本，交付切块清单、发音词典、样章录音、章节交付检查表和平台准入核验记录。验收标准是：块大小在一到三千字且可单独重录；专名、多音字、数字与缩写都有条目；音标或近似拼写只用一个约定；首尾留白按接收平台要求，响度全书一致；元数据写全书名、章号、作者与朗读者；保留未处理干声；平台准入与声音授权标注核验日期且不写永久承诺。做到这些，批量制作才不会在第七章因为一个名字读错而返工。
+
+## 相关条目
+
+进一步对照：[[glossary:loudness-normalization]]、[[glossary:lufs]]、[[glossary:music-copyright]]、[[glossary:public-domain]]。
 :::
 
 ::: en
@@ -144,4 +152,8 @@ A two-hundred-thousand-word book starts with a sample chapter of about four thou
 ## Exercise and acceptance criteria
 
 Take a chapter of about three thousand characters and submit a chunk list, a pronunciation lexicon, a sample recording, a chapter delivery checklist and a platform-eligibility verification record. Pass when chunks are one to three thousand characters and re-recordable; names, heteronyms, numbers and abbreviations all have entries; one spelling convention is used; head and tail spacing follows the receiving platform and loudness is consistent book-wide; metadata carries book, chapter, author and narrator; an untreated dry master is kept; and eligibility and voice authorisation carry verification dates with no permanent promises. Then batch production cannot be derailed in chapter seven by a single misread name.
+
+## Related entries
+
+See also: [[glossary:loudness-normalization]], [[glossary:lufs]], [[glossary:music-copyright]], [[glossary:public-domain]].
 :::

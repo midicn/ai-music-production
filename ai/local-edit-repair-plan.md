@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页说明实际制作流程与文件核验方法，工作表示例为虚拟教学项目；须以工具说明和自己的输出文件核对，曲目试听或合成音不能证明生成服务的局部修改效果，因此用可核查的返修单、操作步骤与自绘图说明。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -83,6 +87,10 @@ example_basis: "本页说明实际制作流程与文件核验方法，工作表�
 ## 练习与验收标准
 
 选一段带瑕疵的素材，写一张完整的返修单并执行一次局部修补，交付返修单、修改前后对照与接缝结论。验收标准是：主观描述已改写为时间段与动作；六项字段齐全；确认过工具是否支持选区与导出；复制了版本并保存实际参数；从切点前几秒开始核对接缝；叠入对白复听完整段落；保留修改前参考与返修记录；失败能归到选区、路线、接缝或记录中的一类。做到这些，「不满意」就变成了一次可验收的修改。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:phrase]]。
 :::
 
 ::: en
@@ -147,4 +155,8 @@ Record tool capability in three categories: official statements come from tool d
 ## Exercise and acceptance criteria
 
 Take a flawed passage, write a complete repair form and perform one local repair. Submit the form, a before-and-after comparison and a seam verdict. Pass when the subjective comment is rewritten as a time range and action; all six fields are filled; the tool's selection and export support was confirmed; a version was duplicated with actual settings saved; the seam was checked from seconds before the cut; the whole section was heard with dialogue; the pre-edit reference and log are kept; and each failure is classified as selection, route, seam or record. Then "not satisfied" has become a change you can accept.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:phrase]].
 :::

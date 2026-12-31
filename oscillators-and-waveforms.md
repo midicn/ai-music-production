@@ -22,8 +22,11 @@ instances:
 sources:
   - Gordon Reid, Sound On Sound Synth Secrets.
   - Udo Zölzer, DAFX.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Oscillators%20and%20Waveforms · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -105,6 +108,10 @@ updated: 2026-12-18
 练习三：用两个振荡器做三档递增的失谐。验收标准是能指出从变宽到变脏的转折，并说出拍频速度与失谐量的关系。
 
 练习四：在 oga-000163 里对照锯齿主音与陶笛。验收标准是能说明哪个起点适合做主音、哪个适合做柔和铺底，理由落在谐波构成而不是个人偏好。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:eq]]、[[instrument:prophet-5]]、[[period:modern]]。
 :::
 
 ::: en
@@ -187,4 +194,8 @@ Exercise two: sweep a low-pass once on a square and once on a saw. The acceptanc
 Exercise three: detune two oscillators in three increasing steps. The acceptance criterion is naming the point where width turns into dirt and relating beating speed to detune amount.
 
 Exercise four: compare the saw lead with the ocarina in oga-000163. The acceptance criterion is saying which starting point suits a lead and which a soft pad, with reasons from harmonic makeup rather than preference.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:eq]], [[instrument:prophet-5]], [[period:modern]].
 :::

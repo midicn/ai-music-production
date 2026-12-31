@@ -22,8 +22,11 @@ instances:
 sources:
   - 通行配器教材所述独奏、全奏与织体对比原则，用于事实核对，未引用原文
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Concerto".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Solo%20and%20Tutti · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -105,6 +108,10 @@ updated: 2026-12-18
 练习三：在 pdmx-000120 里听铜管齐奏的音头。验收标准是能判断同步程度，并说明人数为什么不等于重量。
 
 练习四：给一段齐奏留一个空拍。验收标准是能听出重量增加，并解释留白为什么让整体轮廓更清楚。
+
+## 相关条目
+
+进一步对照：[[glossary:texture]]、[[glossary:tessitura]]、[[instrument:flute]]、[[period:baroque]]。
 :::
 
 ::: en
@@ -187,4 +194,8 @@ Exercise two: give a solo three layers of giving way: simpler accompaniment, cle
 Exercise three: listen to the brass attack in pdmx-000120. The acceptance criterion is judging the degree of synchronisation and explaining why numbers do not equal weight.
 
 Exercise four: leave one beat empty in a tutti. The acceptance criterion is hearing weight increase and explaining why space clarifies the outline of the whole.
+
+## Related entries
+
+See also: [[glossary:texture]], [[glossary:tessitura]], [[instrument:flute]], [[period:baroque]].
 :::

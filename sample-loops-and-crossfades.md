@@ -21,8 +21,11 @@ instances:
 sources:
   - Curtis Roads, The Computer Music Tutorial — 用于核对循环与交叉淡化的做法。
   - Ken C. Pohlmann, Principles of Digital Audio — 用于核对采样回放的接缝与相位问题。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sample%20Loops%20and%20Crossfades · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -93,6 +96,10 @@ updated: 2026-12-18
 练习三：找一处有咔声的循环，按可执行步骤从短淡化开始修正。验收标准是能说明为什么先听接缝再决定淡化长度，并给出修正前后的一句对比。
 
 练习四：把同一循环分别设为不淡化与过长淡化，写出两次听感里接缝与厚度的差别。验收标准是能说明淡化长度同时影响接缝和音色厚度，而不只是盖住咔声。
+
+## 相关条目
+
+进一步对照：[[glossary:sampler]]、[[glossary:timbre]]、[[instrument:samplers]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ Exercise two: on pdmx-000183 move the fade from short to longer than you think r
 Exercise three: find a loop with a click and correct it following the executable steps from a short fade. The acceptance criterion is explaining why you listen to the seam before deciding fade length, plus one sentence of comparison before and after.
 
 Exercise four: set the same loop once with no fade and once with an overlong fade, and write down the difference in seam and body. The acceptance criterion is saying that fade length affects both the seam and the thickness of the tone, not only the click.
+
+## Related entries
+
+See also: [[glossary:sampler]], [[glossary:timbre]], [[instrument:samplers]].
 :::

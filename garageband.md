@@ -24,7 +24,6 @@ sources:
   - 厂商公开的产品说明、平台与免费方式（2026-10 复核）。
   - 循环、鼓手与智能乐器的功能范围，参考官方文档。
   - 与 Logic 的工程兼容关系；官方支持文档是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=GarageBand · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
 tool_kind: daw
 tool_vendor: Apple
@@ -33,6 +32,10 @@ tool_platforms: [macOS, iOS, iPadOS]
 tool_price: 免费
 tool_jobs: [编曲, 录音, 配乐]
 tool_verified: 2026-10-30
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -118,6 +121,10 @@ tool_verified: 2026-10-30
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e q e q e q e","bpm":100,"label":"100 BPM 的入门节拍","label_en":"A beginner pulse at 100 BPM","hint":"先跟着拍手，再想循环里的哪一层该省掉","hint_en":"Clap along first, then decide which layer the loop can lose"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[instrument:drum-kit]]、[[glossary:mastering]]。
 :::
 
 ::: en
@@ -201,4 +208,8 @@ Close with four sentences. What it is: the specific job this page helps with, no
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e q e q e q e","bpm":100,"label":"A beginner pulse at 100 BPM","label_en":"A beginner pulse at 100 BPM","hint":"Clap along first, then decide which layer the loop can lose","hint_en":"Clap along first, then decide which layer the loop can lose"}
 ```
+
+## Related entries
+
+See also: [[glossary:daw]], [[instrument:drum-kit]], [[glossary:mastering]].
 :::

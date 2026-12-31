@@ -23,8 +23,11 @@ sources:
   - Native Instruments Kontakt 手册，KSP 脚本与连奏乐器的相关章节（官方文档）。
   - Curtis Roads, The Computer Music Tutorial, MIT Press，采样回放与包络处理。
   - 弦乐换弓与管乐吐音的演奏惯例，对照配器教材整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Legato%20Scripting · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

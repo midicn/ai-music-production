@@ -21,8 +21,11 @@ instances:
 sources:
   - Välimäki, Parker and Savioja, Fifty Years of Artificial Reverberation, IEEE TASLP 2012.
   - Huber and Runstein, Modern Recording Techniques, reverberation chapter.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Pre-Delay · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -106,6 +109,10 @@ updated: 2026-12-18
 练习三：按歌曲速度换算一次音符时值，再退回毫秒设定。验收标准是你能说明节奏化反射是否适合当前风格，而不是默认它一定更好。
 
 完成这三步后，面对新素材你应该先把衰减和湿声电平固定，再单独调预延迟。如果第一反应是随手填二十毫秒，回到排查表从固定其他参数重新走一遍。
+
+## 相关条目
+
+进一步对照：[[glossary:reverb]]、[[glossary:delay]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -190,4 +197,8 @@ Exercise two: change only pre-delay on a snare to make close and behind versions
 Exercise three: convert to a note value once, then return to a millisecond setting. You pass when you can say whether rhythmic reflections suit the style rather than assuming they are always better.
 
 With these done, a new passage should first prompt fixed decay and wet level, then a single adjustment of pre-delay. If your first move is to dial in twenty milliseconds, go back to the check table and start by fixing the other controls.
+
+## Related entries
+
+See also: [[glossary:reverb]], [[glossary:delay]], [[instrument:voice]].
 :::

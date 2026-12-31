@@ -22,8 +22,11 @@ instances:
 sources:
   - 通行配器教材所述打击乐记谱、音高与余响原则，用于事实核对，未引用原文
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Percussion instruments".
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Scoring%20for%20Percussion · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -105,6 +108,10 @@ updated: 2026-12-18
 练习三：给一段含长余响的句子写两种处理：保留与提前止音。验收标准是能听出哪一种让下一句的弱奏更清楚，并解释原因是余响覆盖了起点。
 
 练习四：为一段总谱标出所有重音点并删去一半。验收标准是能说明删去的是哪些、为什么剩下的重音反而更有力量。
+
+## 相关条目
+
+进一步对照：[[instrument:timpani]]、[[instrument:snare-drum]]、[[instrument:bass-drum]]、[[glossary:dynamics]]。
 :::
 
 ::: en
@@ -187,4 +194,8 @@ Exercise two: check the timpani entry against the string motive in mutopia-00049
 Exercise three: write two versions of a long-ring passage, one kept and one damped early. The acceptance criterion is hearing which lets the next soft phrase come through and explaining that the ring covered the start.
 
 Exercise four: mark all accents in a passage and remove half. The acceptance criterion is saying which ones were removed and why the remaining accents gain power.
+
+## Related entries
+
+See also: [[instrument:timpani]], [[instrument:snare-drum]], [[instrument:bass-drum]], [[glossary:dynamics]].
 :::

@@ -21,8 +21,11 @@ instances:
 sources:
   - 时钟分配与抖动对转换的影响，参考音频接口厂商技术文档。
   - AES11 数字音频参考时钟的用途；公开标准说明是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Word%20Clock%20and%20Jitter · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -100,6 +103,10 @@ updated: 2026-12-18
 练习三：在管风琴合轨上检查声像聚拢程度。验收标准是你能说明声像变虚来自同步关系还是抖动，以及判断来自哪一次检查。
 
 完成这三步后，面对时钟问题你应该先确认同步关系，再按换线、换主时钟、换设备的顺序排查。如果第一反应是换一台更贵的设备，回到排查表从唯一主时钟重新走一遍。
+
+## 相关条目
+
+进一步对照：[[glossary:sample-rate]]、[[glossary:latency]]、[[glossary:monitoring]]。
 :::
 
 ::: en
@@ -178,4 +185,8 @@ Exercise two: on the same material, compare after swapping the cable and after s
 Exercise three: check image focus on combined organ tracks. You pass when you can say whether blur came from sync or jitter and name the check behind the judgement.
 
 With these done, a clock problem should first prompt a check of the sync relationship, then the cable-master-device order. If your first move is to buy a more expensive device, go back to the check table and start from the single master clock.
+
+## Related entries
+
+See also: [[glossary:sample-rate]], [[glossary:latency]], [[glossary:monitoring]].
 :::

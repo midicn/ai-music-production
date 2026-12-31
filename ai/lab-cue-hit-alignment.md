@@ -20,6 +20,10 @@ sources:
   - https://www.fmod.com/docs/2.04/studio/glossary.html
   - https://www.itu.int/rec/R-REC-BS.1116-3-201502-I/en
 updated: "2026-11-29"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

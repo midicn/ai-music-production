@@ -20,8 +20,11 @@ instances:
 sources:
   - 影视配乐的谱面与画面同步做法，参考配乐工作流程公开资料。
   - 时间码与速度变化在总谱中的标注方式；记谱规范是主要依据。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Film-Score%20Notation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -91,6 +94,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 取一段短片，写一段八到十六小节的谱，包含一次变速与一次提示线。然后只给演奏者分谱，看能否在指定时间码进入。验收标准：时间码与画面清单逐段一致；提示线不超过五条且都落在切换点；分谱只含本声部与提示音符；改一次剪辑后能在十分钟内完成对齐。若任一项不达标，先改谱面信息层级，再考虑演奏问题。这份练习测的是可录音性，不是记谱速度。
+
+## 相关条目
+
+进一步对照：[[glossary:tempo]]、[[glossary:full-score]]。
 :::
 
 ::: en
@@ -160,4 +167,8 @@ Check a score silently first, then with sound. Silent: read the timecode of each
 ## Exercises and acceptance criteria
 
 Take a short scene and write eight to sixteen bars containing one tempo change and one cue line. Hand only the part to a player and see whether they enter at the stated timecode. Acceptance criteria: timecode matches the picture sheet cue by cue; no more than five cue lines, all on cuts; the part contains only the player's line and cues; one editorial change can be realigned within ten minutes. If any item fails, fix the information hierarchy on the page before blaming the player. The exercise tests recordability, not engraving speed.
+
+## Related entries
+
+See also: [[glossary:tempo]], [[glossary:full-score]].
 :::

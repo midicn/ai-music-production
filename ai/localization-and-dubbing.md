@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论语种、音素时序与本地化人声，需要查具体模型语种能力及实际语音渲染与母语者审听；无歌词 MIDI 不能验证母语发音、口音、句长或配音时长适配，因此用可核查的适配表、操作步骤与自绘图说明，不以曲目试听或合成音作证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -80,6 +84,10 @@ example_basis: "本页讨论语种、音素时序与本地化人声，需要查�
 ## 练习与验收标准
 
 取一段十秒带台词的画面，做两个语种的适配，交付时长适配表、发音表、母语者审听结论与授权核验记录。验收标准是：每句字数或音节数有标注；超出句子改写而非加速；人名、品牌、缩写都有发音表；重音与原演员动作对应；母语者审听通过；六项授权无阻断项且未知项已列出；交付说明标出合成段落；失败能归到时长、重音、发音或授权中的一类。做到这些，多语版本才不是「听起来很像」的凑合。
+
+## 相关条目
+
+进一步对照：[[glossary:sync-license]]、[[glossary:timbre]]。
 :::
 
 ::: en
@@ -141,4 +149,8 @@ Record tool capability in three categories: official statements come from model 
 ## Exercise and acceptance criteria
 
 Take a ten-second shot with dialogue, adapt it into two languages, and submit a length-adaptation table, a pronunciation list, a native-review verdict and a rights-check record. Pass when character or syllable counts are marked per line; overruns were rewritten rather than accelerated; names, brands and acronyms have a pronunciation list; stress matches the actor's gesture; a native speaker approved; no rights check blocks and unknowns are listed; the delivery marks synthetic passages; and each failure is classified as timing, stress, pronunciation or consent. Then a multi-language version is more than "it sounds close".
+
+## Related entries
+
+See also: [[glossary:sync-license]], [[glossary:timbre]].
 :::

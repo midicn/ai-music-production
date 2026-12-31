@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-29"
 example_mode: "references"
 example_basis: "本页用同输入一次只改一个变量的对照流程作证据，记录提示版本、种子与结果差异；不冒充模型输出，浏览器合成与示意音不构成模型能力证据。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

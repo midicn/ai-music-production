@@ -15,6 +15,10 @@ links: ["[[glossary:daw]]", "[[glossary:stems]]", "[[glossary:midi-protocol]]"]
 instances: ["groove-000006 | 节奏网格与分轨编辑的入口，适合检查事件是否可逐项修改", "groove-000007 | 同一节奏材料的不同演绎，用于比较微时序与人性化", "mutopia-000622 | 旋律与结构参照，用于说明符号素材进入音频制作前的编辑价值"]
 sources: ["https://github.com/facebookresearch/audiocraft", "https://elevenlabs.io/docs/overview/capabilities/music", "https://deepmind.google/models/lyria/", "https://stability.ai/stable-audio", "https://help.suno.com/en/", "https://docs.acestudio.ai/", "https://github.com/MoonInTheRiver/DiffSinger", "https://github.com/magenta/magenta", "https://github.com/facebookresearch/demucs", "https://www.izotope.com/en/products/rx.html", "https://www.izotope.com/en/products/ozone/engineers", "https://y.qq.com/tme_studio/index.html", "https://tianyin.music.163.com/editor/", "https://platform.mureka.ai/docs/"]
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -114,6 +118,10 @@ updated: "2026-11-28"
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q q q q q q q","bpm":120,"label":"八格节奏控制练习","label_en":"Eight-step control exercise","hint":"浏览器合成节奏，只说明网格上的事件可逐格修改；不是模型输出，也不代表广告成品。","hint_en":"A browser-synthesized grid for editing events one step at a time; it is not model output or an advertisement master."}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:stems]]、[[glossary:midi-protocol]]。
 :::
 
 ::: en
@@ -213,4 +221,8 @@ Acceptance is not “how much AI was used” but traceable inputs, openable outp
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q q q q q q q","bpm":120,"label":"八格节奏控制练习","label_en":"Eight-step control exercise","hint":"浏览器合成节奏，只说明网格上的事件可逐格修改；不是模型输出，也不代表广告成品。","hint_en":"A browser-synthesized grid for editing events one step at a time; it is not model output or an advertisement master."}
 ```
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:stems]], [[glossary:midi-protocol]].
 :::

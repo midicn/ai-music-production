@@ -20,6 +20,10 @@ sources:
   - https://www.music21.org/music21docs/
   - https://www.midi.org/specifications/midi-1-0-detailed-specification/
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -70,6 +74,10 @@ updated: "2026-11-28"
 ```audiolab
 {"type":"instrument","gm":"Flute","synth":"blown","phrase":["E4","G4","A4","G4","E4","D4","C4","D4"],"label":"音色与短句练习","label_en":"Timbre and phrase exercise","hint":"浏览器合成示意；不是模型输出或处理前后对比。","hint_en":"A browser-synthesized exercise, not model output or a processing comparison."}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:melody]]、[[glossary:phrase]]、[[glossary:counter-melody]]。
 :::
 
 ::: en
@@ -120,4 +128,8 @@ Choose your own eight-bar theme and run four inputs: humming, single-line MIDI, 
 ```audiolab
 {"type":"instrument","gm":"Flute","synth":"blown","phrase":["E4","G4","A4","G4","E4","D4","C4","D4"],"label":"Timbre and phrase exercise","label_en":"Timbre and phrase exercise","hint":"A browser-synthesized exercise, not model output or a processing comparison.","hint_en":"A browser-synthesized exercise, not model output or a processing comparison."}
 ```
+
+## Related entries
+
+See also: [[glossary:melody]], [[glossary:phrase]], [[glossary:counter-melody]].
 :::

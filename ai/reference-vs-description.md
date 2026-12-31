@@ -20,6 +20,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页核对工具实际的输入路径与参数，结论只对自己测试的工具、版本和任务成立；固定播放参考片段不能证明条件控制是否生效。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +89,10 @@ example_basis: "本页核对工具实际的输入路径与参数，结论只对�
 ## 练习与验收标准
 
 选一段你有权使用的参考音频，按上面七个步骤做一次文字与参考的对照，交付一份输入清单、一张分项听辨表和一段适用范围结论。验收标准是：参考音频的权利与隐私已确认；可借鉴维度写成清单而不是形容词；当前版本的长度、格式与上传限制有记录；两组候选的需求完全相同且各自保存了参数与文件；旋律、节拍、结构、音色逐项打分；移除测试通过工具参数或移除输入完成；结论写明工具、版本、日期和适用范围。做到这些，文字与参考才各司其职，而不是互相牵制。
+
+## 相关条目
+
+进一步对照：[[glossary:reference-track]]、[[glossary:timbre]]、[[glossary:texture]]。
 :::
 
 ::: en
@@ -150,4 +158,8 @@ If the reference pulls the form off target, move strict requirements to an edita
 ## Exercise and acceptance criteria
 
 Choose a reference clip you are entitled to use, run one text-versus-reference comparison through the seven steps, and submit an input checklist, an itemised listening table and a scope statement. Pass when rights and privacy are cleared; transferable traits are a checklist rather than adjectives; current-version length, format and upload limits are recorded; both candidate sets share one brief and keep their own settings and files; melody, timing, form and texture are scored separately; the removal test uses tool controls or input removal; and the conclusion states tool, version, date and scope. Then text and reference do their own jobs instead of pulling against each other.
+
+## Related entries
+
+See also: [[glossary:reference-track]], [[glossary:timbre]], [[glossary:texture]].
 :::

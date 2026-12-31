@@ -24,7 +24,6 @@ sources:
   - 厂商公开的产品说明、平台与升级方式（2026-10 复核）。
   - 调制、逐音控制与模块化环境的功能范围（官方文档）。
   - 工程交换与插件格式的限制，参考 DAW 文档。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Bitwig%20Studio · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
 tool_kind: daw
 tool_vendor: Bitwig
@@ -33,6 +32,10 @@ tool_platforms: [Windows, macOS, Linux]
 tool_price: 买断
 tool_jobs: [声音设计, 编曲, 现场演出]
 tool_verified: 2026-10-30
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -111,6 +114,9 @@ tool_verified: 2026-10-30
 
 练习四：拿 oga-000037 对照长音与滤波运动，再做一次冻结与导出。验收标准是导出前后听感一致，且重轨不再卡顿。
 
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:sound-design]]、[[instrument:eurorack]]。
 :::
 
 ::: en
@@ -189,4 +195,7 @@ Exercise three: patch oscillator to filter to output in the modular environment 
 
 Exercise four: compare long notes and filter movement on oga-000037, then freeze and export. The acceptance criterion is that the export matches what you heard and heavy tracks no longer stutter.
 
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:sound-design]], [[instrument:eurorack]].
 :::

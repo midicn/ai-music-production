@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "版本管理须保存提示、种子、模型版本、参数与提交记录以便回退和比对；只播放一份成品无法重建生成过程，也无法证明版本可复现。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +91,10 @@ final、final2、final_final，这些名字说明版本已经失控。AI 项目�
 ## 练习与验收标准
 
 为一个九十秒项目建立版本表，生成三条候选，每条写同名记录文件，并把其中一条标为通过、复制到只读目录后分叉出第四条。交付版本表、四条记录文件、校验值和一次旧版本回放结论。验收标准是：命名含日期、序号、短标签与状态；状态词只用四个；提示、种子、模型版本、参数与后期改动齐全；通过版本只读且校验值一致；编号未覆盖或复用；至少一条能凭记录精确重跑。做到这些，客户说"上周那版更好"时你能立刻拿出来。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:diffusion]]。
 :::
 
 ::: en
@@ -155,4 +163,8 @@ Because seed and prompt were present, v002 could be rerun exactly. If final had 
 ## Exercise and acceptance criteria
 
 Build a version table for a ninety-second project, generate three candidates with same-named records, mark one approved, copy it to a read-only folder and branch a fourth version from it. Submit the table, four record files, checksums and one old-version replay conclusion. Pass when names carry date, sequence, short slug and state; only four state words are used; prompt, seed, model version, settings and post edits are complete; the approved copy is read-only with a matching checksum; no number was overwritten or reused; and at least one version can be rerun exactly from its record. Then when a client says last week's version was better, you can produce it immediately.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:diffusion]].
 :::

@@ -16,6 +16,10 @@ sources:
   - https://ai.midicn.com/ai-music-tool-map/
   - https://ai.midicn.com/choosing-a-tool/
 updated: "2026-12-12"
+reviewed_on: 2026-12-12
+next_review: 2027-06-10
+freshness: current
+source_level: B
 ---
 
 ::: zh

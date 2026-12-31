@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Rhythm（Oxford University Press），用于核对节奏层与交错重音
   - Mark Levine, The Jazz Theory Book（Sher Music, 1995），用于核对律动与切分的组织方式
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Groove%20and%20Rhythmic%20Counterpoint · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -94,6 +97,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 写两小节锚点，加两层错开的节奏，再做一次三加三加二实验，最后做减法测试。验收标准：锚点在两小节内稳定；每层落在不同的时间格；减法测试中至少有一层可删而律动更清楚；加花后能回到原锚。若某项失败，先减层再加层。练习测的是时间分工的判断，不是节奏型数量。
+
+## 相关条目
+
+进一步对照：[[glossary:syncopation]]、[[glossary:cross-rhythm]]、[[glossary:polyrhythm]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
@@ -164,4 +171,8 @@ Four passes. Pass one, low end: do kick and bass share a cell, is the anchor sta
 ## Exercises and acceptance criteria
 
 Write a two-bar anchor, add two offset layers, run one three-plus-three-plus-two experiment, then do a subtraction test. Acceptance criteria: the anchor stays stable for two bars; each layer lands in a different cell; at least one layer can be removed with a clearer groove; the anchor is restored after a fill. If any item fails, subtract before adding. The exercise tests judgement of time division, not the number of rhythmic patterns.
+
+## Related entries
+
+See also: [[glossary:syncopation]], [[glossary:cross-rhythm]], [[glossary:polyrhythm]], [[instrument:drum-kit]].
 :::

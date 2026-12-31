@@ -22,8 +22,11 @@ instances:
 sources:
   - Miller Puckette, The Theory and Technique of Electronic Music.
   - Udo Zölzer, DAFX.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Spectral%20Synthesis · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -96,6 +99,10 @@ updated: 2026-12-18
 练习三：把一段两秒的声音分别用长帧与短帧分析，比较时间细节与频率细节。验收标准是能用耳朵说出「帧长则频率细、时间糊」落在哪一侧，而不是背定义。
 
 练习四：对 oga-000079 做一次完整的分析、修改、重建，把结果与原声交替播放。验收标准是接缝无咔嗒，且改动能被听出来；若听不出，按上表逐行排查后再交。
+
+## 相关条目
+
+进一步对照：[[glossary:harmonics]]、[[glossary:timbre]]、[[instrument:software-synth]]、[[period:contemporary]]。
 :::
 
 ::: en
@@ -169,4 +176,8 @@ Exercise two: on the glockenspiel of oga-000033, change magnitude only and phase
 Exercise three: analyse the same two-second passage with a long frame and a short frame, and compare time detail against frequency detail. The acceptance criterion is saying by ear which side of "long frames give fine frequency but smear time" you are on, rather than reciting the definition.
 
 Exercise four: run a full analyse-edit-rebuild on oga-000079 and alternate it with the original. The acceptance criterion is a click-free seam and an audible edit; if the edit cannot be heard, work down the table above before handing it in.
+
+## Related entries
+
+See also: [[glossary:harmonics]], [[glossary:timbre]], [[instrument:software-synth]], [[period:contemporary]].
 :::

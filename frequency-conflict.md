@@ -22,8 +22,11 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, frequency masking and EQ chapters.
   - David Gibson, The Art of Mixing, frequency range ownership.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Frequency%20Conflict%20and%20Carving · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +88,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 验收看动作，不看说法。第一，能在整段里指出一处冲突发生的确切时间点。第二，能用一次静音让主信息回来，并据此判断问题属于编曲还是音色。第三，能在次要声部上做一到三 dB 的衰减，并解释为什么没有去提升主角。第四，能说出至少一个改编曲优于改均衡的例子。第五，能解释为什么频谱上的坑不必填平。第六，能说明动态避让触发要慢、量要小的理由。六项里独立做到五项，就可以把这套流程用到自己的工程；做不到的回到对应那一节。
+
+## 相关条目
+
+进一步对照：[[glossary:eq]]、[[glossary:sidechain]]、[[instrument:piano]]、[[period:classical]]。
 :::
 
 ::: en
@@ -146,4 +153,8 @@ That every part must sound thick — most parts only need a small slice of spect
 ## Practice and acceptance criteria
 
 Judge actions, not claims. One: point to the exact moment a conflict occurs in a full section. Two: use one mute to bring the main information back and decide whether the cause is arrangement or tone. Three: make a one-to-three dB cut on a supporting part and explain why you did not boost the lead. Four: give an example where changing the arrangement beats changing EQ. Five: explain why a spectrum gap does not need filling. Six: explain why dynamic carving needs a slow trigger and a small amount. Manage five of the six independently and the routine is ready for your own sessions; revisit the relevant section for the rest.
+
+## Related entries
+
+See also: [[glossary:eq]], [[glossary:sidechain]], [[instrument:piano]], [[period:classical]].
 :::

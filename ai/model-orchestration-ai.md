@@ -25,6 +25,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页介绍计算机辅助配器，需要核对工具机制与真实目标音频、乐器库和配器结果；固定曲库MIDI不是配器算法输入输出的对照，不能证明自动配器的平衡。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +88,10 @@ example_basis: "本页介绍计算机辅助配器，需要核对工具机制与�
 ## 练习与验收标准
 
 取一段八小节钢琴草图，按上面七步做一次配器对照，交付四版 MIDI、逐轨平衡表、演奏法核对表与最终修订说明。验收标准是：规则式与生成式各至少两版；所有版本用同一音源渲染；平行五度与声部交叉逐处标出；每声部都有换气与弓法检查；生成式偏离有具体小节为证；产出归属与署名按当前条款记录；结论来自可听对照而非宣传语。做到这些，省下的才是誊抄时间，而不是把判断也一起省掉。
+
+## 相关条目
+
+进一步对照：[[glossary:voicing]]、[[instrument:violin]]、[[period:romantic]]。
 :::
 
 ::: en
@@ -143,4 +151,8 @@ An eight-bar piano motif is spread into four string parts by rule, then rebuilt 
 ## Exercise and acceptance criteria
 
 Take an eight-bar piano sketch and run one orchestration comparison through the seven steps. Submit four MIDI versions, a per-part balance table, a technique checklist and a final revision note. Pass when rule-based and generative each have at least two versions; all versions use one sound set; every parallel fifth and voice crossing is marked; each part has breathing and bowing checks; generative drift is evidenced with specific bars; ownership and credit follow current terms; and the conclusion comes from audible comparison rather than marketing. Then what you saved is copying time, not the judgement itself.
+
+## Related entries
+
+See also: [[glossary:voicing]], [[instrument:violin]], [[period:romantic]].
 :::

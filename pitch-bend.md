@@ -24,6 +24,10 @@ sources:
   - MIDI 1.0 规范对弯音消息的 14 位编码；MMA 公开规范是主要依据。
   - RPN 0 的弯音范围设置——依据来自合成器文档。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -107,6 +111,10 @@ Pitch Bend 以通道为单位发送音高偏移。MIDI 1.0 的中心数值固定
 练习三：用弯音与 CC1 各做一段颤音。验收标准是能说出两者的曲线和控制范围差别，且不把它们叠加。
 
 练习四：在一个三音和弦上发送通道弯音。验收标准是能确认三个音一起移动，并说明让单音滑动需要什么条件。
+
+## 相关条目
+
+进一步对照：[[glossary:midi-protocol]]、[[instrument:violin]]、[[period:romantic]]。
 :::
 
 ::: en
@@ -189,4 +197,8 @@ Exercise two: set the project range to two semitones and the instrument to two a
 Exercise three: write one vibrato with bends and one with CC1. The acceptance criterion is stating the difference in curve and control range without stacking them.
 
 Exercise four: send a channel bend over a three-note chord. The acceptance criterion is confirming all three move together and stating what is needed for one note to slide alone.
+
+## Related entries
+
+See also: [[glossary:midi-protocol]], [[instrument:violin]], [[period:romantic]].
 :::

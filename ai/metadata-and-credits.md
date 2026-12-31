@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论录音标识、元数据字段与署名披露，需核对 ISRC 规则、文件字段和实际制作贡献；固定曲目试听或浏览器合成音不能证明标识分配正确、版权行完整或署名符合约定，因此以可核查规则、操作步骤与自绘图为依据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -70,6 +74,9 @@ AI 生成的文件最容易变成孤儿：名字叫 output_final.wav，没有工
 
 取一条自己生成的曲目，按四层补齐元数据，写一份署名与披露说明，并模拟一次三个月后的授权查询。验收标准是：四层字段各有实际值或待确认标记；ISRC 若使用则来自登记记录且注明对应录音；工具写明名称、版本与角色；披露具体到部分而不是笼统句子；元数据随文件交付且与清单一致；平台许可、著作权与不侵权三者被明确区分；能在一分钟内回答模拟查询。做到这些，这条录音才有可追溯的身份。
 
+## 相关条目
+
+进一步对照：[[glossary:isrc]]、[[glossary:music-copyright]]、[[glossary:public-domain]]。
 :::
 
 ::: en
@@ -120,4 +127,8 @@ Credit the people fully: concept, arrangement, editing, mix and mastering, each 
 ## Exercise and acceptance criteria
 
 Take one of your generated tracks, complete the four metadata layers, write a credits and disclosure statement, then simulate a licensing query three months later. Pass when every layer has a real value or an unconfirmed marker; any ISRC comes from a registration record and names its recording; tools have name, version and role; disclosure names specific parts instead of a vague sentence; metadata ships with the files and matches the manifest; platform licence, copyright ownership and non-infringement are explicitly distinguished; and you can answer the simulated query within one minute. Then the recording has an identity you can trace.
+
+## Related entries
+
+See also: [[glossary:isrc]], [[glossary:music-copyright]], [[glossary:public-domain]].
 :::

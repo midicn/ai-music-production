@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "换气与句读是否自然，需要查声库编辑功能并对真实歌声渲染做逐句审听；不唱歌词的 MIDI 音色没有音素与气口，试听一条旋律无法证明分句、句尾收法或辅音落点成立。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +89,10 @@ example_basis: "换气与句读是否自然，需要查声库编辑功能并对�
 ## 练习与验收标准
 
 选一句六到十个音节的歌词，按上面七步做一轮返工，交付分句标注、五参数表、四轮改动记录与一份模板。验收标准是：气口落在语法边界；长度按歌速取值且不超过半拍；重叠与辅音起点在给定范围内；句尾提前收力且留余气；每次只改一个参数；四轮记录各有归类与结论；模板写明声库版本与核验日；未通过的句子明确写原因。路线对比见[口音与语言](../accent-and-language/)，人声后期见[人声修音](../vocal-tuning-ai/)。做到这些，你调的是句子怎么被听懂，而不是把音色调得更响亮。
+
+## 相关条目
+
+进一步对照：[[instrument:voice]]、[[glossary:legato]]、[[glossary:phrase]]。
 :::
 
 ::: en
@@ -151,4 +159,8 @@ A nine-syllable line was sung in one breath and the meaning was lost. The first 
 ## Exercise and acceptance criteria
 
 Take a line of six to ten syllables and run one rework through the seven steps. Submit the split marking, a five-parameter table, four rounds of changes and one template. Pass when breaths land on syntactic boundaries; length follows the tempo and stays under half a beat; overlap and consonant onset stay inside the given ranges; endings release early with air; one parameter changed per round; each round has a class and a conclusion; the template records the voicebank version and verification date; and failed lines state why. Compare routes in [accent and language](../accent-and-language/) and finishing in [vocal tuning](../vocal-tuning-ai/). Then you are shaping how the line is understood, not merely making the timbre louder.
+
+## Related entries
+
+See also: [[instrument:voice]], [[glossary:legato]], [[glossary:phrase]].
 :::

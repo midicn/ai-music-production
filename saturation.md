@@ -21,8 +21,11 @@ instances:
 sources:
   - Udo Zölzer, DAFX.
   - Sound On Sound, saturation explained.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Saturation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -106,6 +109,10 @@ Drive 决定进入曲线的电平，混音控制干湿，输出补偿避免效�
 练习三：在鼓组上开关过采样各做一版。验收标准是你能说明砂砾感是否来自混叠，而不是把任何谐波都当成温暖。
 
 完成这三步后，面对新素材你应该先匹配响度，再找工作点，然后确认有无伪影。如果第一反应是把驱动推满求厚度，回到排查表从匹配响度重新走一遍。
+
+## 相关条目
+
+进一步对照：[[instrument:electric-guitar]]、[[glossary:eq]]、[[glossary:bus]]。
 :::
 
 ::: en
@@ -190,4 +197,8 @@ Exercise two: compare symmetric and asymmetric curves. You pass when you can say
 Exercise three: on a drum kit, make versions with oversampling on and off. You pass when you can say whether grit came from aliasing rather than calling every harmonic warmth.
 
 With these done, new material should first prompt matched loudness, then a working point, then an artefact check. If your first move is to push drive to maximum for thickness, go back to the check table and start from matched loudness.
+
+## Related entries
+
+See also: [[instrument:electric-guitar]], [[glossary:eq]], [[glossary:bus]].
 :::

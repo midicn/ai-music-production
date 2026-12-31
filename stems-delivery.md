@@ -24,6 +24,10 @@ sources:
   - Stems 与分轨、总线的区别，对照影视声音与母带交付惯例整理。
   - 48 kHz、24 bit 与等长起点等交付惯例（后期交付规范）。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -87,6 +91,10 @@ Stems 不是分轨，分轨是每一件乐器，stems 是若干组。Stems 也�
 
 ## 练习与验收标准
 练习一：给一段素材做一组 stems，写清分组与处理分配。验收：能说明哪类处理必须共享，哪类可以逐组导出。练习二：把 stems 对齐起点并全放，与参考混音比较。验收：能指出某组是否突然变大，并说出原因。练习三：换一个接收方要求，重做格式与命名。验收：能说明为什么 48 kHz、24 bit 不是唯一标准。三项全过，才算把 stems 交付当成按约定重建混音的流程。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:bus]]、[[glossary:bit-depth]]。
 :::
 
 ::: en
@@ -150,4 +158,8 @@ Case one, pdmx-000407: the ensemble in "Spring" has clear layers and suits pract
 
 ## Exercises and acceptance criteria
 Exercise one: make a set of stems from a passage and document the grouping and processing. Pass: you can say which processing must be shared and which can be rendered per group. Exercise two: align the stems to one start and play them all against the reference. Pass: you can point out whether any group jumps forward and say why. Exercise three: redo the format and naming for a different recipient's requirements. Pass: you can explain why 48 kHz and 24 bit are not a universal standard. Pass all three and you have treated stems delivery as a process of rebuilding a mix to an agreement.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:bus]], [[glossary:bit-depth]].
 :::

@@ -26,6 +26,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "预告片必须把音乐切点与实际镜头和多长度版本逐一对齐，并按投放规格验收；脱离画面播放音乐无法证明剪辑命中、版本一致或响度合格，因此以可核查的流程与版本表为证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -75,6 +79,10 @@ example_basis: "预告片必须把音乐切点与实际镜头和多长度版本�
 ## 练习与验收标准
 
 取一段三十到六十秒的公开预告片画面，自己写一条四小节动机，做主版与十五秒短版。验收标准是主版三个 hit 与画面误差不超过一帧；短版保留 logo hit；两版速度、调性一致，响度按同一目标；静音处无音乐残留；riser 在 hit 前结束；分轨按低、中、高与打击齐备；授权说明写明预告片、游戏本体、地区与期限。把版本表和自检记录一起交，若需要口头解释才能对上镜头，就说明版本还没通过。
+
+## 相关条目
+
+进一步对照：[[glossary:cue]]、[[glossary:sync-license]]、[[glossary:true-peak]]。
 :::
 
 ::: en
@@ -124,4 +132,8 @@ The master keeps three hits and one full theme. The sixty-second cut drops the f
 ## Exercise and acceptance criteria
 
 Take thirty to sixty seconds of picture, write a four-bar motif and produce a master plus a fifteen-second cut. Pass when all three hits in the master land within one frame; the short cut keeps the logo hit; both versions share tempo and key and match loudness; silent sections contain no music; the riser ends before the hit; stems cover low, mid, high and percussion; and the rights note names the trailer, the game, territory and term. Submit the version sheet with your self-check. If you need to explain the edits verbally for them to line up, the versions have not passed.
+
+## Related entries
+
+See also: [[glossary:cue]], [[glossary:sync-license]], [[glossary:true-peak]].
 :::

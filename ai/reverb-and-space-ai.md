@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "空间与混响要检查实际音频的早期反射、尾音与声道处理，并比较干湿信号；播放任意曲目既不能证明某个生成器或混响参数的作用，也不能当作合成音证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -81,6 +85,10 @@ AI 生成的素材常常自带空间，补混响之前先判断素材里已经�
 ## 练习与验收标准
 
 选一段带空间的 AI 人声和一条干声分轨，交付一份干湿对照记录、一张参数表和一次单声道折叠结论。验收标准是：先记录已有空间再决定是否补混响；短房间的前延迟与衰减写在表内；全曲混响不超过两个且前延迟差在 10 ms 内；发送前高通已设置；副歌混响量有自动化；单声道折叠后空间仍在；失败能归到双空间、尾音、低频或相位中的一类。做到这些，你补的是一个空间，而不是把两个空间叠在一起。
+
+## 相关条目
+
+进一步对照：[[glossary:reverb]]、[[glossary:stereo-technique]]、[[glossary:phase-check]]。
 :::
 
 ::: en
@@ -143,4 +151,8 @@ Record tool capability in three categories: official statements come from the ho
 ## Exercise and acceptance criteria
 
 Pick a piece of AI vocal with space and one dry stem, and submit a dry/wet record, a parameter table and a mono-fold conclusion. Pass when the existing space is recorded before any addition; pre-delay and decay are written in the table; the song uses no more than two reverbs with pre-delays within 10 ms; the send is high-passed; chorus reverb is automated; the space survives mono fold; and each failure is classified as double space, tail, low end or phase. Then you have added one room, not stacked two.
+
+## Related entries
+
+See also: [[glossary:reverb]], [[glossary:stereo-technique]], [[glossary:phase-check]].
 :::

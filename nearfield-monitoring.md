@@ -22,8 +22,11 @@ instances:
 sources:
   - Newell, Philip，Recording Studio Design（Focal Press）— 近场监听与房间关系章节核对，未引用
   - Toole, Floyd，Sound Reproduction（Focal Press）— 听音位置与低频边界增益章节核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Nearfield%20Monitoring · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -100,6 +103,10 @@ updated: 2026-12-18
 练习三：在 oga-000057 上比较小箱与耳机的低频，写出两边判断的差别。验收标准是能说明哪一边更可信，以及过度补偿会在哪里暴露。
 
 练习四：做一次单声道检查。验收标准是能听出相位抵消造成的消失，并给出摆位或接线的排查方向。
+
+## 相关条目
+
+进一步对照：[[glossary:nearfield-monitor]]、[[glossary:reference-monitor]]、[[glossary:monitoring]]、[[glossary:room-mode]]。
 :::
 
 ::: en
@@ -177,4 +184,8 @@ Exercise two: judge nasal tone and masking on mutopia-000546, then confirm on he
 Exercise three: compare small-box and headphone bass on oga-000057 and write down the difference. The acceptance criterion is saying which side is more reliable and where over-compensation shows up.
 
 Exercise four: do a mono check. The acceptance criterion is hearing cancellation caused by phase and giving a placement or wiring direction to investigate.
+
+## Related entries
+
+See also: [[glossary:nearfield-monitor]], [[glossary:reference-monitor]], [[glossary:monitoring]], [[glossary:room-mode]].
 :::

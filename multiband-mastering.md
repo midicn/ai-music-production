@@ -21,8 +21,11 @@ instances:
 sources:
   - 多段压缩的分频、斜率与相位取舍——依据来自动态处理与母带教材惯例。
   - 多段处理只修正问题频段的原则，对照母带工程惯例整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Multiband%20Mastering · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

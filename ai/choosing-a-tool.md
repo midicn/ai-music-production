@@ -27,6 +27,10 @@ sources:
   - https://www.izotope.com/en/products/rx.html
   - https://elevenlabs.io/music
 updated: 2026-11-28
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -111,6 +115,10 @@ updated: 2026-11-28
 ```
 
 <div data-instances></div>
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:stems]]、[[glossary:lufs]]。
 :::
 
 ::: en
@@ -195,4 +203,8 @@ Record the entry point, model or version, account tier, full prompt, seed, setti
 ```
 
 <div data-instances></div>
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:stems]], [[glossary:lufs]].
 :::

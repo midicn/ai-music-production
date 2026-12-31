@@ -21,6 +21,10 @@ updated: "2026-11-29"
 tool_verified: "2026-11-29"
 example_mode: "references"
 example_basis: "本页以固定交付物、一次只改一条边界条件的对照流程为证据，逐轮记录真实导出与条款核验；浏览器合成音与示意图只解释流程，不作为模型能力证据。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

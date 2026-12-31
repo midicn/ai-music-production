@@ -29,9 +29,12 @@ instances:
 sources:
   - 厂商公开的指向性、灵敏度与自噪指标；官方页面是主要依据。
   - 电容话筒的幻象供电与声压余量——依据来自录音惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Neumann%20Microphones · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -108,6 +111,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Cello","synth":"bowed","phrase":["C3","G3","D3","A3","E4","A3","D3","G3"],"label":"大提琴的近讲厚度","label_en":"A cello close up","hint":"听琴箱共鸣与弓毛摩擦，大振膜要留住低频又不糊掉细节","hint_en":"Listen to body resonance and bow noise; a large diaphragm must keep the low end without smearing detail"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:condenser-microphone]]、[[glossary:microphone]]、[[instrument:cello]]。
 :::
 
 ::: en
@@ -185,4 +192,8 @@ Judge actions, not claims. One: say why high sensitivity is fussier about the ro
 ```audiolab
 {"type":"instrument","gm":"Cello","synth":"bowed","phrase":["C3","G3","D3","A3","E4","A3","D3","G3"],"label":"大提琴的近讲厚度","label_en":"A cello close up","hint":"听琴箱共鸣与弓毛摩擦，大振膜要留住低频又不糊掉细节","hint_en":"Listen to body resonance and bow noise; a large diaphragm must keep the low end without smearing detail"}
 ```
+
+## Related entries
+
+See also: [[glossary:condenser-microphone]], [[glossary:microphone]], [[instrument:cello]].
 :::

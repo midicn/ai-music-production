@@ -24,8 +24,11 @@ sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook（Cengage）人声电平与自动化章节
   - David Gibson, The Art of Mixing（Thomson）主唱重音与句法章节
   - iZotope, Nectar 官方文档中 Vocal Assistant 与电平自动化章节
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Vocal%20Riding%3A%20Line-by-Line%20Level%20and%20Dynamics · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -110,6 +113,10 @@ updated: 2026-12-18
 练习三：在小音量下检查哪些字听不见，只在这些地方补。验收标准是你能说明为什么局部补比整轨加高更自然。
 
 完成这三步后，面对新人声你应该先分清三层动态，再决定推子动作。如果第一反应是整轨加高或多压几 dB，回到排查表从三层归属重新走一遍。
+
+## 相关条目
+
+进一步对照：[[glossary:automation]]、[[glossary:compressor]]、[[glossary:gain-staging]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -195,4 +202,8 @@ Exercise two: make dense-node and simplified-node versions of one line. You pass
 Exercise three: check at low volume which words disappear and lift only those. You pass when you can say why local lifts sound more natural than raising the whole track.
 
 With these done, a new vocal should first prompt a separation of the three layers, then a fader decision. If your first move is to raise the whole track or add more compression, go back to the check table and start from layer ownership.
+
+## Related entries
+
+See also: [[glossary:automation]], [[glossary:compressor]], [[glossary:gain-staging]], [[instrument:voice]].
 :::

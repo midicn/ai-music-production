@@ -29,9 +29,12 @@ instances:
 sources:
   - 厂商公开的控制器功能、随附通道条与宿主支持说明，对照官方页面整理。
   - 通道条顺序与增益结构的通识（混音惯例）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Softube%20Console · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -111,6 +114,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Electric Bass (finger)","synth":"plucked","phrase":["E1","E2","G2","B2","A2","G2","E2","B1"],"label":"通道条上的一条贝斯","label_en":"A bass through one channel strip","hint":"听压缩与饱和之后低频是否还跟得住，过头就只剩一团","hint_en":"Listen for whether the low end still tracks after compression and drive; push too far and it becomes one lump"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:compressor]]、[[glossary:mix-bus]]、[[glossary:gain-staging]]。
 :::
 
 ::: en
@@ -189,4 +196,8 @@ Exercise one: put strips over the whole kit on groove-000014. Pass when kick and
 ```audiolab
 {"type":"instrument","gm":"Electric Bass (finger)","synth":"plucked","phrase":["E1","E2","G2","B2","A2","G2","E2","B1"],"label":"通道条上的一条贝斯","label_en":"A bass through one channel strip","hint":"听压缩与饱和之后低频是否还跟得住，过头就只剩一团","hint_en":"Listen for whether the low end still tracks after compression and drive; push too far and it becomes one lump"}
 ```
+
+## Related entries
+
+See also: [[glossary:compressor]], [[glossary:mix-bus]], [[glossary:gain-staging]].
 :::

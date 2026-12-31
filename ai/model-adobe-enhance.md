@@ -25,6 +25,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页为语音增强工具档案，应依据官方用途与帮助说明核对输入及处理流程；固定曲目试听或浏览器合成音里没有原始语音录音，不能作为增强或降噪的前后测评，因此以可核查说明、操作步骤与自绘图为依据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -74,6 +78,10 @@ example_basis: "本页为语音增强工具档案，应依据官方用途与帮�
 ## 练习与验收标准
 
 取一段含房间声的三分钟手机录音，做一次增强处理并交付原版、增强版、一张逐项检查表和一份结论。验收标准是：上传前确认素材可上传；单次时长与格式按当前页面记录；处理前后长度一致；齿音、呼吸、多人重叠与接缝各有明确记录；长素材的分段与交叉淡化写在流程里；官方声明、编辑实测与编辑推断分开写并标核验日；额度、保留期与商用条款按当前账户条款核对。做到这些，一键增强才是可交付的一步，而不是碰运气。
+
+## 相关条目
+
+进一步对照：[[glossary:noise-floor]]、[[glossary:signal-to-noise]]、[[instrument:popular-voice]]。
 :::
 
 ::: en
@@ -123,4 +131,8 @@ Questions to check: is uploaded audio used to improve models? How long is it kep
 ## Exercise and acceptance criteria
 
 Take a three-minute phone recording with room sound, run one enhancement, and submit the original, the enhanced version, a check table and a conclusion. Pass when the material's upload eligibility was confirmed; per-job length and format are recorded from the current page; the length is unchanged after processing; sibilance, breath, overlapping speakers and seams each have explicit notes; sectioning and crossfades are written into the workflow for long material; official statements, editorial tests and editorial inference are separated with a verification date; and allowance, retention and commercial terms are checked against the current account terms. Then one-click enhancement is a repeatable step rather than a gamble.
+
+## Related entries
+
+See also: [[glossary:noise-floor]], [[glossary:signal-to-noise]], [[instrument:popular-voice]].
 :::

@@ -23,6 +23,10 @@ sources:
   - 谱减法与频域降噪的原理，参考音频修复公开资料。
   - 去嗡与去咔嗒的处理顺序；录音修复惯例是主要依据。
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -22,8 +22,11 @@ instances:
 sources:
   - Gordon Reid, Sound On Sound Synth Secrets.
   - Curtis Roads, The Computer Music Tutorial.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Low-Frequency%20Oscillator · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +87,10 @@ LFO 是频率低于音频范围的振荡器，通常零点几到二十赫兹。�
 ## 练习与验收标准：怎么听出来、哪里容易错
 
 练习从盲听开始：放三个长音，分别由 LFO 推音高、截止与音量，只凭耳朵说出各推了什么，再回看参数核对。第二步是速率扫描：从零点三赫兹到六赫兹连续变化，说出听感在哪一段从呼吸转为颤音。验收标准写具体：能说出速率、深度、波形各自管什么，能解释为什么推音高会走音而推截止不会，能说明延迟淡入要长于音头。哪里容易错，就错在把 LFO 当颤音的别名、把速率当表现力、把深度推到边界；这三点说清，本条即达标。
+
+## 相关条目
+
+进一步对照：[[glossary:modulation]]、[[glossary:timbre]]、[[instrument:moog-modular]]、[[period:modern]]。
 :::
 
 ::: en
@@ -144,4 +151,8 @@ Work back by symptom: fix the destination first, then rate and depth.
 ## Exercises and acceptance: how to hear it and where it goes wrong
 
 Start blind: play three held notes with an LFO on pitch, cutoff and level, and name each by ear before checking. Next, sweep rate from 0.3 to 6 Hz and say where the feel changes from breathing to vibrato. Acceptance is concrete: you can say what rate, depth and shape control, explain why pitch modulation goes out of tune while cutoff does not, and state that delay should exceed the attack. The places to go wrong are treating LFO as a synonym for vibrato, rate as expressiveness, and depth pushed to the limit. Get those three right and this entry is learned.
+
+## Related entries
+
+See also: [[glossary:modulation]], [[glossary:timbre]], [[instrument:moog-modular]], [[period:modern]].
 :::

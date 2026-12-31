@@ -21,6 +21,10 @@ updated: "2026-11-29"
 tool_verified: "2026-11-29"
 example_mode: "references"
 example_basis: "本页依据主观听测标准、响度建议与权利核验流程解释评测取舍，结论来自可复算的对照记录与条款核对；固定曲目试听无法替代盲听或权利证据。"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论母带处理与测量目标，需核对处理链、客户规格与处理前后对照；固定曲目试听或浏览器合成音都没有本页的母带决策过程，不能证明动态或真峰值效果，因此改用可核查标准、操作步骤与自绘图作为证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -72,6 +76,10 @@ example_basis: "本页讨论母带处理与测量目标，需核对处理链、�
 ## 练习与验收标准
 
 取一条自己混好的曲目，按上面七步做一次自动母带对照，交付未处理版、两到三个候选、一张复核表和一份结论。验收标准是：混音已定稿且留有余量；目标响度写明场景与容差；候选一次只改一个主变量；复核覆盖手机、小音箱与段落转换；真峰值不超过 -1 dBTP；退回时写明回到混音的具体动作；所有参数与版本可复算。做到这些，自动母带才是助手而不是决策者。
+
+## 相关条目
+
+进一步对照：[[glossary:mastering]]、[[glossary:headroom]]、[[glossary:limiter]]。
 :::
 
 ::: en
@@ -125,4 +133,8 @@ A four-minute-thirty-second track is sent to automated mastering. The returned v
 ## Exercise and acceptance criteria
 
 Take one of your own mixes and run one automated-mastering comparison through the seven steps. Submit the unprocessed version, two or three candidates, a review table and a conclusion. Pass when the mix is finalised with headroom; the loudness target names its context and tolerance; each candidate changes one main variable; review covers phone, small speaker and transitions; true peak stays at or below -1 dBTP; a rejection names the specific remix action; and all parameters and versions can be recalculated. Then automated mastering is an assistant rather than the decision maker.
+
+## Related entries
+
+See also: [[glossary:mastering]], [[glossary:headroom]], [[glossary:limiter]].
 :::

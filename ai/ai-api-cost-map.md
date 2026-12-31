@@ -17,6 +17,10 @@ sources: ["https://replicate.com/docs/topics/billing", "https://replicate.com/do
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页核算订阅、积分、按量、本地硬件、人工返工、失败重试、存储与维护的总成本；所有金额、积分和工时均为虚构教学值，不构成任何服务报价。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -125,6 +129,10 @@ example_basis: "本页核算订阅、积分、按量、本地硬件、人工返�
 选一首九十秒歌曲，设定“两条成品、一次修改、必要分轨”的范围。记录账号方案、计费单位、失败规则和限流，再用虚构值填计算器，测试三组返工率和候选数。练习不要求真实付费，但每个数字都要标明来自账单、条款、计时记录或教学假设。
 
 交付一张成本表、一张候选验收记录和一段闸门结论。验收标准是：现金与积分没有混算；失败、人工、存储和维护至少各有一行；每个成品都能复算单位成本；最大瓶颈有证据；预算达到停止条件时会明确写“暂停”。做到这些，你比较的就不再是平台标价，而是把作品真正做完的总成本。
+
+## 相关条目
+
+进一步对照：[[glossary:licensing]]、[[glossary:stems]]、[[glossary:sync-license]]。
 :::
 
 ::: en
@@ -233,4 +241,8 @@ Write budget gates into the project record before generation and execute them wh
 Choose a ninety-second song and define a scope of “two finished versions, one revision and required stems.” Record the plan, billing unit, failure rules and rate limits, then fill the calculator with fictional values and test three rework/candidate scenarios. Real payment is unnecessary, but label every number as billing, terms, a time record or a teaching assumption.
 
 Submit one cost table, one candidate-acceptance record and a gate decision. Pass when cash and credits are separate; failures, labour, storage and maintenance each have a row; unit cost can be recalculated for every deliverable; the largest bottleneck has evidence; and the stop condition produces an explicit “pause.” Then you are comparing the total cost of finishing work, not a platform's headline price.
+
+## Related entries
+
+See also: [[glossary:licensing]], [[glossary:stems]], [[glossary:sync-license]].
 :::

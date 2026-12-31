@@ -24,7 +24,6 @@ sources:
   - 厂商公开的产品说明、平台与插件格式要求（2026-10 复核）。
   - MIDI 编辑、演奏法映射与时间码功能；官方文档与配乐流程教材是主要依据。
   - AAF 与 OMF 的交换范围——依据来自后期文档。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Cubase · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
 tool_kind: daw
 tool_vendor: Steinberg
@@ -33,6 +32,10 @@ tool_platforms: [macOS, Windows]
 tool_price: 买断
 tool_jobs: [编曲, 影视配乐, 录音, 混音]
 tool_verified: 2026-10-30
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -110,6 +113,9 @@ Mac 上要一体化，Logic Pro 更省心；现场与电子，Ableton Live 更�
 
 练习四：为 oga-000008 导出一份 AAF 到空工程，列出丢失的信息。验收标准是能在交付前说明哪些内容需要另附。
 
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:incidental-music]]、[[glossary:automation]]。
 :::
 
 ::: en
@@ -187,4 +193,7 @@ Exercise three: reorder sections of mutopia-000511 into long and short versions.
 
 Exercise four: export an AAF of oga-000008 into an empty project and list what was lost. The acceptance criterion is knowing before delivery what must be supplied separately.
 
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:incidental-music]], [[glossary:automation]].
 :::

@@ -22,8 +22,11 @@ instances:
 sources:
   - Everest, F. Alton，Master Handbook of Acoustics（McGraw-Hill）— 声压级与心理声学章节核对，未引用
   - Ballou, Glen，Handbook for Sound Engineers（Focal Press）— 监听与测量章节核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sound%20Pressure%20Level%20and%20dB · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -79,6 +82,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：在听音位用粉红噪声校准两只音箱，记录读数。验收：能说明为什么约 83 dB SPL 是参考点而不是唯一答案。练习二：把同一段混音在 70、80、90 dB 各听一次，写下三项变化。验收：能说清小音量时低频与高频先消失、大音量时齿音变多。练习三：比较两段电平表相同的音乐，先匹配响度再判断。验收：能指出不先匹配响度时更响的一方总显得更清楚。三项全过，才算把声压、电平与听感分成了可以分别处理的量。
+
+## 相关条目
+
+进一步对照：[[glossary:lufs]]、[[glossary:true-peak]]、[[glossary:headroom]]、[[glossary:monitoring]]。
 :::
 
 ::: en
@@ -135,4 +142,8 @@ Case one, mutopia-000497: Beethoven's Fifth Symphony has a wide dynamic range an
 
 ## Exercises and acceptance criteria
 Exercise one: calibrate both speakers with pink noise at the listening position and record the readings. Pass: you can explain why about 83 dB SPL is a reference point rather than the only answer. Exercise two: listen to the same mix at 70, 80 and 90 dB and write down three changes. Pass: you can state that bass and treble fade first at low level and sibilance grows at high level. Exercise three: compare two pieces with equal meter level, matching loudness before judging. Pass: you can point out that without matching, the louder version always sounds clearer. Pass all three and you have separated sound pressure, electrical level and perception into quantities you can handle one at a time.
+
+## Related entries
+
+See also: [[glossary:lufs]], [[glossary:true-peak]], [[glossary:headroom]], [[glossary:monitoring]].
 :::

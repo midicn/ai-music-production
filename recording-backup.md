@@ -20,8 +20,11 @@ instances:
 sources:
   - IASA TC-04, Guidelines in the Production and Preservation of Digital Audio Objects
   - AES Convention paper on audio archive redundancy and checksums
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Recording%20Backup · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -92,6 +95,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：用 giantmidi-004397 做一次文件清单核对，再从独立副本打开。验收：能说明音符不能证明备份可靠，清单与独立打开才是验证。练习二：在 mutopia-000180 上检查文件时长与实际录制状态的关系。验收：能说明时长不证明一次性现场录制，不用表象代替核查。练习三：在 atepp-000841 上把音符文件与项目说明一起归档并还原。验收：能指出工程文件、音频、预设与日志缺一项都可能还原不出来。练习四：把原工作盘移出搜索路径做一次还原演练。验收：能说明工程不会悄悄引用原文件，并解释 RAID 不防误删、云同步也会同步误删。四项全过，才说明你能把录音备份当成可核查的数据决定。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:stems]]。
 :::
 
 ::: en
@@ -163,4 +170,8 @@ Case one, giantmidi-004397, a long piano MIDI file suited to file-inventory and 
 ## Exercises and acceptance criteria
 
 Exercise one: verify a file inventory on giantmidi-004397 and then open an independent copy. Pass: you can say notes cannot establish backup reliability and that inventory plus an independent open is the test. Exercise two: check the relation between file duration and actual recording state on mutopia-000180. Pass: you can say duration does not establish a one-take recording and refuse to infer from appearance. Exercise three: archive note data with project notes on atepp-000841 and restore it. Pass: you can name the four file types, any of which missing can block the restore. Exercise four: run a restore with the working drive removed from the search path. Pass: you can say the session must not silently reference originals, and explain that RAID does not survive deletion and cloud sync copies mistakes too. Pass all four and you can treat recording backup as a checkable data decision.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:stems]].
 :::

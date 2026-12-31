@@ -22,8 +22,11 @@ instances:
 sources:
   - Harry Nyquist, Certain Topics in Telegraph Transmission Theory — 用于核对采样上限的原始论述。
   - Ken C. Pohlmann, Principles of Digital Audio — 用于核对采样率与转换滤波的通行说法。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Sample%20Rate%20and%20Nyquist · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -108,6 +111,10 @@ updated: 2026-12-18
 练习三：用钢片琴高音或踩镲做受控对照，判断采样率不足时最先出问题的频段。验收标准是你能说出高频泛音先消失或折回、低频基本不变，并说明合成演示为什么不能充当频谱证据。
 
 完成这三步后，面对采样率不一致的素材，你应该先算上限、再查滤波、最后才判断听感。如果第一反应是提高采样率就能更好听，回到排查表从奈奎斯特上限那一栏重新开始。
+
+## 相关条目
+
+进一步对照：[[glossary:sample-rate]]、[[glossary:harmonics]]、[[glossary:pitch]]、[[instrument:samplers]]。
 :::
 
 ::: en
@@ -193,4 +200,8 @@ Exercise two: downsample a high-frequency passage twice, once filtering before d
 Exercise three: use celesta highs or a hi-hat in a controlled comparison to find which band fails first at a low rate. You pass when you can say high partials vanish or fold first while bass barely changes, and why a synth demo is not spectral evidence.
 
 With these done, material at mismatched rates should first prompt a ceiling calculation, then a filter check, and only then a listening judgement. If your first move is to raise the rate for better sound, return to the check table and start at the Nyquist row.
+
+## Related entries
+
+See also: [[glossary:sample-rate]], [[glossary:harmonics]], [[glossary:pitch]], [[instrument:samplers]].
 :::

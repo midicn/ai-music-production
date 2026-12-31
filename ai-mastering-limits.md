@@ -26,8 +26,11 @@ sources:
   - iZotope Ozone 官方文档，Master Assistant 与参考匹配的工作方式（产品文档）
   - LANDR 官方帮助中心，AI 母带的输入要求、处理与交付说明（产品文档）
   - Bob Katz, Mastering Audio，母带的判断、响度与动态（教材）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Limits%20of%20AI%20Mastering · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -113,6 +116,9 @@ updated: 2026-12-18
 
 练习四：拿一版自己的混音做完整试用，列出四项验收结果。验收标准是四项里有一项不过就不签收，并写明原因。
 
+## 相关条目
+
+进一步对照：[[glossary:mastering]]、[[glossary:lufs]]、[[glossary:true-peak]]、[[glossary:reference-track]]、[[glossary:limiter]]。
 :::
 
 ::: en
@@ -195,4 +201,7 @@ Exercise three: write a deliverable list for musicnet-000265 separating WAV, DDP
 
 Exercise four: run a full trial on one of your own mixes and list the results of four checks. The acceptance criterion is refusing to sign off if any one fails, with the reason written down.
 
+## Related entries
+
+See also: [[glossary:mastering]], [[glossary:lufs]], [[glossary:true-peak]], [[glossary:reference-track]], [[glossary:limiter]].
 :::

@@ -24,7 +24,6 @@ sources:
   - 厂商公开的产品说明、平台与授权方式（2026-10 复核）。
   - 机架、组合器与控制电压的功能范围（官方文档）。
   - 插件格式与工程交换的限制，参考 DAW 文档。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Reason · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
 tool_kind: daw
 tool_vendor: Reason Studios
@@ -33,6 +32,10 @@ tool_platforms: [Windows, macOS]
 tool_price: 买断
 tool_jobs: [编曲, 声音设计, 混音]
 tool_verified: 2026-10-30
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -110,6 +113,10 @@ tool_verified: 2026-10-30
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s s s s s s s s","bpm":96,"label":"96 BPM 的十六步鼓格","label_en":"A sixteen-step drum grid at 96 BPM","hint":"先听每一格的位置，再想哪一步挪动会让律动变懒","hint_en":"Hear where each step sits, then imagine moving one to loosen the groove"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[instrument:sequencer]]、[[glossary:sound-design]]。
 :::
 
 ::: en
@@ -188,4 +195,8 @@ Judge actions, not claims. One: say what the rack and the Combinator each solve.
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s s s s s s s s","bpm":96,"label":"96 BPM 的十六步鼓格","label_en":"A sixteen-step drum grid at 96 BPM","hint":"先听每一格的位置，再想哪一步挪动会让律动变懒","hint_en":"Hear where each step sits, then imagine moving one to loosen the groove"}
 ```
+
+## Related entries
+
+See also: [[glossary:daw]], [[instrument:sequencer]], [[glossary:sound-design]].
 :::

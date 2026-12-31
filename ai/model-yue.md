@@ -25,6 +25,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页介绍YuE系列，需要区分原始YuE与YuE2代码、权重及许可版本；普通MIDI不是这些模型的生成结果，不能证明实际显存、运行速度、长曲质量或权重授权。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +88,10 @@ example_basis: "本页介绍YuE系列，需要区分原始YuE与YuE2代码、权
 ## 练习与验收标准
 
 选一段有权使用的歌词，按上面七步分别在 YuE2 与 YuE-v1 各跑一次短样，交付版本记录、逐句核对表、结构检查表、文件属性表与许可归档。验收标准是：分支、提交与模型文件齐全；显存、时间与失败日志来自实测；漏字与发音标到时间点；结构与收尾对照需求单；分轨或符号文件按实际导出验收；两份许可文件分别保存；选型结论写明编辑推断，不写成永久承诺。做到这些，你比较的是两代的真实差异，而不是仓库首页的一句话。
+
+## 相关条目
+
+进一步对照：[[glossary:strophic-form]]、[[glossary:timbre]]、[[glossary:stems]]。
 :::
 
 ::: en
@@ -143,4 +151,8 @@ Use the same lyrics you are allowed to use and run one short sample on the YuE2 
 ## Exercise and acceptance criteria
 
 Choose lyrics you are allowed to use and run one short sample each on YuE2 and YuE-v1 through the seven steps. Submit version records, line-by-line checks, a structure check, file properties and archived licences. Pass when branch, commit and model files are complete; VRAM, runtime and failure logs come from measurements; missing words and pronunciation carry time points; structure and ending are checked against the brief; stems or symbolic files are accepted as actually exported; both licence files are saved separately; and the selection conclusion is labelled as editorial inference rather than a permanent promise. Then you are comparing real differences between generations, not a sentence on a repository homepage.
+
+## Related entries
+
+See also: [[glossary:strophic-form]], [[glossary:timbre]], [[glossary:stems]].
 :::

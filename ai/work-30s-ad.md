@@ -24,6 +24,10 @@ sources: ["https://tech.ebu.ch/docs/r/r128s1.pdf", "https://helpx.adobe.com/prem
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "以下为虚构的澄野随行杯广告教学项目：画面按 25 fps、750 帧建立，48 kHz/24-bit WAV 与投放响度均为项目示例；实际交付必须逐项对照客户合同、投放平台和素材权利记录。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -108,6 +112,10 @@ QC 从实际交付文件开始，不从工程播放开始。逐个打开 WAV，�
 练习用你自己的客户或虚构品牌完成一条 30 秒广告：先写 Brief 和 cue 表，生成至少三个同起点候选，选一个方向制作 30 秒母版，再剪 15/6 秒；加入旁白避让，分别按两份明确规格母带，交付器乐版与分轨。最后邀请一人仅凭成片指出品牌落点、念清旁白并判断三个版本是否同一首。
 
 验收不是“我觉得不错”：三个版本锁时正确；cue 表每个事件都有时间点；候选、选中版、返工版可追溯；口播在三种设备上可懂；每个文件实际打开检查；响度目标能追溯到具体规格；权利记录覆盖全部素材；交付包无临时文件。做到这些，AI 才从一次灵感来源变成可复用的广告制作流程。
+
+## 相关条目
+
+进一步对照：[[glossary:sync-license]]、[[glossary:loudness-normalization]]、[[glossary:cue]]。
 :::
 
 ::: en
@@ -192,4 +200,8 @@ Link every rights entry to an asset: generating tool and version, generation and
 Using your own client or an invented brand, complete one thirty-second ad: write the brief and cue sheet, generate at least three start-aligned candidates, choose a direction and build a thirty-second master, then cut fifteen and six. Add narration clearance, master to two explicit specifications, and deliver instrumental and stem versions. Ask someone to identify the brand hit, repeat the narration and judge whether all three versions belong to the same ad using only the finished films.
 
 Acceptance is not “it feels good”: all durations are frame-accurate; every cue has a timecode; candidates, selected takes and rework are traceable; narration remains intelligible on three playback setups; every file is opened and inspected; each loudness target traces to a specific specification; rights records cover all assets; and the package contains no temporary files. Then AI becomes a repeatable advertising workflow rather than a source of one-off inspiration.
+
+## Related entries
+
+See also: [[glossary:sync-license]], [[glossary:loudness-normalization]], [[glossary:cue]].
 :::

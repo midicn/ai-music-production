@@ -21,6 +21,10 @@ sources:
 updated: "2026-12-30"
 example_mode: "references"
 example_basis: "规则、阈值与文件名来自 music-studio/core 的 qa_audio.py、lyric_check.py、review_theme.py、mv_worker.py 与 batch-01 验收报告（2026-12-30）。"
+reviewed_on: 2026-12-30
+next_review: 2027-06-28
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -109,6 +113,9 @@ batch-01 的 1-01 就是典型例子：ACE-Step 1.5 XL Turbo 五维总分 45.6 �
 - **渲染与人工**：10 支 48 秒左右示范 MV 的关键帧与图生视频、字幕对齐和合成另计；母带、QA、打包和构建均在本机脚本完成。
 - **现金成本**：本地模型推理无按次 API 费用，成本主要是本机 GPU 电费、硬件折旧与人工抽听时间；对比表里的耗时是最直接的产能指标。
 
+## 相关条目
+
+进一步对照：[[glossary:loudness-normalization]]、[[glossary:true-peak]]、[[glossary:mastering]]、[[glossary:sync-license]]。
 :::
 
 ::: en
@@ -197,4 +204,7 @@ These scores are a **ranking reference and degradation screen**, not a taste vot
 - **Rendering and people**: keyframes, image-to-video, subtitle sync and assembly for 10 demo MVs of roughly 48 seconds are additional; mastering, QA, packaging and builds run in local scripts.
 - **Cash cost**: local inference has no per-call API fee; the cost is GPU electricity, hardware depreciation and human listening time. Elapsed time is the most direct throughput indicator in the comparison tables.
 
+## Related entries
+
+See also: [[glossary:loudness-normalization]], [[glossary:true-peak]], [[glossary:mastering]], [[glossary:sync-license]].
 :::

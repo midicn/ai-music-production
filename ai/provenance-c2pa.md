@@ -17,6 +17,10 @@ sources: ["https://spec.c2pa.org/specifications/specifications/2.5/specs/C2PA_Sp
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "来源凭证依靠签名、清单与资产绑定关系验证，须区分来源记录和内容真实性；单纯播放音频不会验证凭证链或证明素材获合法授权。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -100,6 +104,10 @@ example_basis: "来源凭证依靠签名、清单与资产绑定关系验证，�
 选一首自己完成的 30–60 秒作品，画出生成、实录、编辑、导出四个节点，每节点写清输入、工具版本、输出文件和责任人。再制作一张验证卡：检查对象与哈希、验证工具及日期、活动清单标识、签名者、绑定结果、素材缺口、权利证据和最终结论。卡片只写实际检查到的内容，未知项写“待确认”。
 
 做三个对照：原文件、只改一个音频事件而未更新清单的副本、由支持工具正常导出的新版。比较验证结果并解释差异；能指出“哪里失败”和“失败证明不了什么”，才算真正读懂凭证。最后按[署名与披露](../attribution-and-disclosure/)写两句对外说明，确保技术记录、平台标签与人类可读披露彼此一致。
+
+## 相关条目
+
+进一步对照：[[glossary:music-copyright]]、[[glossary:isrc]]、[[glossary:master-rights]]。
 :::
 
 ::: en
@@ -183,4 +191,8 @@ Suppose the final signature and content binding validate, but the backing-track 
 Choose a 30–60-second work of your own and map four nodes: generation, recording, editing and export. At each node, identify the input, tool version, output file and responsible person. Then make a validation card covering the checked object and hash, validator and date, active-manifest identifier, signer, binding result, ingredient gaps, rights evidence and final decision. Record only what you actually inspected; mark unknowns pending.
 
 Prepare three comparisons: the original, a copy with one audio event changed but no updated manifest, and a new version exported through a capable tool. Compare validation results and explain the differences. You have understood credentials only when you can identify where a check fails and what that failure cannot prove. Finish with two sentences of public disclosure following [attribution and disclosure](../attribution-and-disclosure/), keeping the technical record, platform label and human-readable statement consistent.
+
+## Related entries
+
+See also: [[glossary:music-copyright]], [[glossary:isrc]], [[glossary:master-rights]].
 :::

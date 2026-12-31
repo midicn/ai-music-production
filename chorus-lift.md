@@ -22,8 +22,11 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Chorus（Oxford University Press），用于核对副歌的织体与音区特征
   - Jack Perricone, Melody in Songwriting（Berklee Press, 2000），用于核对旋律音区与段落抬升的关系
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Designing%20the%20Chorus%20Lift · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -82,6 +85,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：写出主歌与副歌第一句的最低音与最高音，比较两者。验收：能指出音区是否真的上移，而不是只写"更有力"。练习二：做一次只加低音与鼓的进入，再做一次全编制进入。验收：能说明分两层进入为什么更自然。练习三：把一段铺底从中频移到两侧，比较人字清晰度。验收：能指出中频让路与清晰度的关系。练习四：在一个副歌不抬的段落里删掉主歌的一层。验收：能说明推力来自对比，而不是副歌的绝对能量。四项全过，才说明你能把副歌推力当成可核查的编排决定。
+
+## 相关条目
+
+进一步对照：[[glossary:register]]、[[glossary:doubling]]、[[glossary:voicing]]、[[instrument:voice]]。
 :::
 
 ::: en
@@ -140,4 +147,8 @@ Case one, a hymn whose verse is followed by a chorus: the melody rises and the h
 
 ## Exercises and acceptance criteria
 Exercise one: write the lowest and highest notes of the verse and chorus first lines and compare them. Pass: you can say whether the register truly rose rather than only writing "more powerful". Exercise two: make an entry with bass and drums only, then one with the full ensemble. Pass: you can explain why the two-layer entry is more natural. Exercise three: move a pad from the midrange to the sides and compare vocal clarity. Pass: you can name the link between a clear midrange and intelligibility. Exercise four: in a chorus that fails to lift, remove one verse layer. Pass: you can explain that lift comes from contrast, not the chorus's absolute energy. Pass all four and you can treat a chorus lift as a checkable arrangement decision.
+
+## Related entries
+
+See also: [[glossary:register]], [[glossary:doubling]], [[glossary:voicing]], [[instrument:voice]].
 :::

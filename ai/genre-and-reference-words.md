@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论风格语言与参考音频条件，需要依据对应产品输入机制并用真实候选测试；固定曲库 MIDI 未经过提示或条件推理，不能证明词语控制效果。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -75,6 +79,10 @@ example_basis: "本页讨论风格语言与参考音频条件，需要依据对�
 ## 练习与验收标准
 
 为一个三十秒片段写三版提示：仅风格词、风格词加描述、加合规参考。交付三版提示原文、候选文件、参考授权记录与一次对照结论。验收标准是：每版只有一个风格词；描述层至少两三个具体要素；参考来源与借鉴层写明并有核验日期；一次只改一个变量；对照用盲听而非偏好；授权不明时改为纯描述路线；对外披露不作法律保证。做到这些，参考音频就是可控制的条件，而不是一张复制许可证。条件控制的另一例见[反向提示](../negative-prompts/)。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[glossary:tempo]]、[[instrument:piano]]。
 :::
 
 ::: en
@@ -131,4 +139,8 @@ The target is a “soft electronic piece with a seventies feel”. Step one, fra
 ## Exercise and acceptance criteria
 
 Write three prompts for a thirty-second piece: genre word only, genre word plus description, and one with a lawful reference. Submit three verbatim prompts, candidate files, a reference-rights record and one comparison conclusion. Pass when each version has a single genre word; the description layer has two or three concrete elements; the reference source and borrowed layer are stated with a verification date; one variable changed at a time; the comparison used blind listening rather than preference; unclear rights led to a description-only route; and disclosure offers no legal guarantee. Then reference audio becomes a controllable condition rather than a copying licence. For another conditioning case see [negative prompts](../negative-prompts/).
+
+## Related entries
+
+See also: [[glossary:timbre]], [[glossary:tempo]], [[instrument:piano]].
 :::

@@ -29,8 +29,11 @@ instances:
 sources:
   - FabFilter 官方产品页的风格、膝点、前视与侧链说明（公开资料）。
   - 压缩器起音、释放与增益补偿的常用取值，参考混音惯例。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Pro-C%20%28Compression%29 · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -115,6 +118,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","drum":"36","phrase":["36","38","42","46","42","38","36"],"label":"一组鼓点，听瞬态","label_en":"A drum pattern to hear transients","hint":"先听军鼓的敲击，再想慢起音会削掉多少、快释放会不会抽气","hint_en":"Hear the snare hit first, then imagine what a slow attack removes and where a fast release pumps"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:compressor]]、[[glossary:sidechain]]、[[glossary:parallel-compression]]。
 :::
 
 ::: en
@@ -199,4 +206,8 @@ Close with four sentences. What it is: the specific job this page helps with, no
 ```audiolab
 {"type":"instrument","drum":"36","phrase":["36","38","42","46","42","38","36"],"label":"一组鼓点，听瞬态","label_en":"A drum pattern to hear transients","hint":"先听军鼓的敲击，再想慢起音会削掉多少、快释放会不会抽气","hint_en":"Hear the snare hit first, then imagine what a slow attack removes and where a fast release pumps"}
 ```
+
+## Related entries
+
+See also: [[glossary:compressor]], [[glossary:sidechain]], [[glossary:parallel-compression]].
 :::

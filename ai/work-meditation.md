@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "长时氛围需在完整时长内检查响度漂移、循环边界与突发瞬态；播放一小段合成音不能证明几十分钟循环平稳，也不能据此作睡眠疗效判断。判断只取自主客观测量标准、可复算的操作步骤与自绘流程图。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -79,6 +83,10 @@ example_basis: "长时氛围需在完整时长内检查响度漂移、循环边�
 ## 练习与验收标准
 
 选三到五段无人声素材，做一条二十分钟音轨并交付完整版、五分钟试听版、一张逐分钟电平表与一份授权清单。验收标准是：总时长误差不超过两秒；相邻十秒电平差不超过 3 dB；循环点三遍无可闻接缝；无任何人声与可辨旋律；响度 -18 到 -20 LUFS、真峰值不高于 -1 dBTP；授权逐条写明范围与核验日；文件 44.1 或 48 kHz、16 或 24 bit。做到这些，交付的才是可长期播放的成品，而不是一段试听音乐。
+
+## 相关条目
+
+进一步对照：[[glossary:reverb]]、[[glossary:lufs]]、[[glossary:true-peak]]。
 :::
 
 ::: en
@@ -139,4 +147,8 @@ True peak was 0.2 dBTP above target, so it went back to Ozone for limiting rathe
 ## Exercise and acceptance criteria
 
 Build a twenty-minute track from three to five instrumental passages and deliver the full version, a five-minute preview, a minute-by-minute level sheet and a licence list. Pass when the length is within two seconds; adjacent ten-second levels stay within 3 dB; the loop point is seamless over three passes; there are no voices or recognisable melody; loudness is -18 to -20 LUFS with true peak no higher than -1 dBTP; the licence states scope and verification date line by line; and files are 44.1 or 48 kHz at 16 or 24 bit. Then you have delivered a playable long-form product, not an audition clip.
+
+## Related entries
+
+See also: [[glossary:reverb]], [[glossary:lufs]], [[glossary:true-peak]].
 :::

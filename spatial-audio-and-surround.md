@@ -22,8 +22,11 @@ instances:
 sources:
   - Holman, Tomlinson，Sound for Film and Television（Focal Press）— 环绕声与下混章节核对，未引用
   - Rumsey, Francis，Spatial Audio（Focal Press）— 双耳渲染与距离感章节核对，未引用
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Spatial%20Audio%20and%20Surround · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -80,6 +83,10 @@ updated: 2026-12-18
 
 ## 练习与验收标准
 练习一：给一段素材分出声床与对象，说明各自放哪一层。验收：能说清分工，而不是把所有声音平均分到四周。练习二：做一个对象从前往后的平滑移动，检查是否跳过扬声器。验收：能听出移动连续，且对白始终在前。练习三：对同一段做立体声与单声道下混。验收：能确认深度与对白在下混后仍成立，低频没有失衡。三项全过，才算把环绕当成先定听者、再放声音的流程。
+
+## 相关条目
+
+进一步对照：[[glossary:stereo-technique]]、[[glossary:panning]]、[[glossary:phase]]、[[period:contemporary]]。
 :::
 
 ::: en
@@ -137,4 +144,8 @@ Case one, oga-000009: sea waves, strings and trumpet share the scene, with the a
 
 ## Exercises and acceptance criteria
 Exercise one: divide a passage into beds and objects and say which layer each occupies. Pass: you can explain the division rather than spreading everything evenly around the room. Exercise two: move one object smoothly from front to back and check for speaker jumps. Pass: you can hear the movement as continuous and the dialogue as still in front. Exercise three: make stereo and mono downmixes of the same passage. Pass: you can confirm that depth and dialogue survive and the low end stays balanced. Pass all three and you have treated surround as a process that fixes the listener first and places sounds second.
+
+## Related entries
+
+See also: [[glossary:stereo-technique]], [[glossary:panning]], [[glossary:phase]], [[period:contemporary]].
 :::

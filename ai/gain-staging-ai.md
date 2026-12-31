@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页说明实际制作流程与文件核验方法，工作表示例为虚拟教学项目；须以工具说明和自己的输出文件核对，普通 MIDI 或合成试听不能证明生成服务的效果。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -81,6 +85,10 @@ example_basis: "本页说明实际制作流程与文件核验方法，工作表�
 ## 练习与验收标准
 
 选一份有权使用的音频，做 G 与 C 两份处理并完成一次对齐比较。交付两份输出、参数表、听感结论与核验日期。验收标准是：G 只含静态增益；C 写明压缩参数；两份在相近试听响度下比较；结论明确区分增益、压缩与响度归一化；使用真实文件而非 MIDI 合成；所有工具说法标注来源类别与核验日期；导出前按接收用途检查响度与真峰值。做到这些，你保留的是分轨之间真实的参考电平关系，而不是被默认值重排过的假平衡。响度目标见[动态范围取舍](../dynamic-range-decisions/)。
+
+## 相关条目
+
+进一步对照：[[glossary:gain-staging]]、[[glossary:headroom]]、[[glossary:stems]]。
 :::
 
 ::: en
@@ -143,4 +151,8 @@ Make two copies of the same authorised audio, named G and C. Apply only static g
 ## Exercise and acceptance criteria
 
 Take one authorised audio file, make G and C versions, and complete an aligned comparison. Submit both outputs, a settings table, a listening conclusion and a verification date. Pass when G contains only static gain; C records compression settings; both are compared at similar listening loudness; the conclusion distinguishes gain, compression and loudness normalisation; real files are used instead of MIDI synthesis; every tool claim states source category and verification date; and export checks loudness and true peak for the receiving use. Then you have preserved the real reference level relationship between stems instead of a balance rearranged by defaults. For loudness targets see [choosing a dynamic range](../dynamic-range-decisions/).
+
+## Related entries
+
+See also: [[glossary:gain-staging]], [[glossary:headroom]], [[glossary:stems]].
 :::

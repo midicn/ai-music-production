@@ -24,8 +24,11 @@ sources:
   - Audio Engineering Society, AES5-2018，专业音频应用的首选采样频率（标准）
   - ITU-R BS.1770-4，节目响度与真峰值测量（标准）
   - Avid Pro Tools Reference Guide，会话采样率与采样率转换的行为说明（产品文档）
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Delivery%20Sample%20Rate · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -120,6 +123,10 @@ updated: 2026-12-18
 练习三：检查一批文件的采样率属性，并做一次盲听对照。验收标准是你能指出混用采样率造成的偏移，并说明高频差别来自实际转换而非演示素材。
 
 完成这三步后，面对交付你应该先问清接收方，再只转换一次并复测。如果第一反应是把 44.1 升到 96 求"更清楚"，回到排查表从接收方要求重新走一遍。
+
+## 相关条目
+
+进一步对照：[[glossary:sample-rate]]、[[glossary:true-peak]]、[[glossary:bit-depth]]、[[glossary:latency]]。
 :::
 
 ::: en
@@ -215,4 +222,8 @@ Exercise two: run a convert-limit-measure flow and a reversed flow for compariso
 Exercise three: check a batch of files' rate properties and do a blind comparison. You pass when you can identify drift caused by mixed rates and say that top-end differences came from the actual conversion, not the demo material.
 
 With these done, delivery should start by asking the receiver, then converting once and re-measuring. If your first move is to upconvert 44.1 to 96 for "clarity", go back to the check table and start from the receiver's requirement.
+
+## Related entries
+
+See also: [[glossary:sample-rate]], [[glossary:true-peak]], [[glossary:bit-depth]], [[glossary:latency]].
 :::

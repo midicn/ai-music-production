@@ -25,6 +25,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页介绍 DiffRhythm 研究模型，证据来自官方仓库、论文与可复算的运行步骤；普通 MIDI 不是模型生成结果，不能验证整曲时长、速度或歌词对齐，故用自绘路线图与核对清单而非曲目试听。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -89,6 +93,10 @@ DiffRhythm 把整首歌压进一次扩散：歌词加风格提示，十秒左右
 ## 版本、许可与替代
 
 证据口径：【官方声明】指仓库、论文与模型卡的当前文字；【编辑推断】指由这些文字推出的使用建议本页不声称已对当前版本做实测。代码以 Apache 2.0 放出，权重与后续版本（含 DiffRhythm+）的商用范围另行标注；发行前读模型卡，不把代码许可当作权重许可。本地基础版约需 8GB 显存，配置与依赖按仓库当前说明核对，核验日 2026-11-29。替代：要更长、更稳的整曲换 [YuE](../model-yue/)；要网页端省事换 Suno；要分轨与后期换腾讯音乐天琴这类平台工具。选型先分路线再比名字，见 [模型卡怎么读](../model-cards/)。
+
+## 相关条目
+
+进一步对照：[[glossary:diffusion]]、[[glossary:tempo]]、[[glossary:binary-form]]。
 :::
 
 ::: en
@@ -153,4 +161,8 @@ Take an eight-line lyric and run three versions through the six steps above, cha
 ## Version, licence and alternatives
 
 Evidence key: [Official statement] means the current text of the repository, paper and model card; [Editorial inference] means advice derived from that text, and this page does not claim a fresh hands-on test of the current version. Code is released under Apache 2.0, while weights and later versions including DiffRhythm+ carry separate commercial terms, so read the model card before release and do not treat the code licence as a weight licence. The base model needs about 8GB of VRAM; check configuration and dependencies against the current repository, verified on 2026-11-28. Alternatives: [YuE](../model-yue/) for longer, steadier full songs; Suno for a browser service; TME Tianqin or a similar platform for stems and post-production. Choose a route before comparing names, as in [how to read a model card](../model-cards/).
+
+## Related entries
+
+See also: [[glossary:diffusion]], [[glossary:tempo]], [[glossary:binary-form]].
 :::

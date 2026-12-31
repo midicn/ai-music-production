@@ -17,6 +17,10 @@ sources: ["https://www.ableton.com/en/manual/mixing/", "https://www.ableton.com/
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论轨间平衡和频段遮蔽，需要在实际混音中检查声部及处理链；固定独奏或曲库MIDI不能证明多轨遮蔽诊断或均衡前后效果。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -92,6 +96,10 @@ AI 编曲容易把“丰富”理解成层数。铺底、钢琴、吉他和合�
 练习选一段有权使用的 8–16 小节多轨素材。第一轮不听 EQ，只列角色和冲突对，完成一次删层或音区修改；第二轮只做电平与自动化，区分主歌、副歌的注意力；第三轮处理残余频率冲突，做响度匹配的随机 A/B。每轮记录时间点、动作、改善和副作用，最后验收单声道与手机外放。
 
 交付平衡表、A0/B1/B2 三个版本和两段同长度对照音频。通过标准是：另一人看不到处理链也能指出每段主角，主唱或主奏在三种播放条件下都成立，修改版没有靠整体变响取胜。这才是在解决遮蔽，而不是只增加插件。
+
+## 相关条目
+
+进一步对照：[[glossary:eq]]、[[glossary:register]]、[[glossary:mix-bus]]。
 :::
 
 ::: en
@@ -167,4 +175,8 @@ Use this order: back up and accept → hear the untreated mix → map roles → 
 Choose 8–16 bars of authorised multitrack material and loop three passes. In pass one, ignore EQ, list roles and conflicting pairs, and make one deletion or register change. In pass two, use only level and automation to give verse and chorus different focus. In pass three, address residual frequency conflict and run a loudness-matched, randomised A/B. Record timestamp, action, improvement and side effect for every pass.
 
 Deliver a balance map, A0/B1/B2 sessions and two equal-length comparison excerpts. Pass when another listener can identify each section’s focus without seeing the processing chain, the vocal or lead survives all three playback conditions, and the revision does not win merely by being louder. That is masking control rather than plug-in accumulation.
+
+## Related entries
+
+See also: [[glossary:eq]], [[glossary:register]], [[glossary:mix-bus]].
 :::

@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "视频背景乐要同时检查口播关系、音乐来源许可与 Content ID 处理，具体视频才是验收对象；单独播放配乐不能保证视频不被声明或适用于广告，证据只取平台规格、操作步骤与自绘图。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -80,6 +84,10 @@ example_basis: "视频背景乐要同时检查口播关系、音乐来源许可�
 ## 练习与验收标准
 
 为一条十二分钟视频做全程背景乐，交付成品、分轨、生成记录与授权说明。验收标准是：成片全长与视频一致、片尾留两秒淡出；整体 -14 LUFS、真峰值不高于 -1 dBTP；口播段音乐低 6 到 10 dB；段落切换电平差不超过 1.5 dB；全片无人声与歌词（策划要求除外）；无版权声明与 Content ID 冲突；授权覆盖频道广告收入；分轨与生成记录保留、文件按章节编号命名。做到这些，你交付的是能稳定陪完整条视频的背景乐，而不是一段抢戏或会引来声明的音乐。
+
+## 相关条目
+
+进一步对照：[[glossary:loudness-normalization]]、[[glossary:sync-license]]、[[glossary:stems]]。
 :::
 
 ::: en
@@ -141,4 +149,8 @@ Figures are a teaching example from an editor-tested workflow; the claim status 
 ## Exercise and acceptance criteria
 
 Build a continuous bed for a twelve-minute video and deliver the master, stems, generation records and a licence note. Pass when the track matches the video length with a two-second fade at the end; it sits at -14 LUFS with true peak no higher than -1 dBTP; music drops 6 to 10 dB under narration; section level changes stay under 1.5 dB; there are no voices or lyrics unless the brief asks; no claim or Content ID conflict appears; the licence covers channel advertising revenue; and stems and generation records are kept with files numbered by chapter. Then you have music that stays out of the way across the whole video, not a track that grabs attention or invites a claim.
+
+## Related entries
+
+See also: [[glossary:loudness-normalization]], [[glossary:sync-license]], [[glossary:stems]].
 :::

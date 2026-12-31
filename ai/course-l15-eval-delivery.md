@@ -16,6 +16,10 @@ sources:
   - https://ai.midicn.com/evaluation-rubric/
   - https://ai.midicn.com/delivery-qc/
 updated: "2026-12-12"
+reviewed_on: 2026-12-12
+next_review: 2027-06-10
+freshness: current
+source_level: B
 ---
 
 ::: zh

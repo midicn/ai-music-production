@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "退出能力取决于实际导出、保存媒体并离开原平台重开的结果，需要导出清单、抽样校验与新服务重建记录作证据；MIDI 试听不能验证服务保留期、许可随订阅终止的条款或工程是否迁移成功。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +89,10 @@ example_basis: "退出能力取决于实际导出、保存媒体并离开原平�
 ## 练习与验收标准
 
 为一个已完成的小项目做一次退出试跑：清点、导出、校验、重建三条任务，交付资产清单、抽样校验表、重建记录与一封条款快照。验收标准是：六类资产逐项写明有无；成品保留无损版本；分轨有本地副本与日期；MIDI 的速度、调号、音高已核对；提示与歌词是可编辑文本；三条任务都有返工量结论；红旗两条以上时明确写"降为临时工具"；未判断的条款交给专业意见。迁移后的包装见[存档](../archiving-ai-work/)，格式选择见[归档格式](../archive-formats/)。做到这些，你判断的是能否离开，而不是导出按钮是否存在。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:midi-protocol]]、[[glossary:termination-right]]。
 :::
 
 ::: en
@@ -151,4 +159,8 @@ A project generated thirty candidates in an online service. Sampling after expor
 ## Exercise and acceptance criteria
 
 Run an exit trial for a small finished project: inventory, export, verify and rebuild three jobs. Submit an asset list, a sampling check, a rebuild record and a terms snapshot. Pass when all six asset classes are marked present or absent; masters are lossless; stems have local copies with dates; MIDI tempo, key and pitches are checked; prompts and lyrics are editable text; each job has a rework conclusion; two or more red flags produce an explicit "temporary tool" decision; and unresolved terms are referred to professional advice. See [archiving the work](../archiving-ai-work/) for packaging and [archiving formats](../archive-formats/) for format choice. Then you are judging whether you can leave, not whether an export button exists.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:midi-protocol]], [[glossary:termination-right]].
 :::

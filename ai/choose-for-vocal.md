@@ -26,6 +26,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论人声小样的编辑、导出与声音来源核对，需要查清声库商用范围、音素控制与干声导出功能并用实际歌词试唱；普通 MIDI 不唱歌词，无法验证咬字、气口与声线同意边界。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -84,6 +88,10 @@ example_basis: "本页讨论人声小样的编辑、导出与声音来源核对�
 ## 练习与验收标准
 
 用同一句八小节歌词做三条人声 Demo：一条生成、一条合成、一条自己唱。交付路线筛选表、音节切分记录、干声文件和来源说明。验收标准是：声音来源写清；六项硬门逐项有结论；合成版至少有颤音与气口两个参数记录；干声导出关闭混响；克隆路线在无书面同意时明确阻断；不写永久性的许可承诺，也不把平台条款当成权利证明。做到这些，你选的是能改、能用、来源清楚的人声路线。
+
+## 相关条目
+
+进一步对照：[[instrument:voice]]、[[glossary:vibrato]]、[[glossary:portamento]]。
 :::
 
 ::: en
@@ -142,4 +150,8 @@ A two-minute song needed a lyric demo for a band while the singer was unavailabl
 ## Exercise and acceptance criteria
 
 Make three vocal demos from the same eight-bar line: one generated, one synthesized, one sung by you. Submit a route table, a syllable map, a dry vocal and a source note. Pass when the voice source is stated; all six gates have conclusions; the synthesized version records at least vibrato and breath parameters; the dry export bypassed reverb; a cloning route is explicitly blocked without written consent; and no permanent licence promise or platform terms are treated as proof of rights. Then you have selected a vocal route that is editable, usable and clear in origin.
+
+## Related entries
+
+See also: [[instrument:voice]], [[glossary:vibrato]], [[glossary:portamento]].
 :::

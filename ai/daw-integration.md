@@ -20,6 +20,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页说明实际制作流程与文件核验方法，工作表示例为虚拟教学项目；须以工具说明和自己的输出文件核对，普通 MIDI 或合成试听不能证明生成服务的效果。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -89,6 +93,10 @@ example_basis: "本页说明实际制作流程与文件核验方法，工作表�
 ## 练习与验收标准
 
 取一段虚拟的 AI 分轨，按四类文件判断法写一段编辑路线，再完成一次导入与对齐检查。验收标准是：源文件只读备份；共同起点有明确时间码；自动拉伸的开启或关闭有理由；尾音与接缝经过试听；编辑在混音之前完成；外部采样与插件版本已记录；在新位置重开过工程；结论区分官方声明、编辑实测与编辑推断，并写明核验日期。做到这些，你接回的不是一段听起来差不多的音频，而是一个能继续修改和交付的工程。
+
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:stems]]、[[glossary:tempo]]。
 :::
 
 ::: en
@@ -158,4 +166,8 @@ Five of six checks pass and one needs a cut, so mixing cannot start yet. Repair 
 ## Exercise and acceptance criteria
 
 Take a fictional set of AI stems, write an editing route using the four-file method, and complete an import and alignment check. Pass when sources are backed up read-only; the shared origin has an explicit timecode; enabling or disabling warp has a stated reason; tails and seams were auditioned; editing preceded mixing; external samples and plug-in versions are recorded; the project was reopened from a fresh location; and the conclusion distinguishes official statement, editorial test and editorial inference with a verification date. Then you have a project you can keep editing and delivering, not just audio that sounds close enough.
+
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:stems]], [[glossary:tempo]].
 :::

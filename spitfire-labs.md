@@ -30,8 +30,11 @@ instances:
 sources:
   - 产品线、播放器与录音场地，对照厂商公开页面整理。
   - 采样库容量与授权条款（厂商授权说明）。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Spitfire%20Audio%20Libraries · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -105,6 +108,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["D3","A3","D4","F4","A4"],"label":"一段大厅弦乐的长音","label_en":"A hall string line","hint":"先听厅堂尾巴有多长，再想它适不适合贴耳的编曲","hint_en":"Hear how long the hall tail runs, then ask whether it suits an intimate arrangement"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:sampler]]、[[instrument:violin]]、[[instrument:cello]]。
 :::
 
 ::: en
@@ -178,4 +185,8 @@ Exercise one: switch three articulations on musicnet-000090. Pass when legato bo
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["D3","A3","D4","F4","A4"],"label":"一段大厅弦乐的长音","label_en":"A hall string line","hint":"先听厅堂尾巴有多长，再想它适不适合贴耳的编曲","hint_en":"Hear how long the hall tail runs, then ask whether it suits an intimate arrangement"}
 ```
+
+## Related entries
+
+See also: [[glossary:sampler]], [[instrument:violin]], [[instrument:cello]].
 :::

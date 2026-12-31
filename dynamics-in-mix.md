@@ -22,8 +22,11 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, dynamic control and bus compression.
   - David Gibson, The Art of Mixing, energy and section contrast.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=The%20Purpose%20of%20Dynamics%20Control · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -109,6 +112,10 @@ updated: 2026-12-18
 练习四：为一首歌决定不给某些轨加压缩。验收标准是你能否给出理由，而不是默认每条轨都需要压缩。
 
 完成这些后，你应该能让段落关系站得住，而不是把动态当成需要消灭的东西。做不到时，回到完全旁通重新听一遍段落目标。
+
+## 相关条目
+
+进一步对照：[[glossary:compressor]]、[[glossary:parallel-compression]]、[[instrument:drum-kit]]、[[period:romantic]]。
 :::
 
 ::: en
@@ -195,4 +202,8 @@ Exercise three: loop a quiet verse passage and compare detail before and after. 
 Exercise four: decide not to compress certain tracks in a song. You pass when you can justify the decision instead of assuming every track needs one.
 
 After these, you should make sectional relationships hold up rather than treating dynamics as something to eliminate. If not, return to full bypass and restate the section goal.
+
+## Related entries
+
+See also: [[glossary:compressor]], [[glossary:parallel-compression]], [[instrument:drum-kit]], [[period:romantic]].
 :::

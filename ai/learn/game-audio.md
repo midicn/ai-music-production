@@ -15,6 +15,10 @@ links: ["[[glossary:stems]]", "[[glossary:daw]]", "[[glossary:tempo]]"]
 instances: ["groove-000006 | 用于练习循环接缝与节奏网格", "groove-000007 | 用于比较分层切换与微时序", "mutopia-000622 | 作为主题动机与结构参照，不冒充模型输出"]
 sources: ["https://github.com/facebookresearch/audiocraft", "https://stability.ai/guides/stable-audio-3-prompt-guide", "https://www.audiokinetic.com/en/products/wwise", "https://www.fmod.com/"]
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -95,6 +99,10 @@ updated: "2026-11-28"
 完成三个玩法状态，每个至少一条循环；增加一个可切换分层和一条短音效；在引擎或中间件中实现探索→战斗→胜利切换，并准备断网与超时降级。
 
 通过标准：循环任意重复无爆音；分层共享速度与调性；状态切换可预测；目标设备长时运行稳定；故障时有备用资产；所有文件能在构建包中追溯。做到这些，AI 才成为游戏音频生产中的探索工具，而不是运行时赌注。
+
+## 相关条目
+
+进一步对照：[[glossary:stems]]、[[glossary:daw]]、[[glossary:tempo]]。
 :::
 
 ::: en
@@ -175,4 +183,8 @@ See the [game audio handoff sheet](../../game-audio-handoff-sheet/) for the deli
 Build three gameplay states with at least one loop each, add one switchable layer and a one-shot, implement exploration→combat→victory in an engine or middleware, and prepare offline and timeout fallbacks.
 
 Pass when loops repeat without clicks, layers share tempo and key, state changes are predictable, target hardware remains stable, fallback assets exist and every file traces into the build. Then AI becomes an exploration tool in game-audio production rather than a runtime gamble.
+
+## Related entries
+
+See also: [[glossary:stems]], [[glossary:daw]], [[glossary:tempo]].
 :::

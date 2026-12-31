@@ -21,8 +21,11 @@ instances:
 sources:
   - 自动化曲线、写入与读取模式的用法——依据来自 DAW 文档。
   - 音量、发送与插件参数在信号链中的位置，对照音频工程教材整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Parameter%20Automation · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -85,6 +88,10 @@ updated: 2026-12-18
 练习时选一首有主歌与副歌的短曲，按五步画三条曲线：音量、声像与混响发送。验收三条：整曲在读取模式下播放两遍，参数走向一致，没有意外跳变；把节点显示关掉听，段落起伏仍然自然；复制一段副歌到新位置后，曲线不跟着乱走。三条都过，说明自动化成了工程里可复现的一部分。不过关时回到对应步骤，先改模式与绑定对象，再谈节点细节。
 
 复核时把曲线显示调出来，逐条看节点是否集中在段落边界：若某一段内出现密集节点，把那段的节点减半再听。把读取模式下的播放录一遍，与写曲线时的记录对照，确认参数走向一致。每次只改一处，改完隔一天复听，跳变仍然消失才算过。另存一份关掉曲线版本的对照文件，与完成版等响度交替播放，确认段落起伏确实来自自动化而不是素材本身。把曲线截图、模式记录与对照文件一起归档，下一轮按图复盘，不必靠记忆说清哪一段动过。若复制副歌后曲线跟着跑偏，先回到绑定对象的设置，再谈节点细节。所有节点都要能指出对应的时间点，写不出时间的节点删掉。把达到验收的三条抄进工程备注，交付时随文件一起给出。每次复核只动表中记录的那一处设置，改完把新旧曲线并排，确认其余段落的走向没变。若两张曲线整体都移了，先查是不是误改了绑定对象，再决定是否继续。归档时附上当天的试听结论，隔周回看能看出判断有没有漂移。
+
+## 相关条目
+
+进一步对照：[[glossary:automation]]、[[glossary:daw]]、[[glossary:compressor]]。
 :::
 
 ::: en
@@ -145,4 +152,8 @@ The first failure is too many nodes, so the overall shape is lost and one edit m
 ## Practice and acceptance criteria
 
 Practise on a short song with a verse and a chorus and draw three curves using the five steps: level, pan and reverb send. Acceptance has three conditions: play the whole song twice in read mode with identical parameter movement and no surprise jumps; hide the node display and the section shapes still sound natural; copy a chorus to a new position and the curves do not follow it into odd values. If all three hold, automation is part of a reproducible project. If one fails, return to that step and fix the mode and binding before the node details.
+
+## Related entries
+
+See also: [[glossary:automation]], [[glossary:daw]], [[glossary:compressor]].
 :::

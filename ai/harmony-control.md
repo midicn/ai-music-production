@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页讨论和声要求在符号编辑与音频生成中的落实，需要核对实际音符、低音与工具可编辑范围；固定播放某条 MIDI 无法证明模型是否遵守和弦进行或实现和声锁定，因此用可核查的操作步骤与自绘图说明，不以曲目试听或合成音作证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -81,6 +85,10 @@ example_basis: "本页讨论和声要求在符号编辑与音频生成中的落�
 ## 练习与验收标准
 
 选一段八小节素材，写清和弦表、借用和弦来源与转调位置，按上面七步完成一次核对，交付和弦表、逐小节核对表与一段局部重生成说明。验收标准是：和弦表含小节位置；低音逐小节核对有记录；借用与转调各有明确依据；失败能归到根音、三音七音、色彩或接缝中的一类；每次只改一个变量且保留上一版；没有用曲目试听或合成音充当证据。做到这些，你核对的才是和声本身，而不是一句「听起来差不多」。
+
+## 相关条目
+
+进一步对照：[[glossary:borrowed-chord]]、[[glossary:modulation]]、[[glossary:pivot-chord]]。
 :::
 
 ::: en
@@ -143,4 +151,8 @@ Regenerate only bar 5, keeping the other seven bars intact. Record tool capabili
 ## Exercise and acceptance criteria
 
 Take an eight-bar passage, write the chart with the borrowed-chord source and the modulation position, run the seven steps, and submit the chart, a bar-by-bar check table and a note on the local regeneration. Pass when the chart has bar positions; the bass check is recorded for every bar; the borrowed chord and the modulation each have a stated basis; each failure is classified as root, third-and-seventh, colour or seam; one variable was changed at a time with the last version kept; and no track audition or synthesised sound was used as evidence. Then you are checking harmony itself, not "it sounds about right".
+
+## Related entries
+
+See also: [[glossary:borrowed-chord]], [[glossary:modulation]], [[glossary:pivot-chord]].
 :::

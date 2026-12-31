@@ -27,6 +27,10 @@ sources:
   - https://www.audiokinetic.com/
   - https://www.fmod.com/
 updated: "2026-11-28"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -89,6 +93,10 @@ updated: "2026-11-28"
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s s e s s s e s s s e s s s e s","bpm":132,"label":"合成节奏示意","label_en":"Synthesized rhythm","hint":"浏览器合成示意；不是模型输出或处理前后对比。","hint_en":"A browser-synthesized exercise, not model output or a processing comparison."}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:sound-design]]、[[glossary:stems]]、[[glossary:tempo]]。
 :::
 
 ::: en
@@ -151,4 +159,8 @@ Build a thirty-second level loop plus two intensity layers. Submit the loop file
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s s e s s s e s s s e s s s e s","bpm":132,"label":"Synthesized rhythm","label_en":"Synthesized rhythm","hint":"A browser-synthesized exercise, not model output or a processing comparison.","hint_en":"A browser-synthesized exercise, not model output or a processing comparison."}
 ```
+
+## Related entries
+
+See also: [[glossary:sound-design]], [[glossary:stems]], [[glossary:tempo]].
 :::

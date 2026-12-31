@@ -19,6 +19,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "署名与披露是否合规，需要按适用登记制度、平台披露要求与真实制作记录逐项核对；普通曲目试听不能证明署名对象、披露层级或合同条款成立，因此以官方规则、操作步骤与自绘清单为证据。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -77,6 +81,10 @@ example_basis: "署名与披露是否合规，需要按适用登记制度、平�
 ## 练习与验收标准
 
 为一个短片项目写一套署名与披露：三处查询结果、一份制作记录、片尾短句、项目文档长句与元数据字段。验收标准是：署名对象与披露对象分开；平台、发行方、合同三处都写明版本与日期；短句说清哪部分合成、哪部分由人完成；没有"AI 辅助"这类含糊说法；六项核验逐项有结论；任一否即写阻断，任一未知写待确认；平台许可与著作权、不侵权明确区分；有冲突时停工确认而非自行解释。权利核验流程见[模型卡怎么读](../model-cards/)，合同要求见[AI 合同清单](../contract-checklist/)。做到这些，你给出的是可核对的说明，不是法律承诺。
+
+## 相关条目
+
+进一步对照：[[glossary:music-copyright]]、[[glossary:work-for-hire]]。
 :::
 
 ::: en
@@ -135,4 +143,8 @@ In a sixty-second short, melody and arrangement are by the author, the vocal is 
 ## Exercise and acceptance criteria
 
 Write a credit and disclosure set for a short project: three source checks, a production record, a short end-credit line, a long project-file note and metadata fields. Pass when credit and disclosure objects are separated; all three sources have versions and dates; the short line says which part is synthetic and which part is human; no vague "AI-assisted" phrase remains; each of the six checks has a conclusion; a no means blocked and an unknown means pending; platform permission is explicitly distinguished from copyright and non-infringement; and conflicts stop work instead of being self-interpreted. See [reading model cards](../model-cards/) for the verification flow and the [AI contract checklist](../contract-checklist/) for contract terms. Then you are giving a checkable statement, not a legal promise.
+
+## Related entries
+
+See also: [[glossary:music-copyright]], [[glossary:work-for-hire]].
 :::

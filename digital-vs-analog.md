@@ -21,8 +21,11 @@ instances:
 sources:
   - Watkinson, The Art of Digital Audio, conversion and storage chapters
   - AES Convention paper on tape saturation and digital capture
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Digital%20and%20Analogue · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -86,6 +89,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 验收看动作，不看说法。第一，能说清模拟与数字各给声音加了什么，各举一项。第二，能按起点设出模拟与数字两档峰值，并解释为什么它们是起点。第三，能解释为什么想要模拟染色要先录干净再过磁带。第四，能用弱奏尾音与瞬态边缘做一次可核查对照，并写出三项具体差别。第五，能说明为什么提高位深不等于更暖。第六，能在表格八种症状里认出至少三种并给出动作。六项里独立做到五项，就可以把这套判断用到自己的工程；做不到的回到对应那一节。
+
+## 相关条目
+
+进一步对照：[[glossary:bit-depth]]、[[glossary:dither]]、[[period:contemporary]]。
 :::
 
 ::: en
@@ -150,4 +157,8 @@ Digital is the original sound → sampling and quantisation are a rewrite as wel
 ## Practice and acceptance criteria
 
 Judge actions, not claims. One: name one thing each medium adds to the sound. Two: set both analogue and digital peaks from the starting points and explain why they are starting points. Three: explain why tape colour is applied after a clean digital capture. Four: make a checkable comparison using a soft tail and a transient, and write three specific differences. Five: explain why a higher bit depth does not sound warmer. Six: recognise at least three of the eight symptoms and give an action for each. Manage five of the six independently and the routine is ready for your sessions; revisit the relevant section for the rest.
+
+## Related entries
+
+See also: [[glossary:bit-depth]], [[glossary:dither]], [[period:contemporary]].
 :::

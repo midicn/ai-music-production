@@ -20,6 +20,10 @@ sources:
 updated: "2026-12-30"
 example_mode: "references"
 example_basis: "许可条件来自 licenses.json 中 MiniMax-Music3 LICENSE 快照；评分与耗时来自 batch-01/summary.json 与 library.json（2026-12-30）。"
+reviewed_on: 2026-12-30
+next_review: 2027-06-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

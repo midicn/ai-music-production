@@ -25,8 +25,11 @@ sources:
   - Everest, F. Alton，Master Handbook of Acoustics（McGraw-Hill）— 房间测量与脉冲响应
   - ISO 3382-2 — 房间混响时间测量方法（标准）
   - Room EQ Wizard，用户指南（厂商文档）— 扫频与瀑布图设置
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Measuring%20a%20Room · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -102,6 +105,10 @@ updated: 2026-12-18
 ## 练习与验收标准
 
 练习一：用扫频测一次并画出四张图，各写一句看图结论。验收：能说清四张图分别回答什么问题。练习二：在图上一个谷对应的音上做试听，判断它是否真的听得见。验收：能区分图上的数字与实际听感问题。练习三：做两轮测量，每轮只改一个变量并对比。验收：能说清是哪一步带来了变化，而不是笼统说变好。三项全过，才说明你能把房间测量当成买材料前的核对工具，而不是替代耳朵的仪表。
+
+## 相关条目
+
+进一步对照：[[glossary:room-mode]]、[[glossary:reference-monitor]]、[[glossary:absorption]]、[[glossary:monitoring]]。
 :::
 
 ::: en
@@ -178,4 +185,8 @@ Case one, cyberhymnal-000785: its sustained chords and pauses are clear, so room
 ## Exercises and acceptance criteria
 
 Exercise one: run a sweep, produce the four plots and write one conclusion for each. Pass: you can say which question each plot answers. Exercise two: listen to the note at one plotted null and decide whether it is truly audible. Pass: you can tell a chart number from an actual listening problem. Exercise three: run two rounds, changing one variable in each, and compare. Pass: you can say which step caused the change rather than writing a vague "better". Pass all three and you can treat room measurement as a checking tool before buying material, not an instrument that replaces the ear.
+
+## Related entries
+
+See also: [[glossary:room-mode]], [[glossary:reference-monitor]], [[glossary:absorption]], [[glossary:monitoring]].
 :::

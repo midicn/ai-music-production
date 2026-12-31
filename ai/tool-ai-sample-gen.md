@@ -26,6 +26,10 @@ sources:
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "采样生成器需要查清生成方式与采样包再分发许可，随后验证实际循环接缝；播放现成音乐不能证明模型遵守时长调性或允许素材单独出售。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -73,6 +77,10 @@ example_basis: "采样生成器需要查清生成方式与采样包再分发许�
 
 ## 练习与验收标准
 生成一组采样素材并交付提示记录、条款摘录、接缝截图与轮替示例。验收标准是：商用与再分发范围已核对；裁切在零交叉；基频已确认；重复感已用变体与滤波打散；关键层有替换方案；素材只用于约定范围。相关条目见 [调用成本与配额](../ai-api-cost-map/)。
+
+## 相关条目
+
+进一步对照：[[glossary:sampler]]、[[glossary:timbre]]、[[instrument:samplers]]。
 :::
 
 ::: en
@@ -120,4 +128,8 @@ Four two-second drum loops are generated for a short video. The smoothest is cut
 
 ## Exercise and acceptance criteria
 Generate a set of samples and submit the prompt record, a licence extract, a seam screenshot and a round-robin example. Pass when commercial and redistribution scope was checked, cuts are at zero crossings, the fundamental was confirmed, repetition was broken with variants and filtering, key layers have a replacement plan, and the material is used only within the agreed scope. See [API cost and quotas](../ai-api-cost-map/).
+
+## Related entries
+
+See also: [[glossary:sampler]], [[glossary:timbre]], [[instrument:samplers]].
 :::

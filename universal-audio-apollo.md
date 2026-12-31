@@ -28,9 +28,12 @@ instances:
 sources:
   - 厂商公开的前置建模、DSP 与插件授权说明——依据来自官方页面。
   - 录音监听延迟与插件运算的关系，对照数字音频惯例整理。
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Universal%20Audio%20Apollo · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_verified: 2026-10-30
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -110,6 +113,10 @@ updated: 2026-12-18
 ```audiolab
 {"type":"instrument","gm":"Electric Guitar (clean)","synth":"plucked","phrase":["E2","B2","E3","G#3","B3","G#3","E3","B2"],"label":"直接进接口的吉他","label_en":"A guitar straight into the interface","hint":"听干净音色里的动态，建模前级要能接住拨弦的瞬态","hint_en":"Listen to the dynamics of a clean guitar; a modelled preamp has to catch the pick attack"}
 ```
+
+## 相关条目
+
+进一步对照：[[glossary:preamp]]、[[glossary:amp-simulator]]、[[glossary:plugin]]。
 :::
 
 ::: en
@@ -188,4 +195,8 @@ Exercise one: put live plug-ins on several inputs on groove-000005. Pass when DS
 ```audiolab
 {"type":"instrument","gm":"Electric Guitar (clean)","synth":"plucked","phrase":["E2","B2","E3","G#3","B3","G#3","E3","B2"],"label":"直接进接口的吉他","label_en":"A guitar straight into the interface","hint":"听干净音色里的动态，建模前级要能接住拨弦的瞬态","hint_en":"Listen to the dynamics of a clean guitar; a modelled preamp has to catch the pick attack"}
 ```
+
+## Related entries
+
+See also: [[glossary:preamp]], [[glossary:amp-simulator]], [[glossary:plugin]].
 :::

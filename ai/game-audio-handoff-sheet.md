@@ -20,6 +20,10 @@ sources:
   - https://www.audiokinetic.com/
   - https://tech.ebu.ch/publications/r128
 updated: "2026-11-29"
+reviewed_on: 2026-11-29
+next_review: 2027-05-28
+freshness: current
+source_level: B
 ---
 
 ::: zh

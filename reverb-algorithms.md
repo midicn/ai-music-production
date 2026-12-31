@@ -21,8 +21,11 @@ instances:
 sources:
   - Välimäki, Parker and Savioja, Fifty Years of Artificial Reverberation, IEEE TASLP 2012.
   - Udo Zölzer, DAFX.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Reverb%20Algorithms%20and%20Convolution · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -108,6 +111,10 @@ updated: 2026-12-18
 练习三：在钢琴句间空隙上检查尾音是否盖过下一句，再做单声道检查。验收标准是你能分别指出句间清楚度和单声道相加的问题归属哪个旋钮。
 
 完成这三步后，面对新素材你应该先描述想要的反射、衰减和音色，再选择实现。如果第一反应是找一条更真实的卷积响应，回到排查表从匹配对比条件重新走一遍。
+
+## 相关条目
+
+进一步对照：[[glossary:reverb]]、[[glossary:bus]]、[[instrument:organ]]。
 :::
 
 ::: en
@@ -194,4 +201,8 @@ Exercise two: make one comparison changing only pre-delay, then another changing
 Exercise three: on piano gaps, check whether the tail covers the next phrase, then run a mono check. You pass when you can assign clarity between phrases and summing problems to the right controls.
 
 With these done, a new piece of material should first prompt a description of the reflections, decay and timbre you want, and only then a choice of implementation. If your first move is to search for a more realistic impulse response, go back to the check table and start from matched comparison conditions.
+
+## Related entries
+
+See also: [[glossary:reverb]], [[glossary:bus]], [[instrument:organ]].
 :::

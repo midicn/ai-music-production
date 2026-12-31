@@ -17,6 +17,10 @@ sources: ["https://github.com/facebookresearch/audiocraft", "https://replicate.c
 updated: "2026-11-28"
 example_mode: "references"
 example_basis: "本页比较本地推理和云端数据处理，需要核对安装要求、运行位置与服务保留政策；普通MIDI试听不能证明素材未上传或模型能够离线运行。"
+reviewed_on: 2026-11-28
+next_review: 2027-05-27
+freshness: current
+source_level: C
 ---
 
 ::: zh
@@ -136,6 +140,9 @@ example_basis: "本页比较本地推理和云端数据处理，需要核对安�
 4. 分别计算 10、50、100 件接受交付的 TCO，并单列返工、培训与退出成本。
 5. 导出一份最小交付包，在干净机器恢复，删除测试数据。最终交一页决策记录：选择、证据、预算上限、停止条件和回退路线。
 
+## 相关条目
+
+进一步对照：[[glossary:daw]]、[[glossary:sampler]]、[[glossary:monitoring]]。
 :::
 
 ::: en
@@ -255,4 +262,7 @@ A studio accepts 60 deliveries per month containing unreleased vocals and contra
 4. Calculate TCO at 10, 50 and 100 accepted deliveries, listing rework, training and exit costs separately.
 5. Export a minimal delivery package, restore it on a clean machine and delete the test data. Submit a one-page decision record with the route, evidence, budget ceiling, stop conditions and rollback.
 
+## Related entries
+
+See also: [[glossary:daw]], [[glossary:sampler]], [[glossary:monitoring]].
 :::

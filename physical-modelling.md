@@ -22,8 +22,11 @@ instances:
 sources:
   - Julius O. Smith, Physical Audio Signal Processing.
   - Curtis Roads, The Computer Music Tutorial.
-  - "https://en.wikipedia.org/wiki/Special:Search?search=Physical%20Modelling · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 updated: 2026-12-18
+reviewed_on: 2026-12-18
+next_review: 2027-06-16
+freshness: current
+source_level: B
 ---
 
 ::: zh
@@ -105,6 +108,10 @@ updated: 2026-12-18
 练习三：只改琴体共鸣，保持音高不变。验收标准是能听出中低频厚薄的变化，并确认音高没有移动。
 
 练习四：在 oga-000134 里听按弦后的变化。验收标准是能说明音高与共鸣同时变化，并解释为什么逐音采样难以重现这一点。
+
+## 相关条目
+
+进一步对照：[[glossary:timbre]]、[[instrument:classical-guitar]]、[[instrument:violin]]、[[period:contemporary]]。
 :::
 
 ::: en
@@ -187,4 +194,8 @@ Exercise two: switch among pluck, strike and blow. The acceptance criterion is d
 Exercise three: change only body resonance while holding pitch. The acceptance criterion is hearing low-mid weight change and confirming that pitch did not move.
 
 Exercise four: listen to the fretting change in oga-000134. The acceptance criterion is explaining that pitch and resonance move together and why per-note sampling struggles to reproduce it.
+
+## Related entries
+
+See also: [[glossary:timbre]], [[instrument:classical-guitar]], [[instrument:violin]], [[period:contemporary]].
 :::
