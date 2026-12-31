@@ -4,8 +4,8 @@ site: "ai"
 cat: "M"
 title: "AI 音乐入门 07：从一首歌到一支完整 MV"
 title_en: "AI Music 101, Lesson 07: from a track to a complete MV"
-summary: "MV规格、字幕按实际音轨对齐、画面边界与来源记录，以及工作台720p成片流程。"
-summary_en: "Batch-01 MV specs, subtitles aligned to the real vocal track, visual boundaries, provenance and the 720p workbench export."
+summary: "MV 规格、字幕按实际音轨对齐、画面边界与来源记录，以及三步导出成片。"
+summary_en: "Batch-01 MV specs, subtitles aligned to the real vocal track, visual boundaries, provenance and the three-step 720p workbench export."
 level: "core"
 tags: ["AI音乐工坊", "入门课程", "MV", "字幕", "来源记录"]
 tags_en: ["ai music studio", "beginner course", "MV", "subtitles", "provenance"]
@@ -17,9 +17,9 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/README.md
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/batches/batch-01/%E9%AA%8C%E6%94%B6%E6%8A%A5%E5%91%8A.md
-updated: "2026-12-30"
+updated: "2026-12-31"
 example_mode: "references"
-example_basis: "MV 规格、字幕同步、已修复问题与画面边界依据 music-studio/README.md 与 batches/batch-01/验收报告.md（2026-12-30）。"
+example_basis: "MV 规格、字幕同步、已修复问题与画面边界依据 music-studio/README.md 与 batches/batch-01/验收报告.md；工作台步骤依据 workbench/src/app.js（2026-12-31）。"
 ---
 
 ::: zh
@@ -50,21 +50,21 @@ batch-01 修复过一个关键问题：早期人声 MV 选错配乐、字幕按�
 
 ## 用在线工作台做一支自己的 720p 成片
 
-在线工作台不做本地 i2v 推理，但把“已有配乐 + 已有画面 + 字幕 + 导出”这条链做完整：
+工作台把主流程收成三步：**1 选主题或示例 → 2 准备配乐与画面 → 3 预览并导出成片**；分镜和歌词字幕默认已配好，需要微调时到左侧“可选调整”。工作台页面本身不托管推理；要生成新配乐或镜头，可在右侧“本地生成”面板通过 Runner 调用你电脑上的 ComfyUI（见第 04 课），也可以使用站点现成素材、本地上传或第三方 API 通道。
 
 1. 打开 `https://studio.midicn.com/workbench/?theme=1-01` 或从素材库点“用作配乐”。
-2. 01 项目确认模板与时长；02 分镜设置镜头数与每镜时长，写下你能实拍/找图/生成的画面描述。
-3. 03 字幕只保留片长内的句子，检查字号、描边与安全边距；不要超出片长。
-4. 04 素材：配乐选 open 素材或本地上传自己的音频；画面可用主题 MV 预告、上传 MP4/图片，或通过第三方/本地通道（按实际可用能力）。
-5. 05 导出：通过校验后导出 720p MP4 与 `.midicn-project.json`；来源记录会写入项目文件，便于日后回溯素材、模型与字幕来源。
+2. 第 1 步确认主题与时长；想改镜头数、每镜时长、场景描述或转场，点左侧“可选调整 → 分镜”。
+3. 歌词字幕同样在“可选调整 → 歌词字幕”：只保留片长内的句子，检查字号、描边与安全边距；时间会被自动 clamp 在片长内。
+4. 第 2 步“配乐画面”：配乐选站点 open 素材、上传自己的音频，或在右侧“本地生成”用本地模型生成并自动填入；画面可选站点 MV 预告、上传 MP4/图片、主题模板背景，或用 Runner 生成视频镜头。
+5. 第 3 步“导出成片”：确认三项检查清单通过后，点“导出 720p MP4 视频”，浏览器会同时下载 MP4 与 `provenance.json`；展开“导出说明、来源记录与许可提示”可单独重导来源记录，点“导出工程 JSON”可另存项目文件。来源记录写入项目文件，便于日后回溯素材、模型与字幕来源。
 
 ## 本课动作：导出一支带来源记录的 30–48 秒成片
 
 1. 选 1-01 或 4-01，使用该主题的公开首选配乐（open 状态）。
-2. 画面先用主题 MV 预告或上传 4–6 张你自己的图，镜头时长与音乐段落大致对齐。
-3. 字幕写 4–8 句短句，声音与字幕逐句对听；如果上传的是自己唱的歌，**字幕必须按实际演唱顺序写**。
-4. 导出 MP4 后检查片头、副歌与片尾：有没有字幕重叠、黑帧、静音或响度突变。
-5. 导出项目 JSON 并打开看一眼 `provenance`，确认每个素材都标了来源与许可状态。
+2. 画面先用主题 MV 预告或上传 4–6 张你自己的图；需要按音乐段落对齐镜头时，到“可选调整 → 分镜”改时长。
+3. 到“可选调整 → 歌词字幕”写 4–8 句短句，声音与字幕逐句对听；如果上传的是自己唱的歌，**字幕必须按实际演唱顺序写**。
+4. 第 3 步导出 MP4 后检查片头、副歌与片尾：有没有字幕重叠、黑帧、静音或响度突变。
+5. 打开 MP4 同时下载的 `provenance.json`（或再导出项目 JSON 查看 `provenance`），确认每个素材都标了来源与许可状态。
 
 发布的署名、AI 标注与 `pending_review` 红线见 [许可与使用](../../license-and-use/)；整条管线的规则见 [AI 音乐工坊的 S0–S6 流程](../../how-it-works/)。
 
@@ -98,21 +98,21 @@ A second boundary: **MV release status follows its score**. If the score is `pen
 
 ## Making your own 720p clip in the online workbench
 
-The workbench does not run local i2v inference, but it completes the chain of existing score + existing visuals + subtitles + export:
+The workbench condenses the main flow into three steps — **1 pick a topic or demo → 2 prepare score and visual → 3 preview and export** — with shots and lyrics pre-filled under “Optional”. The page itself hosts no inference; to generate new music or shots, open “Local generate” on the right and let the Runner drive ComfyUI on your computer (see Lesson 04), or use ready site assets, local uploads or the third-party API channel.
 
 1. Open `https://studio.midicn.com/workbench/?theme=1-01` or choose “use as score” in the library.
-2. In step 01 confirm template and duration; in step 02 set shot count and timing, writing visual descriptions you can actually film, find or generate.
-3. In step 03 keep only lines inside the duration; check font size, outline and safe margins.
-4. In step 04 choose an open asset or local upload for the score; use the theme MV teaser, upload an MP4/image, or a third-party/local channel as actually supported.
-5. In step 05 pass validation, then export a 720p MP4 and `.midicn-project.json`; provenance is written into the project file.
+2. In step 1 confirm topic and duration; to change shot count, timing, scene text or transitions, open “Optional → Shots” on the left.
+3. Lyrics live under “Optional → Lyrics”: keep only lines inside the duration and check font size, outline and safe margins; times are clamped to the timeline automatically.
+4. In step 2 “Score & visual”: choose an open site asset, upload your own audio, or generate locally from “Local generate” and let it fill the score; for visual choose a site MV teaser, upload an MP4/image, use the themed template background, or generate a video shot with the Runner.
+5. In step 3 “Export”: once the three-item checklist passes, click “Export 720p MP4” — the browser downloads both the MP4 and `provenance.json`; expand “Export notes, provenance & licence” to download provenance again, and click “Export project JSON” to save the project file. Provenance is written into the project file so assets, models and subtitles can be traced later.
 
 ## Lesson action: export a 30–48 second clip with provenance
 
 1. Pick 1-01 or 4-01 and use its public best-pick score (open status).
-2. Use the theme MV teaser or upload 4–6 of your own images, matching shot lengths roughly to musical phrases.
-3. Write 4–8 short subtitle lines and check them against the audio; **if you upload your own sung track, the subtitle order must follow the actual performance**.
-4. After export, check the intro, chorus and ending for overlapping subtitles, black frames, silence or loudness jumps.
-5. Export the project JSON and open `provenance` to confirm every asset records its source and licence status.
+2. Use the theme MV teaser or upload 4–6 of your own images; adjust timing in “Optional → Shots” to align shots with musical phrases.
+3. In “Optional → Lyrics” write 4–8 short subtitle lines and check them against the audio; **if you upload your own sung track, the subtitle order must follow the actual performance**.
+4. Export in step 3 and check the intro, chorus and ending for overlapping subtitles, black frames, silence or loudness jumps.
+5. Open the `provenance.json` downloaded alongside the MP4 (or export the project JSON and inspect `provenance`) to confirm every asset records its source and licence status.
 
 For credits, AI labelling and the `pending_review` red line see [Licence and use](../../license-and-use/); for all pipeline rules see [the S0–S6 workflow](../../how-it-works/).
 

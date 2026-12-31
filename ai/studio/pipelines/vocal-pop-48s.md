@@ -17,9 +17,9 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/site-data/pipelines.json
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/tree/main/music-studio/core
-updated: "2026-12-30"
+updated: "2026-12-31"
 example_mode: "references"
-example_basis: "管线定义、模型槽位、耗时范围与输出规格来自 content/ai-music-studio/data/pipelines.json 与 batch-01 验收报告（2026-12-30）。"
+example_basis: "管线定义、模型槽位、耗时范围与输出规格来自 content/ai-music-studio/data/pipelines.json 与 batch-01 验收报告；工作台复现步骤依据 workbench/src/app.js（2026-12-31）。"
 ---
 
 ::: zh
@@ -64,9 +64,9 @@ example_basis: "管线定义、模型槽位、耗时范围与输出规格来自 
 
 ## 1-01 的实际结果与怎么在工坊复现
 
-1-01 的 batch-01 结果：三个音乐模型全部通过 QA；歌词门禁中，人声三版里 ACE Music V1 Flash 的 10 首全部 `pending_review`、公开首选顺延；最终公开首选是 **MiniMax Music 3**，MV 采用其配乐。你可以在 [1-01 主题页](https://studio.midicn.com/theme.html?id=1-01) 切换试听三个版本，看歌词门禁与评分，再点“用作配乐”进入工作台。
+1-01 的 batch-01 结果：三个音乐模型全部通过 QA；歌词门禁中，ACE Music V1 Flash 在本批 10 首全部 `pending_review`、公开首选顺延（1-01 三版均通过门禁，Minimax 25/25、ACE Music 25/25、ACE-Step 23/25 未过门禁仅作对比）；最终公开首选是 **MiniMax Music 3**，MV 采用其配乐。你可以在 [1-01 主题页](https://studio.midicn.com/theme.html?id=1-01) 切换试听三个版本，看歌词门禁与评分，再点“用作配乐”进入工作台。
 
-在线复现步骤：打开 `https://studio.midicn.com/workbench/?pipeline=vocal-pop-48s`（会载入 1-01 与 12×4 模板），或从主题页点“演示工程”；在 02 分镜改场景、03 字幕改文案、04 素材换配乐/画面，05 导出 720p MP4 与项目 JSON。工作台不运行本地推理，复现“生成新歌”需按 [本地部署](../../learn/l04-local-deploy/) 运行 ComfyUI 工作流，或用 [第三方 API](../../learn/l05-api-byok/)。
+在线复现步骤：打开 `https://studio.midicn.com/workbench/?pipeline=vocal-pop-48s`（会载入 1-01 与 12×4 模板），或从主题页点“演示工程”：第 1 步确认主题与时长，第 2 步“配乐画面”换配乐/画面（可选素材、上传文件，或在右侧“本地生成”用 Runner 直接生成），需要改场景和文案时到左侧“可选调整 → 分镜 / 歌词字幕”，最后在第 3 步“导出成片”导出 720p MP4 与项目 JSON。工作台页面本身不托管推理：要生成新歌，按 [本地部署](../../learn/l04-local-deploy/) 启动 ComfyUI 与 Runner 后在工作台直接生成，或用 [第三方 API](../../learn/l05-api-byok/) 测试连接后在服务商处生成并上传音频。
 
 ## 常见失败与边界
 
@@ -125,7 +125,7 @@ Timing ranges are batch-01 single-track observations including model load, infer
 
 On 1-01, all three music models passed QA. ACE Music V1 Flash's ten tracks in batch-01 are all `pending_review`, so the public pick fell through to **MiniMax Music 3**, which scored the MV. On the [1-01 theme page](https://studio.midicn.com/theme.html?id=1-01) you can switch between the three versions, inspect the lyric gate and scores, then choose “use as score”.
 
-To reproduce online: open `https://studio.midicn.com/workbench/?pipeline=vocal-pop-48s` (loads 1-01 with the 12×4 template) or use the demo on the theme page; edit scenes in step 02, subtitles in 03, assets in 04, then export a 720p MP4 and project JSON in 05. The workbench does not run inference; generating new songs needs the ComfyUI workflow from [Lesson 04](../../learn/l04-local-deploy/) or a [third-party API](../../learn/l05-api-byok/).
+To reproduce online: open `https://studio.midicn.com/workbench/?pipeline=vocal-pop-48s` (loads 1-01 with the 12×4 template) or use the demo on the theme page. In step 1 confirm topic and duration; in step 2 “Score & visual” change score/visual (pick assets, upload files, or generate directly with the Runner from “Local generate” on the right); edit scenes or subtitles under “Optional → Shots / Lyrics” if needed; then export the 720p MP4 and project JSON in step 3 “Export”. The page itself hosts no inference: to generate new songs, start ComfyUI and the Runner per [Lesson 04](../../learn/l04-local-deploy/) and generate from the workbench, or test a [third-party API](../../learn/l05-api-byok/), generate at the provider and upload the audio.
 
 ## Common failures and boundaries
 

@@ -73,7 +73,7 @@ ACE Music V1 Flash 使用 ACE Music v1 Flash Community License。允许免费商
 
 **不适合**：想直接下载开放素材做视频的人（当前 10 首全部仅试听）；准备做公开音乐生成网站的人（需先取得 ACE Music 书面授权）；要求无条件 MIT 式商用的人。
 
-延伸阅读：[许可与使用](../../license-and-use/) 与 [在线工作台的五步流程](../../learn/l02-first-song-workbench/)。
+延伸阅读：[许可与使用](../../license-and-use/) 与 [在线工作台的三步流程](../../learn/l02-first-song-workbench/)。
 
 :::
 
@@ -128,6 +128,6 @@ It was the automated pick on theme 19-01, which left that theme without a public
 
 **Less suitable** for downloading open assets into videos today (all ten tracks are preview-only), public music-generation websites without written permission, or users who want unconditional MIT-style commercial terms.
 
-Further reading: [Licence and use](../../license-and-use/) and [the five-step workbench](../../learn/l02-first-song-workbench/).
+Further reading: [Licence and use](../../license-and-use/) and [the three-step workbench](../../learn/l02-first-song-workbench/).
 
 :::

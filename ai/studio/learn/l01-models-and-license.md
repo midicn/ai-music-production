@@ -71,7 +71,7 @@ example_basis: "四个模型的许可状态、营收门槛、署名要求与 bat
 
 ## 接下来
 
-进入 [第 02 课：第一首歌](../l02-first-song-workbench/)，用刚选的素材走完五步工作台；许可原文与四模型并排条款见 [许可与使用](../../license-and-use/)。
+进入 [第 02 课：第一首歌](../l02-first-song-workbench/)，用刚选的素材走完三步工作台；许可原文与四模型并排条款见 [许可与使用](../../license-and-use/)。
 
 :::
 
@@ -124,6 +124,6 @@ You now know the three different layers of “can preview”, “can export” a
 
 ## Next
 
-Go to [Lesson 02: your first song](../l02-first-song-workbench/) and finish the five-step workbench with the asset you picked. For full licence text, see [Licence and use](../../license-and-use/).
+Go to [Lesson 02: your first song](../l02-first-song-workbench/) and finish the three-step workbench with the asset you picked. For full licence text, see [Licence and use](../../license-and-use/).
 
 :::

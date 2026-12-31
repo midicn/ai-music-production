@@ -12,7 +12,7 @@
     <g filter="url(#shadow)"><rect x="52" y="124" width="264" height="498" rx="18" fill="#fff" stroke="#cfe3df" stroke-width="2"/></g>
     <rect x="52" y="124" width="264" height="64" rx="18" fill="#326f66"/><rect x="52" y="168" width="264" height="20" fill="#326f66"/>
     <text x="72" y="153" font-size="18" font-weight="700" fill="#fff">ACE-Step 1.5 XL Turbo</text>
-    <text x="72" y="177" font-size="12" fill="#dcefee">MIT License · open</text>
+    <text x="72" y="177" font-size="12" fill="#dcefee">MIT License · 9 open / 1 held</text>
     <g font-size="14" fill="#35454c">
       <text x="72" y="226">能力：人声 + 器乐</text><text x="72" y="252">原生 48 kHz · 8 步</text><text x="72" y="278">语言：40+ 语言代码</text><text x="72" y="304">许可：MIT，无营收门槛</text>
     </g>
@@ -20,7 +20,7 @@
     <text x="72" y="372" font-size="12" fill="#6b7b84">batch-01（10 首）</text>
     <text x="72" y="412" font-size="34" font-weight="700" fill="#326f66">44.4</text><text x="162" y="410" font-size="13" fill="#5d6b75">平均代理分 / 50</text>
     <text x="72" y="464" font-size="26" font-weight="700" fill="#2b3740">22.6 s</text><text x="170" y="462" font-size="13" fill="#5d6b75">平均生成</text>
-    <text x="72" y="512" font-size="13" fill="#3a4b4f">自动首选 4 / 公开首选 4</text><text x="72" y="538" font-size="13" fill="#3a4b4f">10 首全部 open</text><text x="72" y="586" font-size="12" fill="#6b7b84">权重登记 18.52 GiB</text>
+    <text x="72" y="512" font-size="13" fill="#3a4b4f">自动首选 4 / 公开首选 4</text><text x="72" y="538" font-size="13" fill="#3a4b4f">9 open · 1 挂起（4-01）</text><text x="72" y="586" font-size="12" fill="#6b7b84">权重登记 18.52 GiB</text>
 
     <g filter="url(#shadow)"><rect x="338" y="124" width="264" height="498" rx="18" fill="#fff" stroke="#e3cfe0" stroke-width="2"/></g>
     <rect x="338" y="124" width="264" height="64" rx="18" fill="#964761"/><rect x="338" y="168" width="264" height="20" fill="#964761"/>
@@ -61,5 +61,5 @@
     <text x="928" y="464" font-size="26" font-weight="700" fill="#2b3740">17.6 s</text><text x="1018" y="462" font-size="13" fill="#5d6b75">平均生成</text>
     <text x="928" y="512" font-size="13" fill="#3a4b4f">自动首选 0 / 公开首选 0</text><text x="928" y="538" font-size="13" fill="#3a4b4f">6 首全部 open</text><text x="928" y="586" font-size="12" fill="#6b7b84">权重登记 9.69 GiB</text>
   </g>
-  <text x="56" y="672" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5d6b75">数据：music-studio batch-01 summary / library（2026-12-30）；代理分为自动声学评审，不是人工听感打分。许可允许免费商用（附条件），不保证独占版权。</text>
+  <text x="56" y="672" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5d6b75">数据：batch-01（2026-12-31 修订）；4-01 ACE-Step 挂起；代理分为自动声学评审；许可免费商用附条件，不保证独占版权。</text>
 </svg>

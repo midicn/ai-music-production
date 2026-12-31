@@ -8,7 +8,7 @@
     </linearGradient>
   </defs>
   <rect width="1200" height="720" fill="url(#bg)"/>
-  <text x="52" y="54" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="700" fill="#3a2430">四个本地音乐模型：许可速查（2026-12-30 快照）</text>
+  <text x="52" y="54" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="28" font-weight="700" fill="#3a2430">四个本地音乐模型：许可速查（2026-12-31 快照）</text>
   <text x="52" y="82" font-family="Arial, sans-serif" font-size="14" fill="#755d68">Licences at a glance — read the original licence text before commercial use; this table is not legal advice.</text>
 
   <!-- header -->
@@ -35,7 +35,7 @@
     <text x="768" y="216" font-size="13">MIT 版权与许可声明</text>
     <text x="768" y="238" font-size="12" fill="#755d68">建议标注 AI 生成</text>
     <rect x="1036" y="192" width="96" height="30" rx="15" fill="#e7f4ef"/>
-    <text x="1084" y="212" text-anchor="middle" font-size="13" font-weight="700" fill="#285e56">open</text>
+    <text x="1084" y="212" text-anchor="middle" font-size="12" font-weight="700" fill="#285e56">9 open / 1 挂起</text>
   </g>
 
   <!-- row 2 -->
@@ -99,5 +99,5 @@
     <text x="1084" y="618" text-anchor="middle" font-size="13" font-weight="700" fill="#285e56">open</text>
   </g>
 
-  <text x="52" y="700" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8a717d">口径：许可允许免费商用（附条件）+ 建议标注 AI 生成 + 不保证独占版权；“pending_review”曲目可试听、不提供下载。以官方许可原文与模型卡为准。</text>
+  <text x="52" y="700" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8a717d">口径：免费商用（附条件）+ 建议标注 AI 生成 + 不保证独占版权；pending 不提供下载；4-01 ACE-Step 已撤下试听。详见许可页。</text>
 </svg>

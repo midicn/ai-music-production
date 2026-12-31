@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="title desc">
   <title id="title">本地部署四步：检测硬件、按档选模型、安装部署、接入工作台</title>
-  <desc id="desc">从只读硬件检测脚本开始，按 24GB 以上、16GB、8-12GB 与无独显分档选择模型；用 ComfyUI 运行本地音乐工作流，最后作为本地上传、第三方 API 或本地引擎端点接入在线工作台。</desc>
+  <desc id="desc">从只读硬件检测脚本开始，按 24GB 以上、16GB、8-12GB 与无独显分档选择模型；用 ComfyUI 运行本地音乐工作流，最后下载并运行本机 Runner（127.0.0.1:7790），在在线工作台直接生成并填入工程，也支持本地上传或第三方 API 音频。</desc>
   <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7fbfb"/><stop offset="1" stop-color="#fff7f4"/></linearGradient></defs>
   <rect width="1200" height="720" fill="url(#bg)"/>
   <text x="56" y="58" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="30" font-weight="700" fill="#2b3740">本地部署四步：先检测，再决定模型跑在哪</text>
@@ -27,7 +27,7 @@
     <rect x="892" y="126" width="256" height="196" rx="16" fill="#fff" stroke="#d5ddea" stroke-width="2"/>
     <circle cx="928" cy="166" r="20" fill="#3d6090"/><text x="928" y="173" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">4</text>
     <text x="962" y="173" font-size="17" font-weight="700" fill="#2b3740">接入工作台</text>
-    <text x="914" y="212" font-size="13" fill="#4d5f68">生成 WAV/MP3 后本地上传</text><text x="914" y="236" font-size="13" fill="#4d5f68">或配置第三方 API 端点</text><text x="914" y="260" font-size="13" fill="#4d5f68">或填写本地引擎地址测试连接</text><text x="914" y="292" font-size="12" fill="#964761">核对许可与署名后导出</text>
+    <text x="914" y="212" font-size="13" fill="#4d5f68">运行 Runner（127.0.0.1:7790）</text><text x="914" y="236" font-size="13" fill="#4d5f68">工作台右侧“本地生成”出歌</text><text x="914" y="260" font-size="13" fill="#4d5f68">完成后自动填入配乐 / 画面</text><text x="914" y="286" font-size="12" fill="#964761">也可上传或接第三方 API 音频</text>
   </g>
   <g font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif">
     <rect x="52" y="354" width="1096" height="298" rx="18" fill="#fff" stroke="#e7d9d4" stroke-width="2"/>
@@ -37,6 +37,7 @@
     <text x="78" y="498" font-size="14" fill="#4d5f68">8–12 GB 或无独显：优先第三方 API（BYOK）或最小量化模型；完整 4 模型池不应作为目标。</text>
     <text x="78" y="540" font-size="13" fill="#5d6b75">权重登记合计约 45.75 GiB：ACE-Step 1.5 XL Turbo 18.52 · MiniMax Music 3 11.10 · ACE Music V1 Flash INT8 6.44 · Stable Audio 3 Medium Base 9.69。</text>
     <text x="78" y="570" font-size="13" fill="#5d6b75">权重大小不等于运行时显存峰值；请为系统、编码器、VAE 与生成缓存额外留出空间，并预留 80–120 GB 磁盘。</text>
-    <text x="78" y="612" font-size="12" fill="#964761">在线工作台是纯前端静态站：核心流程不调用 LLM，也不运行推理；仅在用户主动点击时才请求自己填写的端点。</text>
+    <text x="78" y="612" font-size="12" fill="#964761">在线工作台是纯前端静态站：核心流程不调用 LLM，也不托管推理；本地生成只经本机 Runner 调用你的 ComfyUI，不上传文件。</text>
+    <text x="78" y="634" font-size="12" fill="#964761">导出前核对许可与署名；本地上传和生成结果保存在浏览器 IndexedDB，刷新自动恢复，也可随时导出项目 JSON。</text>
   </g>
 </svg>

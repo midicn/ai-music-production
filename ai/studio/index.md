@@ -17,19 +17,21 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/AI%E9%9F%B3%E4%B9%90%E5%B7%A5%E5%9D%8A%E4%B8%8E%E6%95%99%E5%AD%A6%E7%AE%A1%E7%BA%BF%E6%80%BB%E8%A7%84%E5%88%92-v3.md
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/catalog.json
-updated: "2026-12-30"
+updated: "2026-12-31"
 example_mode: "references"
-example_basis: "本页数字取自公开仓库 music-studio 的 taxonomy、catalog、batch-01 summary 与验收报告；220 主题是路线目标，当前已落地并验收的是 batch-01 的 10 个试点主题。"
+example_basis: "本页数字取自公开仓库 music-studio 的 taxonomy、catalog、batch-01 summary 与验收报告；工作台与工具站入口依据 studio.midicn.com 与 2026-12-31 工作台 2.0 发布记录；220 主题是路线目标，当前已落地并验收的是 batch-01 的 10 个试点主题。"
 ---
 
 ::: zh
 
 **AI 音乐工坊**是「AI 做音乐」站的持续生产栏目：围绕 22 个类别、每类 10 个、共 220 个主题，用同一套本地模型池做同题生成、客观质检、对比评审和示范 MV，把过程中产生的曲目、提示词、工作流、修复记录全部沉淀成免费素材库与可复现的教学记录。它不是一次性的榜单，而是一条滚动运转的生产线：**每跑一个主题，就同时得到可对比的模型结果、可下载的素材和可写回学院站的经验**。
 
-本站目前处于试点批次 **batch-01**：10 个主题（4 个人声 + 6 个器乐）已跑通全链路，产出 **36 条模型级曲目**（36/36 客观 QA 通过，26 首 `open`、10 首 `pending_review`）和 **10 支示范 MV**（9 支 `open`、1 支随 pending 配乐挂起）。剩余 210 个主题按队列滚动推进；本页讲的流程、口径和入口对后续批次同样适用。
+本站目前处于试点批次 **batch-01**：10 个主题（4 个人声 + 6 个器乐）已跑通全链路，产出 **36 条模型级曲目**（36/36 客观 QA 通过，25 首 `open`、11 首 `pending_review`）和 **10 支示范 MV**（9 支 `open`、1 支随 pending 配乐挂起）。剩余 210 个主题按队列滚动推进；本页讲的流程、口径和入口对后续批次同样适用。
+
+**Beta 测试版说明**：工具站 studio.midicn.com 的在线工作台与部分交互功能目前为 Beta 测试版，仍在持续改进，可能出现功能变动、错误、中断或结果异常。AI 生成内容可能不准确、与既有作品相似或不符合你的用途，不保证可版权、独占或不侵权；请自行备份草稿、复核输出并核对模型许可。完整责任边界见站点的[使用条款](https://midicn.com/legal/terms/)与[免责声明](https://midicn.com/legal/disclaimer/)。
 
 ```image
-{"src":"assets/images/studio-map.svg","alt":"AI 音乐工坊一次生产三处复用的流程图：22 类 220 主题经过本地多模型同题生成、QA 与歌词门禁，产出免费素材库、AI 学院内容和 Studio 数据站，运行中的问题和修复再反哺下一批生产。","alt_en":"How the AI Music Studio turns 22 categories and 220 themes into three reusable outputs: local multi-model generation, QA and lyric checks feed a free library, academy content and the data site, with fixes feeding back into the next batch.","caption":"自绘示意图：一次生产，三处复用——素材库、学院内容与 Studio 数据站，运行反馈回流到管线。","caption_en":"Original diagram: one production run, three reusable outputs — the free library, academy content and the Studio data site — with operational lessons feeding back into the pipeline.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+{"src":"assets/images/studio-map.svg","alt":"AI 音乐工坊一次生产三处复用的流程图：22 类 220 主题经过本地多模型同题生成、QA 与歌词门禁，产出免费素材库、AI 学院内容和 Studio 工具站，运行中的问题和修复再反哺下一批生产。","alt_en":"How the AI Music Studio turns 22 categories and 220 themes into three reusable outputs: local multi-model generation, QA and lyric checks feed a free library, academy content and the tools site, with fixes feeding back into the next batch.","caption":"自绘示意图：一次生产，三处复用——素材库、学院内容与 Studio 工具站，运行反馈回流到管线。","caption_en":"Original diagram: one production run, three reusable outputs — the free library, academy content and the Studio tools site — with operational lessons feeding back into the pipeline.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
 ## 三步用法：选题、试听、拿走
@@ -56,7 +58,7 @@ example_basis: "本页数字取自公开仓库 music-studio 的 taxonomy、catal
 | 10 | 音乐剧 / 舞台 / 秀场 / 舞蹈 | 21 | 短视频 / 内容平台 / 播客 / 直播 |
 | 11 | 电子舞曲 / 俱乐部 / 节庆电音 | 22 | 节庆 / 仪式 / 人生节点 / 运动活动 |
 
-主题的完整筛选、逐曲数据和下载入口由 **Studio 数据站** [studio.midicn.com](https://studio.midicn.com/) 承载（已上线：220 个主题卡、5 条示范管线、batch-01 曲目试听与开放素材下载、在线轻量工作台和本地部署指导）。本栏目只写方法、许可与精选主题的深度拆解，不把 220 个主题逐个灌水成文章。
+主题的完整筛选、逐曲数据和下载入口由 **Studio 工具站** [studio.midicn.com](https://studio.midicn.com/) 承载（已上线：220 个主题卡、5 条示范管线、batch-01 曲目试听与开放素材下载、三步式类桌面工作台、本地 Runner 直连生成与部署指导）。本栏目只写方法、许可与精选主题的深度拆解，不把 220 个主题逐个灌水成文章。
 
 ## 四个本地模型与一句话许可
 
@@ -73,11 +75,11 @@ example_basis: "本页数字取自公开仓库 music-studio 的 taxonomy、catal
 
 - **免费素材库**：每条曲目保留 `raw.flac`、`master.wav`、`music_320k.mp3`、`recipe.json`、`workflow.json`、QA 记录与许可卡；通过 QA 和门禁的 `open` 曲目导出到公开下载包，`pending_review` 只试听不下载。视觉侧的示范 MV 只使用该主题的自动首选配乐，人声字幕按实际音轨做本地 ASR 逐句对时。
 - **AI 学院内容**：方法、边界、失败与修复都先写进仓库（反馈台账 `feedback/ledger.jsonl`），再整理成学院文章或主题拆解。例如 batch-01 在复核中发现“人声 MV 选曲漏唱 + 手写分镜字幕与演唱不同步”，于是补上本地歌词完整度门禁、重排 MV 字幕并把修复过程沉淀为方法文章。
-- **Studio 数据站**：220 主题、779 预期曲目、筛选器、许可卡、示范管线和在线轻量工作台已接入 [studio.midicn.com](https://studio.midicn.com/)（batch-01 上线，后续批次继续补齐）；学院站负责“看懂”，数据站负责“筛选、试听、下载、动手做”，两站用同一份 JSON 数据源避免数字漂移。
+- **Studio 工具站**：220 主题、779 预期曲目、筛选器、许可卡、示范管线和类桌面工作台（三步流程、本地 Runner 生成、IndexedDB 持久化）已接入 [studio.midicn.com](https://studio.midicn.com/)（batch-01 上线，后续批次继续补齐）；学院站负责“看懂”，工具站负责“筛选、试听、下载、动手做”，两站用同一份 JSON 数据源避免数字漂移。
 
 ## 批次记录与栏目边界
 
-- **batch-01（2026-12-30）**：10 主题 / 36 曲 / 10 MV；36/36 客观 QA 通过；26 首 `open`、10 首 `pending_review`；4 个人声主题公开首选歌词覆盖 25/25、24/24、17/17、9/9，均通过本地 ASR 100% 行门禁；MV 10/10 过 QA，公开 MV 包 9 支。
+- **batch-01（2026-12-30）**：10 主题 / 36 曲 / 10 MV；36/36 客观 QA 通过；25 首 `open`、11 首 `pending_review`；4 个人声主题公开首选歌词覆盖 25/25、24/24、17/17、9/9，均通过本地 ASR 100% 行门禁；MV 10/10 过 QA，公开 MV 包 9 支。
 - **下一步**：按批次队列继续跑剩余主题；每批结束更新素材库、验收报告与反哺文章，再并入站点发布。batch-01 的 3 个 Release 资产包（开放 MP3、MV、记录）已上传到 [midicn/ai-music-studio](https://github.com/midicn/ai-music-studio/releases/tag/studio-batch-01) 并通过 SHA-256 与下载校验；线上素材库与主题页已切换为可下载状态。
 - **与横评专栏的分工**：[本地 AI 音乐模型横评（2026-12）](../local-music-model-bench-2026-12/)与[榜单与选型](../music-model-leaderboards-2026-12/)回答“这几个模型在一次严格实验里谁更适合什么”；本工坊回答“持续生产时每个主题怎么比、素材去哪拿、怎样复现”。个人 MV 的 [本地实战管线](../pipeline/index/)继续只放个人作品案例，不混用许可口径。
 - **全部本地**：音乐、关键帧、视频与歌词检查均在本机完成，不调用在线音乐或视频生成 API；唯一的非本地动作是把文本与小型预览投影到静态站点。
@@ -88,10 +90,12 @@ example_basis: "本页数字取自公开仓库 music-studio 的 taxonomy、catal
 
 **The AI Music Studio** is the continuous production section of AI Music. It works through 22 categories with 10 themes each — 220 themes in total — using one fixed pool of local models for same-brief generation, objective QA, comparative review and demo MVs. Every run leaves behind tracks, prompts, workflows and repair notes that become a free asset library and a reproducible teaching record. It is not a one-off leaderboard but a rolling production line: **each theme produces comparable model outputs, downloadable assets and lessons that feed back into the academy**.
 
-The section is currently in its pilot batch, **batch-01**: 10 themes (4 vocal, 6 instrumental) have completed the whole chain, producing **36 model-level tracks** (36/36 pass objective QA; 26 `open`, 10 `pending_review`) and **10 demo MVs** (9 `open`, 1 held with a pending-review soundtrack). The remaining 210 themes roll out in queues; the process, rules and entry points on this page apply to later batches as well.
+The section is currently in its pilot batch, **batch-01**: 10 themes (4 vocal, 6 instrumental) have completed the whole chain, producing **36 model-level tracks** (36/36 pass objective QA; 25 `open`, 11 `pending_review`) and **10 demo MVs** (9 `open`, 1 held with a pending-review soundtrack). The remaining 210 themes roll out in queues; the process, rules and entry points on this page apply to later batches as well.
+
+**Beta notice**: the online workbench and some interactive features on studio.midicn.com are in Beta and still being improved; features may change, break, be interrupted or produce unexpected results. AI-generated content may be inaccurate, resemble existing works or be unfit for your purpose, and is not warranted to be copyrightable, exclusive or non-infringing. Back up drafts, review outputs and check model licences yourself. See the [Terms](https://midicn.com/en/legal/terms/) and [Disclaimer](https://midicn.com/en/legal/disclaimer/) for the full liability terms.
 
 ```image
-{"src":"assets/images/studio-map.svg","alt":"AI 音乐工坊一次生产三处复用的流程图：22 类 220 主题经过本地多模型同题生成、QA 与歌词门禁，产出免费素材库、AI 学院内容和 Studio 数据站，运行中的问题和修复再反哺下一批生产。","alt_en":"How the AI Music Studio turns 22 categories and 220 themes into three reusable outputs: local multi-model generation, QA and lyric checks feed a free library, academy content and the data site, with fixes feeding back into the next batch.","caption":"自绘示意图：一次生产，三处复用——素材库、学院内容与 Studio 数据站，运行反馈回流到管线。","caption_en":"Original diagram: one production run, three reusable outputs — the free library, academy content and the Studio data site — with operational lessons feeding back into the pipeline.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+{"src":"assets/images/studio-map.svg","alt":"AI 音乐工坊一次生产三处复用的流程图：22 类 220 主题经过本地多模型同题生成、QA 与歌词门禁，产出免费素材库、AI 学院内容和 Studio 工具站，运行中的问题和修复再反哺下一批生产。","alt_en":"How the AI Music Studio turns 22 categories and 220 themes into three reusable outputs: local multi-model generation, QA and lyric checks feed a free library, academy content and the tools site, with fixes feeding back into the next batch.","caption":"自绘示意图：一次生产，三处复用——素材库、学院内容与 Studio 工具站，运行反馈回流到管线。","caption_en":"Original diagram: one production run, three reusable outputs — the free library, academy content and the Studio tools site — with operational lessons feeding back into the pipeline.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
 ## Three steps: pick, listen, take or reproduce
@@ -118,7 +122,7 @@ The pool covers 22 categories of 10 themes each: 101 vocal and 119 instrumental 
 | 10 | Musical Theatre / Stage / Fashion / Dance | 21 | Short Video / Creator / Podcast / Live |
 | 11 | EDM / Club / Festival | 22 | Festivals / Rituals / Life Events / Sports |
 
-The full filterable index, per-track data and download entry live in the **Studio data site** at [studio.midicn.com](https://studio.midicn.com/) (live: 220 theme cards, 5 demo pipelines, batch-01 audition and open-asset downloads, an online lightweight workbench and a local deployment guide). This section carries method, licensing and selected theme breakdowns rather than 220 thin articles.
+The full filterable index, per-track data and download entry live in the **Studio tools site** at [studio.midicn.com](https://studio.midicn.com/) (live: 220 theme cards, 5 demo pipelines, batch-01 audition and open-asset downloads, a three-step desktop-like workbench, local Runner generation and a deployment guide). This section carries method, licensing and selected theme breakdowns rather than 220 thin articles.
 
 ## Four local models and their one-line licences
 
@@ -135,11 +139,11 @@ Shared wording: **the model licences allow commercial use under conditions + AI-
 
 - **Free asset library**: every track keeps `raw.flac`, `master.wav`, `music_320k.mp3`, `recipe.json`, `workflow.json`, QA records and a licence card. `open` tracks that pass QA and gates are exported to public download bundles; `pending_review` tracks are listen-only. Demo MVs use the theme's automated pick; vocal subtitles are timed to the actual audio with local ASR.
 - **Academy content**: methods, boundaries, failures and fixes are logged in the repository first (`feedback/ledger.jsonl`), then distilled into academy articles or theme breakdowns. Batch-01's recheck, for example, found a vocal MV whose pick omitted lyrics and whose hand-written storyboard captions did not match the singing; the fix added a local lyric-completeness gate, re-timed the MV subtitles and became a method article.
-- **Studio data site**: the 220 themes, expected 779 tracks, filters, licence cards, demonstration pipelines and the online lightweight workbench are live at [studio.midicn.com](https://studio.midicn.com/) (batch-01 live; later batches follow). The academy explains why; the data site filters, auditions, downloads and supports making things. Both read the same JSON source so numbers do not drift.
+- **Studio tools site**: the 220 themes, expected 779 tracks, filters, licence cards, demonstration pipelines and the desktop-like workbench (three-step flow, local Runner generation, IndexedDB persistence) are live at [studio.midicn.com](https://studio.midicn.com/) (batch-01 live; later batches follow). The academy explains why; the tools site filters, auditions, downloads and supports making things. Both read the same JSON source so numbers do not drift.
 
 ## Batch record and column boundaries
 
-- **batch-01 (2026-12-30)**: 10 themes / 36 tracks / 10 MVs; 36/36 pass objective QA; 26 `open`, 10 `pending_review`; the four vocal public picks cover 25/25, 24/24, 17/17 and 9/9 lyric lines, all passing the local ASR 100% line gate; all 10 MVs pass QA, with 9 MVs in the public bundle.
+- **batch-01 (2026-12-30)**: 10 themes / 36 tracks / 10 MVs; 36/36 pass objective QA; 25 `open`, 11 `pending_review`; the four vocal public picks cover 25/25, 24/24, 17/17 and 9/9 lyric lines, all passing the local ASR 100% line gate; all 10 MVs pass QA, with 9 MVs in the public bundle.
 - **Next**: keep running the remaining themes by batch queue; after each batch update the library, acceptance report and feedback articles before joining a site release. Batch-01's three Release asset bundles (open MP3, MV and records) are uploaded to [midicn/ai-music-studio](https://github.com/midicn/ai-music-studio/releases/tag/studio-batch-01) with SHA-256 and download checks verified; the live library and theme pages now expose downloads.
 - **Split from the benchmark column**: [Local AI Music Model Benchmark (Dec 2026)](../local-music-model-bench-2026-12/) and [Leaderboards and selection](../music-model-leaderboards-2026-12/) answer which model suits what under one strict experiment; this studio answers how each theme is compared in continuous production, where assets live and how to reproduce them. The personal-MV [Local Production Pipelines](../pipeline/index/) column keeps personal work and its separate licence framing.
 - **All local**: music, keyframes, video and lyric checks run on the local machine; no online music or video generation API is called. The only non-local step is projecting text and small previews to the static site.

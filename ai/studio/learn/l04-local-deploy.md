@@ -4,8 +4,8 @@ site: "ai"
 cat: "M"
 title: "AI 音乐入门 04：本地部署——先检测，再装模型"
 title_en: "AI Music 101, Lesson 04: local deployment — check first, then install"
-summary: "用只读脚本按显存分档选模型；在ComfyUI跑本地工作流，再把音频接回工作台。"
-summary_en: "Run a read-only check, pick a model by VRAM tier, run local workflows in ComfyUI, then bring the audio back to the workbench."
+summary: "按显存选模型；ComfyUI 跑工作流，再用 Runner 直连回填工作台。"
+summary_en: "Run a read-only check, pick a model by VRAM tier, run local workflows in ComfyUI, then generate straight into the workbench via the local Runner."
 level: "core"
 tags: ["AI音乐工坊", "入门课程", "本地部署", "硬件检测", "ComfyUI"]
 tags_en: ["ai music studio", "beginner course", "local deployment", "hardware check", "ComfyUI"]
@@ -17,9 +17,9 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/tree/main/music-studio
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/README.md
-updated: "2026-12-30"
+updated: "2026-12-31"
 example_mode: "references"
-example_basis: "检测脚本、分档、权重目录与 ComfyUI 步骤依据 Studio 部署页 studio-deploy.html 与 music-studio/README.md（2026-12-30）。"
+example_basis: "检测脚本、分档、权重目录、Runner 1.0.0 与 ComfyUI 步骤依据 Studio 部署页 studio-deploy.html 与 workbench/src/app.js（2026-12-31）。"
 ---
 
 ::: zh
@@ -56,19 +56,26 @@ example_basis: "检测脚本、分档、权重目录与 ComfyUI 步骤依据 Stu
 
 **最小冒烟**建议先用 ACE Music V1 Flash INT8 或 ACE-Step 1.5 XL Turbo 跑一条 15 秒提示词，确认能出 WAV、时长与采样率合理，再逐步加载其他模型。要产出 batch-01 规格的 48 kHz 立体声母带，还需要 S3 母带脚本（-16 LUFS、真峰值 ≤ -1 dBTP）。人声主题务必跑本地 ASR 歌词完整度检查（faster-whisper-small，100% 行被唱到）再定稿。最后才考虑图像与视频槽位：Z-Image Turbo 关键帧 + LTX-2.5 i2v + FFmpeg 合成，1280×704 @24 fps。
 
-## 第 4 步：接回在线工作台
+## 第 4 步：在工作台里直接生成并填入工程
 
-在 ComfyUI 生成 WAV/MP3 后，回到 `studio.midicn.com/workbench/` 的配乐槽位选“本地上传”；画面槽位可上传 MP4 或图片。文件只留在浏览器内存里，不上传服务器；**刷新会丢**，请先导出项目 JSON 并保留原文件。
+最简单的方式是启动 **MIDICN Studio Runner**（部署页提供下载 `midicn-studio-runner.py`，版本 1.0.0，Python 3.9+，零第三方依赖）：
 
-也可以在配乐槽位选“本地引擎”，填端点（例如 `http://127.0.0.1:8188`）并点“测试连接”（依次尝试 `/health`、`/system_stats`、`/v1/models`）。但请注意：本站在线工作台不直接推理；本地 Runner 属于更远期的计划，**当前最稳的本地路径仍是 ComfyUI 生成后上传音频**。
+1. 确认 ComfyUI 已在 `http://127.0.0.1:8188` 启动；
+2. 下载 `midicn-studio-runner.py`，在终端运行 `python midicn-studio-runner.py`（Windows 找不到 `python` 时用 `py -3`；加 `--check` 只检查环境，自定义 ComfyUI 端口加 `--comfy http://127.0.0.1:8188`）；
+3. 打开 `studio.midicn.com/workbench/`，右侧“本地生成”面板会检测 Runner（默认 `http://127.0.0.1:7790`）；显示“本地引擎在线”与“可以生成（ComfyUI 已连接）”后，选择“配乐生成”或“视频镜头”、模型并填写描述（可点“带入当前工程信息”），再点“生成配乐并填入工程”或“生成视频并填入画面”。
+
+也可以在第 2 步“配乐画面”把配乐切到“本地 AI 生成”、把画面切到“本地 AI 生成视频”，从卡片上的“打开本地生成面板”进入同一个面板。Runner 只监听本机回环地址，只与你的 ComfyUI 通信，不上传文件、不索要 API Key；生成结果保存在你的电脑上（默认 `~/MIDICN-Studio-Output`），完成后自动取回浏览器、填入当前工程并写入“最近生成”，刷新后仍可在“最近生成”里重新填入。配乐支持 ACE-Step 1.5 XL Turbo、MiniMax Music 3、ACE Music V1 Flash INT8、Stable Audio 3 Medium Base；视频使用 Z-Image Turbo 关键帧 + LTX-2.5 22B Distilled NVFP4 图生视频。
+
+暂时不想跑 Runner，也可以回到第 2 步用“上传音频文件 / 上传视频 / 上传图片”手工载入 ComfyUI 的输出。上传与生成的本地素材保存在浏览器 IndexedDB，**刷新后会自动恢复**；它们不会上传服务器，但清除浏览器数据或换浏览器前请保留原文件并导出工程 JSON。
 
 ## 本课动作：生成并回填一条本地曲目
 
 1. 在部署页运行检测，保存 JSON 并看到自己的档位建议。
 2. 在 24 GB 档或 16 GB 档选一个模型，完成安装并跑出 15 秒 WAV。
 3. 用母带脚本处理成 48 kHz、-16 LUFS 左右，听一遍无削波。
-4. 在工作台 04 素材的配乐通道选“本地上传”，载入该文件，确认摘要栏配乐来源为本地。
-5. 导出项目 JSON，再刷新页面确认草稿恢复后本地文件需要重新上传（这是浏览器安全边界，不是 bug）。
+4. 在部署页下载并启动 Runner（`python midicn-studio-runner.py`），确认工作台右侧显示“本地引擎在线”。
+5. 在工作台第 2 步“配乐画面”确认配乐通道为“本地 AI 生成”，到右侧“本地生成”选配乐模型、填描述并点“生成配乐并填入工程”；也可用“上传音频文件”手工载入该 WAV。确认摘要栏显示配乐名称。
+6. 刷新页面，确认草稿与本地素材都自动恢复；再点顶部“保存”或导出项目 JSON。
 
 许可与署名见 [许可与使用](../../license-and-use/)；部署遇到问题可对照 [AI 音乐工坊的 S0–S6 流程](../../how-it-works/) 与仓库 issue。
 
@@ -112,19 +119,26 @@ Follow the deploy checklist: NVIDIA driver, Python 3.12+ (per current ComfyUI re
 
 For the **smoke test**, start with ACE Music V1 Flash INT8 or ACE-Step 1.5 XL Turbo on a 15-second prompt, confirm a WAV appears with sensible length and sample rate, then add other models gradually. Batch-01-grade 48 kHz stereo masters also need the S3 mastering script (-16 LUFS, true peak ≤ -1 dBTP). Vocal themes must pass the local ASR lyric-completeness check (faster-whisper-small, 100% of lines sung) before finalising. Add image and video slots last: Z-Image Turbo keyframes, LTX-2.5 i2v and FFmpeg assembly at 1280×704 @24 fps.
 
-## Step 4: connect back to the online workbench
+## Step 4: generate straight into the workbench
 
-After ComfyUI produces a WAV/MP3, go to the score slot in `studio.midicn.com/workbench/` and choose “local upload”; the visual slot accepts MP4 or images. Files stay in browser memory and are not uploaded; **a refresh loses them**, so export the project JSON and keep the original files.
+The simplest route is to start the **MIDICN Studio Runner** (download `midicn-studio-runner.py` from the deploy page; version 1.0.0, Python 3.9+, zero third-party dependencies):
 
-You can also choose “local engine” in the score slot, enter an endpoint such as `http://127.0.0.1:8188` and press “test connection” (it tries `/health`, `/system_stats` and `/v1/models`). Note that the online workbench does not run inference itself; a local Runner is a later phase, so **the stable local path today is ComfyUI generation followed by local upload**.
+1. Make sure ComfyUI is running at `http://127.0.0.1:8188`.
+2. Download `midicn-studio-runner.py` and run `python midicn-studio-runner.py` in a terminal (use `py -3` on Windows if `python` is missing; add `--check` to check the environment only, or `--comfy http://127.0.0.1:8188` for a custom port).
+3. Open `studio.midicn.com/workbench/`; the “Local generate” panel on the right detects the Runner (default `http://127.0.0.1:7790`). Once it shows “Local engine online” and “Ready (ComfyUI connected)”, choose Music or Video, pick a model and fill the prompt (or click “Use current project”), then click “Generate score → project” or “Generate video → visual”.
+
+You can also choose “Local AI generate” for the score and “Local AI generate video” for the visual in step 2 “Score & visual”, then use “Open Local generate” on either card to reach the same panel. The Runner binds loopback only, talks only to your ComfyUI, uploads nothing and asks for no API key; outputs stay on your computer (default `~/MIDICN-Studio-Output`), are fetched back into the browser, fill the current project and appear under “Recent generations” — you can re-apply them there after a refresh. Music runs ACE-Step 1.5 XL Turbo, MiniMax Music 3, ACE Music V1 Flash INT8 and Stable Audio 3 Medium Base; video runs Z-Image Turbo keyframes plus LTX-2.5 22B Distilled NVFP4 image-to-video.
+
+If you would rather not run the Runner yet, go back to step 2 and load ComfyUI's output manually with “Upload audio”, “Upload video” or “Upload image”. Uploaded and generated local media live in browser IndexedDB and **are restored automatically after refresh**; nothing is uploaded, but keep the originals and export the project JSON before clearing browser data or switching browsers.
 
 ## Lesson action: generate a local track and bring it back
 
 1. Run the check on the deploy page, save the JSON and read your tier recommendation.
 2. On the 24 GB or 16 GB tier, install one model and produce a 15-second WAV.
 3. Master it to roughly 48 kHz and -16 LUFS, and listen for clipping.
-4. In workbench step 04 choose local upload for the score and load the file; confirm the summary bar shows a local score source.
-5. Export the project JSON, refresh and confirm that local files must be re-uploaded after restoring the draft — a browser security boundary, not a bug.
+4. Download and start the Runner from the deploy page (`python midicn-studio-runner.py`); confirm the workbench shows “Local engine online” on the right.
+5. In workbench step 2 “Score & visual” confirm the score channel is “Local AI generate”, open “Local generate”, pick the music model, write the prompt and click “Generate score → project”; or load the WAV manually with “Upload audio”. Confirm the summary bar shows the score name.
+6. Refresh and confirm the draft and local media restore automatically; then click “Save” in the top bar or export the project JSON.
 
 For licences and credits see [Licence and use](../../license-and-use/); for pipeline context see [the S0–S6 workflow](../../how-it-works/).
 

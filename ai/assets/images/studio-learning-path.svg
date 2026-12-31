@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="title desc">
   <title id="title">AI 音乐工坊入门课程路径：8 课从选路到成片</title>
-  <desc id="desc">00 选路、L01 模型与许可、L02 第一首歌、L03 提示词与 seed、L04 本地部署、L05 第三方 API、L06 对比与母带、L07 完整 MV，每一步对应一个 Studio 工坊动作。</desc>
+  <desc id="desc">00 选路、L01 模型与许可、L02 第一首歌（三步工作台）、L03 提示词与 seed、L04 本地部署与 Runner、L05 第三方 API、L06 对比与母带、L07 完整 MV，每一步对应一个 Studio 工坊动作。</desc>
   <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6fbfa"/><stop offset="1" stop-color="#fff7f4"/></linearGradient></defs>
   <rect width="1200" height="720" fill="url(#bg)"/>
   <text x="56" y="58" font-family="Noto Sans SC, Microsoft YaHei, Arial, sans-serif" font-size="30" font-weight="700" fill="#2b3740">从选路到成片：8 节入门课与工坊动作</text>
@@ -19,7 +19,7 @@
 
     <g><circle cx="426" cy="196" r="44" fill="#9a6a2f"/><text x="426" y="203" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">02</text></g>
     <text x="426" y="130" text-anchor="middle" font-size="16" font-weight="700" fill="#2b3740">第一首歌</text>
-    <text x="426" y="274" text-anchor="middle" font-size="13" fill="#4d5f68">五步工作台</text><text x="426" y="296" text-anchor="middle" font-size="13" fill="#4d5f68">模板、字幕、导出</text>
+    <text x="426" y="274" text-anchor="middle" font-size="13" fill="#4d5f68">三步工作台</text><text x="426" y="296" text-anchor="middle" font-size="13" fill="#4d5f68">配乐画面、导出</text>
     <text x="426" y="338" text-anchor="middle" font-size="12" fill="#964761">动作：导出 720p 短片</text>
 
     <g><circle cx="576" cy="196" r="44" fill="#3d6090"/><text x="576" y="203" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">03</text></g>
@@ -29,13 +29,13 @@
 
     <g><circle cx="126" cy="486" r="44" fill="#326f66"/><text x="126" y="493" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">04</text></g>
     <text x="126" y="558" text-anchor="middle" font-size="16" font-weight="700" fill="#2b3740">本地部署</text>
-    <text x="126" y="410" text-anchor="middle" font-size="13" fill="#4d5f68">只读硬件检测</text><text x="126" y="432" text-anchor="middle" font-size="13" fill="#4d5f68">按显存选模型</text>
-    <text x="126" y="610" text-anchor="middle" font-size="12" fill="#964761">动作：运行 deploy-check</text>
+    <text x="126" y="410" text-anchor="middle" font-size="13" fill="#4d5f68">只读硬件检测</text><text x="126" y="432" text-anchor="middle" font-size="13" fill="#4d5f68">Runner 直连</text>
+    <text x="126" y="610" text-anchor="middle" font-size="12" fill="#964761">动作：检测 + 连 Runner</text>
 
     <g><circle cx="276" cy="486" r="44" fill="#964761"/><text x="276" y="493" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">05</text></g>
     <text x="276" y="558" text-anchor="middle" font-size="16" font-weight="700" fill="#2b3740">第三方 API</text>
-    <text x="276" y="410" text-anchor="middle" font-size="13" fill="#4d5f68">BYOK 直连</text><text x="276" y="432" text-anchor="middle" font-size="13" fill="#4d5f68">Key 与费用边界</text>
-    <text x="276" y="610" text-anchor="middle" font-size="12" fill="#964761">动作：测试连接</text>
+    <text x="276" y="410" text-anchor="middle" font-size="13" fill="#4d5f68">BYOK 连接测试</text><text x="276" y="432" text-anchor="middle" font-size="13" fill="#4d5f68">Key 与费用边界</text>
+    <text x="276" y="610" text-anchor="middle" font-size="12" fill="#964761">动作：测试并上传</text>
 
     <g><circle cx="426" cy="486" r="44" fill="#9a6a2f"/><text x="426" y="493" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">06</text></g>
     <text x="426" y="558" text-anchor="middle" font-size="16" font-weight="700" fill="#2b3740">对比与母带</text>
@@ -57,8 +57,8 @@
     <text x="746" y="356" font-size="14" font-weight="700" fill="#964761">每一课都配一个可验证的工坊动作</text>
     <text x="746" y="390" font-size="13" fill="#5d6b75">不是读完就好：做完动作、看到结果，</text>
     <text x="746" y="414" font-size="13" fill="#5d6b75">再进入下一课。课程与工具版本同步。</text>
-    <text x="746" y="462" font-size="13" fill="#5d6b75">没有本地模型也能完成 L00–L03、L06、L07；</text>
-    <text x="746" y="486" font-size="13" fill="#5d6b75">L04 需要独立显卡，L05 需要自己的 API Key。</text>
+    <text x="746" y="462" font-size="13" fill="#5d6b75">L00–L03、L06、L07 无需本地模型；</text>
+    <text x="746" y="486" font-size="13" fill="#5d6b75">L04 本地生成需独显，L05 需自己的 API Key。</text>
     <text x="746" y="546" font-size="12" fill="#964761">ai.midicn.com/studio/  ↔  studio.midicn.com</text>
   </g>
 </svg>
