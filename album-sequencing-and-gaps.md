@@ -6,7 +6,7 @@ title: 曲序与间隔
 title_en: Album Sequencing and Gaps
 summary: 曲序与间隔决定专辑的呼吸，也决定听众如何进入下一首。
 summary_en: Track order and the silence between songs shape an album's pacing and decide how a listener enters each next track.
-level: standard
+level: core
 tags: [母带, 专辑, 曲序]
 tags_en: [mastering, album, sequencing]
 alias: [曲序, 曲目顺序, 间隔, sequencing]
@@ -21,7 +21,8 @@ instances:
 sources:
   - 专辑曲序、间隔与尾音处理的做法——依据来自唱片制作与母带惯例。
   - 流媒体无缝播放与曲间静音的关系，对照平台播放说明整理。
-updated: 2026-10-28
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Album%20Sequencing%20and%20Gaps · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -50,10 +51,49 @@ updated: 2026-10-28
 ## 常见误解
 
 曲序不是随便排，顺序会改变听众对同一批歌的感受。间隔也不是越长越专业，过长会打断情绪，过短会让尾音撞在一起。流媒体时代仍需要专辑思维。
+
+## 读者前提与学习目标：这是什么
+读这一节前，你只需要知道两件事：一首歌的尾音会自然衰减，两张相邻曲目之间必然存在一段时间上的空隙。你不需要先学母带处理的全部细节，但要能区分尾音与间隔——前者属于上一首，后者属于两张之间。学完应该能回答三个问题：曲序与间隔分别是什么，为什么统一间隔会出错，以及怎么用整张连播检查一条完整的能量线。下面的一到三秒、几秒淡出都只是起点和示例，用来说明常见的尺度，不是通用规定；真正的答案要从你手上这批曲目里听出来。本节之后的所有判据都围绕三条线：顺序有没有弧线、尾音有没有被切、下一首有没有进入的空间。
+
+## 为什么这些判据成立
+曲序改变的是上下文，同一首歌放在开场与放在中段，听众听到的分量并不一样，所以顺序不是包装而是内容的一部分。间隔改变的是呼吸：上一首的余韵需要时间收住，下一首的开头需要一点安静才显得有位置；把所有间隔设成同一个秒数，等于用一把尺子量不同形状的尾巴，安静的尾奏会被硬切，强收的结尾又可能显得拖。响度统一是为了让能量弧线由编排而不是由推子制造，尾音完整是为了让情绪有落点，开头留空间是为了让听众重新进入。整张连播之所以不可替代，是因为单曲检查看不到跨曲的关系；只有从头放到尾，才能发现某一处是挤了还是断了。这几条判据彼此牵制，所以每次只动一个变量，否则无法判断是哪一处造成了问题。
+
+```image
+{"src":"assets/images/prod-album-sequencing-and-gaps.svg","alt":"曲序与间隔的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Album Sequencing and Gaps: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+```
+
+## 可执行步骤：怎么听出来
+1. 先把所有曲目列成一张表，只写能量高低与调性，不写序号；按能量弧线排出第一版，开场要抓注意力，中段要有起伏，结尾要留得住。
+2. 从头到尾连播第一版，只在纸上记下"太挤"与"断得突然"的位置，不要立刻改。
+3. 给每一处过渡分别设定尾音长度与间隔，起点是流行曲目一到三秒，古典或现场可以接近无缝；每个数字都当作起点。
+4. 对安静的尾奏做短淡出，起点是从尾音自然衰减处开始，而不是把整段尾巴一刀切掉。
+5. 遇到标 attacca 的古典套曲，不要硬加静音；把间隔设为零，让下一乐章接在乐句交界处。
+6. 导出整盘与单曲两个版本，并记录每一处间隙设置；回到本页 audiolab，先听短句的尾音该留多久，再想下一个音从哪里进来。
+7. 换一个播放环境再听一遍整盘，确认弧线不依赖某一个房间或某一副耳机。
+
+## 具体案例
+示例一：贝多芬第五第二乐章的开头很安静，适合练习从上一乐章尾音进入的间隔；用本页钢琴短句模拟两首曲子的首尾，先让尾音自然收住，再让下一句从弱处进来，比较间隔长一点与短一点时"进入感"的差别。示例二：贝多芬第一四重奏的末乐章收束明确，适合判断尾音该留多长；收束越明确，越容易听出多留半秒显得拖、少留半秒显得赶。示例三：《拉德茨基进行曲》的结尾有强烈收束，适合练习现场感与间隔处理；若做的是现场录音，可以保留掌声与空气，而不是把间隔裁成数字。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值，秒数都只是起点，结论要从你实际连播的那张专辑里得出。
+
+## 失败案例与排查：哪里容易错
+| 现象 | 可能原因 | 排查起点 |
+|---|---|---|
+| 安静尾奏被硬切 | 所有间隔设成同一个秒数 | 把该处间隔单独加长，起点是从尾音自然衰减处起 |
+| 强收结尾显得拖 | 尾音留得过长 | 缩短该处间隔，但不要动其他曲目 |
+| 现场曲目接得太仓促 | 把无缝当成了零间隔的通用做法 | 起点是保留一点空气，再按现场感决定 |
+| 古典套曲出现假静音 | 在 attacca 处硬插静音 | 把间隙设为零，标记放在乐句交界 |
+| 整张听起来忽大忽小 | 响度没有统一，弧线由推子造成 | 先做响度统一，再重排顺序 |
+| 单曲好听、连播不成线 | 只检查了单曲，没有整张连播 | 从头到尾完整放一遍，记下断点再改 |
+
+## 练习与验收标准
+练习一：把十首曲目按能量排两版不同的顺序，各连播一遍，写出哪一版有弧线。验收：能指出弧线的起点、高点、落点，而不是只说"好听"。练习二：为一首安静尾奏与一首强收结尾分别设定间隔，并写出为什么两者不同。验收：能说明间隔服务于尾音，而不是统一秒数。练习三：在一首标 attacca 的套曲段落上做出零间隙过渡，再与加了静音的版本比较。验收：能说清哪一种保留了乐句交界。练习四：导出整盘与单曲两个版本并互相核对。验收：能说出两者用途不同、间隙设置已被记录。四项全过，才说明你能把曲序与间隔当成可核查的决定。
 :::
 
 ::: en
 An album is not a bag of singles. Track order decides how the mood travels, and the gap decides when one song ends.
+
+```image
+{"src":"assets/images/prod-album-sequencing-and-gaps-en.svg","alt":"曲序与间隔的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Album Sequencing and Gaps: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+```
 
 ## The problem
 
@@ -78,4 +118,35 @@ Hear whether each ending closes naturally, whether the next opening has breath, 
 ## Common misunderstandings
 
 Order is not arbitrary, since sequence changes how the same songs feel. Longer gaps are not more professional either; too much silence breaks the mood and too little lets tails collide.
+
+## Prerequisites and learning goals: what this is
+Before reading, you only need two ideas: a song's tail decays naturally, and a stretch of time always sits between two neighbouring tracks. You do not need the whole of mastering up front, but you must separate the tail from the gap — the first belongs to the previous song, the second to the space between songs. By the end you should answer three questions: what order and gaps are, why a uniform gap fails, and how a full album playthrough reveals one continuous energy line. The one-to-three seconds and short fades below are starting points and examples for a sense of scale, not universal rules; the real answer must be heard in your own set of tracks. Every criterion that follows turns on three lines: whether the order has an arc, whether the tail is cut, and whether the next track has room to enter.
+
+## Why these criteria hold
+Order changes context: the same song carries different weight at the opening than in the middle, so sequence is content rather than packaging. A gap changes the breath. The previous tail needs time to close and the next opening needs a little silence to have a place; setting every gap to one number measures differently shaped tails with one ruler, chopping quiet endings and dragging strong ones. Consistent loudness keeps the arc made by arrangement rather than by the fader, an intact tail gives the emotion a landing point, and room at the start lets the listener re-enter. A full playthrough is irreplaceable because single-track checking cannot reveal cross-track relationships; only hearing the whole from start to finish shows where it was crowded or broken. These criteria pull against one another, so change one variable at a time or you cannot tell which change caused the result.
+
+## Executable steps: how to hear it
+1. List every track in a table with only its energy and key, no numbers yet; arrange a first version as an energy arc, opening with attention, moving through rises and falls, landing somewhere that lasts.
+2. Play the first version from start to finish and mark only "too crowded" and "breaks abruptly" on paper, without changing anything yet.
+3. Set a tail length and a gap for each transition, starting at one to three seconds for pop tracks and near-seamless for classical or live; treat every number as a starting point.
+4. Add a short fade to quiet endings, starting where the tail decays naturally rather than cutting the whole tail off.
+5. Where a classical cycle is marked attacca, insert no silence; set the gap to zero and let the next movement enter at the phrase boundary.
+6. Export album and individual versions and record every gap setting; return to the audiolab on this page, hear how long the short phrase's tail should ring and where the next note should enter.
+7. Listen to the whole album in a second playback environment to confirm the arc does not depend on one room or one pair of headphones.
+
+## A concrete case
+Case one, the quiet opening of Beethoven's Symphony No. 5 second movement: it suits practising the gap as the previous movement's tail dies away. Use the piano figure on this page to mimic the end of one song and the start of the next; let the tail close naturally, bring the next phrase in softly, and compare a longer with a shorter gap to hear the difference in "entry". Case two, the decisive close of the finale of Beethoven's String Quartet No. 1: it suits judging how long the tail should be; the clearer the cadence, the easier to hear that half a second too long drags and half a second too short feels rushed. Case three, the strong ending of the Radetzky March: it suits live feel and gap work; for a live recording, keep the applause and the air rather than trimming the gap into a number. All three are in this page's instance list and can be re-listened to in the library; no measurement figures beyond what can be heard are given here, the seconds are starting points only, and the conclusion must come from the album you actually played through.
+
+## Failure cases and troubleshooting: where it goes wrong
+| Symptom | Likely cause | First check |
+|---|---|---|
+| Quiet ending chopped | Every gap set to one number | Lengthen this gap alone, starting where the tail decays naturally |
+| Strong ending drags | Tail left too long | Shorten this gap only, without touching other tracks |
+| Live tracks sound rushed | Seamless treated as a universal zero gap | Keep a little air first, then decide by live feel |
+| False silence in a classical cycle | Silence inserted at an attacca | Set the gap to zero and put the mark at the phrase boundary |
+| Album swells unevenly | Loudness not unified, arc made by the fader | Unify loudness, then re-order |
+| Singles work, album does not form a line | Only singles checked, never played through | Play the whole album once, note the breaks, then change them |
+
+## Exercises and acceptance criteria
+Exercise one: order ten tracks in two different sequences, play each through, and write which version has an arc. Pass: you can name the arc's opening, high point and landing rather than only saying "sounds good". Exercise two: set gaps for one quiet ending and one strong ending and explain why they differ. Pass: you can say the gap serves the tail rather than a fixed number. Exercise three: make a zero-gap transition on an attacca passage and compare it with a version that has silence. Pass: you can say which preserves the phrase boundary. Exercise four: export album and single-track versions and cross-check them. Pass: you can explain their different uses and show that gap settings were recorded. Pass all four and you can treat order and gaps as checkable decisions.
 :::

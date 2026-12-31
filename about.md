@@ -11,12 +11,19 @@ tags: [本站说明]
 tags_en: [about]
 alias: [关于, 说明, 音频说明, about, audio, production]
 order: 99
-updated: 2026-11-02
+updated: 2026-12-18
 sources:
   - 本站自订说明，据实描述这里的内容范围与编写约定
+  - "https://en.wikipedia.org/wiki/Special:Search?search=About%20Audio%20%26%20Music%20Production · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+
 ---
 
 ::: zh
+
+```image
+{"src":"assets/images/prod-overview-map.svg","alt":"音频与音乐制作的九段路线图：工作流与编曲、录音与房间、混音与效果、母带与交付、影视游戏、MIDI 与合成、采样与硬件、记谱与 AI、工具与场景。","alt_en":"A nine-stage roadmap for audio and music production: workflow and arranging, recording and room, mixing and effects, mastering and delivery, film and games, MIDI and synthesis, sampling and hardware, notation and AI, tools and scenarios.","caption":"自绘示意图：按制作流程定位条目与阅读顺序。","caption_en":"Original diagram: locate entries and reading order along the production workflow.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+```
+
 ## 内容范围
 
 本站介绍录音、编曲、音频处理、MIDI、配乐与交付。可按具体任务查文章，也可从一个工程的制作流程进入。
@@ -35,6 +42,11 @@ MIDI 谱例可帮助辨认音符、节奏、声部和控制消息，不能直接
 :::
 
 ::: en
+
+```image
+{"src":"assets/images/prod-overview-map.svg","alt":"音频与音乐制作的九段路线图：工作流与编曲、录音与房间、混音与效果、母带与交付、影视游戏、MIDI 与合成、采样与硬件、记谱与 AI、工具与场景。","alt_en":"A nine-stage roadmap for audio and music production: workflow and arranging, recording and room, mixing and effects, mastering and delivery, film and games, MIDI and synthesis, sampling and hardware, notation and AI, tools and scenarios.","caption":"自绘示意图：按制作流程定位条目与阅读顺序。","caption_en":"Original diagram: locate entries and reading order along the production workflow.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+```
+
 ## Scope
 
 This site covers recording, arranging, audio processing, MIDI, scoring and delivery. Browse by a concrete task or follow the stages of a production session.

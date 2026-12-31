@@ -7,7 +7,7 @@ title: Genelec 监听
 title_en: Genelec Monitors
 summary: 有源近场监听的常见标准，校准能把房间问题压住一部分，压不住的仍要自己处理。
 summary_en: A common standard for active nearfields; calibration tames part of the room, and the rest is still your job.
-level: standard
+level: core
 tags: [监听, 音箱, 校准, 混音]
 tags_en: [monitoring, speakers, calibration, mixing]
 alias: [Genelec, 真力, 8030, 8330, GLM, 监听音箱]
@@ -29,8 +29,9 @@ instances:
 sources:
   - 厂商公开的型号划分、校准功能与摆位建议；官方页面是主要依据。
   - 房间模式与监听距离的关系——依据来自声学惯例。
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Genelec%20Monitors · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_verified: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -59,6 +60,57 @@ updated: 2026-10-30
 ## 上手路径
 
 先学三件事：摆位与甜点、音量参照、校准前后的对比。再用一首熟悉的曲子做参照。配合读近场监听、监听、房间模式三条。
+
+## 读者前提与学习目标
+
+读前你需要知道近场监听、甜点与房间模式各是什么，也要能听出低频在某个音上突然变响；如果还不熟悉监听，先读「近场监听」与「房间模式」。学完这篇，你应该能回答：什么房间值得先做声学再谈校准；摆位为什么比型号更影响结果；以及怎么用一段宽动态钢琴验证低频边界。文中距离与电平都是起点或示例。
+
+```image
+{"src":"assets/images/prod-genelec-monitors.svg","alt":"Genelec 监听的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Genelec Monitors: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+```
+
+## 可执行步骤
+
+1. 先把音箱摆成等边三角形，高音对准耳朵，离墙留出距离，作为起点。
+2. 用一段熟悉的鼓与贝斯在房间里移动座位，找低频最平的三个位置。
+3. 定一个可重复的监听电平，起点是能听清弱奏又不疲劳，长期大音量会让判断漂移。
+4. 先处理第一反射点，再考虑校准；校准只修频响，不修时间与反射。
+5. 带校准的型号按官方流程测房间脉冲，测试套件另购，买之前算进去。
+6. 需要下潜时加低音音箱，分频与延迟按起点调，放错位置会互相抵消。
+7. 用同一首曲子在音箱与耳机上各听一遍，交叉核对。
+
+## 具体案例
+
+用库里的 groove-000008（105 BPM 灵魂乐律动）检验底鼓与贝斯比例：小房间里最容易被驻波骗，移动座位后判断低频是否稳定。用 musicnet-000069（弦乐四重奏慢乐章）检查中频密度与声部距离：定位若漂移，先查摆位再查音箱。用 oga-000001（游戏配乐式管弦编曲）看整体平衡：层次多、动态大，适合判断校准前后。用 giantmidi-004457（四手联弹钢琴）听尺寸边界：宽动态与低频下潜同时出现，小箱子会在这里露短。四首都在实例的清单里。
+
+## 怎么听出来：参数与听感的对应
+
+| 调整 | 听感变化 | 验证办法 |
+|---|---|---|
+| 音箱离墙更远 | 低频边界下移、量感减少 | 沿墙前后移动试听 |
+| 座位进到甜点 | 声像稳定、高频一致 | 左右移动头部 |
+| 校准开与关 | 频响更平、驻波峰减少 | A/B 同一段鼓 |
+| 加低音音箱 | 下潜延伸 | 听最低音是否出现 |
+| 降低监听电平 | 疲劳下降、判断更稳 | 用固定参照曲 |
+
+## 失败案例与排查
+
+| 现象 | 可能原因 | 排查动作 |
+|---|---|---|
+| 校准后仍听着有反射 | 滤波不修时间与混响 | 做吸音与摆位 |
+| 五寸箱没有下潜 | 物理下限 | 加低音音箱而非继续校准 |
+| 换房间后声音不对 | 同型号需不同设置 | 重新测量而不是抄参数 |
+| 加低音后某些音消失 | 分频与位置互相抵消 | 调分频与延迟起点 |
+| 长时间后判断漂移 | 监听电平过高 | 降回参照电平再听 |
+
+## 练习与验收标准
+
+练习一：用 groove-000008 在房间里找三个低频最平的位置。验收：同一段鼓在三个位置的量感差别可辨但不过分。练习二：用 giantmidi-004457 做校准前后对比。验收：能说出哪一段驻波峰被压住、哪一段下潜仍缺失。练习三：用 musicnet-000069 核对声像。验收：左右移动头部时声像不跳。三项通过，才算把这套监听调好。
+
+
+## 四问自检：是什么、为什么、怎么听出来、哪里容易错
+
+收尾时用四句话自检。是什么——这页解决的是哪一类具体工作，而不是一张功能清单；为什么——判据来自工作流、参数与听感的对应，不是名字或价格；怎么听出来——用实例里的真实曲目做等响 A/B，先对齐响度再判断；哪里容易错——版本、授权、交接与主观响度差是最常见的翻车点。四句都写得出来，才算把判据学会。
 
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A2","E3","A3","C4","E4","C4","A3","E3"],"label":"宽动态的钢琴","label_en":"A piano with wide dynamics","hint":"听低音区的下潜与中音的密度，小箱子会在这里露出边界","hint_en":"Listen to the low register and midrange density; a small box shows its limits here"}
@@ -90,6 +142,57 @@ At a similar price, look at Neumann KH and Focal Shape; on a smaller budget the 
 ## First three things to learn
 
 Learn placement and the sweet spot, a repeatable monitoring level, and the before-and-after of calibration. Then use one familiar track as a reference. Read the nearfield monitor, monitoring and room mode entries alongside this one.
+
+## Reader prerequisites and learning goals
+
+Before reading, you should know what a nearfield, the sweet spot and a room mode are, and be able to hear low end jumping out at one note. If monitoring is new, read the nearfield monitor and room mode pages first. By the end you should be able to answer: which rooms deserve acoustic work before calibration; why placement matters more than the model; and how a wide-dynamic piano verifies the low-end limit. Distances and levels are starting points or examples.
+
+## Executable steps
+
+1. Place the speakers in an equilateral triangle with the tweeters at ear height and some distance from the wall, as a starting point.
+2. Use a familiar drum and bass passage and move the seat to find three positions with the flattest low end.
+3. Set a repeatable monitoring level: loud enough to hear quiet playing, quiet enough to avoid fatigue; high levels drift your judgement.
+4. Treat first reflection points before considering calibration; filtering fixes frequency response, not time or reflections.
+5. On calibrated models, measure the room impulse following the official flow; the kit is extra, so budget for it.
+6. Add a subwoofer for low extension and set crossover and delay as a starting point; wrong placement cancels.
+7. Listen to the same track on speakers and headphones and cross-check.
+
+## Concrete cases
+
+Use groove-000008 (a 105 BPM soul groove) to check the kick-to-bass balance: small rooms are easily fooled by standing waves, so move the seat and judge whether lows stay stable. Use musicnet-000069 (a slow string quartet movement) to check mid density and imaging: if the image drifts, check placement before the speakers. Use oga-000001 (an orchestral game score) for overall balance: many layers and wide dynamics suit a before-and-after calibration check. Use giantmidi-004457 (four-hand piano) to hear the size limit: wide dynamics and deep lows appear together, and a small box shows its edge. All four are in the instance list.
+
+```image
+{"src":"assets/images/prod-genelec-monitors-en.svg","alt":"Genelec 监听的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Genelec Monitors: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+```
+
+## How to hear it: mapping parameters to sound
+
+| Adjustment | What changes | How to verify |
+|---|---|---|
+| Speakers further from wall | Low boundary moves down, less boom | Move along the wall and listen |
+| Seat in the sweet spot | Stable image, consistent top end | Move your head side to side |
+| Calibration on or off | Flatter response, fewer peaks | A/B the same drum passage |
+| Subwoofer added | Low extension | Listen for the lowest note |
+| Lower monitoring level | Less fatigue, steadier judgement | Use a fixed reference track |
+
+## Failure cases and troubleshooting
+
+| Symptom | Likely cause | Check |
+|---|---|---|
+| Reflections remain after calibration | Filters do not fix time or decay | Add absorption and change placement |
+| A five-inch box has no deep bass | Physical limit | Add a subwoofer, not more correction |
+| Wrong sound in another room | Same model needs different settings | Re-measure; do not copy settings |
+| Notes disappear after adding a sub | Crossover and position cancel | Adjust crossover and delay as a start |
+| Judgement drifts after long sessions | Monitoring level too high | Return to the reference level |
+
+## Exercises and acceptance criteria
+
+Exercise one: find three positions with the flattest lows using groove-000008. Pass when the same drum passage differs noticeably but not wildly between them. Exercise two: A/B calibration on giantmidi-004457. Pass when you can name which standing-wave peak is tamed and which low extension is still missing. Exercise three: check imaging on musicnet-000069. Pass when the image does not jump as you move your head. All three mean the monitoring setup is tuned.
+
+
+## Self-check: what it is, why it works, how to hear it, where it goes wrong
+
+Close with four sentences. What it is: the specific job this page helps with, not a feature list. Why it works: the criteria come from workflow, parameters and what you hear, not from names or prices. How to hear it: use the real tracks in the instance list for level-matched A/B. Where it goes wrong: versions, licensing, handoff and unequal loudness are the common failures. If all four can be written in your own words, the criteria are learned.
 
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A2","E3","A3","C4","E4","C4","A3","E3"],"label":"宽动态的钢琴","label_en":"A piano with wide dynamics","hint":"听低音区的下潜与中音的密度，小箱子会在这里露出边界","hint_en":"Listen to the low register and midrange density; a small box shows its limits here"}

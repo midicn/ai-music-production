@@ -7,7 +7,7 @@ title: Valhalla 混响
 title_en: Valhalla Reverbs
 summary: 算法混响的几种空间取向，旋钮少，听的是尾音形状。
 summary_en: Algorithmic reverbs with distinct spatial characters; few controls, and the tail shape is the point.
-level: standard
+level: core
 tags: [插件, 混响, 空间, 氛围]
 tags_en: [plugin, reverb, space, ambient]
 alias: [Valhalla, ValhallaDSP, Valhalla VintageVerb, ValhallaRoom, ValhallaShimmer, 混响插件]
@@ -29,7 +29,8 @@ instances:
 sources:
   - Valhalla DSP 官方产品页的算法类型与参数说明（公开资料）。
   - 板式、房间与厅堂混响的听感差异，参考录音惯例。
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=Valhalla%20Reverbs · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -57,6 +58,53 @@ FabFilter Pro-R 2 的频率相关衰减更细；Eventide Blackhole 适合更极�
 ## 上手路径
 
 先学衰减与预延迟的关系，再学高低频吸收，最后学发送量与干湿的分工。配合「混响」「延迟」「空间感」三篇读。
+
+## 读者前提与学习目标
+
+读前你需要知道衰减、预延迟、密度与高低频吸收各管什么，也知道发送与插入的区别；不清楚时先读这里的混响、延迟与空间感三篇。学完这篇，你应该能回答：什么时候算法混响够用、什么时候要换卷积；怎么在合唱长音与钢琴长尾上判断尾音形状是否合用；以及参数少带来的便利与边界。文中数值都是起点或示例。
+
+```image
+{"src":"assets/images/prod-valhalla-verbs.svg","alt":"Valhalla 混响的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Valhalla Reverbs: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+```
+
+## 可执行步骤
+
+1. 先定空间取向：板式偏亮且密、房间短、厅堂长，微光类会在尾音里移调。
+2. 用发送轨而不是直接插入，干湿比起点取少量。
+3. 先调衰减，再调预延迟；快歌里预延迟别拉太长。
+4. 让高频吸收快于低频，起点听尾音是否像空气而不是发闷。
+5. 在合唱长音上听尾音有没有包住和声，别让长音糊成一片。
+6. 与 Soundtoys 延迟串联时先延迟后混响，句尾层次更清楚。
+7. 换算法后重新平衡发送量，换工作室前确认对方装了同款或打印湿声。
+
+## 具体案例
+
+用 mutopia-000038（阿利亚比耶夫的东正教圣歌，合唱长音层层叠置）听大空间的尾音如何包住和声，判断衰减是否过长。用 atepp-000195（德彪西《月光》）做衰减参照：踏板与长尾最容易糊成一片，收短后听和声是否重新分开。用 pdmx-000070（巴伯《弦乐柔板》）检验密度与高频吸收：弦乐群连续渐强，尾音密度一变就听得出来。三首都在实例清单里，可逐条回放复核。
+
+## 怎么听出来：参数与听感的对应
+
+| 调整 | 听感变化 | 验证办法 |
+|---|---|---|
+| 衰减加长 | 空间更大、可能更糊 | 听长音的尾巴 |
+| 预延迟加长（起点少量） | 干声更靠前 | 快歌里听鼓 |
+| 高频吸收加快 | 尾音更暗、更像空气 | 与未处理 A/B |
+| 密度提高 | 尾音更平滑、CPU 更高 | 在渐强处判断 |
+| 发送量减少 | 乐器更靠前 | 等响对比 |
+
+## 失败案例与排查
+
+| 现象 | 可能原因 | 排查动作 |
+|---|---|---|
+| 长尾糊成一片 | 衰减太长或高频吸收不足 | 收短衰减或加快高频吸收 |
+| 快歌里鼓发软 | 预延迟太长 | 减小预延迟 |
+| 尾音发闷 | 高频吸收过头 | 减轻吸收 |
+| 换算法后不平衡 | 发送量不再合适 | 重调混响返回 |
+| 换工作室后尾音消失 | 插件不一致 | 安装同款或打印湿声 |
+| CPU 占用高 | 微光或高密度长尾 | 冻结或换更轻算法 |
+
+## 练习与验收标准
+
+练习一：在 mutopia-000038 上调衰减，验收：长音有空间但和声还分得开。练习二：在 atepp-000195 上收短衰减，验收：踏板与长尾不再糊成一片。练习三：在 pdmx-000070 上调整密度与高频吸收，验收：弦乐渐强时尾音不盖住旋律。三项通过，才算把尾音形状调到了能用的位置。
 
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"reed","phrase":["C3","G3","C4","E4","G4"],"label":"管风琴长音与尾音","label_en":"An organ chord and its tail","hint":"先听干声的泛音，再想衰减加长后哪些泛音会先被吸收","hint_en":"Hear the dry overtones first, then imagine which of them the tail absorbs first"}
@@ -88,6 +136,53 @@ FabFilter Pro-R 2 offers finer frequency-dependent decay. Eventide Blackhole goe
 ## First three things to learn
 
 Learn decay against pre-delay, then high and low absorption, then the division of labour between send level and mix. Read the site's pages on reverb, delay and space alongside it.
+
+## Reader prerequisites and learning goals
+
+Before reading, you should know what decay, pre-delay, density and high/low absorption do, and the difference between a send and an insert. If not, read the reverb, delay and space pages first. By the end you should be able to answer: when an algorithmic reverb is enough and when convolution is needed; how to judge the tail on a choral long note and a piano sustain; and what few controls give you and where they stop. All values are starting points or examples.
+
+## Executable steps
+
+1. Choose the spatial character first: plates are bright and dense, rooms short, halls long, and shimmer variants pitch-shift inside the tail.
+2. Use a send rather than an insert, with a small wet amount as a starting point.
+3. Set decay first, then pre-delay; keep pre-delay short in fast songs.
+4. Let high frequencies decay faster than low ones, and listen for air rather than mud as a starting check.
+5. On choral long notes, hear whether the tail wraps the harmony without smearing it.
+6. When chaining with a Soundtoys delay, put delay first and reverb second so the end of each phrase stays clear.
+7. After changing algorithms, rebalance sends, and confirm the same plug-in exists in another studio or print the wet signal.
+
+## Concrete cases
+
+Use mutopia-000038 (Ariabiev's Orthodox chant with layered choral long notes) to hear how a large tail wraps the harmony and whether decay runs too long. Use atepp-000195 (Debussy's Clair de lune) as a decay reference: pedalling and a long tail blur easily, so hear whether harmony separates after shortening. Use pdmx-000070 (Barber's Adagio for Strings) to check density and high absorption: a continuous string crescendo makes any change in the tail obvious. All three tracks are in the instance list and can be replayed.
+
+```image
+{"src":"assets/images/prod-valhalla-verbs-en.svg","alt":"Valhalla 混响的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Valhalla Reverbs: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+```
+
+## How to hear it: mapping parameters to sound
+
+| Adjustment | What changes | How to verify |
+|---|---|---|
+| Longer decay | Bigger space, possible mud | Listen to the end of a long note |
+| Longer pre-delay (start small) | Drier sound pushed forward | Check the drums in a fast song |
+| Faster high absorption | Darker, more air-like tail | A/B against untreated |
+| Higher density | Smoother tail, more CPU | Judge at a crescendo |
+| Lower send amount | Instruments move forward | Compare at matched loudness |
+
+## Failure cases and troubleshooting
+
+| Symptom | Likely cause | Check |
+|---|---|---|
+| Long tail turns to mud | Decay too long or high absorption too weak | Shorten decay or absorb highs faster |
+| Drums soften in a fast song | Pre-delay too long | Shorten pre-delay |
+| Tail sounds muffled | Too much high absorption | Reduce absorption |
+| Balance shifts after an algorithm change | Send amounts no longer fit | Rebalance the return |
+| Tail disappears in another studio | Plug-in not installed | Install the same plug-in or print the wet signal |
+| High CPU | Shimmer or dense long tails | Freeze or switch to a lighter algorithm |
+
+## Exercises and acceptance criteria
+
+Exercise one: adjust decay on mutopia-000038. Pass when long notes have space but the harmony stays separable. Exercise two: shorten decay on atepp-000195. Pass when pedal and tail no longer blur together. Exercise three: set density and high absorption on pdmx-000070. Pass when the string crescendo keeps its tail without covering the melody. All three mean the tail shape is usable.
 
 ```audiolab
 {"type":"instrument","gm":"Church Organ","synth":"reed","phrase":["C3","G3","C4","E4","G4"],"label":"管风琴长音与尾音","label_en":"An organ chord and its tail","hint":"先听干声的泛音，再想衰减加长后哪些泛音会先被吸收","hint_en":"Hear the dry overtones first, then imagine which of them the tail absorbs first"}

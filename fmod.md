@@ -7,7 +7,7 @@ title: FMOD（游戏音频中间件）
 title_en: FMOD
 summary: 以事件与参数驱动的游戏音频中间件，小团队上手快，集成直接。
 summary_en: Event-driven game audio middleware with a short path from asset to running game, especially for small teams.
-level: standard
+level: core
 tags: [游戏音频, 中间件, 交互音乐, 实现]
 tags_en: [game audio, middleware, interactive music, implementation]
 alias: [FMOD, FMOD Studio, Firelight FMOD, 游戏音频中间件]
@@ -24,6 +24,7 @@ instances:
 sources:
   - FMOD Studio 的 Event、参数、Snapshot 与 Live Update，对照Firelight 公开文档整理。
   - 运行时的 bank 加载与引擎集成（官方集成文档）。
+  - "https://en.wikipedia.org/wiki/Special:Search?search=FMOD · 在线核验入口（Wikipedia 检索页，延伸查证用）"
 tool_kind: middleware
 tool_vendor: Firelight Technologies
 tool_form: 桌面应用
@@ -31,7 +32,7 @@ tool_platforms: [macOS, Windows]
 tool_price: 按量
 tool_jobs: [游戏音频, 交互音乐, 声音设计, 实现]
 tool_verified: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-18
 ---
 
 ::: zh
@@ -61,6 +62,57 @@ Wwise 适合复杂状态与多平台大团队；Unity 内置音频够原型与�
 ## 上手路径
 
 先学 Event 与参数、Snapshot、bank 构建与 Live Update。读这里的游戏音频导论、交互音乐与自适应音频、游戏循环与交互层，用一个昼夜切换的场景走完导进到真机。
+
+## 读者前提与学习目标
+
+读前你需要知道 Event、参数与 bank 是什么，也要能听出分层音乐里哪一层在随强度进入；如果还没接触过游戏音频，先读「游戏音频导论」。学完这篇，你应该能回答：什么规模的项目值得上中间件；Event 与 DAW 时间线的区别在哪；以及怎么用一个昼夜场景验证从导入到真机的链路。文中时长与层级数都是起点或示例。
+
+```image
+{"src":"assets/images/prod-fmod.svg","alt":"FMOD（游戏音频中间件）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for FMOD: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+```
+
+## 可执行步骤
+
+1. 先在一个小场景里定义参数（如强度或昼夜），起点取 0 到 1 的连续量。
+2. 把素材导入并搭成 Event，参数驱动音高、音量、效果与音轨启停。
+3. 用 Snapshot 叠加全局总线状态，进出水下或室内时一次切换。
+4. 在编辑器里连上运行中的游戏，用 Live Update 边玩边调。
+5. 构建 bank 并由 API 按事件路径播放，确认 3D 衰减与声部管理在中间件里完成。
+6. 锁定 bank 与引擎插件版本，升级一方就要回归测试。
+7. 在真机上核对日志，编辑器里看不到全部运行时问题。
+
+## 具体案例
+
+用库里的 oga-000018（场景循环曲）做区域音乐：把循环导入 Event，用参数控制配器随昼夜变化，判断标准是切换时没有断点。用 oga-000021（洞穴环境曲）对照参数驱动的环境层：动态平缓，适合验证参数曲线是否平滑。用 oga-000002（行动段配乐）对照快节奏事件切换：节奏密集，检验层与层之间的对齐。用 oga-000024（追逐曲）验证强度参数：段落推进明显，参数升高时应先加打击层。用 oga-000088（二十多秒的循环）核对循环点与过渡。五首都列在实例的清单里。
+
+## 怎么听出来：参数与听感的对应
+
+| 参数动作 | 听感变化 | 验证办法 |
+|---|---|---|
+| 参数升高 | 新层进入、配器变厚 | 在真机上缓慢推动参数 |
+| Snapshot 切换 | 整体滤波与混响改变 | 进出场景时对比 |
+| 循环点对齐 | 首尾没有咔嗒 | 连听两遍 |
+| 3D 衰减 | 距离越远越闷、越小 | 在游戏里走动 |
+| Live Update | 改动即时可听 | 断开连接前后对比 |
+
+## 失败案例与排查
+
+| 现象 | 可能原因 | 排查动作 |
+|---|---|---|
+| 大项目状态混乱 | 治理不如 Wwise 细 | 自建命名、分层与文档 |
+| 升级后声音不对 | bank 与插件版本不一致 | 锁定版本并回归测试 |
+| Linux 上打不开编辑器 | 只支持运行时 | 在 Windows 或 macOS 上制作 |
+| 授权条款不清楚 | 按项目规模分档 | 按当前官方页面核对 |
+| 编辑器里正常、游戏里没有 | 运行时问题 | 查游戏端日志 |
+
+## 练习与验收标准
+
+练习一：用 oga-000018 做一个昼夜切换场景。验收：参数推到两端时配器不同，中间没有断点。练习二：用 oga-000024 做强度分层。验收：参数升高时打击层先进入，且切换不突兀。练习三：用 oga-000088 核对循环点。验收：连听两遍听不到咔嗒。三项通过，才算把导入到真机的链路跑通。
+
+
+## 四问自检：是什么、为什么、怎么听出来、哪里容易错
+
+收尾时用四句话自检。是什么——这页解决的是哪一类具体工作，而不是一张功能清单；为什么——判据来自工作流、参数与听感的对应，不是名字或价格；怎么听出来——用实例里的真实曲目做等响 A/B，先对齐响度再判断；哪里容易错——版本、授权、交接与主观响度差是最常见的翻车点。四句都写得出来，才算把判据学会。
 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e e q e e q q","bpm":110,"label":"随强度参数变化的脉冲","label_en":"A pulse that follows an intensity parameter","hint":"先听这个节奏型，再想参数升高时哪一层先加进来","hint_en":"Hear the pattern, then decide which layer enters first as the parameter rises"}
@@ -94,6 +146,57 @@ Wwise suits complex state logic and large multiplatform teams. Unity's built-in 
 ## First three things to learn
 
 Events and parameters, snapshots, and bank builds with Live Update. Then read Introduction to Game Audio, Interactive and Adaptive Music, and Game Loops and Interactive Layers, and take one day-night scene from import to device.
+
+## Reader prerequisites and learning goals
+
+Before reading, you should know what an event, a parameter and a bank are, and be able to hear which layer enters as intensity rises in layered music. If game audio is new, read the introduction to game audio first. By the end you should be able to answer: what scale of project justifies middleware; how an event differs from a DAW timeline; and how a day-night scene verifies the path from import to device. Durations and layer counts are starting points or examples.
+
+## Executable steps
+
+1. Define a parameter in one small scene — intensity or time of day, starting as a continuous 0 to 1 value.
+2. Import assets and build an event; let the parameter drive pitch, level, effects and whether a track plays.
+3. Stack global bus states with snapshots, so entering water or a room is one switch.
+4. Connect the editor to a running game and mix while playing through Live Update.
+5. Build banks and play events by path through the API; 3D attenuation and voice management happen inside the middleware.
+6. Lock bank and engine plug-in versions; upgrading one side requires a regression pass.
+7. Check game-side logs on device; the editor does not show every runtime problem.
+
+## Concrete cases
+
+Use oga-000018 (a scene loop) for area music: import the loop into an event, drive orchestration with a parameter for day and night, and listen for breaks at the switch. Use oga-000021 (a cave ambience) for parameter-driven layers: its calm dynamics suit a smooth parameter curve. Use oga-000002 (an action cue) for fast event switching: dense rhythm tests alignment between layers. Use oga-000024 (a chase cue) for the intensity parameter: with clear sections, raising it should bring a percussion layer in first. Use oga-000088 (a twenty-second loop) to check loop points and transitions. All five are in the instance list.
+
+```image
+{"src":"assets/images/prod-fmod-en.svg","alt":"FMOD（游戏音频中间件）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for FMOD: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+```
+
+## How to hear it: mapping parameters to sound
+
+| Parameter action | What changes | How to verify |
+|---|---|---|
+| Parameter rises | A new layer enters, orchestration thickens | Push the parameter slowly on device |
+| Snapshot switch | Overall filtering and reverb change | Compare entering and leaving the scene |
+| Loop points aligned | No click at the seam | Listen twice through |
+| 3D attenuation | Quieter and duller with distance | Walk around in the game |
+| Live Update | Edits audible immediately | Compare before and after disconnecting |
+
+## Failure cases and troubleshooting
+
+| Symptom | Likely cause | Check |
+|---|---|---|
+| State logic messy in a large project | Governance is less detailed than Wwise | Invent naming, layering and documentation |
+| Sound wrong after upgrade | Bank and plug-in versions mismatch | Lock versions and run a regression |
+| Editor will not open on Linux | Runtime target only | Author on Windows or macOS |
+| Licence terms unclear | Tiered by project scale | Read the current official page |
+| Fine in editor, silent in game | Runtime issue | Check game-side logs |
+
+## Exercises and acceptance criteria
+
+Exercise one: build a day-night scene on oga-000018. Pass when the orchestration differs at both ends of the parameter with no break in between. Exercise two: build intensity layers on oga-000024. Pass when the percussion layer enters first and the switch is not abrupt. Exercise three: check the loop point on oga-000088. Pass when two consecutive plays reveal no click. All three mean the import-to-device path works.
+
+
+## Self-check: what it is, why it works, how to hear it, where it goes wrong
+
+Close with four sentences. What it is: the specific job this page helps with, not a feature list. Why it works: the criteria come from workflow, parameters and what you hear, not from names or prices. How to hear it: use the real tracks in the instance list for level-matched A/B. Where it goes wrong: versions, licensing, handoff and unequal loudness are the common failures. If all four can be written in your own words, the criteria are learned.
 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e e q e e q q","bpm":110,"label":"A pulse that follows an intensity parameter","label_en":"A pulse that follows an intensity parameter","hint":"Hear the pattern, then decide which layer enters first as the parameter rises","hint_en":"Hear the pattern, then decide which layer enters first as the parameter rises"}

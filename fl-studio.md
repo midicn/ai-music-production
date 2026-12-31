@@ -7,7 +7,7 @@ title: FL Studio
 title_en: FL Studio
 summary: 以步进音序与钢琴卷帘为中心的 DAW，嘻哈与电子制作里很常见。
 summary_en: A DAW centred on step sequencing and a piano roll, common in hip-hop and electronic production.
-level: standard
+level: core
 tags: [DAW, 嘻哈, 电子]
 tags_en: [DAW, hip-hop, electronic]
 alias: [FL, Fruity Loops, 水果, Image-Line]
@@ -24,7 +24,8 @@ sources:
   - 厂商公开的产品说明、平台与插件格式要求（2026-10 复核）。
   - 图案、播放列表与通道机架的工作方式，参考官方文档与制作教程。
   - 工程交换与插件兼容的限制；DAW 文档是主要依据。
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=FL%20Studio · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 tool_kind: daw
 tool_vendor: Image-Line
 tool_form: 桌面应用
@@ -62,6 +63,57 @@ tool_verified: 2026-10-30
 
 先学三件事：通道机架与图案、钢琴卷帘与摆动、混音路由与侧链。配合「步进音序器」「电子编曲」「侧链压缩」读。
 
+## 读者前提与学习目标
+
+读前你需要知道图案、通道与步进音序器各是什么，也要能听出十六分音符网格里的摆动；如果还分不清步进与钢琴卷帘的分工，先读「步进音序器」。学完这篇，你应该能回答：什么工作 FL 顺手、什么工作该换宿主；图案改一处为什么会影响到整首；以及怎么用一段嘻哈鼓循环验证律动与结构。文中设置都是起点或示例。
+
+```image
+{"src":"assets/images/prod-fl-studio.svg","alt":"FL Studio 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for FL Studio: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+```
+
+## 可执行步骤
+
+1. 在通道机架里先放好鼓与音源，定好每步的音高与力度，作为起点。
+2. 用步进音序器铺出八小节图案，按 4/4 与示例中的 BPM 试听。
+3. 加摆动前先确认每一格是否均匀；摆动量从少往多试，别一次拉满。
+4. 把图案拖进播放列表排成结构，用删段落的方式做短版与完整版。
+5. 在混音台做路由与侧链，起点是让底鼓出现时低频让路。
+6. 用切片工具把采样切成可演奏的片段，映射到键位。
+7. 导出成品与分轨；旧工程在新版打开前先备份。
+
+## 具体案例
+
+用库里的 groove-001063（94 BPM 嘻哈鼓循环）对照步进与摆动：先在十六步网格里听每一格是否均匀，再加摆动，判断律动是否活起来。用 groove-001052（90 BPM 嘻哈律动）看图案如何铺成段落：把同一图案复制后删掉几段，听短版是否还成立。用 groove-001073（100 BPM 放克拉丁鼓）练切片与重排：把采样切开后重排，确认节奏型没被切碎。用 oga-000013（半分钟八位机战斗配乐）对照网格化编曲与音色设计。四首都在实例的清单里。
+
+## 怎么听出来：参数与听感的对应
+
+| 调整 | 听感变化 | 验证办法 |
+|---|---|---|
+| 加摆动 | 后半拍往后拖，律动变松 | 与无摆动版对比 |
+| 每步力度变化 | 重音出现、不再机械 | 单独听鼓组 |
+| 图案改一处 | 所有出现的位置一起变 | 在播放列表里核对 |
+| 加侧链 | 底鼓出现时低频让路 | 静音底鼓对比 |
+| 导出分轨 | 交付更灵活 | 检查每条轨的首尾 |
+
+## 失败案例与排查
+
+| 现象 | 可能原因 | 排查动作 |
+|---|---|---|
+| 转工程到别的 DAW 结构全乱 | 图案与播放列表模型不同 | 先导出音频与分轨 |
+| 录整支乐队很吃力 | 剪辑与 comping 较弱 | 换录音型宿主 |
+| 影视后期交不出去 | 没有原生 AAF 或 OMF | 改交分轨 |
+| AU 插件用不了 | macOS 版不支持 AU | 换 VST 版本 |
+| 旧工程打不开 | 版本兼容 | 打开前先备份 |
+
+## 练习与验收标准
+
+练习一：用 groove-001063 在十六步网格里做出有摆动的律动。验收：关掉摆动后听起来僵硬，打开后能听出推动。练习二：用 groove-001052 删段落做短版。验收：短版仍有完整起承转合。练习三：用 groove-001073 切片后重排。验收：切片接处没有爆音或空拍。三项通过，才算把这套流程跑通。
+
+
+## 四问自检：是什么、为什么、怎么听出来、哪里容易错
+
+收尾时用四句话自检。是什么——这页解决的是哪一类具体工作，而不是一张功能清单；为什么——判据来自工作流、参数与听感的对应，不是名字或价格；怎么听出来——用实例里的真实曲目做等响 A/B，先对齐响度再判断；哪里容易错——版本、授权、交接与主观响度差是最常见的翻车点。四句都写得出来，才算把判据学会。
+
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s s s s s s s s s s s s s s s s","bpm":94,"label":"94 BPM 的十六步网格","label_en":"A sixteen-step grid at 94 BPM","hint":"先听每一格是否均匀，再想哪几格留空会更有律动","hint_en":"Hear the even grid first, then imagine which steps to leave empty"}
 ```
@@ -93,6 +145,57 @@ For recording and mixing, Pro Tools or Studio One is smoother. For firing clips 
 ## First three things
 
 Learn three things first: the channel rack with patterns, the piano roll with swing, and mixer routing with sidechain. Read the entries on the step sequencer, electronic arranging and sidechain compression.
+
+## Reader prerequisites and learning goals
+
+Before reading, you should know what a pattern, a channel and a step sequencer are, and be able to hear swing inside a sixteenth-note grid. If step entry and the piano roll still blur together, read the step sequencer page first. By the end you should be able to answer: which jobs FL handles well and which need another host; why editing one pattern changes the whole song; and how a hip-hop drum loop verifies groove and structure. All settings are starting points or examples.
+
+## Executable steps
+
+1. Place drums and sources in the channel rack and set pitch and level per step as a starting point.
+2. Build an eight-bar pattern in the step sequencer and audition it at 4/4 and the example BPM.
+3. Before adding swing, confirm every step is even; increase swing from a little, not all at once.
+4. Drag patterns into the playlist to form a structure, and make a short and a full version by deleting sections.
+5. Set routing and sidechain in the mixer, starting where low end yields under the kick.
+6. Slice a sample into playable pieces and map them to keys.
+7. Export a master and stems; back up older projects before opening them in a newer version.
+
+## Concrete cases
+
+Use groove-001063 (a 94 BPM hip-hop drum loop) for step and swing: hear whether the sixteen steps are even, then add swing and judge whether the groove comes alive. Use groove-001052 (a 90 BPM hip-hop groove) to see how a pattern becomes a section: duplicate it and delete a few sections, then ask whether the short version still holds. Use groove-001073 (a 100 BPM Latin-funk loop) to practise slicing and reordering: cut and rearrange the sample, confirming the rhythm is not broken. Use oga-000013 (a half-minute chiptune battle cue) for grid-based arranging and sound design. All four are in the instance list.
+
+```image
+{"src":"assets/images/prod-fl-studio-en.svg","alt":"FL Studio 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for FL Studio: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+```
+
+## How to hear it: mapping parameters to sound
+
+| Adjustment | What changes | How to verify |
+|---|---|---|
+| Added swing | Offbeats drag back, groove loosens | Compare with the unswung version |
+| Per-step level change | Accents appear, less mechanical | Solo the drums |
+| One pattern edit | Every occurrence changes | Check in the playlist |
+| Added sidechain | Low end yields under the kick | Mute the kick and compare |
+| Stem export | More flexible delivery | Check the head and tail of each track |
+
+## Failure cases and troubleshooting
+
+| Symptom | Likely cause | Check |
+|---|---|---|
+| Project structure collapses in another DAW | Pattern-and-playlist model differs | Deliver audio and stems first |
+| Tracking a full band is painful | Editing and comping are weaker | Use a recording-oriented host |
+| Picture post cannot take the session | No native AAF or OMF | Deliver stems |
+| AU plug-ins unavailable | macOS version does not host AU | Use VST versions |
+| Old project will not open | Version compatibility | Back up before opening |
+
+## Exercises and acceptance criteria
+
+Exercise one: make a swung groove in the sixteen-step grid from groove-001063. Pass when it sounds stiff with swing off and pushes forward with swing on. Exercise two: make a short version from groove-001052 by deleting sections. Pass when the short version still has a beginning and an end. Exercise three: slice and reorder groove-001073. Pass when no slice produces a click or an empty beat. All three mean the workflow is running.
+
+
+## Self-check: what it is, why it works, how to hear it, where it goes wrong
+
+Close with four sentences. What it is: the specific job this page helps with, not a feature list. Why it works: the criteria come from workflow, parameters and what you hear, not from names or prices. How to hear it: use the real tracks in the instance list for level-matched A/B. Where it goes wrong: versions, licensing, handoff and unequal loudness are the common failures. If all four can be written in your own words, the criteria are learned.
 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s s s s s s s s s s s s s s s s","bpm":94,"label":"A sixteen-step grid at 94 BPM","label_en":"A sixteen-step grid at 94 BPM","hint":"Hear the even grid first, then imagine which steps to leave empty","hint_en":"Hear the even grid first, then imagine which steps to leave empty"}

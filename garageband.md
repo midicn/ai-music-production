@@ -7,7 +7,7 @@ title: GarageBand
 title_en: GarageBand
 summary: 苹果平台的免费入门 DAW，从循环拼接到简单编曲都够用。
 summary_en: Apple's free starter DAW, enough for loop-based sketches and simple arrangements.
-level: standard
+level: core
 tags: [DAW, 入门, macOS]
 tags_en: [DAW, beginner, macOS]
 alias: [GarageBand, GB, 车库乐队, 苹果入门宿主]
@@ -24,7 +24,8 @@ sources:
   - 厂商公开的产品说明、平台与免费方式（2026-10 复核）。
   - 循环、鼓手与智能乐器的功能范围，参考官方文档。
   - 与 Logic 的工程兼容关系；官方支持文档是主要依据。
-updated: 2026-10-30
+  - "https://en.wikipedia.org/wiki/Special:Search?search=GarageBand · 在线核验入口（Wikipedia 检索页，延伸查证用）"
+updated: 2026-12-18
 tool_kind: daw
 tool_vendor: Apple
 tool_form: 桌面应用
@@ -63,6 +64,57 @@ tool_verified: 2026-10-30
 
 先学三件事：循环与鼓手、智能乐器与录音、导出与升级到 Logic。配合「数字音频工作站」「编曲与作曲的分界」「响度表」读。
 
+## 读者前提与学习目标
+
+读前你需要知道循环、鼓手与智能乐器各是什么，也要能听出一个 demo 与成品的差别；如果还不清楚 DAW 是什么，先读「数字音频工作站」。学完这篇，你应该能回答：什么阶段该留在 GarageBand、什么阶段该上 Logic；循环如何跟着工程速度走；以及怎么用一段短歌验证录音到导出的整条链路。文中设置都是起点或示例。
+
+```image
+{"src":"assets/images/prod-garageband.svg","alt":"GarageBand 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for GarageBand: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+```
+
+## 可执行步骤
+
+1. 先选一个空工程，定好速度与调，作为起点。
+2. 从循环浏览器拖入鼓与贝斯，确认循环速度跟随工程。
+3. 加鼓手并按风格调整复杂度与摆动；起点是让循环撑住背景。
+4. 用智能乐器弹和弦与贝斯，接麦克风录人声，做一个 demo。
+5. 在手机或平板上记录动机，回到 Mac 继续；注意文件管理与云同步。
+6. 导出成品，或把工程用 Logic Pro 打开继续做，确认升级后仍能改音符与音色。
+7. 交付前确认格式与响度够用。
+
+## 具体案例
+
+用库里的 mutopia-000001（人声加钢琴的短歌）对照入门工程的录音与混音层次：先只放人声与钢琴，确认层次不被循环盖住。用 abcmisc-000433（一分半传统圆舞曲）练循环与简单编曲：把循环拖进时间线，只取需要的一层。用 groove-000007（不到半分钟摇滚鼓循环）设置鼓手复杂度：从低到高试，判断背景是否太满。用 oga-000020（一分钟城堡场景配乐）做短片配乐的入门做法：用循环拼出段落。四首都在实例的清单里。
+
+## 怎么听出来：参数与听感的对应
+
+| 调整 | 听感变化 | 验证办法 |
+|---|---|---|
+| 循环层数增加 | 背景变满、人声易被盖 | 静音人声对比 |
+| 鼓手复杂度提高 | 鼓点更密 | 与低复杂度版对比 |
+| 改工程速度 | 循环自动跟随 | 改速后重听 |
+| 智能乐器手势 | 和弦直接出声 | 换和弦判断 |
+| 导出格式 | 交付可用性不同 | 在另一设备试听 |
+
+## 失败案例与排查
+
+| 现象 | 可能原因 | 排查动作 |
+|---|---|---|
+| 混音层次出不来 | 总线与发送只有固定几条 | 减层数或升级宿主 |
+| 交换工程给不了对方 | 没有 AAF/OMF | 导出音频 |
+| Logic 打不开反向升级 | 升级是单行道 | 在 Logic 里另存 |
+| 移动版文件丢失 | 云同步与文件管理问题 | 手动备份 |
+| 复杂变化做不出来 | 自动化颗粒度粗 | 回 Logic 做 |
+
+## 练习与验收标准
+
+练习一：用 mutopia-000001 做出人声不被盖住的 demo。验收：静音人声后背景仍成立，打开后人声清晰。练习二：用 abcmisc-000433 把循环改成不同速度。验收：改速后循环仍对齐。练习三：用 groove-000007 设置鼓手。验收：复杂度从低到高各做一版，能指出哪版留出人声空间。三项通过，才算把入门流程走完。
+
+
+## 四问自检：是什么、为什么、怎么听出来、哪里容易错
+
+收尾时用四句话自检。是什么——这页解决的是哪一类具体工作，而不是一张功能清单；为什么——判据来自工作流、参数与听感的对应，不是名字或价格；怎么听出来——用实例里的真实曲目做等响 A/B，先对齐响度再判断；哪里容易错——版本、授权、交接与主观响度差是最常见的翻车点。四句都写得出来，才算把判据学会。
+
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e q e q e q e","bpm":100,"label":"100 BPM 的入门节拍","label_en":"A beginner pulse at 100 BPM","hint":"先跟着拍手，再想循环里的哪一层该省掉","hint_en":"Clap along first, then decide which layer the loop can lose"}
 ```
@@ -94,6 +146,57 @@ To go deeper, Logic Pro is the same-family upgrade. For cross-platform work, Stu
 ## First three things
 
 Learn three things first: loops with the drummer, smart instruments and recording, and exporting or moving up to Logic. Read the entries on the DAW, the line between arranging and composing, and loudness metering.
+
+## Reader prerequisites and learning goals
+
+Before reading, you should know what loops, a drummer and smart instruments are, and be able to hear the difference between a demo and a finished piece. If a DAW itself is new, read the Digital Audio Workstation page first. By the end you should be able to answer: when to stay in GarageBand and when to move to Logic; how loops follow the project tempo; and how a short song verifies the path from recording to export. All settings are starting points or examples.
+
+## Executable steps
+
+1. Start an empty project and set tempo and key as a starting point.
+2. Drag drums and bass from the loop browser, confirming the loops follow the project tempo.
+3. Add a drummer and adjust complexity and swing by style; the starting point is a loop that holds up the background.
+4. Play chords and bass on smart instruments, plug in a microphone and record a demo vocal.
+5. Capture an idea on a phone or tablet and continue on the Mac; watch file management and cloud sync.
+6. Export a finished file, or open the project in Logic Pro and confirm notes and sounds can still be edited there.
+7. Before delivery, check that format and loudness are sufficient.
+
+## Concrete cases
+
+Use mutopia-000001 (a short voice-and-piano song) for recording and mixing layers in a starter project: place only voice and piano first, and confirm loops do not cover them. Use abcmisc-000433 (a ninety-second waltz) for loops and simple arranging: drag loops into the timeline and take only the layer you need. Use groove-000007 (a short rock drum loop) to set drummer complexity: try low to high and judge whether the background is too full. Use oga-000020 (a one-minute castle cue) for starter picture scoring: assemble sections from loops. All four are in the instance list.
+
+```image
+{"src":"assets/images/prod-garageband-en.svg","alt":"GarageBand 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for GarageBand: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+```
+
+## How to hear it: mapping parameters to sound
+
+| Adjustment | What changes | How to verify |
+|---|---|---|
+| More loop layers | Background fills up, voice gets covered | Mute the voice and compare |
+| Higher drummer complexity | Denser drums | Compare with low complexity |
+| Changed project tempo | Loops follow automatically | Re-listen after the change |
+| Smart instrument gesture | A chord sounds directly | Change chords and listen |
+| Export format | Delivery usefulness differs | Try it on another device |
+
+## Failure cases and troubleshooting
+
+| Symptom | Likely cause | Check |
+|---|---|---|
+| Mix layers will not separate | Only a few fixed buses and sends | Remove layers or move up a host |
+| Project cannot be exchanged | No AAF or OMF | Export audio |
+| Logic will not open it backwards | The upgrade is one-way | Save a copy in Logic |
+| Mobile files go missing | File management and cloud sync | Back up manually |
+| Complex moves impossible | Coarse automation | Do them in Logic |
+
+## Exercises and acceptance criteria
+
+Exercise one: make a demo from mutopia-000001 where the voice is not covered. Pass when the background holds with the voice muted and the voice is clear when open. Exercise two: retempo abcmisc-000433. Pass when loops still align after the change. Exercise three: set the drummer on groove-000007. Pass when you can make low and high complexity versions and name which leaves room for the voice. All three mean the starter workflow is complete.
+
+
+## Self-check: what it is, why it works, how to hear it, where it goes wrong
+
+Close with four sentences. What it is: the specific job this page helps with, not a feature list. Why it works: the criteria come from workflow, parameters and what you hear, not from names or prices. How to hear it: use the real tracks in the instance list for level-matched A/B. Where it goes wrong: versions, licensing, handoff and unequal loudness are the common failures. If all four can be written in your own words, the criteria are learned.
 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e q e q e q e","bpm":100,"label":"A beginner pulse at 100 BPM","label_en":"A beginner pulse at 100 BPM","hint":"Clap along first, then decide which layer the loop can lose","hint_en":"Clap along first, then decide which layer the loop can lose"}
