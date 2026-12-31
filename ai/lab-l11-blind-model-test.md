@@ -159,6 +159,14 @@ source_level: B
 
 返回[栏目目录](../lab-index/)；上一课：[第 10 课 · 按任务选模型](../lab-l10-task-model-selection/)。
 
+## 盲测前的音程参照
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "interval", "a": "C4", "b": "E4", "label": "C4–E4 大三度", "label_en": "C4–E4 major third", "hint": "浏览器合成示意；盲测前用固定音程校准监听与电平，避免把响度差听成质量差。", "hint_en": "Browser-synthesised illustration; calibrate monitoring and level with a fixed interval so loudness is not mistaken for quality.", "hint2": "先分开听两个音，再听合在一起的关系。"}
+```
+
 :::
 
 ::: en
@@ -295,5 +303,13 @@ Always report **sample size, blinding type and controlled conditions**. If loudn
 Next, turn problems exposed in tests into a repair handbook: from OOM and muddiness to breaks and off-key vocals, locate causes and alternatives by symptom.
 
 Back to [the catalogue](../lab-index/); previous: [Lesson 10 · Task-Based Model Selection](../lab-l10-task-model-selection/).
+
+## Interval reference before blind testing
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "interval", "a": "C4", "b": "E4", "label": "C4–E4 大三度", "label_en": "C4–E4 major third", "hint": "浏览器合成示意；盲测前用固定音程校准监听与电平，避免把响度差听成质量差。", "hint_en": "Browser-synthesised illustration; calibrate monitoring and level with a fixed interval so loudness is not mistaken for quality.", "hint2": "先分开听两个音，再听合在一起的关系。"}
+```
 
 :::

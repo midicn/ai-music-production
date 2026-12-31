@@ -186,6 +186,14 @@ revision / commit：
 
 返回[栏目目录](../lab-index/)；上一课：[第 1 课 · 环境搭建](../lab-l01-first-local-model/)。
 
+## 量化后的和弦质感对照
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "chord", "root": "C4", "quality": "maj", "label": "C 大三和弦", "label_en": "C major triad", "hint": "浏览器合成示意；量化前后的差异要在同一和弦、同一电平下比较，而且本示意不是模型输出。", "hint_en": "Browser-synthesised illustration; compare quantised versions on the same chord at matched level; this is not model output."}
+```
+
 :::
 
 ::: en
@@ -349,5 +357,13 @@ Record in `20-runs/BENCHMARKS.csv` or equivalent:
 Next, place these models into a real workflow: which tasks must stay local, which are faster in the cloud, and how to move assets safely between them.
 
 Back to [the catalogue](../lab-index/); previous: [Lesson 1 · Environment Setup](../lab-l01-first-local-model/).
+
+## Chord texture after quantisation
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "chord", "root": "C4", "quality": "maj", "label": "C 大三和弦", "label_en": "C major triad", "hint": "浏览器合成示意；量化前后的差异要在同一和弦、同一电平下比较，而且本示意不是模型输出。", "hint_en": "Browser-synthesised illustration; compare quantised versions on the same chord at matched level; this is not model output."}
+```
 
 :::

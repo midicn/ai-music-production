@@ -150,6 +150,14 @@ AI 片段常见缺口不是「不够满」，而是「少一根支撑」。按�
 
 返回[栏目目录](../lab-index/)；上一课：[第 7 课 · 分轨与修复](../lab-l07-stems-repair-remix/)。
 
+## 导入 DAW 的音高核对
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "scale", "notes": ["C4", "D4", "E4", "F4", "G4", "A4", "B4", "C5"], "label": "C 大调音阶", "label_en": "C major scale", "hint": "浏览器合成示意；导入后先核对速度网格与音高，再判断自动拉伸是否改变了音符。", "hint_en": "Browser-synthesised illustration; verify tempo grid and pitch after import before blaming auto-stretch."}
+```
+
 :::
 
 ::: en
@@ -275,5 +283,13 @@ Arrangement checklist:
 Next is the last mile: balance, dynamics, space, mastering, loudness and delivery formats so the track works on headphones, phones and speakers.
 
 Back to [the catalogue](../lab-index/); previous: [Lesson 7 · Stems, Repair and Remix](../lab-l07-stems-repair-remix/).
+
+## Pitch check after DAW import
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "scale", "notes": ["C4", "D4", "E4", "F4", "G4", "A4", "B4", "C5"], "label": "C 大调音阶", "label_en": "C major scale", "hint": "浏览器合成示意；导入后先核对速度网格与音高，再判断自动拉伸是否改变了音符。", "hint_en": "Browser-synthesised illustration; verify tempo grid and pitch after import before blaming auto-stretch."}
+```
 
 :::

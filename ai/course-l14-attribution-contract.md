@@ -95,6 +95,13 @@ source_level: B
 
 [← 上一课：第 13 课 · AI 音乐的权利地图](../course-l13-rights-map/) · [📋 课程目录](../course-index/) · [下一课：第 15 课 · 评估与交付 →](../course-l15-eval-delivery/)
 
+## 署名与合同：交付和声样例
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "progression", "key": "C4", "degrees": ["I", "IV", "V", "I"], "beat": 0.85, "label": "C 大调 I–IV–V–I", "label_en": "C major I–IV–V–I", "hint": "浏览器合成示意；把可复现的和声样例与生成记录一起交付，署名和合同才有具体指向。", "hint_en": "Browser-synthesised illustration; deliver a reproducible harmonic example with generation records so attribution has a concrete referent."}
+```
 
 :::
 
@@ -171,5 +178,12 @@ You pass if you can do three things: ① state the difference between attributio
 
 [← Previous: Lesson 13 · The Rights Map of AI Music](../course-l13-rights-map/) · [📋 Catalogue](../course-index/) · [Next: Lesson 15 · Evaluation and Delivery →](../course-l15-eval-delivery/)
 
+## Attribution and contract: harmonic deliverable
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "progression", "key": "C4", "degrees": ["I", "IV", "V", "I"], "beat": 0.85, "label": "C 大调 I–IV–V–I", "label_en": "C major I–IV–V–I", "hint": "浏览器合成示意；把可复现的和声样例与生成记录一起交付，署名和合同才有具体指向。", "hint_en": "Browser-synthesised illustration; deliver a reproducible harmonic example with generation records so attribution has a concrete referent."}
+```
 
 :::

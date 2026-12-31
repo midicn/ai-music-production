@@ -95,6 +95,13 @@ source_level: B
 
 [← 上一课：第 4 课 · 第一段可验证曲](../course-l04-first-track/) · [📋 课程目录](../course-index/) · [下一课：第 6 课 · 风格、配器与参考 →](../course-l06-reference-division/)
 
+## 八层提示中的节奏层
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "rhythm", "sig": "4/4", "pattern": "q e e q q e e q", "bpm": 96, "label": "两小节分句节奏", "label_en": "Two-bar phrase rhythm", "hint": "浏览器合成示意；把节奏层单独写清，避免用形容词代替拍号、速度与重音。", "hint_en": "Browser-synthesised illustration; write the rhythm layer explicitly instead of replacing metre, tempo and accents with adjectives."}
+```
 
 :::
 
@@ -171,5 +178,12 @@ You pass if you can do three things: ① state the order and role of the eight l
 
 [← Previous: Lesson 4 · First Verifiable Track](../course-l04-first-track/) · [📋 Catalogue](../course-index/) · [Next: Lesson 6 · Style, Instrumentation and Reference →](../course-l06-reference-division/)
 
+## The rhythm layer in an eight-layer prompt
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "rhythm", "sig": "4/4", "pattern": "q e e q q e e q", "bpm": 96, "label": "两小节分句节奏", "label_en": "Two-bar phrase rhythm", "hint": "浏览器合成示意；把节奏层单独写清，避免用形容词代替拍号、速度与重音。", "hint_en": "Browser-synthesised illustration; write the rhythm layer explicitly instead of replacing metre, tempo and accents with adjectives."}
+```
 
 :::

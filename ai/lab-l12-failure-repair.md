@@ -151,6 +151,14 @@ source_level: B
 
 返回[栏目目录](../lab-index/)；上一课：[第 11 课 · 同题盲测](../lab-l11-blind-model-test/)。
 
+## 先排查速度漂移
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "rhythm", "sig": "4/4", "pattern": "q q e e q q e e", "bpm": 96, "label": "用于排查的节奏型", "label_en": "Rhythm pattern for troubleshooting", "hint": "浏览器合成示意；生成异常时先用熟悉节奏核对速度、拍点与导出偏移，再改模型参数。", "hint_en": "Browser-synthesised illustration; check tempo, beats and export offset with a familiar rhythm before changing model settings."}
+```
+
 :::
 
 ::: en
@@ -279,5 +287,13 @@ Prevention (README / pinned version / duration limit):
 Next, the licence map: separate weights, training data, code, platform terms and output rights layer by layer, and build an auditable project licence file.
 
 Back to [the catalogue](../lab-index/); previous: [Lesson 11 · Same-Brief Blind Test](../lab-l11-blind-model-test/).
+
+## Check tempo drift first
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "rhythm", "sig": "4/4", "pattern": "q q e e q q e e", "bpm": 96, "label": "用于排查的节奏型", "label_en": "Rhythm pattern for troubleshooting", "hint": "浏览器合成示意；生成异常时先用熟悉节奏核对速度、拍点与导出偏移，再改模型参数。", "hint_en": "Browser-synthesised illustration; check tempo, beats and export offset with a familiar rhythm before changing model settings."}
+```
 
 :::

@@ -196,6 +196,14 @@ run_id：
 
 返回[栏目目录](../lab-index/)；上一课：[第 4 课 · 可执行 brief](../lab-l04-executable-brief/)。
 
+## 续写与重绘的和声锚点
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "progression", "key": "C4", "degrees": ["I", "IV", "V", "I"], "beat": 0.85, "label": "C 大调 I–IV–V–I", "label_en": "C major I–IV–V–I", "hint": "浏览器合成示意；续写或局部重绘前先固定和声锚点，再检查入口与出口是否接上。", "hint_en": "Browser-synthesised illustration; fix harmonic anchors before continuation or inpainting and check entry and exit."}
+```
+
 :::
 
 ::: en
@@ -369,5 +377,13 @@ Listening and boundary check result:
 Next, focus on vocals: lyric layout, pronunciation checks, phrasing and breath, and which exports count as editable.
 
 Back to [the catalogue](../lab-index/); previous: [Lesson 4 · Executable Brief](../lab-l04-executable-brief/).
+
+## Harmonic anchors for continuation
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "progression", "key": "C4", "degrees": ["I", "IV", "V", "I"], "beat": 0.85, "label": "C 大调 I–IV–V–I", "label_en": "C major I–IV–V–I", "hint": "浏览器合成示意；续写或局部重绘前先固定和声锚点，再检查入口与出口是否接上。", "hint_en": "Browser-synthesised illustration; fix harmonic anchors before continuation or inpainting and check entry and exit."}
+```
 
 :::

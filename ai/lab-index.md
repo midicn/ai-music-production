@@ -105,6 +105,15 @@ source_level: B
 
 
 > 所属路径：[全站学习路径中心 · 8 条跨站路线](https://midicn.com/learning-paths/)
+
+## 实验室统一拍点
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "rhythm", "sig": "4/4", "pattern": "q q q q", "bpm": 84, "label": "实验室统一拍点", "label_en": "Shared lab pulse", "hint": "浏览器合成示意；做任何生成或编辑实验前，先用稳定拍点对齐时间轴。", "hint_en": "Browser-synthesised illustration; align the timeline to a steady pulse before any experiment."}
+```
+
 :::
 
 ::: en
@@ -189,4 +198,13 @@ The following VRAM tiers are **planning guidance**, not a guarantee for every mo
 
 
 > Part of: [Cross-site Learning Paths](https://midicn.com/en/learning-paths/)
+
+## A shared pulse for the labs
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "rhythm", "sig": "4/4", "pattern": "q q q q", "bpm": 84, "label": "实验室统一拍点", "label_en": "Shared lab pulse", "hint": "浏览器合成示意；做任何生成或编辑实验前，先用稳定拍点对齐时间轴。", "hint_en": "Browser-synthesised illustration; align the timeline to a steady pulse before any experiment."}
+```
+
 :::

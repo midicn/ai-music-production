@@ -70,6 +70,14 @@ source_level: B
 
 延伸阅读：[146 篇 AI 音乐专题导读索引](../guides/index/)。
 
+## 从五声音阶开始听
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "scale", "notes": ["C4", "D4", "E4", "G4", "A4", "C5"], "label": "C 大调五声音阶", "label_en": "C major pentatonic", "hint": "浏览器合成示意；课程起步先用五个音建立听觉抓手，再进入模型与工具。", "hint_en": "Browser-synthesised illustration; start the course with five notes as a listening anchor before models and tools."}
+```
+
 :::
 
 ::: en
@@ -117,5 +125,13 @@ Each lesson ends with a self-check; complete it before moving on. Not sure where
 <!-- section-hubs-20261231 -->
 
 Further reading: [index of 146 AI music topic guides](../guides/index/).
+
+## Start by hearing a pentatonic scale
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "scale", "notes": ["C4", "D4", "E4", "G4", "A4", "C5"], "label": "C 大调五声音阶", "label_en": "C major pentatonic", "hint": "浏览器合成示意；课程起步先用五个音建立听觉抓手，再进入模型与工具。", "hint_en": "Browser-synthesised illustration; start the course with five notes as a listening anchor before models and tools."}
+```
 
 :::

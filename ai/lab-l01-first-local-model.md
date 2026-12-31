@@ -188,6 +188,14 @@ python --version > ENVIRONMENT.md
 
 返回[栏目目录](../lab-index/)；还没建立项目档案的话，先看[第 0 课](../lab-l00-start-here/)。
 
+## 八度对照与输出链路
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "interval", "a": "C4", "b": "C5", "label": "C4–C5 纯八度", "label_en": "C4–C5 octave", "hint": "浏览器合成示意；用八度确认采样率和监听链路没有移调或错误路由。", "hint_en": "Browser-synthesised illustration; use an octave to check that sample rate and routing do not transpose the signal.", "hint2": "先分开听两个音，再听合在一起的关系。"}
+```
+
 :::
 
 ::: en
@@ -354,5 +362,13 @@ All boxes must be ticked:
 Once this passes, you have a machine that can run local models and a reproducible project archive. Next, we cover **model installation, weight management, quantisation and VRAM/speed trade-offs**: how to switch models on one machine without breaking each other, and how to judge whether a speed gain is worth the quality cost.
 
 Back to [the catalogue](../lab-index/); if you have not set up the project archive, start with [Lesson 0](../lab-l00-start-here/).
+
+## Octave check and output path
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "interval", "a": "C4", "b": "C5", "label": "C4–C5 纯八度", "label_en": "C4–C5 octave", "hint": "浏览器合成示意；用八度确认采样率和监听链路没有移调或错误路由。", "hint_en": "Browser-synthesised illustration; use an octave to check that sample rate and routing do not transpose the signal.", "hint2": "先分开听两个音，再听合在一起的关系。"}
+```
 
 :::

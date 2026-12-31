@@ -121,6 +121,14 @@ midicn-ai-lab/
 
 完成后进入[第 1 课 · 环境搭建：跑通第一个本地音乐模型](../lab-l01-first-local-model/)。返回[栏目目录](../lab-index/)。
 
+## 开工前的节拍器检查
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "rhythm", "sig": "4/4", "pattern": "q q q q", "bpm": 80, "label": "开工节拍器", "label_en": "Starting metronome", "hint": "浏览器合成示意；先确认拍号、速度和静音保护，再进入本地环境与目录准备。", "hint_en": "Browser-synthesised illustration; confirm metre, tempo and silence safety before environment setup."}
+```
+
 :::
 
 ::: en
@@ -220,5 +228,13 @@ Before Lesson 1, complete this minimal assignment:
 - [ ] I am not using reference audio, lyrics or voice assets of unknown origin.
 
 When you are done, continue to [Lesson 1 · Environment Setup: Run Your First Local Music Model](../lab-l01-first-local-model/). Back to [the catalogue](../lab-index/).
+
+## Metronome check before starting
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "rhythm", "sig": "4/4", "pattern": "q q q q", "bpm": 80, "label": "开工节拍器", "label_en": "Starting metronome", "hint": "浏览器合成示意；先确认拍号、速度和静音保护，再进入本地环境与目录准备。", "hint_en": "Browser-synthesised illustration; confirm metre, tempo and silence safety before environment setup."}
+```
 
 :::

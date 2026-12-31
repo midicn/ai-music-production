@@ -153,6 +153,14 @@ source_level: B
 
 返回[栏目目录](../lab-index/)；上一课：[第 8 课 · DAW 与编曲补完](../lab-l08-daw-midi-arrangement/)。
 
+## 母带前后的和声留白
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "progression", "key": "C4", "degrees": ["I", "V", "vi", "IV"], "beat": 0.85, "label": "C 大调 I–V–vi–IV", "label_en": "C major I–V–vi–IV", "hint": "浏览器合成示意；听循环的回落处，判断母带压缩是否把应有的动态起伏压平。", "hint_en": "Browser-synthesised illustration; hear the drop after the lift to judge whether mastering flattened the dynamics."}
+```
+
 :::
 
 ::: en
@@ -283,5 +291,13 @@ Plus three actions:
 Next, connect everything: for song demos, instrumentals, vocals, film, games, SFX, stems and restoration, choose a model by task instead of hype.
 
 Back to [the catalogue](../lab-index/); previous: [Lesson 8 · DAW, MIDI and Arrangement](../lab-l08-daw-midi-arrangement/).
+
+## Harmonic space before and after mastering
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "progression", "key": "C4", "degrees": ["I", "V", "vi", "IV"], "beat": 0.85, "label": "C 大调 I–V–vi–IV", "label_en": "C major I–V–vi–IV", "hint": "浏览器合成示意；听循环的回落处，判断母带压缩是否把应有的动态起伏压平。", "hint_en": "Browser-synthesised illustration; hear the drop after the lift to judge whether mastering flattened the dynamics."}
+```
 
 :::

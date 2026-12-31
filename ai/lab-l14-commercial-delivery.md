@@ -193,6 +193,14 @@ DELIVERABLES/
 
 返回[栏目目录](../lab-index/)；上一课：[第 13 课 · 授权地图](../lab-l13-licence-map/)。
 
+## 交付前的拍点与时长核对
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "rhythm", "sig": "4/4", "pattern": "q q q q", "bpm": 100, "label": "交付核对拍点", "label_en": "Delivery check pulse", "hint": "浏览器合成示意；按约定速度数完完整段落，核对切点、尾音与命名的时长。", "hint_en": "Browser-synthesised illustration; count full sections at the agreed tempo to check cuts, tails and stated duration."}
+```
+
 :::
 
 ::: en
@@ -363,5 +371,13 @@ For your simulated project write three one-page documents: `LICENCE-REGISTER.md`
 Next is the capstone: connect Lessons 0–14 into one real brief-to-delivery project, closing the whole course with the same archive and acceptance sheet.
 
 Back to [the catalogue](../lab-index/); previous: [Lesson 13 · Licence Map](../lab-l13-licence-map/).
+
+## Beat and duration check before delivery
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "rhythm", "sig": "4/4", "pattern": "q q q q", "bpm": 100, "label": "交付核对拍点", "label_en": "Delivery check pulse", "hint": "浏览器合成示意；按约定速度数完完整段落，核对切点、尾音与命名的时长。", "hint_en": "Browser-synthesised illustration; count full sections at the agreed tempo to check cuts, tails and stated duration."}
+```
 
 :::

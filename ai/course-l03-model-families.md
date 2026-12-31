@@ -114,6 +114,13 @@ source_level: B
 
 [← 上一课：第 2 课 · 工具地图与选型方法](../course-l02-tool-selection/) · [📋 课程目录](../course-index/) · [下一课：第 4 课 · 第一段可验证曲 →](../course-l04-first-track/)
 
+## 三类模型的最小和弦素材
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "chord", "root": "C4", "quality": "maj", "label": "C 大三和弦", "label_en": "C major triad", "hint": "浏览器合成示意；以同一三和弦为最小素材，观察不同模型家族对音色与和声的处理。", "hint_en": "Browser-synthesised illustration; use the same triad as minimum material to compare how model families handle timbre and harmony."}
+```
 
 :::
 
@@ -209,5 +216,12 @@ You pass if you can do three things: ① name the three families and each one's 
 
 [← Previous: Lesson 2 · Tool Map and Selection Method](../course-l02-tool-selection/) · [📋 Catalogue](../course-index/) · [Next: Lesson 4 · First Verifiable Track →](../course-l04-first-track/)
 
+## Minimum chord material across model families
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "chord", "root": "C4", "quality": "maj", "label": "C 大三和弦", "label_en": "C major triad", "hint": "浏览器合成示意；以同一三和弦为最小素材，观察不同模型家族对音色与和声的处理。", "hint_en": "Browser-synthesised illustration; use the same triad as minimum material to compare how model families handle timbre and harmony."}
+```
 
 :::

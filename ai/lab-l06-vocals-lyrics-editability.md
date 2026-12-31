@@ -137,6 +137,14 @@ source_level: B
 
 返回[栏目目录](../lab-index/)；上一课：[第 5 课 · 生成控制](../lab-l05-generation-control/)。
 
+## 半音偏差与咬字音高
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "interval", "a": "C4", "b": "C#4", "label": "C4–C#4 小二度", "label_en": "C4–C#4 minor second", "hint": "浏览器合成示意；用相邻半音核对唱词音高，再判断跑调是演唱、修音还是导出移调。", "hint_en": "Browser-synthesised illustration; use adjacent semitones to check sung pitch before blaming tuning or export.", "hint2": "先分开听两个音，再听合在一起的关系。"}
+```
+
 :::
 
 ::: en
@@ -251,5 +259,13 @@ Do not generate a full three-minute song immediately. Take 2–4 chorus lines fo
 Next, handle the other half: split finished audio into stems, repair problems, mix and do local revisions instead of regenerating the whole track whenever something is wrong.
 
 Back to [the catalogue](../lab-index/); previous: [Lesson 5 · Generation Control](../lab-l05-generation-control/).
+
+## Semitone offset and sung pitch
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "interval", "a": "C4", "b": "C#4", "label": "C4–C#4 小二度", "label_en": "C4–C#4 minor second", "hint": "浏览器合成示意；用相邻半音核对唱词音高，再判断跑调是演唱、修音还是导出移调。", "hint_en": "Browser-synthesised illustration; use adjacent semitones to check sung pitch before blaming tuning or export.", "hint2": "先分开听两个音，再听合在一起的关系。"}
+```
 
 :::

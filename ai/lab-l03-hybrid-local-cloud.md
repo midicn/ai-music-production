@@ -149,6 +149,14 @@ source_level: B
 
 返回[栏目目录](../lab-index/)；上一课：[第 2 课 · 模型与权重管理](../lab-l02-models-weights-quantisation/)。
 
+## 本地与云端的共同和声骨架
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "progression", "key": "C4", "degrees": ["I", "vi", "IV", "V"], "beat": 0.9, "label": "C 大调 I–vi–IV–V", "label_en": "C major I–vi–IV–V", "hint": "浏览器合成示意；本地与云端用同一和声骨架交接，才能比较差异来自模型还是提示。", "hint_en": "Browser-synthesised illustration; hand off the same harmonic skeleton so differences isolate the model or prompt."}
+```
+
 :::
 
 ::: en
@@ -275,5 +283,13 @@ Teams often compare the price of one generation and ignore selection and rework.
 Next, move from "which tool" to "what piece": turn a feeling into an executable brief that others can follow and you can verify.
 
 Back to [the catalogue](../lab-index/); previous: [Lesson 2 · Models and Weights](../lab-l02-models-weights-quantisation/).
+
+## Shared harmonic skeleton
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "progression", "key": "C4", "degrees": ["I", "vi", "IV", "V"], "beat": 0.9, "label": "C 大调 I–vi–IV–V", "label_en": "C major I–vi–IV–V", "hint": "浏览器合成示意；本地与云端用同一和声骨架交接，才能比较差异来自模型还是提示。", "hint_en": "Browser-synthesised illustration; hand off the same harmonic skeleton so differences isolate the model or prompt."}
+```
 
 :::

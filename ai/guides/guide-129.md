@@ -57,6 +57,15 @@ freshness: current
 ## 资料边界与核对
 
 本页是学习与阅读引导，不是原始研究；所有说明均以成员条目已声明的内容为限。引用任何判断前，请打开对应规范条目，核对它的来源、更新日期与适用范围。如果本页的概括与规范条目出现出入，以规范条目及其来源为准，并把问题记录下来等待下次审校修订。
+
+## 结构标记与分句节奏
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "rhythm", "sig": "4/4", "pattern": "q e e q q e e q", "bpm": 96, "label": "带分句感的节奏型", "label_en": "Phrased rhythm pattern", "hint": "浏览器合成示意；用分句节奏检查结构标记是否真的改变了段落边界。", "hint_en": "Browser-synthesised illustration; use phrase rhythm to check whether structure tags really change section boundaries."}
+```
+
 :::
 
 ::: en
@@ -95,4 +104,13 @@ Q: Does this page introduce a new theory? A: No. It only puts existing entries t
 ## Source boundary
 
 This is a curated study route only. Check each canonical entry for sources, scope and licence before quoting; if this summary conflicts with the entry, follow the entry and its cited sources.
+
+## Structure tags and phrase rhythm
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "rhythm", "sig": "4/4", "pattern": "q e e q q e e q", "bpm": 96, "label": "带分句感的节奏型", "label_en": "Phrased rhythm pattern", "hint": "浏览器合成示意；用分句节奏检查结构标记是否真的改变了段落边界。", "hint_en": "Browser-synthesised illustration; use phrase rhythm to check whether structure tags really change section boundaries."}
+```
+
 :::

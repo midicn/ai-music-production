@@ -107,6 +107,13 @@ source_level: B
 
 [← 上一课：第 12 课 · 母带与响度](../course-l12-mastering-loudness/) · [📋 课程目录](../course-index/) · [下一课：第 14 课 · 署名、披露与合同 →](../course-l14-attribution-contract/)
 
+## 权利地图：核对调性与素材来源
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "scale", "notes": ["C4", "D4", "E4", "G4", "A4", "C5"], "label": "C 大调五声音阶", "label_en": "C major pentatonic", "hint": "浏览器合成示意；把输入调性、生成参数和许可来源一并记录，权利判断才有可核对的线索。", "hint_en": "Browser-synthesised illustration; log input key, generation settings and licence source so rights review has traceable evidence."}
+```
 
 :::
 
@@ -195,5 +202,12 @@ You pass if you can do three things: ① name the six rights risk points; ② ex
 
 [← Previous: Lesson 12 · Mastering and Loudness](../course-l12-mastering-loudness/) · [📋 Catalogue](../course-index/) · [Next: Lesson 14 · Attribution, Disclosure and Contract →](../course-l14-attribution-contract/)
 
+## Rights map: check key and material provenance
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "scale", "notes": ["C4", "D4", "E4", "G4", "A4", "C5"], "label": "C 大调五声音阶", "label_en": "C major pentatonic", "hint": "浏览器合成示意；把输入调性、生成参数和许可来源一并记录，权利判断才有可核对的线索。", "hint_en": "Browser-synthesised illustration; log input key, generation settings and licence source so rights review has traceable evidence."}
+```
 
 :::

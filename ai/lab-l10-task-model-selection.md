@@ -145,6 +145,14 @@ P0（必须满足）：
 
 返回[栏目目录](../lab-index/)；上一课：[第 9 课 · 混音、母带与交付](../lab-l09-mix-master-delivery/)。
 
+## 选型小测的节奏基准
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "rhythm", "sig": "4/4", "pattern": "q e e q q e e q", "bpm": 100, "label": "选型测试节奏型", "label_en": "Selection-test rhythm", "hint": "浏览器合成示意；同题小测固定节奏型、速度与结尾，模型间才具可比性。", "hint_en": "Browser-synthesised illustration; fix rhythm, tempo and ending across models so the comparison is fair."}
+```
+
 :::
 
 ::: en
@@ -266,5 +274,13 @@ Measured data still to fill:
 Next, upgrade "I feel it is better" to an auditable same-brief blind test: hide brand bias, fix parameters, score and reach a credible conclusion.
 
 Back to [the catalogue](../lab-index/); previous: [Lesson 9 · Mixing, Mastering and Delivery](../lab-l09-mix-master-delivery/).
+
+## Rhythm basis for model selection
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "rhythm", "sig": "4/4", "pattern": "q e e q q e e q", "bpm": 100, "label": "选型测试节奏型", "label_en": "Selection-test rhythm", "hint": "浏览器合成示意；同题小测固定节奏型、速度与结尾，模型间才具可比性。", "hint_en": "Browser-synthesised illustration; fix rhythm, tempo and ending across models so the comparison is fair."}
+```
 
 :::

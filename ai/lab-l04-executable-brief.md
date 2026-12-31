@@ -214,6 +214,14 @@ source_level: B
 
 返回[栏目目录](../lab-index/)；上一课：[第 3 课 · 本地与云端混合工作流](../lab-l03-hybrid-local-cloud/)。
 
+## 可执行 brief 的节奏密度
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "rhythm", "sig": "4/4", "pattern": "q q e e q q e e", "bpm": 92, "label": "平稳转密的节奏型", "label_en": "Steady-to-dense rhythm", "hint": "浏览器合成示意；把主歌与副歌的密度差写进 brief，比只写“有起伏”更可验收。", "hint_en": "Browser-synthesised illustration; write verse/chorus density into the brief instead of vague adjectives."}
+```
+
 :::
 
 ::: en
@@ -407,5 +415,13 @@ Write `BRIEF-v01.md` for your 15–60 second project:
 Next, generate from the brief: what text-to-music, reference audio, continuation and local inpainting each solve, and the input limits of common models.
 
 Back to [the catalogue](../lab-index/); previous: [Lesson 3 · Hybrid Local and Cloud Workflows](../lab-l03-hybrid-local-cloud/).
+
+## Rhythm density in an executable brief
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "rhythm", "sig": "4/4", "pattern": "q q e e q q e e", "bpm": 92, "label": "平稳转密的节奏型", "label_en": "Steady-to-dense rhythm", "hint": "浏览器合成示意；把主歌与副歌的密度差写进 brief，比只写“有起伏”更可验收。", "hint_en": "Browser-synthesised illustration; write verse/chorus density into the brief instead of vague adjectives."}
+```
 
 :::

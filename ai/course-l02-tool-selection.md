@@ -94,6 +94,13 @@ source_level: B
 
 [← 上一课：第 1 课 · AI 做音乐是什么](../course-l01-what-ai-music-is/) · [📋 课程目录](../course-index/) · [下一课：第 3 课 · 主流模型巡礼 →](../course-l03-model-families/)
 
+## 选型五步的最小节奏测试
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "rhythm", "sig": "4/4", "pattern": "q q e e q q e e", "bpm": 96, "label": "最小选型节奏", "label_en": "Minimum selection rhythm", "hint": "浏览器合成示意；用同一段节奏测试候选工具的结构、导出与可控性。", "hint_en": "Browser-synthesised illustration; test structure, export and control of candidate tools with the same rhythm."}
+```
 
 :::
 
@@ -169,5 +176,12 @@ You pass if you can do three things: ① state the order of the five-step method
 
 [← Previous: Lesson 1 · What AI Music Is](../course-l01-what-ai-music-is/) · [📋 Catalogue](../course-index/) · [Next: Lesson 3 · Mainstream Model Tour →](../course-l03-model-families/)
 
+## Minimum rhythm test for tool selection
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "rhythm", "sig": "4/4", "pattern": "q q e e q q e e", "bpm": 96, "label": "最小选型节奏", "label_en": "Minimum selection rhythm", "hint": "浏览器合成示意；用同一段节奏测试候选工具的结构、导出与可控性。", "hint_en": "Browser-synthesised illustration; test structure, export and control of candidate tools with the same rhythm."}
+```
 
 :::

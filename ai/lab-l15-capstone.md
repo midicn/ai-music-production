@@ -151,6 +151,14 @@ midicn-capstone-<yourname>/
 
 恭喜你完成 AI 音乐实验室 16 课。回到[栏目目录](../lab-index/)可以按任何一课复习；想重新跑一遍本地环境，从[第 0 课](../lab-l00-start-here/)或[第 1 课](../lab-l01-first-local-model/)开始。
 
+## 毕业项目的和声收束
+
+以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+
+```audiolab
+{"type": "progression", "key": "C4", "degrees": ["I", "IV", "V", "I"], "beat": 0.9, "label": "C 大调 I–IV–V–I 收束", "label_en": "C major I–IV–V–I cadence", "hint": "浏览器合成示意；用最清楚的正格收束作为项目终点参照，再检查成品是否真正回到主和弦。", "hint_en": "Browser-synthesised illustration; use a clear authentic cadence as the endpoint reference and check the final returns home."}
+```
+
 :::
 
 ::: en
@@ -279,5 +287,13 @@ Afterwards, write useful versions, timings, VRAM and pitfalls back into your `MO
 - [ ] I fabricated no data/sources and delivered across no rights red line.
 
 Congratulations on finishing all 16 lessons of AI Music Lab. Return to [the catalogue](../lab-index/) to review any lesson; to rerun the local setup, start from [Lesson 0](../lab-l00-start-here/) or [Lesson 1](../lab-l01-first-local-model/).
+
+## Capstone harmonic closure
+
+This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
+
+```audiolab
+{"type": "progression", "key": "C4", "degrees": ["I", "IV", "V", "I"], "beat": 0.9, "label": "C 大调 I–IV–V–I 收束", "label_en": "C major I–IV–V–I cadence", "hint": "浏览器合成示意；用最清楚的正格收束作为项目终点参照，再检查成品是否真正回到主和弦。", "hint_en": "Browser-synthesised illustration; use a clear authentic cadence as the endpoint reference and check the final returns home."}
+```
 
 :::
