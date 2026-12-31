@@ -6,7 +6,7 @@ title: "客户改稿与版本管理"
 title_en: "Client Revisions and Version Control"
 summary: "每轮改稿锁定为可回退版本，确认只认书面签收"
 summary_en: "Lock each revision into a reversible version; only written sign-off closes a round."
-level: "core"
+level: standard
 tags: ["改稿", "版本", "客户", "签收"]
 tags_en: ["revision", "version", "client", "sign-off"]
 alias: ["客户改稿", "版本管理", "revision control"]

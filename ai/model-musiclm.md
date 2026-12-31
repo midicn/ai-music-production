@@ -6,7 +6,7 @@ title: "MusicLM 研究线"
 title_en: "The MusicLM Research Line"
 summary: "从音频续写到文本生成音乐的研究脉络，方法与限制比产品更有用。"
 summary_en: "A research line from audio continuation to text-to-music, where the method and its limits matter more than any product."
-level: "core"
+level: standard
 tags: ["模型档案", "研究", "生成模型", "音频", "论文"]
 tags_en: ["model profile", "research", "generative model", "audio", "paper"]
 alias: ["MusicLM", "AudioLM", "MusicFX", "谷歌音乐生成", "研究模型"]

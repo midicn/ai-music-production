@@ -6,7 +6,7 @@ title: "短片配乐"
 title_en: "Scoring a Short Film"
 summary: "先有 cue 表再写音乐，留白与对白位置决定成败"
 summary_en: "A cue sheet comes before the music; silence and dialogue placement decide the result."
-level: "core"
+level: standard
 tags: ["短片", "配乐", "对白", "时间码"]
 tags_en: ["short film", "scoring", "dialogue", "timecode"]
 alias: ["短片配乐", "电影配乐", "short film score"]

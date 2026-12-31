@@ -6,7 +6,7 @@ title: "AI 空间音频"
 title_en: "AI Spatial Audio"
 summary: "把空间定位拆成可设置与可监听的线索，按规格验收而非听感猜测。"
 summary_en: "Break spatial audio into settable, monitorable cues and verify against a spec instead of a vibe."
-level: "core"
+level: standard
 tags: ["空间音频", "定位", "双耳", "验收"]
 tags_en: ["spatial audio", "positioning", "binaural", "acceptance"]
 alias: ["AI 空间音频", "空间定位音效", "spatial audio AI"]

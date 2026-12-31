@@ -6,7 +6,7 @@ title: "分轨命名规范"
 title_en: "Stem Naming"
 summary: "三套名字要能互相对上，而不是各自好看"
 summary_en: "Three naming schemes have to map onto each other"
-level: "core"
+level: standard
 tags: ["分轨", "命名", "交付", "DAW"]
 tags_en: ["stems", "naming", "delivery", "DAW"]
 alias: ["分轨命名", "文件命名", "stem naming"]

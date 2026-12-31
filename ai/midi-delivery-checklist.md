@@ -2,7 +2,7 @@
 id: "midi-delivery-checklist"
 site: "ai"
 cat: "C"
-level: "core"
+level: standard
 order: 210
 tags: ["MIDI", "交付", "工作表"]
 tags_en: ["MIDI", "delivery", "worksheet"]

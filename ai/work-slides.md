@@ -6,7 +6,7 @@ title: "给演示文稿配乐"
 title_en: "Music for Presentations"
 summary: "音乐只负责开场、换段和收尾，歌词与长旋律都会分心"
 summary_en: "Music only opens, bridges and closes; lyrics and long melodies pull attention away."
-level: "core"
+level: standard
 tags: ["演示文稿", "开场", "淡出", "无歌词"]
 tags_en: ["presentation", "opening", "fades", "instrumental"]
 alias: ["演示配乐", "PPT 配乐", "演讲音乐", "presentation music"]

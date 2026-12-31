@@ -6,7 +6,7 @@ title: "采样再创作"
 title_en: "A Sample Flip"
 summary: "先查许可再切片，采样包与老唱片是两套规则"
 summary_en: "Clear the sample before chopping; packs and old records follow different rules."
-level: "core"
+level: standard
 tags: ["采样", "切片", "授权", "编曲"]
 tags_en: ["sampling", "chopping", "clearance", "beatmaking"]
 alias: ["采样再创作", "采样翻转", "sample flip", "切片"]

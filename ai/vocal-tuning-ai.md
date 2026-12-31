@@ -6,7 +6,7 @@ title: "人声修音"
 title_en: "Tuning Vocals"
 summary: "修音修的是音高与时间，修过头先丢颤音，再丢人味"
 summary_en: "Tuning corrects pitch and timing; overdone, it removes vibrato first and humanity second."
-level: "core"
+level: standard
 tags: ["修音", "音高", "颤音", "时间"]
 tags_en: ["tuning", "pitch", "vibrato", "timing"]
 alias: ["修音", "音准修正", "pitch correction"]

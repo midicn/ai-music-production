@@ -6,7 +6,7 @@ title: "Stable Audio"
 title_en: "Stable Audio"
 summary: "涵盖音乐、音效与编辑的模型系列；输入、时长和部署方式按具体版本核对。"
 summary_en: "A family for music, effects and editing; verify input, duration and deployment for the specific version."
-level: "core"
+level: standard
 tags: ["模型档案", "文本生成", "器乐", "音效"]
 tags_en: ["model profile", "text to music", "instrumental", "sound design"]
 alias: ["Stable Audio", "稳定音频", "器乐生成"]

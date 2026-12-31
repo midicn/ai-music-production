@@ -6,7 +6,7 @@ title: "分轨分离工具"
 title_en: "Stem Separation Tools"
 summary: "从混音里拆出人声、鼓、贝斯，是二次创作与学习的入口，也是残渣的来源。"
 summary_en: "Pulling vocals, drums and bass out of a mix opens up rework and study, and leaves residue behind."
-level: "core"
+level: standard
 tags: ["分轨", "分离", "采样", "二次创作"]
 tags_en: ["stem separation", "source separation", "sampling", "rework"]
 alias: ["分轨分离", "人声分离", "拆轨", "stem separation"]

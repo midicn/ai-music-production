@@ -6,7 +6,7 @@ title: "母带处理"
 title_en: "Mastering AI-Generated Material"
 summary: "自动母带能修电平和亮度，判断不了结构、呼吸与取舍"
 summary_en: "Automated mastering fixes level and brightness but cannot judge structure, breathing or intent."
-level: "core"
+level: standard
 tags: ["母带", "自动母带", "余量", "人工检查"]
 tags_en: ["mastering", "automated mastering", "headroom", "human checks"]
 alias: ["AI 母带", "自动母带", "automated mastering"]

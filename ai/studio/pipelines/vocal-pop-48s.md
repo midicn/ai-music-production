@@ -6,7 +6,7 @@ title: "示范管线 vocal-pop-48s：华语人声流行 48 秒 12 镜"
 title_en: "Pipeline vocal-pop-48s: Mandarin vocal pop in 48 seconds and 12 shots"
 summary: "以 1-01 为例，逐槽写明三个本地模型与视觉、ASR、合成工具及七步输入输出。"
 summary_en: "Using theme 1-01, name three local music models plus visual, video, ASR and muxing slots, and walk seven steps with inputs and outputs."
-level: "core"
+level: core
 tags: ["AI音乐工坊", "示范管线", "vocal-pop-48s", "人声流行", "模型槽位"]
 tags_en: ["ai music studio", "demo pipeline", "vocal-pop-48s", "vocal pop", "model slots"]
 alias: ["vocal-pop-48s", "人声流行管线", "华语流行 48 秒管线"]

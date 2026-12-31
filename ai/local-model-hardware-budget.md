@@ -6,7 +6,7 @@ title: "本地模型硬件预算"
 title_en: "Hardware Budget for Local Models"
 summary: "把显存、磁盘、算力、电力和运维放进同一周期，再与云服务成本对照。"
 summary_en: "Put VRAM, disk, compute, power and upkeep on one time basis, then compare with cloud service cost."
-level: "core"
+level: standard
 tags: ["本地模型", "硬件", "预算", "显存", "运维"]
 tags_en: ["local models", "hardware", "budget", "VRAM", "upkeep"]
 alias: ["显卡预算", "本地部署成本", "hardware budget"]

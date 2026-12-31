@@ -6,7 +6,7 @@ title: "一个关卡的音频层"
 title_en: "Audio Layers for One Game Level"
 summary: "把循环、分层与状态切换做成引擎里可复验的九件资产"
 summary_en: "Nine runtime assets for one level, with loops, layers and states a tester can reproduce in the engine."
-level: "core"
+level: standard
 tags: ["游戏音频", "循环", "分层", "状态切换"]
 tags_en: ["game audio", "loop", "layers", "state switching"]
 alias: ["关卡音频", "游戏音频层", "中间件事件", "game audio layers"]

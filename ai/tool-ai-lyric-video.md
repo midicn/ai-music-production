@@ -6,7 +6,7 @@ title: "歌词视频工具"
 title_en: "Lyric Video Tools"
 summary: "歌词视频先赢在对齐，再谈模板；词曲与录音授权要分开清。"
 summary_en: "Lyric videos are won on sync before templates, and words and recordings clear separately."
-level: "core"
+level: standard
 tags: ["歌词视频", "字幕", "同步", "授权"]
 tags_en: ["lyric video", "subtitles", "sync", "licensing"]
 alias: ["歌词字幕", "动态歌词", "卡拉 OK 视频"]

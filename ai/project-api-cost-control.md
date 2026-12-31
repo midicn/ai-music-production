@@ -6,7 +6,7 @@ title: "API 成本与返工控制"
 title_en: "API Cost and Rework Control"
 summary: "把返工和八类成本记进同一本账，交付前可复算"
 summary_en: "Put rework and eight cost buckets into one ledger that a third party can recompute before delivery."
-level: "core"
+level: core
 tags: ["成本", "返工", "API", "验收"]
 tags_en: ["cost", "rework", "API", "acceptance"]
 alias: ["API 成本", "返工控制", "成本核算", "api cost control"]

@@ -6,7 +6,7 @@ title: "人声 Demo 选型"
 title_en: "Choosing a Tool for a Vocal Demo"
 summary: "嗓子是自己的、借来的还是合成的，决定人声 Demo 走哪条路线。"
 summary_en: "Whether the voice is yours, borrowed or synthesized decides the whole route for a vocal demo."
-level: "core"
+level: standard
 tags: ["选型", "人声", "演唱", "Demo"]
 tags_en: ["selection", "vocals", "singing", "demo"]
 alias: ["人声选型", "演唱工具", "vocal demo"]

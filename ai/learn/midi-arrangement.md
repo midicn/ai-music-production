@@ -6,7 +6,7 @@ title: "MIDI 编曲路径"
 title_en: "MIDI Arrangement Path"
 summary: "从编曲意图到 MIDI 候选、声部节奏与音色，交付可改可演奏的工程。"
 summary_en: "Turn an arrangement brief into editable MIDI candidates, voices, groove and sound choices, then deliver a playable session."
-level: "core"
+level: core
 tags: ["学习路径", "MIDI", "编曲", "和声", "DAW"]
 tags_en: ["learning path", "MIDI", "arrangement", "harmony", "DAW"]
 alias: ["MIDI 编曲学习路径", "MIDI 编排", "符号编曲", "midi arrangement path"]

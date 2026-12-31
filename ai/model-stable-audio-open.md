@@ -6,7 +6,7 @@ title: "Stable Audio Open"
 title_en: "Stable Audio Open"
 summary: "开放权重的音效与循环模型，四十七秒，商用有门槛。"
 summary_en: "Open-weight audio for effects and loops, forty-seven seconds, with a commercial threshold."
-level: "core"
+level: core
 tags: ["模型档案", "开放权重", "音效", "本地部署"]
 tags_en: ["model profile", "open weights", "sound design", "local deployment"]
 alias: ["Stable Audio Open", "SAO", "稳定音频开放版"]

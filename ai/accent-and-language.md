@@ -6,7 +6,7 @@ title: "口音与语言"
 title_en: "Accent and Language"
 summary: "合成人声先过语种关，口音是重音与音素的位移，不是音色开关"
 summary_en: "Accent is a shift in stress and phonemes, not a timbre preset; settle language coverage before tone."
-level: "core"
+level: standard
 tags: ["口音", "语种", "可懂度", "发音"]
 tags_en: ["accent", "language", "intelligibility", "pronunciation"]
 alias: ["合成口音", "多语种人声", "accent"]

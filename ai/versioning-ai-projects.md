@@ -6,7 +6,7 @@ title: "版本管理"
 title_en: "Versioning AI Projects"
 summary: "版本不只是一个文件，而是提示词、种子与后期的组合"
 summary_en: "A version is a prompt, a seed and a set of edits, not just an audio file."
-level: "core"
+level: standard
 tags: ["版本", "命名", "种子", "归档"]
 tags_en: ["versioning", "naming", "seeds", "archive"]
 alias: ["版本管理", "版本命名", "version control"]

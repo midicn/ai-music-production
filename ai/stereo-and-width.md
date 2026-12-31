@@ -6,7 +6,7 @@ title: "声场与宽度"
 title_en: "Stereo Field and Width"
 summary: "宽度不等于深度，生成的混响撑开的声场要先过单声道这一关。"
 summary_en: "Width is not depth, and a field widened by generated reverb has to survive the mono sum first."
-level: "core"
+level: standard
 tags: ["声场", "宽度", "单声道", "相位"]
 tags_en: ["stereo field", "width", "mono", "phase"]
 alias: ["立体声", "宽度", "stereo width"]

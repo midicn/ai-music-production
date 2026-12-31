@@ -6,7 +6,7 @@ title: "Google MusicFX / Lyria 系"
 title_en: "Google MusicFX / Lyria"
 summary: "按具体入口与 Lyria 版本核对人声、时长和导出。"
 summary_en: "Distinguish early MusicFX from current Lyria versions when checking vocals, length and controls."
-level: "core"
+level: standard
 tags: ["模型档案", "音乐生成", "Lyria", "版本选型"]
 tags_en: ["model profile", "music generation", "Lyria", "version selection"]
 alias: ["MusicFX", "Lyria", "Google 音乐生成"]

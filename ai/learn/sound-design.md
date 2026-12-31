@@ -6,7 +6,7 @@ title: "声音设计与音效路径"
 title_en: "Sound Design and SFX Path"
 summary: "从任务单、生成、分离编辑到验收与交付，把 AI 音效做成可维护资产。"
 summary_en: "Move from brief and generation through separation, editing, acceptance and delivery to build maintainable AI sound assets."
-level: "core"
+level: standard
 tags: ["学习路径", "声音设计", "音效", "验收", "交付"]
 tags_en: ["learning path", "sound design", "SFX", "acceptance", "delivery"]
 alias: ["声音设计路径", "音效学习路径", "sound design path"]

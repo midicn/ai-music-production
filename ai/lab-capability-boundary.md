@@ -6,7 +6,7 @@ title: "能力边界判别实验"
 title_en: "Capability Boundary Lab"
 summary: "固定交付物，一次只改一条边界条件，用导出证据判断该不该走生成路线。"
 summary_en: "Fix the brief, change one boundary condition at a time, and use export evidence to decide whether generation is the right route."
-level: "core"
+level: standard
 tags: ["能力边界", "单变量", "对照", "实测", "选型"]
 tags_en: ["capability boundary", "one variable", "controlled test", "measurement", "selection"]
 alias: ["能力边界实测", "边界判别实验", "capability boundary lab"]

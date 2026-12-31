@@ -6,7 +6,7 @@ title: "分轨级编辑"
 title_en: "Stem-Level Editing"
 summary: "分轨不是干净的分轨，改动一条之前先想清楚总和会怎样"
 summary_en: "Separated stems are approximations, so every change to one is a change to the sum."
-level: "core"
+level: standard
 tags: ["分轨", "分离", "平衡", "串音"]
 tags_en: ["stems", "separation", "balance", "bleed"]
 alias: ["分轨处理", "stem 编辑", "stem editing"]

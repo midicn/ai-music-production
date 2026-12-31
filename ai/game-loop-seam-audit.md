@@ -6,7 +6,7 @@ title: "游戏循环接缝审计"
 title_en: "Game Loop Seam Audit"
 summary: "以单变量协议审计循环接缝，定位尾音、节奏与电平断点。"
 summary_en: "Audit loop seams with a one-variable protocol to locate tail, rhythm and level breaks."
-level: "core"
+level: standard
 tags: ["游戏音频", "循环", "接缝", "单变量", "审计"]
 tags_en: ["game audio", "loop", "seam", "one variable", "audit"]
 alias: ["循环接缝", "接缝审计", "loop seam audit"]

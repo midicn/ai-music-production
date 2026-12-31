@@ -6,7 +6,7 @@ title: "互动对白与音乐"
 title_en: "Interactive Dialogue and Music"
 summary: "对白在说，音乐就得让；状态切换要落在设计好的接缝上。"
 summary_en: "When dialogue speaks, music yields; state changes must land on seams you designed."
-level: "core"
+level: standard
 tags: ["互动对白", "ducking", "状态切换", "游戏音频"]
 tags_en: ["interactive dialogue", "ducking", "state changes", "game audio"]
 alias: ["对白优先", "动态混音", "dialogue ducking"]

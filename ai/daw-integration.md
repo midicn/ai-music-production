@@ -6,7 +6,7 @@ title: "AI 与 DAW 集成"
 title_en: "AI Inside the DAW"
 summary: "按实际导出文件选择编辑方式，并核对起点、自动拉伸与工程依赖。"
 summary_en: "Choose editing methods from actual exports and check alignment, warping and dependencies."
-level: "core"
+level: standard
 tags: ["DAW", "集成", "工作流", "导出"]
 tags_en: ["DAW", "integration", "workflow", "export"]
 alias: ["DAW 集成", "插件", "生成工具接入"]

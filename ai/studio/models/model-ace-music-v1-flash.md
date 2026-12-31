@@ -6,7 +6,7 @@ title: "ACE Music V1 Flash INT8：快而省，但公开下载先挂起"
 title_en: "ACE Music V1 Flash INT8: fast and light, but public downloads wait for review"
 summary: "INT8权重6.44GiB、均分33.7秒；营收与服务化双门槛，十首仅可试听。"
 summary_en: "INT8 weights at 6.44 GiB, 33.7 seconds per track, revenue and serving thresholds, and ten preview-only pending tracks."
-level: "core"
+level: standard
 tags: ["AI音乐工坊", "模型图鉴", "ACE Music", "INT8", "pending_review"]
 tags_en: ["ai music studio", "model profile", "ACE Music", "INT8", "pending_review"]
 alias: ["ACE Music V1 Flash", "ACE Music V1 Flash INT8", "ace-music-v1-flash"]

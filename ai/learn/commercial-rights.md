@@ -6,7 +6,7 @@ title: "商业交付与权利"
 title_en: "Commercial Delivery and Rights"
 summary: "从用途、授权链、合同、披露到交付、归档与争议处理。"
 summary_en: "Move from purpose and rights chain through contracts, disclosure, delivery, archiving and disputes."
-level: "core"
+level: core
 tags: ["学习路径", "商业", "版权", "合同", "交付"]
 tags_en: ["learning path", "commercial", "copyright", "contract", "delivery"]
 alias: ["商业交付路径", "AI 音乐权利", "commercial rights path"]

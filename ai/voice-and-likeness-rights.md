@@ -6,7 +6,7 @@ title: "声音与肖像权"
 title_en: "Voice and Likeness Rights"
 summary: "声音能指向具体的人，用之前先拿到能拿出来的同意"
 summary_en: "A voice points to a specific person; get consent you can show before using it"
-level: "core"
+level: core
 tags: ["声音权", "肖像", "同意", "合成"]
 tags_en: ["voice rights", "likeness", "consent", "synthesis"]
 alias: ["声音权", "肖像权", "voice rights"]

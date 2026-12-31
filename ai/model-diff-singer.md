@@ -6,7 +6,7 @@ title: "DiffSinger 开源歌声合成"
 title_en: "DiffSinger"
 summary: "本地歌声合成体系；现成声库可推理，自建声库另需录音标注。"
 summary_en: "A local singing-synthesis system: existing voices infer, custom voices need recordings and labels."
-level: "core"
+level: standard
 tags: ["模型档案", "开源", "歌声合成", "本地部署"]
 tags_en: ["model profile", "open source", "singing synthesis", "local"]
 alias: ["DiffSinger", "开源歌声合成", "扩散歌声合成"]

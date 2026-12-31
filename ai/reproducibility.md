@@ -6,7 +6,7 @@ title: "可复现"
 title_en: "Reproducibility"
 summary: "能复现的是流程与决策，不是波形"
 summary_en: "What reproduces is the process and the decisions, not the waveform."
-level: "core"
+level: standard
 tags: ["复现", "种子", "模型版本", "配方"]
 tags_en: ["reproducibility", "seeds", "model version", "recipe"]
 alias: ["可复现", "复现测试", "reproducibility"]

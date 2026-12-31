@@ -6,7 +6,7 @@ title: "品牌音效"
 title_en: "A Brand Sonic Logo"
 summary: "三到五秒要能记住，还要在手机外放上站得住"
 summary_en: "Three to five seconds must be memorable and still work on a phone speaker."
-level: "core"
+level: standard
 tags: ["品牌", "音效", "广告歌", "买断"]
 tags_en: ["brand", "sonic logo", "jingle", "buyout"]
 alias: ["品牌音效", "声音标识", "sonic logo", "广告歌"]

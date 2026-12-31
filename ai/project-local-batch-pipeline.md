@@ -6,7 +6,7 @@ title: "本地批量生成流水线"
 title_en: "Local Batch Generation Pipeline"
 summary: "本地批量流水线：任务协议、可替换节点、版本缓存与可复核交付"
 summary_en: "A local batch pipeline: task protocol, swappable inference nodes, versioned caching and reproducible delivery."
-level: "core"
+level: standard
 tags: ["项目", "批量", "缓存", "本地"]
 tags_en: ["project", "batch", "cache", "local"]
 alias: ["批量生成", "本地流水线", "任务队列", "batch pipeline"]

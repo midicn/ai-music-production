@@ -6,7 +6,7 @@ title: "续写与接续"
 title_en: "Extending and Continuing"
 summary: "续写的难点不在第一个音，而在八小节之后往哪里去"
 summary_en: "Continuation rarely fails at the first note; it fails where the form has to decide what comes next."
-level: "core"
+level: standard
 tags: ["续写", "接续", "曲式", "动机"]
 tags_en: ["continuation", "extension", "form", "motif"]
 alias: ["继续生成", "往后接", "continuation"]

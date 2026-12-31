@@ -6,7 +6,7 @@ title: "评测与验收路径"
 title_en: "Evaluation and Acceptance Path"
 summary: "用硬门、盲听和四维量表做验收，任何一项低分都不能被平均分抵消。"
 summary_en: "Use hard gates, blind listening and a four-dimension rubric so no low score is hidden by an average."
-level: "core"
+level: standard
 tags: ["学习路径", "评测", "验收", "盲听", "量表"]
 tags_en: ["learning path", "evaluation", "acceptance", "blind listening", "rubric"]
 alias: ["评测路径", "验收学习路径", "evaluation path"]

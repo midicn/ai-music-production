@@ -6,7 +6,7 @@ title: "本地实战管线"
 title_en: "Local Production Pipelines"
 summary: "一页一支作品：公开本地做音乐MV的选型、步骤、耗时、许可与复现"
 summary_en: "One page per piece: the model choices, steps, timings, licences and reproduction of a local music-video pipeline."
-level: "core"
+level: standard
 tags: ["管线", "实战", "案例", "本地模型"]
 tags_en: ["pipeline", "case study", "local models", "production"]
 alias: ["管线实战", "实战管线", "pipeline 专栏", "案例库"]

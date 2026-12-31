@@ -6,7 +6,7 @@ title: 工具更替与锁定
 title_en: Tool Churn and Lock-in
 summary: 按实际导出能力存档文件、参数与条款，并做一次脱离原平台的回放检查。
 summary_en: Archive the files, settings and terms a service actually exports, then check playback without that platform.
-level: "core"
+level: standard
 tags: [工具更替, 锁定, 存档, 迁移]
 tags_en: [tool churn, lock-in, archiving, migration]
 alias: [工具更替, 平台锁定, lock-in, 迁移]

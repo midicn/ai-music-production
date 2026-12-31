@@ -6,7 +6,7 @@ title: "训练数据与同意"
 title_en: "Training Data and Consent"
 summary: "模型学过什么，决定你能拿它做什么，也决定谁本该被问过"
 summary_en: "What a model learned shapes what you can do with it, and who should have been asked"
-level: "core"
+level: standard
 tags: ["训练数据", "同意", "数据来源", "采购"]
 tags_en: ["training data", "consent", "provenance", "procurement"]
 alias: ["训练数据", "数据来源", "training data"]

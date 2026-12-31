@@ -6,7 +6,7 @@ title: "影视音频交付格式"
 title_en: "Film Audio Delivery Formats"
 summary: "按用途对照成品、分轨、工程与归档格式，先问清对方要做什么再导出。"
 summary_en: "Compare master, stems, session and archive formats by purpose; ask what the recipient will do before exporting."
-level: "core"
+level: standard
 tags: ["影视音频", "交付格式", "分轨", "归档", "验收"]
 tags_en: ["film audio", "delivery formats", "stems", "archiving", "acceptance"]
 alias: ["影视音频格式", "分轨交付", "film delivery formats"]

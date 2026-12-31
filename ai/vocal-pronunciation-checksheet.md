@@ -2,7 +2,7 @@
 id: "vocal-pronunciation-checksheet"
 site: "ai"
 cat: "E"
-level: "core"
+level: standard
 order: 207
 tags: ["制作流程", "工作表", "人声", "咬字", "换气"]
 tags_en: ["production", "worksheet", "vocals", "diction", "breath"]

@@ -6,7 +6,7 @@ title: "多语言版本"
 title_en: "Multilingual Versions"
 summary: "共用一版伴奏，按音节改写歌词，逐语言过母语者"
 summary_en: "One backing track, lyrics rewritten to the melody, and a native check per language."
-level: "core"
+level: standard
 tags: ["本地化", "歌词", "人声", "对齐"]
 tags_en: ["localisation", "lyrics", "vocals", "alignment"]
 alias: ["多语言版本", "本地化", "外语版", "multilingual"]

@@ -6,7 +6,7 @@ title: "分轨相加核对"
 title_en: "Stem Sum Check"
 summary: "用相加残差检验分轨是否齐全、对齐且未被错误处理。"
 summary_en: "Use the summation residual to check whether stems are complete, aligned and free of processing errors."
-level: "core"
+level: standard
 tags: ["实测", "分轨", "相加核对", "相位", "交付"]
 tags_en: ["lab test", "stems", "sum check", "phase", "delivery"]
 alias: ["分轨相加", "分轨核对实测", "stem sum check"]

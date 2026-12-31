@@ -6,7 +6,7 @@ title: "提示模板"
 title_en: "Prompt Templates"
 summary: "把反复验证有效的提示存成模板，换素材时只改变量。"
 summary_en: "Save prompts that repeatedly work as templates and change only the variables per job."
-level: "core"
+level: core
 tags: ["模板", "提示", "复用", "效率"]
 tags_en: ["template", "prompt", "reuse", "efficiency"]
 alias: ["提示模板", "模板化", "prompt template"]

@@ -6,7 +6,7 @@ title: "影视与短视频配乐"
 title_en: "Scoring Film and Short Video"
 summary: "从 Brief、Cue 表到画面同步、口播避让、多版本剪裁与交付。"
 summary_en: "Move from brief and cue sheet through picture sync, narration clearance, cutdowns and delivery."
-level: "core"
+level: core
 tags: ["学习路径", "影视", "短视频", "Cue", "同步"]
 tags_en: ["learning path", "film", "short video", "cue", "sync"]
 alias: ["影视配乐路径", "短视频配乐", "film scoring path"]

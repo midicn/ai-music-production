@@ -6,7 +6,7 @@ title: "人声清晰度实测"
 title_en: "Vocal Intelligibility Test"
 summary: "去标识、等响度后让独立听者转写歌词，定位听不清的原因。"
 summary_en: "Level-match and de-identify takes, then ask independent listeners to transcribe lyrics and locate failures."
-level: "core"
+level: standard
 tags: ["实测", "人声", "清晰度", "盲听", "转写"]
 tags_en: ["lab test", "vocals", "intelligibility", "blind listening", "transcription"]
 alias: ["人声清晰度实测", "歌词听清测试", "vocal intelligibility"]

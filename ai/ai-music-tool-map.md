@@ -6,7 +6,7 @@ title: "工具地图"
 title_en: "A Map of the Tools"
 summary: "沿八阶段制作链定位工具，按输入输出与控制需求选型。"
 summary_en: "Map tools across eight production stages, then choose by input, output and control needs."
-level: "core"
+level: core
 tags: ["工具地图", "八阶段制作链", "工作流", "选型", "AI"]
 tags_en: ["tool map", "eight-stage workflow", "workflow", "selection", "AI"]
 alias: ["工具地图", "AI 工具", "八阶段制作链", "tool map"]

@@ -6,7 +6,7 @@ title: "01《山风跑过的地方》管线全记录"
 title_en: "01 · Where the Mountain Wind Runs: Full Pipeline Record"
 summary: "111 秒纯风景 MV 的本地管线：横评选型、8 阶段耗时、逐帧合成与许可边界"
 summary_en: "How a 111-second landscape MV was built locally: model selection, eight stages, timings, QC, assembly and licences."
-level: "core"
+level: core
 tags: ["管线实战", "MV", "本地模型", "案例", "山风跑过的地方"]
 tags_en: ["pipeline", "music video", "local models", "case study", "landscape folk"]
 alias: ["山风跑过的地方", "山风 MV 管线", "shanfeng pipeline", "01-shanfeng-mv"]

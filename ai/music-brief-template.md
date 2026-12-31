@@ -2,7 +2,7 @@
 id: "music-brief-template"
 site: "ai"
 cat: "B"
-level: "core"
+level: core
 order: 200
 tags: ["制作流程", "工作表"]
 tags_en: ["production", "worksheet"]

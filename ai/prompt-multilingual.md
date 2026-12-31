@@ -6,7 +6,7 @@ title: "多语言提示"
 title_en: "Prompting Across Languages"
 summary: "换语言不只是换字幕，声调、重音与音节数都会改变结果。"
 summary_en: "Changing language changes tone, stress and syllable count, not just the words on the screen."
-level: "core"
+level: core
 tags: ["多语言", "提示词", "声调", "重音"]
 tags_en: ["multilingual", "prompting", "tone", "stress"]
 alias: ["多语言提示", "中英提示", "multilingual prompting"]

@@ -6,7 +6,7 @@ title: "参考响度对齐"
 title_en: "Matching Reference Loudness"
 summary: "先对齐参考响度再听音质，把音量偏见挡在判断之外"
 summary_en: "Match reference loudness before judging sound, so volume bias stays out of the decision."
-level: "core"
+level: core
 tags: ["参考曲", "响度", "电平匹配", "比较"]
 tags_en: ["reference", "loudness", "level matching", "comparison"]
 alias: ["响度对齐", "参考对齐", "reference loudness"]

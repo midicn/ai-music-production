@@ -6,7 +6,7 @@ title: "作品集长期维护"
 title_en: "Long-term Portfolio Maintenance"
 summary: "作品集不是陈列柜，是一套能持续核验权利与可重开性的档案"
 summary_en: "A portfolio is not a gallery: it is an archive whose rights and reopenability stay verifiable."
-level: "core"
+level: standard
 tags: ["作品集", "维护", "权利", "归档"]
 tags_en: ["portfolio", "maintenance", "rights", "archive"]
 alias: ["作品集", "长期维护", "portfolio upkeep"]

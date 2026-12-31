@@ -6,7 +6,7 @@ title: "AI 音乐入门 05：用第三方 API（BYOK）在线出歌"
 title_en: "AI Music 101, Lesson 05: generate with a third-party API (BYOK)"
 summary: "配乐卡填服务地址、模型名与 Key 测连接；不存 Key，生成后上传该通道。"
 summary_en: "Enter Base URL, model and key in the score card to test the connection; the browser stores no key; upload provider-generated audio to that channel."
-level: "core"
+level: standard
 tags: ["AI音乐工坊", "入门课程", "BYOK", "第三方 API", "CORS"]
 tags_en: ["ai music studio", "beginner course", "BYOK", "third-party API", "CORS"]
 alias: ["第三方 API", "BYOK", "API Key", "L05"]

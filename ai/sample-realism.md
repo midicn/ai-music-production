@@ -6,7 +6,7 @@ title: "让采样听起来真实"
 title_en: "Making Samples Sound Real"
 summary: "采样假在三处，每次一样、力度一样、连奏一样"
 summary_en: "Samples give themselves away in three places: every hit identical, every velocity equal, every join clean."
-level: "core"
+level: standard
 tags: ["采样", "轮替", "力度层", "连奏"]
 tags_en: ["samples", "round robin", "velocity layers", "legato"]
 alias: ["采样真实感", "人性化", "sample realism"]

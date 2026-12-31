@@ -6,7 +6,7 @@ title: "MiniMax Music 3：高分但慢，商用先读条件"
 title_en: "MiniMax Music 3: top scores, slow runs, conditional commercial use"
 summary: "均分44.0、自动首选最多；单首约108秒，年营收超2000万美元需另行授权。"
 summary_en: "Averages 44.0 with the most automated picks, about 108 seconds per track, and a licence needed above USD 20 million revenue."
-level: "core"
+level: standard
 tags: ["AI音乐工坊", "模型图鉴", "MiniMax Music 3", "社区许可", "本地模型"]
 tags_en: ["ai music studio", "model profile", "MiniMax Music 3", "community licence", "local model"]
 alias: ["MiniMax Music 3", "MiniMax-Music3", "minimax-music-3"]

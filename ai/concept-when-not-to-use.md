@@ -6,7 +6,7 @@ title: "何时不该用 AI"
 title_en: "When Not to Use AI"
 summary: "不用 AI 是控制面选择：硬约束不满足就改用传统工具或人工流程。"
 summary_en: "Not using AI is a control-surface decision: when a hard constraint fails, switch to conventional tools or a human workflow."
-level: "core"
+level: standard
 tags: ["能力边界", "控制面", "硬约束", "路线选择", "交互音频"]
 tags_en: ["capability boundary", "control surface", "hard constraint", "route selection", "interactive audio"]
 alias: ["何时不用 AI", "不用 AI 的判断", "when not to use AI", "AI 边界"]

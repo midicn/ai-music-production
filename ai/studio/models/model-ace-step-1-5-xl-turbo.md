@@ -6,7 +6,7 @@ title: "ACE-Step 1.5 XL Turbo：batch-01 的人声主力"
 title_en: "ACE-Step 1.5 XL Turbo: the vocal workhorse of batch-01"
 summary: "MIT 许可、48 kHz 输出；优势、边界与工作台四种用法。"
 summary_en: "MIT licence, native 48 kHz output: strengths, limits and four ways to use it in the workbench."
-level: "core"
+level: standard
 tags: ["AI音乐工坊", "模型图鉴", "ACE-Step", "MIT", "本地模型"]
 tags_en: ["ai music studio", "model profile", "ACE-Step", "MIT", "local model"]
 alias: ["ACE-Step 1.5 XL Turbo", "ACE-Step 1.5", "acestep-v15-xl-turbo"]

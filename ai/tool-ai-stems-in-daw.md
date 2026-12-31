@@ -6,7 +6,7 @@ title: "DAW 内分轨"
 title_en: "Stem Separation Inside the DAW"
 summary: "在工程里把成品拆成可单独处理的轨，先问分离痕迹会不会毁掉这一版。"
 summary_en: "Splitting a finished mix into separately treatable tracks inside the session starts with whether the artefacts ruin this version."
-level: "core"
+level: standard
 tags: ["分轨", "分离", "混音", "采样"]
 tags_en: ["stems", "separation", "mixing", "sampling"]
 alias: ["工程内分轨", "实时分离"]

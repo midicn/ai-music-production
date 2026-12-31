@@ -6,7 +6,7 @@ title: "何时不该用 AI"
 title_en: "When Not to Use AI"
 summary: "用六道闸门判断何时该换工具"
 summary_en: "Six gates for deciding when to choose another tool"
-level: "core"
+level: standard
 tags: ["判断", "录音", "版权", "伦理", "隐私", "交付"]
 tags_en: ["judgement", "recording", "copyright", "ethics", "privacy", "delivery"]
 alias: ["不该用 AI", "工具边界", "limits of AI", "when not to use AI"]

@@ -6,7 +6,7 @@ title: "人机混合演奏"
 title_en: "Hybrid Human and AI Performance"
 summary: "真人加生成声部，先定谁定拍，再用速度图对齐时间。"
 summary_en: "With a human performance plus generated parts, decide who owns the beat, then align time with a tempo map."
-level: "core"
+level: standard
 tags: ["人机协作", "时间", "律动", "演奏"]
 tags_en: ["human and AI", "timing", "groove", "performance"]
 alias: ["混合演奏", "人机合奏", "hybrid performance"]

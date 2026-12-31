@@ -6,7 +6,7 @@ title: "评测的四种权衡"
 title_en: "Four Evaluation Trade-offs"
 summary: "评测每次都在取舍，写清代价才能让结论可复核。"
 summary_en: "Every evaluation trades one virtue for another; name the cost so the verdict stays reviewable."
-level: "core"
+level: core
 tags: ["评测", "权衡", "盲听", "量表", "验收"]
 tags_en: ["evaluation", "trade-off", "blind listening", "rubric", "acceptance"]
 alias: ["四种权衡", "评测权衡", "evaluation tradeoffs", "评测取舍"]

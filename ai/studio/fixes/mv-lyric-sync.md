@@ -6,7 +6,7 @@ title: "修复记录：人声 MV 选曲漏唱与字幕不同步"
 title_en: "Fix log: wrong vocal pick and out-of-sync MV subtitles"
 summary: "4-01《走过的路》歌词不同步的根因、ASR 门禁、修复验证与未覆盖边界。"
 summary_en: "Root cause, ASR gate, fix and verification behind the lyric mismatch in 4-01, plus the open shot-level boundary."
-level: "core"
+level: standard
 tags: ["AI音乐工坊", "修复记录", "MV", "字幕同步", "歌词门禁"]
 tags_en: ["ai music studio", "fix log", "MV", "subtitle sync", "lyric gate"]
 alias: ["MV 歌词不同步", "走过的路 MV", "人声 MV 修复"]

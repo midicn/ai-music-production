@@ -6,7 +6,7 @@ title: "文件与分轨"
 title_en: "Files and Stems"
 summary: "交付包的目标不是给全，而是让对方能接着做"
 summary_en: "A delivery package exists so someone else can continue the work."
-level: "core"
+level: standard
 tags: ["分轨", "交付", "命名", "采样率"]
 tags_en: ["stems", "delivery", "naming", "sample rate"]
 order: 4

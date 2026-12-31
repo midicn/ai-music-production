@@ -6,7 +6,7 @@ title: "歌词辅助模型"
 title_en: "Lyric Assistants"
 summary: "按主题、韵脚和结构给候选，可唱性与语气仍要人来定。"
 summary_en: "It offers candidates by theme, rhyme and form; singability and tone remain a human call."
-level: "core"
+level: standard
 tags: ["模型档案", "歌词", "写作", "押韵", "语言模型"]
 tags_en: ["model profile", "lyrics", "writing", "rhyme", "language model"]
 alias: ["歌词生成", "写词", "AI 作词", "押韵工具", "lyric generator"]

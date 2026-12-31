@@ -6,7 +6,7 @@ title: "候选验收闸门"
 title_en: "Candidate Acceptance Gate"
 summary: "把四维打分变成可复核的交付闸门"
 summary_en: "Turn four-dimension scoring into a reproducible delivery gate."
-level: "core"
+level: standard
 tags: ["验收", "评估", "盲听", "权利"]
 tags_en: ["acceptance", "evaluation", "blind review", "rights"]
 alias: ["候选验收", "验收闸门", "acceptance gate"]

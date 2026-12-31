@@ -6,7 +6,7 @@ title: "游戏循环格式对照"
 title_en: "Game Loop Format Reference"
 summary: "对照循环、分层与状态切换等运行时音频形态的判据与适用边界。"
 summary_en: "Compare runtime audio options — loops, layers and state transitions — by criteria and fit boundaries."
-level: "core"
+level: standard
 tags: ["游戏音频", "循环", "状态切换", "中间件", "运行时"]
 tags_en: ["game audio", "loop", "state transition", "middleware", "runtime"]
 alias: ["游戏循环格式", "循环音频对照", "game loop formats"]

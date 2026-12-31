@@ -6,7 +6,7 @@ title: "退出、robots 与抓取"
 title_en: "Opt-Out, Robots and Crawling"
 summary: "robots 是请求不是锁，退出要落到合同与证据"
 summary_en: "robots.txt is a request, not a lock; opt out in writing and keep evidence"
-level: "core"
+level: standard
 tags: ["训练退出", "robots", "抓取", "授权边界"]
 tags_en: ["opt-out", "robots", "crawling", "licensing boundaries"]
 alias: ["训练退出", "robots.txt", "抓取限制"]

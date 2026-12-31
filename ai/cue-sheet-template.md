@@ -6,7 +6,7 @@ title: "配乐时间表：把画面事件写成音乐任务"
 title_en: "A Music Spotting Sheet"
 summary: "按时间码记录对白、转场与音乐进入退出，区分音乐需求表和版权cue sheet。"
 summary_en: "Log dialogue, transitions and music entries; distinguish a production spotting sheet from a rights cue sheet."
-level: "core"
+level: standard
 tags: ["制作流程", "工作表"]
 tags_en: ["production", "worksheet"]
 alias: ["配乐时间表：把画面事件写成音乐任务", "A Music Spotting Sheet"]

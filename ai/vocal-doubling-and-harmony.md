@@ -6,7 +6,7 @@ title: "叠录与和声"
 title_en: "Doubling and Harmony"
 summary: "叠录让一条人声变厚，堆到第三层就开始相位打架"
 summary_en: "Doubling thickens one voice, but a third copy starts fighting itself in phase."
-level: "core"
+level: standard
 tags: ["叠录", "和声", "相位", "声部"]
 tags_en: ["doubling", "harmony", "phase", "voice leading"]
 alias: ["叠唱", "人声和声", "vocal stacking"]

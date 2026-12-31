@@ -6,7 +6,7 @@ title: "来源凭证与 C2PA"
 title_en: "Provenance and Content Credentials"
 summary: "凭证记录谁声明文件怎样生成与修改，不证明版权或事实正确"
 summary_en: "Credentials record asserted creation and edit history, not copyright ownership or factual truth"
-level: "core"
+level: core
 tags: ["来源凭证", "C2PA", "生成标记", "元数据"]
 tags_en: ["provenance", "C2PA", "content credentials", "metadata"]
 alias: ["C2PA", "内容凭证", "provenance"]

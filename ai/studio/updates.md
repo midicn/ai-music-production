@@ -6,7 +6,7 @@ title: "AI 音乐工坊更新记录：batch-01 发布与双站融合"
 title_en: "AI Music Studio updates: batch-01 release and two-site integration"
 summary: "36曲与十主题、开放素材、Release校验、模型图鉴与课程上线、全站入口。"
 summary_en: "Batch-01's ten themes and 36 tracks, open assets and Release checks, model profiles, lessons, workbench fixes and site-wide entries."
-level: "core"
+level: core
 tags: ["AI音乐工坊", "更新记录", "batch-01", "发布", "双站"]
 tags_en: ["ai music studio", "changelog", "batch-01", "release", "two-site"]
 alias: ["更新记录", "updates", "版本记录"]

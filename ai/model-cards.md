@@ -6,7 +6,7 @@ title: "模型卡怎么读"
 title_en: "Reading a Model Card"
 summary: "先看限制与训练数据，再看分数是谁评的"
 summary_en: "Read the limitations and training data before the scores"
-level: "core"
+level: standard
 tags: ["模型卡", "训练数据", "评测口径", "能力边界"]
 tags_en: ["model cards", "training data", "evaluation", "limitations"]
 alias: ["模型卡", "model card", "模型说明"]

@@ -6,7 +6,7 @@ title: "影视 cue 选型"
 title_en: "Choosing a Tool for a Film Cue"
 summary: "画面先定落点，工具只决定你用什么去填这几个落点。"
 summary_en: "The picture sets the hit points; the tool only decides what you fill them with."
-level: "core"
+level: standard
 tags: ["选型", "影视配乐", "cue", "同步"]
 tags_en: ["selection", "film scoring", "cue", "sync"]
 alias: ["配乐选型", "影视音乐工具", "film cue"]

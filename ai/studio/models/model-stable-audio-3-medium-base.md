@@ -6,7 +6,7 @@ title: "Stable Audio 3 Medium Base：只做器乐的快速对照"
 title_en: "Stable Audio 3 Medium Base: the fast instrumental comparison"
 summary: "仅器乐；均分41.2、17.6秒最快；商用需注册标注Stability AI。"
 summary_en: "Instrumental only; six tracks average 41.2 in 17.6 seconds; commercial use needs registration and a Powered by Stability AI credit."
-level: "core"
+level: standard
 tags: ["AI音乐工坊", "模型图鉴", "Stable Audio 3", "器乐", "Stability AI"]
 tags_en: ["ai music studio", "model profile", "Stable Audio 3", "instrumental", "Stability AI"]
 alias: ["Stable Audio 3 Medium Base", "stable-audio-3-medium-base", "Stable Audio 3"]

@@ -6,7 +6,7 @@ title: "DiffRhythm"
 title_en: "DiffRhythm"
 summary: "十秒出整曲，快得能当草稿机，结构要自己盯。"
 summary_en: "A full song in seconds, fast enough as a sketch machine; watch the structure yourself."
-level: "core"
+level: standard
 tags: ["模型档案", "开源权重", "扩散模型", "整曲生成"]
 tags_en: ["model profile", "open weights", "diffusion", "full-song generation"]
 alias: ["DiffRhythm", "谛韵", "扩散整曲"]

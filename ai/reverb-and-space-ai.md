@@ -6,7 +6,7 @@ title: "空间与混响"
 title_en: "Space and Reverb"
 summary: "素材自带空间时，补混响之前先决定要一个空间还是两个"
 summary_en: "When the material already carries space, decide whether you want one room or two before adding reverb."
-level: "core"
+level: standard
 tags: ["混响", "空间", "早期反射", "尾音"]
 tags_en: ["reverb", "space", "early reflections", "decay"]
 alias: ["混响", "空间感", "reverb and space"]

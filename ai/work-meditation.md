@@ -6,7 +6,7 @@ title: "长时氛围"
 title_en: "Long-Form Ambience"
 summary: "二十分钟不出现事件，循环接缝与授权才是难点"
 summary_en: "Twenty minutes without an event; the loop seam and the licence are the hard parts."
-level: "core"
+level: standard
 tags: ["氛围", "冥想", "长音", "循环"]
 tags_en: ["ambient", "meditation", "drones", "loops"]
 alias: ["长时氛围", "冥想音乐", "睡眠音乐", "ambient"]

@@ -6,7 +6,7 @@ title: "游戏音频"
 title_en: "AI for Game Audio"
 summary: "游戏要的是可循环可触发的资产，不是一首完整的曲子"
 summary_en: "A game needs loopable, triggerable assets, not a finished song"
-level: "core"
+level: standard
 tags: ["游戏音频", "循环", "触发", "引擎"]
 tags_en: ["game audio", "loops", "stingers", "engine"]
 alias: ["游戏音乐", "游戏配乐", "game audio"]

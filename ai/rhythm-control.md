@@ -6,7 +6,7 @@ title: "节奏控制"
 title_en: "Controlling Rhythm"
 summary: "律动靠重音与微差，量化网格会把它压成直尺"
 summary_en: "Groove lives in accents and micro-timing; a quantised grid flattens it into a ruler."
-level: "core"
+level: core
 tags: ["律动", "摇摆", "切分", "量化"]
 tags_en: ["groove", "swing", "syncopation", "quantisation"]
 alias: ["节奏控制", "律动控制", "rhythm control"]

@@ -6,7 +6,7 @@ title: "提示词结构"
 title_en: "The Anatomy of a Prompt"
 summary: "用八层提示写清音乐任务，再以单变量实验和实际输出验收。"
 summary_en: "Write a musical brief in eight layers, then test it with single-variable revisions and output checks."
-level: "core"
+level: core
 tags: ["提示词", "结构", "生成", "工作流"]
 tags_en: ["prompt", "structure", "generation", "workflow"]
 alias: ["提示词", "prompt", "提示结构", "八层提示"]

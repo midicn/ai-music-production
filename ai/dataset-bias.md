@@ -6,7 +6,7 @@ title: "数据偏差"
 title_en: "Dataset Bias"
 summary: "语料偏向英语世界的流行与欧洲古典，输出会把偏向当成常识"
 summary_en: "Corpora lean toward Anglophone pop and European classical, and output treats the lean as normal"
-level: "core"
+level: standard
 tags: ["数据偏差", "传统音乐", "代表性", "符号化"]
 tags_en: ["dataset bias", "traditional music", "representation", "notation"]
 alias: ["数据偏差", "语料偏差", "dataset bias"]

@@ -6,7 +6,7 @@ title: "盲听测试"
 title_en: "Blind Listening Tests"
 summary: "盲听要做的只有三件事，去标签、对电平、随机顺序"
 summary_en: "A blind test needs three things, no labels, matched levels, random order."
-level: "core"
+level: standard
 tags: ["盲听", "电平匹配", "偏差", "测试"]
 tags_en: ["blind test", "level matching", "bias", "testing"]
 alias: ["盲听", "A/B 测试", "blind A/B"]

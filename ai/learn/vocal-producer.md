@@ -6,7 +6,7 @@ title: "人声制作路径"
 title_en: "Vocal Production Path"
 summary: "从写词咬字到生成、修音、分轨、权利与交付，把 AI 人声做成可复核成品。"
 summary_en: "Take AI vocals from lyrics and diction through generation, tuning, stems, rights and delivery to a checkable deliverable."
-level: "core"
+level: core
 tags: ["学习路径", "人声制作", "修音", "声音授权", "交付"]
 tags_en: ["learning path", "vocal production", "vocal tuning", "voice consent", "delivery"]
 alias: ["人声制作路径", "AI 人声路径", "vocal production path", "vocal producer path"]

@@ -6,7 +6,7 @@ title: "交付清单：文件、规格与版本记录"
 title_en: "Delivery Manifest Template"
 summary: "给接收方一张可核对的文件清单，并在新位置重新打开检查。"
 summary_en: "Give the recipient a verifiable file list and reopen the package independently."
-level: "core"
+level: standard
 tags: ["制作流程", "工作表"]
 tags_en: ["production", "worksheet"]
 alias: ["交付清单：文件、规格与版本记录", "Delivery Manifest Template"]

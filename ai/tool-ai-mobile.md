@@ -6,7 +6,7 @@ title: "移动端音乐工具"
 title_en: "Mobile Music Apps"
 summary: "手机最适合抓住刚冒出来的八小节，精修与交付仍要回到桌面。"
 summary_en: "A phone is best at catching the eight bars that just arrived; finishing and delivery still belong on a desk."
-level: "core"
+level: standard
 tags: ["移动端", "录音", "分享", "授权"]
 tags_en: ["mobile", "recording", "sharing", "licensing"]
 alias: ["手机音乐", "移动编曲", "手机录音"]

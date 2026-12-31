@@ -6,7 +6,7 @@ title: "音乐模型榜单与选型指南（2026-12）"
 title_en: "Music Model Leaderboards and Selection Guide (Dec 2026)"
 summary: "8 类可信测试源、合规复用清单、10 模型 × 8 维能力矩阵与五步选型法。"
 summary_en: "Eight credible benchmarks, a compliant reuse guide, a 10-model × 8-dimension capability matrix and a five-step selection method."
-level: "core"
+level: core
 tags: ["音乐模型", "榜单", "模型选型", "成本对比", "Music Arena", "WildSongBench", "GroovaScore", "SongEval", "SongBench", "CC BY 4.0"]
 tags_en: ["music models", "leaderboards", "model selection", "cost comparison", "Music Arena", "WildSongBench", "GroovaScore", "SongEval", "SongBench", "CC BY 4.0"]
 alias: ["音乐模型榜单", "音乐模型怎么选", "AI 音乐模型选型", "音乐模型成本对比"]

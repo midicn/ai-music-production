@@ -6,7 +6,7 @@ title: "竖屏视频配乐"
 title_en: "Scoring Vertical Video"
 summary: "竖屏先争三秒，字幕占掉下半屏，音乐只能在缝里做功"
 summary_en: "Vertical video wins or loses in three seconds, captions own the lower half, and music works in the gaps."
-level: "core"
+level: standard
 tags: ["竖屏", "前奏", "字幕", "循环"]
 tags_en: ["vertical video", "hook", "captions", "loops"]
 alias: ["竖屏配乐", "短视频配乐", "vertical scoring"]

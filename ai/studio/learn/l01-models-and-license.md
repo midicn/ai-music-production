@@ -6,7 +6,7 @@ title: "AI 音乐入门 01：四个模型与许可边界"
 title_en: "AI Music 101, Lesson 01: four models and their licence boundaries"
 summary: "人声与器乐、采样率、速度和代理分，以及四个模型许可的营收门槛与署名要求。"
 summary_en: "Vocals versus instrumentals, sample rates, speed, proxy scores, and the revenue and credit rules of four model licences."
-level: "core"
+level: standard
 tags: ["AI音乐工坊", "入门课程", "模型图鉴", "许可", "商用"]
 tags_en: ["ai music studio", "beginner course", "model profile", "licence", "commercial use"]
 alias: ["四个模型", "模型与许可", "L01"]

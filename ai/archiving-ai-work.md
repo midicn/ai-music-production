@@ -6,7 +6,7 @@ title: "存档"
 title_en: "Archiving the Work"
 summary: "存档要保证三年后还能重剪、授权与举证"
 summary_en: "Archive so a re-edit, a licence or a claim is still possible years later."
-level: "core"
+level: standard
 tags: ["存档", "无损", "权利", "保留期"]
 tags_en: ["archiving", "lossless", "rights", "retention"]
 alias: ["存档", "长期保存", "cold archive"]

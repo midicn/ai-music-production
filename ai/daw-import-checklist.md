@@ -2,7 +2,7 @@
 id: "daw-import-checklist"
 site: "ai"
 cat: "C"
-level: "core"
+level: standard
 order: 202
 tags: ["制作流程", "工作表"]
 tags_en: ["production", "worksheet"]

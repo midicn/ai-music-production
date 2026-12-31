@@ -6,7 +6,7 @@ title: "本地 AI 音乐模型横评（2026-12）"
 title_en: "Local AI Music Model Benchmark (Dec 2026)"
 summary: "三个可免费商用的本地音乐引擎，用 10 首同词新歌比咬字、速度与许可门槛。"
 summary_en: "Three locally run music engines with free-use terms, compared on ten same-lyric songs and two earlier rounds for lyric accuracy, speed and licence thresholds."
-level: "core"
+level: core
 tags: ["本地模型", "模型横评", "ACE-Step", "ACE Music", "MiniMax Music 3", "ASR"]
 tags_en: ["local models", "model benchmark", "ACE-Step", "ACE Music", "MiniMax Music 3", "ASR"]
 alias: ["本地音乐模型横评", "本地 AI 音乐模型对比", "音乐模型实测榜", "三引擎横评"]

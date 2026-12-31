@@ -6,7 +6,7 @@ title: "退出与迁移"
 title_en: "Leaving a Vendor"
 summary: "能不能走，取决于手里有没有可重建的素材、提示与记录"
 summary_en: "Whether you can leave depends on owning rebuildable assets, prompts and records."
-level: "core"
+level: standard
 tags: ["迁移", "导出", "供应商锁定", "归档"]
 tags_en: ["migration", "export", "vendor lock-in", "archiving"]
 alias: ["退出供应商", "迁移", "vendor exit"]

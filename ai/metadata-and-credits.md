@@ -6,7 +6,7 @@ title: "元数据与署名"
 title_en: "Metadata and Credits"
 summary: "元数据是录音的身份，署名与披露都要具体"
 summary_en: "Metadata is the identity of a recording; credits and disclosure must be specific."
-level: "core"
+level: standard
 tags: ["元数据", "ISRC", "署名", "披露"]
 tags_en: ["metadata", "ISRC", "credits", "disclosure"]
 alias: ["元数据", "署名", "credits and disclosure"]

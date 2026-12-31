@@ -6,7 +6,7 @@ title: "Magenta"
 title_en: "Magenta"
 summary: "研究工具箱：MIDI 与音频都能碰，产出可复现。"
 summary_en: "A research toolkit for MIDI and audio, built for reproducible experiments."
-level: "core"
+level: standard
 tags: ["模型档案", "开源工具", "符号音乐", "研究"]
 tags_en: ["model profile", "open tools", "symbolic music", "research"]
 alias: ["Magenta", "Magenta Studio", "DDSP"]

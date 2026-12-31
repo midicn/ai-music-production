@@ -6,7 +6,7 @@ title: "AI 插件（分离/修音/母带）"
 title_en: "AI Plug-ins for Separation, Tuning and Mastering"
 summary: "把分离、修音与母带助手装进宿主，换来速度，也换来格式与授权约束。"
 summary_en: "Separation, tuning and mastering assistants inside the host buy speed, at the price of format and licence constraints."
-level: "core"
+level: standard
 tags: ["插件", "分离", "修音", "母带"]
 tags_en: ["plug-in", "separation", "tuning", "mastering"]
 alias: ["AI 插件", "智能插件"]

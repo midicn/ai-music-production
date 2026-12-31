@@ -6,7 +6,7 @@ title: "声音克隆的同意"
 title_en: "Consent for Voice Cloning"
 summary: "把用途、期限、撤回和标注写成可查记录；清单不构成法律保证。"
 summary_en: "Put purpose, term, withdrawal and labelling into a record you can show; the checklist is not legal advice."
-level: "core"
+level: standard
 tags: ["声音克隆", "同意", "标注", "留证"]
 tags_en: ["voice cloning", "consent", "labelling", "record keeping"]
 alias: ["声音授权", "克隆同意", "voice consent"]

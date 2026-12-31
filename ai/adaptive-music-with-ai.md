@@ -6,7 +6,7 @@ title: "自适应音乐"
 title_en: "Adaptive Music with AI"
 summary: "分层与重排的前提是共享速度、调性和小节边界"
 summary_en: "Layering and resequencing only work when tempo, key and bar lines are shared"
-level: "core"
+level: standard
 tags: ["自适应音乐", "分层", "重排", "过渡"]
 tags_en: ["adaptive music", "layering", "resequencing", "transitions"]
 alias: ["自适应配乐", "动态音乐", "adaptive music"]

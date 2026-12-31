@@ -6,7 +6,7 @@ title: "循环接缝二十遍验"
 title_en: "Twenty-pass Loop Seam Test"
 summary: "连续播放二十遍，用遍数与时间点记录接缝是否稳定可听。"
 summary_en: "Play twenty consecutive passes and log seam failures by pass number and time."
-level: "core"
+level: standard
 tags: ["实测", "循环", "接缝", "游戏音频", "验收"]
 tags_en: ["lab test", "loop", "seam", "game audio", "acceptance"]
 alias: ["循环接缝实测", "二十遍验", "loop seam test"]

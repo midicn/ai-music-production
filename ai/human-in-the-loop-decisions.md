@@ -6,7 +6,7 @@ title: "人机协作决策点"
 title_en: "Human-in-the-loop Decision Points"
 summary: "把人工放在候选选择、边界案例和权利确认上，其余交给可复算检查。"
 summary_en: "Place people at candidate choice, edge cases and rights confirmation; leave the rest to checkable steps."
-level: "core"
+level: standard
 tags: ["人机协作", "决策点", "盲听", "权利", "回退"]
 tags_en: ["human in the loop", "decision points", "blind listening", "rights", "rollback"]
 alias: ["人工审核点", "人工介入", "human in the loop"]

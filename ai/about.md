@@ -13,6 +13,9 @@ alias: [关于, 说明, AI 音乐说明, about, ai]
 order: 99
 updated: 2026-12-27
 sources: []
+reviewed_on: 2026-12-31
+next_review: 2027-06-29
+freshness: current
 ---
 
 ::: zh

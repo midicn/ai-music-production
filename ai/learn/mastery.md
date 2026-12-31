@@ -6,7 +6,7 @@ title: "从零到独立交付"
 title_en: "From Zero to Independent Delivery"
 summary: "一条纵向主线，从判断该不该用走到独立完成可复核的交付。"
 summary_en: "One through-line, from deciding whether to use AI at all to independently delivering a checkable result."
-level: "core"
+level: standard
 tags: ["学习路径", "纵向主线", "独立交付", "全流程", "复盘"]
 tags_en: ["learning path", "through-line", "independent delivery", "end to end", "review"]
 alias: ["独立交付路径", "从零到交付", "mastery path", "纵向主线"]

@@ -6,7 +6,7 @@ title: "MiniMax Music"
 title_en: "MiniMax Music"
 summary: "按账户权限选择服务或开放权重路线，核对版本与导出。"
 summary_en: "Check access separately for existing API accounts, MiniMax Audio and open-weight Music 3."
-level: "core"
+level: standard
 tags: ["模型档案", "中文歌曲", "API", "整曲生成"]
 tags_en: ["model profile", "Chinese songs", "API", "full-song generation"]
 alias: ["MiniMax Music", "MiniMax 音乐", "海螺音乐"]

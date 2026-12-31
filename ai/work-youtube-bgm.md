@@ -6,7 +6,7 @@ title: "视频背景乐"
 title_en: "Background Music for Video"
 summary: "背景乐的任务是不抢戏，还要经得起十分钟重复"
 summary_en: "Background music has to stay out of the way and survive ten minutes of repeats."
-level: "core"
+level: standard
 tags: ["视频", "背景乐", "授权", "循环"]
 tags_en: ["video", "background", "licensing", "loops"]
 alias: ["视频背景乐", "YouTube 配乐", "BGM", "youtube bgm"]

@@ -6,7 +6,7 @@ title: "游戏循环"
 title_en: "A Game Loop"
 summary: "循环点、分层与状态切换，比音乐本身更容易出问题"
 summary_en: "Loop points, layers and state changes break more often than the music itself."
-level: "core"
+level: standard
 tags: ["游戏", "循环", "分层", "中间件"]
 tags_en: ["game", "loops", "layers", "middleware"]
 alias: ["游戏循环", "游戏配乐", "game loop", "无缝循环"]

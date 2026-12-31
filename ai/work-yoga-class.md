@@ -6,7 +6,7 @@ title: "瑜伽课音乐"
 title_en: "Music for a Yoga Class"
 summary: "一节课六十分钟不出现突发事件，音量比曲子重要"
 summary_en: "Sixty minutes without an event; level matters more than the track."
-level: "core"
+level: standard
 tags: ["瑜伽", "长段", "音量", "循环"]
 tags_en: ["yoga", "long-form", "level", "loops"]
 alias: ["瑜伽课音乐", "瑜伽配乐", "yoga class music", "课堂音乐"]

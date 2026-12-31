@@ -6,7 +6,7 @@ title: "歌声合成：VOCALOID 系"
 title_en: "Singing Synthesis: VOCALOID and Synthesizer V"
 summary: "画音符、填歌词得到可控人声；咬字与表情靠手调，许可证按声库核对。"
 summary_en: "Draw notes, type words and get a controllable vocal; diction and expression are hand-worked, with rights checked per voicebank."
-level: "core"
+level: standard
 tags: ["模型档案", "歌声合成", "虚拟歌手", "人声", "合成"]
 tags_en: ["model profile", "singing synthesis", "virtual singer", "vocals", "synthesis"]
 alias: ["VOCALOID", "Synthesizer V", "虚拟歌手", "歌声合成器", "vocal synth", "洛天依"]

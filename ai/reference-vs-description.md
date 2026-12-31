@@ -6,7 +6,7 @@ title: "参考音频与文字的分工"
 title_en: "Reference Audio vs Description"
 summary: "把文字与参考音频分别映射到当前工具的实际输入，不预设万能控制。"
 summary_en: "Map text and reference audio to the actual controls of the chosen tool."
-level: "core"
+level: standard
 tags: ["参考音频", "提示词", "音色", "结构"]
 tags_en: ["reference audio", "prompting", "timbre", "structure"]
 alias: ["参考与描述", "音频条件", "reference vs text"]

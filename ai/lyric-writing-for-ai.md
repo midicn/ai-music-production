@@ -6,7 +6,7 @@ title: "为 AI 写词"
 title_en: "Writing Lyrics for AI"
 summary: "歌词要按演唱来写，重音、换气与韵脚决定合成人声唱不唱得出来。"
 summary_en: "Write lyrics for singing, where stress, breath and rhyme decide whether a synthetic voice can deliver them."
-level: "core"
+level: core
 tags: ["歌词", "咬字", "韵脚", "人声"]
 tags_en: ["lyrics", "diction", "rhyme", "vocals"]
 alias: ["写词", "歌词", "lyric writing"]

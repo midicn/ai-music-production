@@ -6,7 +6,7 @@ title: "总线处理"
 title_en: "Bus Processing"
 summary: "总线胶合对 AI 素材是双刃，已经压平的东西再压只会更死"
 summary_en: "Glue and saturation can flatter AI material, but compressing an already flat mix only makes it flatter."
-level: "core"
+level: standard
 tags: ["总线", "胶合", "饱和", "压缩"]
 tags_en: ["bus", "glue", "saturation", "compression"]
 alias: ["总线压缩", "胶合", "bus glue"]

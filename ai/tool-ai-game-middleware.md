@@ -6,7 +6,7 @@ title: "游戏中间件里的 AI"
 title_en: "AI Inside Game Audio Middleware"
 summary: "自适应音乐与批量素材进入中间件，真正的难点在运行时与可复现。"
 summary_en: "Adaptive music and batch assets enter middleware, where the real difficulty is runtime and reproducibility."
-level: "core"
+level: standard
 tags: ["游戏音频", "中间件", "自适应", "运行时"]
 tags_en: ["game audio", "middleware", "adaptive", "runtime"]
 alias: ["游戏中间件", "自适应音乐 AI"]

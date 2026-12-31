@@ -6,7 +6,7 @@ title: "LALAL.AI 在线分轨"
 title_en: "LALAL.AI Online Stem Separation"
 summary: "上传即拆的在线分轨服务，人声、伴奏与多种乐器分开。"
 summary_en: "A web separation service that splits a track into vocals, backing and individual instruments after upload."
-level: "core"
+level: standard
 tags: ["模型档案", "分轨", "在线服务", "人声分离", "翻唱"]
 tags_en: ["model profile", "stem separation", "web service", "vocal isolation", "cover"]
 alias: ["LALAL", "LALAL.AI", "在线分轨", "人声分离服务", "lalal ai"]

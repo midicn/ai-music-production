@@ -6,7 +6,7 @@ title: "过程记录"
 title_en: "Documenting the Process"
 summary: "把工具、版本、提示词、种子和改动写下来，结果才站得住"
 summary_en: "Log tool, version, prompt, seed and edits so the result can be defended."
-level: "core"
+level: standard
 tags: ["记录", "提示词", "种子", "流程"]
 tags_en: ["documentation", "prompts", "seeds", "process"]
 alias: ["过程记录", "制作日志", "process log"]

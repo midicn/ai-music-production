@@ -6,7 +6,7 @@ title: "批量生成与队列"
 title_en: "Batch Generation and Queues"
 summary: "把一次性生成变成可排队、可重试、可恢复的批量生产流程。"
 summary_en: "Turn one-off generation into a queued, retryable and resumable batch production flow."
-level: "core"
+level: standard
 tags: ["批量生成", "队列", "API", "幂等", "重试"]
 tags_en: ["batching", "queue", "API", "idempotency", "retry"]
 alias: ["批量生成", "生成队列", "batch queue"]

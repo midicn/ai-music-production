@@ -6,7 +6,7 @@ title: "给客户交付"
 title_en: "Delivering to a Client"
 summary: "交付是一份可核对的清单，不是一条 mp3"
 summary_en: "Delivery is a checkable list of files, not a single mp3."
-level: "core"
+level: standard
 tags: ["交付", "分轨", "命名", "授权"]
 tags_en: ["delivery", "stems", "naming", "licensing"]
 alias: ["给客户交付", "交付清单", "delivery", "文件交付"]

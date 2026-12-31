@@ -6,7 +6,7 @@ title: "AI 合同清单"
 title_en: "AI Contract Checklist"
 summary: "一份能落地的清单，把范围、披露、权利、修改与退出写清楚"
 summary_en: "A working checklist covering scope, disclosure, rights, revisions and exit"
-level: "core"
+level: standard
 tags: ["合同", "清单", "交付", "修改轮次"]
 tags_en: ["contract", "checklist", "delivery", "revisions"]
 alias: ["AI 合同", "项目清单", "contract checklist"]

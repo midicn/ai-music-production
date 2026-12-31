@@ -6,7 +6,7 @@ title: "YuE"
 title_en: "YuE"
 summary: "先区分 YuE-v1 与 YuE2，再核对部署、文件与权重许可。"
 summary_en: "Separate YuE-v1 from YuE2 before checking deployment, files and weight licensing."
-level: "core"
+level: standard
 tags: ["模型档案", "开源权重", "歌词生歌", "本地部署"]
 tags_en: ["model profile", "open weights", "lyrics to song", "local deployment"]
 alias: ["YuE", "乐", "歌词生歌"]

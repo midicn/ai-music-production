@@ -6,7 +6,7 @@ title: "AI 音乐工坊：同题对比与素材库"
 title_en: "AI Music Studio: Comparisons and Free Assets"
 summary: "22 类 220 主题的同题多模型工坊，生产管线与免费素材库同步推进"
 summary_en: "A 22-category, 220-theme local music studio: same-brief model comparisons, production pipelines and a free asset library."
-level: "core"
+level: core
 tags: ["AI音乐工坊", "同题对比", "免费素材", "本地模型", "管线"]
 tags_en: ["ai music studio", "model comparison", "free assets", "local models", "pipeline"]
 alias: ["AI 音乐工坊", "音乐工坊", "studio/index", "同题多模型", "免费音乐素材库"]

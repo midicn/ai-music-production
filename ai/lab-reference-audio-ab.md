@@ -6,7 +6,7 @@ title: "参考音频 A/B 对照"
 title_en: "Reference Audio A/B Test"
 summary: "固定提示与种子，只改参考音频，判断它到底改变了什么。"
 summary_en: "Hold prompt and seed fixed, change only the reference audio, and measure what actually changes."
-level: "core"
+level: standard
 tags: ["实测", "参考音频", "单变量", "对照", "盲听"]
 tags_en: ["lab test", "reference audio", "single variable", "A/B test", "blind listening"]
 alias: ["参考音频对照", "参考音频实测", "reference audio A/B"]

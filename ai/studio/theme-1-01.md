@@ -6,7 +6,7 @@ title: "主题 1-01：甜系流行情歌·夏夜告白"
 title_en: "Theme 1-01: Sweet Mandarin Pop — Summer Night Confession"
 summary: "三个本地人声模型同题对比：听感代理分、歌词门禁、MV 与复现记录"
 summary_en: "Three local vocal models on one sweet Mandarin pop brief: proxy scores, lyric gate, demo MV and reproduction notes."
-level: "core"
+level: core
 tags: ["AI音乐工坊", "主题拆解", "华语流行", "同题对比", "人声"]
 tags_en: ["ai music studio", "theme breakdown", "mandarin pop", "model comparison", "vocal"]
 alias: ["1-01", "夏夜告白", "甜系流行情歌", "studio theme 1-01"]

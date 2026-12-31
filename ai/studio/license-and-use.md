@@ -6,7 +6,7 @@ title: "AI 音乐工坊：许可与使用边界"
 title_en: "Studio Licences and Use Boundaries"
 summary: "四个模型的许可卡、必填署名、营收门槛、服务化限制与下载状态"
 summary_en: "Licence cards, required credits, revenue thresholds, service limits and download status for the studio's four local music models."
-level: "core"
+level: core
 tags: ["AI音乐工坊", "模型许可", "商用", "署名", "知识产权"]
 tags_en: ["ai music studio", "model licence", "commercial use", "attribution", "intellectual property"]
 alias: ["工坊许可", "模型许可卡", "免费商用条件", "pending_review"]

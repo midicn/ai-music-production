@@ -6,7 +6,7 @@ title: "MIDI 生成模型"
 title_en: "Symbolic MIDI Generation"
 summary: "生成音符而不是音频，能改能移调，但结构要人来收。"
 summary_en: "It writes notes rather than audio, editable and transposable, but the structure is yours to finish."
-level: "core"
+level: standard
 tags: ["模型档案", "MIDI", "符号生成", "动机", "编曲"]
 tags_en: ["model profile", "MIDI", "symbolic generation", "motif", "arrangement"]
 alias: ["MuseNet", "Magenta", "Music Transformer", "MIDI 生成", "符号音乐生成"]

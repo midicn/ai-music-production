@@ -6,7 +6,7 @@ title: "MIDI 生成工具"
 title_en: "MIDI Generation Tools"
 summary: "出 MIDI 而不是音频，意味着每个音都能改，也意味着音色要自己找。"
 summary_en: "Getting MIDI rather than audio means every note is editable, and every sound is your problem."
-level: "core"
+level: standard
 tags: ["MIDI", "生成", "可控性", "编曲"]
 tags_en: ["MIDI", "generation", "control", "arranging"]
 alias: ["MIDI 生成", "符号生成", "MIDI generation"]

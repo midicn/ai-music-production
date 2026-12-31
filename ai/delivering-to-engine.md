@@ -6,7 +6,7 @@ title: "交付到引擎"
 title_en: "Delivering to the Engine"
 summary: "采样率、循环点、响度、命名，四项错一项就返工"
 summary_en: "Sample rate, loop points, loudness and naming, one mistake means a redo"
-level: "core"
+level: standard
 tags: ["交付", "采样率", "响度", "命名"]
 tags_en: ["delivery", "sample rate", "loudness", "naming"]
 alias: ["引擎交付", "中间件导入", "engine delivery"]

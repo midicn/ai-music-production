@@ -6,7 +6,7 @@ title: "AI 音乐工坊的 S0–S6 流程与硬门禁"
 title_en: "The Studio's S0–S6 Pipeline and Hard Gates"
 summary: "同题公平规则、12 项 QA、五维代理评审、歌词门禁与首选口径"
 summary_en: "Fair-comparison rules, 12 objective QA checks, five-dimension proxy review, the local lyric gate and how picks are chosen."
-level: "core"
+level: core
 tags: ["AI音乐工坊", "SOP", "QA", "歌词门禁", "代理评审"]
 tags_en: ["ai music studio", "pipeline", "QA", "lyric gate", "proxy review"]
 alias: ["工坊流程", "S0-S6", "QA 门禁", "歌词门禁", "best_pick 与 public_best_pick"]

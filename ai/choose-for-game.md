@@ -6,7 +6,7 @@ title: "游戏音频选型"
 title_en: "Choosing Tools for Game Audio"
 summary: "循环、分层与运行时，决定游戏音频路线的是这三件事。"
 summary_en: "Loops, layers and runtime behaviour decide a game audio route far more than timbre."
-level: "core"
+level: standard
 tags: ["选型", "游戏音频", "循环", "中间件"]
 tags_en: ["selection", "game audio", "loops", "middleware"]
 alias: ["游戏选型", "游戏音乐工具", "game audio"]

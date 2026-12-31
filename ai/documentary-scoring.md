@@ -6,7 +6,7 @@ title: "纪录片配乐"
 title_en: "Scoring Documentary"
 summary: "纪录片音乐要能铺十分钟，也要在采访开口时立刻消失"
 summary_en: "Documentary music must sustain ten minutes and vanish the moment an interview begins."
-level: "core"
+level: standard
 tags: ["纪录片", "铺底", "采访", "历史质感"]
 tags_en: ["documentary", "underscore", "interview", "period texture"]
 alias: ["纪录片音乐", "纪实配乐", "documentary score"]

@@ -6,7 +6,7 @@ title: "AI 音乐入门 00：先选路，再动手"
 title_en: "AI Music 101, Lesson 00: choose a route before you start"
 summary: "现成素材、第三方API、本地部署三条路线；15分钟选定起点与8节课程顺序。"
 summary_en: "Three routes — ready assets, third-party API and local deployment; decide in 15 minutes where to start and see the full order of the eight lessons."
-level: "core"
+level: standard
 tags: ["AI音乐工坊", "入门课程", "学习路径", "AI 音乐"]
 tags_en: ["ai music studio", "beginner course", "learning path", "AI music"]
 alias: ["AI 音乐入门", "先选路", "00 先选路"]

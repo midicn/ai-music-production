@@ -6,7 +6,7 @@ title: "修复伪影"
 title_en: "Fixing Artefacts"
 summary: "先分清是生成伪影还是演奏处理，再决定修还是重生成"
 summary_en: "Tell a generation artefact from a performance choice, then decide whether to repair or regenerate."
-level: "core"
+level: standard
 tags: ["伪影", "音质", "修复", "判断"]
 tags_en: ["artefacts", "audio quality", "repair", "judgement"]
 alias: ["生成伪影", "音频伪影", "fixing artefacts"]

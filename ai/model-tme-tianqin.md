@@ -6,7 +6,7 @@ title: "腾讯音乐天琴"
 title_en: "TME Tianqin"
 summary: "平台里的工具链：分轨、分析、修音与曲谱，不是一键整曲。"
 summary_en: "A toolchain inside a music platform: stems, analysis, repair and scores, not one-click songs."
-level: "core"
+level: standard
 tags: ["模型档案", "中文歌曲", "分轨", "平台工具"]
 tags_en: ["model profile", "Chinese songs", "stems", "platform tools"]
 alias: ["天琴", "天琴实验室", "TME Studio"]

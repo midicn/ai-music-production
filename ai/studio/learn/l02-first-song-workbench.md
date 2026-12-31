@@ -6,7 +6,7 @@ title: "AI 音乐入门 02：用在线工作台做第一首歌"
 title_en: "AI Music 101, Lesson 02: make your first song in the online workbench"
 summary: "三步做一首AI音乐短片：选主题、备配乐画面、预览导出720p MP4与工程。"
 summary_en: "Three steps to an AI music video: pick a topic or demo, prepare score and visual, preview and export a 720p MP4 plus project JSON."
-level: "core"
+level: standard
 tags: ["AI音乐工坊", "入门课程", "在线工作台", "导出", "AI 音乐"]
 tags_en: ["ai music studio", "beginner course", "workbench", "export", "AI music"]
 alias: ["第一首歌", "工作台三步", "L02"]

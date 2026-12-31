@@ -6,7 +6,7 @@ title: "同步与 cue 剪辑"
 title_en: "Sync and Cue Editing"
 summary: "切点要落在乐句收尾，不要切在重音和混响里。"
 summary_en: "Cut at the end of a phrase, never on an accent or inside a reverb tail."
-level: "core"
+level: standard
 tags: ["同步", "剪辑", "乐句", "速度映射"]
 tags_en: ["sync", "cue editing", "phrasing", "tempo map"]
 alias: ["对画面", "cue 剪辑", "sync editing"]

@@ -6,7 +6,7 @@ title: "Cue 落点对齐实测"
 title_en: "Cue Hit Alignment Test"
 summary: "按帧测量音乐峰值与画面事件的差，再逐点复测剪版。"
 summary_en: "Measure hit error in frames against picture events, then retest each cutdown point by point."
-level: "core"
+level: standard
 tags: ["实测", "落点", "帧率", "广告", "同步"]
 tags_en: ["lab test", "cue hit", "frame rate", "advertising", "sync"]
 alias: ["落点对齐实测", "Cue 对齐", "cue hit alignment"]

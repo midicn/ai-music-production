@@ -6,7 +6,7 @@ title: "重混"
 title_en: "A Remix"
 summary: "先拿到分轨与授权，再动人声的时间与音高"
 summary_en: "Get the stems and the licence before touching the vocal's time and pitch."
-level: "core"
+level: standard
 tags: ["重混", "分轨", "授权", "舞曲"]
 tags_en: ["remix", "stems", "licensing", "dance"]
 alias: ["重混", "remix", "混音改编", "bootleg"]

@@ -6,7 +6,7 @@ title: "基础原理路径"
 title_en: "Foundations Path"
 summary: "从能力边界、概率生成到人机分工，用可核查判据判断 AI 能用在哪。"
 summary_en: "From capability limits and probabilistic generation to human roles, decide where AI fits with checkable criteria."
-level: "core"
+level: standard
 tags: ["学习路径", "基础原理", "能力边界", "概率生成", "人机协作"]
 tags_en: ["learning path", "foundations", "capability limits", "probabilistic generation", "human in the loop"]
 alias: ["基础路径", "原理学习路径", "foundations path"]

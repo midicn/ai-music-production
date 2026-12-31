@@ -6,7 +6,7 @@ title: "局部重绘与编辑"
 title_en: "Inpainting and Editing"
 summary: "只重做一小节而不是整段，难的不是生成，是把接缝藏好。"
 summary_en: "Regenerating one bar instead of everything is easy to ask for and hard to make seamless."
-level: "core"
+level: standard
 tags: ["局部重绘", "接缝", "编辑", "上下文"]
 tags_en: ["inpainting", "seams", "editing", "context"]
 alias: ["局部重生成", "选区重绘", "inpainting"]

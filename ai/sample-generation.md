@@ -6,7 +6,7 @@ title: "样本生成"
 title_en: "Sample Generation"
 summary: "生成 one-shot 和 loop 之后，长度、音高、尾巴和权利都要重新核对"
 summary_en: "After generating one-shots and loops, recheck length, tuning, tail and rights."
-level: "core"
+level: standard
 tags: ["采样", "循环", "one-shot", "权利"]
 tags_en: ["sampling", "loops", "one-shots", "rights"]
 alias: ["采样生成", "循环生成", "sample making"]

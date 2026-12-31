@@ -6,7 +6,7 @@ title: "API 流水线"
 title_en: "API Pipelines"
 summary: "把生成接进批量流程，省的是重复劳动，欠的是版本、成本与可复现。"
 summary_en: "Wiring generation into batch work saves repetition and owes you versions, cost and reproducibility."
-level: "core"
+level: core
 tags: ["API", "批量", "自动化", "流水线"]
 tags_en: ["API", "batch", "automation", "pipeline"]
 alias: ["生成 API", "批量生成管线"]

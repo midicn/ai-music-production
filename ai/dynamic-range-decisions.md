@@ -6,7 +6,7 @@ title: "动态范围取舍"
 title_en: "Choosing a Dynamic Range"
 summary: "AI 素材天生偏平，留多少起伏是审美决定，不是参数默认"
 summary_en: "AI material is born flat, and how much contrast to keep is an aesthetic call rather than a setting."
-level: "core"
+level: standard
 tags: ["动态范围", "段落对比", "音量自动化", "峰均比"]
 tags_en: ["dynamic range", "section contrast", "volume automation", "crest factor"]
 alias: ["动态取舍", "动态对比", "dynamic range"]

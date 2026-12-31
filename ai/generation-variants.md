@@ -6,7 +6,7 @@ title: "生成变体"
 title_en: "Generating Variants"
 summary: "保存候选及实际参数，区分可选种子、随机差异与真正的编辑控制。"
 summary_en: "Preserve candidates and actual settings, distinguishing optional seeds, variation and editing controls."
-level: "core"
+level: standard
 tags: ["批量生成", "变体", "筛选", "判断"]
 tags_en: ["variants", "batch generation", "selection", "judgement"]
 alias: ["批量出片", "多版本对比", "variants"]

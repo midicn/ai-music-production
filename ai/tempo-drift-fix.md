@@ -6,7 +6,7 @@ title: "速度漂移修复"
 title_en: "Fixing Tempo Drift"
 summary: "先分清拼接错位与演奏伸缩，再决定拉伸还是重生成。"
 summary_en: "Tell a bad splice from expressive timing before choosing between stretching and regenerating."
-level: "core"
+level: standard
 tags: ["速度", "漂移", "对齐", "拼接"]
 tags_en: ["tempo", "drift", "alignment", "splicing"]
 alias: ["速度漂移", "对速", "tempo drift"]

@@ -6,7 +6,7 @@ title: "换气与句读"
 title_en: "Breath and Phrasing"
 summary: "气口决定句子怎么被听懂，合成人声默认不会替你呼吸"
 summary_en: "Breath marks decide how a line is understood, and a synthetic voice will not breathe for you."
-level: "core"
+level: standard
 tags: ["换气", "句读", "连断", "句尾"]
 tags_en: ["breath", "phrasing", "legato", "line endings"]
 alias: ["气口", "呼吸", "breath marks"]

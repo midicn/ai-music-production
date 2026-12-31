@@ -6,7 +6,7 @@ title: "婚礼视频配乐"
 title_en: "Wedding Video Score"
 summary: "情绪曲线先于曲子，授权与版本决定能不能交付"
 summary_en: "The emotional curve comes before the cue; licence and versions decide delivery."
-level: "core"
+level: standard
 tags: ["婚礼", "情绪曲线", "授权", "版本"]
 tags_en: ["wedding", "emotional curve", "licensing", "versions"]
 alias: ["婚礼视频配乐", "婚礼配乐", "wedding video", "婚礼片子"]

@@ -6,7 +6,7 @@ title: "参考曲匹配"
 title_en: "Matching a Reference"
 summary: "参考曲是尺子不是模板，先对齐电平，每次只比一个维度"
 summary_en: "A reference is a ruler, not a template, so match the level and compare one dimension at a time."
-level: "core"
+level: standard
 tags: ["参考曲", "电平匹配", "音色平衡", "比较方法"]
 tags_en: ["reference track", "level matching", "tonal balance", "comparison"]
 alias: ["参考曲", "对标", "reference matching"]

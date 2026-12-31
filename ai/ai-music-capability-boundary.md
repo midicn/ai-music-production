@@ -6,7 +6,7 @@ title: "AI 音乐能力边界"
 title_en: "Capability Boundaries of AI Music"
 summary: "先判断任务是否需要精确控制与权利证据，再决定用不用 AI。"
 summary_en: "Decide whether a task needs precise control and rights evidence before choosing AI."
-level: "core"
+level: standard
 tags: ["能力边界", "选型", "可控性", "权利", "人工流程"]
 tags_en: ["capability boundary", "selection", "control", "rights", "human workflow"]
 alias: ["何时不用 AI", "AI 不适合", "capability boundary"]

@@ -6,7 +6,7 @@ title: "授权 AI 输出"
 title_en: "Licensing AI Output"
 summary: "你能授权的是自己做的那部分，别把不确定的权利写进合同"
 summary_en: "License the part you actually made, and keep uncertain rights out of the contract"
-level: "core"
+level: core
 tags: ["授权", "合同", "保证条款", "赔偿"]
 tags_en: ["licensing", "contracts", "warranties", "indemnity"]
 alias: ["AI 授权", "输出授权", "licensing AI output"]

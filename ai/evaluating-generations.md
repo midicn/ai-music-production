@@ -6,7 +6,7 @@ title: "评估生成结果"
 title_en: "Judging a Generation"
 summary: "判断生成结果要有顺序，先听结构，最后才听混音"
 summary_en: "Judge in order, form first and mix last, and ignore what post can fix."
-level: "core"
+level: standard
 tags: ["评估", "听辨", "判断顺序", "质检"]
 tags_en: ["evaluation", "listening", "judgement order", "QC"]
 alias: ["评估生成", "结果判断", "judging output"]

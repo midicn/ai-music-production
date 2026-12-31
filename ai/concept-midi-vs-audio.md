@@ -6,7 +6,7 @@ title: "MIDI 与音频的差别"
 title_en: "MIDI versus Audio"
 summary: "差别不在听感，而在能改什么：按修改粒度选表示方式。"
 summary_en: "The difference is not how it sounds but what you can edit; choose the representation by the granularity of change."
-level: "core"
+level: core
 tags: ["MIDI", "音频", "可控性", "表示方式", "工作流"]
 tags_en: ["MIDI", "audio", "control", "representation", "workflow"]
 alias: ["MIDI 与音频", "符号与音频", "midi vs audio", "事件与波形"]

@@ -6,7 +6,7 @@ title: "自动母带服务"
 title_en: "Automated Mastering Services"
 summary: "上传混音换一版可发布的母带，快而稳，但混音里的问题它救不了。"
 summary_en: "Upload a mix and get a releasable master: fast and consistent, but it cannot rescue a mix."
-level: "core"
+level: standard
 tags: ["母带", "响度", "交付", "服务"]
 tags_en: ["mastering", "loudness", "delivery", "service"]
 alias: ["AI 母带", "在线母带"]

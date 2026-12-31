@@ -6,7 +6,7 @@ title: "AI 素材进 DAW"
 title_en: "AI Stems in the DAW"
 summary: "从候选、分轨验收到对齐、编辑、混音与交付，把 AI 音频变成可维护工程。"
 summary_en: "Turn AI audio into a maintainable session through selection, stem checks, alignment, editing, mixing and delivery."
-level: "core"
+level: core
 tags: ["学习路径", "制作人", "DAW", "分轨", "混音"]
 tags_en: ["learning path", "producer", "DAW", "stems", "mixing"]
 alias: ["AI 进 DAW", "制作人学习路径", "AI stems workflow"]

@@ -6,7 +6,7 @@ title: "游戏交互音乐"
 title_en: "Interactive Game Music"
 summary: "从循环、分层、状态切换到中间件集成、运行时验收与交付。"
 summary_en: "Move from loops and layers through state switching, middleware integration, runtime testing and delivery."
-level: "core"
+level: core
 tags: ["学习路径", "游戏", "循环", "分层", "中间件"]
 tags_en: ["learning path", "games", "loops", "layers", "middleware"]
 alias: ["游戏音频路径", "交互音乐", "game audio path"]

@@ -6,7 +6,7 @@ title: "人声合成接入"
 title_en: "Synthetic Vocals in the Session"
 summary: "把合成人声当乐器接进工程，先解决咬字、表情与授权三道关。"
 summary_en: "Bringing synthetic voice into the session means clearing three gates: diction, expression and rights."
-level: "core"
+level: standard
 tags: ["人声合成", "虚拟歌手", "插件", "授权"]
 tags_en: ["voice synthesis", "virtual singer", "plug-in", "licensing"]
 alias: ["AI 人声", "虚拟歌手接入"]

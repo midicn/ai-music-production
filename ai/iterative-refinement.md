@@ -6,7 +6,7 @@ title: "迭代修改"
 title_en: "Iterative Refinement"
 summary: "一次生成靠运气，迭代靠方法：每次只改一个变量，并保留上一版。"
 summary_en: "One generation is luck; iteration is method, changing one variable at a time and keeping the last version."
-level: "core"
+level: standard
 tags: ["迭代", "修改", "版本", "工作流"]
 tags_en: ["iteration", "revision", "versioning", "workflow"]
 alias: ["迭代", "往复修改", "iteration"]

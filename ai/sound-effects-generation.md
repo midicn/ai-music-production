@@ -6,7 +6,7 @@ title: "音效生成"
 title_en: "Sound Effects Generation"
 summary: "生成的音效像不等于能用，瞬态、尾巴、单声道都要查"
 summary_en: "A generated sound that seems right may still fail on transients, tails and mono"
-level: "core"
+level: standard
 tags: ["音效", "拟音", "品控", "单声道"]
 tags_en: ["sound effects", "foley", "QC", "mono"]
 alias: ["音效设计", "拟音", "sound design"]

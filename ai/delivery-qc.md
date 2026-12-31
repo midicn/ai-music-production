@@ -6,7 +6,7 @@ title: "交付前检查"
 title_en: "Delivery QC"
 summary: "以接收方确认的规格检查实际文件，记录分轨、响度和完整性限制。"
 summary_en: "Check actual files against the agreed specification and document stem, loudness and integrity limitations."
-level: "core"
+level: core
 tags: ["交付", "质检", "真峰值", "响度"]
 tags_en: ["delivery", "QC", "true peak", "loudness"]
 alias: ["交付检查", "交付质检", "delivery QC"]

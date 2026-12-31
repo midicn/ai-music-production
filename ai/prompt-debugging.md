@@ -6,7 +6,7 @@ title: "提示排错"
 title_en: "Debugging a Prompt"
 summary: "结果不对先分层定位，别急着往提示里加形容词。"
 summary_en: "Locate the faulty layer before rewriting adjectives, whether input, constraint, model or randomness."
-level: "core"
+level: core
 tags: ["提示词", "排错", "可复现", "调试"]
 tags_en: ["prompting", "debugging", "reproducibility", "troubleshooting"]
 alias: ["提示排错", "调试提示", "prompt debugging"]

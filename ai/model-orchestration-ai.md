@@ -6,7 +6,7 @@ title: "配器辅助模型"
 title_en: "Orchestration Assistants"
 summary: "把钢琴草图分给各声部，省誊抄时间，平衡仍要人听。"
 summary_en: "It spreads a piano sketch across sections, saving copying time while balance remains an ear decision."
-level: "core"
+level: standard
 tags: ["模型档案", "配器", "编曲", "管弦", "记谱"]
 tags_en: ["model profile", "orchestration", "arranging", "orchestra", "notation"]
 alias: ["配器", "自动配器", "编配助手", "orchestration AI", "AIVA"]

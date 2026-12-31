@@ -6,7 +6,7 @@ title: "云端与本地模型"
 title_en: "Cloud versus Local Models"
 summary: "云端省硬件、迭代快，本地保隐私、可离线，取舍在数据与成本。"
 summary_en: "Cloud saves hardware and iterates fast; local keeps privacy and works offline. The trade is data and cost."
-level: "core"
+level: core
 tags: ["云端", "本地", "隐私", "成本"]
 tags_en: ["cloud", "local", "privacy", "cost"]
 alias: ["云端模型", "本地模型", "离线生成", "cloud vs local"]

@@ -6,7 +6,7 @@ title: "MIDI 协议与格式对照"
 title_en: "MIDI Protocols and Formats"
 summary: "对照 MIDI 文件、实时协议与符号交换格式的判据、适用与不适用场景。"
 summary_en: "Compare MIDI files, real-time protocols and symbolic exchange formats by criteria, fit and failure modes."
-level: "core"
+level: standard
 tags: ["MIDI", "协议", "格式", "可编辑", "符号交换"]
 tags_en: ["MIDI", "protocol", "format", "editability", "symbolic exchange"]
 alias: ["MIDI 格式对照", "MIDI 协议", "MIDI protocols formats"]

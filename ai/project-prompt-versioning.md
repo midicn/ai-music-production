@@ -6,7 +6,7 @@ title: "提示词版本管理"
 title_en: "Prompt Versioning Project"
 summary: "让每条候选都能回溯到确切的提示词版本"
 summary_en: "Trace every candidate back to the exact prompt version and seed."
-level: "core"
+level: standard
 tags: ["提示词", "版本", "可复现", "单变量"]
 tags_en: ["prompt", "versioning", "reproducibility", "single variable"]
 alias: ["提示词版本", "版本管理", "prompt versioning"]

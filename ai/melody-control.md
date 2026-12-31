@@ -6,7 +6,7 @@ title: "旋律控制"
 title_en: "Controlling Melody"
 summary: "哼唱给轮廓，MIDI 给音符，参考音频会把风格一起借来"
 summary_en: "Humming gives contour, MIDI gives notes, and an audio reference lends its style along with the tune."
-level: "core"
+level: standard
 tags: ["旋律", "哼唱", "MIDI 条件", "轮廓"]
 tags_en: ["melody", "humming", "MIDI conditioning", "contour"]
 alias: ["旋律控制", "旋律参考", "melody control"]

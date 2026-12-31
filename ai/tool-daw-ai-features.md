@@ -6,7 +6,7 @@ title: "DAW 内置 AI 功能"
 title_en: "AI Features Built into DAWs"
 summary: "生成、对齐与和声建议被放进工程，省去往返，判断仍归你。"
 summary_en: "Generation, alignment and harmony suggestions now live inside the session, saving round trips but not judgement."
-level: "core"
+level: standard
 tags: ["DAW", "内置功能", "编曲", "对齐"]
 tags_en: ["DAW", "built-in", "arrangement", "alignment"]
 alias: ["DAW 自带 AI", "宿主内置助手"]

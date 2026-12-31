@@ -6,7 +6,7 @@ title: "单项目权利核验"
 title_en: "Rights Check for One Project"
 summary: "用单项目样本跑一遍权利核验，记录证据、未知与阻断项。"
 summary_en: "Run a rights check on one project sample, recording evidence, unknowns and blockers."
-level: "core"
+level: standard
 tags: ["权利核验", "实测", "交付", "证据", "阻断项"]
 tags_en: ["rights check", "lab test", "delivery", "evidence", "blockers"]
 alias: ["单项目权利核验", "权利核验实测", "rights check lab"]

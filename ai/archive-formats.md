@@ -6,7 +6,7 @@ title: "归档格式"
 title_en: "Archiving Formats"
 summary: "归档选格式看的是十年后还能不能打开"
 summary_en: "Choose archive formats by whether they still open in ten years"
-level: "core"
+level: standard
 tags: ["归档", "无损", "工程文件", "生成记录"]
 tags_en: ["archiving", "lossless", "session files", "generation logs"]
 alias: ["归档格式", "长期保存", "archive formats"]

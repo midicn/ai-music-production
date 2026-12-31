@@ -2,7 +2,7 @@
 id: "generation-review-sheet"
 site: "ai"
 cat: "H"
-level: "core"
+level: standard
 order: 201
 tags: ["制作流程", "工作表"]
 tags_en: ["production", "worksheet"]

@@ -6,7 +6,7 @@ title: "播客片头"
 title_en: "A Podcast Intro"
 summary: "片头是每周复用的模板，人声清楚比音乐好听更重要"
 summary_en: "An intro is a weekly template; clear speech matters more than a pretty bed."
-level: "core"
+level: standard
 tags: ["播客", "片头", "人声", "响度"]
 tags_en: ["podcast", "intro", "voice", "loudness"]
 alias: ["播客片头", "节目片头", "podcast intro"]

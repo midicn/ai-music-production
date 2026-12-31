@@ -6,7 +6,7 @@ title: "AI 音乐术语地图"
 title_en: "A Map of AI Music Terms"
 summary: "按需求到交付的流程给术语分组，避免把产品名、模型名与能力混为一谈。"
 summary_en: "Group terms along the workflow from brief to delivery so product names, model names and capabilities stay distinct."
-level: "core"
+level: standard
 tags: ["术语", "流程", "速查", "模型", "交付"]
 tags_en: ["terminology", "workflow", "quick reference", "models", "delivery"]
 alias: ["AI 音乐词汇", "名词解释", "terminology map"]

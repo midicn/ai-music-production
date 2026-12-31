@@ -6,7 +6,7 @@ title: "模型选型对照实验"
 title_en: "Model Selection Lab"
 summary: "同一任务协议下一次只换一个候选，用记录表而不是名字比较模型。"
 summary_en: "Swap one candidate at a time under a fixed task protocol and compare models by records, not by names."
-level: "core"
+level: standard
 tags: ["模型选型", "单变量", "对照", "实测", "硬门"]
 tags_en: ["model selection", "one variable", "controlled test", "measurement", "hard gates"]
 alias: ["选型对照实验", "模型对照实测", "model selection lab"]

@@ -6,7 +6,7 @@ title: "提示词单变量对照"
 title_en: "Prompt One-variable Test"
 summary: "同输入一次只改一个提示变量，靠记录而非感觉判断改动是否有效。"
 summary_en: "Change one prompt variable per run from the same input and judge the effect by records, not intuition."
-level: "core"
+level: standard
 tags: ["提示词", "单变量", "对照", "实测"]
 tags_en: ["prompt", "one variable", "controlled test", "measurement"]
 alias: ["提示词单变量测试", "提示对照实验", "one variable prompt test"]

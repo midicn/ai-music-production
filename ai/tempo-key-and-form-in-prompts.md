@@ -6,7 +6,7 @@ title: "速度、调性与曲式"
 title_en: "Tempo, Key and Form"
 summary: "速度写数字、调性写名称、曲式写段落，抽象的“起伏”换不来结构。"
 summary_en: "Give tempo as a number, key by name and form as sections; abstract words buy no structure."
-level: "core"
+level: standard
 tags: ["速度", "调性", "曲式", "提示"]
 tags_en: ["tempo", "key", "form", "prompt"]
 alias: ["速度提示", "调性描述", "曲式描述", "tempo in prompts"]

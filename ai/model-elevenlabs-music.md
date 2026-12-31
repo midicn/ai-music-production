@@ -6,7 +6,7 @@ title: "ElevenLabs 音乐与声音"
 title_en: "ElevenLabs Music and Sound"
 summary: "音效、配音与短音乐，接口化的声音服务。"
 summary_en: "Effects, dubbing and short music from an API-shaped audio service."
-level: "core"
+level: standard
 tags: ["模型档案", "音效", "配音", "声音克隆"]
 tags_en: ["model profile", "sound effects", "dubbing", "voice cloning"]
 alias: ["ElevenLabs", "Eleven Music", "音效生成"]

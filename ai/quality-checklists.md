@@ -6,7 +6,7 @@ title: "质量清单"
 title_en: "The Quality Gate"
 summary: "交付前的清单按修改成本排序，不靠再听一遍"
 summary_en: "A pre-delivery gate sorted by cost to fix, not by another listen."
-level: "core"
+level: standard
 tags: ["清单", "交付", "质检", "验收"]
 tags_en: ["checklist", "delivery", "QC", "acceptance"]
 alias: ["质量清单", "交付检查", "delivery checklist"]

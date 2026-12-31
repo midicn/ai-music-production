@@ -6,7 +6,7 @@ title: "瞬态与尾音验收"
 title_en: "Transient and Tail Acceptance"
 summary: "用单变量对照测瞬态与尾音，定通过线再决定要不要返工。"
 summary_en: "Measure transient and tail with a one-variable test, set a pass line, then decide whether to rework."
-level: "core"
+level: standard
 tags: ["瞬态", "尾音", "验收", "实测"]
 tags_en: ["transient", "tail", "acceptance", "measurement"]
 alias: ["瞬态验收", "尾音检查", "transient tail test"]

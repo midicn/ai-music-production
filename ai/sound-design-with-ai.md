@@ -6,7 +6,7 @@ title: "AI 声音设计"
 title_en: "Sound Design with AI"
 summary: "生成纹理容易，能用难，先过单声道和电平这两关"
 summary_en: "Generating texture is easy; making it usable means passing the mono and level checks first."
-level: "core"
+level: standard
 tags: ["声音设计", "纹理", "氛围", "电平"]
 tags_en: ["sound design", "texture", "ambience", "levels"]
 alias: ["音效生成", "氛围设计", "texture generation"]

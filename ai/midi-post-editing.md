@@ -6,7 +6,7 @@ title: "MIDI 后期编辑"
 title_en: "MIDI Post-Editing"
 summary: "音高对了还不够，力度、微时序与时值才决定它像不像演奏"
 summary_en: "Correct pitches are only the start; velocity, microtiming and note length make it sound played."
-level: "core"
+level: core
 tags: ["MIDI", "力度", "微时序", "连断"]
 tags_en: ["MIDI", "velocity", "microtiming", "articulation"]
 alias: ["音符编辑", "MIDI 精修", "MIDI editing"]

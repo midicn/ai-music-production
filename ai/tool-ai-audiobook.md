@@ -6,7 +6,7 @@ title: "有声书工具"
 title_en: "Audiobook Tools"
 summary: "有声书的难点不在音色，而在几十万字的读音一致与章节交付。"
 summary_en: "The hard part of an audiobook is not the voice but consistent pronunciation and clean chapter delivery."
-level: "core"
+level: standard
 tags: ["有声书", "旁白", "发音", "交付"]
 tags_en: ["audiobook", "narration", "pronunciation", "delivery"]
 alias: ["语音合成", "有声书制作", "长文本朗读"]

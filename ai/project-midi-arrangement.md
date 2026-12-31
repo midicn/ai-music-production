@@ -6,7 +6,7 @@ title: "MIDI 编曲交付"
 title_en: "Delivering a MIDI Arrangement"
 summary: "把六十四小节编曲做成可编辑可复核的交付包"
 summary_en: "Deliver a 64-bar MIDI arrangement as an editable, reproducible package."
-level: "core"
+level: standard
 tags: ["MIDI", "编曲", "结构", "交付"]
 tags_en: ["MIDI", "arrangement", "structure", "delivery"]
 alias: ["MIDI 交付", "编曲工程", "MIDI arrangement"]

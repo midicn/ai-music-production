@@ -6,7 +6,7 @@ title: "混 AI 分轨"
 title_en: "Mixing AI Stems"
 summary: "AI 分轨先验收来源、起点与串音，再走增益、平衡、动态、空间和母带。"
 summary_en: "Accept AI stems by origin, alignment and bleed before gain, balance, dynamics, space and mastering."
-level: "core"
+level: core
 tags: ["AI 分轨", "混音顺序", "串音", "相位"]
 tags_en: ["AI stems", "mix order", "bleed", "phase"]
 alias: ["混分轨", "分轨混音", "mixing AI stems"]

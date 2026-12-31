@@ -6,7 +6,7 @@ title: "改稿成本核算实验"
 title_en: "Revision Cost Lab"
 summary: "固定已验收版本，一次只改一处改稿项，把显性与隐性成本记在同一张表。"
 summary_en: "Freeze an accepted version, change one revision item at a time, and record direct and hidden costs in one table."
-level: "core"
+level: standard
 tags: ["改稿成本", "单变量", "对照", "实测", "核算"]
 tags_en: ["revision cost", "one variable", "controlled test", "measurement", "accounting"]
 alias: ["改稿成本实测", "返工成本核算实验", "revision cost lab"]

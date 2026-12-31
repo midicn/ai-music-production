@@ -6,7 +6,7 @@ title: "常见混音问题"
 title_en: "Common Mix Problems"
 summary: "闷、刺、飘、抽、平，五种症状各有先动的那一下"
 summary_en: "Dull, harsh, unstable, pumping, flat, five symptoms and the first move for each."
-level: "core"
+level: standard
 tags: ["诊断", "低频堆积", "齿音", "抽吸"]
 tags_en: ["diagnosis", "low-mid build-up", "harshness", "pumping"]
 alias: ["混音诊断", "常见问题", "mix troubleshooting"]

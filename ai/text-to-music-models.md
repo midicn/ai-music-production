@@ -6,7 +6,7 @@ title: "文本生成音乐模型"
 title_en: "Text-to-Music Models"
 summary: "一句话生成音频靠概率采样加人工筛选；先分路线，再核对版本与权利。"
 summary_en: "A sentence becomes audio through probabilistic sampling and human selection; choose a route first, then verify versions and rights."
-level: "core"
+level: standard
 tags: ["文本生成", "生成模型", "采样", "AI"]
 tags_en: ["text to music", "generative model", "sampling", "AI"]
 alias: ["文本生成音乐", "文生音乐", "text to music", "TTM"]

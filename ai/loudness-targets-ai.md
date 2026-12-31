@@ -6,7 +6,7 @@ title: "响度目标"
 title_en: "Loudness Targets"
 summary: "先对齐响度再比较，平台标准与真峰值决定你能留多少动态"
 summary_en: "Match levels before comparing, and let delivery targets and true peak decide how much dynamics you can keep."
-level: "core"
+level: core
 tags: ["响度", "真峰值", "平台标准", "归一化"]
 tags_en: ["loudness", "true peak", "platform targets", "normalization"]
 alias: ["响度标准", "LUFS", "loudness targets"]

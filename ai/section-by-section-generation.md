@@ -6,7 +6,7 @@ title: "分段生成"
 title_en: "Section-by-Section Generation"
 summary: "长曲难以一次生成，分段写提示、再缝合，结构才守得住。"
 summary_en: "Long pieces rarely survive one generation; prompt section by section and stitch, or the form collapses."
-level: "core"
+level: standard
 tags: ["分段", "结构", "拼接", "工作流"]
 tags_en: ["sections", "form", "stitching", "workflow"]
 alias: ["分段生成", "分段提示", "section generation"]

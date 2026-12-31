@@ -6,7 +6,7 @@ title: "跨境使用与权利"
 title_en: "Cross-Border Rights"
 summary: "同一份授权换了地区，可能连谁收钱都说不清"
 summary_en: "The same licence may not answer who gets paid across a border"
-level: "core"
+level: standard
 tags: ["跨境", "授权地域", "出口管制", "配音发行"]
 tags_en: ["cross-border", "territory", "export control", "dubbing"]
 alias: ["跨境授权", "全球授权", "territory rights"]

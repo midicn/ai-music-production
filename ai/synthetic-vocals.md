@@ -6,7 +6,7 @@ title: "合成人声"
 title_en: "Synthetic Vocals"
 summary: "从试唱到发行，选对人声路线，逐句控制音高、咬字、气息并核验权利。"
 summary_en: "Choose a vocal route, shape pitch, diction and breath phrase by phrase, then verify rights before release."
-level: "core"
+level: core
 tags: ["合成人声", "歌声合成", "声音克隆", "人声制作"]
 tags_en: ["synthetic vocals", "singing synthesis", "voice cloning", "vocal production"]
 alias: ["合成歌声", "AI 演唱", "文本转歌声", "整曲人声", "synthetic vocals"]

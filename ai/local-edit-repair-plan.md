@@ -6,7 +6,7 @@ title: "局部返修单：把“不满意”变成可操作修改"
 title_en: "A Local Revision Plan"
 summary: "按时间段写清保留内容、修改目标和接缝检查，控制局部修补的影响范围。"
 summary_en: "Specify the time range, preserved material, change and seam checks to contain a local repair."
-level: "core"
+level: standard
 tags: ["制作流程", "工作表"]
 tags_en: ["production", "worksheet"]
 alias: ["局部返修单：把“不满意”变成可操作修改", "A Local Revision Plan"]

@@ -6,7 +6,7 @@ title: "API 任务单"
 title_en: "API Task Schema"
 summary: "把一次生成写成可追踪任务：输入、鉴权、队列、重试、缓存、输出与权利。"
 summary_en: "Record one generation as a tracked task: inputs, auth, queue, retries, cache, outputs and rights."
-level: "core"
+level: standard
 tags: ["API", "任务单", "幂等", "缓存", "权利"]
 tags_en: ["API", "task schema", "idempotency", "cache", "rights"]
 alias: ["任务字段", "任务协议", "task schema"]

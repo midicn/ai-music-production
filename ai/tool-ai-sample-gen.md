@@ -6,7 +6,7 @@ title: "采样生成器"
 title_en: "Sample Generators"
 summary: "用文字或参考音生成一段可拖进采样器的素材，快，但要先问版权与可用性。"
 summary_en: "Text or audio prompts produce material for the sampler quickly, but rights and usability come first."
-level: "core"
+level: standard
 tags: ["采样", "音色设计", "循环", "版权"]
 tags_en: ["samples", "sound design", "loops", "rights"]
 alias: ["AI 采样", "生成式采样"]

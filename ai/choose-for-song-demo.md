@@ -6,7 +6,7 @@ title: "做歌 Demo 选型"
 title_en: "Choosing a Tool for a Song Demo"
 summary: "一晚要出三版，还是要一版能改到单音的稿，选的是路线不是软件。"
 summary_en: "Three versions by tonight or one that can be edited note by note decides the route, not the software."
-level: "core"
+level: standard
 tags: ["选型", "做歌", "Demo", "编曲"]
 tags_en: ["selection", "songwriting", "demo", "arrangement"]
 alias: ["做歌选型", "Demo 工具", "song demo"]

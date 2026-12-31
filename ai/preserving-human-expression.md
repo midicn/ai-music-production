@@ -6,7 +6,7 @@ title: "保留人味"
 title_en: "Preserving Human Expression"
 summary: "机器越准，人味越少，呼吸、弹性速度和微小偏差要故意留"
 summary_en: "The more precise the machine, the less human it sounds; keep breaths, rubato and small errors on purpose."
-level: "core"
+level: standard
 tags: ["表情", "弹性速度", "呼吸", "人性化"]
 tags_en: ["expression", "rubato", "breath", "humanisation"]
 alias: ["人味", "表情保留", "human feel"]

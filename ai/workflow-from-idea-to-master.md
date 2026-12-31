@@ -6,7 +6,7 @@ title: "从想法到母带"
 title_en: "From Idea to Master"
 summary: "每个制作阶段保留明确产物与检查点，按问题类型回到合适步骤。"
 summary_en: "Keep a tangible output and checkpoint at each stage, returning to the appropriate step when needed."
-level: "core"
+level: standard
 tags: ["工作流", "流水线", "交付", "母带"]
 tags_en: ["workflow", "pipeline", "delivery", "mastering"]
 alias: ["完整流程", "工作流", "idea to master"]

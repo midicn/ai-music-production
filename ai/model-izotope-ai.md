@@ -6,7 +6,7 @@ title: "iZotope 的 AI 助手"
 title_en: "iZotope Assistants"
 summary: "修复、混音与母带里的助手，把判断变成可修改的建议。"
 summary_en: "Assistants inside repair, mixing and mastering that turn judgement into suggestions you can edit."
-level: "core"
+level: standard
 tags: ["模型档案", "修复", "母带", "混音", "插件"]
 tags_en: ["model profile", "restoration", "mastering", "mixing", "plugin"]
 alias: ["iZotope", "RX", "Ozone", "Neutron", "母带助手", "Music Rebalance"]

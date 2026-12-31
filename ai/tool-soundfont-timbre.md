@@ -2,7 +2,7 @@
 id: "tool-soundfont-timbre"
 site: "ai"
 cat: "A"
-level: "core"
+level: standard
 order: 214
 tags: ["音色", "SoundFont", "MIDI", "工具"]
 tags_en: ["timbre", "SoundFont", "MIDI", "tool"]

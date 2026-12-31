@@ -6,7 +6,7 @@ title: "音色选择"
 title_en: "Choosing Instrumental Timbres"
 summary: "采样、合成与生成音色各有所长，选错是角色错位而非音质问题。"
 summary_en: "Sampled, synthesized and generated timbres each have a job; the wrong choice is a casting error, not a quality one."
-level: "core"
+level: standard
 tags: ["音色", "采样", "合成器", "配器"]
 tags_en: ["timbre", "sampling", "synthesis", "orchestration"]
 alias: ["音色挑选", "声音来源", "timbre choice"]

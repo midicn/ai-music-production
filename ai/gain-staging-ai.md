@@ -6,7 +6,7 @@ title: "AI 分轨的增益结构"
 title_en: "Gain Staging AI Stems"
 summary: "区分峰值、试听增益和内部动态；保留分轨之间的参考电平关系。"
 summary_en: "Separate peaks, listening gain and internal dynamics, preserving relative stem levels."
-level: "core"
+level: standard
 tags: ["增益结构", "分轨", "峰值", "响度"]
 tags_en: ["gain staging", "stems", "peaks", "loudness"]
 alias: ["分轨增益", "电平结构", "gain staging AI stems"]

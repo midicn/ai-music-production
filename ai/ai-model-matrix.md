@@ -6,7 +6,7 @@ title: "模型横向对照"
 title_en: "A Model Comparison Matrix"
 summary: "用十轴矩阵比较候选，先过六项硬门，再按项目需求评分。"
 summary_en: "Compare candidates across ten axes, clear six hard gates, then score them against the project brief."
-level: "core"
+level: core
 tags: ["模型对照", "选型", "可控性", "授权", "版本核验"]
 tags_en: ["model comparison", "selection", "control", "licensing", "version verification"]
 alias: ["模型矩阵", "横向对照", "model matrix"]

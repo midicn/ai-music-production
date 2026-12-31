@@ -6,7 +6,7 @@ title: "游戏音频交付表"
 title_en: "Game Audio Handoff Sheet"
 summary: "用字段化交付表，让引擎侧能复现、验收并追溯每批音频资产。"
 summary_en: "Use a field-based handoff sheet so the engine team can reproduce, review and trace every audio asset."
-level: "core"
+level: standard
 tags: ["游戏音频", "交付", "清单", "命名", "验收"]
 tags_en: ["game audio", "handoff", "checklist", "naming", "acceptance"]
 alias: ["音频交付表", "引擎交付", "game audio handoff"]

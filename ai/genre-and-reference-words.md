@@ -6,7 +6,7 @@ title: "风格与参考词"
 title_en: "Genre Words and References"
 summary: "风格词是捷径也是陷阱，参考曲比风格标签更精确。"
 summary_en: "Genre words are shortcuts and traps; a reference track is more precise than a genre label."
-level: "core"
+level: standard
 tags: ["风格", "参考", "提示", "描述"]
 tags_en: ["genre", "reference", "prompt", "description"]
 alias: ["风格词", "参考曲", "genre words", "reference"]

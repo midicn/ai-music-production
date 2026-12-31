@@ -6,7 +6,7 @@ title: "礼拜与教会活动配乐"
 title_en: "Music for Church Services"
 summary: "按流程排歌，调性照顾会众，版权分现场与录制两条线"
 summary_en: "Order the music by liturgy, choose keys for the congregation, and separate live from recorded rights."
-level: "core"
+level: standard
 tags: ["礼拜", "教会", "会众诗歌", "版权"]
 tags_en: ["church", "worship", "hymns", "licensing"]
 alias: ["教会配乐", "礼拜音乐", "church music", "worship service"]

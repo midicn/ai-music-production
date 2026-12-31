@@ -6,7 +6,7 @@ title: "拟音与合成层叠"
 title_en: "Foley and Synthetic Layering"
 summary: "拟音负责真实细节，合成负责可控形状，按层叠顺序做取舍。"
 summary_en: "Foley carries real detail and synthesis carries controllable shape; layer them in a deliberate order."
-level: "core"
+level: standard
 tags: ["拟音", "合成", "层叠", "音效"]
 tags_en: ["foley", "synthesis", "layering", "sound design"]
 alias: ["拟音合成层叠", "音效分层", "foley synthesis layering"]

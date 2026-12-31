@@ -6,7 +6,7 @@ title: "零基础 AI 歌曲 Demo"
 title_en: "Your First AI Song Demo"
 summary: "从需求、提示、生成、筛选到编辑交付，完成一首可复查的歌曲 Demo。"
 summary_en: "Build a reviewable song demo from brief and prompt through generation, selection, editing and delivery."
-level: "core"
+level: core
 tags: ["学习路径", "零基础", "歌曲", "Demo"]
 tags_en: ["learning path", "beginner", "song", "demo"]
 alias: ["AI 歌曲学习路径", "零基础做歌", "first AI song"]

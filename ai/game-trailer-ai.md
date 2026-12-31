@@ -6,7 +6,7 @@ title: "游戏预告片音乐"
 title_en: "Music for Game Trailers"
 summary: "预告片按 hit point 写，三段式只是骨架，留白才是力气"
 summary_en: "A trailer is built around hit points; the three-act shape is only the frame, and silence does the lifting."
-level: "core"
+level: standard
 tags: ["游戏预告片", "落点", "三段式", "版本裁切"]
 tags_en: ["game trailer", "hit points", "three-act", "version cuts"]
 alias: ["预告片配乐", "trailer cue", "游戏预告"]

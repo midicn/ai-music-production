@@ -6,7 +6,7 @@ title: "Demucs 系分轨模型"
 title_en: "Demucs-Family Stem Separation"
 summary: "开源分轨模型，离线批量拆出人声、鼓、贝斯与其他。"
 summary_en: "An open-source separation family that splits vocals, drums, bass and other offline, in batches."
-level: "core"
+level: standard
 tags: ["模型档案", "分轨", "开源", "离线", "源分离"]
 tags_en: ["model profile", "stem separation", "open source", "offline", "source separation"]
 alias: ["Demucs", "开源分轨", "本地分轨", "htdemucs", "source separation model"]

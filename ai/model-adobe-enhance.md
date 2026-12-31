@@ -6,7 +6,7 @@ title: "Adobe 人声增强"
 title_en: "Adobe Enhance Speech"
 summary: "一键去掉房间声与底噪，把手机录音修到能播的程度。"
 summary_en: "One click removes room sound and noise, bringing phone recordings up to broadcastable quality."
-level: "core"
+level: standard
 tags: ["模型档案", "人声", "降噪", "播客", "修复"]
 tags_en: ["model profile", "voice", "denoise", "podcast", "restoration"]
 alias: ["Adobe Podcast", "Enhance Speech", "Adobe 降噪", "语音增强", "podcast enhance"]

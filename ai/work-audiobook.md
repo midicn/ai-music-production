@@ -6,7 +6,7 @@ title: "做一集有声书"
 title_en: "Produce an Audiobook Episode"
 summary: "长文本先分章，角色与气口决定听众能不能跟下去"
 summary_en: "Chapter the text first; casting and breath decide whether a listener stays."
-level: "core"
+level: standard
 tags: ["有声书", "长文本", "角色", "质检"]
 tags_en: ["audiobook", "long-form", "characters", "QC"]
 alias: ["有声书", "有声书制作", "audiobook", "长文本朗读"]

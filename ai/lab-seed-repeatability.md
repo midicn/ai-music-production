@@ -6,7 +6,7 @@ title: "种子复现实测"
 title_en: "Seed Reproducibility Test"
 summary: "固定种子与参数重复生成，核对差异来源，区分随机性与版本变化。"
 summary_en: "Repeat generation with a fixed seed and settings, trace differences, and separate randomness from version change."
-level: "core"
+level: standard
 tags: ["种子", "可复现", "对照", "实测"]
 tags_en: ["seed", "reproducibility", "controlled test", "measurement"]
 alias: ["种子复现测试", "固定种子实测", "seed reproducibility test"]

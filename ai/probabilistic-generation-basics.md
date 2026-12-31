@@ -6,7 +6,7 @@ title: "概率生成基础"
 title_en: "Basics of Probabilistic Generation"
 summary: "生成是采样而非固定输出；种子、参数与候选数决定分布和成本。"
 summary_en: "Generation samples rather than returns a fixed result; seeds, settings and candidate counts shape the distribution and the cost."
-level: "core"
+level: standard
 tags: ["概率生成", "种子", "候选", "返工", "成本"]
 tags_en: ["probabilistic generation", "seed", "candidates", "rework", "cost"]
 alias: ["随机性", "采样", "seed", "probabilistic generation"]

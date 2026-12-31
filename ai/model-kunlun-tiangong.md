@@ -6,7 +6,7 @@ title: "昆仑万维天工 SkyMusic"
 title_en: "Kunlun Tiangong SkyMusic"
 summary: "中文整曲的早期玩家，八十秒规格，版本与入口要看清。"
 summary_en: "An early Chinese full-song model with an eighty-second format; check version and entry."
-level: "core"
+level: standard
 tags: ["模型档案", "中文歌曲", "多模态", "整曲生成"]
 tags_en: ["model profile", "Chinese songs", "multimodal", "full-song generation"]
 alias: ["天工", "SkyMusic", "天工 SkyMusic"]

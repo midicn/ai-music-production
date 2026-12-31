@@ -6,7 +6,7 @@ title: "修复选型"
 title_en: "Choosing Tools for Restoration"
 summary: "修复的上限是原始素材，不是软件；先定修到什么程度，再选工具。"
 summary_en: "Restoration stops at the source material, not the software; decide how far to go before choosing a tool."
-level: "core"
+level: standard
 tags: ["选型", "修复", "降噪", "老录音"]
 tags_en: ["selection", "restoration", "noise reduction", "archival"]
 alias: ["修复选型", "降噪工具", "restoration"]

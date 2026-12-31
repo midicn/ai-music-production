@@ -6,7 +6,7 @@ title: "本地化配音"
 title_en: "Localization and Dubbing"
 summary: "合成配音要过三关，时长、重音、发音，还有授权。"
 summary_en: "Synthetic dubbing must pass timing, stress and pronunciation, then consent."
-level: "core"
+level: standard
 tags: ["配音", "本地化", "合成语音", "授权"]
 tags_en: ["dubbing", "localization", "synthetic voice", "consent"]
 alias: ["配音本地化", "多语版本", "dubbing"]

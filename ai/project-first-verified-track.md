@@ -6,7 +6,7 @@ title: "第一段可验证曲"
 title_en: "A First Verifiable Track"
 summary: "从需求到第一段可交付曲：冻结验收、生成候选、盲听筛选、导出归档"
 summary_en: "Turn a brief into a first verifiable track: freeze acceptance, generate candidates, screen by listening and archive a checkable package."
-level: "core"
+level: standard
 tags: ["项目", "验收", "交付", "候选"]
 tags_en: ["project", "acceptance", "delivery", "candidates"]
 alias: ["第一段曲", "首个项目", "可验证曲", "first track"]

@@ -6,7 +6,7 @@ title: "参考音频条件"
 title_en: "Reference Audio Conditioning"
 summary: "先区分旋律条件、音频变换与风格参考，再核对输入范围和参数含义。"
 summary_en: "Distinguish melody conditioning, audio transformation and style reference before choosing settings."
-level: "core"
+level: core
 tags: ["参考音频", "条件生成", "风格迁移", "控制"]
 tags_en: ["reference audio", "conditioning", "style transfer", "control"]
 alias: ["参考音频", "音频条件", "reference audio", "风格迁移"]

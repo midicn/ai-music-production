@@ -6,7 +6,7 @@ title: "ACE Studio（合成演唱）"
 title_en: "ACE Studio"
 summary: "把歌词和旋律唱出来，音高曲线可以手绘。"
 summary_en: "Lyrics and a melody become singing, with pitch curves you can draw."
-level: "core"
+level: standard
 tags: ["模型档案", "歌声合成", "人声", "插件"]
 tags_en: ["model profile", "singing synthesis", "vocals", "plugin"]
 alias: ["ACE Studio", "ACE 虚拟歌手", "合成演唱"]

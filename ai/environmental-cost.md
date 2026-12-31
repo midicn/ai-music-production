@@ -6,7 +6,7 @@ title: "算力与环境"
 title_en: "Compute and Environment"
 summary: "生成有算力成本，规模一上来，账单与环境账都要算"
 summary_en: "Generation costs compute, and at scale both the invoice and the environmental bill arrive"
-level: "core"
+level: standard
 tags: ["算力", "能耗", "批量", "小模型"]
 tags_en: ["compute", "energy", "batching", "small models"]
 alias: ["算力成本", "能耗", "compute cost"]

@@ -6,7 +6,7 @@ title: "记谱与音频转谱"
 title_en: "Notation and Audio-to-Score"
 summary: "把演奏或录音变成可编辑的谱面，省下打谱时间，校订仍要逐小节过。"
 summary_en: "Turning a performance into an editable score saves engraving time, but proofreading still happens bar by bar."
-level: "core"
+level: standard
 tags: ["记谱", "转谱", "制谱", "校订"]
 tags_en: ["notation", "transcription", "engraving", "proofreading"]
 alias: ["音频转谱", "AI 记谱"]

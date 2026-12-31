@@ -6,7 +6,7 @@ title: "网页生成工具"
 title_en: "Browser-Based Generators"
 summary: "打开浏览器就能出歌，省掉安装；卡人的地方在导出格式、额度与账号条款。"
 summary_en: "A browser tab produces a song without an install; the friction sits in export formats, credits and account terms."
-level: "core"
+level: standard
 tags: ["网页工具", "生成", "导出", "账号"]
 tags_en: ["browser", "generation", "export", "accounts"]
 alias: ["网页端生成", "浏览器生成器", "在线生成"]

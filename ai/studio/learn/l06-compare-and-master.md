@@ -6,7 +6,7 @@ title: "AI 音乐入门 06：看懂 QA、歌词门禁与母带"
 title_en: "AI Music 101, Lesson 06: reading QA, the lyric gate and mastering"
 summary: "12 项 QA、歌词完整度门禁、五维代理评审、母带处理，以及两种首选口径的差别。"
 summary_en: "Twelve QA checks, a lyric-completeness gate, a five-dimension proxy review, -16 LUFS mastering and two kinds of best pick."
-level: "core"
+level: standard
 tags: ["AI音乐工坊", "入门课程", "QA", "歌词门禁", "母带", "响度"]
 tags_en: ["ai music studio", "beginner course", "QA", "lyric gate", "mastering", "loudness"]
 alias: ["QA 与母带", "五维评审", "歌词门禁", "L06"]

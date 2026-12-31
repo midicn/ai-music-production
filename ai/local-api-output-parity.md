@@ -6,7 +6,7 @@ title: "本地与 API 输出对照"
 title_en: "Local and API Output Parity"
 summary: "用同输入单变量对照，核查本地与 API 输出是否可复核。"
 summary_en: "Use same-input, one-variable comparisons to check whether local and API outputs are reviewable."
-level: "core"
+level: standard
 tags: ["本地模型", "API", "对照实测", "单变量", "可复现"]
 tags_en: ["local models", "API", "comparison test", "one variable", "reproducibility"]
 alias: ["本地 API 对照", "输出对照", "output parity"]

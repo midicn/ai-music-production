@@ -6,7 +6,7 @@ title: "提示语法与结构标记"
 title_en: "Prompt Grammar and Section Tags"
 summary: "把提示当分句写：先定骨架，再下约束，最后排除。"
 summary_en: "Treat a prompt as clauses, fixing the skeleton, then constraints, then exclusions, in that order."
-level: "core"
+level: standard
 tags: ["提示词", "语法", "段落标记", "约束"]
 tags_en: ["prompting", "grammar", "section tags", "constraints"]
 alias: ["提示语法", "结构标记", "prompt grammar"]

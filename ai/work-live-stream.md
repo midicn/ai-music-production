@@ -6,7 +6,7 @@ title: "直播配乐与音效"
 title_en: "Music and SFX for Live Streams"
 summary: "循环要能一直转，触发要短，版权要覆盖直播与回放"
 summary_en: "Loops must run indefinitely, triggers stay short, and the licence must cover the feed and the replay."
-level: "core"
+level: standard
 tags: ["直播", "循环", "触发", "版权"]
 tags_en: ["live stream", "loops", "triggers", "licensing"]
 alias: ["直播配乐", "直播音效", "stream music", "live stream audio"]

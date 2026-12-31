@@ -6,7 +6,7 @@ title: "署名与披露"
 title_en: "Attribution and Disclosure"
 summary: "署名说谁做了什么，披露说怎么做的，两句都要短而具体"
 summary_en: "Credit says who did what; disclosure says how; both should be short and specific"
-level: "core"
+level: standard
 tags: ["署名", "披露", "标注", "客户要求"]
 tags_en: ["attribution", "disclosure", "labelling", "client requirements"]
 alias: ["AI 署名", "使用披露", "attribution"]

@@ -6,7 +6,7 @@ title: "音效分类与任务单"
 title_en: "Sound Design Taxonomy and Brief"
 summary: "把音效需求拆成可执行的分类与任务单，先定验收再选工具。"
 summary_en: "Turn sound-effect needs into an executable taxonomy and brief, fixing acceptance before choosing a tool."
-level: "core"
+level: standard
 tags: ["音效", "任务单", "分类", "验收"]
 tags_en: ["sound design", "brief", "taxonomy", "acceptance"]
 alias: ["音效分类", "音效任务单", "sound design brief"]

@@ -6,7 +6,7 @@ title: "反向提示"
 title_en: "Negative Prompts"
 summary: "说清不要什么，往往比反复强调要什么更有效。"
 summary_en: "Saying what you do not want often works better than repeating what you do."
-level: "core"
+level: standard
 tags: ["反向提示", "排除项", "生成", "控制"]
 tags_en: ["negative prompt", "exclusions", "generation", "control"]
 alias: ["反向提示", "排除项", "negative prompt"]

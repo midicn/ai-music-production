@@ -6,7 +6,7 @@ title: "AI 音乐入门 04：本地部署——先检测，再装模型"
 title_en: "AI Music 101, Lesson 04: local deployment — check first, then install"
 summary: "按显存选模型；ComfyUI 跑工作流，再用 Runner 直连回填工作台。"
 summary_en: "Run a read-only check, pick a model by VRAM tier, run local workflows in ComfyUI, then generate straight into the workbench via the local Runner."
-level: "core"
+level: core
 tags: ["AI音乐工坊", "入门课程", "本地部署", "硬件检测", "ComfyUI"]
 tags_en: ["ai music studio", "beginner course", "local deployment", "hardware check", "ComfyUI"]
 alias: ["本地部署", "deploy-check", "L04"]

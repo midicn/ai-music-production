@@ -6,7 +6,7 @@ title: "交互分层"
 title_en: "Interactive Layers"
 summary: "引擎要的是能单独成立、能随时开关的分层文件。"
 summary_en: "An engine needs layers that stand alone and can be switched at any bar."
-level: "core"
+level: standard
 tags: ["分层", "分轨", "循环点", "电平"]
 tags_en: ["layers", "stems", "loop points", "levels"]
 alias: ["分层配乐", "互动分层", "interactive layers"]

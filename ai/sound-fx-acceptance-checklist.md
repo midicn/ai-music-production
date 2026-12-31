@@ -2,7 +2,7 @@
 id: "sound-fx-acceptance-checklist"
 site: "ai"
 cat: "C"
-level: "core"
+level: standard
 order: 209
 tags: ["音效", "验收", "工作表"]
 tags_en: ["sound effects", "acceptance", "worksheet"]

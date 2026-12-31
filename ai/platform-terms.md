@@ -6,7 +6,7 @@ title: "平台条款"
 title_en: "Platform Terms"
 summary: "条款写的不是功能，是你上传什么、拿走什么、平台留下什么"
 summary_en: "Terms are not about features but about what you upload, take away and leave behind"
-level: "core"
+level: core
 tags: ["平台条款", "商用", "数据导出", "终止"]
 tags_en: ["terms of service", "commercial use", "export", "termination"]
 alias: ["服务条款", "使用协议", "platform terms"]

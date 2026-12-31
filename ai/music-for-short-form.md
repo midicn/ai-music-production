@@ -6,7 +6,7 @@ title: "短视频音乐"
 title_en: "Music for Short Form"
 summary: "前两秒没有钩子就没有后面，结构还要能循环"
 summary_en: "No hook in the first two seconds means no viewer, and the loop must survive repeats"
-level: "core"
+level: standard
 tags: ["短视频", "钩子", "授权", "循环"]
 tags_en: ["short form", "hook", "clearance", "loops"]
 alias: ["短视频配乐", "竖屏音乐", "short form music"]

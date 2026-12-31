@@ -6,7 +6,7 @@ title: "生成结果评估量表"
 title_en: "An Evaluation Rubric"
 summary: "四个维度分开打分，别让总分遮住一个一分"
 summary_en: "Score four dimensions separately; a total hides the one that failed"
-level: "core"
+level: core
 tags: ["评估", "量表", "可改性", "权利"]
 tags_en: ["evaluation", "rubric", "editability", "rights"]
 alias: ["评估量表", "评分表", "generation rubric"]

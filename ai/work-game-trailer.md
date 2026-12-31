@@ -6,7 +6,7 @@ title: "做游戏预告片"
 title_en: "Cut a Game Trailer"
 summary: "先标 hit point 再写音乐，版本与授权一起交"
 summary_en: "Mark the hit points before writing, and ship versions with the licence."
-level: "core"
+level: standard
 tags: ["游戏预告片", "落点", "版本", "授权"]
 tags_en: ["game trailer", "hit points", "versions", "licensing"]
 alias: ["游戏预告片", "预告片配乐", "game trailer", "trailer cut"]

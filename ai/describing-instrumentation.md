@@ -6,7 +6,7 @@ title: "描述配器"
 title_en: "Describing Instrumentation"
 summary: "说清谁在演奏、怎么演奏、占多大比重，比说丰富有用得多。"
 summary_en: "Say who plays, how they play and how much space they take, which beats saying rich."
-level: "core"
+level: standard
 tags: ["配器", "提示", "织体", "描述"]
 tags_en: ["instrumentation", "prompt", "texture", "description"]
 alias: ["描述配器", "编制描述", "instrumentation"]

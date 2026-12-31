@@ -6,7 +6,7 @@ title: "预告片音乐"
 title_en: "Trailer Music with AI"
 summary: "预告片靠留白和落点，生成素材要按 hit point 重剪"
 summary_en: "Trailers run on silence and hit points; generated cues must be re-cut to them"
-level: "core"
+level: standard
 tags: ["预告片", "结构", "重音落点", "剪辑"]
 tags_en: ["trailers", "structure", "hit points", "editing"]
 alias: ["预告片配乐", "电影预告", "trailer music"]

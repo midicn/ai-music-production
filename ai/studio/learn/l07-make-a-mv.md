@@ -6,7 +6,7 @@ title: "AI 音乐入门 07：从一首歌到一支完整 MV"
 title_en: "AI Music 101, Lesson 07: from a track to a complete MV"
 summary: "MV 规格、字幕按实际音轨对齐、画面边界与来源记录，以及三步导出成片。"
 summary_en: "Batch-01 MV specs, subtitles aligned to the real vocal track, visual boundaries, provenance and the three-step 720p workbench export."
-level: "core"
+level: standard
 tags: ["AI音乐工坊", "入门课程", "MV", "字幕", "来源记录"]
 tags_en: ["ai music studio", "beginner course", "MV", "subtitles", "provenance"]
 alias: ["完整 MV", "MV 制作", "L07"]

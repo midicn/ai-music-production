@@ -6,7 +6,7 @@ title: "影视配乐"
 title_en: "AI for Film Scoring"
 summary: "AI 能出 temp 和短 cue，长片的结构与主题仍要人来写"
 summary_en: "AI can draft temp scores and short cues; long arcs and themes still need a composer"
-level: "core"
+level: standard
 tags: ["影视配乐", "临时音轨", "主题发展", "导演沟通"]
 tags_en: ["film scoring", "temp score", "thematic development", "director notes"]
 alias: ["影视配乐", "电影配乐", "film scoring"]

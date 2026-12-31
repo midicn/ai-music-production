@@ -6,7 +6,7 @@ title: "母带 AI 工具"
 title_en: "AI Mastering Tools"
 summary: "自动母带能快速给出可听的结果，但目标响度与动态取舍仍要人定。"
 summary_en: "Automatic mastering returns a listenable result fast, but loudness targets and dynamics remain human calls."
-level: "core"
+level: standard
 tags: ["母带", "自动母带", "响度", "动态"]
 tags_en: ["mastering", "automated mastering", "loudness", "dynamics"]
 alias: ["自动母带", "AI 母带", "AI mastering"]

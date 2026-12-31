@@ -6,7 +6,7 @@ title: "网易天音"
 title_en: "NetEase Tianyin"
 summary: "作词、编曲、演唱分三段做，中文初稿快，成品要自己收。"
 summary_en: "Lyrics, arrangement and singing in three stages; fast Chinese drafts, finish them yourself."
-level: "core"
+level: standard
 tags: ["模型档案", "中文歌曲", "作词", "编曲"]
 tags_en: ["model profile", "Chinese songs", "lyric writing", "arrangement"]
 alias: ["天音", "网易天音", "天音 AI 写歌"]

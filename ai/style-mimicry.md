@@ -6,7 +6,7 @@ title: "风格模仿"
 title_en: "Style Mimicry"
 summary: "学一种手法可以，借一个在世者的名字卖钱要另说。"
 summary_en: "Learning a set of devices is one thing; selling a living artist's name is another."
-level: "core"
+level: standard
 tags: ["风格", "模仿", "致敬", "搭便车"]
 tags_en: ["style", "mimicry", "homage", "free-riding"]
 alias: ["风格模仿", "模仿风格", "style transfer"]

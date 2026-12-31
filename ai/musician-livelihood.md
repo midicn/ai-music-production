@@ -6,7 +6,7 @@ title: "音乐人生计"
 title_en: "Musician Livelihood"
 summary: "被替代的常常不是创作，是伴奏、配乐库与代录 demo 这些活"
 summary_en: "What gets displaced is rarely composition but session work, library cues and demo vocals"
-level: "core"
+level: standard
 tags: ["生计", "录音棚", "配乐库", "现场"]
 tags_en: ["livelihood", "session work", "library music", "live work"]
 alias: ["音乐人生计", "行业影响", "musician livelihood"]

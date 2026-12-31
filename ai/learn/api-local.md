@@ -6,7 +6,7 @@ title: "API 与本地模型"
 title_en: "APIs and Local Models"
 summary: "从环境、推理、队列、重试、缓存到批量、成本、隐私与监控。"
 summary_en: "Move from environment and inference through queues, retries, caching, batching, cost, privacy and monitoring."
-level: "core"
+level: standard
 tags: ["学习路径", "API", "本地模型", "自动化", "工程化"]
 tags_en: ["learning path", "API", "local models", "automation", "engineering"]
 alias: ["API 学习路径", "本地部署", "AI music pipeline"]

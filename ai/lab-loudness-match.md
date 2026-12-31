@@ -6,7 +6,7 @@ title: "响度对齐实测"
 title_en: "Loudness Matching Test"
 summary: "先对齐综合响度与真峰值，再判断剩余差异是否来自响度。"
 summary_en: "Match integrated loudness and true peak first, then judge whether any remaining difference is still about level."
-level: "core"
+level: standard
 tags: ["实测", "响度", "盲听", "母带", "对照"]
 tags_en: ["lab test", "loudness", "blind listening", "mastering", "A/B test"]
 alias: ["响度实测", "响度对齐对照", "loudness matching"]

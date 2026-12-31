@@ -6,7 +6,7 @@ title: "游戏音频运行时预算"
 title_en: "Game Audio Runtime Budget"
 summary: "用声音数、内存与 CPU 预算表，控制引擎内音频运行时开销。"
 summary_en: "Use voice, memory and CPU budgets to control audio runtime cost inside the engine."
-level: "core"
+level: standard
 tags: ["游戏音频", "运行时", "预算", "清单", "性能"]
 tags_en: ["game audio", "runtime", "budget", "checklist", "performance"]
 alias: ["音频运行时预算", "游戏音频性能", "runtime audio budget"]

@@ -6,7 +6,7 @@ title: "成本与返工估算"
 title_en: "Cost and Rework Estimation"
 summary: "用固定任务跑成本与返工估算，一次只改一项，核对金额与积分。"
 summary_en: "Run a cost and rework estimate on a fixed task, changing one input at a time and keeping money and credits separate."
-level: "core"
+level: standard
 tags: ["成本估算", "返工", "实测", "预算", "积分"]
 tags_en: ["cost estimation", "rework", "lab test", "budget", "credits"]
 alias: ["成本与返工估算", "返工成本实测", "cost rework lab"]

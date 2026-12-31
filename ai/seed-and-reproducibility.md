@@ -6,7 +6,7 @@ title: "种子与可复现"
 title_en: "Seeds and Reproducibility"
 summary: "记下种子与全部参数，但别指望两次生成完全一样"
 summary_en: "Log the seed and every parameter, but do not expect two runs to match exactly."
-level: "core"
+level: standard
 tags: ["种子", "复现", "参数记录", "版本"]
 tags_en: ["seed", "reproducibility", "parameter log", "versions"]
 alias: ["可复现性", "随机种子", "reproducibility"]

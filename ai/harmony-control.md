@@ -6,7 +6,7 @@ title: "和声控制"
 title_en: "Controlling Harmony"
 summary: "把和弦走向写清楚，用低音与转位逐小节核对生成结果。"
 summary_en: "Write the progression out and check the result bar by bar against its bass line and inversions."
-level: "core"
+level: standard
 tags: ["和声", "和弦进行", "离调", "转调"]
 tags_en: ["harmony", "chord progression", "borrowed chord", "modulation"]
 alias: ["和声控制", "和弦走向", "harmony control"]

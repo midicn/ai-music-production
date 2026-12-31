@@ -6,7 +6,7 @@ title: "调用成本与配额"
 title_en: "API Cost and Quotas"
 summary: "计费单位决定成本结构；先算一次任务真正跑几遍，再谈单价。"
 summary_en: "Billing units shape the real cost. Estimate how many runs a task takes before comparing headline rates."
-level: "core"
+level: core
 tags: ["API", "成本", "计费", "配额"]
 tags_en: ["API", "cost", "billing", "quotas"]
 alias: ["调用成本", "计费口径", "API 配额"]

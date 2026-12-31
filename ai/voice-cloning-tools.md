@@ -6,7 +6,7 @@ title: "人声克隆工具"
 title_en: "Voice Cloning Tools"
 summary: "克隆声音在技术上已很成熟，真正的问题是同意与用途。"
 summary_en: "Cloning a voice is technically mature; the real questions are consent and use."
-level: "core"
+level: standard
 tags: ["人声克隆", "合成人声", "同意", "权利"]
 tags_en: ["voice cloning", "synthetic voice", "consent", "rights"]
 alias: ["人声克隆", "声音克隆", "voice cloning", "换声"]

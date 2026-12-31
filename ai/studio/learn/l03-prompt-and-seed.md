@@ -6,7 +6,7 @@ title: "AI 音乐入门 03：提示词、歌词与 seed 的可复现写法"
 title_en: "AI Music 101, Lesson 03: reproducible prompts, lyrics and seeds"
 summary: "主题拆成七维brief与四模型提示词；固定seed、时长和调性，只改一个变量。"
 summary_en: "Turn a theme into a seven-dimension brief and four model prompts; fix seed, duration and key, changing one variable at a time."
-level: "core"
+level: standard
 tags: ["AI音乐工坊", "入门课程", "提示词", "seed", "同题对比"]
 tags_en: ["ai music studio", "beginner course", "prompt", "seed", "same-brief comparison"]
 alias: ["提示词与 seed", "提示词", "seed", "L03"]

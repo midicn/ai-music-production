@@ -6,7 +6,7 @@ title: "游戏状态切换表"
 title_en: "Game State Transition Map"
 summary: "用状态与切换条件表，让音频在玩法状态间可预测地切换。"
 summary_en: "Map states and transition conditions so game audio switches predictably between gameplay states."
-level: "core"
+level: standard
 tags: ["游戏音频", "状态切换", "中间件", "清单", "验收"]
 tags_en: ["game audio", "state switching", "middleware", "checklist", "acceptance"]
 alias: ["状态切换表", "游戏音频状态", "state transition map"]

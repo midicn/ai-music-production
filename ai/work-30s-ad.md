@@ -6,7 +6,7 @@ title: "三十秒广告"
 title_en: "A Thirty-Second Ad"
 summary: "广告音乐要在两秒内抓住人，还要能剪成十五秒和六秒"
 summary_en: "Ad music must hook in two seconds and survive cuts to fifteen and six."
-level: "core"
+level: core
 tags: ["广告", "品牌", "剪辑", "交付"]
 tags_en: ["advertising", "brand", "editing", "delivery"]
 alias: ["30秒广告", "广告配乐", "TVC 音乐", "30s ad"]

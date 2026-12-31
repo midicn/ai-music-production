@@ -6,7 +6,7 @@ title: "客户审阅"
 title_en: "Client Review"
 summary: "一次给三个选项，按阶段收反馈，修改有边界"
 summary_en: "Three options per stage, structured notes, and revisions with a boundary."
-level: "core"
+level: standard
 tags: ["客户", "审阅", "反馈", "修改"]
 tags_en: ["client", "review", "feedback", "revisions"]
 alias: ["客户审阅", "反馈流程", "client feedback"]

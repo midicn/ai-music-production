@@ -6,7 +6,7 @@ title: "生成结果的量化"
 title_en: "Quantizing Generated Parts"
 summary: "量化只修对不齐的音符，整轨全量量化会把演奏感一起修没"
 summary_en: "Quantise only the notes that miss the grid; a blanket pass removes the playing along with the error."
-level: "core"
+level: standard
 tags: ["量化", "网格", "律动", "强度"]
 tags_en: ["quantization", "grid", "groove", "strength"]
 alias: ["对网格", "量化强度", "quantize"]

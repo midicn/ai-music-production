@@ -6,7 +6,7 @@ title: "平衡与遮蔽"
 title_en: "Balance and Masking"
 summary: "生成的声部先抢频段，再谈均衡，顺序反了只会越修越薄"
 summary_en: "Generated parts fight over the same register first, so fix register and density before reaching for EQ."
-level: "core"
+level: core
 tags: ["平衡", "遮蔽", "音区", "编曲密度"]
 tags_en: ["balance", "masking", "register", "density"]
 alias: ["遮蔽", "声部打架", "balance and masking"]

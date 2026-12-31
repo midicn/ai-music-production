@@ -6,7 +6,7 @@ title: "翻唱"
 title_en: "A Cover Version"
 summary: "词曲许可与录音许可分开算，改歌词就变成另一件事"
 summary_en: "Composition and master licences are separate; changing lyrics makes it a different job."
-level: "core"
+level: standard
 tags: ["翻唱", "授权", "人声", "编曲"]
 tags_en: ["cover", "licensing", "vocals", "arrangement"]
 alias: ["翻唱", "cover", "翻唱授权", "二次演唱"]

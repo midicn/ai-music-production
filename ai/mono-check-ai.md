@@ -6,7 +6,7 @@ title: "AI 混音的单声道兼容"
 title_en: "Mono Compatibility for AI Mixes"
 summary: "生成素材的宽度常靠声道差异撑着，单声道一求和就露出抵消、变薄和残留。"
 summary_en: "Generated width often relies on channel differences; mono summing reveals cancellation, thinning and residue."
-level: "core"
+level: core
 tags: ["单声道", "相位", "相关性", "AI 分轨", "验收"]
 tags_en: ["mono", "phase", "correlation", "AI stems", "acceptance"]
 alias: ["单声道检查", "相位兼容", "折叠测试", "mono check"]

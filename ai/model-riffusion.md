@@ -6,7 +6,7 @@ title: "Riffusion（早期频谱模型）"
 title_en: "Riffusion (early spectrogram model)"
 summary: "介绍早期riffusion-hobby的频谱扩散与音频还原"
 summary_en: "This entry covers early riffusion-hobby spectrogram diffusion and audio reconstruction, not later online products."
-level: "core"
+level: standard
 tags: ["模型档案", "频谱生成", "循环", "低保真"]
 tags_en: ["model profile", "spectrogram", "loops", "lo-fi"]
 alias: ["Riffusion", "频谱生成", "循环生成"]

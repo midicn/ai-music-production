@@ -6,7 +6,7 @@ title: "视频配乐辅助"
 title_en: "Scoring Assistance for Picture"
 summary: "对着画面生成临时配乐与变体，快在试方向，慢在跟剪辑与清权。"
 summary_en: "Generating temp scores and variants against picture is fast for direction, slow for conforms and clearances."
-level: "core"
+level: standard
 tags: ["配乐", "视频", "同步", "授权"]
 tags_en: ["scoring", "video", "sync", "licensing"]
 alias: ["AI 配乐", "视频同步"]
