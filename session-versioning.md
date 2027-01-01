@@ -6,7 +6,7 @@ title: 工程版本管理
 title_en: Session Versioning
 summary: 用可回溯的命名与快照，避免最终版最终版二吞掉好想法。
 summary_en: Saving recoverable snapshots with clear names, so a good take survives the next round of edits and every change can be explained.
-level: core
+level: standard
 tags: [DAW, 版本管理, 工作流]
 tags_en: [DAW, versioning, workflow]
 alias: [版本管理, 工程版本, 快照, versioning, session version]

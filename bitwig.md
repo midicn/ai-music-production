@@ -7,7 +7,7 @@ title: Bitwig Studio
 title_en: Bitwig Studio
 summary: 以调制系统与模块化环境为核心的 DAW，声音设计与现场电子常用。
 summary_en: A DAW built around modulation and a modular environment, common in sound design and live electronics.
-level: core
+level: standard
 tags: [DAW, 声音设计, 模块化]
 tags_en: [DAW, sound design, modular]
 alias: [Bitwig, Bitwig Studio, 比特维格]

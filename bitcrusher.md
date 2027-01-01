@@ -6,7 +6,7 @@ title: 比特压碎
 title_en: Bitcrushing
 summary: 降位深与降采样率是两件事，一个给颗粒，一个给镜像。
 summary_en: Lowering bit depth and sample rate are two different moves, one adds grain, the other aliases.
-level: core
+level: standard
 tags: [效果器, 低保真, 量化, 混叠]
 tags_en: [effects, lo-fi, quantization, aliasing]
 alias: [比特压碎, 位深压缩, 降采样, 比特粉碎, bitcrusher, bit crush]

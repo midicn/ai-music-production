@@ -7,7 +7,7 @@ title: Softube Console
 title_en: Softube Console
 summary: 硬件控制器加通道条建模，把调音台的手感搬进电脑，但只给你一种台子的味道。
 summary_en: A hardware controller plus channel-strip models that bring console feel into the box — with one console's flavour at a time.
-level: core
+level: standard
 tags: [混音, 通道条, 控制器, 插件]
 tags_en: [mixing, channel strip, controller, plug-in]
 alias: [Softube, Console 1, 通道条, 调音台建模, SSL 4000]

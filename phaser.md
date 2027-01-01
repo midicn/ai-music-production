@@ -6,7 +6,7 @@ title: 相位器
 title_en: The Phaser
 summary: 全通滤波器移动陷波，扫动比镶边更柔、更宽。
 summary_en: All-pass stages move notches for a sweep that is softer and wider than flanging.
-level: core
+level: standard
 tags: [效果器, 调制, 相位器, 全通滤波]
 tags_en: [effects, modulation, phaser, all-pass]
 alias: [相位器, 移相器, 全通滤波, phaser, phase shifter]

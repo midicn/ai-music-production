@@ -6,7 +6,7 @@ title: 旋律加花
 title_en: Melodic Fills
 summary: 在旋律的空档里加短句，把两句连起来而不是填满。
 summary_en: Short figures in the gaps join phrases instead of filling every hole.
-level: core
+level: standard
 tags: [编曲, 旋律, 加花]
 tags_en: [arranging, melody, fills]
 alias: [旋律加花, 加花, melodic fills, ornamentation]

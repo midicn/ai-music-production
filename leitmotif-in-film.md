@@ -6,7 +6,7 @@ title: 主题动机（Leitmotif）
 title_en: Leitmotif in Film
 summary: 用一个短动机标记人物与命运，靠变形而不是换材料完成叙事。
 summary_en: A short motive marks a character or a fate, and variation rather than new material carries the story.
-level: core
+level: standard
 tags: [主题动机, 主导动机, 人物主题, 变形, 配乐]
 tags_en: [leitmotif, character theme, variation, film scoring]
 alias: [主题动机, 主导动机, 人物主题, leitmotif]

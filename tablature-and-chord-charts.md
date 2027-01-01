@@ -6,7 +6,7 @@ title: 六线谱与和弦谱
 title_en: Tablature and Chord Charts
 summary: 五线谱不是唯一写法，六线谱与和弦谱为演奏者省下读谱成本。
 summary_en: Staff notation is not the only option; tablature and chord charts save players the cost of reading.
-level: core
+level: standard
 tags: [六线谱, 和弦谱, 记谱, 流行音乐]
 tags_en: [tablature, chord chart, notation, popular music]
 alias: [六线谱, 吉他谱, 和弦谱, tab, chord chart]

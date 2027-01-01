@@ -6,7 +6,7 @@ title: 单音与复音
 title_en: Mono and Poly
 summary: 一次只响一个音还是同时响多个，决定了演奏与编曲的写法。
 summary_en: One voice at a time or many at once; the choice changes both playing and arranging.
-level: core
+level: standard
 tags: [合成, 单音, 复音, 声部]
 tags_en: [synthesis, monophonic, polyphonic, voices]
 alias: [单音与复音, 单音合成, 复音合成, mono and poly, monophonic polyphonic]

@@ -6,7 +6,7 @@ title: 制谱与 DAW 往返
 title_en: Score and DAW Round Trips
 summary: 乐谱与 DAW 往返，真正的难题是力度、连奏与时间基准的转换。
 summary_en: Round trips between score and DAW succeed or fail on velocity, legato and the time base.
-level: core
+level: standard
 tags: [制谱, DAW, 交换, 工作流]
 tags_en: [notation, DAW, exchange, workflow]
 alias: [制谱与 DAW 往返, 乐谱往返, 谱面交换, score DAW round trip, notation workflow]

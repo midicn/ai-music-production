@@ -6,7 +6,7 @@ title: 声音的物理性
 title_en: What Sound Is
 summary: 声音是介质中的压强波动，理解它才谈得上处理房间与监听。
 summary_en: Sound is a pressure wave in a medium; separating source, room and ear is the first step in monitoring.
-level: core
+level: standard
 tags: [声学, 声波, 压强, 介质, 监听基础]
 tags_en: [acoustics, sound wave, pressure, medium, monitoring basics]
 alias: [声音, 声波, 物理声学, sound, acoustics, vibration]

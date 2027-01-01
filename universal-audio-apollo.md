@@ -7,7 +7,7 @@ title: Universal Audio Apollo
 title_en: Universal Audio Apollo
 summary: 带板载 DSP 的接口，卖点是录音时就能用建模前级与插件，代价是生态绑定。
 summary_en: An interface with on-board DSP, sold on modelled preamps and plugins while tracking — the price is ecosystem lock-in.
-level: core
+level: standard
 tags: [音频接口, DSP, 建模, 录音]
 tags_en: [audio interface, DSP, modelling, recording]
 alias: [Apollo, UAD, 阿波罗, Unison, 建模话放]

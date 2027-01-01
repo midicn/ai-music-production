@@ -7,7 +7,7 @@ title: AI 母带的边界
 title_en: The Limits of AI Mastering
 summary: 自动母带能对齐响度与音色，补不了混音和结构上的问题。
 summary_en: Automatic mastering can match loudness and tone; it cannot repair a mix or a structure.
-level: core
+level: standard
 tags: [AI, 母带, 响度, 边界]
 tags_en: [AI, mastering, loudness, limits]
 alias: [AI 母带, 自动母带, AI mastering, 智能母带]

@@ -6,7 +6,7 @@ title: 瞬态整形器
 title_en: Transient Shaper
 summary: 把音头与余音分开处理，为什么它不需要阈值也不会随力度变。
 summary_en: Separating attack from sustain, and why a transient shaper needs no threshold and ignores playing level.
-level: core
+level: standard
 tags: [效果器, 动态, 瞬态, 听感]
 tags_en: [effects, dynamics, transient, listening]
 alias: [瞬态整形器, 瞬态塑形, 音头, 延音, transient shaper]

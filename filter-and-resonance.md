@@ -6,7 +6,7 @@ title: 滤波器与共振
 title_en: Filters and Resonance
 summary: 截止决定明暗，共振决定截止点附近谁先被听见。
 summary_en: Cutoff sets brightness; resonance decides which band around the cutoff speaks first.
-level: core
+level: standard
 tags: [合成, 滤波器, 共振, 截止]
 tags_en: [synthesis, filter, resonance, cutoff]
 alias: [滤波器与共振, 截止频率, 滤波器共振, resonance, filter cutoff]

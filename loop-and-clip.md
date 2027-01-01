@@ -6,7 +6,7 @@ title: 循环与片段
 title_en: Loops and Clips
 summary: 循环决定重复哪一段，片段决定这段装什么。
 summary_en: A loop decides which range repeats, while a clip decides what that range contains.
-level: core
+level: standard
 tags: [音序, 循环, 片段, 编排]
 tags_en: [sequencing, loop, clip, arrangement]
 alias: [循环, 片段, 循环区间, loop, clip, loop region]

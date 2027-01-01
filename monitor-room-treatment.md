@@ -6,7 +6,7 @@ title: 监听室声学处理
 title_en: Monitor Room Treatment
 summary: 房间先决定你听到什么，吸声与扩散要按问题分布，不是贴满墙。
 summary_en: The room decides what you hear first; absorption and diffusion follow the problem, not the wall area.
-level: core
+level: standard
 tags: [监听室, 吸声, 扩散, 声学处理]
 tags_en: [monitoring room, absorption, diffusion, acoustic treatment]
 alias: [监听室处理, 房间处理, 吸声, 扩散, room treatment]

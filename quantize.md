@@ -6,7 +6,7 @@ title: 量化
 title_en: Quantise
 summary: 把演奏的音头吸到网格上，用强度决定吸多少。
 summary_en: Pulls performed attacks onto a grid, with strength deciding how far each note moves.
-level: core
+level: standard
 tags: [音序, 量化, 节奏, 网格]
 tags_en: [sequencing, quantise, rhythm, grid]
 alias: [量化, 对齐网格, 音符吸附, quantize, quantise, quantization]

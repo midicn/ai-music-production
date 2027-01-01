@@ -6,7 +6,7 @@ title: 贴片剪辑
 title_en: Music Editing to Picture
 summary: 音乐剪辑先保节奏与和声落点，再让画面与音乐互相让步。
 summary_en: Music editing protects rhythmic and harmonic landing points first, then lets picture and music trade concessions.
-level: core
+level: standard
 tags: [贴片, 音乐剪辑, 画面同步, 配乐]
 tags_en: [music editing, picture sync, scoring, film]
 alias: [贴片, 音乐剪辑, 对画面, music editing]

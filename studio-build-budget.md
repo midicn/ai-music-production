@@ -6,7 +6,7 @@ title: 录音棚预算
 title_en: Budgeting a Studio Build
 summary: 钱先给房间、电与监听，麦克风和插件放到后面，顺序错了很难补。
 summary_en: Spend on the room, power and monitoring first; microphones and plugins come later, and that order is hard to reverse.
-level: core
+level: standard
 tags: [录音棚, 预算, 声学处理, 隔声, 监听]
 tags_en: [studio, budget, acoustic treatment, sound isolation, monitoring]
 alias: [录音棚预算, 工作室建造, 装修预算, studio budget, build budget]

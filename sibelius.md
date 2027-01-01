@@ -7,7 +7,7 @@ title: Sibelius（记谱与院校生态）
 title_en: Sibelius
 summary: 老牌制谱软件，强在院校教学、分谱与既有出版流程的衔接。
 summary_en: A long-established notation program whose strength is teaching workflows, parts and the publishing chain around it.
-level: core
+level: standard
 tags: [记谱, 制谱, 分谱, 教学]
 tags_en: [notation, engraving, parts, education]
 alias: [Sibelius, 西贝柳斯制谱, Avid Sibelius, Sibelius Ultimate]

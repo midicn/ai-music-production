@@ -6,7 +6,7 @@ title: 弦乐奏法与记谱
 title_en: String Articulation and Notation
 summary: 连奏、断奏、顿弓与滑音都要写成演奏动作，不能只靠一个力度记号。
 summary_en: Legato, staccato and slides are playing actions to write down, not effects left to a dynamic mark.
-level: core
+level: standard
 tags: [配器, 弦乐, 弓法, 记谱]
 tags_en: [orchestration, strings, bowing, notation]
 alias: [弦乐奏法, 弓法, 连奏断奏, 滑音记谱, string articulation, bowing]

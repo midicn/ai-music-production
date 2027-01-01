@@ -6,7 +6,7 @@ title: 合成导论
 title_en: Introduction to Synthesis
 summary: 从振荡器到滤波器，先弄清声音是怎样被造出来的。
 summary_en: Before choosing a method, learn how oscillators, filters and envelopes turn electricity into a playable timbre.
-level: core
+level: standard
 tags: [合成, 导论, 振荡器, 包络]
 tags_en: [synthesis, introduction, oscillator, envelope]
 alias: [合成导论, 合成器原理, synthesis introduction, synthesis basics]

@@ -6,7 +6,7 @@ title: 时间码 LTC 与 MTC
 title_en: Timecode, LTC and MTC
 summary: 用帧地址对齐画面，LTC 走音频，MTC 走 MIDI。
 summary_en: Frame addresses align music to picture, with LTC travelling as audio and MTC as MIDI.
-level: core
+level: standard
 tags: [音序, 时间码, 同步, 影视]
 tags_en: [sequencing, timecode, sync, film]
 alias: [时间码, 帧同步, LTC, MTC, timecode, SMPTE]

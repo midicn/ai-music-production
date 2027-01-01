@@ -6,7 +6,7 @@ title: 多段压缩
 title_en: Multiband Compression
 summary: 分频段各自控制动态，让低频不再拖着高频一起抽吸。
 summary_en: Separate dynamics per frequency band, so the low end no longer pumps the whole mix.
-level: core
+level: standard
 tags: [效果器, 动态, 多段压缩, 分频]
 tags_en: [effects, dynamics, multiband, crossover]
 alias: [多段压缩, 分频压缩, 多频段压缩, multiband compression, multiband]

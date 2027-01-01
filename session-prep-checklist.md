@@ -6,7 +6,7 @@ title: 录音前准备
 title_en: Session Prep Checklist
 summary: 把能提前决定的事全部提前，到场的人只做演奏
 summary_en: Decide everything that can be decided early, so the people in the room only have to play.
-level: core
+level: standard
 tags: [录音, 流程, 准备]
 tags_en: [recording, workflow, preparation]
 alias: [准备清单, 开录清单, 录音准备, checklist, session prep, prep list]

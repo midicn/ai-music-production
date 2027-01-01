@@ -6,7 +6,7 @@ title: 低频振荡器 LFO
 title_en: Low-Frequency Oscillator
 summary: 慢速振荡器不发声，却让音色持续运动。
 summary_en: A slow oscillator makes no sound of its own, yet keeps the timbre in motion.
-level: core
+level: standard
 tags: [合成, LFO, 调制, 颤音]
 tags_en: [synthesis, LFO, modulation, vibrato]
 alias: [LFO, 低频振荡器, 颤音, 震音, low frequency oscillator]

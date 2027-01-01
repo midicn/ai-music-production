@@ -6,7 +6,7 @@ title: 插件格式
 title_en: Plug-in Formats
 summary: VST3、AU、AAX、CLAP 决定工程能否在另一台机器打开。
 summary_en: VST3, AU, AAX and CLAP decide whether a project opens on another machine.
-level: core
+level: standard
 tags: [插件, 宿主, 兼容, 工程交付]
 tags_en: [plug-ins, host, compatibility, session delivery]
 alias: [插件格式, VST, VST3, AU, AAX, CLAP]

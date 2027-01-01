@@ -6,7 +6,7 @@ title: 音高修正
 title_en: Pitch Correction
 summary: 修音高改的不只是音准，还有滑音、颤音与共振峰。
 summary_en: Pitch correction moves more than tuning; it touches glides, vibrato and formants.
-level: core
+level: standard
 tags: [效果器, 修音, 人声, 共振峰, 滑音]
 tags_en: [effects, pitch correction, vocals, formants, glides]
 alias: [音高修正, 修音, 自动修音, pitch correction, vocal tuning]

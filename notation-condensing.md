@@ -6,7 +6,7 @@ title: 总谱缩编
 title_en: Condensing a Full Score
 summary: 缩编是给眼睛看的版本，分谱与力度仍要逐行还原。
 summary_en: A condensed score is a reading view; parts, dynamics and cues still have to be unfolded line by line.
-level: core
+level: standard
 tags: [记谱, 总谱, 缩编, 分谱]
 tags_en: [notation, full score, condensing, parts]
 alias: [总谱缩编, 缩编谱, condensing, condensed score]

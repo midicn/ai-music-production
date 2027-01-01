@@ -6,7 +6,7 @@ title: 磁带模拟
 title_en: Tape Emulation
 summary: 磁带同时改变频响、饱和、抖晃与底噪，不只加暖。
 summary_en: Tape changes frequency response, saturation, wow and hiss at once; it is not just warmth.
-level: core
+level: standard
 tags: [效果器, 磁带, 饱和, 抖晃, 底噪]
 tags_en: [effects, tape, saturation, wow and flutter, hiss]
 alias: [磁带模拟, 磁带饱和, 磁带味, tape emulation, tape saturation]

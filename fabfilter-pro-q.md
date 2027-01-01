@@ -7,7 +7,7 @@ title: Pro-Q（动态均衡）
 title_en: Pro-Q (Dynamic EQ)
 summary: 频段能跟着电平自己动，修共振与压齿音各走一步。
 summary_en: Bands that move with level, so a resonance or a sibilant can be tamed without a second processor.
-level: core
+level: standard
 tags: [插件, 均衡, 动态均衡, 混音]
 tags_en: [plugin, EQ, dynamic EQ, mixing]
 alias: [Pro-Q, FabFilter Pro-Q, 动态均衡, dynamic EQ, 均衡插件]
@@ -37,6 +37,57 @@ source_level: B
 ---
 
 ::: zh
+
+```svg
+<svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Pro-Q（动态均衡）">
+  <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
+  <rect x="0" y="0" width="920" height="8" rx="4" fill="#9C7A3C"/>
+  <text x="36" y="48" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="700" fill="#2A2724">Pro-Q（动态均衡）</text>
+  <text x="36" y="76" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" fill="#6E6A64">频段能跟着电平自己动，修共振与压齿音各走一步。</text>
+  <line x1="36" y1="118" x2="884" y2="118" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="127" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="127" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="150" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">01</text>
+  <text x="84" y="150" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">能替你做完什么</text>
+  <rect x="36" y="175" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="175" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="198" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">02</text>
+  <text x="84" y="198" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">它怎么工作</text>
+  <rect x="36" y="223" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="223" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="246" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">03</text>
+  <text x="84" y="246" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">哪里会坑你</text>
+  <rect x="36" y="271" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="271" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="294" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">04</text>
+  <text x="84" y="294" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">换成什么</text>
+  <rect x="36" y="319" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="319" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="342" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">05</text>
+  <text x="84" y="342" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">先学三件事</text>
+  <rect x="36" y="367" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="367" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="390" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">06</text>
+  <text x="84" y="390" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">读者前提与学习目标</text>
+  <rect x="36" y="415" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="415" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="438" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">07</text>
+  <text x="84" y="438" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">可执行步骤</text>
+  <rect x="36" y="463" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="463" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="486" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">08</text>
+  <text x="84" y="486" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">具体案例</text>
+  <rect x="36" y="511" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="511" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="534" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">09</text>
+  <text x="84" y="534" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">怎么听出来：参数与听感的对应</text>
+  <rect x="36" y="559" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="559" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="582" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">10</text>
+  <text x="84" y="582" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">失败案例与排查</text>
+  <text x="36" y="648" font-family="system-ui,sans-serif" font-size="10" fill="#6E6A64">本篇结构示意 · 依据本页小节标题生成</text>
+</svg>
+```
 ## 能替你做完什么
 
 把录好的钢琴、弦乐或人声里固定的共振削掉，不必重录。给某件乐器开一条窄带，让它在副歌里露出来，而不整体提亮。把现场录音里空调与低频轰鸣的一段单独收掉，句子其余部分不动。压住只在强奏时出现的低频堆积或齿音，弱奏时保持原样。在总线上分中、侧处理，修单声道兼容问题。母带前做最后一遍清理，低频、浑浊、刺耳各归一段。
@@ -122,6 +173,58 @@ TDR Nova 也有动态段，免费档就能做窄带控制；需要更多段数�
 :::
 
 ::: en
+
+```svg
+<svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Pro-Q (Dynamic EQ)">
+  <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
+  <rect x="0" y="0" width="920" height="8" rx="4" fill="#9C7A3C"/>
+  <text x="36" y="48" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="700" fill="#2A2724">Pro-Q (Dynamic EQ)</text>
+  <text x="36" y="76" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" fill="#6E6A64">Bands that move with level, so a resonance or a sibilant can be tamed without a second</text>
+  <text x="36" y="94" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="12" fill="#6E6A64">processor.</text>
+  <line x1="36" y1="120" x2="884" y2="120" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="129" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="129" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="152" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">01</text>
+  <text x="84" y="152" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">What it finishes for you</text>
+  <rect x="36" y="177" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="177" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="200" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">02</text>
+  <text x="84" y="200" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">How it works</text>
+  <rect x="36" y="225" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="225" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="248" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">03</text>
+  <text x="84" y="248" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">Where it bites</text>
+  <rect x="36" y="273" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="273" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="296" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">04</text>
+  <text x="84" y="296" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">What to swap in</text>
+  <rect x="36" y="321" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="321" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="344" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">05</text>
+  <text x="84" y="344" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">First three things</text>
+  <rect x="36" y="369" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="369" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="392" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">06</text>
+  <text x="84" y="392" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">Reader prerequisites and learning goals</text>
+  <rect x="36" y="417" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="417" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="440" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">07</text>
+  <text x="84" y="440" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">Executable steps</text>
+  <rect x="36" y="465" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="465" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="488" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">08</text>
+  <text x="84" y="488" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">Concrete cases</text>
+  <rect x="36" y="513" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="513" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="536" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">09</text>
+  <text x="84" y="536" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">How to hear it: mapping parameters to sound</text>
+  <rect x="36" y="561" width="848" height="34" rx="8" fill="#FFFDF6" stroke="#E9DCC6" stroke-width="1"/>
+  <rect x="36" y="561" width="34" height="34" rx="8" fill="#9C7A3C"/>
+  <text x="53" y="584" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#FFFDF6">10</text>
+  <text x="84" y="584" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" fill="#2A2724">Failure cases and troubleshooting</text>
+  <text x="36" y="648" font-family="system-ui,sans-serif" font-size="10" fill="#6E6A64">本篇结构示意 · 依据本页小节标题生成</text>
+</svg>
+```
 ## What it finishes for you
 
 Remove a fixed resonance from a recorded piano, string section or voice without another take. Lift one instrument with a narrow band so it reads in the chorus without brightening the whole mix. Remove air-conditioning rumble from one stretch of a location take and leave the rest alone. Hold a low-mid build-up or a sibilant that appears only on loud notes, leaving quiet phrases untouched. Correct mono compatibility by treating mid and side separately on a bus. Do a last pass before mastering, with low end, mud and harshness each on its own band.

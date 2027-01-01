@@ -6,7 +6,7 @@ title: 合唱写作
 title_en: Writing for Choir
 summary: 合唱写作要按声部音域、换气与歌词重音落笔。
 summary_en: Choral writing follows vocal range, breath and the stress of the words, not the other way round.
-level: core
+level: standard
 tags: [配器, 合唱, 声部, 换气]
 tags_en: [orchestration, choir, voice-leading, breath]
 alias: [合唱写作, 合唱配器, 人声写作, choral writing, choir scoring]

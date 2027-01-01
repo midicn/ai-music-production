@@ -7,7 +7,7 @@ title: Arturia KeyLab
 title_en: Arturia KeyLab
 summary: 带旋钮、推子与打击垫的 MIDI 键盘，配软音源好用，手感与真钢琴是两回事。
 summary_en: A MIDI keyboard with knobs, faders and pads that works well with software instruments — its feel is not a piano's.
-level: core
+level: standard
 tags: [MIDI 键盘, 控制器, 编曲, 软音源]
 tags_en: [MIDI keyboard, controller, arranging, software instruments]
 alias: [KeyLab, Arturia, 键盘, MIDI 控制器, Analog Lab]

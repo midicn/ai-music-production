@@ -7,7 +7,7 @@ title: 体育配乐
 title_en: Scoring Sports
 summary: 体育配乐按镜头与赛点组织，靠节奏、留白与可循环段落撑住长时段。
 summary_en: Sports scoring follows the cut and the pivotal moment, using rhythm, silence and loopable sections across long broadcasts.
-level: core
+level: standard
 tags: [体育, 配乐, 节奏, 循环, 赛事]
 tags_en: [sports, scoring, rhythm, loops, broadcast]
 alias: [体育配乐, 赛事音乐, 运动配乐, sports scoring, sports music]

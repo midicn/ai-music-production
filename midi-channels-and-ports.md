@@ -6,7 +6,7 @@ title: MIDI 通道与端口
 title_en: MIDI Channels and Ports
 summary: 16 个通道组成一个端口，轨道数与通道数从来不是一回事。
 summary_en: Sixteen channels make one port, and track count is never the same thing as channel count.
-level: core
+level: standard
 tags: [MIDI, 通道, 端口, 鼓]
 tags_en: [MIDI, channel, port, drums]
 alias: [MIDI 通道, 端口, 通道与端口, channel, port]

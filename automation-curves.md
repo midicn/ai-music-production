@@ -6,7 +6,7 @@ title: 参数自动化
 title_en: Parameter Automation
 summary: 让音量、声像与插件参数随时间变化，而不是靠手一直推。
 summary_en: Recording fader and plug-in moves as curves, so a mix can breathe without a hand on the control at every moment.
-level: core
+level: standard
 tags: [DAW, 自动化, 工作流]
 tags_en: [DAW, automation, workflow]
 alias: [自动化, 参数自动化, 包络线, automation]

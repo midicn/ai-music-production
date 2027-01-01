@@ -6,7 +6,7 @@ title: MPE 复音表达
 title_en: MPE
 summary: MPE 把每个音分到独立通道，让弯音、压力和音色各自随音走。
 summary_en: MPE gives every note its own channel so bend, pressure and timbre follow the note.
-level: core
+level: standard
 tags: [MIDI, MPE, 复音, 表情]
 tags_en: [MIDI, MPE, polyphony, expression]
 alias: [MPE, 多维复音表达, 每音弯音, polyphonic expression]

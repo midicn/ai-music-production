@@ -6,7 +6,7 @@ title: 临时音轨与参考策略
 title_en: Temp Tracks and Reference Strategy
 summary: 临时音轨暴露真实需求，也容易把原创困在别人的句法里。
 summary_en: A temp track reveals what the director really wants, and can trap an original score inside someone else's phrasing.
-level: core
+level: standard
 tags: [临时音轨, 参考曲, 剪辑, 配乐, 沟通]
 tags_en: [temp track, reference, editing, scoring, communication]
 alias: [临时音轨, 临时轨, temp track, temp score]

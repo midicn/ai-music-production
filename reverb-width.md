@@ -6,7 +6,7 @@ title: 混响宽度
 title_en: Reverb Width
 summary: 宽度来自左右尾巴的不相关，而不是把湿声推满。
 summary_en: Width comes from decorrelated reverb tails, not from pushing the wet control higher.
-level: core
+level: standard
 tags: [效果器, 混响, 宽度, 单声道]
 tags_en: [effects, reverb, width, mono]
 alias: [混响宽度, 空间宽度, 立体声混响, reverb width, stereo reverb]

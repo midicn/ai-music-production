@@ -6,7 +6,7 @@ title: 歌词对齐
 title_en: Lyric Alignment
 summary: 歌词对不齐，多半是音节数没数清，不是音高写错。
 summary_en: When lyrics drift out of place, the syllable count is usually wrong, not the pitches.
-level: core
+level: standard
 tags: [记谱, 歌词, 音节, 校对]
 tags_en: [notation, lyrics, syllables, proofing]
 alias: [歌词对齐, 歌词对位, 音节对齐, lyric alignment, lyric setting]

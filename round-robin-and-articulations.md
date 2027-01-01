@@ -6,7 +6,7 @@ title: 轮替采样与奏法切换
 title_en: Round Robin and Articulation Switching
 summary: 同一个音连打会露出机器味，轮替与奏法切换让它像真乐器。
 summary_en: Repeating one sample exposes the machine; round robin and articulation switching make it sound played.
-level: core
+level: standard
 tags: [轮替采样, 奏法, 采样器, 拟真]
 tags_en: [round robin, articulation, sampler, realism]
 alias: [轮替采样, 奏法切换, round robin, articulation switching]

@@ -7,7 +7,7 @@ title: RME 音频接口
 title_en: RME Audio Interfaces
 summary: 以驱动稳定与内部路由见长的接口，适合长期多轨工作，不适合只看通道数的人。
 summary_en: Interfaces known for stable drivers and internal routing — built for long multitrack sessions, not for shopping by channel count.
-level: core
+level: standard
 tags: [音频接口, 驱动, 多轨, 监听]
 tags_en: [audio interface, driver, multitrack, monitoring]
 alias: [RME, Fireface, Babyface, TotalMix, 娃娃脸, 声卡]

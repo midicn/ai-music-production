@@ -6,7 +6,7 @@ title: MIDI 与 DAW 的交互
 title_en: MIDI and the DAW
 summary: DAW 把 MIDI 文件拆成轨，再按端口与通道送到音源，轨道只是视图。
 summary_en: A DAW turns a MIDI file into tracks, then routes them by port and channel; a track is only a view.
-level: core
+level: standard
 tags: [MIDI, DAW, 轨道, 导入]
 tags_en: [MIDI, DAW, track, import]
 alias: [DAW 交互, MIDI 导入, 轨道映射, SMF 导入]

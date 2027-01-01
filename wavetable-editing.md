@@ -6,7 +6,7 @@ title: 波表编辑
 title_en: Editing a Wavetable
 summary: 帧的顺序、插值与变形方式决定音色走向，先定起点与终点。
 summary_en: Frame order, interpolation and warp decide where a wavetable can travel; fix the endpoints before touching modulation.
-level: core
+level: standard
 tags: [波表, 音色设计, 扫描, 变形, 限带]
 tags_en: [wavetable, sound design, scanning, warp, band-limiting]
 alias: [波表编辑, 波表制作, 帧编辑, wavetable editing, warp mode]

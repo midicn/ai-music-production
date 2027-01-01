@@ -6,7 +6,7 @@ title: 速度与拍号图
 title_en: Tempo and Meter Maps
 summary: 让网格跟着音乐走，而不是让音乐迁就网格。
 summary_en: Mapping tempo and meter changes so the grid follows the performance instead of forcing rubato onto a fixed click.
-level: core
+level: standard
 tags: [速度, 拍号, 网格]
 tags_en: [tempo, meter, grid]
 alias: [速度图, 拍号变化, 变速, tempo map]

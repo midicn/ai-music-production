@@ -6,7 +6,7 @@ title: 母带多段处理
 title_en: Multiband Mastering
 summary: 把频段分开处理，只修需要修的地方，保住整体音色。
 summary_en: Splitting the spectrum so only the problem band is controlled, while the rest of the master keeps its tone and impact.
-level: core
+level: standard
 tags: [母带, 多段压缩, 频段]
 tags_en: [mastering, multiband, frequency]
 alias: [多段压缩, 多段处理, multiband processing]

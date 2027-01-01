@@ -6,7 +6,7 @@ title: 素材与循环库整理
 title_en: Organizing Samples and Loops
 summary: 素材库的价值不在多少 GB，而在三秒内找得到。
 summary_en: A sample library earns its keep through naming, tempo tagging and duplicate control, not through raw file count.
-level: core
+level: standard
 tags: [素材, 采样库, 整理]
 tags_en: [samples, library, organization]
 alias: [素材库, 采样整理, 循环库, sample library]

@@ -6,7 +6,7 @@ title: 音区交叠
 title_en: Register Overlap
 summary: 两件乐器进入同一音区时，谁让路、让多少，决定清晰度。
 summary_en: When two instruments share a register, who yields and by how much decides clarity.
-level: core
+level: standard
 tags: [配器, 音区, 掩蔽, 交接]
 tags_en: [orchestration, register, masking, handover]
 alias: [音区交叠, 音区重叠, 声部交叠, register overlap, overlapping registers]

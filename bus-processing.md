@@ -6,7 +6,7 @@ title: 总线的处理
 title_en: Bus Processing
 summary: 总线只做全局粘合与控峰，单轨的问题要回到单轨解决。
 summary_en: The bus glues and controls peaks; problems belonging to one track must go back to that track.
-level: core
+level: standard
 tags: [混音, 总线, 压缩, 粘合]
 tags_en: [mixing, bus, compression, glue]
 alias: [总线处理, 总线压缩, bus processing]

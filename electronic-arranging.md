@@ -6,7 +6,7 @@ title: 电子编曲
 title_en: Electronic Arranging
 summary: 电子编曲先定低频与骨架，再用删层和滤波做段落。
 summary_en: Electronic arranging sets the low end and skeleton first, then shapes sections by muting and filtering.
-level: core
+level: standard
 tags: [编曲, 电子, 织体]
 tags_en: [arranging, electronic, texture]
 alias: [电子编曲, 电子音乐编配, electronic arranging, electronic production]

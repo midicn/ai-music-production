@@ -6,7 +6,7 @@ title: 数字与模拟
 title_en: Digital and Analogue
 summary: 模拟加噪声与饱和，数字加量化与时钟误差，差别在方式
 summary_en: Analogue adds noise and saturation, digital adds quantisation and clock error. The method differs.
-level: core
+level: standard
 tags: [录音, 模拟, 数字]
 tags_en: [recording, analogue, digital]
 alias: [模拟录音, 数字录音, 模拟与数字, analog vs digital, analogue, digital]

@@ -7,7 +7,7 @@ title: 混合编制
 title_en: Hybrid Acoustic and Electronic Scoring
 summary: 真乐器管表情，合成器管稳定，先分工再谈音色。
 summary_en: Real instruments carry expression and synths carry stability; assign the roles before choosing sounds.
-level: core
+level: standard
 tags: [编曲, 混合编制, 合成器, 配器]
 tags_en: [arranging, hybrid ensemble, synthesizer, orchestration]
 alias: [混合编制, 真乐器与合成器, 电子管弦, hybrid scoring, acoustic electronic]

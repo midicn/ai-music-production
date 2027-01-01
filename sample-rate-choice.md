@@ -6,7 +6,7 @@ title: 采样率选择
 title_en: Choosing a Sample Rate
 summary: 采样率决定能记录的最高频率，也决定体积与流程兼容
 summary_en: Sample rate sets the highest frequency you can capture, and the file size and workflow that follow.
-level: core
+level: standard
 tags: [录音, 采样率, 交付]
 tags_en: [recording, sample rate, delivery]
 alias: [采样率, 采样频率, 取样率, sample rate, sample frequency]

@@ -6,7 +6,7 @@ title: 齿音处理
 title_en: De-essing
 summary: 齿音不是一律削掉，只压住过量的那几下，辅音还得留下。
 summary_en: De-essing removes only the few excessive sibilants; the consonants still have to survive.
-level: core
+level: standard
 tags: [混音, 人声, 齿音, 动态]
 tags_en: [mixing, vocal, sibilance, dynamics]
 alias: [去齿音, 齿音, de-esser]

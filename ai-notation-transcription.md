@@ -6,7 +6,7 @@ title: AI 记谱与转写
 title_en: AI Transcription and Scoring
 summary: AI 记谱把演奏或音频转成谱面，量化与分句是主要误差来源。
 summary_en: AI transcription turns a performance or audio into notation, with quantisation and phrasing as the main error sources.
-level: core
+level: standard
 tags: [AI, 记谱, 转写, 扒谱]
 tags_en: [AI, notation, transcription, scoring]
 alias: [AI 记谱与转写, 自动记谱, 音频转谱, AI transcription, automatic transcription]

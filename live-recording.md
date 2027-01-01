@@ -6,7 +6,7 @@ title: 现场录音
 title_en: Live Recording
 summary: 没有第二次机会，换来一次成形的呼吸与真实房间
 summary_en: No second chance, but a single take that keeps its breath and the real room.
-level: core
+level: standard
 tags: [录音, 现场, 演出]
 tags_en: [recording, live, concert]
 alias: [现场, 实况录音, 现场收音, live, live session, concert recording]

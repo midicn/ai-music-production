@@ -6,7 +6,7 @@ title: 位深与噪声底
 title_en: Bit Depth and Noise Floor
 summary: 位深决定量化噪声的底，也就是弱奏能安静到哪里
 summary_en: Bit depth sets the quantisation noise floor, and therefore how quiet a soft passage can stay.
-level: core
+level: standard
 tags: [录音, 位深, 噪声]
 tags_en: [recording, bit depth, noise]
 alias: [位深, 比特深度, 量化噪声, bit depth, word length, noise floor]

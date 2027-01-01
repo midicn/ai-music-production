@@ -6,7 +6,7 @@ title: 参考听感训练
 title_en: Reference Listening Training
 summary: 用熟悉的曲子建立参照，听感才能变成可比较的判断。
 summary_en: Familiar tracks give listening a stable reference, turning taste into comparable judgement.
-level: core
+level: standard
 tags: [听感训练, 参考曲, 比较, 监听, 判断]
 tags_en: [ear training, reference tracks, comparison, monitoring, judgement]
 alias: [参考听感训练, 听感训练, 参考曲对比, reference listening, ear training]

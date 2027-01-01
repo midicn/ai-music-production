@@ -6,7 +6,7 @@ title: 饱和与失真
 title_en: Saturation vs Distortion
 summary: 同样是非线性，饱和留住轮廓，失真改写轮廓。
 summary_en: Both are nonlinear, yet saturation keeps the shape of a transient while distortion rewrites it.
-level: core
+level: standard
 tags: [效果器, 饱和, 失真, 谐波]
 tags_en: [effects, saturation, distortion, harmonics]
 alias: [饱和与失真, 软削波, 硬削波, 过载, saturation vs distortion, overdrive]

@@ -6,7 +6,7 @@ title: 音频轨与 MIDI 轨
 title_en: Audio and MIDI Tracks
 summary: 一条存声音，一条存演奏动作，编辑自由度与音色来源都不同。
 summary_en: One stores sound, the other stores performance, so editability and sound source differ in ways that shape the whole session.
-level: core
+level: standard
 tags: [DAW, 音频轨, MIDI, 工作流]
 tags_en: [DAW, audio track, MIDI, workflow]
 alias: [音频轨, MIDI轨, 音频与MIDI, audio track, MIDI track]

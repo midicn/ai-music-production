@@ -6,7 +6,7 @@ title: 饱和器
 title_en: Saturation
 summary: 非线性如何造出二次与三次谐波，又为什么让峰值变圆。
 summary_en: How nonlinearity adds second and third harmonics, rounds peaks, and changes perceived loudness.
-level: core
+level: standard
 tags: [效果器, 谐波, 饱和, 听感]
 tags_en: [effects, harmonics, saturation, listening]
 alias: [饱和, 饱和器, 谐波失真, 软削波, saturation, saturator]

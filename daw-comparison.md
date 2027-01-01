@@ -6,7 +6,7 @@ title: 常见 DAW 对比
 title_en: Comparing DAWs
 summary: 按工作方式选工具，而不是按功能表长短选。
 summary_en: Comparing DAWs by editing model, routing, notation and collaboration needs rather than by counting features.
-level: core
+level: standard
 tags: [DAW, 对比, 选型]
 tags_en: [DAW, comparison, selection]
 alias: [DAW 对比, 宿主对比, 软件选型, DAW comparison]

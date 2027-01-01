@@ -7,7 +7,7 @@ title: 鼓采样器（Superior Drummer 一类）
 title_en: Drum Samplers (Superior Drummer and Peers)
 summary: 用 MIDI 指挥一套录好的鼓，房间与串音都在混音台里。
 summary_en: Conduct a recorded kit from MIDI, with room mics and bleed on its own mixer.
-level: core
+level: standard
 tags: [插件, 鼓组, 采样器, 编曲]
 tags_en: [plugin, drums, sampler, arranging]
 alias: [Superior Drummer, Toontrack, SD3, 鼓采样器, 虚拟鼓]

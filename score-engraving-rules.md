@@ -6,7 +6,7 @@ title: 打谱与排版规范
 title_en: Engraving and Layout Rules
 summary: 谱面排版靠间距、连线与分页规则，让演奏者第一遍就能读对。
 summary_en: Engraving rules govern spacing, slurs and page turns so a player reads the music correctly at sight.
-level: core
+level: standard
 tags: [制谱, 排版, 乐谱, 版式]
 tags_en: [engraving, layout, score, notation]
 alias: [打谱与排版规范, 乐谱排版, 制谱规范, engraving rules, music engraving]

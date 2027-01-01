@@ -6,7 +6,7 @@ title: 编曲与作曲的分界
 title_en: Arranging Versus Composition
 summary: 作曲定骨架，编曲定载体；先分清哪些改动会改变作品身份。
 summary_en: Composition fixes the skeleton, arrangement chooses the vehicle. Know which edits change identity.
-level: core
+level: standard
 tags: [编曲, 作曲, 改编]
 tags_en: [arranging, composition, adaptation]
 alias: [编曲与作曲, 编曲还是作曲, arranging vs composition, arrangement versus composition]

@@ -7,7 +7,7 @@ title: ADAM Audio 监听
 title_en: ADAM Audio Monitors
 summary: 气动高音带来更多细节与亮度，做决定快，也更容易把混音做过。
 summary_en: A folded ribbon tweeter brings detail and brightness, which speeds decisions and makes over-bright mixes easier to commit.
-level: core
+level: standard
 tags: [监听, 音箱, 近场, 混音]
 tags_en: [monitoring, speakers, nearfield, mixing]
 alias: [ADAM, 亚当, A7X, A7V, X-ART, 气动高音]

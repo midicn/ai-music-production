@@ -6,7 +6,7 @@ title: 情绪曲线
 title_en: Emotional Arc
 summary: 情绪曲线靠张力与回落构成，不是一路渐强。
 summary_en: An emotional arc is built from tension and release, not one long crescendo.
-level: core
+level: standard
 tags: [编曲, 情绪, 结构]
 tags_en: [arranging, emotion, structure]
 alias: [情绪曲线, 情感走向, emotional arc, intensity curve]

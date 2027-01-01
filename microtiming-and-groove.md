@@ -6,7 +6,7 @@ title: 微时序与律动
 title_en: Microtiming and Groove
 summary: 音符不必落在整格上，几毫秒的前后推拉决定律动的手感。
 summary_en: Notes need not sit on exact grid lines; a few milliseconds of push and pull decide how a groove feels.
-level: core
+level: standard
 tags: [微时序, 律动, 摇摆, 量化]
 tags_en: [microtiming, groove, swing, quantisation]
 alias: [微时序, 律动, 摇摆感, microtiming, groove]

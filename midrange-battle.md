@@ -6,7 +6,7 @@ title: 中频才是战场
 title_en: The Midrange Is the Battlefield
 summary: 可懂度、攻击感与听觉疲劳都挤在中频，先决定谁占这块地。
 summary_en: Intelligibility, attack and listening fatigue all live in the midrange, so decide who owns it first.
-level: core
+level: standard
 tags: [混音, 中频, 可懂度, 掩蔽]
 tags_en: [mixing, midrange, intelligibility, masking]
 alias: [中频, 中频处理, midrange]

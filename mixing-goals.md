@@ -6,7 +6,7 @@ title: 混音的目标
 title_en: The Goals of Mixing
 summary: 先写清谁该被听见，再决定每件乐器让出多少空间。
 summary_en: Decide who should be heard first, then let every other part give up the space it does not need.
-level: core
+level: standard
 tags: [混音, 目标, 判断, 层次]
 tags_en: [mixing, goals, judgement, hierarchy]
 alias: [混音目标, 清楚平衡情绪, mixing goals]

@@ -6,7 +6,7 @@ title: 混音完成度判断
 title_en: Judging When a Mix Is Done
 summary: 完成不是再也改不动，而是在几套系统上都通过同一张检查表。
 summary_en: Done does not mean nothing could change; it means the same checklist passes on several systems.
-level: core
+level: standard
 tags: [混音, 完成度, 检查, 决策]
 tags_en: [mixing, completion, checks, decision]
 alias: [混音完成, 完成度, mix completion]

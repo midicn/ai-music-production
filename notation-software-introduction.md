@@ -6,7 +6,7 @@ title: 记谱软件导论
 title_en: Introduction to Notation Software
 summary: 记谱软件把音符、符号与版面存成可编辑结构，供人读也供机器读。
 summary_en: Notation software stores pitches, symbols and page layout as an editable structure for players and machines alike.
-level: core
+level: standard
 tags: [记谱, 制谱软件, 乐谱, 排版]
 tags_en: [notation, scoring software, score, engraving]
 alias: [记谱软件导论, 制谱软件, 打谱软件, notation software, scoring software]

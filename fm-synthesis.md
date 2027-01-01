@@ -6,7 +6,7 @@ title: FM 合成
 title_en: FM Synthesis
 summary: 一个振荡器推另一个，造出钟、电钢与金属。
 summary_en: One oscillator modulates another to make bells, electric pianos and metal.
-level: core
+level: standard
 tags: [合成, FM, 调制, 电钢琴]
 tags_en: [synthesis, FM, modulation, electric piano]
 alias: [FM 合成, 频率调制, 调频合成, FM synthesis, frequency modulation]

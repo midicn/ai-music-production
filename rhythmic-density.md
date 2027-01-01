@@ -6,7 +6,7 @@ title: 节奏密度
 title_en: Rhythmic Density
 summary: 单位时间里发声事件的多少，决定段落是松还是推。
 summary_en: How many events fire per bar decides whether a section relaxes or pushes.
-level: core
+level: standard
 tags: [编曲, 节奏, 密度]
 tags_en: [arranging, rhythm, density]
 alias: [节奏密度, 音符密度, rhythmic density, note density]

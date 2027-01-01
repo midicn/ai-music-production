@@ -6,7 +6,7 @@ title: General MIDI
 title_en: General MIDI
 summary: GM 规定了 128 个音色、16 个通道与第 10 通道的鼓组。
 summary_en: GM fixes 128 programs, 16 channels and a drum kit on channel 10 so files travel between devices.
-level: core
+level: standard
 tags: [MIDI, GM, 音色表, 兼容]
 tags_en: [MIDI, GM, program map, compatibility]
 alias: [通用 MIDI, GM, General MIDI, GM 标准]

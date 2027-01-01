@@ -6,7 +6,7 @@ title: 监听音箱摆放
 title_en: Monitor Placement
 summary: 摆位决定低频、声像与反射，先动音箱再动均衡。
 summary_en: Placement sets low-end, imaging and reflections. Move the speakers before reaching for EQ.
-level: core
+level: standard
 tags: [监听, 摆位, 声像, 边界增强, 梳状滤波]
 tags_en: [monitoring, placement, imaging, boundary gain, comb filtering]
 alias: [音箱摆位, 监听摆位, 听音位, speaker placement, monitor placement]

@@ -7,7 +7,7 @@ title: Audition（播客与对白后期）
 title_en: Audition
 summary: 以波形与频谱为核心的后期工具，擅长播客、对白清理与老录音修复。
 summary_en: A waveform and spectrogram editor for podcast post, dialogue cleanup and restoration rather than music production.
-level: core
+level: standard
 tags: [后期, 播客, 对白, 修复]
 tags_en: [post-production, podcast, dialogue, restoration]
 alias: [Audition, Adobe Audition, 播客后期, 对白修复]

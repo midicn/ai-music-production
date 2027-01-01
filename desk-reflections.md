@@ -6,7 +6,7 @@ title: 桌面反射
 title_en: Desk Reflections
 summary: 桌面、调音台与屏幕的早期反射，会在中频挖出梳状凹陷。
 summary_en: Early reflections from the desk, console and screen comb-filter the midrange before the room gets a say.
-level: core
+level: standard
 tags: [桌面反射, 早期反射, 梳状滤波, 控制室, 摆位]
 tags_en: [desk reflections, early reflections, comb filtering, control room, placement]
 alias: [桌面反射, 调音台反射, 屏幕反射, desk bounce, console reflection]

@@ -6,7 +6,7 @@ title: 速度映射
 title_en: Tempo Mapping
 summary: 速度不是一条直线，速度映射把演奏的呼吸画进时间轴。
 summary_en: Tempo is never a straight line; a tempo map draws a performance's breathing onto the timeline.
-level: core
+level: standard
 tags: [速度, 映射, 自由速度, 时间轴]
 tags_en: [tempo, mapping, rubato, timeline]
 alias: [速度映射, tempo map, 变速, 弹性速度]

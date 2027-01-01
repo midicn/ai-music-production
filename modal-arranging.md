@@ -7,7 +7,7 @@ title: 调式编曲
 title_en: Arranging in Modes
 summary: 调式是中心加特征音，那个音决定和弦与配器往哪里偏。
 summary_en: A mode is a tonal centre plus a characteristic degree, and that degree decides which chords and colours belong.
-level: core
+level: standard
 tags: [编曲, 调式, 和声, 配器]
 tags_en: [arranging, modes, harmony, orchestration]
 alias: [调式编曲, 教会调式, 调式和声, modal arranging, modal harmony]

@@ -6,7 +6,7 @@ title: 混响时间 RT60
 title_en: Reverberation Time (RT60)
 summary: RT60 描述房间衰减快慢，是判断录音与混音空间的基准。
 summary_en: RT60 describes how fast a room decays and is the baseline for judging recording and mixing spaces.
-level: core
+level: standard
 tags: [混响时间, RT60, 临界距离, 声学测量, 衰减]
 tags_en: [reverberation time, RT60, critical distance, acoustic measurement, decay]
 alias: [混响时间, 残响时间, RT60, reverberation time, decay time]

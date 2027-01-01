@@ -6,7 +6,7 @@ title: 音源分离
 title_en: Source Separation
 summary: 音源分离把混音拆成若干轨，分离质量取决于重叠与相位。
 summary_en: Source separation splits a mix into parts, and quality depends on overlap and phase.
-level: core
+level: standard
 tags: [AI, 音源分离, 分轨, 混音]
 tags_en: [AI, source separation, stems, mixing]
 alias: [音源分离, 分轨, 人声分离, source separation, stem separation]

@@ -6,7 +6,7 @@ title: 相位失真
 title_en: Phase Distortion
 summary: 不改波形，只改相位，就能让正弦长出锯齿般的亮度。
 summary_en: Keep the waveform and bend its phase; a sine gains the edge of a sawtooth.
-level: core
+level: standard
 tags: [合成, 相位失真, 数字合成, 波形]
 tags_en: [synthesis, phase distortion, digital, waveform]
 alias: [相位失真, 相位扭曲, phase distortion, PD 合成]

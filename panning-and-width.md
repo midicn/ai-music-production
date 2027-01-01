@@ -6,7 +6,7 @@ title: 声像与宽度
 title_en: Panning and Stereo Width
 summary: 用声像、左右差异和中心层次安排宽度，同时检查单声道兼容性。
 summary_en: Arrange width through panning, left/right differences and centre balance, while checking mono compatibility.
-level: core
+level: standard
 tags: [混音, 声像, 宽度, 单声道]
 tags_en: [mixing, panning, width, mono]
 alias: [声像, 立体声宽度, 展宽, panning, stereo width]

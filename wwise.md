@@ -7,7 +7,7 @@ title: Wwise（游戏音频中间件）
 title_en: Wwise
 summary: 面向游戏与交互媒体的音频中间件，把素材接成状态、事件与可调的混音。
 summary_en: Game audio middleware that turns finished assets into events, states and a mix that responds to play.
-level: core
+level: standard
 tags: [游戏音频, 中间件, 交互音乐, 实现]
 tags_en: [game audio, middleware, interactive music, implementation]
 alias: [Wwise, Audiokinetic Wwise, 游戏音频中间件, Wwise 集成]

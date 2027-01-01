@@ -6,7 +6,7 @@ title: 留白与呼吸
 title_en: Space and Breath
 summary: 留白让乐句有落点，也让下一次进入有理由。
 summary_en: Space gives a phrase a landing point and gives the next entry a reason to arrive.
-level: core
+level: standard
 tags: [编曲, 留白, 乐句]
 tags_en: [arranging, space, phrasing]
 alias: [留白, 呼吸, space and breath, negative space]

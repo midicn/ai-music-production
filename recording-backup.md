@@ -6,7 +6,7 @@ title: 录音备份
 title_en: Recording Backup
 summary: 只存在一块盘上的录音等于没录，备份要能独立还原
 summary_en: A take that lives on one drive is not recorded. A backup must restore on its own.
-level: core
+level: standard
 tags: [录音, 备份, 数据]
 tags_en: [recording, backup, data]
 alias: [备份, 多份备份, 数据安全, backup, redundancy, archive]

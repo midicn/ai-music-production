@@ -6,7 +6,7 @@ title: 振荡器与波形
 title_en: Oscillators and Waveforms
 summary: 波形是一张谐波配方，决定音色的底色与滤波起点。
 summary_en: A waveform is a harmonic recipe that sets the base colour and where filtering begins.
-level: core
+level: standard
 tags: [合成, 振荡器, 波形, 谐波]
 tags_en: [synthesis, oscillator, waveform, harmonics]
 alias: [振荡器, 波形, 锯齿波, 方波, oscillator, waveform]

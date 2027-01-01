@@ -7,7 +7,7 @@ title: Dorico 工作流
 title_en: A Dorico Workflow
 summary: 先建编制与 Flow，再录音符；分谱与缩编是派生物，顺序反了返工最久。
 summary_en: Set the ensemble and flows before entering notes; parts and condensing are derived, and the wrong order costs the most rework.
-level: core
+level: standard
 tags: [Dorico, 制谱, 工作流, 分谱]
 tags_en: [Dorico, notation, workflow, parts]
 alias: [Dorico 工作流, Dorico 制谱流程, Dorico 分谱, Dorico workflow]

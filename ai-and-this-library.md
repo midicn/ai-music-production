@@ -6,7 +6,7 @@ title: AI 与本库
 title_en: AI and This Library
 summary: 本库文字采用 CC BY 4.0，曲目另有许可，训练用途不能一概而论。
 summary_en: This library's text is CC BY 4.0, tracks carry their own licences, and training use cannot be treated as one case.
-level: core
+level: standard
 tags: [AI, 许可, 训练数据, midicn]
 tags_en: [AI, licensing, training data, this site]
 alias: [AI 与本库, midicn 与 AI, 训练条款, AI and this library, LLM terms]

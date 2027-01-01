@@ -7,7 +7,7 @@ title: 为人声留位
 title_en: Arranging Around a Vocal
 summary: 人声听不清，多半是伴奏在同一频段和同一时刻做了太多事。
 summary_en: A vocal disappears when the backing fills the same band at the same moment, not when it is merely quiet.
-level: core
+level: standard
 tags: [编曲, 人声, 频段, 织体]
 tags_en: [arranging, vocal, frequency, texture]
 alias: [人声留位, 给人声让位, 伴奏编配, arrangement for vocal, vocal space]

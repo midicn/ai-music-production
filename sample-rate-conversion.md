@@ -6,7 +6,7 @@ title: 采样率转换
 title_en: Sample-Rate Conversion
 summary: 44.1 与 48 kHz 互转不是改个数字，滤波器决定转完还剩多少细节。
 summary_en: Converting between 44.1 and 48 kHz is not a renumbering exercise; the filter decides how much detail survives.
-level: core
+level: standard
 tags: [采样率, 重采样, 滤波, 混叠]
 tags_en: [sample rate, resampling, filtering, aliasing]
 alias: [重采样, 采样率转换, SRC, sample rate conversion, resampling]

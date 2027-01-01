@@ -7,7 +7,7 @@ title: Valhalla 混响
 title_en: Valhalla Reverbs
 summary: 算法混响的几种空间取向，旋钮少，听的是尾音形状。
 summary_en: Algorithmic reverbs with distinct spatial characters; few controls, and the tail shape is the point.
-level: core
+level: standard
 tags: [插件, 混响, 空间, 氛围]
 tags_en: [plugin, reverb, space, ambient]
 alias: [Valhalla, ValhallaDSP, Valhalla VintageVerb, ValhallaRoom, ValhallaShimmer, 混响插件]

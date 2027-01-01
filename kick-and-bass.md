@@ -6,7 +6,7 @@ title: 底鼓与贝斯
 title_en: Kick and Bass
 summary: 一个管瞬态一个管持续，低频要让位而不是互相加音量。
 summary_en: One owns the transient, the other sustain, so low end needs room rather than more level.
-level: core
+level: standard
 tags: [混音, 低频, 底鼓, 贝斯]
 tags_en: [mixing, low-end, kick, bass]
 alias: [底鼓, 贝斯, 低频冲突, kick, bass]

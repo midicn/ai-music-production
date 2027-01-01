@@ -6,7 +6,7 @@ title: 音区安排
 title_en: Register Planning
 summary: 主题放在哪个八度，低音下探多深，决定整首的重量。
 summary_en: Which octave carries the theme, and how deep the bass reaches, set the weight.
-level: core
+level: standard
 tags: [编曲, 音区, 音域]
 tags_en: [arranging, register, range]
 alias: [音区安排, 音域安排, register planning, octave placement]

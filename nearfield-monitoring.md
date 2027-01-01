@@ -6,7 +6,7 @@ title: 近场监听
 title_en: Nearfield Monitoring
 summary: 近场箱贴近听，中频可信，低频要靠别的系统复核。
 summary_en: Close speakers make the midrange trustworthy; low end needs another system to confirm.
-level: core
+level: standard
 tags: [监听, 近场, 中频, 摆位, 校准]
 tags_en: [monitoring, nearfield, midrange, placement, calibration]
 alias: [近场监听, 近场音箱, 近场箱, nearfield monitoring, nearfield speaker]

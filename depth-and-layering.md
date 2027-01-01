@@ -6,7 +6,7 @@ title: 前后层次
 title_en: Front-to-Back Depth
 summary: 远近由电平、频段、瞬态与混响共同决定，不只靠音量。
 summary_en: Distance comes from level, spectrum, transients and reverb together, not level alone.
-level: core
+level: standard
 tags: [混音, 层次, 深度, 混响]
 tags_en: [mixing, depth, layering, reverb]
 alias: [前后层次, 深度, 远近, depth, layering]

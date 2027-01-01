@@ -7,7 +7,7 @@ title: 按预算选 DAW
 title_en: Choosing a DAW by Budget
 summary: 把免费档、教育版、订阅与买断放在同一张三年账上比较。
 summary_en: Compare free tiers, education licences, subscriptions and perpetual licences on one three-year ledger.
-level: core
+level: standard
 tags: [DAW, 预算, 授权, 教育版]
 tags_en: [DAW, budget, licensing, education]
 alias: [按预算选 DAW, 免费 DAW, 教育版 DAW, DAW 订阅]

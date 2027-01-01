@@ -6,7 +6,7 @@ title: 系统专用消息（SysEx）
 title_en: System Exclusive
 summary: SysEx 可传递厂商专用或通用系统设置；是否含校验和由具体消息格式决定。
 summary_en: System Exclusive carries manufacturer-specific or universal settings; checksum requirements depend on the message format.
-level: core
+level: standard
 tags: [MIDI, SysEx, 复位, 校验和]
 tags_en: [MIDI, SysEx, reset, checksum]
 alias: [系统专用消息, 系统码, SysEx, system exclusive]

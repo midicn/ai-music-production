@@ -6,7 +6,7 @@ title: 混音导论
 title_en: Introduction to Mixing
 summary: 混音要解决谁在何时被听见，而不是把每件乐器都做好听。
 summary_en: Mixing decides who is heard and when, not how good each track sounds on its own.
-level: core
+level: standard
 tags: [混音, 工作流, 判断, 入门]
 tags_en: [mixing, workflow, judgement, beginner]
 alias: [混音, 混音入门, 混音流程, mixing, mixdown]

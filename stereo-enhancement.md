@@ -6,7 +6,7 @@ title: 立体声增强
 title_en: Stereo Enhancement
 summary: 在不过度牺牲单声道兼容的前提下，让混音更宽更深。
 summary_en: Widening and deepening a master through careful mid-side work while keeping mono compatibility and a solid centre.
-level: core
+level: standard
 tags: [母带, 立体声, 声场]
 tags_en: [mastering, stereo, imaging]
 alias: [立体声加宽, 声场增强, stereo widening]

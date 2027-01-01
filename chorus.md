@@ -6,7 +6,7 @@ title: 合唱效果
 title_en: Chorus
 summary: 几毫秒的延迟摆动如何造出宽度，速率与深度又该怎么听。
 summary_en: How a few milliseconds of modulated delay create width, and how rate and depth change what you hear.
-level: core
+level: standard
 tags: [效果器, 调制, 宽度, 听感]
 tags_en: [effects, modulation, width, listening]
 alias: [合唱, 合唱效果, 合声, chorus]

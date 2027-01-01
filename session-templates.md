@@ -6,7 +6,7 @@ title: 工程模板
 title_en: Session Templates
 summary: 把常用轨道、总线与插件预先存好，开工少做重复决定。
 summary_en: A saved project skeleton that removes repeated setup work and keeps monitoring, routing and export settings consistent.
-level: core
+level: standard
 tags: [DAW, 模板, 工作流]
 tags_en: [DAW, template, workflow]
 alias: [模板, 工程模板, 工程骨架, template, session template]

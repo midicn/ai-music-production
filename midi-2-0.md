@@ -6,7 +6,7 @@ title: MIDI 2.0
 title_en: MIDI 2.0
 summary: UMP 把消息装进 32 位字，力度与控制器升到 16 位和 32 位。
 summary_en: UMP packs messages into 32-bit words, raising velocity to 16 bits and controllers to 32.
-level: core
+level: standard
 tags: [MIDI, MIDI 2.0, UMP, 协商]
 tags_en: [MIDI, MIDI 2.0, UMP, negotiation]
 alias: [MIDI2, MIDI 2.0, UMP, 通用 MIDI 包]

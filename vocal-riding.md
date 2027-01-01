@@ -7,7 +7,7 @@ title: 人声骑乘：逐句电平与动态
 title_en: Vocal Riding: Line-by-Line Level and Dynamics
 summary: 骑乘让每个字的重量按歌词走，整轨压低只会抹平句法。
 summary_en: Riding follows the weight of each word in the lyric; lowering the whole track only flattens the phrasing.
-level: core
+level: standard
 tags: [混音, 人声, 自动化, 动态]
 tags_en: [mixing, vocal, automation, dynamics]
 alias: [人声骑乘, 人声自动化, vocal riding, vocal automation]

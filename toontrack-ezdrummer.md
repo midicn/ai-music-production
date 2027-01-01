@@ -6,7 +6,7 @@ title: EZdrummer 鼓音源
 title_en: Toontrack EZdrummer
 summary: 打开就能用的鼓音源，律动多、混音成品化，深度调整要让位给 Superior。
 summary_en: A drum instrument that works on open, rich in grooves and mix-ready, while deep editing belongs to Superior.
-level: core
+level: standard
 tags: [鼓, 采样库, 编曲, 律动]
 tags_en: [drums, sample library, arranging, groove]
 alias: [EZdrummer, Toontrack, EZX, 鼓音源, 虚拟鼓]

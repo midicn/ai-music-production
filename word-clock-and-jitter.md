@@ -6,7 +6,7 @@ title: 字时钟与抖动
 title_en: Word Clock and Jitter
 summary: 数字设备共享一个时钟，抖动让采样点前后挪，高频先变刺。
 summary_en: Digital boxes share one clock, and jitter nudges sample points in time until the top end turns harsh.
-level: core
+level: standard
 tags: [字时钟, 抖动, 同步, 转换器]
 tags_en: [word clock, jitter, synchronisation, converter]
 alias: [字时钟, 时钟同步, 抖动, word clock, jitter]

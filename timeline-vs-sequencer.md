@@ -6,7 +6,7 @@ title: 时间线与音序器
 title_en: Timeline and Sequencer
 summary: 两种组织音乐时间的界面，决定你先想秒还是先想小节。
 summary_en: Two ways to organise musical time, one counting seconds and one counting bars, and how that choice shapes editing.
-level: core
+level: standard
 tags: [DAW, 时间线, 音序器, 工作流]
 tags_en: [DAW, timeline, sequencer, workflow]
 alias: [时间线, 音序器, 线性编辑, timeline, sequencer]

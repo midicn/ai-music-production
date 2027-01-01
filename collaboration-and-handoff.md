@@ -6,7 +6,7 @@ title: 协作与工程交付
 title_en: Collaboration and Handoff
 summary: 把工程交给别人前，先让它能自己说明白。
 summary_en: What to freeze, name and write down before another person opens your session, so the handoff survives missing plug-ins.
-level: core
+level: standard
 tags: [协作, 交付, 工作流]
 tags_en: [collaboration, handoff, workflow]
 alias: [工程交付, 协作, 交接, handoff]

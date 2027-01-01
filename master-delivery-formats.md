@@ -6,7 +6,7 @@ title: 母带交付格式
 title_en: Master Delivery Formats
 summary: 母带交付要写清格式、采样率、位深与真峰值余量。
 summary_en: A master handoff should state format, sample rate, bit depth and true-peak margin so nobody has to guess.
-level: core
+level: standard
 tags: [母带, 交付, 格式]
 tags_en: [mastering, delivery, formats]
 alias: [交付格式, 母带导出, master delivery]

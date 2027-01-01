@@ -6,7 +6,7 @@ title: 快捷键与效率
 title_en: Shortcuts and Efficiency
 summary: 把重复动作压成一次按键，省下的是注意力。
 summary_en: Turning repeated edits into single keystrokes, so attention stays on listening instead of travelling to menus.
-level: core
+level: standard
 tags: [快捷键, 效率, 工作流]
 tags_en: [shortcuts, efficiency, workflow]
 alias: [快捷键, 键位, 操作效率, keyboard shortcuts]

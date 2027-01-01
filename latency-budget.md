@@ -6,7 +6,7 @@ title: 延迟预算
 title_en: Latency Budget
 summary: 输入、处理、输出三段延迟相加，决定演奏跟手与否。
 summary_en: Input, processing and output buffers add up to a round-trip delay that decides whether playing feels immediate.
-level: core
+level: standard
 tags: [延迟, 缓冲, 监听, 演奏]
 tags_en: [latency, buffering, monitoring, performance]
 alias: [延迟, 往返延迟, 监听延迟, round-trip latency]

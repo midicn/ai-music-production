@@ -6,7 +6,7 @@ title: 时间拉伸与变调
 title_en: Time Stretching and Pitch Shifting
 summary: 拉伸改时长不改音高，变调改音高不改时长，两者都会留痕。
 summary_en: Stretching changes duration, shifting changes pitch, and both leave traces on the material.
-level: core
+level: standard
 tags: [时间拉伸, 变调, 算法]
 tags_en: [time stretch, pitch shift, algorithm]
 alias: [时间拉伸, 音高变换, time stretch, pitch shift]

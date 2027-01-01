@@ -7,7 +7,7 @@ title: 采样循环点
 title_en: Finding Sample Loop Points
 summary: 循环点要落在稳定段与整周期上，还要经得起移调和立体声检查。
 summary_en: A loop point belongs on a steady, whole-cycle stretch, and must survive transposition and a stereo check.
-level: core
+level: standard
 tags: [循环点, 采样, 波形, 移调]
 tags_en: [loop point, sampling, waveform, transposition]
 alias: [采样循环点, 循环起点, 循环终点, loop start, loop end, sustain loop]

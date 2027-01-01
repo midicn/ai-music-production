@@ -6,7 +6,7 @@ title: 声部平衡
 title_en: Section Balance
 summary: 配器的平衡不靠音量大，靠音区、密度与音色的分配。
 summary_en: Orchestral balance is not about volume but about register, density and how timbres share the spectrum.
-level: core
+level: standard
 tags: [声部平衡, 配器, 音区, 密度]
 tags_en: [section balance, orchestration, register, density]
 alias: [声部平衡, 配器平衡, balance, 音量平衡]

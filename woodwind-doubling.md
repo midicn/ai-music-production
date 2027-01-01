@@ -6,7 +6,7 @@ title: 木管加倍
 title_en: Woodwind Doubling: Pairs and Registers
 summary: 木管加倍先看音区、发音与呼吸，再决定谁叠谁。
 summary_en: Woodwind doubling starts with register, attack and breath before choosing which instruments share a line.
-level: core
+level: standard
 tags: [配器, 木管, 加倍, 音区]
 tags_en: [orchestration, woodwind, doubling, register]
 alias: [木管加倍, 木管叠置, 木管重复, woodwind doubling, woodwind unison]

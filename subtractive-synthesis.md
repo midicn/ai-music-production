@@ -6,7 +6,7 @@ title: 减法合成
 title_en: Subtractive Synthesis
 summary: 从富谐波波形出发，用滤波器与包络削出音色。
 summary_en: Start with a harmonically rich waveform and carve the tone with a filter and envelope.
-level: core
+level: standard
 tags: [合成, 减法, 滤波器, 包络]
 tags_en: [synthesis, subtractive, filter, envelope]
 alias: [减法合成, 模拟合成, subtractive, subtractive synthesis]

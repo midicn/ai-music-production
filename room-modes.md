@@ -6,7 +6,7 @@ title: 房间模式与驻波
 title_en: Room Modes and Standing Waves
 summary: 房间在低频形成驻波，几个音被抬高，另几个被抵消。
 summary_en: Parallel walls trap low frequencies in standing waves, boosting some notes and cancelling others.
-level: core
+level: standard
 tags: [驻波, 房间模式, 低频, 轴向模式, 声学处理]
 tags_en: [standing waves, room modes, low end, axial modes, acoustic treatment]
 alias: [驻波, 房间模式, 轴向模式, standing wave, room mode]

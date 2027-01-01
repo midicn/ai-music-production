@@ -6,7 +6,7 @@ title: 独奏与齐奏
 title_en: Solo and Tutti
 summary: 独奏靠对比建立焦点，齐奏靠统一建立重量。
 summary_en: A solo builds focus through contrast; a tutti builds weight through unanimity.
-level: core
+level: standard
 tags: [配器, 独奏, 齐奏, 织体]
 tags_en: [orchestration, solo, tutti, texture]
 alias: [独奏与齐奏, 独奏, 齐奏, solo and tutti, solo, tutti]

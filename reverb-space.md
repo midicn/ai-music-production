@@ -6,7 +6,7 @@ title: 混响的空间感
 title_en: Space and Reverb
 summary: 混响不是给每轨加湿度，而是把乐器放到同一空间的不同距离。
 summary_en: Reverb does not add wetness to every track; it places instruments at different distances inside one shared space.
-level: core
+level: standard
 tags: [混音, 混响, 空间, 深度]
 tags_en: [mixing, reverb, space, depth]
 alias: [空间感, 混响处理, reverb space]

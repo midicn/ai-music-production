@@ -6,7 +6,7 @@ title: 单声道兼容检查
 title_en: Mono Compatibility Check
 summary: 折叠到单声道后主唱、底鼓、贝斯仍要在，宽度才算成立。
 summary_en: If the lead, kick and bass survive the mono fold, the width is trustworthy.
-level: core
+level: standard
 tags: [混音, 单声道, 相位, 检查]
 tags_en: [mixing, mono, phase, check]
 alias: [单声道兼容, 单声道检查, 相位检查, mono compatibility, mono check]

@@ -6,7 +6,7 @@ title: 低频陷阱
 title_en: Bass Traps
 summary: 低频陷阱靠厚度与位置生效，薄棉与墙角小方块几乎不起作用。
 summary_en: Bass traps work through depth and placement; thin foam and small corner blocks barely touch the bottom octaves.
-level: core
+level: standard
 tags: [低频陷阱, 吸声, 墙角, 驻波, 声学处理]
 tags_en: [bass traps, absorption, corners, standing waves, acoustic treatment]
 alias: [低频陷阱, 低频吸声, 角落吸声, bass trap, corner trap]

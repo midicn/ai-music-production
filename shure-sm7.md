@@ -7,7 +7,7 @@ title: Shure SM7 系列
 title_en: Shure SM7 Series
 summary: 靠外壳与近讲把房间挡在外面的动圈，人声与播客的稳妥选择，代价是要吃增益。
 summary_en: A dynamic that keeps the room out through its housing and close work — the safe choice for voice and podcast, at the cost of gain.
-level: core
+level: standard
 tags: [话筒, 动圈, 人声, 播客]
 tags_en: [microphone, dynamic, vocals, podcast]
 alias: [SM7, SM7B, SM7dB, 舒尔, 播客话筒]

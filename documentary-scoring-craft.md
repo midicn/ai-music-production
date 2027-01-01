@@ -7,7 +7,7 @@ title: 纪录片配乐
 title_en: Scoring Documentary
 summary: 纪录片配乐先给采访让路，再用长段铺底与历史质感托住画面。
 summary_en: Documentary scoring yields to interviews first, then uses long beds and period texture to carry the image.
-level: core
+level: standard
 tags: [纪录片, 配乐, 采访, 铺底, 历史质感]
 tags_en: [documentary, scoring, interview, underscore, period texture]
 alias: [纪录片配乐, 纪录配乐, documentary score, documentary scoring]

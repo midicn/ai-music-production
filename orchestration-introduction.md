@@ -6,7 +6,7 @@ title: 配器导论
 title_en: Introduction to Orchestration
 summary: 配器决定谁在什么音区奏什么，以及这些选择怎样变成实际音响。
 summary_en: Orchestration decides who plays what, where, and how those choices become real sound.
-level: core
+level: standard
 tags: [配器, 管弦乐, 音色, 音区]
 tags_en: [orchestration, orchestra, timbre, register]
 alias: [配器, 配器法, 管弦乐配器, orchestration, instrumentation]

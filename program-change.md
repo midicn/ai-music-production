@@ -6,7 +6,7 @@ title: 音色切换消息
 title_en: Program Change
 summary: 音色切换消息只改通道上的音色，不改音符，也不改轨道。
 summary_en: Program Change swaps the timbre on one channel without touching notes, tracks or sounding voices.
-level: core
+level: standard
 tags: [MIDI, 音色, 通道, GM]
 tags_en: [MIDI, program, channel, GM]
 alias: [音色切换, 换音色, Program Change, 程序切换]

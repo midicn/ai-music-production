@@ -6,7 +6,7 @@ title: 动态范围与听感
 title_en: Dynamic Range and Perception
 summary: 动态范围不是越大越好，压缩过度会让音乐失去呼吸。
 summary_en: Dynamic range is not a score to maximise; too much compression removes the breath and impact that make a performance feel alive.
-level: core
+level: standard
 tags: [母带, 动态, 压缩]
 tags_en: [mastering, dynamics, compression]
 alias: [动态范围, 动态处理, dynamic range]

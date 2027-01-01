@@ -6,7 +6,7 @@ title: Note On 与 Note Off
 title_en: Note On and Note Off
 summary: 区分按键事件与实际止音，核对力度零、延音踏板和接收音源的处理
 summary_en: Distinguish key events from audible note endings, including zero velocity, sustain and receiver behaviour
-level: core
+level: standard
 tags: [MIDI, 音符, 力度, 事件]
 tags_en: [MIDI, note, velocity, event]
 alias: [音符开关, 音符结束, Note On, Note Off]

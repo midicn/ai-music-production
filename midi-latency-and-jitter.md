@@ -6,7 +6,7 @@ title: MIDI 延迟与抖动
 title_en: MIDI Latency and Jitter
 summary: 延迟是消息到达晚，抖动是每次晚得不一样；两者都改变律动。
 summary_en: Latency is a message arriving late; jitter is each arrival being late by a different amount.
-level: core
+level: standard
 tags: [MIDI, 延迟, 抖动, 缓冲]
 tags_en: [MIDI, latency, jitter, buffer]
 alias: [MIDI 延迟, 抖动, jitter, 回环延迟]

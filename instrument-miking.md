@@ -6,7 +6,7 @@ title: 乐器拾音
 title_en: Miking Instruments
 summary: 钢琴、吉他、鼓与人声的拾音点不同，移动几厘米就能改变音色
 summary_en: Pianos, guitars, drums and voices need different pickup points. A few centimetres can change the tone.
-level: core
+level: standard
 tags: [录音, 摆位, 乐器]
 tags_en: [recording, placement, instruments]
 alias: [乐器拾音, 乐器录音, 拾音点, 钢琴拾音, 吉他拾音, 鼓拾音, instrument miking]

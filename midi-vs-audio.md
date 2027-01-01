@@ -6,7 +6,7 @@ title: MIDI 与音频的区别
 title_en: MIDI versus Audio
 summary: MIDI 记动作，音频记波形，两者能改的地方完全不同。
 summary_en: MIDI stores actions and audio stores waveforms, so what can still be changed afterwards differs completely.
-level: core
+level: standard
 tags: [MIDI, 音频, 录音, 工作流]
 tags_en: [MIDI, audio, recording, workflow]
 alias: [MIDI 与音频, MIDI 和音频的区别, MIDI vs audio, 音频与 MIDI]

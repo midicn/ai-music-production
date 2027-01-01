@@ -6,7 +6,7 @@ title: 音量平衡
 title_en: Level Balance
 summary: 确定声部前后关系，用可重复的对照调整静态平衡与段落变化
 summary_en: Set the relationship between parts and compare static balance and section changes
-level: core
+level: standard
 tags: [混音, 音量, 平衡, 推子]
 tags_en: [mixing, level, balance, faders]
 alias: [音量平衡, 推子, 静态平衡, volume balance, fader]

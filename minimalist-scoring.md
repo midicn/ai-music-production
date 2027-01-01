@@ -6,7 +6,7 @@ title: 极简配乐风格
 title_en: Minimalist Scoring
 summary: 材料少、重复多、变化慢，用纹理与音色推进，而不是靠旋律堆叠。
 summary_en: Few materials, much repetition and slow change: texture and timbre carry the music instead of piled-up melody.
-level: core
+level: standard
 tags: [极简配乐, 重复, 织体, 氛围, 钢琴]
 tags_en: [minimalist scoring, repetition, texture, ambient, piano]
 alias: [极简配乐, 极简主义配乐, minimalist score, minimal score]

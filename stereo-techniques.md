@@ -6,7 +6,7 @@ title: 立体声制式
 title_en: Stereo Techniques
 summary: XY、ORTF、AB、MS 在宽度、相位与单声道兼容上各有取舍
 summary_en: XY, ORTF, AB and MS trade width against phase and mono compatibility.
-level: core
+level: standard
 tags: [录音, 立体声, 话筒摆位]
 tags_en: [recording, stereo, microphone array]
 alias: [立体声制式, 立体声拾音, XY, ORTF, AB, MS, stereo technique]

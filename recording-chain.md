@@ -6,7 +6,7 @@ title: 录音链导论
 title_en: The Recording Chain
 summary: 从声源到文件，录音链的每一环都在改变声音，先看懂顺序再动手
 summary_en: Every stage from source to file changes the sound. Learn the order before you touch a knob.
-level: core
+level: standard
 tags: [录音, 信号链, 入门]
 tags_en: [recording, signal chain, basics]
 alias: [录音链, 录音流程, 信号流程, recording chain, signal chain]

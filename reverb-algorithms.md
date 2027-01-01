@@ -6,7 +6,7 @@ title: 混响算法与卷积
 title_en: Reverb Algorithms and Convolution
 summary: 房间、厅堂、板式与弹簧各自的声音特征，卷积又补上了什么。
 summary_en: How room, hall, plate and spring reverbs differ, and where convolution fits among them.
-level: core
+level: standard
 tags: [效果器, 混响, 空间, 听感]
 tags_en: [effects, reverb, space, listening]
 alias: [混响, 混响算法, 房间混响, 厅堂, 板式, 弹簧, 卷积混响, reverb, convolution]

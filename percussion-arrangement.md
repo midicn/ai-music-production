@@ -6,7 +6,7 @@ title: 打击乐编排
 title_en: Percussion Arrangement
 summary: 先定底鼓与军鼓的对话，再决定哪里留空。
 summary_en: Set the kick and snare dialogue first, then decide where the gaps go.
-level: core
+level: standard
 tags: [编曲, 打击乐, 节奏]
 tags_en: [arranging, percussion, rhythm]
 alias: [打击乐编排, 鼓组编排, percussion arrangement, drum arrangement]

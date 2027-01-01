@@ -6,7 +6,7 @@ title: 噪声源
 title_en: Noise Sources
 summary: 噪声没有基频，却是鼓、气声与纹理的原料。
 summary_en: Noise has no fundamental, yet it supplies drums, breath and texture.
-level: core
+level: standard
 tags: [合成, 噪声, 打击乐, 纹理]
 tags_en: [synthesis, noise, percussion, texture]
 alias: [噪声源, 白噪声, 粉红噪声, 棕噪声, noise, white noise, pink noise]

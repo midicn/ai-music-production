@@ -6,7 +6,7 @@ title: 力度与人性化
 title_en: Velocity and Humanising
 summary: 力度与微小时差让程序化的声部重新有呼吸。
 summary_en: Velocity and tiny timing offsets give a programmed part its breath back.
-level: core
+level: standard
 tags: [音序, 力度, 人性化, MIDI]
 tags_en: [sequencing, velocity, humanising, MIDI]
 alias: [力度, 人性化, 随机微调, velocity, humanize, humanise]

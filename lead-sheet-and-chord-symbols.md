@@ -6,7 +6,7 @@ title: 领谱与和弦记号
 title_en: Lead Sheets and Chord Symbols
 summary: 一行旋律加和弦记号，够乐队现场用，也逼演奏者自己决定织体。
 summary_en: One melody line plus chord symbols is enough for a band date, and it forces the player to choose the texture.
-level: core
+level: standard
 tags: [领谱, 和弦记号, 爵士, 现场演奏]
 tags_en: [lead sheet, chord symbols, jazz, live playing]
 alias: [领谱, 和弦记号, 爵士谱, lead sheet, chord symbols]

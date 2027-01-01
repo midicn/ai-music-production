@@ -6,7 +6,7 @@ title: 采样映射
 title_en: Key and Velocity Zones
 summary: 键区与力度区把演奏切成格子，格线两侧的音色要接得上。
 summary_en: Key and velocity zones cut performance into cells, and the sound must join across each border.
-level: core
+level: standard
 tags: [采样映射, 键区, 力度区]
 tags_en: [sample mapping, key zones, velocity zones]
 alias: [采样映射, 键区, 力度区, key zone]

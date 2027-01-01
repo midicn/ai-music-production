@@ -7,7 +7,7 @@ title: 客户反馈轮次
 title_en: Running Client Feedback Rounds
 summary: 把“感觉不对”拆成可执行条目，一轮只改一类，再按同一标准验收。
 summary_en: Turn a vague note into actionable items, change one class of problem per round, and accept against the same standard.
-level: core
+level: standard
 tags: [客户, 修改, 验收, 流程]
 tags_en: [client, revision, acceptance, workflow]
 alias: [客户反馈, 修改轮次, 改稿流程, client feedback, revision rounds]

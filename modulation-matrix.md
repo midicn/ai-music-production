@@ -6,7 +6,7 @@ title: 调制矩阵
 title_en: The Modulation Matrix
 summary: 把 LFO、包络与力度指派给任意目标，声音才会自己动。
 summary_en: Route LFOs, envelopes and velocity to any destination, and a static patch starts to move.
-level: core
+level: standard
 tags: [合成, 调制, LFO, 包络]
 tags_en: [synthesis, modulation, lfo, envelope]
 alias: [调制矩阵, 调制路由, mod matrix, modulation routing]

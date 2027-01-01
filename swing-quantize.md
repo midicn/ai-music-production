@@ -6,7 +6,7 @@ title: 摇摆量化
 title_en: Swing Quantise
 summary: 把后半拍往后挪，让平直的八分变成三连音感。
 summary_en: Pushes every second eighth later so an even grid takes on a triplet feel.
-level: core
+level: standard
 tags: [音序, 摇摆, 量化, 律动]
 tags_en: [sequencing, swing, quantise, groove]
 alias: [摇摆量化, 摇摆, 摇摆网格, swing, swing quantize, shuffle]

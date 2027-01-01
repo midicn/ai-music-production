@@ -6,7 +6,7 @@ title: 符号域生成
 title_en: Symbolic Music Generation
 summary: 符号域生成在音符与事件层面建模，输出可编辑的 MIDI 或乐谱。
 summary_en: Symbolic generation models notes and events, producing editable MIDI or notation.
-level: core
+level: standard
 tags: [AI, 符号音乐, MIDI, 生成]
 tags_en: [AI, symbolic music, MIDI, generation]
 alias: [符号域生成, MIDI 生成, 符号音乐生成, symbolic generation, MIDI generation]

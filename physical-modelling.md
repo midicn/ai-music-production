@@ -6,7 +6,7 @@ title: 物理建模
 title_en: Physical Modelling
 summary: 用弦与管的物理规律，实时算出共鸣。
 summary_en: Calculate the resonance of strings and tubes in real time from physical rules.
-level: core
+level: standard
 tags: [合成, 物理建模, 拨弦, 共鸣]
 tags_en: [synthesis, physical modelling, plucked string, resonance]
 alias: [物理建模, 物理模型, 波导合成, physical modelling, waveguide]

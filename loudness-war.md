@@ -6,7 +6,7 @@ title: 响度战争
 title_en: The Loudness War
 summary: 把母带推到极限换来更响，代价是动态与冲击力。
 summary_en: Pushing the master to the ceiling buys loudness at the cost of dynamics and impact.
-level: core
+level: standard
 tags: [响度战争, 动态范围, 母带, 流媒体]
 tags_en: [loudness war, dynamic range, mastering, streaming]
 alias: [响度战争, 响度竞赛, loudness war]

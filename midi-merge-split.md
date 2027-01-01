@@ -6,7 +6,7 @@ title: MIDI 合并与拆分
 title_en: Merging and Splitting MIDI
 summary: 合并丢的是轨道名与通道分配，拆分要先定通道再定轨道。
 summary_en: Merging loses track names and channel assignments, so split by channel before rebuilding tracks.
-level: core
+level: standard
 tags: [MIDI, 轨道, 通道, 编辑]
 tags_en: [MIDI, tracks, channels, editing]
 alias: [MIDI 合并, MIDI 拆分, 轨道合并, 通道拆分, midi merge, midi split]

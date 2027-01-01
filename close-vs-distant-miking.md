@@ -6,7 +6,7 @@ title: 近场与远场
 title_en: Close and Distant Miking
 summary: 距离改变直达声与房间声的比例，近场要细节，远场要空间
 summary_en: Distance sets the ratio of direct sound to room sound. Close miking gives detail, distant miking gives space.
-level: core
+level: standard
 tags: [录音, 摆位, 空间感]
 tags_en: [recording, placement, space]
 alias: [近场, 远场, 近距拾音, 远距拾音, 临界距离, close miking, distant miking]

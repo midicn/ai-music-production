@@ -6,7 +6,7 @@ title: 工程交换格式
 title_en: Session Interchange Formats
 summary: 换 DAW 或交后期时，能带走的通常只有时间与音量。
 summary_en: What survives when a session moves between DAWs, and why positions, levels and fades travel better than plug-ins.
-level: core
+level: standard
 tags: [交换格式, 交付, 兼容]
 tags_en: [interchange, delivery, compatibility]
 alias: [AAF, OMF, 工程交换, session interchange]

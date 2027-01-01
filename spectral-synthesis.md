@@ -6,7 +6,7 @@ title: 频谱合成
 title_en: Spectral Synthesis
 summary: 把声音拆成频率与时间的二维图，再逐格重建。
 summary_en: Split sound into a frequency-time map, then rebuild it cell by cell.
-level: core
+level: standard
 tags: [合成, 频谱, 分音, 数字合成]
 tags_en: [synthesis, spectral, partials, digital]
 alias: [频谱合成, 谱合成, 频谱重塑, spectral synthesis]

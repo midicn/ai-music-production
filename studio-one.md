@@ -7,7 +7,7 @@ title: Studio One
 title_en: Studio One
 summary: 以拖拽与单窗口为核心的 DAW，母带页把成品收在同一个工程体系里。
 summary_en: A drag-and-drop, single-window DAW whose Project page keeps mastering inside the same workflow.
-level: core
+level: standard
 tags: [DAW, 工作流, 母带]
 tags_en: [DAW, workflow, mastering]
 alias: [Studio One, S1, PreSonus, 普瑞声纳]

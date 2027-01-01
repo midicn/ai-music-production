@@ -6,7 +6,7 @@ title: 音频修复
 title_en: Audio Restoration
 summary: 降噪、去嗡、去咔嗒各有代价，修得越狠，原声丢得越多。
 summary_en: Noise reduction, hum removal and click repair all cost something; the harder you clean, the more of the original goes.
-level: core
+level: standard
 tags: [音频修复, 降噪, 去嗡, 去咔嗒]
 tags_en: [restoration, noise reduction, hum removal, click repair]
 alias: [降噪, 音频修复, 去噪, restoration, denoise]

@@ -6,7 +6,7 @@ title: 麦克风类型
 title_en: Microphone Types
 summary: 电容、动圈、铝带各有换能方式，选型先看声源与声压
 summary_en: Condenser, dynamic and ribbon microphones transduce sound differently. Choose by source and sound pressure.
-level: core
+level: standard
 tags: [录音, 话筒, 换能方式]
 tags_en: [recording, microphone, transducer]
 alias: [话筒类型, 麦克风种类, 电容麦, 动圈麦, 铝带麦, condenser, dynamic, ribbon]

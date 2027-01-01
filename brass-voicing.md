@@ -6,7 +6,7 @@ title: 铜管声部排列
 title_en: Voicing the Brass Section
 summary: 铜管排列先算耐力与音区，再谈和声密度。
 summary_en: Brass voicing starts with stamina and register, and only then with harmonic density.
-level: core
+level: standard
 tags: [配器, 铜管, 和声, 音区]
 tags_en: [orchestration, brass, voicing, register]
 alias: [铜管排列, 铜管和声, 铜管配器, brass voicing, brass arrangement]

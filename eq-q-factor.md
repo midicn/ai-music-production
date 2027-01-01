@@ -6,7 +6,7 @@ title: EQ 的 Q 值
 title_en: The Q of an EQ
 summary: Q 值决定提升的宽窄，同一条曲线会因它变成两种听感。
 summary_en: Q sets how wide a boost or cut reaches, and the same curve can sound like two different moves.
-level: core
+level: standard
 tags: [效果器, 均衡, Q 值, 听感]
 tags_en: [effects, equalization, q factor, listening]
 alias: [Q 值, 品质因数, 带宽, 钟形滤波, q factor, bandwidth]

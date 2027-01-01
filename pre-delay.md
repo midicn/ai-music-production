@@ -6,7 +6,7 @@ title: 预延迟
 title_en: Pre-Delay
 summary: 直达声与混响之间那段等待，如何改变距离感与字音清晰度。
 summary_en: The wait between direct sound and reverb, and how it changes distance and the clarity of words.
-level: core
+level: standard
 tags: [效果器, 混响, 时间, 听感]
 tags_en: [effects, reverb, timing, listening]
 alias: [预延迟, 预延时, pre-delay, predelay]

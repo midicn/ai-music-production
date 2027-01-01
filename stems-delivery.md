@@ -6,7 +6,7 @@ title: Stems 交付
 title_en: Delivering Stems
 summary: 按约定把混音拆成若干组音频，交给母带、影视或现场使用。
 summary_en: Splitting a mix into agreed groups of audio for mastering, film or live use, with formats and names that others can actually work with.
-level: core
+level: standard
 tags: [交付, Stems, 工作流]
 tags_en: [delivery, stems, workflow]
 alias: [Stems, 分轨交付, 分组导出, stems delivery]

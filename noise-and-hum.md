@@ -6,7 +6,7 @@ title: 噪声与哼声
 title_en: Noise and Hum
 summary: 先区分宽带嘶声、工频及谐波，再逐段排查环境、电路与连接。
 summary_en: Distinguish broadband hiss from mains-frequency components, then isolate environmental, circuit and connection causes.
-level: core
+level: standard
 tags: [录音, 噪声, 接地]
 tags_en: [recording, noise, grounding]
 alias: [底噪, 哼声, 交流声, 嘶声, hum, hiss, noise]

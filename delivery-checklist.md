@@ -7,7 +7,7 @@ title: 交付清单
 title_en: Delivery Checklist
 summary: 响度、峰值、静音、命名、元数据，五项都过再发出去。
 summary_en: Loudness, peaks, silence, naming and metadata, all checked before anything leaves the building.
-level: core
+level: standard
 tags: [交付, 质检, 响度, 元数据]
 tags_en: [delivery, quality control, loudness, metadata]
 alias: [交付清单, 交付前检查, 收尾清单, delivery checklist, delivery QC]

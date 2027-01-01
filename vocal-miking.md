@@ -7,7 +7,7 @@ title: 人声拾音
 title_en: Vocal Miking
 summary: 齿音、爆破与房间声，多数能在摆位上解决，换话筒往往排在后面
 summary_en: Most sibilance, plosive and room problems yield to placement before a new mic.
-level: core
+level: standard
 tags: [人声, 拾音, 指向, 齿音, 房间]
 tags_en: [vocals, miking, polar pattern, sibilance, room]
 alias: [人声拾音, 人声录音, 唱歌录音, 话筒距离, vocal miking, vocal recording]

@@ -6,7 +6,7 @@ title: Omnisphere 合成音源
 title_en: Spectrasonics Omnisphere
 summary: 采样与合成混合的音源，强在织体与氛围，弱在真实乐器与 CPU。
 summary_en: A hybrid sample-and-synthesis instrument strong on texture and atmosphere, weak on realism and CPU.
-level: core
+level: standard
 tags: [合成器, 采样库, 声音设计, 配乐]
 tags_en: [synth, sample library, sound design, scoring]
 alias: [Omnisphere, Spectrasonics, STEAM, 大气合成器]

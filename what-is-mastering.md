@@ -6,7 +6,7 @@ title: 母带是什么
 title_en: What Mastering Is
 summary: 母带是混音之后的最后一道加工，让作品在各系统上站得住。
 summary_en: The final pass after the mix, shaping loudness, tone and peaks so a finished track holds up on many playback systems.
-level: core
+level: standard
 tags: [母带, 响度, 流程]
 tags_en: [mastering, loudness, workflow]
 alias: [母带处理, 母带制作, mastering]

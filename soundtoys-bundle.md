@@ -7,7 +7,7 @@ title: Soundtoys（饱和、延迟与调制）
 title_en: Soundtoys (Saturation, Delay and Modulation)
 summary: 一套带明显性格的效果器，染色、回声与摆动各有一件。
 summary_en: A bundle with audible character, covering saturation, echo and movement with one tool each.
-level: core
+level: standard
 tags: [插件, 饱和, 延迟, 调制]
 tags_en: [plugin, saturation, delay, modulation]
 alias: [Soundtoys, Soundtoys 5, Decapitator, EchoBoy, Little AlterBoy, 饱和插件]

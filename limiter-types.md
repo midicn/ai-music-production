@@ -6,7 +6,7 @@ title: 限制器类型
 title_en: Limiter Types
 summary: 峰值限制、削波与多段限制解决的不是同一个问题。
 summary_en: Peak limiting, clipping and multiband limiting solve different problems, and swapping them shows up first in the attack.
-level: core
+level: standard
 tags: [母带, 限制器, 削波, 响度]
 tags_en: [mastering, limiter, clipping, loudness]
 alias: [限制器类型, 砖墙限制, 削波器, 多段限制, limiter types, clipper]

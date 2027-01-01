@@ -7,7 +7,7 @@ title: 黑胶刻片
 title_en: Vinyl Cutting
 summary: 黑胶刻片受侧长、低频与高频三条物理限制，母带要另做一版。
 summary_en: A vinyl cut is limited by side length, low-end motion and high-frequency heat, so it needs its own master.
-level: core
+level: standard
 tags: [母带, 黑胶, 刻片, 低频, 动态]
 tags_en: [mastering, vinyl, cutting, low end, dynamics]
 alias: [黑胶刻片, 黑胶母带, 刻片, vinyl cut, lacquer cut]

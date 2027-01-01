@@ -6,7 +6,7 @@ title: 音频接口
 title_en: Audio Interface
 summary: 接口决定几路进出、多低延迟、转换够不够稳，话筒前级别忘了算。
 summary_en: The interface sets how many channels you get, how low latency goes and how stable conversion is; don't forget preamp gain.
-level: core
+level: standard
 tags: [音频接口, 声卡, 话放, 驱动]
 tags_en: [audio interface, sound card, preamp, driver]
 alias: [声卡, 音频接口, 录音接口, audio interface]

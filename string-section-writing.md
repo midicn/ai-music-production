@@ -6,7 +6,7 @@ title: 弦乐分谱写法
 title_en: Writing for the String Section
 summary: 弦乐分谱要写出声部、弓法与力度，而不只是一条和弦长音。
 summary_en: String parts need voicing, bowing and dynamics, not a single sustained chord.
-level: core
+level: standard
 tags: [配器, 弦乐, 分谱, 弓法]
 tags_en: [orchestration, strings, part-writing, bowing]
 alias: [弦乐分谱, 弦乐写法, 弦乐配器, string section writing, string scoring]

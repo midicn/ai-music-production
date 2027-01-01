@@ -6,7 +6,7 @@ title: 侧链压缩
 title_en: Sidechain Compression
 summary: 让一条声部在另一条出现时自动后退，关键在于时机与幅度。
 summary_en: One part steps back when another appears, and timing plus amount matter more than the ratio.
-level: core
+level: standard
 tags: [混音, 侧链, 压缩, 律动]
 tags_en: [mixing, sidechain, compression, groove]
 alias: [侧链, 侧链压缩, 泵感, sidechain, pumping]

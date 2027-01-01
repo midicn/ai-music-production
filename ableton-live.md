@@ -7,7 +7,7 @@ title: Ableton Live
 title_en: Ableton Live
 summary: 以片段网格与编曲视图两条时间线工作的 DAW，电子与现场演出常用。
 summary_en: A DAW built around a clip grid and a linear arrangement, common in electronic production and live sets.
-level: core
+level: standard
 tags: [DAW, 电子, 现场]
 tags_en: [DAW, electronic, live]
 alias: [Ableton, Live, Ableton Live, 现场宿主]

@@ -6,7 +6,7 @@ title: 采样回放合成
 title_en: Sample Playback Synthesis
 summary: 录下真实乐器的一个音，再用变调与循环铺满键盘。
 summary_en: Record one real note, then stretch, loop and pitch it across the keyboard.
-level: core
+level: standard
 tags: [合成, 采样, 回放, 音色]
 tags_en: [synthesis, sampling, playback, timbre]
 alias: [采样回放合成, 采样合成, sample playback, sample-based synthesis]

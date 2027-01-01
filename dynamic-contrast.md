@@ -6,7 +6,7 @@ title: 动态对比
 title_en: Dynamic Contrast
 summary: 对比来自前后参照，先用配器做出落差，再动推子。
 summary_en: Contrast needs a reference. Build the drop with orchestration first, then move faders.
-level: core
+level: standard
 tags: [编曲, 动态, 力度]
 tags_en: [arranging, dynamics, contrast]
 alias: [动态对比, 力度对比, dynamic contrast, terraced dynamics]

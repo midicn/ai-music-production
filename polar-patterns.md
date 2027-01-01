@@ -6,7 +6,7 @@ title: 指向性
 title_en: Polar Patterns
 summary: 指向性决定话筒对哪个方向敏感，也决定近讲效应与串音
 summary_en: A microphone's polar pattern sets what it hears from each direction, and with it bleed and proximity effect.
-level: core
+level: standard
 tags: [录音, 话筒, 指向性]
 tags_en: [recording, microphone, polar pattern]
 alias: [指向性, 拾音模式, 心形, 全指向, 8字形, polar pattern, cardioid]

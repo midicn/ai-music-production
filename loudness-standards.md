@@ -6,7 +6,7 @@ title: 响度标准与真峰值
 title_en: Loudness Standards and True Peak
 summary: 用 LUFS 与真峰值衡量响度，让作品既够响又不削波。
 summary_en: Measuring loudness with LUFS and true peak so a master can be loud enough without clipping after encoding.
-level: core
+level: standard
 tags: [母带, 响度, LUFS, 真峰值]
 tags_en: [mastering, loudness, LUFS, true peak]
 alias: [LUFS, 真峰值, 响度标准, loudness standards]

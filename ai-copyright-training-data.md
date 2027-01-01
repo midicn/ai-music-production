@@ -6,7 +6,7 @@ title: 版权与训练数据争议
 title_en: Copyright and Training Data
 summary: 训练数据、风格模仿与版权边界，是 AI 音乐最难绕开的问题。
 summary_en: Training data, style imitation and copyright boundaries are the hardest issues in AI music.
-level: core
+level: standard
 tags: [AI, 版权, 训练数据, 清权]
 tags_en: [AI, copyright, training data, clearance]
 alias: [版权与训练数据争议, AI 版权, 训练数据, training data, AI copyright]

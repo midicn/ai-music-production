@@ -6,7 +6,7 @@ title: 音画关系
 title_en: Music and Picture
 summary: 同步点、对位与反差，决定音乐是跟着画面走，还是与画面顶撞。
 summary_en: Sync points, counterpoint and contrast decide whether music follows the image or pushes against it.
-level: core
+level: standard
 tags: [音画同步, 对位, 反差, 剪辑, 配乐]
 tags_en: [sync point, counterpoint, contrast, editing, scoring]
 alias: [音画关系, 同步点, 音画对位, music and picture]

@@ -6,7 +6,7 @@ title: 延迟的三种走法
 title_en: Three Delay Modes
 summary: 单声道、立体声与乒乓如何摆放回声，反馈与滤波又改变了什么。
 summary_en: How mono, stereo and ping-pong delays place repeats, and what feedback and loop filters do to them.
-level: core
+level: standard
 tags: [效果器, 延迟, 空间, 听感]
 tags_en: [effects, delay, space, listening]
 alias: [延迟, 回声, 乒乓延迟, 单声道延迟, 立体声延迟, delay, ping-pong]

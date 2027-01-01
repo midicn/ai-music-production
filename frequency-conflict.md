@@ -6,7 +6,7 @@ title: 频率冲突与避让
 title_en: Frequency Conflict and Carving
 summary: 冲突不能靠两边提升解决，要让每个频段在每一刻只有一个主人。
 summary_en: Conflict is not solved by boosting both sides, but by giving each band a single owner at any moment.
-level: core
+level: standard
 tags: [混音, 频段, 掩蔽, 避让]
 tags_en: [mixing, frequency, masking, carving]
 alias: [频率打架, 频段避让, frequency masking]

@@ -7,7 +7,7 @@ title: 交付位深
 title_en: Delivery Bit Depth
 summary: 位深由接收方决定，抖动只在最后一次降位时加。
 summary_en: Delivery depth follows the receiver, and dither belongs only on the final reduction.
-level: core
+level: standard
 tags: [位深, 交付, 抖动, 母带]
 tags_en: [bit depth, delivery, dither, mastering]
 alias: [交付位深, 导出位深, 24 位交付, bit depth delivery]

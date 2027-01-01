@@ -6,7 +6,7 @@ title: 切片与对齐
 title_en: Comping and Alignment
 summary: 从多次录音里挑出最好的片段，接成一条听不出接缝的轨
 summary_en: Pick the best fragments from several takes and join them into one seamless track.
-level: core
+level: standard
 tags: [录音, 剪辑, 拼接]
 tags_en: [recording, editing, comping]
 alias: [切片, 拼接, 剪辑对齐, comping, take comping, comp]

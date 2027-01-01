@@ -6,7 +6,7 @@ title: 去齿音器
 title_en: The De-esser
 summary: 只盯住齿音频段，压掉刺耳的 s 而不压扁整个字。
 summary_en: Watching only the sibilant band, so a sharp s softens without flattening the whole word.
-level: core
+level: standard
 tags: [效果器, 动态, 齿音, 人声]
 tags_en: [effects, dynamics, sibilance, vocal]
 alias: [去齿音器, 消齿音, 齿音控制, de-esser, desser]

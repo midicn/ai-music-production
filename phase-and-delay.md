@@ -6,7 +6,7 @@ title: 相位与延迟
 title_en: Phase and Delay
 summary: 相位差与延迟造成梳状滤波，改变音色与声像。
 summary_en: Phase differences and delay cause comb filtering, changing timbre and stereo image.
-level: core
+level: standard
 tags: [相位, 延迟, 梳状滤波, 极性, 单声道]
 tags_en: [phase, delay, comb filtering, polarity, mono]
 alias: [相位, 延迟, 极性, 梳状滤波, phase, delay, comb filtering]

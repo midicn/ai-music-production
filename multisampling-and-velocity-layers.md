@@ -6,7 +6,7 @@ title: 多采样与力度层
 title_en: Multisampling and Velocity Layers
 summary: 音区与力度各录一层，键盘才不会像一台变调器。
 summary_en: Separate samples per register and velocity keep a keyboard from sounding like a pitch shifter.
-level: core
+level: standard
 tags: [多采样, 力度层, 采样器]
 tags_en: [multisampling, velocity layers, sampler]
 alias: [多采样, 力度层, 力度分层, velocity layer]

@@ -6,7 +6,7 @@ title: 采样乐队与真乐队
 title_en: Sample Orchestra vs Real Players
 summary: 采样能对齐和修改，真乐队给的是连奏与呼吸的不可预测。
 summary_en: Samples give alignment and revisions; real players give the unpredictability of bowing and breath.
-level: core
+level: standard
 tags: [配器, 采样, 录音, 预算]
 tags_en: [orchestration, samples, recording, budget]
 alias: [采样乐队, 真乐队, 采样与实录, sample orchestra, live orchestra]

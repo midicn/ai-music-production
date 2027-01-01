@@ -6,7 +6,7 @@ title: 采样循环与交叉淡化
 title_en: Sample Loops and Crossfades
 summary: 循环点决定长音能否续住，交叉淡化决定接缝听不听得见。
 summary_en: Loop points keep a sustained note alive; crossfades decide whether the seam is audible.
-level: core
+level: standard
 tags: [循环, 交叉淡化, 采样器]
 tags_en: [loop, crossfade, sampler]
 alias: [循环点, 交叉淡化, loop point, crossfade loop]

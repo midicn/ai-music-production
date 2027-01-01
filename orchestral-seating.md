@@ -6,7 +6,7 @@ title: 乐队座次
 title_en: Orchestral Seating
 summary: 座次决定声音怎么叠、谁能听见谁，弦乐在左不是随意安排。
 summary_en: Seating decides how sound stacks and who hears whom; strings on the left is not arbitrary.
-level: core
+level: standard
 tags: [座次, 管弦乐队, 声部平衡, 排练]
 tags_en: [seating, orchestra, section balance, rehearsal]
 alias: [乐队座次, 管弦乐座位, orchestral seating, 摆位]

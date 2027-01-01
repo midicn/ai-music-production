@@ -6,7 +6,7 @@ title: 听力保护
 title_en: Hearing Protection
 summary: 听力损伤不可逆，音量与时长要一起管，别等耳鸣才休息。
 summary_en: Hearing damage does not reverse; manage level and duration together and rest before the ringing starts.
-level: core
+level: standard
 tags: [听力保护, 耳鸣, 音量, 监听]
 tags_en: [hearing protection, tinnitus, level, monitoring]
 alias: [听力保护, 护耳, 耳鸣, hearing protection]

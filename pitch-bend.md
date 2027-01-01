@@ -6,7 +6,7 @@ title: 弯音（Pitch Bend）
 title_en: Pitch Bend
 summary: 弯音用 14 位数值表示偏离中心的量，范围由 RPN 决定。
 summary_en: Pitch Bend sends a 14-bit offset from centre, and an RPN decides how far that offset reaches.
-level: core
+level: standard
 tags: [MIDI, 弯音, 音高, RPN]
 tags_en: [MIDI, pitch bend, pitch, RPN]
 alias: [弯音, 弯音轮, Pitch Bend, 滑音轮]

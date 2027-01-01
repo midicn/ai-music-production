@@ -6,7 +6,7 @@ title: 控制变化（CC）
 title_en: Control Change
 summary: CC 是连续控制的通道，7 号音量与 64 号延音踏板都走这条通道。
 summary_en: Control Change carries continuous gestures such as volume and sustain, one controller number at a time.
-level: core
+level: standard
 tags: [MIDI, CC, 控制器, 表情]
 tags_en: [MIDI, CC, controller, expression]
 alias: [控制变化, 控制器消息, CC, Control Change]

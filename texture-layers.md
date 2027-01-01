@@ -6,7 +6,7 @@ title: 织体层次
 title_en: Texture Layers
 summary: 把同时发声的声音分成可数的层，再决定谁前谁后。
 summary_en: Split simultaneous sound into countable layers, then decide what sits in front.
-level: core
+level: standard
 tags: [编曲, 织体, 层次]
 tags_en: [arranging, texture, layers]
 alias: [织体层次, 层次感, texture layers, layering]

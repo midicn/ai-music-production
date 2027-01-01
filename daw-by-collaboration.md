@@ -7,7 +7,7 @@ title: 按协作与工程交换选
 title_en: Choosing a DAW by Collaboration and Exchange
 summary: 先定哪些东西必须可改，再选交换格式与宿主，而不是先买软件。
 summary_en: Decide what must stay editable first, then pick the interchange format and the host that supports it.
-level: core
+level: standard
 tags: [协作, 交换, AAF, 交付]
 tags_en: [collaboration, interchange, AAF, delivery]
 alias: [按协作选 DAW, 工程交换, AAF 交付, 协作选型]

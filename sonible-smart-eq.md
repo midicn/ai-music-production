@@ -7,7 +7,7 @@ title: smart:EQ
 title_en: sonible smart:EQ
 summary: 按素材类型分析并给出起始曲线，哪些频段该留仍由人决定。
 summary_en: It analyses the material and proposes a starting curve; a person still decides which bands should stay.
-level: core
+level: standard
 tags: [插件, 均衡, 智能均衡, 混音]
 tags_en: [plugin, EQ, smart EQ, mixing]
 alias: [smart:EQ, sonible smart EQ, 智能均衡, smart EQ]

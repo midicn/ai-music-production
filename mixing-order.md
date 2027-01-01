@@ -6,7 +6,7 @@ title: 混音顺序
 title_en: The Order of Mixing
 summary: 先地基后主次，先平衡后处理，顺序对了每一步都更省力。
 summary_en: Foundation before hierarchy, balance before processing; a sound order makes every later step easier.
-level: core
+level: standard
 tags: [混音, 工作流, 顺序, 平衡]
 tags_en: [mixing, workflow, order, balance]
 alias: [混音流程, 处理顺序, mixing order]

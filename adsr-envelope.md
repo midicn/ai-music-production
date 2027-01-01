@@ -6,7 +6,7 @@ title: 包络 ADSR
 title_en: The ADSR Envelope
 summary: 四个时间段，决定音头、持续与余音的形状。
 summary_en: Four stages shape the attack, the sustain and the tail of every note.
-level: core
+level: standard
 tags: [合成, 包络, ADSR, 动态]
 tags_en: [synthesis, envelope, ADSR, dynamics]
 alias: [ADSR, 包络, 起音衰减持续释放, envelope, attack decay sustain release]

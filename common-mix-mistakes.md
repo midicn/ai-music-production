@@ -6,7 +6,7 @@ title: 常见错误的听辨
 title_en: Hearing Common Mix Mistakes
 summary: 浑浊、刺耳、扁平、空心，四种症状对应四类动作。
 summary_en: Mud, harshness, flatness and hollowness are four symptoms pointing to four different moves.
-level: core
+level: standard
 tags: [混音, 听辨, 浑浊, 相位, 动态]
 tags_en: [mixing, listening, mud, phase, dynamics]
 alias: [常见错误, 混音错误, 听辨错误, mix mistakes, critical listening]

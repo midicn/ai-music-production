@@ -6,7 +6,7 @@ title: 录制量化的取舍
 title_en: The Cost of Quantizing
 summary: 量化修的是时间，代价是演奏的微差；先决定哪里必须对齐。
 summary_en: Quantizing fixes timing at the cost of performance nuance, so decide first what must sit on the grid.
-level: core
+level: standard
 tags: [MIDI, 量化, 律动, 演奏]
 tags_en: [MIDI, quantize, groove, performance]
 alias: [量化, 录制量化, 音符量化, 对齐网格, quantize, quantizing]

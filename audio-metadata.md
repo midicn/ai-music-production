@@ -6,7 +6,7 @@ title: 音频元数据
 title_en: Audio Metadata
 summary: 曲名、作曲家与作品号写错，检索和归档立刻失效。
 summary_en: A wrong title, composer or work number breaks search and archiving immediately.
-level: core
+level: standard
 tags: [元数据, 标签, 归档, 检索]
 tags_en: [metadata, tags, archiving, search]
 alias: [元数据, 标签, ID3, Vorbis comment, metadata]

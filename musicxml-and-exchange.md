@@ -6,7 +6,7 @@ title: 乐谱交换格式
 title_en: Score Exchange Formats
 summary: MusicXML 保布局、MIDI 保时值，跨软件交付要先想清楚丢掉什么。
 summary_en: MusicXML keeps layout and MIDI keeps timing; before moving a score between programs, decide what may be lost.
-level: core
+level: standard
 tags: [MusicXML, 交换格式, 记谱软件, 互操作]
 tags_en: [MusicXML, exchange format, notation software, interoperability]
 alias: [MusicXML, 乐谱交换, 格式转换, score exchange]

@@ -6,7 +6,7 @@ title: AI 音乐导论
 title_en: Introduction to AI Music
 summary: AI 音乐分符号与音频两条路，各自解决不同的生成问题。
 summary_en: AI music follows two paths, symbolic and audio, each solving a different generation problem.
-level: core
+level: standard
 tags: [AI, 生成, 符号音乐, 音频]
 tags_en: [AI, generation, symbolic music, audio]
 alias: [AI 音乐导论, 人工智能音乐, AI 音乐, AI music, generative music]

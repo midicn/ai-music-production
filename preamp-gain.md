@@ -6,7 +6,7 @@ title: 话放与增益
 title_en: Preamps and Gain
 summary: 话放把话筒的微弱电压抬到可用电平，增益分配决定底噪与余量
 summary_en: The preamp lifts a microphone's tiny voltage to line level. Gain staging sets noise floor and headroom.
-level: core
+level: standard
 tags: [录音, 话放, 增益]
 tags_en: [recording, preamp, gain]
 alias: [话放, 前置放大器, 增益级, 增益分配, preamp, gain staging]

@@ -6,7 +6,7 @@ title: 回放增益
 title_en: ReplayGain
 summary: 按测量响度给每首加增益标签，随机播放不再忽大忽小。
 summary_en: Measured gain tags even out playback so shuffled tracks no longer jump in level.
-level: core
+level: standard
 tags: [响度, 归一, 回放, 随机播放]
 tags_en: [loudness, normalization, playback, shuffle]
 alias: [回放增益, ReplayGain, 响度归一, replay gain]

@@ -6,7 +6,7 @@ title: 音色混合与掩蔽
 title_en: Timbre Blending and Masking
 summary: 两件乐器同响时，要么融成一个音色，要么互相遮住。
 summary_en: When two instruments sound together they either fuse into one colour or mask each other.
-level: core
+level: standard
 tags: [配器, 音色, 掩蔽, 融合]
 tags_en: [orchestration, timbre, masking, blend]
 alias: [音色混合, 掩蔽, 音色融合, blending, masking]

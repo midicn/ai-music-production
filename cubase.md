@@ -7,7 +7,7 @@ title: Cubase
 title_en: Cubase
 summary: 以 MIDI 编辑深度与影视配乐流程见长的 DAW，管弦与打点工作常用。
 summary_en: A DAW known for deep MIDI editing and picture-scoring workflow, common in orchestral mockups and cues.
-level: core
+level: standard
 tags: [DAW, MIDI, 影视配乐]
 tags_en: [DAW, MIDI, film scoring]
 alias: [Cubase, Cubase Pro, 斯坦伯格, Steinberg]

@@ -6,7 +6,7 @@ title: 相位问题
 title_en: Phase Problems
 summary: 两支话筒收同一声音，时间差会把某些频率抵消，先查相位再调音色
 summary_en: Two microphones on one source produce time differences that cancel frequencies. Check phase before tone.
-level: core
+level: standard
 tags: [录音, 相位, 多话筒]
 tags_en: [recording, phase, multiple microphones]
 alias: [相位, 相位抵消, 梳状滤波, 极性, phase, comb filtering, polarity]

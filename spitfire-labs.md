@@ -6,7 +6,7 @@ title: Spitfire Audio 系列
 title_en: Spitfire Audio Libraries
 summary: 用大厅录制的成套管弦与织体库，把草稿做到能进混音。
 summary_en: Hall-recorded orchestral and texture libraries that carry a sketch far enough to mix.
-level: core
+level: standard
 tags: [采样库, 管弦, 配乐, 弦乐]
 tags_en: [sample library, orchestral, scoring, strings]
 alias: [Spitfire, BBCSO, Albion, LABS, 喷火, 管弦采样]

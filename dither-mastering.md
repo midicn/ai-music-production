@@ -7,7 +7,7 @@ title: 母带抖动
 title_en: Dither in Mastering
 summary: 只在最后一次降位深时加抖动，16 位交付要算清噪声整形与峰值余量。
 summary_en: Add dither only at the final bit-depth reduction, and account for noise shaping and peak margin on 16-bit releases.
-level: core
+level: standard
 tags: [母带, 抖动, 位深, 量化, 噪声整形]
 tags_en: [mastering, dither, bit depth, quantization, noise shaping]
 alias: [母带抖动, 降位深, 抖动噪声, dithering, dither mastering]

@@ -6,7 +6,7 @@ title: 参考曲目工作法
 title_en: Working with Reference Tracks
 summary: 用熟悉的成品当标尺，校准平衡、响度与空间，而不是凭当天心情。
 summary_en: Using familiar finished records as a ruler for balance, loudness and space, with level matching so the comparison stays honest.
-level: core
+level: standard
 tags: [参考曲, 混音, 工作流]
 tags_en: [reference track, mixing, workflow]
 alias: [参考曲, 参考曲目, A/B对比, reference track]

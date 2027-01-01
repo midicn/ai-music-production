@@ -6,7 +6,7 @@ title: 监听耳机与音箱
 title_en: Headphones versus Monitors
 summary: 耳机揭示细节，音箱暴露房间，两者不能互相替代。
 summary_en: Headphones reveal detail; speakers reveal the room. Neither can replace the other.
-level: core
+level: standard
 tags: [监听耳机, 监听音箱, 串扰, 声像, 翻译检查]
 tags_en: [headphones, studio monitors, crosstalk, imaging, translation]
 alias: [耳机监听, 音箱监听, 交叉馈送, headphones, monitors, crossfeed]

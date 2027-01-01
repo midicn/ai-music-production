@@ -6,7 +6,7 @@ title: 音色存档
 title_en: Documenting a Patch
 summary: 音色要能被别人原样调回来，参数、版本与依赖缺一不可。
 summary_en: A patch is archived only when someone else can recall it exactly; parameters, versions and dependencies have to travel with it.
-level: core
+level: standard
 tags: [音色设计, 预设, 版本, 归档, 复现]
 tags_en: [sound design, presets, versions, archiving, recall]
 alias: [音色存档, 预设管理, 音色归档, patch documentation, preset recall]

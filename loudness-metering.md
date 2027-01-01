@@ -6,7 +6,7 @@ title: 响度表
 title_en: Loudness Metering
 summary: 采样峰值、真峰值与 LUFS 分别描述什么，怎样一起检查导出音频。
 summary_en: What sample peak, true peak and LUFS describe, and how to use them together when checking an export.
-level: core
+level: standard
 tags: [响度, 峰值, LUFS, 真峰值]
 tags_en: [loudness, peak, LUFS, true peak]
 alias: [响度表, 电平表, LUFS 表, loudness meter, true peak]

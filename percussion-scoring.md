@@ -6,7 +6,7 @@ title: 打击乐配置
 title_en: Scoring for Percussion
 summary: 打击乐配置解决时间点、重量与空间，不只是把音乐加响。
 summary_en: Percussion scoring fixes timing, weight and space, rather than merely adding volume.
-level: core
+level: standard
 tags: [配器, 打击乐, 节奏, 音色]
 tags_en: [orchestration, percussion, rhythm, timbre]
 alias: [打击乐配置, 打击乐配器, percussion scoring, percussion writing]

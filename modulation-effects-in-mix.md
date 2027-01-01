@@ -6,7 +6,7 @@ title: 调制类效果
 title_en: Modulation Effects in the Mix
 summary: 合唱、镶边与相位器让声音变宽，也让瞬态变软。
 summary_en: Chorus, flanging and phasing widen a sound and soften its transients at the same time.
-level: core
+level: standard
 tags: [混音, 调制, 合唱, 镶边, 相位器]
 tags_en: [mixing, modulation, chorus, flanging, phasing]
 alias: [调制类效果, 调制效果, 合唱效果, modulation effects, chorus and flanger]

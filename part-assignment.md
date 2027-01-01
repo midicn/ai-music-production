@@ -6,7 +6,7 @@ title: 声部安排
 title_en: Part Assignment
 summary: 同一组和弦，谁拿旋律、谁填内声部、谁负责低音。
 summary_en: Who takes the melody, who fills the inner parts, who holds the bass.
-level: core
+level: standard
 tags: [编曲, 声部, 四声部]
 tags_en: [arranging, parts, four-part writing]
 alias: [声部安排, 分声部, part assignment, voice assignment]

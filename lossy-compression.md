@@ -6,7 +6,7 @@ title: 有损压缩原理
 title_en: How Lossy Compression Works
 summary: 丢弃被掩蔽的成分换体积，代价藏在瞬态与高频里。
 summary_en: Discarding masked content saves space, and the cost hides in transients and high frequencies.
-level: core
+level: standard
 tags: [有损压缩, 心理声学, 码率, 预回声]
 tags_en: [lossy compression, psychoacoustics, bitrate, pre-echo]
 alias: [有损压缩, 心理声学编码, 预回声, lossy compression]

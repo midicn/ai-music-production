@@ -6,7 +6,7 @@ title: 力度与触后
 title_en: Velocity and Aftertouch
 summary: 力度写在 Note On 的第二个字节，触后是按住之后继续加的表情。
 summary_en: Velocity sits in the second Note On byte, while aftertouch adds pressure held after the key.
-level: core
+level: standard
 tags: [MIDI, 力度, 触后, 表情]
 tags_en: [MIDI, velocity, aftertouch, expression]
 alias: [力度, 触后, aftertouch, 通道压力, 复音触后]

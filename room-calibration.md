@@ -6,7 +6,7 @@ title: 房间校准
 title_en: Room Calibration
 summary: 校准让房间的偏差可听、可测、可补偿，而不是靠猜。
 summary_en: Calibration makes room errors audible, measurable and correctable instead of a matter of guesswork.
-level: core
+level: standard
 tags: [房间校准, 测量, 均衡, 驻波, 参考曲]
 tags_en: [room calibration, measurement, EQ, room modes, reference tracks]
 alias: [校准, 房间校正, 声学校准, calibration, room correction]

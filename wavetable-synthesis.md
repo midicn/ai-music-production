@@ -6,7 +6,7 @@ title: 波表合成
 title_en: Wavetable Synthesis
 summary: 一张单周期波表，让音色在演奏中滑动。
 summary_en: A table of single-cycle waves lets the timbre slide while you play.
-level: core
+level: standard
 tags: [合成, 波表, 扫描, 数字音色]
 tags_en: [synthesis, wavetable, scanning, digital timbre]
 alias: [波表合成, 波表, 扫描合成, wavetable, wavetable synthesis]

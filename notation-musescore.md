@@ -7,7 +7,7 @@ title: MuseScore 工作流
 title_en: A MuseScore Workflow
 summary: 免费方案也能交付：先把模板、分谱与导出格式定好，再谈排版细节。
 summary_en: A free tool can still deliver: settle the template, parts and export format before polishing the layout.
-level: core
+level: standard
 tags: [MuseScore, 制谱, 开源, 教学]
 tags_en: [MuseScore, notation, open source, teaching]
 alias: [MuseScore 工作流, MuseScore 制谱流程, MuseScore 分谱, MuseScore workflow]

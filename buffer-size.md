@@ -6,7 +6,7 @@ title: 缓冲区大小
 title_en: Buffer Size
 summary: 块越大越省 CPU，延迟越高；块越小越跟手，越易爆音。
 summary_en: A larger block saves CPU but adds delay, a smaller one feels immediate but risks dropouts.
-level: core
+level: standard
 tags: [缓冲, CPU, 实时, 爆音]
 tags_en: [buffer, CPU, real time, dropouts]
 alias: [缓冲区, 缓冲大小, 块大小, buffer size, block size]

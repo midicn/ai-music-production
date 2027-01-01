@@ -6,7 +6,7 @@ title: MIDI 的由来
 title_en: How MIDI Began
 summary: 1983 年定下的串行协议，用三字节讲清音高、力度与开关。
 summary_en: A serial agreement from 1983 that describes pitch, touch and switches in three bytes.
-level: core
+level: standard
 tags: [MIDI, 历史, 协议, 1983]
 tags_en: [MIDI, history, protocol, 1983]
 alias: [MIDI 由来, MIDI 历史, 1983, MIDI 1.0]

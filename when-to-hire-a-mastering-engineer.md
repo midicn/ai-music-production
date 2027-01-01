@@ -6,7 +6,7 @@ title: 何时需要专业母带
 title_en: When to Hire a Mastering Engineer
 summary: 当作品要发行、参赛或进入影视与游戏流程时，值得交给专业母带。
 summary_en: A professional master earns its fee when a record is heading for release, competition, film, games or an album with many tracks.
-level: core
+level: standard
 tags: [母带, 流程, 判断]
 tags_en: [mastering, workflow, judgement]
 alias: [专业母带, 母带外包, hire mastering engineer]

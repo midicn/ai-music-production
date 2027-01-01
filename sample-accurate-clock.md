@@ -6,7 +6,7 @@ title: 采样精度时钟
 title_en: Sample-Accurate Clock
 summary: 音频事件落在采样格上，精度远高于 MIDI 时钟。
 summary_en: Audio events land on the sample grid, far more precisely than any MIDI clock.
-level: core
+level: standard
 tags: [音序, 时钟, 采样率, 同步]
 tags_en: [sequencing, clock, sample rate, sync]
 alias: [采样精度, 采样时钟, 采样级对齐, sample accurate, sample clock, sample accuracy]

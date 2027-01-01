@@ -6,7 +6,7 @@ title: 弦乐改编
 title_en: String Adaptation
 summary: 弦乐改编不是逐音搬运，而是重新分配音区与发声点。
 summary_en: Adapting for strings means reallocating register and attack, not copying every note.
-level: core
+level: standard
 tags: [编曲, 弦乐, 改编]
 tags_en: [arranging, strings, adaptation]
 alias: [弦乐改编, 弦乐化, string adaptation, string arrangement]

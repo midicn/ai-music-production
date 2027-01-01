@@ -6,7 +6,7 @@ title: 多轨录音
 title_en: Multitrack Recording
 summary: 分轨录音把乐队拆成可独立调整的轨道，隔离与余量比轨数更重要
 summary_en: Multitrack recording gives every sound its own track. Isolation and headroom matter more than track count.
-level: core
+level: standard
 tags: [录音, 多轨, 工作流]
 tags_en: [recording, multitrack, workflow]
 alias: [多轨录音, 分轨录音, 叠录, 多轨, multitrack, tracking]

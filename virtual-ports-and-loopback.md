@@ -6,7 +6,7 @@ title: 虚拟端口与回环
 title_en: Virtual Ports and Loopback
 summary: 虚拟端口在系统内造出 MIDI 线，回环把输出接回输入，方便软件互连。
 summary_en: A virtual port is a MIDI cable inside the system, and a loopback returns an output to an input.
-level: core
+level: standard
 tags: [MIDI, 虚拟端口, 回环, 路由]
 tags_en: [MIDI, virtual port, loopback, routing]
 alias: [虚拟 MIDI 端口, 回环, loopback, IAC]

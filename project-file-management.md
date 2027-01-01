@@ -6,7 +6,7 @@ title: 工程与文件管理
 title_en: Project and File Management
 summary: 工程、素材、导出分开放，换台电脑也能一次打开。
 summary_en: Keeping project, media and export folders separate so a session opens on another machine without relinking every file.
-level: core
+level: standard
 tags: [工程管理, 文件结构, 工作流]
 tags_en: [project management, file structure, workflow]
 alias: [文件管理, 工程目录, 相对路径, project management]

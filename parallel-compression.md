@@ -6,7 +6,7 @@ title: 并行压缩
 title_en: Parallel Compression
 summary: 干声保留冲击，重压声补密度，两者并排而不是二选一。
 summary_en: Keep the dry transient and add density from a crushed copy, side by side.
-level: core
+level: standard
 tags: [混音, 压缩, 并行处理, 鼓]
 tags_en: [mixing, compression, parallel, drums]
 alias: [并行压缩, 并联压缩, parallel compression, New York compression]

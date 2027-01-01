@@ -7,7 +7,7 @@ title: 混音翻译：手机/车/耳机/音箱的一致性
 title_en: Mix Translation Across Phones, Cars, Headphones and Speakers
 summary: 翻译的目标是让关键信息在每套系统上都保得住，音色差异可以接受。
 summary_en: Translation keeps the key information intact on every system; differences in tone are acceptable.
-level: core
+level: standard
 tags: [混音, 翻译, 监听, 系统]
 tags_en: [mixing, translation, monitoring, playback]
 alias: [混音翻译, 多系统检查, mix translation, translation check]

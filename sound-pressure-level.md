@@ -6,7 +6,7 @@ title: 声压级与 dB
 title_en: Sound Pressure Level and dB
 summary: 分贝是对数刻度，声压级把电压、距离与听感连在一起。
 summary_en: The decibel is a logarithmic ratio; sound pressure level connects voltage, distance and perceived loudness.
-level: core
+level: standard
 tags: [声压级, 分贝, 监听校准, 响度, 动态]
 tags_en: [sound pressure level, decibel, monitor calibration, loudness, dynamics]
 alias: [分贝, 声压, 响度, dB, SPL, sound pressure level]

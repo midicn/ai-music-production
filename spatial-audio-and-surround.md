@@ -6,7 +6,7 @@ title: 空间音频与环绕声
 title_en: Spatial Audio and Surround
 summary: 环绕先决定听者站在哪，再决定声音放在哪。
 summary_en: Surround first decides where the listener stands, then where each sound sits.
-level: core
+level: standard
 tags: [配乐, 空间音频, 环绕声, 声床, 下混]
 tags_en: [scoring, spatial audio, surround, beds, downmix]
 alias: [空间音频, 环绕声, 沉浸声, spatial audio, surround sound]

@@ -6,7 +6,7 @@ title: 模拟到数字转换
 title_en: Analog-to-Digital and Digital-to-Analog Conversion
 summary: 采样与重建两道关口，决定数字音频保留了什么。
 summary_en: Sampling and reconstruction are the two gates that decide what digital audio keeps.
-level: core
+level: standard
 tags: [采样, 转换器, 抗混叠, 重建滤波]
 tags_en: [sampling, converters, anti-aliasing, reconstruction]
 alias: [模拟数字转换, 模数转换, 数模转换, ADC, DAC, AD/DA]

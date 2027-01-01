@@ -6,7 +6,7 @@ title: 步进音序器
 title_en: Step Sequencer
 summary: 把时间切成等长格子，每格决定这一步响不响。
 summary_en: A grid of equal cells where each cell answers one question, whether that step fires.
-level: core
+level: standard
 tags: [音序, 步进, 鼓机, 节奏]
 tags_en: [sequencing, step sequencing, drum machine, rhythm]
 alias: [步进音序器, 步进序列, 步进编排, step sequencer, step seq]

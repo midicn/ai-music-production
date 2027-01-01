@@ -6,7 +6,7 @@ title: 压缩器的五个参数
 title_en: Five Compressor Settings
 summary: 阈值、比率、启动、释放与拐点各自改变什么，怎么听出来。
 summary_en: What threshold, ratio, attack, release and knee each change, and how to hear the difference on one loop.
-level: core
+level: standard
 tags: [效果器, 动态, 压缩, 听感]
 tags_en: [effects, dynamics, compression, listening]
 alias: [压缩器, 压缩参数, 阈值, 比率, 启动, 释放, compressor, threshold, ratio]

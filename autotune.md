@@ -7,7 +7,7 @@ title: Auto-Tune（音高修正）
 title_en: Auto-Tune (Pitch Correction)
 summary: 实时把音高拉回音阶，速度决定是修音还是效果。
 summary_en: Real-time tuning back to a scale, where the speed decides whether it corrects or becomes an effect.
-level: core
+level: standard
 tags: [插件, 音高, 修音, 人声]
 tags_en: [plugin, pitch, tuning, vocal]
 alias: [Auto-Tune, Antares Auto-Tune, 修音, 音高修正, autotune]

@@ -6,7 +6,7 @@ title: 音频文件格式
 title_en: Audio File Formats
 summary: 未压缩、无损、有损三类，在体积与兼容之间取舍。
 summary_en: Uncompressed, lossless and lossy formats trade file size against compatibility and fidelity.
-level: core
+level: standard
 tags: [文件格式, 无损, 有损, 归档]
 tags_en: [file formats, lossless, lossy, archiving]
 alias: [音频格式, WAV, AIFF, FLAC, MP3, AAC, Opus]

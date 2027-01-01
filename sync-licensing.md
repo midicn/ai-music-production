@@ -6,7 +6,7 @@ title: 配乐的版权与授权
 title_en: Music Rights and Sync Licensing
 summary: 同步权、母带权与表演权分开计算，一首曲子可能要清三次权。
 summary_en: Sync, master and performance rights are counted separately, so one piece of music may need three clearances.
-level: core
+level: standard
 tags: [同步权, 母带权, 表演权, 公有领域, 授权]
 tags_en: [sync rights, master rights, performance rights, public domain, licensing]
 alias: [配乐版权, 同步权, 授权清权, sync license]

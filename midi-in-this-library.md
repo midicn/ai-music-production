@@ -6,7 +6,7 @@ title: MIDI 在本库中的样子
 title_en: MIDI in This Library
 summary: 库里的每首曲子都是一个 id、一条路径与一串可解析的 MIDI 事件。
 summary_en: Every track in the library is an id, a path and a stream of parseable MIDI events.
-level: core
+level: standard
 tags: [MIDI, 曲库, 元数据, 实例]
 tags_en: [MIDI, library, metadata, examples]
 alias: [本库, catalog, MIDI 文件统计, 库内呈现]

@@ -6,7 +6,7 @@ title: 轨道命名与配色
 title_en: Track Naming and Colour
 summary: 命名与配色决定三个月后还能不能读懂自己的工程。
 summary_en: Consistent names and colours keep a large session readable at a glance and make routing mistakes obvious.
-level: core
+level: standard
 tags: [轨道, 命名, 工程整理]
 tags_en: [tracks, naming, organization]
 alias: [轨道命名, 轨道颜色, 工程整洁, track naming]

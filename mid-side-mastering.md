@@ -6,7 +6,7 @@ title: 中侧处理
 title_en: Mid-Side Mastering
 summary: 中间与两侧分开处理，宽度和低频各管一头。
 summary_en: Processing mid and side separately lets width and low end be handled without undoing each other.
-level: core
+level: standard
 tags: [母带, 中侧, 立体声, 相位]
 tags_en: [mastering, mid-side, stereo, phase]
 alias: [中侧处理, 中侧均衡, MS处理, mid-side, M/S mastering]

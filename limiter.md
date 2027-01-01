@@ -6,7 +6,7 @@ title: 限制器
 title_en: The Limiter
 summary: 用前视、释放与真峰值设置控制峰值，并检查瞬态和失真的代价。
 summary_en: Use lookahead, release and true-peak settings to control peaks while checking transient and distortion costs.
-level: core
+level: standard
 tags: [效果器, 动态, 限制器, 响度]
 tags_en: [effects, dynamics, limiter, loudness]
 alias: [限制器, 限幅器, 峰值限制, ceiling, limiter]

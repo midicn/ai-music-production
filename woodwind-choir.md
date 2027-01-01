@@ -6,7 +6,7 @@ title: 木管组合
 title_en: The Woodwind Choir
 summary: 木管的配器靠各件乐器独特的发音方式与音区来分工。
 summary_en: Woodwind scoring works through each instrument's distinct attack and comfortable register.
-level: core
+level: standard
 tags: [配器, 木管, 音色, 音区]
 tags_en: [orchestration, woodwind, timbre, register]
 alias: [木管组合, 木管组, 木管配器, woodwind choir, woodwind writing]

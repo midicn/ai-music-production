@@ -6,7 +6,7 @@ title: 低音线设计
 title_en: Bass Line Design
 summary: 低音线决定和声走向与节奏重心，不只是根音列表。
 summary_en: A bass line shapes harmony and rhythmic weight, not just a list of roots.
-level: core
+level: standard
 tags: [编曲, 低音, 和声]
 tags_en: [arranging, bass, harmony]
 alias: [低音线设计, 贝斯线, bass line, bassline]

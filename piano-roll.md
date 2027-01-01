@@ -6,7 +6,7 @@ title: 钢琴卷帘
 title_en: Piano Roll
 summary: 音符变成横条，音高、时值与力度在一张网格里同时可见。
 summary_en: Notes become horizontal bars, so pitch, length and velocity share one editable grid.
-level: core
+level: standard
 tags: [音序, 钢琴卷帘, MIDI 编辑, 网格]
 tags_en: [sequencing, piano roll, MIDI editing, grid]
 alias: [钢琴卷帘, 卷帘窗, 钢琴卷轴, piano roll, pianoroll]

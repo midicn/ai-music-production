@@ -6,7 +6,7 @@ title: 人声处理链
 title_en: Vocal Processing Chain
 summary: 先判断问题再加环节，链条越长越容易把字头磨钝。
 summary_en: Name the problem before adding a stage, because a longer chain blunts consonants.
-level: core
+level: standard
 tags: [混音, 人声, 压缩, 效果链]
 tags_en: [mixing, vocal, compression, chain]
 alias: [人声链, 人声处理, vocal chain, vocal processing]

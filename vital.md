@@ -7,7 +7,7 @@ title: Vital（免费波表合成）
 title_en: Vital (Free Wavetable Synth)
 summary: 免费的波表合成器，调制与频谱变换给得很大方。
 summary_en: A free wavetable synth that gives away deep modulation and spectral warping.
-level: core
+level: standard
 tags: [插件, 合成器, 波表, 免费]
 tags_en: [plugin, synthesizer, wavetable, free]
 alias: [Vital, Vital Audio, 免费波表合成器, Matt Tytel]

@@ -7,7 +7,7 @@ title: 监听耳机
 title_en: Monitoring Headphones
 summary: 在不能开音箱的时候继续工作，但它替代不了房间，只适合当第二双耳朵。
 summary_en: Keeps work moving when speakers are impossible, but it does not replace a room — treat it as a second pair of ears.
-level: core
+level: standard
 tags: [耳机, 监听, 录音, 剪辑]
 tags_en: [headphones, monitoring, recording, editing]
 alias: [beyerdynamic, 拜亚动力, DT 770, DT 990, DT 1990, 监听耳机]

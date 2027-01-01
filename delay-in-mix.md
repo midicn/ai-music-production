@@ -6,7 +6,7 @@ title: 延迟的用法
 title_en: Using Delay in a Mix
 summary: 延迟先对齐节奏，再谈空间；重复落在空隙里才有用。
 summary_en: Delay locks to the rhythm before it creates space; its repeats only help when they land in the gaps.
-level: core
+level: standard
 tags: [混音, 延迟, 节奏, 空间]
 tags_en: [mixing, delay, rhythm, space]
 alias: [延迟处理, 延时, delay use]

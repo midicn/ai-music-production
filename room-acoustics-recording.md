@@ -6,7 +6,7 @@ title: 房间声学对录音的影响
 title_en: How the Room Shapes a Recording
 summary: 房间的低频驻波与反射会写进录音，摆位与处理比换话筒更有效
 summary_en: Standing waves and reflections are printed into the recording. Placement and treatment matter more than a new mic.
-level: core
+level: standard
 tags: [录音, 声学, 房间]
 tags_en: [recording, acoustics, room]
 alias: [房间声学, 录音房间, 驻波, 早期反射, 混响时间, room acoustics, standing wave]

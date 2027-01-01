@@ -6,7 +6,7 @@ title: 母带与混音的分工
 title_en: Mixing versus Mastering
 summary: 混音决定作品内部，母带决定作品与外界之间的最后一道关口。
 summary_en: Mixing builds the internal balance, while mastering makes the finished record translate to the outside world without changing its intent.
-level: core
+level: standard
 tags: [母带, 混音, 分工]
 tags_en: [mastering, mixing, workflow]
 alias: [混音与母带, 母带分工, mixing and mastering]
