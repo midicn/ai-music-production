@@ -19,11 +19,12 @@ sources:
   - https://github.com/facebookresearch/demucs
   - https://www.izotope.com/en/products/rx.html
   - https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/
-updated: "2026-11-29"
+updated: 2027-01-02
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -46,17 +47,11 @@ source_level: B
 ## 记录字段与通过线
 每轮记录采样率、位深、声道、分轨清单与文件哈希、对齐方式、母线处理开关、相加残差峰值和主观监听结论。通过线写成条件，例如“在相同采样率下，相加与成品的差值在两个指定时点均低于约定阈值，且相位翻转监听无显著残留”。阈值由项目规格决定，不在本页固定。未通过时记录具体是哪一轨或哪一处理链导致差异，不写“分轨不可用”这种笼统结论。相关增益概念见[增益结构](../gain-staging-ai/)。
 
-## 具体案例：四轨相加对不上
-一套鼓、贝斯、其他、人声的四轨在导出后相加，低频比成品薄，且人声有轻微梳状感。逐项排查发现贝斯轨导出时被旁路了一个高通处理，且人声轨比其他轨晚两个毫秒。修正后重新相加，残差落在约定阈值内。结论是导出设置问题，不是分轨内容缺失。若当时直接判断“模型分轨质量差”，就会错过可修复的流程错误。核对项可对照[分轨验收表](../stem-acceptance-sheet/)。
-
-## 失败案例与排查
+## 常见故障定位
 常见失败包括采样率不一致导致重采样误差、起点未对齐造成相位抵消、把已含母带处理的成品与未处理分轨相加、遗漏返送或效果轨、以及用有损格式反复保存引入额外差异。逐项对照冻结清单，一次只恢复一个变量。不要靠整体提升增益来掩盖残差；那只会改变掩蔽关系，不解决对齐或缺失问题。文件层面的差异还要在另一台机器上复验，步骤见[交付验收](../delivery-qc/)。
 
 ## 权利、格式与证据边界
 分轨能相加说明工程一致，不说明输入素材已获准使用，也不说明分离结果可商用。导出时保留原始文件、设置清单和来源记录；外部工具生成的分轨按其条款单独核验，核验日写 2026-11-29。本页的残差数字来自你自己的工程，是流程证据，不是某模型的分离能力指标，也不是音质排名。
-
-## 练习与验收标准
-取一套四轨样本与对应成品，按冻结清单完成两轮相加，其中第二轮只改一个变量。提交成品、分轨、两轮求和文件、差分截图、记录表和结论。验收要求是：第三方按你的清单能复现同一残差方向；每一个未通过项都对应到一个明确的变量；结论写成带日期、工程标识与版本的一句话。做到这些，分轨才从“能听”变成“能交付”。
 :::
 
 ::: en
@@ -82,12 +77,9 @@ Log per round: sample rate, bit depth, channels, stem list with hashes, alignmen
 ## Worked case: four stems do not sum
 A four-stem set of drums, bass, other and vocal sums thinner in the low end than the master, with a slight comb effect on the vocal. Step-by-step checks find that a high-pass filter was bypassed on the bass export and the vocal stem starts two milliseconds late. After correction, the residual falls inside the agreed threshold. The fault was export settings, not missing stem content. Blaming "bad model separation" at that point would have missed a fixable workflow error. Compare against the [stem acceptance sheet](../stem-acceptance-sheet/).
 
-## Failure cases and troubleshooting
+## Troubleshooting
 Common failures include mismatched sample rates causing resampling error, unaligned start points causing phase cancellation, summing a mastered stereo file with unprocessed stems, missing sends or effect tracks, and repeated lossy saves adding fresh artefacts. Check the frozen checklist item by item and restore one variable at a time. Do not lift overall gain to hide a residual; that only changes masking, not alignment or missing material. Verify file-level differences on a second machine as in [delivery acceptance](../delivery-qc/).
 
-## Rights, format and evidence boundary
+### Rights, format and evidence boundary
 Stems that sum correctly show session consistency; they do not show that inputs are cleared or that separation output is commercially usable. Keep originals, setting lists and source records, and check external tool terms separately with the verification date 2026-11-29. Residuals in this exercise come from your own session: process evidence, not a model separation benchmark or a sound-quality ranking.
-
-## Exercise and acceptance criteria
-Take a four-stem set and its master, run two sum checks under the frozen checklist, changing one variable in round two. Submit the master, stems, both summed files, difference captures, record sheet and conclusion. Acceptance requires that a third party following your checklist reproduces the same direction of residual, that every failure maps to one named variable, and that the conclusion is one dated, session-ID-bound sentence. Only then are stems ready to deliver.
 :::

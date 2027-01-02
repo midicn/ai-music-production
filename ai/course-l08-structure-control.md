@@ -15,15 +15,15 @@ links: []
 sources:
   - https://ai.midicn.com/structure-control/
   - https://ai.midicn.com/section-by-section-generation/
-updated: "2026-12-12"
+updated: 2027-01-02
 reviewed_on: 2026-12-12
 next_review: 2027-06-10
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 阶段二收官课。前面你学了写提示、用参考、迭代修改。这一课解决一个更难的问题：**长曲子怎么守住结构。** 核心观念：长曲难以一次生成，**分段写提示、再缝合，结构才守得住**——结构是设计出来的，不是指望出来的。
 
 ## 这节课你将学到
@@ -95,12 +95,9 @@ source_level: B
 ## 课程导航
 
 [← 上一课：第 7 课 · 迭代修改与单变量实验](../course-l07-iteration-loop/) · [📋 课程目录](../course-index/) · [下一课：第 9 课 · 导入 DAW 与 MIDI 编辑 →](../course-l09-daw-import/)
-
-
 :::
 
 ::: en
-
 The closing lesson of stage two. You have learned to write prompts, use references and iterate. This one tackles a harder problem: **how to hold structure in a long piece.** The core idea: long pieces are hard to generate in one pass; **write per-section prompts and stitch them, and only then does structure hold** — structure is designed, not hoped for.
 
 ## What you will learn in this lesson
@@ -172,6 +169,4 @@ You pass if you can do three things: ① explain why a long piece must be segmen
 ## Course navigation
 
 [← Previous: Lesson 7 · Iterative Refinement and Single-Variable Experiments](../course-l07-iteration-loop/) · [📋 Catalogue](../course-index/) · [Next: Lesson 9 · Importing to a DAW and MIDI Editing →](../course-l09-daw-import/)
-
-
 :::

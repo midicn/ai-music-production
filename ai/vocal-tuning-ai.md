@@ -16,13 +16,14 @@ instances: []
 sources:
   - https://helpcenter.celemony.com/M5/doc/melodyneAssistant5/en/M5tour_QuickStart_assistant?env=live
   - https://sv1.docs.dreamtonics.com/en/synthv/advanced-usage/note-properties
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "人声修音要比较同一录音的音高、音高过渡和时序变化，并观察编辑参数；普通歌声播放不能证明修音幅度合理或共振峰得到保留。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -31,10 +32,6 @@ source_level: B
 ## 问题：难在哪
 
 修音师的工作有一半是判断哪些音不该动。音高修正比较每个音与目标音高的偏差，再决定移动多少；时间修正对齐音节起点。颤音大约是每秒五到七次的调制，如果修正窗口比一个颤音周期还短，算法会把波峰和波谷当成两次跑调，一路压平。滑音同理，修得越快越容易变成阶梯。共振峰不随音高移动，移调过度会改变元音。
-
-## 读者前提与学习目标
-
-前提：你能导出音高曲线，设置修正速度与容差，并能做干声 A/B。学完后你应能做到四件事：先修时间再修音高；设置保留滑音的速度；给长音留自然漂移；对生成人声按曲线逐音处理而不是整段套用。
 
 ## 机制与判断标准
 
@@ -48,7 +45,7 @@ source_level: B
 | 元音 | 共振峰位置 | 移调后未改变 |
 | 时序 | 音节起点对齐 | 无重复劳动 |
 
-## 可执行步骤
+## 上手操作
 
 1. 先修时间再修音高，顺序反了会重复劳动。
 2. 把修正速度放慢到三十到五十毫秒，让滑音得以保留。
@@ -65,21 +62,7 @@ source_level: B
 {"src":"assets/images/vocaloid-family-map.svg","alt":"语音驱动克隆、歌声库角色和通用文本到歌声三列分别比较输入、可控性、署名、风险与适用场景，底部提示混用路线也要分别记录授权。","alt_en":"Speech-driven cloning, voicebank characters and general text-to-singing are compared by input, control, credit, risk and fit, with a note to record rights for every route used.","caption":"自绘示意图：先看输入是什么，再决定用哪条歌声路线。","caption_en":"Original diagram: identify the input before choosing a voice-synthesis route.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例：一段生成人声的三段修法
-
-一段四十八秒生成人声被分为主歌、副歌和尾句三段处理，每段用不同的修正速度与容差。
-
-| 段落 | 修正速度 | 容差 | 结果 |
-|---|---|---|---|
-| 主歌 | 50 ms | 20 音分 | 颤音保留 |
-| 副歌 | 40 ms | 15 音分 | 音高稳定，滑音未断 |
-| 尾句 | 50 ms | 20 音分 | 语气自然 |
-| 全段套用测试 | 10 ms | 0 音分 | 颤音被压平，弃用 |
-| 元音检查 | 不移调 | 不适用 | 共振峰未改变 |
-
-结论是逐段参数优于全段统一设置；快速零容差虽然"准"，却把人味一起修掉。相关做法见[保留人味](../preserving-human-expression/)。
-
-## 失败案例与排查
+## 常见故障定位
 
 - 颤音被压平：把修正速度放慢到一个颤音周期以上，保留波峰波谷。
 - 滑音变阶梯：增大修正窗口，降低修正速度。
@@ -87,10 +70,6 @@ source_level: B
 - 齿音和换气被拉平：改完与干声 A/B，局部恢复而不是整段重修。
 - 生成人声修成直线：先导出曲线逐音判断，不整段套用默认参数。
 - 先修音高再修时间：重做顺序，避免同一音节被修两次。
-
-## 练习与验收标准
-
-选一条三十到六十秒的人声，先修时间再修音高，分三段设置参数，并把一条生成人声按曲线逐音处理。交付处理前后曲线截图、参数记录和干声 A/B 结论。验收标准是：时间先于音高；修正速度在三十到五十毫秒；长音保留十到二十音分漂移；颤音与滑音在曲线上可见；元音未改变；每段参数有记录；A/B 已做。做到这些，修音才是把音高放回该在的位置，而不是把人声变成一条直线。
 
 ## 相关条目
 
@@ -104,10 +83,6 @@ Tuning is not meant to nail every note to a grid. It puts pitch and timing back 
 
 Half of a tuning engineer's job is deciding which notes not to touch. Pitch correction compares each note with a target and decides how far to move it; timing correction aligns syllable onsets. Vibrato is a modulation of roughly five to seven cycles per second. If the correction window is shorter than one vibrato cycle, the algorithm reads each peak and trough as a separate error and flattens the whole thing. Portamento behaves the same way: the faster the correction, the more it turns into steps. Formants do not move with pitch, so excessive transposition changes vowels.
 
-## Prerequisites and learning goals
-
-You need to export a pitch curve, set correction speed and tolerance, and run a dry A/B. By the end you should be able to fix timing before pitch; set a speed that preserves slides; leave natural drift on long notes; and treat a generated vocal note by note from its curve instead of applying one setting to the whole take.
-
 ## Mechanism and acceptance criteria
 
 Generated vocals often arrive with a tidier pitch curve, which makes them easier to iron into a straight line. Process a take in three passes: light on the verse, medium on the chorus, lightest on the last line. Compare with the dry signal after every change, watching sibilance, breath and consonants.
@@ -120,7 +95,7 @@ Generated vocals often arrive with a tidier pitch curve, which makes them easier
 | Vowels | Formant position | Unchanged after transposition |
 | Timing | Syllable onsets aligned | No duplicated work |
 
-## Executable steps
+## Walkthrough
 
 1. Fix timing before pitch; the reverse order means doing the work twice.
 2. Slow the correction to thirty or fifty milliseconds so slides survive.
@@ -151,7 +126,7 @@ A forty-eight-second generated vocal was processed in verse, chorus and final-li
 
 Per-section settings beat one global setting; fast zero-tolerance correction is accurate but removes the humanity. Related practice is covered in [preserving human expression](../preserving-human-expression/).
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - Vibrato flattened: slow the correction beyond one vibrato cycle and keep peaks and troughs.
 - Portamento turns into steps: widen the window and reduce correction speed.
@@ -160,11 +135,7 @@ Per-section settings beat one global setting; fast zero-tolerance correction is 
 - Generated vocal ironed straight: export the curve and judge note by note instead of applying defaults.
 - Pitch fixed before timing: redo in the correct order so a syllable is not corrected twice.
 
-## Exercise and acceptance criteria
-
-Take a thirty-to-sixty-second vocal, fix timing before pitch, set parameters in three passes and treat one generated vocal note by note from its curve. Submit before and after curve screenshots, the parameter record and a dry A/B conclusion. Pass when timing precedes pitch; correction speed is thirty to fifty milliseconds; long notes keep ten to twenty cents of drift; vibrato and slides are visible in the curve; vowels are unchanged; each pass has a record; and A/B was performed. Then tuning puts pitch back where it belongs instead of turning a voice into a straight line.
-
-## Related entries
+### Related entries
 
 See also: [[glossary:pitch]], [[glossary:vibrato]], [[instrument:auto-tune]].
 :::

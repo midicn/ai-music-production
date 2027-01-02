@@ -19,11 +19,12 @@ sources:
   - https://replicate.com/docs/topics/predictions/data-retention
 example_mode: "references"
 example_basis: "本页用固定任务、填写记录与可复核的算式作证据，不以曲目试听或合成器演示推断成本；单价与档位按核验日快照填写，不承诺长期不变。"
-updated: "2026-11-29"
+updated: 2027-01-02
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -32,10 +33,6 @@ source_level: B
 ```image
 {"src":"assets/images/cost-map.svg","alt":"生成、订阅、积分、返工、人工、硬件、维护和风险八个成本桶汇总为单次可交付总成本，金额与积分分开记录并避免重复计算。","alt_en":"Generation, subscription, credits, rework, labour, hardware, maintenance and risk sum to the total cost per deliverable, with money and credits recorded separately and no double counting.","caption":"自绘示意图：先统一周期与单位，再把显性支出和隐性成本放在一张地图里。","caption_en":"Original diagram: align the time period and units, then map direct spending and hidden costs together.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## 读者前提与学习目标
-
-你需要一条能重复执行的任务样本、一份单价与积分快照、预算上限和一张记录表。不需要财务背景，但要能区分金额与积分，并把小时、月和单次交付统一到同一周期。读完你应该能列出八个成本桶、写出基础单位与计费单位的算式、单独挪动一个变量，并判断哪一项才是真正的成本瓶颈。背景见[AI API 成本地图](../ai-api-cost-map/)与[工具迁移与锁定](../tool-churn-and-lock-in/)。
 
 ## 总成本由哪些桶组成
 
@@ -57,11 +54,7 @@ source_level: B
 {"title":"固定任务成本与返工估算","title_en":"Fixed-task cost and rework estimate","description":"按时长、候选数、返工率与订阅估算；金额与积分分账，单价按核验日快照。","description_en":"Estimate from duration, candidates, rework rate and subscription. Cash and credits stay separate; prices follow a dated snapshot.","duration":1,"candidates":4,"reworkRate":25,"unitPrice":0.5,"creditsPerUnit":10,"subscription":50,"hardware":0,"maintenance":10,"months":1}
 ```
 
-## 具体案例：返工率翻倍
-
-基线是一条 60 秒交付，四个候选，返工率 25%，单价与订阅按核验日快照填写，金额合计在预算内，瓶颈是订阅。第二轮只把返工率改为 50%，时长、候选数、单价和订阅都不动：计费单位上升，金额合计越过预算，瓶颈从订阅变为生成调用。结论是该任务先压候选数或提高一次通过率，而不是去谈订阅折扣。若把返工率改回去而预算仍越线，就说明记录有误，需要复核算式。
-
-## 失败案例与排查
+## 常见故障定位
 
 常见失败有三种。一是把积分按某个汇率折进金额，制造虚假的低价，正确做法是两列并排、永不相加。二是订阅已含用量却仍计调用单价，同一用量被算两次，应把单价或积分置零并注明依据。三是拿月维护费去和单次交付比较，周期不一致，应先把月数换算到同一交付周期。出现合计异常时，先核对基础单位与返工单位，再看是否重复计算。
 
@@ -80,10 +73,6 @@ A cheap generation does not mean a cheap delivery. Rework, candidate counts, sub
 ```image
 {"src":"assets/images/cost-map.svg","alt":"生成、订阅、积分、返工、人工、硬件、维护和风险八个成本桶汇总为单次可交付总成本，金额与积分分开记录并避免重复计算。","alt_en":"Generation, subscription, credits, rework, labour, hardware, maintenance and risk sum to the total cost per deliverable, with money and credits recorded separately and no double counting.","caption":"自绘示意图：先统一周期与单位，再把显性支出和隐性成本放在一张地图里。","caption_en":"Original diagram: align the time period and units, then map direct spending and hidden costs together.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-You need a repeatable task sample, a price and credit snapshot, a budget ceiling and a record sheet. No finance background is required, but you must keep cash and credits apart and align hours, months and per-delivery units to one period. By the end you should be able to list eight cost buckets, write the formula for base and billable units, move one variable at a time and name the real bottleneck. See the [AI API cost map](../ai-api-cost-map/) and [tool churn and lock-in](../tool-churn-and-lock-in/).
 
 ## What makes up total cost
 
@@ -109,7 +98,7 @@ Each round records the round number, changed item, cash or credits for all eight
 
 The baseline is a 60 second delivery with four candidates, a 25% rework rate and prices from the dated snapshot; the cash total sits inside the budget and the bottleneck is the subscription. Round two changes only the rework rate to 50%, leaving duration, candidates, unit price and subscription untouched. Billable units rise, the cash total crosses the budget and the bottleneck shifts from subscription to generation calls. The fix is to cut candidates or improve first-pass acceptance, not to negotiate a subscription discount. If the rate returns to baseline and the budget still fails, the record is wrong and the formula needs review.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 Three failures are common. First, converting credits into cash at an invented rate to show a lower price; keep two columns and never add them. Second, counting usage both through an inclusive subscription and through a unit price; zero one of them and note the basis. Third, comparing monthly maintenance with a single delivery; convert months into the same delivery period. When a total looks wrong, check base and rework units first, then look for double counting.
 
@@ -117,7 +106,7 @@ Three failures are common. First, converting credits into cash at an invented ra
 
 Take a delivery you have made and run five rounds: baseline, doubled rework rate, doubled candidates, inclusive subscription and added hardware plus maintenance. Produce one sheet per round listing all eight buckets, billable units, cash total, credit total and bottleneck. Line the five sheets up and identify the first round that crossed the line, the single item responsible and whether reverting only that item returns the total inside budget.
 
-## Acceptance and archiving
+### Acceptance and archiving
 
 Pass when all five rounds are recorded, each round maps eight buckets to the formula, cash and credits stay in separate columns throughout, nothing is counted twice, the failing round names its changed item, and at least one round has a different bottleneck from the safe round. Archive the task sample, five sheets, price and credit snapshot, budget source, reviewer and the check date 2026-11-29. Rights blockers are checked separately; see the [rights check for one project](../lab-rights-check-one-project/) and the [evaluation and acceptance path](../learn/evaluation/).
 :::

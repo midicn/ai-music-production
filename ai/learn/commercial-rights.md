@@ -14,13 +14,14 @@ order: 6
 links: ["[[glossary:music-copyright]]", "[[glossary:master-rights]]", "[[glossary:sync-license]]"]
 instances: []
 sources: ["https://www.copyright.gov/ai/", "https://suno.com/terms", "https://elevenlabs.io/use-policy", "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页讨论用途、授权、合同与交付证据，不以音乐试听代替权利核验；具体结论必须回到当前条款、原始素材、书面同意与司法辖区。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -33,7 +34,6 @@ AI 音乐的商业交付不是“文件能下载”就结束。你要证明输�
 ```image
 {"src":"assets/images/evaluation-rubric-heatmap.svg","alt":"商业交付先检查可用性、可改性、一致性和权利四项；任何一项低分都不能被其他高分抵消。","alt_en":"Commercial delivery checks usability, editability, consistency and rights separately; a low score in one dimension cannot be offset by others.","caption":"自绘示意图：权利是硬门，不是加权加分项。","caption_en":"Original diagram: rights are a hard gate, not a weighted bonus.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
 
 这条路径聚焦一个方向，适合带着具体问题来查。想从零开始系统学、按四阶段走完整门课，先看 [AI 音乐课 · 从零起步](../../course-index/)，16 课覆盖入门选型、提示词控制、成品制作到权利交付，学完再回到这条路径深化。
 ## 开始前：定义用途与交付
@@ -84,11 +84,7 @@ AI 音乐的商业交付不是“文件能下载”就结束。你要证明输�
 
 出现争议时先冻结相关版本和记录，核对原始证据与当前条款，必要时交法务。不要静默改字或删除历史记录；纠正应留下旧表述、新表述、证据、影响页面和复核人。
 
-## 具体案例：一条有声书的商业交付
-
-客户要一部 40 分钟有声书片头与章尾音乐，用于付费平台播放在中国大陆发行，要求可重制分轨、写明 AI 参与范围。制作前先把权利链写成表：文字由客户提供并附授权，声音素材自录并留存同意书，生成平台条款在制作日截图，模型版本与参数逐条记录，人工剪辑与混音的工程可重开。成本用[成本地图](../../ai-api-cost-map/)估出生成、返工、人工与订阅四项并设预算闸门。交付前用[版权判定](../../copyright-of-ai-output/)逐条核对用途、素材来源与平台条款，未知项阻断而非放行。交付包含母版、分轨、工程、同意书、条款截图与一页 readme，客户签收后连同哈希归档。半年后客户要在其他媒介复用，凭归档的用途与期限记录重新核对，而不是默认原始许可覆盖新媒介。
-
-## 失败案例与排查
+## 常见故障定位
 
 - 把平台许可当成著作权转让：平台允许导出不等于你拥有底层权利，结论必须分开写，见[版权判定](../../copyright-of-ai-output/)。
 - 声音克隆没有主体与范围同意：补同意书并记录用途、期限与撤回方式；缺少同意即阻断，见[声音同意链](../../voice-cloning-consent/)。
@@ -125,7 +121,6 @@ This path suits creators preparing client work or release. It is not legal advic
 ```image
 {"src":"assets/images/evaluation-rubric-heatmap.svg","alt":"商业交付先检查可用性、可改性、一致性和权利四项；任何一项低分都不能被其他高分抵消。","alt_en":"Commercial delivery checks usability, editability, consistency and rights separately; a low score in one dimension cannot be offset by others.","caption":"自绘示意图：权利是硬门，不是加权加分项。","caption_en":"Original diagram: rights are a hard gate, not a weighted bonus.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
 
 This path focuses on one direction and works best when you already have a question. To learn systematically from zero across all four stages, start with the [AI Music Course](../../course-index/) — 16 lessons from selection and prompting through production, rights and delivery — then come back here to go deeper.
 ## Before you start: define use and delivery
@@ -202,7 +197,7 @@ For one real or fictional client, complete:
 
 Pass when every asset traces to a source, unknown rights block delivery, platform permission and copyright conclusions stay separate, the client understands AI involvement, the session can be taken over and dispute records exist. Then AI music becomes accountable commercial delivery rather than one generation.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:music-copyright]], [[glossary:master-rights]], [[glossary:sync-license]].
 :::

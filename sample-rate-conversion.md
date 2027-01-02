@@ -22,18 +22,15 @@ sources:
   - "https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.resample_poly.html"
   - 采样定理与重建滤波的表述，参考数字音频惯例教材。
   - 常见采样率之间的整数与非整数比关系；公开技术资料是主要依据。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能在 DAW 里查看与设置工程采样率，也能导出两份设置不同的音频文件并做盲听对照。不需要先学数字信号处理，但要知道改文件头上的数字与真正重采样是两件事：前者改变播放速度与音高，后者重新计算样点。读完你应该能说明：为什么 44.1 转 48 不能只改标签；滤波器而不是转换比例决定音质；以及在一段高音区素材上，靠什么可核查的对照判断转换有没有损失细节——并且知道这里的 MIDI 演示为什么不能充当证据。
-
 ## 阻碍在哪
 
 素材来自 44.1 kHz 的唱片、48 kHz 的视频工程、96 kHz 的现场录音，最后要汇到一个工程里。直接把采样率标签改掉会改变播放速度与音高，必须重采样。转得好不好，听的是高频还剩多少、瞬态有没有糊。
@@ -66,7 +63,7 @@ source_level: B
 {"src":"assets/images/prod-sample-rate-conversion.svg","alt":"采样率转换的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Sample-Rate Conversion: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一条高采样率录音作为唯一源，保留原始文件不改动。
 2. 确认目标采样率，并从同一源导出两版：目标采样率相同，转换质量设置不同。
@@ -75,15 +72,7 @@ source_level: B
 5. 检查降采样路径是否带抗混叠滤波，确认新奈奎斯特频率以上的能量没有被折回。
 6. 把结论限定在"这段素材、这两组设置"，不要推广为某个转换器在所有素材上都更好。
 
-## 具体案例
-
-场景一：44.1 kHz 的唱片素材要进 48 kHz 的视频工程。可核查的做法是从同一高采样率源导出两版 48 kHz，质量设置不同，匹配电平盲听高频与瞬态。判断依据是这次对照，不是"44.1 转 48 是整数比"这类推断。
-
-场景二：降采样后高频出现不该有的金属味。先检查转换器是否带抗混叠滤波，再看频谱在新奈奎斯特频率附近是否有折返能量；每次只改一项设置。
-
-场景三：想比较两款转换器。从同一音频制作已知设置的渲染版本，匹配电平与采样率后盲听；这里的 MIDI 演示不能充当比较依据。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -94,16 +83,6 @@ source_level: B
 | 拿 MIDI 演示当证据 | 证据来源是否是对照渲染 | MIDI 不切换转换算法 | 改用同一音频的已知设置渲染版本 |
 
 排查顺序建议为：先确认是真正重采样而非改标签，再确认目标采样率一致，然后确认抗混叠与质量设置，最后才讨论差别是否可闻。标签层面出错时，后面所有听感判断都无意义。
-
-## 练习与验收标准
-
-练习一：从同一高采样率源导出两版目标采样率相同、质量设置不同的文件，匹配电平后盲听。验收标准是你能说出高频与瞬态的差别，或在听不出时明确记录为有效结果。
-
-练习二：检查一次降采样路径的抗混叠设置，并看频谱。验收标准是你能说明新奈奎斯特频率以上的能量是否被折回，而不是只凭听感猜测。
-
-练习三：比较 44.1 与 48 的比值关系，并实际导出两版对照。验收标准是你能说明整数比不等于自动更好的音质，判断要落到滤波器与实际渲染上。
-
-完成这三步后，面对采样率不一致的素材你应该先确认是否需要重采样，再一次性转换并做可核查对照。如果第一反应是直接改文件头上的数字，回到排查表从"标签还是数据"重新走一遍。
 
 ## 相关条目
 
@@ -156,14 +135,6 @@ This high-register phrase supplies notes only; it switches no resampling algorit
 5. Confirm the downsampling path has anti-aliasing and that energy above the new Nyquist has not folded back.
 6. Limit the conclusion to this material and these two settings; do not generalise that one converter is better on everything.
 
-## A concrete case
-
-Case one: a 44.1 kHz record headed into a 48 kHz video project. A checkable approach is to export two 48 kHz versions from the same high-rate source with different quality settings, match levels and listen blind to top end and transients. The evidence is that comparison, not an inference such as "44.1 to 48 is an integer ratio".
-
-Case two: a metallic edge appears after downsampling. Check first whether the converter has anti-aliasing, then look for folded energy near the new Nyquist in the spectrum; change one setting at a time.
-
-Case three: you want to compare two converters. Render from the same audio with known settings, match levels and rate, then listen blind; the MIDI demo here cannot serve as a comparison basis.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -176,7 +147,7 @@ Case three: you want to compare two converters. Render from the same audio with 
 
 Check genuine resampling rather than relabelling first, then equal target rates, then anti-aliasing and quality settings, and only then whether a difference is audible. If the label is wrong, every later judgement of sound is meaningless.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: from one high-rate source, export two files at the same target rate with different quality settings and listen blind at matched levels. You pass when you can name the difference in top end and transients, or explicitly record no difference as a valid result.
 
@@ -186,7 +157,7 @@ Exercise three: compare the 44.1-to-48 ratio relationship and actually render tw
 
 With these done, material at mismatched rates should first prompt a check of whether resampling is needed, then a single conversion and a checkable comparison. If your first move is to edit the header number, go back to the check table and start from "label or data".
 
-## Related entries
+### Related entries
 
 See also: [[glossary:sample-rate]], [[glossary:bit-depth]], [[glossary:latency]].
 :::

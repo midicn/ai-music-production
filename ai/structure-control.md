@@ -16,15 +16,15 @@ instances: ["thesession-015842", "atepp-007103", "mutopia-000498", "cyberhymnal-
 sources:
   - https://help.suno.com/en/articles/6141505
   - https://www.ableton.com/en/manual/
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="段落结构控制">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -208,7 +208,6 @@ Exclusions: no long intro, no lead vocal, no competing transient at the brand hi
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Controlling Song Structure">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>

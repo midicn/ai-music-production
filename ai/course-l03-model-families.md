@@ -15,15 +15,15 @@ links: []
 sources:
   - https://ai.midicn.com/ai-model-matrix/
   - https://ai.midicn.com/ai-api-cost-map/
-updated: "2026-12-12"
+updated: 2027-01-02
 reviewed_on: 2026-12-12
 next_review: 2027-06-10
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 第 2 课你学会了列候选。这一课把候选缩小到**三类模型**——云端一键生成、开放权重本地、MIDI 生成。你不需要记住每个产品的名字（它们变得太快），但要记住每类的**产出物、可控性、成本形态和权利要点**。有了这个框架，任何新模型出现你都能快速归类。
 
 ## 这节课你将学到
@@ -116,12 +116,11 @@ source_level: B
 
 ## 三类模型的最小和弦素材
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "chord", "root": "C4", "quality": "maj", "label": "C 大三和弦", "label_en": "C major triad", "hint": "浏览器合成示意；以同一三和弦为最小素材，观察不同模型家族对音色与和声的处理。", "hint_en": "Browser-synthesised illustration; use the same triad as minimum material to compare how model families handle timbre and harmony."}
 ```
-
 :::
 
 ::: en
@@ -223,5 +222,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "chord", "root": "C4", "quality": "maj", "label": "C 大三和弦", "label_en": "C major triad", "hint": "浏览器合成示意；以同一三和弦为最小素材，观察不同模型家族对音色与和声的处理。", "hint_en": "Browser-synthesised illustration; use the same triad as minimum material to compare how model families handle timbre and harmony."}
 ```
-
 :::

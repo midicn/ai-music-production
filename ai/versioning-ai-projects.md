@@ -16,13 +16,14 @@ instances: []
 sources:
   - https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository
   - https://huggingface.co/docs/diffusers/en/using-diffusers/reusing_seeds
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "版本管理须保存提示、种子、模型版本、参数与提交记录以便回退和比对；只播放一份成品无法重建生成过程，也无法证明版本可复现。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -31,10 +32,6 @@ final、final2、final_final，这些名字说明版本已经失控。AI 项目�
 ## 问题：版本为什么失控
 
 普通工程只有几个文件，AI 项目每天产生几十条候选，且每条都依赖提示、种子、模型版本和后处理。聊天窗口会被清掉，下载链接会过期，模型会更新。没有记录就没有回退，所谓"上周那版"只能靠记忆。播放一段成品无法重建当时的生成条件，因此不能作为版本证据。
-
-## 读者前提与学习目标
-
-前提：你能导出候选音频并保存同名文本文件，理解文件校验值的基本概念。学完后你应能做到四件事：给一个版本写出完整组成；用日期加序号命名并标注状态；把提示、种子与参数随渲染同存；从通过版本分叉而不是覆盖它。
 
 ## 机制与命名规则
 
@@ -49,7 +46,7 @@ final、final2、final_final，这些名字说明版本已经失控。AI 项目�
 | 后期改动 | 剪辑、修音、混音步骤 | 区分生成与处理 |
 | 状态 | 探索、候选、通过、交付 | 决定能否被引用 |
 
-## 可执行步骤
+## 上手操作
 
 1. 每次生成后立刻写同名文本，记录提示原文、负面提示、种子、模型版本、时长、速度与调性。
 2. 工具不给种子时，记录它给的一切：模型名、日期、参考音频校验值，并注明无法精确回溯。
@@ -66,20 +63,7 @@ final、final2、final_final，这些名字说明版本已经失控。AI 项目�
 {"src":"assets/images/delivery-qc-flow.svg","alt":"交付流程从导出、命名、清单、复听到归档，下方列出缺分轨、命名含糊、无许可记录与复听不通过四类退回条件。","alt_en":"Delivery flows from export and naming through manifest, review and archive, with four return conditions listed.","caption":"自绘示意图：交付不是把文件发出去，而是让对方能复现。","caption_en":"Original diagram: delivery means reproducibility, not just sending files.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例：一周内的三次分叉
-
-一首三十秒候选在三天内生成三次，团队从通过版本分叉而不是各自从头开始。
-
-| 版本 | 改动 | 种子 | 状态 | 结论 |
-|---|---|---|---|---|
-| 20261030_v001_draft | 初版 | 48271 | 探索 | 结构可用，音色偏亮 |
-| 20261030_v002_chorus | 只改副歌提示 | 48271 | 候选 | 副歌更贴，主歌未动 |
-| 20261031_v003_mix | v002 分叉加混音 | 48271 | 通过 | 复制到只读目录 |
-| 20261101_v004_deliver | v003 导出 16 bit | 不适用 | 交付 | 附校验值 |
-
-因为种子和提示都在，v002 能精确重跑；如果最初用了 final 覆盖，副歌改动就无法与主歌对照。细节见[种子与可复现](../seed-and-reproducibility/)。
-
-## 失败案例与排查
+## 常见故障定位
 
 - 文件名带 final：改为日期加序号加状态，编号只增不减。
 - 提示只留在聊天窗口：每次生成后立刻另存文本，聊天会被清除。
@@ -87,10 +71,6 @@ final、final2、final_final，这些名字说明版本已经失控。AI 项目�
 - 通过版本被新生成覆盖：先复制到只读目录再分叉，禁止复用编号。
 - 表里没有改动理由：补写一行原因，否则下一版不知道在改什么。
 - 归档多年未抽查：定期打开并回放旧版本，比对校验值。
-
-## 练习与验收标准
-
-为一个九十秒项目建立版本表，生成三条候选，每条写同名记录文件，并把其中一条标为通过、复制到只读目录后分叉出第四条。交付版本表、四条记录文件、校验值和一次旧版本回放结论。验收标准是：命名含日期、序号、短标签与状态；状态词只用四个；提示、种子、模型版本、参数与后期改动齐全；通过版本只读且校验值一致；编号未覆盖或复用；至少一条能凭记录精确重跑。做到这些，客户说"上周那版更好"时你能立刻拿出来。
 
 ## 相关条目
 
@@ -103,10 +83,6 @@ Final, final2, final_final: the names alone show version control has collapsed. 
 ## The problem: why versions collapse
 
 An ordinary session has a few files; an AI project produces dozens of candidates a day, each depending on a prompt, seed, model version and post-processing. Chats get cleared, download links expire and models update. Without records there is no rollback, and last week's version becomes a matter of memory. Playing a final cannot reconstruct the generation conditions, so it cannot serve as version evidence.
-
-## Prerequisites and learning goals
-
-You need to export candidates, save a same-named text file and understand checksums. By the end you should be able to write the full composition of a version; name it with a date and sequence plus state; store prompts, seeds and parameters beside renders; and branch from an approved version instead of overwriting it.
 
 ## Mechanism and naming rules
 
@@ -121,7 +97,7 @@ A version is not only an audio file; it is prompt, seed, model and version, sett
 | Post edits | Edit, tuning and mixing steps | Separate generation from processing |
 | State | Explore, candidate, approved, delivered | Decides whether it can be cited |
 
-## Executable steps
+## Walkthrough
 
 1. Immediately after each generation, write a same-named text file with the verbatim prompt, negative prompt, seed, model version, duration, tempo and key.
 2. If the tool exposes no seed, record everything it does expose: model name, date, reference audio checksum, and state that exact recall is impossible.
@@ -151,7 +127,7 @@ A thirty-second candidate was generated three times in three days. The team bran
 
 Because seed and prompt were present, v002 could be rerun exactly. If final had overwritten it, the chorus change could not be compared with the verse. See [seed and reproducibility](../seed-and-reproducibility/).
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - File names containing final: switch to date, sequence, slug and state; numbers only increase.
 - Prompts left only in chat: save text immediately after generation because chats get cleared.
@@ -160,11 +136,7 @@ Because seed and prompt were present, v002 could be rerun exactly. If final had 
 - No reason recorded in the table: add one line of rationale or the next version will not know what it changes.
 - Archive unchecked for years: open and replay old versions periodically and compare checksums.
 
-## Exercise and acceptance criteria
-
-Build a version table for a ninety-second project, generate three candidates with same-named records, mark one approved, copy it to a read-only folder and branch a fourth version from it. Submit the table, four record files, checksums and one old-version replay conclusion. Pass when names carry date, sequence, short slug and state; only four state words are used; prompt, seed, model version, settings and post edits are complete; the approved copy is read-only with a matching checksum; no number was overwritten or reused; and at least one version can be rerun exactly from its record. Then when a client says last week's version was better, you can produce it immediately.
-
-## Related entries
+### Related entries
 
 See also: [[glossary:daw]], [[glossary:diffusion]].
 :::

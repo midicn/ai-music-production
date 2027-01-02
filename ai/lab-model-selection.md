@@ -17,7 +17,7 @@ sources:
   - https://github.com/facebookresearch/audiocraft
   - https://github.com/facebookresearch/demucs
   - https://elevenlabs.io/docs/api-reference/music/compose
-updated: "2026-11-29"
+updated: 2027-01-02
 tool_verified: "2026-11-29"
 example_mode: "references"
 example_basis: "本页以固定任务协议、一次只换一个候选入口的对照流程为证据，记录硬门结果、真实导出与条款链接；浏览器合成音与示意路线图不构成模型能力证据。"
@@ -25,13 +25,10 @@ reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-前提是你已能写清交付物、时长、格式和验收口径，能保存每次输入与真实导出，并且知道候选比较必须建立在同一任务上。目标是读完后把候选放进同一协议，每轮只换一个候选，按事先写好的硬门与评分口径记录结果，得出限定于本任务与核验日的结论。本页不提供能力排名，也不编造能力数字；名字熟悉的候选不因此多得一分。
-
 ## 本页的证据边界
 
 候选能力以当前官方文档、账号实测导出与条款链接为准，不来自宣传口号、示例截图或浏览器合成音。浏览器合成只解释流程，不是模型输出，不能证明某候选能做或不能做某事。路线图是示意，不是任何产品的当前功能清单；易变的功能、套餐与处理地区按核验日 2026-11-29 记录，过期重核。不同账号档位或地区不算同一个候选，必须分开记录。
@@ -50,15 +47,11 @@ source_level: B
 
 每轮至少记十二项：轮次编号、候选标识与模型版本、账号档位与地区、输入校验值、种子、非提示参数、六项硬门逐项是或否或未知、导出文件校验值、结构是否符合交付物、可编辑性、权利与条款链接、核验日。能力数字只在官方资料可核查时填写并标注来源链接；填不出就留空并写未知，不用估计值填空。记录表与导出一起归档，别人应能只凭记录表重跑。
 
-## 可执行步骤
+## 上手操作
 
 第一步，写死任务协议与评分口径，例如二十秒器乐、固定提示、固定种子、固定导出格式。第二步，用候选甲建立 A0，按固定条件导出两到三次，记录波动范围。第三步，只换候选乙得到 B1，提示、参数、种子、地区逐字不变。第四步，按同样条件导出 B1 两到三次，先过六项硬门，再按评分口径记录。第五步，从 A0 另起 B2 换候选丙，不叠加。第六步，把每轮写成通过、不通过或不确定。第七步，归档任务协议、记录表与全部导出文件。
 
-## 具体案例：同一份二十秒器乐需求
-
-虚构项目要一条二十秒器乐，用途是提案样片，要求能导入 DAW 局部修改。A0 用候选甲，固定提示、种子与导出格式导出三次，三次都只能交立体声成品，硬门“可编辑性”为否。B1 只换候选乙，其余逐字不变，三次都能交出分轨，但第 12 秒的 MIDI 事件仍需人工修正；记为通过但附条件。B2 从 A0 另起换候选丙，权利项为未知，暂停。结论写“在本任务与核验日，候选乙的可编辑性证据更充分”，不写“候选乙全面优于候选甲”。
-
-## 失败案例与排查
+## 常见故障定位
 
 第一种，两个候选用了不同提示却当成候选对照；排查是回到同一任务协议，只换候选。第二种，把产品名当能力，看到熟悉名字就打高分；排查是先过硬门再看名字，评论里只引用可核查来源。第三种，把浏览器合成音当成候选输出证据；排查是只用真实导出做记录。第四种，把未知权利项记成通过；排查是未知一律暂停，补条款链接后再评。第五种，忽略账号档位与地区差异；排查是把它们写进候选标识，不同档位分开记录。
 
@@ -72,10 +65,6 @@ source_level: B
 :::
 
 ::: en
-## Prerequisites and learning goals
-
-The prerequisite is that you can already state the deliverable, duration, format and acceptance criteria, save every input and real export, and know that candidate comparison must sit on one shared task. By the end you should be able to place candidates in the same protocol, swap one candidate per round, record results against gates and scoring rules written in advance, and reach a conclusion limited to this task and the verification date. This page offers no capability ranking and invents no numbers; a familiar name earns no extra point.
-
 ## Evidence boundary of this page
 
 Candidate capability rests on current official documentation, account-level export tests and terms links, not on slogans, example screenshots or browser-synthesised sound. Sound synthesised in the browser illustrates the procedure only; it is not model output and cannot prove a candidate can or cannot do something. The route diagram is illustrative and is not a current feature list for any product; volatile features, plans and processing regions are recorded against verification date 2026-11-29 and rechecked when it passes. Different account tiers or territories are not the same candidate and must be recorded separately.
@@ -94,15 +83,11 @@ The fixed input records seven things: full brief, full prompt, non-prompt settin
 
 Each round records at least twelve items: run number, candidate identifier and model version, account tier and territory, input checksum, seed, non-prompt settings, six gates each as yes, no or unknown, export checksum, whether structure matched the brief, editability, rights and terms link, and verification date. A capability number is filled only when official material can be checked, with its source link; otherwise leave it blank and write unknown instead of an estimate. Archive the record table with the exports so another person can rerun from the table alone.
 
-## Executable steps
+## Walkthrough
 
 Step one, fix the task protocol and scoring rule, such as a twenty-second instrumental with a fixed prompt, fixed seed and fixed export format. Step two, build A0 with candidate one and export two or three times under fixed conditions to record the fluctuation range. Step three, swap only candidate two to produce B1, with prompt, settings, seed and territory identical. Step four, export B1 two or three times under the same conditions, clear the six gates first, then score. Step five, start B2 from A0 with candidate three rather than stacking. Step six, label each round pass, fail or uncertain. Step seven, archive the task protocol, record table and all exports.
 
-## Concrete case: one twenty-second instrumental brief
-
-A fictional project wants a twenty-second instrumental as a pitch sample that can be imported into a DAW for local edits. A0 uses candidate one with fixed prompt, seed and export format for three runs, and all three deliver only a stereo master, so the editability gate is no. B1 swaps only candidate two with everything else identical; all three deliver stems, though the MIDI event at second 12 still needs manual correction, so it passes with a condition. B2 starts again from A0 with candidate three whose rights item is unknown, and the work pauses. The conclusion reads “in this task and on this verification date, candidate two has stronger editability evidence”, not “candidate two is better in every respect”.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 First, using different prompts for two candidates and calling it a candidate comparison; fix it by returning to one task protocol and swapping only the candidate. Second, treating a product name as capability and scoring a familiar name higher; fix it by clearing gates before considering names and citing only checkable sources in comments. Third, treating browser-synthesised sound as candidate output evidence; fix it by recording only real exports. Fourth, recording an unknown rights item as a pass; fix it by pausing on unknown until a terms link is added. Fifth, ignoring account tier and territory differences; fix it by writing them into the candidate identifier and recording each tier separately.
 

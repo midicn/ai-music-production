@@ -19,29 +19,24 @@ instances:
 sources:
   - https://www.audiokinetic.com/
   - https://www.fmod.com/
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-游戏音乐不是一首首独立的曲子，而是一组能被触发和循环的片段。一段战斗循环可能播二十分钟，菜单音乐要在一秒内进入又能无缝接回开头。用 AI 生成"一段史诗战斗音乐"很容易，做成能进引擎的资产很难。本页把状态表、裁切与验收拆成可执行步骤，三条 C1 曲目只作流程对照，不是模型输出。
-
 ## 问题：生成的是歌，引擎要的是资产
 
 引擎关心格式而不是风格。循环点必须落在采样上，首尾电平要接得上；同一状态的不同层要共享速度、调性和小节网格；短 stinger 的尾巴不能拖进下一个状态。生成模型按一首歌来输出，有前奏、有收尾、有渐弱，这些在游戏里都要切掉。循环长度还决定加载方式，太长就只能流式播放。引擎与中间件的具体行为以官方文档为准，核验日 2026-11-28；关于接缝最容易被听出的判断来自编辑实测与推断。
-
-## 读者前提与学习目标
-
-前提：你能导出音频分轨，并能在目标引擎或中间件里导入循环与状态。学完应做到四件事：写出一张状态表；把生成素材裁成采样级可循环的段落；统一各层速度与调；在引擎里重复回放和切状态，判断接缝、底噪与尾音是否过关。
 
 ## 原理：同一段循环二十遍会放大一切
 
 一段素材循环二十遍，任何相位或噪声问题都会被放大，耳朵先记住接缝。因此首尾电平、采样点对齐与底噪连续性比风格更重要。生成时把无缝循环、无前奏、同一调性写进描述，能省掉一半返工，但生成结果仍要在 DAW 与引擎里双重验收，不能凭试听放行。
 
-## 可执行步骤：从状态表开始
+## 上手操作
 
 1. 写状态表：探索、战斗、胜利、失败、菜单各要什么，长度与触发条件写清楚。
 2. 每个状态先生成两分钟素材，再在 DAW 里裁出可循环段落，切掉前奏和尾音。
@@ -67,17 +62,7 @@ source_level: B
 {"src":"assets/images/game-audio-loop.svg","alt":"游戏音频从循环、分层、状态切换进入中间件，再经过延迟、断网、长时运行与故障切换验收，最后交付运行时资产。","alt_en":"Game audio moves from loops and layers through state switching and middleware, then latency, offline, long-run and failover testing before runtime delivery.","caption":"自绘示意图：展示版好听不等于引擎里可用。","caption_en":"Original diagram: a polished demo is not proof of engine-ready audio.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例：三条 C1 曲目做流程对照
-
-下面三条是 C1 参考曲目，用来对照流程，不是 AI 模型输出。拿 oga-000000 的规整边界检查循环点是否落在采样上；拿 oga-000001 的层次检查多层同放时有没有串调或相位抵消；拿 oga-000002 的适中长度测试 stinger 尾音是否越界。
-
-| 曲目 | 对照用途 | 要看的结果 | 不通过时的动作 |
-|---|---|---|---|
-| oga-000000 | 循环点对齐 | 首尾电平与采样点接得上 | 回 DAW 重设循环点 |
-| oga-000001 | 多层同放 | 无串调、无相位抵消 | 统一速度与调后重导 |
-| oga-000002 | stinger 尾音 | 不拖进下一状态 | 单独裁短并加淡出 |
-
-## 失败案例与排查
+## 常见故障定位
 
 - 循环处听到咔哒或音量台阶：检查采样点对齐与首尾电平，不要靠整轨淡入淡出掩盖。
 - 底噪在接缝处跳变：回到素材裁切，确认取的是同一段连续底噪。
@@ -85,10 +70,6 @@ source_level: B
 - 战斗音乐比对白响十 dB：按平台规范做整组响度统一，不是逐文件归一化。
 - stinger 尾音盖住下一段：单独裁短并加淡出，长度控制在一句对白内。
 - 把合成节奏当资产：它只用于数拍，必须进引擎验收才算可用。
-
-## 练习与验收标准
-
-为一个菜单状态和一个战斗状态各做一条循环与一条 stinger，按上面七步完成，交付状态表、裁切记录、导出表与一张对照表。验收标准是：每状态的长度与触发条件写明；循环点落在采样上且首尾电平对齐；各层 BPM、拍号、循环长度齐全；整组响度按平台规范统一；同状态重复回放二十遍无接缝问题；stinger 尾音不越界；三条 C1 曲目各有一条对照结论；合成节奏只作数拍用途。循环结构见[自适应音乐](../adaptive-music-with-ai/)，交付规格见[交付到引擎](../delivering-to-engine/)。做到这些，你交付的是引擎里能长期运行的资产，而不是一首好听的展示曲。
 
 ## 相关条目
 
@@ -102,15 +83,11 @@ Game music is not a set of independent pieces but fragments that can be triggere
 
 The engine cares about format, not style. Loop points must land on samples and levels must match across the seam; layers of one state must share tempo, key and bar grid; the tail of a stinger must not bleed into the next state. A model outputs something shaped like a song, with an intro, an ending and a fade, and in a game all three must be cut. Loop length also decides loading, since a long loop can only be streamed. Engine and middleware behaviour follows official documentation verified on 2026-11-28; which seams are most audible is editorial testing and inference.
 
-## Prerequisites and learning goals
-
-You can export audio stems and import loops and states in a target engine or middleware. By the end you should be able to write a state table; cut generated material into sample-accurate loops; keep every layer at the same tempo and key; and check seams, noise and tails by repeating and switching states in the engine.
-
 ## How it works: twenty loops amplify everything
 
 When the same bar plays twenty times, any phase or noise problem is amplified and the ear learns the seam first. Seam level, sample alignment and noise continuity therefore matter more than style. Putting seamless loops, no intro and one key into the prompt removes half the rework, but the result still needs a DAW and an engine check before release.
 
-## Executable steps: start with a state table
+## Walkthrough
 
 1. Write a state table: exploration, combat, victory, defeat and menu, with length and trigger conditions.
 2. Generate two minutes per state, then cut a loopable section in the DAW, removing intro and tail.
@@ -146,7 +123,7 @@ These three C1 tracks are reference material for the process, not AI model outpu
 | oga-000001 | Layers playing together | No key clash or phase cancellation | Unify tempo and key, re-export |
 | oga-000002 | Stinger tail | Does not bleed into the next state | Cut shorter and add a fade |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - A click or level step at the loop: check sample alignment and seam level instead of hiding it with a whole-track fade.
 - Noise jumps at the seam: return to editing and take one continuous stretch of noise.
@@ -155,11 +132,7 @@ These three C1 tracks are reference material for the process, not AI model outpu
 - A stinger covers the next section: cut it shorter and add a fade, keeping it under one line of dialogue.
 - A synthesized rhythm mistaken for an asset: it is only for counting beats and is not usable until accepted in the engine.
 
-## Exercise and acceptance criteria
-
-Build one loop and one stinger each for a menu state and a combat state through the seven steps. Submit a state table, an edit record, an export table and a comparison sheet. Pass when length and trigger conditions are written for each state; loop points land on samples with matched seam levels; BPM, meter and loop length appear on every export; loudness follows the platform spec across the set; twenty repeats show no seam problem; stinger tails do not cross states; each C1 track has a comparison conclusion; and the synthesized rhythm is used only for counting. See [adaptive music](../adaptive-music-with-ai/) for loop structure and [delivering to engine](../delivering-to-engine/) for export specifications. Then you are delivering assets that run for a long time in an engine, not one pleasing demo cue.
-
-## Related entries
+### Related entries
 
 See also: [[glossary:stems]], [[glossary:loudness-normalization]].
 :::

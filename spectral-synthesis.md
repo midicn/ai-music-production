@@ -22,21 +22,18 @@ instances:
 sources:
   - Miller Puckette, The Theory and Technique of Electronic Music.
   - Udo Zölzer, DAFX.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 ## 要解决的事
 
 如果声音只是一张「频率随时间变化的图」，能不能直接在图上改，再把它变回声音？频谱合成把音色当成一张可编辑的图像。
-
-## 读者前提与学习目标
-
-读这一节只需要一个前提：看得懂频谱图。横轴是时间，纵轴是频率，亮度代表幅度；你不必先推导傅里叶变换，也不必会写数字信号处理代码，只要知道一个短帧能同时回答「有哪些频率」和「各自多强」。读完应当做到四件事：说出频谱合成与加法合成的分工差别；判断一次修改动的是幅度还是相位；用帧长、窗口与相位三个参数解释一次听感变化；听到一段没有起音的拖长音时，指出它来自哪一种频谱操作。本节的帧长、帧数与帧率都是起点和示例，用来建立尺度感，不是固定设置；换一台机器或换一段素材，数值要重新试。另外要接受一个成本前提：分析、修改、重建整条链路比减法合成重，能不能边改边听取决于机器，这不影响理解原理，但会影响工作方式。
 
 ## 工作方式
 
@@ -50,7 +47,7 @@ source_level: B
 {"src":"assets/images/prod-spectral-synthesis.svg","alt":"频谱合成的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Spectral Synthesis: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 取一段已知的长音，先看它的频谱图，标出两条最亮的线各自所在的频率，作为后面对照的锚点。
 2. 选一个帧长作为起点，短帧看时间、长帧看频率，各看同一段声音一次，记下两种分辨率的差别。
@@ -69,11 +66,7 @@ source_level: B
 {"type":"instrument","gm":"Pad 6 (metallic)","synth":"metal","phrase":["C4","G4","C5","G5"],"label":"分音被当作可编辑的线","label_en":"Partials treated as editable lines","hint":"先听金属铺底，再想象只留下几条分音线；线越少，声音越像被冻结的钟，而不是完整的铺底","hint_en":"Hear the metallic pad, then imagine keeping only a few partial lines; fewer lines make it read as a frozen bell rather than a full pad"}
 ```
 
-## 具体案例
-
-拿 oga-000150 做第一组对照：它的长音铺底与西塔琴、音效层叠置，频谱密集且持续，高频一直挂着；挑高频区最亮的一条线抹掉再回听，听铺底有没有变暗，西塔琴的线条有没有露出来。第二组用 oga-000033，钟琴与管钟占据高音区，高频分音一层层堆叠，每条都像独立的线；只改其中两条的幅度，听金属感怎样随留下的线的数量变化。第三组用 oga-000079，弦乐与金属音效交叠让频谱边界变模糊；把那片宽带的雾压低，听弦乐的轮廓有没有回来。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -90,23 +83,12 @@ source_level: B
 
 以为频谱合成等于加法合成；以为图上改了什么就一定能听见，相位与窗口也会改变结果；忽略计算与延迟成本。
 
-## 练习与验收标准
-
-练习一：在 oga-000150 的铺底上抹掉一条高频分音线，改前改后各播一次。验收标准是能指出消失的是哪一层泛音，而不是只说「变暗了」。
-
-练习二：对 oga-000033 的钟琴，同一帧分别只改幅度、只改相位，写出两种改动的听感差别。验收标准是能判断哪一次出现金属感，并说明相位没有保持连贯。
-
-练习三：把一段两秒的声音分别用长帧与短帧分析，比较时间细节与频率细节。验收标准是能用耳朵说出「帧长则频率细、时间糊」落在哪一侧，而不是背定义。
-
-练习四：对 oga-000079 做一次完整的分析、修改、重建，把结果与原声交替播放。验收标准是接缝无咔嗒，且改动能被听出来；若听不出，按上表逐行排查后再交。
-
 ## 相关条目
 
 进一步对照：[[glossary:harmonics]]、[[glossary:timbre]]、[[instrument:software-synth]]、[[period:contemporary]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-spectral-synthesis-en.svg","alt":"频谱合成的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Spectral Synthesis: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -114,10 +96,6 @@ source_level: B
 ## The problem to solve
 
 If a sound is a map of frequency against time, could you edit the map and turn it back into audio? Spectral synthesis treats timbre as a redrawable image.
-
-## Prerequisites and learning goals
-
-The only prerequisite is being able to read a spectrogram. Time runs along the horizontal axis, frequency up the vertical axis, and brightness stands for magnitude. You do not need to derive the Fourier transform or write DSP code; knowing that one short frame answers both "which frequencies are present" and "how strong each one is" is enough. By the end you should be able to do four things: explain how spectral synthesis differs in purpose from additive synthesis; tell whether an edit changed magnitude or phase; account for a change in sound with frame length, window shape and phase; and recognise a stretched tone with no attack as the result of a specific spectral operation. The frame lengths, frame counts and frame rates below are starting points and examples for scale, not fixed settings; retry them on another machine or another source. Accept one cost up front: the analyse-edit-rebuild chain is heavier than subtractive synthesis, and whether you can work in real time depends on the machine. That does not change the principle, but it changes the workflow.
 
 ## The working principle
 
@@ -127,7 +105,7 @@ A short-time Fourier transform cuts the sound into frames, each yielding frequen
 
 Frame length trades time against frequency resolution: long frames give fine frequency detail but smear time; short frames do the opposite. Window shape controls sidelobes, and strong ones let neighbouring partials contaminate each other. Changing magnitude is intuitive; changing phase often adds a metallic or hollow colour. Freeze a spectrum and let it evolve and the result is stretched, with no real attack.
 
-## Executable steps
+## Walkthrough
 
 1. Take a known sustained tone, look at its spectrogram, and mark the frequencies of the two brightest lines as anchors for later comparison.
 2. Choose one frame length as a starting point. View the same passage once with short frames and once with long frames, and note the difference in resolution.
@@ -146,11 +124,7 @@ Hear a pad and notice that its highs do not decay but hang in place. Then hear a
 {"type": "instrument", "gm": "Pad 6 (metallic)", "synth": "metal", "phrase": ["C4", "G4", "C5", "G5"], "label": "Partials treated as editable lines", "label_en": "Partials treated as editable lines", "hint": "先听金属铺底，再想象只留下几条分音线；线越少，声音越像被冻结的钟，而不是完整的铺底", "hint_en": "Hear the metallic pad, then imagine keeping only a few partial lines; fewer lines make it read as a frozen bell rather than a full pad"}
 ```
 
-## A concrete case
-
-Use oga-000150 for the first comparison: its sustained pad sits with sitar and effects, the spectrum is dense and continuous, and the highs hang in place. Erase the brightest line in the high region and listen back; hear whether the pad darkens and whether the sitar line comes forward. Next, oga-000033, with glockenspiel and tubular bells in the upper register and high partials stacked one on another, each like a separate line; change the magnitude of just two of them and hear how the metallic character shifts with the number of lines left. Third, oga-000079, where strings and metal effects overlap and blur the spectral boundary; lower the broadband fog and hear whether the string outline returns. All three are listed in this page's instances and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -162,10 +136,6 @@ Use oga-000150 for the first comparison: its sustained pad sits with sitar and e
 | Neighbouring partials contaminate each other | Window sidelobes are high | Change the window shape and hear whether they separate |
 | The stretched tone has no attack | The attack section was frozen with the rest | Keep the original attack and freeze only later frames |
 | Real-time playback stutters | Analysis and rebuild are compute-heavy | Lower the frame rate or render offline, then assess latency |
-
-## Easy to get wrong
-
-That spectral synthesis is just additive synthesis; that any map edit must be audible, when phase and windowing shape the result; that computing and latency costs can be ignored.
 
 ## Exercises and acceptance criteria
 

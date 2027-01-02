@@ -24,18 +24,17 @@ sources:
   - https://www.itu.int/rec/R-REC-BS.1116-3-201502-I/en
   - https://www.copyright.gov/ai/
   - https://studiopartner.netflix.net/studio/branded-sound-mix-spec-and-best-practices
-updated: "2026-11-29"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页依据固定听辨条件、四维评分门槛与双人盲听复核流程，以及可核查的权利核对记录，不依赖任何曲目试听或模型输出示范。"
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-一个候选能不能交付，不取决于它听起来抓不抓人，而取决于它能不能通过同一套可复核的闸门。本页把候选验收做成一个有输入、有流程、有记录、有退回路径的项目：四份候选，三次听辨，四个维度，两名复核人，最后只留一份通过记录。
-
 另外两条项目型案例分别处理[MIDI 编曲交付](../project-midi-arrangement/)与[提示词版本管理](../project-prompt-versioning/)，三者共用同一套闸门思路。
 
 ## 项目需求与交付目标
@@ -83,7 +82,7 @@ source_level: B
 
 每条分数后面都要有一句理由和一处证据位置。记录里还要写明十二次听辨的时间、监听系统与复核人签名；没有证据的分数不算数。
 
-## 失败案例与排查
+## 常见故障定位
 
 - 输入未冻结，客户中途改时长：回到需求单，改动另起版本，四份候选重新编号，不在旧版本上叠加。
 - 候选采样率不一致，听感被重采样带偏：导出前统一 48 kHz 与 24 bit，重新编号再听。
@@ -151,7 +150,7 @@ Four candidates are labelled C1 through C4, each heard three times for twelve li
 
 Every score needs one reason and one evidence location. The record also lists the time, monitoring system and reviewer signatures for all twelve listens; a score without evidence does not count.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - The brief was not frozen and the client changes the duration midway: return to the brief, start a new version for the change, renumber all four candidates, and never stack changes on the old version.
 - Candidate sample rates differ and playback resampling colours the comparison: export at one 48 kHz, 24 bit setting and renumber before listening again.

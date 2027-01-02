@@ -24,19 +24,16 @@ sources:
   - MIDI 1.0 Detailed Specification, MMA, 通道消息与轨道块的定义
   - Apple Logic Pro User Guide, MIDI 编辑与合并操作
   - Ableton Live Reference Manual, MIDI 轨道与片段
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 把钢琴左右手两条轨合并成一条，再拆开时，踏板曲线常常只剩一条，另一只手的位置全丢了。合并与拆分都不是无损操作，差别在于丢的是什么、能不能提前补回来。
-
-## 读者前提与学习目标：是什么与为什么
-
-读者需要先分清轨道、通道与端口：轨道是文件里的容器，通道是状态字节低四位的地址，端口是软件之间的虚拟线。这里的「是什么」是两步操作的定义：合并把多条轨并成一条，拆分把一条轨按通道或音高拆开；「为什么」要单独讲，是因为合并看似只动容器，实际会把通道归属、控制器与名字一起压扁，拆分时再想找回就晚了。读完应能回答：操作是什么、为什么信息会丢、怎么听出来丢的是哪一类、哪里容易错。四问答完，才敢在交付前动手合并。
 
 ## 合并时丢的是什么
 
@@ -75,15 +72,11 @@ source_level: B
 {"src":"assets/images/prod-midi-merge-split.svg","alt":"MIDI 合并与拆分的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Merging and Splitting MIDI: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 动手前先复制一份原始文件，并写下当前每条轨的名字、通道号与端口。再列出要合并的轨，确认它们是否使用不同通道，若有，先把通道差异记下来。然后执行合并，立刻检查第一个音色切换是否只剩一个，以及 CC 事件是否还在预期位置。需要拆分时，先按通道抽出各轨，再把踏板、表情与弯音复制到每条新轨；接着重写名字，让每条轨的命名对应真实乐器。最后逐轨试听，确认音符、力度、控制器与时间起点都还在原位。每一步都留一个可对照的记录，合并后的文件与原件应能逐项比对。
 
-## 具体案例
-
-库里的 oga-000025 有十六个具名通道，钢琴、吉他、贝斯、小号、弦乐分列，合并前能一眼看到归属，适合讲「先看通道再动手」。oga-000297 是格式 0 的单轨文件，五个通道共 1081 个音符，拆分只能按通道抽，抽完还要另存为格式 1。pdmx-000007 是莫扎特《第四十交响曲》，十一条轨与十五个通道并存，轨名写乐器而通道多过轨，说明轨与通道不是同一层。pdmx-000068 是巴赫《三架羽管键琴协奏曲》，十条轨只落在五个通道上，是另一种比例。听这些例子时只关心归属是否清楚，具体数值以解析为准。
-
-## 失败案例与排查
+## 常见故障定位
 
 合并或拆分之后，按现象回查，先元数据后声音。
 
@@ -94,10 +87,6 @@ source_level: B
 | 踏板只剩一条 | 拆分时只复制音符 | 新轨的 CC 数据 | 拆分前复制控制器 |
 | 混音找不到乐器 | 轨道名重复或用了默认名 | 轨名列表 | 按乐器重命名 |
 | 大编制文件拆不开 | 格式 0 只有一条轨 | MThd 的 format 字段 | 按通道抽后另存格式 1 |
-
-## 练习与验收标准：怎么听出来、哪里容易错
-
-练习从备份比较开始：拿一条双轨钢琴，先复制原件，再合并，再拆开，逐项比较踏板曲线、力度与时间起点，列出丢失的字段。第二步是盲听：让别人把一条鼓轨故意写到旋律通道，你只凭听感指出「这不是鼓了」，再说回应该查的通道位。验收标准写具体：能说出合并会丢哪几类信息，能解释为什么拆分要先按通道，能说明格式 0 拆分后要另存格式 1。哪里容易错，就错在把轨道当通道、只拆音符不拆控制器、以为合并无损；这三点说清，本条即达标。
 :::
 
 ::: en
@@ -144,15 +133,11 @@ Two tracks land on the same channel number, so notes pile up and velocities scra
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "E4", "G4", "C5", "G4"], "label": "One piano track after a merge", "label_en": "One piano track after a merge", "hint": "These notes may have come from two hands; after the merge there is one track and one pedal line", "hint_en": "These notes may have come from two hands; after the merge there is one track and one pedal line"}
 ```
 
-## Executable steps
+## Walkthrough
 
 Before acting, duplicate the original and write down each track's name, channel and port. List the tracks to merge and confirm whether they use different channels; if so, record the difference. Merge, then immediately check that only one program change remains at the start and that CC events sit where expected. For a split, first pull tracks by channel, then copy sustain, expression and pitch bend into every new track; rename each one to match its real instrument. Finally listen track by track to confirm notes, velocity, controllers and start positions survived. Keep one comparable record per step so the merged file can be checked item by item against the original.
 
-## A concrete case
-
-In the library, oga-000025 has sixteen named channels covering piano, guitars, bass, trumpet and strings — clear ownership to inspect before merging. oga-000297 is a format 0 single-track file with five channels and 1081 notes, so a split can only pull channels out and must then be saved as format 1. pdmx-000007 is Mozart's Fortieth Symphony with eleven tracks against fifteen channels, showing that names and channels live on different layers. pdmx-000068 is Bach's triple harpsichord concerto with ten tracks on only five channels, another ratio. Listen only for clarity of ownership; verify figures by parsing.
-
-## Failure cases and checks
+### Failure cases and checks
 
 After a merge or split, work back by symptom — metadata first, sound second.
 
@@ -164,7 +149,7 @@ After a merge or split, work back by symptom — metadata first, sound second.
 | Mixer cannot find an instrument | Duplicate or default track names | Track name list | Rename after instrument |
 | Large file will not split | Format 0 has one track | Format field in MThd | Pull by channel, save as format 1 |
 
-## Exercises and acceptance: how to hear it and where it goes wrong
+### Exercises and acceptance: how to hear it and where it goes wrong
 
 Start with a backup comparison: take a two-track piano part, duplicate the original, merge, split, then compare pedal curve, velocity and start position item by item, listing every lost field. Next, listening: have someone deliberately write a drum track to a melody channel and identify by ear that "this is not drums any more", then name the channel bit to check. Acceptance is concrete: you can say which kinds of information a merge loses, why splitting starts by channel, and why a format 0 split must be saved as format 1. The places to go wrong are treating track as channel, splitting notes without controllers, and assuming a merge is lossless. Get those three right and this entry is learned.
 :::

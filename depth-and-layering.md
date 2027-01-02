@@ -22,19 +22,16 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, depth and reverb chapter.
   - David Gibson, The Art of Mixing, front-to-back perspective.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 所有轨都贴在同一平面时，音量再准也会挤。远近不是玄学，它由电平、频段、瞬态和混响共同决定。把这一条当成四个旋钮的组合，而不是一个音量推子，层次感才开始可控。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道混响的干湿比例和预延迟各改变什么，也明白高频和瞬态会随距离被空气与房间削弱。不必搭出真实的物理房间，但要能闭眼指出声部的大致距离。读完应能做到：划分前景、中景、背景；用共享空间而不是每轨一个空间建立距离；在层次不够时先删乐器而不是先加效果。相关术语可回查 [[glossary:reverb]] 与 [[glossary:delay]]，鼓组背景可回查 [[instrument:drum-kit]]。
 
 ## 问题
 
@@ -52,7 +49,7 @@ source_level: B
 {"src":"assets/images/prod-depth-and-layering.svg","alt":"前后层次的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Front-to-Back Depth: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先给声部分组：哪些属于前景、中景、背景，写下理由。
 2. 对背景轨先降低高频、软化瞬态，再加一段短混响。
@@ -67,12 +64,6 @@ source_level: B
 
 背景轨的处理顺序有讲究：先削高频和瞬态建立距离，再补混响把它放远。前景保持干声，预延迟让人声与房间分开，既清楚又有空间。低切去掉远处的低频，是因为高频和低频都随距离变化，远处的低频如果还满，会让人误以为它很近。共享空间让所有声部处于同一个房间，每轨一个空间会破坏这种一致性。副歌比主歌更湿是常见做法，起点而非硬规则。层次不够时先删乐器，因为做减法往往比再加效果更有效。
 
-## 具体案例
-
-pdmx-000450 里合唱、独唱与乐队并存，远近层次本来就有：听它能练习在不改电平的前提下辨认远近关系，可按 ID 检索核对。先找出最靠前的声部，再依次往后排，注意远近是由高频、瞬态和混响量共同告诉你的，而不是谁的声音更大。
-
-oga-000002 是游戏场景，元素多、干湿差异大，层次容易糊；它适合检验共享空间与低切是否让背景后退。groove-000007 是慢速摇滚鼓，近场敲击与房间感的差别容易听，适合检验瞬态与混响如何共同决定距离。三条素材都真实存在，分别对应天然分层、容易糊的场景和鼓组距离，都是练习材料而非现成结论。
-
 ## 听什么
 
 听主歌进入副歌时背景是否后退；听主唱尾音是否被混响拖住；把混响全部旁通，检查层次是否只靠音量。
@@ -83,7 +74,7 @@ oga-000002 是游戏场景，元素多、干湿差异大，层次容易糊；它
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["A3","C4","E4","D4"],"label":"远近对比","label_en":"Near and far","hint":"先听干声，再加混响听距离变化","hint_en":"Hear the dry sound, then add reverb and hear the distance change"}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -98,11 +89,9 @@ oga-000002 是游戏场景，元素多、干湿差异大，层次容易糊；它
 
 以为混响越大越远；以为远近只靠音量；以为每轨都该有独立空间。距离是四类线索共同作用的结果，单靠混响或音量都会失真；每轨独立空间会让声部像在不同房间里，反而失去整体感。
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，取一段合唱素材，先听干声，再加混响，记录距离感从哪里开始变化。第二，把一首歌的声部分成前景、中景、背景三类，写出每类的电平、高频、瞬态和混响策略。第三，把混响全部旁通，判断层次是否还成立；若只剩音量差，补上其他线索再听一次。
-
-验收标准是：能闭眼指出声部的大致距离；能用四个线索解释某个声部为什么显得远；能在层次不足时先想到删乐器而不是加效果。做到这三点，前后层次就从模糊的听感变成了可设计的组合。
+[[glossary:reverb]]、[[glossary:delay]]、[[instrument:drum-kit]]、[[period:romantic]]
 :::
 
 ::: en
@@ -111,10 +100,6 @@ When every track sits on the same plane, accurate levels still feel crowded. Dis
 ```image
 {"src":"assets/images/prod-depth-and-layering-en.svg","alt":"前后层次的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Front-to-Back Depth: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know what a reverb's wet/dry ratio and pre-delay each change, and that high frequencies and transients are weakened by air and room with distance. You need not build a physical room, but you should point to a part's approximate distance with eyes closed. By the end you should be able to: assign foreground, midground and background; use one or two shared spaces rather than one per track; and delete a part before adding an effect when depth is missing. Revisit [[glossary:reverb]] and [[glossary:delay]] for terminology, and [[instrument:drum-kit]] for drum background.
 
 ## The problem
 
@@ -143,12 +128,6 @@ Roll off highs and soften transients on background parts, then add a short rever
 
 The order for background parts matters: cut highs and soften transients first to establish distance, then add reverb to place it farther back. Keep the foreground dry; pre-delay separates the voice from the room so it stays clear while still having space. High-pass distant lows because low frequencies also carry distance cues, and a full bottom on a far part makes it seem near. Shared spaces put all parts in one room; one space per track destroys that unity. A wetter chorus than verse is a common starting point, not a hard rule. When depth is missing, delete a part first, since subtraction often beats another effect.
 
-## Concrete cases
-
-pdmx-000450 has choir, solo voice and band coexisting, with depth layers already present: use it to practise identifying near and far without changing levels. It can be checked by ID.
-
-oga-000002 is a game scene with many elements and a large dry/wet spread, where layers easily blur; it is suited to testing whether a shared space and high-pass make the background step back. groove-000007 is slow rock drums where near-field hits and room feel are easy to hear, ideal for checking how transients and reverb together decide distance. All three are real entries covering natural layering, blurring-prone scenes and drum distance; they are practice material, not ready-made conclusions.
-
 ## What to listen for
 
 Whether the background steps back when the chorus arrives; whether reverb drags the vocal tail; whether the layers survive with all reverbs bypassed.
@@ -159,7 +138,7 @@ If the background does not step back when the chorus arrives, reverb sends are n
 {"type": "instrument", "gm": "Choir Aahs", "synth": "vocal", "phrase": ["A3", "C4", "E4", "D4"], "label": "Near and far", "label_en": "Near and far", "hint": "先听干声，再加混响听距离变化", "hint_en": "Hear the dry sound, then add reverb and hear the distance change"}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

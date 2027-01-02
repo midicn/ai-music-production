@@ -21,18 +21,15 @@ instances:
 sources:
   - 积分响度、短时响度与动态范围的关系；响度测量与母带惯例是主要依据。
   - 压缩与限制对瞬态和乐句起伏的影响——依据来自动态处理教材惯例。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能听出一段音乐里强句与弱句的差别，也能在 DAW 里找到短时响度表并做出旁通对照。不需要先把所有动态处理器学完，但至少要能说清增益、压缩与限制各自作用在什么时间尺度上。读完你应该能回答四个问题：为什么只看响度表容易把一首压平；crest factor 与 LRA 各描述哪一面；为什么段落差距该用增益自动化而不是全曲重压；为什么动态要和风格匹配。更重要的是，你要能在同一条混音上给出可核查的处理前后对照，并在手机小音量下确认细节还在。
-
 ## 问题
 
 动态范围是音乐最轻与最响之间的距离。它不只是数字，更是乐句的呼吸、鼓的冲击和听众的注意力。
@@ -73,7 +70,7 @@ crest factor 看的是峰值与平均能量之间的距离，LRA 看的是响段
 {"src":"assets/images/prod-dynamic-range-and-perception.svg","alt":"动态范围与听感的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Dynamic Range and Perception: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一首完整混音，先旁通所有处理，按曲式标出前奏、主歌、副歌与尾奏的位置。
 2. 逐段测 short-term LUFS，记录副歌与前奏的差距，先听这段差距是否符合曲式。
@@ -82,15 +79,7 @@ crest factor 看的是峰值与平均能量之间的距离，LRA 看的是响段
 5. 在手机小音量与正常监听音量下各听一遍，确认弱处仍有内容。
 6. 保存未处理版本，最终交付前再做一次整首旁通对照。
 
-## 具体案例
-
-设想一首流行歌在推到目标响度后，副歌不再比主歌突出。可核查的做法是：按段落测 short-term LUFS，比较处理前后的差距；如果差距被压小，退回上一步，用段落增益把关系找回来，而不是继续推限制器。判断依据是段落读数与盲听，不是某个插件预设。
-
-第二个场景是一段弦乐渐强听起来像突然变响。做法是单独循环这一句，比较处理前后的起音与力度变化；如果渐强变成音量台阶，说明动态处理动到了乐句内部，应改回更温和的设置。
-
-第三个场景是密集织体里低频失去弹性。做法是旁通限制器单独听底鼓，再打开限制器听同一处；如果弹性只在旁通时存在，问题在限制量或释放，应退回并改用段落增益承担电平。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -104,23 +93,12 @@ crest factor 看的是峰值与平均能量之间的距离，LRA 看的是响段
 
 排查顺序建议固定为：段落关系、瞬态、弱处内容、限制器读数。先确认曲式对比还在，再谈单个参数。
 
-## 练习与验收标准
-
-练习一：在一首歌上逐段测 short-term LUFS，画出前奏到副歌的差距，并说明它是否符合曲式。验收标准是你能在处理前后各画出一条曲线，并指出差距被改变的位置。
-
-练习二：用同一混音做一版全曲重压、一版段落增益加轻限制，匹配整体响度后盲听。验收标准是你能否认出哪版保留了副歌的冲击，并说出依据来自哪次对照。
-
-练习三：把处理前后版本都拿到手机小音量下听，记录弱处是否还有内容。验收标准是小音量下仍能听出乐句起伏，而不是只剩一层平均响度。
-
-完成这三步后，你应该能在不追求某个目标数字的情况下，按风格给出可解释的动态设置。做不到时，回到排查表按顺序重来，不要继续叠加处理。
-
 ## 相关条目
 
 进一步对照：[[glossary:lufs]]、[[glossary:limiter]]、[[glossary:maximizer]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-dynamic-range-and-perception-en.svg","alt":"动态范围与听感的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Dynamic Range and Perception: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -174,14 +152,6 @@ A related mistake is treating the limiter readout as proof of good dynamics. Lit
 5. Listen once at normal monitoring level and once at low volume on a phone, checking that quiet moments still hold content.
 6. Keep the unprocessed version and make one final whole-track bypass comparison before delivery.
 
-## A concrete case
-
-Take a pop song whose chorus no longer stands out after reaching the target loudness. A checkable approach: measure short-term LUFS by section and compare the gap before and after. If the gap shrank, step back and restore it with section gain rather than pushing the limiter further. The basis for the decision is the section readings and a blind listen, not a plugin preset.
-
-A second case is a string crescendo that sounds like a sudden jump in volume. Loop that phrase alone and compare the onset and the build before and after processing. If the crescendo became a step, the processing reached inside the phrase and a gentler setting is needed.
-
-A third case is low end that loses its bounce in a dense passage. Bypass the limiter and hear the kick alone, then re-engage it on the same spot. If the bounce only exists with bypass, the problem is the amount of limiting or the release; step back and let section gain carry the level.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -196,7 +166,7 @@ A third case is low end that loses its bounce in a dense passage. Bypass the lim
 
 Keep the checking order fixed: section relationships, transients, quiet content, limiter readout. Confirm the form contrast first, then discuss a single control.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: measure short-term LUFS section by section on one song, plot the gap from intro to chorus and say whether it fits the form. You pass when you can draw a before and after curve and name where the gap changed.
 
@@ -206,7 +176,7 @@ Exercise three: listen to both versions at low volume on a phone and note whethe
 
 After these three, you should reach an explainable dynamic setting for the genre without chasing a target number. If you cannot, go back to the check table in order instead of stacking more processing.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:lufs]], [[glossary:limiter]], [[glossary:maximizer]].
 :::

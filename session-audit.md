@@ -24,18 +24,15 @@ sources:
   - AES（Audio Engineering Society）关于工程交换、会话文档与归档的会议文献
   - Avid Pro Tools 与 Apple Logic Pro 官方用户指南中关于 I/O 设置、冻结与工程备份的章节
   - Bob Katz, Mastering Audio（Focal Press）关于增益结构与电平表的章节
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能打开一个多轨工程，看到轨道、通道、总线与插件列表，也能在另一台电脑上重新打开它。不需要先做过大项目，但要先接受一个前提：工程在自己机器上干净，换一台电脑却可能少两条声部、多出底噪，体检查的就是那些只在别处才现形的东西。读完你应该能分清轨道名与通道的区别、知道怎样从峰值与 RMS 找出异常增益、理解缺插件时为什么要冻结或并轨、并能说明备份为什么必须包含音频与预设且做过还原演练。你还要知道，这里的弦乐演示只提示内声部是否被盖住，不能代替另一台机器上的实际打开播放。
-
 ## 轨道与通道先对齐
 
 轨道名、颜色和顺序是给人看的，通道与端口是给机器看的。两者错位时声音还在，只是去错了地方。一条 32 轨的工程只落在 15 个通道上，说明若干声部共用通道，改一个音量会连带另一个。先按声部组命名，弦乐、铜管、打击、合成各成一组，再核对每个通道的输入输出与总线归属，最后统一颜色和编号。名称不必漂亮，但要能让接手的人在十秒内找到大提琴。
@@ -76,7 +73,7 @@ source_level: B
 {"src":"assets/images/prod-session-audit.svg","alt":"工程体检的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Auditing a Session: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 打开工程，先按声部组重命名所有轨道，再核对每个通道的输入输出与总线归属，最后统一颜色与编号。
 2. 逐轨读峰值与 RMS，记录异常高或异常低的轨，从源头修正增益而不是用推子补。
@@ -85,15 +82,7 @@ source_level: B
 5. 整理备份：至少三份、两种介质、一份离线，包含音频、采样库路径、插件预设与导出设置。
 6. 在另一台机器上打开、播放、导出，与参考逐段对比，并真的做一次还原演练。
 
-## 具体案例
-
-场景一：32 条轨只落在 15 个通道。先按声部组重排轨道名，再找出共用通道的声部，拆开或改输出，最后核对改一个推子时另一个是否还跟着动。
-
-场景二：所有推子位置合理，但总线动态很平。把总线插件全部旁通再听，若动态回来，说明是试听时挂上的限制器没有摘掉，而不是录音本身有问题。
-
-场景三：换机器打开后满屏报错。检查备份是否只包含工程文件，补上音频、采样库路径与插件预设，再做一次还原演练，直到另一台机器能导出与参考一致的文件。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 打开后出现的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -106,18 +95,6 @@ source_level: B
 
 排查顺序是：先确认轨道与通道对应，再看增益与总线插件，然后处理缺插件，最后验证备份。通道错位时，后面所有电平判断都可能被共用路由误导，必须先解决。
 
-## 练习与验收标准
-
-练习一：打开一份多轨工程，按声部组重命名轨道并核对通道归属。验收标准是你能让接手的人在十秒内找到指定声部，并说明改一个推子不会带动另一轨。
-
-练习二：旁通总线插件前后各听一次同一段素材。验收标准是你能指出动态是否回来，并说明问题在插件而不在推子位置。
-
-练习三：为一份工程整理备份并在另一台机器上做还原演练。验收标准是备份包含音频、采样路径、预设与导出设置，且另一台机器能导出与参考逐段一致的文件。
-
-完成这三步后，交付前你应该先对齐通道、再看增益、最后验证备份。如果第一反应是先整理颜色与图标，回到排查表从轨道与通道那一行重新开始。
-
-这段弦乐素材可以听内声部有没有被盖住，再决定合并还是让路。它只提供听辨线索，不能代替在另一台机器上打开、播放与导出的实际演练。
-
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["D3","A3","D4","F4","A4","F4","D4","A3"],"label":"三条弦乐轨，还是一条","label_en":"Three string tracks or one","hint":"听内声部有没有被盖住，再决定合并还是让路","hint_en":"Listen for a buried inner line before merging or clearing space"}
 ```
@@ -128,7 +105,6 @@ source_level: B
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-session-audit-en.svg","alt":"工程体检的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Auditing a Session: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -182,14 +158,6 @@ The boundary matters. An audit finds structural faults but cannot fix arrangemen
 5. Build the backup: at least three copies on two media with one offline, including audio, sample paths, presets and export settings.
 6. Open, play and export on another machine, compare section by section with the reference, and perform a real restore test.
 
-## A concrete case
-
-Case one: thirty-two tracks land on fifteen channels. Rename by section, find the parts sharing channels, split or reroute them, then confirm that moving one fader no longer moves another.
-
-Case two: every fader looks reasonable but the bus dynamics are flat. Bypass the bus plug-ins and listen again; if dynamics return, the cause is a limiter left from a listening test, not the recording.
-
-Case three: opening on another machine produces a wall of errors. Check whether the backup held only a project file, add audio, sample paths and presets, then rehearse the restore until the other machine exports a file matching the reference section by section.
-
 ## Failure cases and checks
 
 | What appears on open | Check first | Common cause | Verifiable fix |
@@ -203,7 +171,7 @@ Case three: opening on another machine produces a wall of errors. Check whether 
 
 Check track-to-channel mapping first, then gain and bus plug-ins, then missing plug-ins, and finally validate the backup. With channels misaligned, later level judgements can be misleading, so fix that first.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: rename tracks by section in a multitrack session and verify channel assignments. You pass when a stranger can find a named part within ten seconds and moving one fader does not move another.
 
@@ -219,7 +187,7 @@ This string passage lets you hear whether an inner line is buried before merging
 {"type": "instrument", "gm": "String Ensemble 1", "synth": "bowed", "phrase": ["D3", "A3", "D4", "F4", "A4", "F4", "D4", "A3"], "label": "Three string tracks or one", "label_en": "Three string tracks or one", "hint": "Listen for a buried inner line before merging or clearing space", "hint_en": "Listen for a buried inner line before merging or clearing space"}
 ```
 
-## Related entries
+### Related entries
 
 See also: [[glossary:gain-staging]], [[glossary:bus]], [[glossary:plugin]], [[glossary:patchbay]].
 :::

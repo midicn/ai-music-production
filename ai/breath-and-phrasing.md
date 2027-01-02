@@ -16,25 +16,20 @@ instances: []
 sources:
   - https://docs.acestudio.ai/
   - https://www.vocaloid.com/en/
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "换气与句读是否自然，需要查声库编辑功能并对真实歌声渲染做逐句审听；不唱歌词的 MIDI 音色没有音素与气口，试听一条旋律无法证明分句、句尾收法或辅音落点成立。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-一句歌词没有逗号，歌手也会在某处换气，听者靠这个气口把句子切成意思。合成人声默认按音符切，不管语义，于是该连的地方断了，该断的地方一口气拖到底。判断一条人声自不自然，先不看音色，数一数它在哪几处呼吸。本页把五个可调项、参数范围与返工步骤写成清单，依据来自声库文档与真实歌声审听，不拿 MIDI 音色当证据。
-
 ## 问题：气口就是标点
 
 气口位置决定句子怎么被切开，也就决定意思。合成人声按音符断句，不按语法边界，长句一口气拖到底，短句被切成碎块。这跟音色无关：一把很漂亮的嗓子照样能把意思唱错。声库能改哪些参数属于官方声明，核验日 2026-11-28；关于哪处最容易露馅的判断来自编辑实测与推断，不是厂商承诺。
-
-## 读者前提与学习目标
-
-前提：你能导出带歌词的合成人声，并能逐句审听、改动气口或重叠参数。学完应做到四件事：把气口位置与气口长度分开调；说出五个可调项各自的作用与过头后果；按快歌慢歌给出长度取值；在句尾仍假时定位到收力或辅音起点，而不是继续乱加呼吸声。
 
 ## 五个能改的地方
 
@@ -48,7 +43,7 @@ source_level: B
 | 句尾衰减 | 收住一句 | 在最后一拍内收完 | 拖长显假，切早显硬 |
 | 辅音起点 | 咬字落在拍前 | 提前十到三十毫秒 | 多了像抢拍 |
 
-## 可执行步骤
+## 上手操作
 
 1. 先把歌词按语法边界分句，一句六到十个音节，标出气口位置。
 2. 按歌曲速度定气口长度：快歌取八十到一百二十毫秒，慢歌可到二百毫秒。
@@ -66,18 +61,7 @@ source_level: B
 {"src":"assets/images/vocaloid-family-map.svg","alt":"语音驱动克隆、歌声库角色和通用文本到歌声三列分别比较输入、可控性、署名、风险与适用场景，底部提示混用路线也要分别记录授权。","alt_en":"Speech-driven cloning, voicebank characters and general text-to-singing are compared by input, control, credit, risk and fit, with a note to record rights for every route used.","caption":"自绘示意图：先看输入是什么，再决定用哪条歌声路线。","caption_en":"Original diagram: identify the input before choosing a voice-synthesis route.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例：一句九音节歌词的返工
-
-一句九个音节的歌词被唱成一整口气，意思听不出来。第一次把气口放在第五音节后，听者仍把后半句并到前半句；第二次把气口移到语法边界，也就是第四音节后，长度设一百二十毫秒，句意立刻清楚。第三次句尾仍显假，问题不在气口，而在最后一个音唱满时值后突然停；改成提前半拍收力并留余气后通过。
-
-| 轮次 | 改动 | 结果 | 归类 |
-|---|---|---|---|
-| 第一次 | 气口放在第五音节后 | 句意仍混 | 位置错 |
-| 第二次 | 移到第四音节后，一百二十毫秒 | 句意清楚 | 通过 |
-| 第三次 | 句尾仍显假 | 硬件收力问题 | 句尾衰减 |
-| 第四次 | 提前半拍收力留余气 | 通过 | 可做成模板 |
-
-## 失败案例与排查
+## 常见故障定位
 
 - 气口加太密：听起来像喘不上气，回到语法边界，一句六到十音节一处。
 - 乱加呼吸声求自然：贴上去的呼吸反而露馅，先调气口位置与长度，不加噪声。
@@ -85,10 +69,6 @@ source_level: B
 - 合唱每句都换气：几条线一起呼吸整齐得可疑，为声部错开气口。
 - 句尾硬切：不是气口问题，改成提前半拍收力并留一点余气。
 - 把唱歌模板套到口播：念白、旁白与歌唱规则不同，分开做模板。
-
-## 练习与验收标准
-
-选一句六到十个音节的歌词，按上面七步做一轮返工，交付分句标注、五参数表、四轮改动记录与一份模板。验收标准是：气口落在语法边界；长度按歌速取值且不超过半拍；重叠与辅音起点在给定范围内；句尾提前收力且留余气；每次只改一个参数；四轮记录各有归类与结论；模板写明声库版本与核验日；未通过的句子明确写原因。路线对比见[口音与语言](../accent-and-language/)，人声后期见[人声修音](../vocal-tuning-ai/)。做到这些，你调的是句子怎么被听懂，而不是把音色调得更响亮。
 
 ## 相关条目
 
@@ -102,10 +82,6 @@ A line of lyrics has no comma printed on it, yet a singer breathes somewhere and
 
 Breath position decides how a line is split and therefore what it means. A synthetic voice breaks on notes, not syntax, dragging long lines through in one breath and chopping short ones. This has nothing to do with timbre: a beautiful voice can still sing the wrong meaning. Which parameters a voicebank exposes is an official statement verified on 2026-11-28; where a take most often gives itself away is editorial testing and inference, not a vendor promise.
 
-## Prerequisites and learning goals
-
-You can export a synthetic vocal with lyrics and can re-listen line by line while changing breath or overlap settings. By the end you should be able to separate breath position from breath length; name the five adjustable items with their effects and failure modes; choose lengths for fast and slow songs; and locate a still-fake ending in decay or consonant onset instead of adding random breath noise.
-
 ## Five things to change
 
 Breath position, breath length, note overlap, line ending and consonant onset. Position follows lyrics and melody, usually a syntactic boundary with one breath every six to ten syllables. Length runs from eighty to two hundred milliseconds: too short and the breath disappears, too long and the pulse sags. Overlap runs twenty to sixty milliseconds: more smears words, fewer makes them jump. Endings are hardest, because a long note has to release early and a short one keeps a little air. Consonants arrive ten to thirty milliseconds early; more sounds like rushing.
@@ -118,7 +94,7 @@ Breath position, breath length, note overlap, line ending and consonant onset. P
 | Ending decay | Closes the phrase | Finish inside the last beat | Drawn out sounds fake, cut early sounds stiff |
 | Consonant onset | Places the attack | Ten to thirty milliseconds ahead of the beat | Too far ahead sounds like rushing |
 
-## Executable steps
+## Walkthrough
 
 1. Split the lyrics at syntactic boundaries, six to ten syllables per line, and mark breath positions.
 2. Set breath length by tempo: eighty to one hundred twenty milliseconds for fast songs, up to two hundred for slow ones.
@@ -147,7 +123,7 @@ A nine-syllable line was sung in one breath and the meaning was lost. The first 
 | Third | Ending still fake | Decay at the last note | Ending decay |
 | Fourth | Released half a beat early with air | Pass | Saved as template |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - Breaths packed too closely: they sound like panic; return to the syntactic boundary and six to ten syllables.
 - Breath noise added for realism: pasted noise gives the take away; fix position and length first and add no noise.
@@ -156,11 +132,7 @@ A nine-syllable line was sung in one breath and the meaning was lost. The first 
 - A hard cut at the ending: that is not a breath fault; release half a beat early and leave a little air.
 - A singing template applied to voice-over: narration and singing follow different rules, so keep separate templates.
 
-## Exercise and acceptance criteria
-
-Take a line of six to ten syllables and run one rework through the seven steps. Submit the split marking, a five-parameter table, four rounds of changes and one template. Pass when breaths land on syntactic boundaries; length follows the tempo and stays under half a beat; overlap and consonant onset stay inside the given ranges; endings release early with air; one parameter changed per round; each round has a class and a conclusion; the template records the voicebank version and verification date; and failed lines state why. Compare routes in [accent and language](../accent-and-language/) and finishing in [vocal tuning](../vocal-tuning-ai/). Then you are shaping how the line is understood, not merely making the timbre louder.
-
-## Related entries
+### Related entries
 
 See also: [[instrument:voice]], [[glossary:legato]], [[glossary:phrase]].
 :::

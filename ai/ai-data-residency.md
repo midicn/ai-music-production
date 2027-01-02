@@ -14,17 +14,17 @@ order: 125
 links: ["[[glossary:stems]]", "[[glossary:licensing]]", "[[glossary:public-domain]]"]
 instances: []
 sources: ["https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng", "https://replicate.com/docs/topics/predictions/data-retention"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页讨论素材上传、保留和跨境处理，需要核对适用法规、服务保留政策及实际部署；普通MIDI回放不能证明数据存储地点或隐私措施。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="数据驻留与隐私">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -174,7 +174,6 @@ source_level: C
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Data Residency and Privacy">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>

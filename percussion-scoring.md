@@ -22,11 +22,12 @@ instances:
 sources:
   - 通行配器教材所述打击乐记谱、音高与余响原则，用于事实核对，未引用原文
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Percussion instruments".
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -35,10 +36,6 @@ source_level: B
 打击乐不是加响。它决定时间点、重量与空间：一个重音落在哪里，余响有多长，低频由谁负责。写打击乐先要想清楚这三件事。
 
 这三件事都能核查。时间点看重音是否与其他声部的重音对齐或有意错开；重量看低频能量由谁承担、是否与低音提琴重叠；空间看余响是否与下一句冲突。把三个问题逐项回答，再挑乐器，才不会变成"整段都敲"。
-
-## 读者前提与学习目标
-
-开始前只需知道打击乐分有固定音高与无固定音高两类：定音鼓、木琴有音高，小鼓、钹多无固定音高。不必先学完整个打击乐组，只要能分清重音、余响与低频职责就够。读完应做到四件事：说出三类打击乐的职责差别；判断定音鼓音高与低音提琴是否冲突；为长余响的乐器留出衰减空间；在实例里指出重音点与持续张力的处理。本节的音区与余响描述是起点和示例，用来建立尺度感，不是固定写法。
 
 ## 乐器组合
 
@@ -56,7 +53,7 @@ source_level: B
 {"src":"assets/images/prod-percussion-scoring.svg","alt":"打击乐配置的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Scoring for Percussion: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 在总谱上先标出所有重音点，看它们是否与旋律或和声的重音对齐。
 2. 给每个重音点分配一件乐器，写出它承担的是时间点还是重量。
@@ -76,18 +73,13 @@ source_level: B
 ```audiolab
 {"type":"instrument","gm":"Timpani","synth":"perc","phrase":["D2","A2","D3"],"label":"定音鼓的主音与属音","label_en":"Timpani on tonic and dominant","hint":"先听音高，再听余响；定音鼓不是没有音高的鼓","hint_en":"Listen for pitch first, then for ring; the timpani is not an unpitched drum."}
 ```
-## 具体案例
-
-本页实例给出三种打击乐功能。pdmx-000120 是科普兰《普通人的号角》，定音鼓与低音鼓托住铜管齐奏，适合听低频重量怎样建立：先追定音鼓的音高，再追低音鼓的重音。mutopia-000497 是贝多芬《第五交响曲》第一乐章，定音鼓重复那个短促动机，适合核对时间点：它的进入与弦乐的动机是否严丝合缝。mutopia-000514 是贝多芬《第七交响曲》第一乐章，定音鼓在长时间里保持紧张，适合听余响与持续如何替代密集敲击。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
 ## 常见误解
 
 以为打击乐只负责节奏。音高、余响与空间同样重要；定音鼓写错音高，比写错节奏更明显。
 
 还有一种误解是认为打击乐越多越有力量。实际上，力量来自重音的安排与留白：让打击乐出现在别人休息的缝隙里，比整段持续敲击更有效。另一个误区是把鼓的音符长度当成通用尾音控制，不同音源对单次触发、门控与止音组的处理不同，必须结合接收端核查。
 
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -99,23 +91,12 @@ source_level: B
 | 记谱无法演奏 | 只写了打一下没有写击法与位置 | 补全击打位置、击法与余响要求 |
 | 打击乐越多越乱 | 没有先分配时间点与重量职责 | 回到三问，逐件确认它承担什么 |
 
-## 练习与验收标准
-
-练习一：在 pdmx-000120 里先只追定音鼓的音高，再追低音鼓的重音。验收标准是能说出低频重量怎样托住铜管，并指出音高与重量分别由哪件乐器承担。
-
-练习二：在 mutopia-000497 里核对定音鼓进入与弦乐动机的关系。验收标准是能判断时间点是否对齐，并说出错开后听感如何变化。
-
-练习三：给一段含长余响的句子写两种处理：保留与提前止音。验收标准是能听出哪一种让下一句的弱奏更清楚，并解释原因是余响覆盖了起点。
-
-练习四：为一段总谱标出所有重音点并删去一半。验收标准是能说明删去的是哪些、为什么剩下的重音反而更有力量。
-
 ## 相关条目
 
 进一步对照：[[instrument:timpani]]、[[instrument:snare-drum]]、[[instrument:bass-drum]]、[[glossary:dynamics]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-percussion-scoring-en.svg","alt":"打击乐配置的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Scoring for Percussion: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -125,10 +106,6 @@ source_level: B
 Percussion is not simply added loudness. It fixes timing, weight and space: where an accent lands, how long the ring lasts, and who owns the low end. Those three questions come before choosing instruments.
 
 All three are checkable. Timing asks whether accents align with other parts or deliberately pull apart. Weight asks who carries low-frequency energy and whether it overlaps the double basses. Space asks whether the ring conflicts with the next phrase. Answer each before picking instruments, and the result will not become a wall of constant hitting.
-
-## Prerequisites and learning goals
-
-Before starting, know that percussion divides into pitched and unpitched: timpani and xylophone have pitch, while snare and cymbals mostly do not. You need not learn the whole section; separating accent, ring and low-end role is enough. By the end you should be able to do four things: state the roles of three percussion types; judge whether timpani pitch conflicts with double bass; leave decay room for long-ringing instruments; and point to accent and sustained-tension handling in the instances. The registers and rings described here are starting points and examples for scale, not fixed rules.
 
 ## Instrument combination
 
@@ -142,7 +119,7 @@ Timpani compete with double bass and bassoon in the low range; snare drum compet
 
 Low-frequency competition is the clearest problem to hear. Timpani tuned to tonic or dominant will eat the sense of pitch if the double bass plays the same note in the same range. Either let the bass hold a sustained note during the timpani stroke, or shift by an octave. Middle-high competition comes from snare and short string bowing both stopping on the beat, which blurs the rhythm. Ring depends on when the next phrase enters: if it begins softly, the previous cymbal or timpani must be damped or faded early, or the tail will cover the new start.
 
-## Executable steps
+## Walkthrough
 
 1. Mark every accent in the score and check whether it aligns with melodic or harmonic accents.
 2. Assign one instrument to each accent and write whether it carries timing or weight.
@@ -162,18 +139,13 @@ Follow the low end first and decide whether timpani support the harmony or fight
 ```audiolab
 {"type": "instrument", "gm": "Timpani", "synth": "perc", "phrase": ["D2", "A2", "D3"], "label": "Timpani on tonic and dominant", "label_en": "Timpani on tonic and dominant", "hint": "先听音高，再听余响；定音鼓不是没有音高的鼓", "hint_en": "Listen for pitch first, then for ring; the timpani is not an unpitched drum."}
 ```
-## A concrete case
-
-The instances give three percussion functions. pdmx-000120, Copland's Fanfare for the Common Man, uses timpani and bass drum to support brass tuttis; follow the timpani pitch first, then the bass drum accents, to hear how low weight is built. mutopia-000497, the first movement of Beethoven's Fifth, has timpani repeat the short motive, ideal for checking timing against the string statement. mutopia-000514, the first movement of Beethoven's Seventh, keeps timpani tension over a long span, showing how sustained ring replaces dense striking. All three are listed in this page's instances and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
 ## Common misconceptions
 
 Percussion is not only rhythm. Pitch, ring and space matter just as much; a wrong timpani pitch is more obvious than a wrong rhythm.
 
 Another mistake is thinking more percussion means more power. Power comes from the placement of accents and from space: putting percussion in gaps where others rest works better than constant striking. Also avoid treating a drum's note length as a universal tail control; instruments differ in one-shot, gated and choke-group behavior, so the receiver must be checked.
 
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -195,7 +167,7 @@ Exercise three: write two versions of a long-ring passage, one kept and one damp
 
 Exercise four: mark all accents in a passage and remove half. The acceptance criterion is saying which ones were removed and why the remaining accents gain power.
 
-## Related entries
+### Related entries
 
 See also: [[instrument:timpani]], [[instrument:snare-drum]], [[instrument:bass-drum]], [[glossary:dynamics]].
 :::

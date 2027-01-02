@@ -23,19 +23,16 @@ sources:
   - "https://help.ableton.com/hc/en-us/articles/360010545559-How-Latency-Works"
   - 块大小与欠载的关系；音频接口与宿主公开文档是主要依据。
   - Pohlmann, Principles of Digital Audio, real-time processing sections.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 缓冲区大小是实时音频里少有的两难旋钮：调小了跟手但容易爆音，调大了稳定但反应迟钝。理解它只影响处理块的时长、而不等于整条链路的延迟，是正确使用这个旋钮的第一步。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道音频以样点为单位按固定采样率流动，也明白播放一段已排好的 MIDI 与实时演奏是两回事。不必懂驱动内部实现，但要能区分缓冲块时长和总监听延迟。读完应能做到：换算给定采样率下某个块长的时长；用实际演奏而不是预排 MIDI 测试跟手程度；在稳定性和延迟之间找到适合当前任务的设置。相关术语可回查 [[glossary:buffer-size]]、[[glossary:latency]] 与 [[glossary:monitoring]]。
 
 ## 问题
 
@@ -53,7 +50,7 @@ source_level: B
 {"src":"assets/images/prod-buffer-size.svg","alt":"缓冲区大小的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Buffer Size: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 确认接口驱动已安装并选对设备，先排除驱动层面的问题。
 2. 从接口支持的较小块开始，边演奏边观察是否稳定。
@@ -68,12 +65,6 @@ source_level: B
 
 64–128 样点是录音场景的起点，不是保证：在负载重的工程里，可能需要加大到更大块才稳定。混音阶段没有实时演奏的压力，把块调大换取稳定是合理的。冻结重插件和关闭后台负载常被低估，它们解决的是欠载的根因，而调大块长只是提高容错。离线导出属于另一套机制，由 DAW 的渲染实现决定，不必也不该服从声卡的实时缓冲设置；把两者混为一谈会导致导出设置错误。
 
-## 具体案例
-
-groove-000010 是鼓点时序参照，适合用来看鼓的拍点是否清楚，但预先播放不能测量实时输入延迟。它提醒我们：要测跟手程度，必须有真实的演奏输入和返回声音，而不是听一段排好的节奏。
-
-giantmidi-001994 是密集钢琴音型参照，缓冲大小不会自动改变文件内的连奏；拿它来比较不同缓冲设置，只会得到相同的结果。thesession-000040 是吉格舞曲的拍点与装饰音参照，不是不同缓冲设置的处理结果，因此也不能拿来证明某个块长更好。三条素材都是真实条目，用途是练习听拍点和装饰音，不是充当延迟测试的证据。
-
 ## 听什么
 
 用实际键盘或录音输入测试跟手程度，单纯播放已经排好的 MIDI 不能说明演奏延迟。再用同一工程逐档改变缓冲，记录爆音次数和 DAW 报告的总延迟。爆音通常与调度、驱动或瞬时负载有关，不保证以一个缓冲块的周期出现。
@@ -84,7 +75,7 @@ giantmidi-001994 是密集钢琴音型参照，缓冲大小不会自动改变文
 {"type":"rhythm","sig":"4/4","pattern":"s s s s s s s s s s s s s s s s","bpm":120,"label":"连续短击","label_en":"Repeated short attacks","hint":"听短击的节奏关系。这里没有改变音频接口缓冲；缓冲延迟要用实际演奏输入与返回声音测量。","hint_en":"Listen to attack timing. This block does not change the audio-interface buffer; measure buffer latency using live input and returned sound."}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -101,11 +92,9 @@ giantmidi-001994 是密集钢琴音型参照，缓冲大小不会自动改变文
 
 还有一种误解认为爆音有固定周期，可以靠计数精确推出缓冲时长；实际上爆音取决于调度、驱动和瞬时负载，间隔并不稳定。也有人把 DAW 报告的总延迟当成缓冲时长本身，忽略了转换器、驱动和插件前瞻的贡献，结果在别处调了半天却没动真正的问题。
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，在 48 kHz 下换算 64、128、256、1024 样点的块时长，写成一张小表，确认自己理解块长与采样率的关系。第二，用同一工程从较小块逐档往上试，每档录一段实际演奏，记录爆音次数和 DAW 报告的总延迟，找出稳定的起点。第三，冻结一个重插件，比较冻结前后同一块长是否更稳，确认负载的作用。
-
-验收标准是：能说清缓冲块时长与总监听延迟的区别；能用实际演奏而不是预排 MIDI 测出跟手程度；能在延迟与稳定性之间为录音和混音分别给出不同的设置理由。做到这三点，缓冲设置就从盲调数字变成了有依据的选择。
+[[glossary:buffer-size]]、[[glossary:latency]]、[[glossary:monitoring]]
 :::
 
 ::: en
@@ -114,10 +103,6 @@ Buffer size is one of the few genuine two-way knobs in real-time audio: smaller 
 ```image
 {"src":"assets/images/prod-buffer-size-en.svg","alt":"缓冲区大小的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Buffer Size: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know that audio flows as samples at a fixed rate, and that playing a pre-sequenced MIDI file differs from performing live. You need not know driver internals, but you should separate block duration from total monitoring latency. By the end you should be able to: convert a block length to milliseconds at a given rate; test responsiveness with real playing rather than pre-arranged MIDI; and find a setting that suits the task between stability and latency. Revisit [[glossary:buffer-size]], [[glossary:latency]] and [[glossary:monitoring]] for terminology.
 
 ## The question
 
@@ -146,12 +131,6 @@ Start with a small supported block, play through the session, and increase it if
 
 The 64–128 range is a starting point for tracking, not a promise: in a heavy session you may need a larger block to stay stable. Mixing has no live playing pressure, so a larger block for stability is reasonable. Freezing plug-ins and closing background load are underrated because they address the cause of underruns, while raising the block only buys tolerance. Offline export belongs to a different mechanism decided by the DAW's renderer; it should not follow the interface's real-time buffer, and confusing the two leads to wrong export settings.
 
-## Concrete cases
-
-groove-000010 is a drum-timing reference, useful for seeing whether the beats are clear, but scheduled playback cannot measure live-input latency. It reminds us that responsiveness must be tested with real playing input and returned sound, not a pre-arranged rhythm.
-
-giantmidi-001994 is a dense piano figure, and buffer size does not automatically change the file's legato; comparing buffer settings on it yields the same result. thesession-000040 is a jig's beats and ornaments, not renders at different buffer settings, so it cannot prove one block length is better. All three are real entries, useful for practising beat and ornament listening, not as evidence about latency.
-
 ## What to listen for
 
 Test responsiveness with a keyboard or live recording input; playing a pre-sequenced MIDI file does not measure playing latency. Change the buffer one step at a time in the same session and record dropout count and reported overall latency. Dropouts can depend on scheduling, drivers and load spikes; their spacing need not equal one buffer period.
@@ -162,7 +141,7 @@ Have the player run a passage with clear downbeats and listen for how promptly y
 {"type":"rhythm","sig":"4/4","pattern":"s s s s s s s s s s s s s s s s","bpm":120,"label":"Repeated short attacks","label_en":"Repeated short attacks","hint":"Listen to attack timing. This block does not change the audio-interface buffer; measure buffer latency using live input and returned sound.","hint_en":"Listen to attack timing. This block does not change the audio-interface buffer; measure buffer latency using live input and returned sound."}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

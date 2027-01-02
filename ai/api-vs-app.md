@@ -25,15 +25,15 @@ sources:
   - https://huggingface.co/docs/diffusers/en/using-diffusers/reusing_seeds
   - 生成服务的接口与应用的能力差异，参考公开文档。
   - 自动化批处理的成本与风险；工程实践惯例是主要依据。
-updated: 2026-11-28
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="接口与应用">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -187,7 +187,6 @@ source_level: B
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="API versus App">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>

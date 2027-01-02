@@ -21,21 +21,18 @@ instances:
 sources:
   - Curtis Roads, The Computer Music Tutorial — 用于核对键区与力度区的映射做法。
   - MIDI Association, General MIDI 1 Sound Set — 用于核对鼓组键位范围。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 ## 要解决的事
 
 一个采样器里几十个样本，按键时它怎么知道该用哪一个？
-
-## 读者前提与学习目标
-
-你只要知道两件事：音高有高低，力度有强弱。映射就是把这两把尺子切成格子，再给每格指定一个样本。读完应做到四件事：说清键区与力度区分别管什么；在键盘上找到一处音色变薄的分界；判断一次音色变化是换了样本还是只改了音量；按 GM 鼓映射核对键位。文中的 64 与 96、35 到 81 都是起点和示例，用来定位分界，不是必须照抄的设置。
 
 ## 背后的机制
 
@@ -49,7 +46,7 @@ source_level: B
 {"src":"assets/images/prod-key-and-velocity-zones.svg","alt":"采样映射的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Key and Velocity Zones: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 列出素材覆盖的音域，决定每个键区需要几个样本。
 2. 给每个键区标出一个分界点，尽量避开常用音与长音。
@@ -68,11 +65,7 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A1","A2","A3","A4","A5","A6"],"label":"从最低到最高","label_en":"Lowest to highest","hint":"听这串跨音区的音，注意音色在哪一段变薄，那通常就是键区分界的位置","hint_en":"Hear this run across registers; where the colour thins is usually a key-zone split"}
 ```
 
-## 具体案例
-
-用 atepp-005536 做第一组：《侏儒》在极低与极高音区之间跳跃，键区分界点很容易听出来，适合按半音阶检查法找出变薄位置。第二组用 pdmx-002097，《野蜂飞舞》高速经过高音区，键区接缝会被快速音群放大，重点听快速经过时有没有一格突然变薄。第三组用 pdmx-000183，《安魂曲》从低音声部到高音独唱，跨度覆盖多个键区，适合确认最高与最低样本没有超出录制范围。三首都来自本页实例列表，可以在库里核查；这里不给出分界点的具体音名或测量数据。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -87,23 +80,12 @@ source_level: B
 
 以为一个样本可以覆盖整个键盘；以为分界点越多越好；以为鼓组也按音高变调。
 
-## 练习与验收标准
-
-练习一：给一个钢琴音色画出键区与力度区的二维表，写出每个分界点的位置。验收标准是能说明分界点为什么避开常用音与长音。
-
-练习二：在 pdmx-002097 上听快速经过高音区的一段，标出可能的键区接缝。验收标准是能用半音阶变薄作为判断依据，而不是凭猜。
-
-练习三：找一处轻弹重弹只变响的映射，只改力度区设置去修正。验收标准是能说明换样本与改音量的区别，并给出修正前后的一句对比。
-
-练习四：在一台采样器上先关掉力度层再打开，比较同一段渐强的变化。验收标准是能说明力度层换了样本而不是只改了音量，并写出一处你听到的分界。
-
 ## 相关条目
 
 进一步对照：[[glossary:pitch]]、[[glossary:velocity]]、[[instrument:samplers]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-key-and-velocity-zones-en.svg","alt":"采样映射的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Key and Velocity Zones: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -111,10 +93,6 @@ source_level: B
 ## The problem to solve
 
 With dozens of samples inside a sampler, how does a keypress know which to use?
-
-## Prerequisites and learning goals
-
-You only need two ideas: pitch goes low to high and velocity goes soft to hard. Mapping simply cuts those two rulers into cells and assigns a sample to each. By the end you should be able to do four things: say what key zones and velocity zones each control; find a split where the colour thins on the keyboard; judge whether a change swapped the sample or only the level; and check drum keys against the GM map. The 64 and 96 values and the 35 to 81 range here are starting points and examples for locating splits, not settings to copy.
 
 ## The mechanism
 
@@ -124,7 +102,7 @@ Mapping cuts the keyboard and velocity range into a grid, and each cell points t
 
 Pianos usually take one key zone per octave, with splits away from common notes. Basses and guitars can be denser; transposition is more audible low down. Velocity splits often sit near 64 and 96, away from values players hold. Drum kits follow the GM map and keep standard 35 to 81 positions. To check a map, play a chromatic scale from bottom to top and listen for a thin spot.
 
-## Executable steps
+## Walkthrough
 
 1. List the range the source material covers and decide how many samples each key zone needs.
 2. Mark one split per zone, keeping it away from common notes and long notes.
@@ -143,11 +121,7 @@ Hear semitones across a split and notice whether the tone thins. Hear one note a
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["A1", "A2", "A3", "A4", "A5", "A6"], "label": "Lowest to highest", "label_en": "Lowest to highest", "hint": "Hear this run across registers; where the colour thins is usually a key-zone split", "hint_en": "Hear this run across registers; where the colour thins is usually a key-zone split"}
 ```
 
-## A concrete case
-
-Use atepp-005536 for the first pair: the piece leaps between the very low and very high registers, so key-zone splits are easy to hear, which suits the chromatic check. The second is pdmx-002097, "Flight of the Bumblebee", whose fast run through the high register magnifies a seam; listen for one cell that thins as the notes fly by. The third is pdmx-000183, a Requiem moving from low voices to a high solo, covering several zones, which suits checking that the extreme samples stay inside their recorded range. All three come from this page's instance list and can be checked in the library; no specific split notes or measurement figures are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -157,10 +131,6 @@ Use atepp-005536 for the first pair: the piece leaps between the very low and ve
 | Drum keys do not match | Keys drift from the GM map | Re-arrange to the standard 35 to 81 positions |
 | Extreme notes sound unnatural | Sample outside its recorded range | Narrow the zone or record that register |
 | A jump at the boundary | Neighbouring zones lack overlap or fade | Add slight overlap and a crossfade |
-
-## Easy to get wrong
-
-That one sample covers the keyboard; that more splits are better; that drum kits are transposed by pitch.
 
 ## Exercises and acceptance criteria
 

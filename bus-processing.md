@@ -22,19 +22,16 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, mix bus processing.
   - David Gibson, The Art of Mixing, subgroup and master bus strategy.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 总线处理最容易被当成让混音专业起来的捷径：在母线上挂一个压缩器，声音好像立刻紧凑了。但总线不是万能胶，它只做全局粘合与控峰；属于某一轨的问题，回到那一轨解决往往更干净。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道总线把多条轨道汇到同一路径，也明白压缩器由阈值、启动、释放等参数控制。不必记住某种总线压缩器的品牌设置，但要能听出音头是否被保留、安静段是否被抬高。读完应能做到：说清进入总线的轨道和返回信号如何处理；在匹配响度的前提下比较旁通与处理；判断某个问题是单轨问题还是全局问题。相关术语可回查 [[glossary:bus]]、[[glossary:compressor]] 与 [[glossary:eq]]。
 
 ## 问题
 
@@ -52,7 +49,7 @@ source_level: B
 {"src":"assets/images/prod-bus-processing.svg","alt":"总线的处理的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Bus Processing: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 画一遍路由，确认进入总线的轨道与效果返回是否会被再次处理。
 2. 把组内平衡做稳，确保没有哪一轨靠总线处理才听得见。
@@ -67,12 +64,6 @@ source_level: B
 
 一次只改一个参数是从单轨处理沿用过来的好习惯，在总线上更重要，因为一处变化会作用到所有声部。启动太快会削掉音头，太慢会让瞬态冲过去；释放太慢会让下一次重拍仍处在压下去的状态，太快会让音量忽上忽下。EQ改动的是整体频段，某个声部依赖的高频可能被一起切掉。记录输出补偿能让不同设置之间的比较保持公平。密度、控峰、泵动是三种不同目标，对应不同设置，不要把一种的参数套到另一种上。
 
-## 具体案例
-
-oga-000011 是密集游戏配乐的声部参照，尚未施加总线压缩。密集声部最容易听出总线压缩带来的粘合：把同一组声部分别做压缩与旁通对照，可以判断密度是否改善，可按 ID 检索核对。
-
-musicnet-000019 是赋格声部参照，总线 EQ 的效果需要另做处理对照，素材本身不带前后版本，因此不能拿它宣称某种 EQ 更好。groove-000010 是鼓组长循环的源素材，不包含总线处理前后版本，适合作为自己动手做对照的起点。三条素材都真实存在，都没有预设处理版本，比较实验要自己完成。
-
 ## 听什么
 
 在同一小节的全组音频上比较，先看重音、低频与主线的关系，再听安静段是否被带起。不要把单音示例的音色变化当作整个总线的检测行为。
@@ -83,7 +74,7 @@ musicnet-000019 是赋格声部参照，总线 EQ 的效果需要另做处理对
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["C4","G4","E4","B4"],"label":"多音高音色参照","label_en":"Multi-pitch timbre reference","hint":"这里没有总线处理器。将同一组轨道送入总线后，才可比较压缩、均衡和旁通结果。","hint_en":"There is no bus processor in this block. Route the same tracks through a bus to compare compression, EQ and bypass."}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -100,11 +91,9 @@ musicnet-000019 是赋格声部参照，总线 EQ 的效果需要另做处理对
 
 有人以为总线压缩只控峰值，实际上它也改变响度和音色。也有人以为分组越多越专业，结果每条路由都没有明确用途还引入了反馈。判断一条总线是否该存在，就看能不能一句话说清它做什么，以及关掉它是否真的少了什么。说不清又关不掉，往往是路由出了问题。
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，在同一小节上做总线压缩的旁通比较，先匹配响度，再记录音头、安静段和低频的变化。第二，故意让一个声部偏响，观察它是否反复触发全组衰减，然后回到该声部调整，比较两种做法。第三，分别以密度、控峰和泵动为目标各存一版设置，写出三者在启动、释放和衰减量上的差别。
-
-验收标准是：能画出自己工程的路由并说清每条总线的用途；能在匹配响度后可靠地比较旁通与处理；能把单轨问题和全局问题分开处理。做到这三点，总线处理就从追求专业的修饰变成了有明确职责的工具。
+[[glossary:bus]]、[[glossary:compressor]]、[[glossary:eq]]、[[instrument:drum-kit]]
 :::
 
 ::: en
@@ -113,10 +102,6 @@ Bus processing is easily mistaken for a shortcut to a professional mix: put a co
 ```image
 {"src":"assets/images/prod-bus-processing-en.svg","alt":"总线的处理的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Bus Processing: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know that a bus combines several tracks onto one path, and that a compressor is governed by threshold, attack, release and similar controls. You need not memorise a particular bus compressor's settings, but you should hear whether attacks survive and whether quiet passages are lifted. By the end you should be able to: say which tracks feed the bus and how returns are handled; compare bypass and processing at matched loudness; and decide whether a problem is track-specific or global. Revisit [[glossary:bus]], [[glossary:compressor]] and [[glossary:eq]] for terminology.
 
 ## The problem
 
@@ -145,12 +130,6 @@ After stabilising group balance, change one bus parameter at a time. Check attac
 
 Changing one parameter at a time matters more on a bus than on a single track because every change acts on all parts. Too-fast attack shaves the transient; too-slow attack lets it through; release that is too slow leaves the next accent still ducked, while too-fast release makes level bounce. Bus EQ affects a whole frequency range, so a high band some part depends on may be cut too. Logging output compensation keeps comparisons fair. Density, peak control and pumping are three different aims with different settings; do not paste one set onto another.
 
-## Concrete cases
-
-oga-000011 is dense game-music parts without bus compression. Dense parts reveal the glue most clearly: run the same group with and without compression to judge whether density improves. It can be checked by ID.
-
-musicnet-000019 is a fugal-part reference, and bus-EQ effects need a separate comparison because the material carries no before-and-after versions; it cannot support a claim about one EQ setting. groove-000010 is a source drum loop without before-and-after bus processing, a good starting point for building your own comparison. All three are real entries without pre-made processed versions, so the experiment must be done yourself.
-
 ## What to listen for
 
 Compare the same bar of grouped audio, examining accents, bass and the lead, then whether quiet passages are lifted. A timbre change in a single-note example does not establish the detector behaviour of the full bus.
@@ -161,7 +140,7 @@ One bar carries the most information: it shows whether accents and bass still st
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["C4","G4","E4","B4"],"label":"Multi-pitch timbre reference","label_en":"Multi-pitch timbre reference","hint":"There is no bus processor in this block. Route the same tracks through a bus to compare compression, EQ and bypass.","hint_en":"There is no bus processor in this block. Route the same tracks through a bus to compare compression, EQ and bypass."}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

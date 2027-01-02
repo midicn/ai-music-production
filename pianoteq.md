@@ -30,18 +30,15 @@ instances:
 sources:
   - 建模方式、版本分层与扩展乐器，对照厂商公开页面整理。
   - 授权与系统要求（厂商文档）。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-你需要一条 MIDI 钢琴轨、一个能调缓冲的宿主，以及一副能听清弱奏过渡的监听；不需要先懂物理建模，但要能弹出从很弱到很强的同一音。读完应当会做四件事：说清建模与采样在"弱奏跳层"上的差别；判断自己的项目要的是轻量还是近场质感；用一条起点流程完成"力度—踏板—CPU"三项验证；在表格里认出爆音、模型味、空间缺失与授权这几类失败并给出动作。写到的缓冲与参数都是起点：先把这条立住，才不会把"加载快"误当成"录音可用"。
-
 ## 能替你做完什么
 
 给古典钢琴录音做替换或补录，不必找采样库。用 MIDI 重新演一遍旧录音，保留原来的速度与分句。给独奏钢琴 demo 做出可判断的演奏层次。给教学或排练做慢速版本，不改音高。用电钢、竖琴、钢片琴扩展音色做配器色彩。它也能给作曲者当练琴与试奏工具，录音前用它定速度与分句。它也常被用来给视频配乐里的钢琴做快速草稿。在低配笔记本上跑钢琴，不占采样盘。现场用独立版当轻量钢琴。
@@ -58,13 +55,9 @@ source_level: B
 {"src":"assets/images/prod-pianoteq.svg","alt":"Pianoteq 物理建模钢琴的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Pianoteq: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，在 atepp-000195《月光》这类弱奏素材上，把力度从最弱到最强扫同一个音，起点不加混响，听过渡有没有台阶；这是建模最直接的验证。第二步，把琴槌硬度作为起点，往软和硬各动一点，听音头是变钝还是变亮；只动这一个参数。第三步，在 atepp-000369 这类长句上试半踏板，起点踩下一半，听尾音是否比全踩更短、比不踩更长。第四步，在 atepp-001114 这类大幅力度变化的叙事曲上做一次 rubato，起点保持原速框架，只推某一句的速度，听分句是否还自然。第五步，在 giantmidi-003263 这类极弱长音上听高频，起点用默认设置，听是否过于干净；再决定是否加一点空间。第六步，把缓冲作为起点从大往小调，边弹边听有没有爆音；找到稳定工作点。第七步，在独立版里存好现场预设，确认切换场景时音色不变。每步只改一处，改完回听一次。
-
-## 具体案例
-
-库里的四条都能作为核查参照，但都不是 Pianoteq 的工程文件。atepp-001114 是肖邦叙事曲，rubato 与力度变化都大：用它检验演奏层次，起点保持速度框架，只推一句，听分句是否还成立。atepp-000195 是德彪西《月光》，弱奏与踏板层次细：用它检验低力度响应，起点从最弱扫起，听过渡有没有台阶。atepp-000369 是格里格夜曲，长句与半踏板多：用它判断共鸣与衰减是否自然，起点踩下一半听尾音长度。giantmidi-003263 是萨蒂《裸体歌舞》，极弱与长持续音：用它暴露模型在高频上的干净感，起点不加混响，听是否过于干燥。这些曲目提供可听参照，不能替你判断自己机器的 CPU 余量。
 
 ## 怎么听出来
 
@@ -76,7 +69,7 @@ source_level: B
 
 补充两条判断：先在一首短曲上确认力度过渡与缓冲稳定，再决定要不要做正式录音；如果成品要靠近场质感取胜，先与采样库做一次 A/B，再决定用哪一条路线。
 
-## 失败案例与排查
+## 常见故障定位
 
 下面几种情形在建模钢琴里最常见。左列是听到的或遇到的现象，中列是被忽略的环节，右列是可执行的核查动作。
 
@@ -99,10 +92,6 @@ source_level: B
 
 先学麦克风与琴槌参数、半踏板、CPU 与缓冲设置。先在一段 8 小节的古典片段里对比，再读这里的钢琴、数码钢琴、力度三篇。把这三件事当成一条验证链：过渡连续、踏板可控、缓冲稳定，才算真正用起这件乐器。
 
-## 练习与验收标准
-
-验收看动作，不看说法。第一，能说清建模与采样在弱奏跳层上的差别。第二，能扫出一条无台阶的力度线。第三，能说明半踏板与全踏板的听感差别。第四，能找到不爆音的缓冲工作点。第五，能与采样库做一次 A/B 并说出各自适合什么。第六，能在表格八种情形里认出至少三种并给出动作。六项里做到五项，就可以把 Pianoteq 用进自己的编曲或现场；做不到的回到对应那一节。
-
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","B4","C5"],"label":"模型钢琴的一条短句","label_en":"A short line on the modelled piano","hint":"先听弱到强的过渡是否连续，再想采样库会在哪里断层","hint_en":"Hear whether the soft-to-loud transition is continuous, then ask where samples would step"}
 ```
@@ -113,14 +102,9 @@ source_level: B
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-pianoteq-en.svg","alt":"Pianoteq 物理建模钢琴的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Pianoteq: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-You need a MIDI piano track, a host with adjustable buffer and monitors that reveal soft-to-loud transitions; you do not need physical modelling first, but you must be able to play the same note from very soft to very loud. By the end you should be able to say how modelling and sampling differ at soft-velocity steps; judge whether your project wants light weight or close-mic realism; run one starting workflow across dynamics, pedal and CPU; and recognise crackles, the modelled sound, missing space and licence failures in the table and name an action for each. Buffers and parameters below are starting points. Fix that idea first or "loads instantly" will keep being mistaken for "ready to record".
 
 ## What it finishes for you
 
@@ -134,13 +118,9 @@ Physical modelling: strings, hammers, soundboard and pedals are each a model, an
 
 The key of this structure is "computed in real time": level and timbre come from parameters rather than sample layers, so the dynamic transition is continuous, but CPU is a standing cost. Take hammer hardness and microphone position as starting points, confirm the soft-to-loud transition first, then decide whether to touch resonance; half-pedalling is where the division from sample libraries is clearest, so check it on its own.
 
-## Executable steps
+## Walkthrough
 
 First, on a soft passage like Debussy's Clair de lune in atepp-000195, sweep one note from softest to loudest with no reverb at a starting point and hear whether steps appear; this is the most direct check of modelling. Second, take hammer hardness as a starting point and move it slightly softer and harder, hearing whether the attack dulls or brightens; change only that parameter. Third, try half-pedalling on a long line like atepp-000369, pressing halfway as a starting point and hearing whether the tail is shorter than full pedal and longer than none. Fourth, take a rubato pass on a Ballade with wide dynamics like atepp-001114, keeping the original tempo frame as a starting point and pushing only one phrase. Fifth, listen to the top end on an extremely soft long tone like Satie's Gymnopédie in giantmidi-003263 with default settings and hear whether it sounds too clean before adding space. Sixth, move the buffer from large to small as a starting point while playing and listening for crackles, and find a stable working point. Seventh, save live presets in the standalone build and confirm the tone holds across scene changes. Change one thing at a time and play back after each.
-
-## Concrete cases
-
-All four references work as checks, but none is a Pianoteq project. atepp-001114 is a Chopin Ballade with wide rubato and dynamics: use it for playing levels, keeping the tempo frame and pushing one phrase to see whether the phrasing holds. atepp-000195 is Clair de lune with fine soft dynamics and pedalling: use it for low-velocity response, starting from the softest and hearing for steps. atepp-000369 is a Grieg nocturne with long lines and half-pedalling: use it to judge natural resonance and decay, pressing halfway and hearing the tail. giantmidi-003263 is Satie's Gymnopédie with extreme softness and long tones: use it to expose the model's clean top end with no reverb at a starting point. These tracks provide playable references; they cannot measure your own CPU headroom.
 
 ## What to listen for
 
@@ -150,7 +130,7 @@ Place the check at three listening points. First the transition: play one note f
 
 CPU comes first: high polyphony with resonance and half-pedalling is expensive, and small buffers crackle. The tone is clean, and close detail differs from a studio sample piano, so a solo comparison reveals the model. There is no real hall in the box, so reverb must be added; ready-made close, mid and far microphones require Standard or Pro. Additional instruments are sold separately, and a full set is a large collection to manage. Licences are account-bound with restricted resale and transfer. Major upgrades are paid, and old project settings need re-dialling. Fast repeated notes and extreme fortissimos are less natural than a mature sample library. The standalone build manages sessions differently from a DAW, so live presets must be saved in advance. Two more: confirm continuous dynamics and a stable buffer on a short piece before a formal recording, and if the finished piece depends on close-mic texture, A/B against a sample library before choosing a route.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 These are the detours most common with a modelled piano. The left column is what you hear or meet, the middle the overlooked link, the right an action you can take.
 
@@ -172,10 +152,6 @@ For sample-piano texture, use a Kontakt piano library or Keyscape; for a stage e
 ## First three things
 
 Learn microphone and hammer settings, half-pedalling, and CPU with buffer size. Then read the site's piano, digital piano, and velocity entries. Treat these three as one verification chain: continuous transition, controllable pedal and stable buffer.
-
-## Practice and acceptance criteria
-
-Judge actions, not claims. One: say how modelling and sampling differ at soft-velocity steps. Two: sweep a step-free dynamic line. Three: describe the audible difference between half and full pedal. Four: find a buffer point with no crackles. Five: A/B against a sample library and say what each suits. Six: recognise at least three of the eight situations in the table and give an action for each. Manage five of the six and Pianoteq is ready for arranging or live use; revisit the relevant section for the rest.
 
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","B4","C5"],"label":"模型钢琴的一条短句","label_en":"A short line on the modelled piano","hint":"先听弱到强的过渡是否连续，再想采样库会在哪里断层","hint_en":"Hear whether the soft-to-loud transition is continuous, then ask where samples would step"}

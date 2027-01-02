@@ -22,19 +22,16 @@ instances:
 sources:
   - Curtis Roads, The Computer Music Tutorial.
   - Udo Zölzer, DAFX.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 噪声在合成器里为什么和振荡器并列？它没有音高，似乎只能做沙沙声，可鼓组、气声、风声与电影纹理都离不开它。原因不在音高，而在它提供了振荡器给不了的频谱原料。
-
-## 读者前提与学习目标：是什么与为什么
-
-读者需要知道滤波器可以让某些频率通过、包络描述音量随时间的形状，理解频谱是能量按频率的分布即可，不必先学随机过程。这里的「是什么」是白、粉红、棕三类噪声的频谱斜率，以及它们经滤波与包络塑造后的用途；「为什么」要单独学，因为「噪声」在混音里常被当成要去掉的杂质，但在声音设计里它是鼓、气声与纹理的原料，搞不清颜色就会把需要的能量滤掉。读完应能回答：噪声是什么、为什么它能当原料、怎么听出来颜色与滤波的差别、哪里容易错。四问答完，才知道该选哪种噪声。
 
 ## 难在哪
 
@@ -64,15 +61,11 @@ source_level: B
 {"src":"assets/images/prod-noise-sources.svg","alt":"噪声源的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Noise Sources: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 先只开噪声源，把输出电平固定，分别选白、粉红与棕噪声，在相同感知响度下比较明暗。再加一个带通，把中心频率从低到高缓慢扫动，记下音高感开始出现的位置。然后固定滤波，把包络从极短逐步延长，比较「嚓」与「呼」的分界。接着把共振提高，确认音高感随共振增强，而不是随噪声本身变化。最后把噪声叠到一段鼓上，从很小的量开始加，找出擦击感刚好出现的比例。每一步都只改一个参数，并写下一句可核对的听感描述。
 
-## 具体案例
-
-库里的 oga-000009 提供海滩场景的配器参考，但海浪音色及其频谱取决于渲染音源，不能据此断定合成结构。oga-000014 可比较鼓点的有调与噪声成分，具体合成结构仍需查看所用音源。oga-000098 的海浪、掌声等 GM 音色可作纹理参考，不等同于原场景音效录音。听这些例子时把注意力放在明暗、衰减与是否带音高感上，具体频谱以实际音源为准，这里只示范观察角度。
-
-## 失败案例与排查
+## 常见故障定位
 
 按听感回查，先定颜色，再看滤波与包络。
 
@@ -83,10 +76,6 @@ source_level: B
 | 出现意外的音高 | 滤波共振过强 | 共振量 | 降低共振或移动中心频率 |
 | 中频被糊住 | 噪声量过大 | 叠加比例 | 从更小量开始加 |
 | 短声变成长气流 | 包络衰减过长 | 衰减时间 | 缩短包络 |
-
-## 练习与验收标准：怎么听出来、哪里容易错
-
-练习从盲听开始：在相同响度下放白、粉红、棕三种噪声，说出各是哪种，再核对设置。第二步是共振测试：缓慢扫动带通中心频率，指出音高感出现的位置，并说明它来自共振而非基频。验收标准写具体：能说出三种噪声每倍频程的功率变化方向，能解释为什么实际噪声必须带限，能说明颜色与形状是两个独立变量。哪里容易错，就错在把共振当基频、把噪声当纯特效、把远近只归于滤波；这三点说清，本条即达标。
 
 ## 相关条目
 
@@ -124,17 +113,9 @@ In a synthesizer, enable only the noise source and sweep a band-pass at stable o
 {"type": "instrument","drum":"42","synth":"perc","phrase":["42","42","38","42"],"label":"Short hat and snare sounds","label_en":"Short hat and snare sounds","hint":"Compare hat and snare decay and brightness. Rebuild them with white noise, filtering and an envelope in a synth to test those parameters.","hint_en":"Compare hat and snare decay and brightness. Rebuild them with white noise, filtering and an envelope in a synth to test those parameters."}
 ```
 
-## Easy to get wrong
-
-That noise is useless because it has no pitch; that it is only a special effect, when it is in every kit and breath; that more noise means power, when excess smears the midrange. Another mistake is treating the resonance-induced pitch impression as a fundamental in the noise: it comes from the filter's resonant peak. Attributing near and far entirely to high-pass or low-pass is also wrong — level, reverb and context all participate. Finally, ideal unband-limited noise does not exist in practice; every implementation must set limits.
-
-## Executable steps
+## Walkthrough
 
 Enable only the noise source, fix the output level, and compare white, pink and brown at similar perceived loudness. Add a band-pass and sweep its centre from low to high slowly, noting where a pitch impression appears. Fix the filter and extend the envelope from very short to long, finding the boundary between "ch" and "hoo". Raise resonance and confirm the pitch impression grows with it rather than with the noise itself. Finally layer the noise under a drum passage, starting very quietly, and find the ratio where scrape becomes just audible. Change one parameter per step and write one checkable listening sentence.
-
-## A concrete case
-
-In the library, oga-000009 offers beach-scene orchestration, but seashore timbre and spectrum depend on the rendering source, so no synthesis structure can be claimed. oga-000014 allows comparison of pitched and noise-like drum components, with the actual source still needing inspection. oga-000098's seashore and applause GM patches offer texture references, not original scene recordings. Focus on brightness, decay and whether a pitch impression appears; verify the spectrum against the actual source. These entries only model the approach.
 
 ## Failure cases and checks
 
@@ -152,7 +133,7 @@ Work back by symptom: colour first, filtering and envelope second.
 
 Start blind: play white, pink and brown noise at equal loudness, name each, then check the setting. Next, resonance test: sweep a band-pass centre slowly, name where the pitch impression appears, and say it comes from resonance rather than a fundamental. Acceptance is concrete: you can state the power-change direction per octave for all three colours, explain why real noise must be band-limited, and say why colour and shape are independent variables. The places to go wrong are treating resonance as a fundamental, noise as pure effect, and distance as filtering alone. Get those three right and this entry is learned.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:timbre]], [[glossary:eq]], [[instrument:drum-kit]], [[period:modern]].
 :::

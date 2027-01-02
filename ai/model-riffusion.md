@@ -29,25 +29,22 @@ instances:
 sources:
   - https://github.com/riffusion/riffusion-hobby
   - https://riffusion.com/
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-前提：你能读开源仓库的 README 并区分早期 riffusion-hobby 与后续在线产品，能导出音频并检查首尾接缝；不需要先跑通模型。学完后你应该能写清仓库版本与模型权重，保存提示和采样参数，用固定音符参照检查频谱重建伪影、瞬态与循环接缝，并把在线产品的能力另按其当前文档核验。本页把官方声明、编辑实测与编辑推断分开写：代码许可与项目范围来自仓库，接缝核对是可复算的操作，产品对照是推断，均按核验日 2026-11-29 记录，不写永久承诺。
-
 ## 用武之地
 
 Riffusion 这个名称曾用于频谱图扩散生成音频的开源项目，也被用于后续在线音乐产品。讨论模型结构前，应先写清仓库或服务版本。早期 riffusion-hobby 适合研究文本、频谱与音频转换，不能据此推断当前在线产品只能生成短循环。
 
 早期开源项目以文本条件生成频谱表示，再把它转换为音频。使用时保存仓库版本、模型权重、提示和采样参数；生成出来的声音是否能循环，需要另查首尾。后续在线产品的输入、分轨和导出能力应另按其当前文档核验，不能从旧模型结构直接推断。
 
-## 可执行步骤
+## 上手操作
 
 1. 定版本：写明用 riffusion-hobby 还是在线产品，记录仓库版本、权重与核验日。
 2. 查许可：早期代码为 MIT，模型权重许可与后续在线条款分别核对。
@@ -63,22 +60,7 @@ Riffusion 这个名称曾用于频谱图扩散生成音频的开源项目，也�
 {"src":"assets/images/model-family-tree.svg","alt":"云端闭源、开放权重和本地部署三条路线按输入、控制、交付、成本、隐私和适用场景并列比较，底部提示易变事实须核验。","alt_en":"Closed cloud, open-weight and local routes are compared across input, control, delivery, cost, privacy and fit, with a reminder to verify volatile facts.","caption":"自绘示意图：选型先分路线，再比模型名字。","caption_en":"Original diagram: choose a route before comparing model names.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例：一次频谱对照
-
-用一段固定音符的贝斯乐句作参照，对同一文本提示跑两组采样参数。A 组瞬态清楚但首尾有咔哒声，B 组织体更糊却没有明显接缝；把两组都放进工程对齐速度后，A 组修掉首尾即可用，B 组因瞬态丢失被弃。判断只针对这组模型与参数，不推广成整个产品的音质结论。下面这条固定音符乐句只作流程对照，没有经过 Riffusion 的频谱生成或还原。
-
-| 检查项 | A 组 | B 组 |
-|---|---|---|
-| 瞬态 | 清楚 | 丢失 |
-| 首尾接缝 | 有咔哒声 | 无明显接缝 |
-| 织体 | 偏干 | 偏糊 |
-| 工程对齐 | 可用 | 弃用 |
-
-```audiolab
-{"type":"instrument","gm":"Electric Bass (finger)","synth":"plucked","phrase":["E2","E2","G2","A2","E2","D2","E2","G2"],"label":"短贝斯乐句","label_en":"Short bass phrase","hint":"这是固定音符的循环素材参照，没有经过 Riffusion 的频谱生成或还原流程。","hint_en":"This fixed-note bass phrase is a loop reference, not output from Riffusion spectrogram generation or reconstruction."}
-```
-
-## 失败案例与排查
+## 常见故障定位
 
 - 把早期项目当在线产品：讨论结构前先写清仓库或服务版本，不跨代推断能力。
 - 把频谱重建伪影写成产品特性：金属声、模糊与瞬态丢失只对当前模型与参数成立，不写成整个产品的恒定属性。
@@ -87,9 +69,9 @@ Riffusion 这个名称曾用于频谱图扩散生成音频的开源项目，也�
 - 许可混用：早期代码与模型许可、后续在线服务条款分别核对，先确定用的是哪一个项目。
 - 把平台许可当著作权：检查生成文件的下载、修改与再分发条件；平台许可不等于著作权，也不等于不侵权。
 
-## 练习与验收标准
-
-用三段 C1 曲目各做一次流程对照，交付版本记录、参数表、伪影与接缝记录表、工程对齐测试表。验收标准是：写明仓库版本、权重与采样参数；三组实例各有具体检查理由；伪影与瞬态标到时间点；首尾接缝单独试听；候选放进工程后核对速度与调性；许可按具体项目与核验日记录；结论只针对当前模型与参数，不写跨代排名。做到这些，你比较的是可复现的流程，而不是一个名称跨代的模糊印象。
+```audiolab
+{"type":"instrument","gm":"Electric Bass (finger)","synth":"plucked","phrase":["E2","E2","G2","A2","E2","D2","E2","G2"],"label":"短贝斯乐句","label_en":"Short bass phrase","hint":"这是固定音符的循环素材参照，没有经过 Riffusion 的频谱生成或还原流程。","hint_en":"This fixed-note bass phrase is a loop reference, not output from Riffusion spectrogram generation or reconstruction."}
+```
 
 ## 相关条目
 
@@ -97,17 +79,13 @@ Riffusion 这个名称曾用于频谱图扩散生成音频的开源项目，也�
 :::
 
 ::: en
-## Prerequisites and learning goals
-
-You can read an open-source repository README and tell the early riffusion-hobby project from later online products, and you can export audio and inspect loop boundaries; you do not need to have run the model. By the end you should be able to state the repository version and model weights, save prompts and sampling settings, use a fixed-note reference to check reconstruction artifacts, transients and loop seams, and verify online-product abilities against their current documentation. Official claims, editorial tests and editorial inferences are written separately: code licences and project scope come from the repository, seam checks are reproducible operations, and product comparisons are inferences, all dated 2026-11-02 with no permanent commitments.
-
 ## Where it earns its place
 
 Riffusion has named both an open-source spectrogram-diffusion audio project and later online music products. Identify the repository or service version before describing architecture. The earlier riffusion-hobby project is useful for studying text, spectrograms and audio conversion; it does not establish that a current online product is limited to short loops.
 
 The earlier open-source project generates a spectrogram representation from text conditioning and converts it to audio. Preserve repository version, weights, prompt and sampling settings; test loop boundaries separately. Inputs, stems and exports of later online products need their current documentation rather than inference from the old model architecture.
 
-## Executable steps
+## Walkthrough
 
 1. Set the version: state riffusion-hobby or an online product and record repository version, weights and verification date.
 2. Check licences: the early code is MIT while model-weight licences and later online terms are checked separately.
@@ -138,7 +116,7 @@ Use a fixed-note bass phrase as a reference and run two sampling settings for th
 {"type":"instrument","gm":"Electric Bass (finger)","synth":"plucked","phrase":["E2","E2","G2","A2","E2","D2","E2","G2"],"label":"Short bass phrase","label_en":"Short bass phrase","hint":"This fixed-note bass phrase is a loop reference, not output from Riffusion spectrogram generation or reconstruction.","hint_en":"This fixed-note bass phrase is a loop reference, not output from Riffusion spectrogram generation or reconstruction."}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - Early project mistaken for an online product: state the repository or service version before describing architecture and do not infer abilities across generations.
 - Reconstruction artifacts written as product properties: metallic tone, blur and lost transients apply only to the current model and parameters, not to the whole product.
@@ -147,11 +125,7 @@ Use a fixed-note bass phrase as a reference and run two sampling settings for th
 - Licences mixed together: check early code and model licences separately from later online-service terms, and identify the actual project first.
 - Platform licence mistaken for copyright: check download, modification and redistribution conditions; a platform licence is not copyright and does not establish non-infringement.
 
-## Exercise and acceptance criteria
-
-Run one process comparison on each of the three C1 tracks. Submit version records, parameter tables, artifact and seam logs, and session-alignment tests. Pass when repository version, weights and sampling settings are written down; each of the three instances has a concrete reason; artifacts and transients carry time points; loop seams are auditioned separately; candidates are checked for tempo and key in a session; licences are recorded per project with a verification date; and the conclusion applies only to the current model and settings rather than a cross-generation ranking. Then you are comparing a reproducible process, not a vague impression across a name that spans generations.
-
-## Related entries
+### Related entries
 
 See also: [[glossary:sampler]], [[glossary:tempo]], [[instrument:electronic-drums]].
 :::

@@ -22,21 +22,18 @@ instances: []
 sources:
   - https://elevenlabs.io/docs/overview/capabilities/music
   - https://elevenlabs.io/
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页介绍 ElevenLabs 音乐与接口，证据来自官方文档、产品页与可复算的调用核对；普通曲库回放不是服务输出，不能测评实际音质、生成时长或接口行为，故用清单与自绘图而非曲目试听。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 用一句描述生成音效：脚步、开门、爆炸、环境底噪；也能给视频做配音与多语种替换，或用一段短描述出十几秒的音乐垫。它是一个接口化的声音服务，音乐只是其中一项，不是主战场。本页核对官方文档与条款，不用任何现成曲库回放冒充服务输出。
-
-## 读者前提与学习目标
-
-前提：你能写清楚一句物件与动作的描述，有一个可提交文本和短参考音频的账号，并且知道目标素材将用在哪里。学完你应能做到四件事：写出可复用的音效描述；判断一条音效能否直接铺进时间线；克隆声音前走完授权核对；发现音乐垫开始循环时知道换工具。
 
 ## 定位与能力边界
 
@@ -53,7 +50,7 @@ source_level: B
 
 输入是文本；配音与克隆需要参考音频或已授权的声音。输出是音频文件，音效与人声可单独导出，音乐通常没有分轨。批量调用按字符或时长计量。要确认的问题包括：当前订阅的商用范围、克隆声音的授权与验证流程、生成音效能否作为音效库再分发、训练数据来源的官方说明。价格按订阅与用量分，具体数字与地区可用性以官方页面为准。
 
-## 可执行步骤
+## 上手操作
 
 1. 写描述：物件加动作加环境，例如木门在潮湿房间里缓慢打开，而不是门声。
 2. 定用途：先写清这条素材进哪条时间线、要不要循环、要不要给第三方。
@@ -68,18 +65,7 @@ source_level: B
 {"src":"assets/images/vocaloid-family-map.svg","alt":"语音驱动克隆、歌声库角色和通用文本到歌声三列分别比较输入、可控性、署名、风险与适用场景，底部提示混用路线也要分别记录授权。","alt_en":"Speech-driven cloning, voicebank characters and general text-to-singing are compared by input, control, credit, risk and fit, with a note to record rights for every route used.","caption":"自绘示意图：先看输入是什么，再决定用哪条歌声路线。","caption_en":"Original diagram: identify the input before choosing a voice-synthesis route.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例：给一分钟短片补一批音效
-
-一个一分钟短片需要脚步、开门、爆炸和房间底噪四类音效。每类写一句具体描述，各生成两条，按整体响度对齐后试听。脚步两条都可用；开门的一条尾音被切，铺在有画面延续的位置会听到断口，换另一条；爆炸可用；房间底噪循环时听到接缝，改从长素材中截取而非直接循环。四条素材各记录描述、套餐、生成日和授权状态，再导出进 DAW。
-
-| 素材 | 描述要点 | 结果 | 判定 |
-|---|---|---|---|
-| 脚步 | 碎石路、匀速、由远及近 | 两条可用 | 留用 |
-| 开门 | 木门、潮湿房间、缓慢 | 一条尾音截断 | 换另一条 |
-| 爆炸 | 远处、低频为主、短混响 | 可用 | 留用 |
-| 房间底噪 | 空房间、空调、低电平 | 循环有接缝 | 改截取 |
-
-## 失败案例与排查
+## 常见故障定位
 
 - 音乐超过十几秒开始重复，写主歌副歌也没结构：要求一分钟以上找出循环点，需要成段音乐就换 Stable Audio。
 - 音效尾音被截、循环听到接缝：换一条生成，或把素材铺在不需要延续的位置，不靠淡入淡出硬补。
@@ -87,10 +73,6 @@ source_level: B
 - 克隆声音未经授权：技术上做得出也不能用，这是条款问题；停用时记录并删除相关素材。
 - 小语种与方言带口音、专业术语读错：把术语写成同音替代表，或改由母语者录制。
 - 额度用尽请求被拒：批量任务预留余量，按字符与时长分别估算，不要只算成功请求。
-
-## 练习与验收标准
-
-选一条三十秒短片，写四类音效的具体描述，每类生成两条，按上面六步完成筛选与授权核对。交付八条原文件、一份描述与套餐记录、一张对照表和一段结论。验收标准是：描述含物件与动作；每条素材写明用途与是否循环；试听前已对齐整体响度；尾音与接缝逐条判断；克隆声音有同意范围与日期；计量余量写明估算方法；价格、商用范围与隐私状态写明核验日 2026-11-29，不作永久承诺。做到这些，你比较的是素材是否可用，而不是对服务名的印象。
 
 ## 版本、许可与替代
 
@@ -103,10 +85,6 @@ source_level: B
 
 ::: en
 Generate a sound effect from one description: footsteps, a door, an explosion, room tone. It also dubs video into other languages and produces short musical beds from a brief. It is an API-shaped audio service where music is one item, not the main event. This page checks official documentation and terms, and never presents library playback as service output.
-
-## Prerequisites and learning goals
-
-You need to write a concrete object-plus-action description, hold an account that accepts text and a short reference clip, and know where the material will be used. By the end you should be able to write reusable effect descriptions; judge whether an effect drops straight onto a timeline; complete the consent check before cloning a voice; and recognise when a musical bed starts looping and switch tools.
 
 ## Position and capability boundary
 
@@ -123,7 +101,7 @@ You need to write a concrete object-plus-action description, hold an account tha
 
 Input is text; dubbing and cloning need reference audio or a consented voice. Output is audio files, with effects and voice exportable separately and music usually without stems. Batch calls are metered by characters or duration. Questions to confirm include the commercial scope of your subscription, the consent and verification flow for cloned voices, whether generated effects may be redistributed as a library, and the official statement on training data. Pricing is by subscription and usage; figures and regional availability follow the official pages.
 
-## Executable steps
+## Walkthrough
 
 1. Write the description: object plus action plus environment, such as a wooden door opening slowly in a damp room, not simply door sound.
 2. Fix the use: state which timeline the asset enters, whether it loops and whether a third party receives it.
@@ -149,7 +127,7 @@ A one-minute short film needs footsteps, a door, an explosion and room tone. Wri
 | Explosion | Distant, low-heavy, short reverb | Usable | Keep |
 | Room tone | Empty room, air conditioning, low level | Loop seam | Cut a passage |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - Music repeats after a dozen seconds and verse-chorus prompts do not create structure: request over a minute to find the loop point, and switch to Stable Audio for longer music.
 - Effect tails are cut and loops click: generate another take or place the asset where continuation is unnecessary; do not patch with fades.
@@ -158,15 +136,11 @@ A one-minute short film needs footsteps, a door, an explosion and room tone. Wri
 - Minority languages and dialects carry accents and technical terms are misread: write a homophone substitute or use a native speaker.
 - Quota rejection: leave headroom for batches, estimate by characters and duration separately, and do not count only successful calls.
 
-## Exercise and acceptance criteria
-
-Take a thirty-second short film, write concrete descriptions for four effect categories, generate two takes each, and complete filtering and consent checks through the six steps. Submit eight original files, a description and plan record, a comparison table and a conclusion. Pass when descriptions contain object and action; every asset states its use and loop status; loudness is aligned before listening; tails and seams are judged take by take; cloned voices carry consent scope and date; headroom estimation is written down; and price, commercial scope and privacy state carry the verification date 2026-11-28 with no permanent promise. Then you are judging whether an asset works, not the reputation of a service name.
-
 ## Version, licence and alternatives
 
 Evidence key: official statements here are limited to current official documentation and product pages, editorial inferences are advice only, and no fresh hands-on test of the current version is claimed; price, licence and privacy states were verified on 2026-11-28. A platform licence is not copyright ownership and not a guarantee of non-infringement; redistribution of generated effects as a library must be checked against the subscription terms separately. Alternatives: [Stable Audio](../model-stable-audio/) for longer music; [ACE Studio](../model-ace-studio/) for syllable-level vocal control; and [how to read a model card](../model-cards/) for a gate-based route comparison. This tool fits work where sound assets must be fast and batchable.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:sync-license]], [[instrument:voice]], [[glossary:reverb]].
 :::

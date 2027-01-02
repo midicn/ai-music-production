@@ -19,11 +19,12 @@ instances:
 sources:
   - https://arxiv.org/abs/1706.03825
   - https://huggingface.co/docs/diffusers/main/en/using-diffusers/conditional_image_generation
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -33,15 +34,11 @@ source_level: B
 
 先确认当前模型是否支持负面条件；在普通提示里写"不带鼓"不等于调用独立的负面条件通道。效果应通过同一任务的对照生成来检查，不能保证加了排除项就一定生效。本页的 C1 曲目只用于流程对照，不是 AI 模型输出，也不能证明排除电子鼓机或人声成功。
 
-## 读者前提与学习目标
-
-前提：你能登录一个生成平台，找到它是否有独立排除字段，并能固定随机条件或保留多次输出。学完后你应能做到四件事：分清普通描述与独立负面通道；先写正向目标再列排除项；一次只改一项并保留前后输出；在没有排除功能时用正向编制与筛选完成控制。
-
 ## 机制：正向描述与排除项
 
 先把目标写成明确的正向描述，再列当前界面支持的排除项。一次改变一项，避免把音色、配器和空间要求同时混在一起。保留修改前后的提示与输出，检查排除鼓组时是否也损失了想保留的打击质感；不需要给所有模型规定固定的排除项数量。
 
-## 可执行步骤
+## 上手操作
 
 1. 查能力：确认平台是否有独立排除字段；没有就把它记为普通文本描述，不假设负面通道存在。
 2. 写正向：先把目标写成明确的正向描述，例如编制与风格。
@@ -58,25 +55,13 @@ source_level: B
 
 排除项失效时按输入、约束、模型、随机四层排查：先确认输入有效，再查排除项是否与正面词冲突，再核对模型是否支持负面条件，最后用固定随机条件做对照。
 
-## 具体案例：一次对照
-
-在 C1 曲目 abcmisc-000000 的正向描述上做对照，只改"有无排除项"这一件事，其余参数保持不动。下表是教学用的记录模板，结论以本人对照结果为准。
-
-| 轮次 | 正向描述 | 排除项 | 观察点 |
-|---|---|---|---|
-| 1 | 保持相同 | 无 | 记录基线编制 |
-| 2 | 保持相同 | 只排除鼓组 | 鼓组是否减少，旋律是否受损 |
-| 3 | 保持相同 | 只排除人声 | 人声是否减少，伴奏是否受损 |
-
-若第 2、3 轮都出现其他声部受损，说明排除项不精确或模型不支持，应改用正向编制与筛选，而不是继续加强否定句。
-
 ## 听辨素材
 
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5","G4","E4","C4","G3"],"label":"单件乐器参照","label_en":"Single-instrument reference","hint":"这里只播放预设乐器，没有运行正向或反向提示。排除条件是否有效需要比较生成器的真实输出。","hint_en":"This plays a preset instrument without running positive or negative prompts. Evaluate exclusions using actual generator outputs."}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 - 把"不要鼓组"写进普通描述就当排除项：先确认平台是否有独立的负面条件字段，普通文字里写否定不等于启用该通道。
 - 一次改动多个条件：把配器、音色、空间一起改，无法判断是哪一项起了作用，回到一次只改一件事。
@@ -84,10 +69,6 @@ source_level: B
 - 随机条件未固定就下结论：多生成几条再比较；只凭一条输出判断排除是否生效并不可靠。
 - 用现成 MIDI 证明排除成功：这些曲目并非用负面提示生成，只能作流程对照，不能当模型能力证据。
 - 平台不支持负面条件却反复试：改用正向描述（如独奏钢琴、无人声）并筛选候选，必要时编辑或分轨，同时核对素材权利。
-
-## 练习与验收标准
-
-选一个目标编制，先写清正向描述，再在支持排除项的平台上做"有无排除项"的对照，一次只改一项并保留前后输出。验收标准是：先确认了平台能力并如实记录；正向描述在两次生成中完全一致；只改一个排除项；记录了目标是否下降与其他声部是否受损；随机不可固定时用多条样本比较；无负面条件时改用正向编制与筛选并核对权利。把提示、输出与判定放在一起，交给另一位读者只凭记录复述你的结论；若对方需要追问哪一项起了作用，就说明对照还不够干净。
 
 ## 相关条目
 
@@ -101,15 +82,11 @@ Some generators offer a separate exclusion or negative-prompt field; others acce
 
 Confirm what the current model supports. Writing no drums in a normal prompt is not the same as using a dedicated negative-conditioning channel. Test controlled generations rather than assuming exclusions must work. The C1 tracks here are workflow comparisons, not AI model outputs, and cannot demonstrate successful exclusion of drum machines or vocals.
 
-## Prerequisites and learning goals
-
-You can log into a generation platform, find out whether it has a separate exclusion field, and either fix the random condition or keep several outputs. By the end you should be able to tell ordinary description from a dedicated negative channel; write a positive target before listing exclusions; change one item at a time with before-and-after outputs; and fall back to positive instrumentation and filtering when no exclusion feature exists.
-
 ## The mechanism: positive targets and exclusions
 
 Start with a clear positive target, then use exclusions supported by the interface. Change one condition at a time rather than mixing timbre, instrumentation and space at once. Keep prompts and outputs before and after, checking whether removing drums also removes a wanted percussive texture. One fixed exclusion count does not suit every model.
 
-## Executable steps
+## Walkthrough
 
 1. Check capability: confirm whether the platform has a separate exclusion field; if not, record it as ordinary text and do not assume a negative channel exists.
 2. Write positive: state the target clearly first, for example ensemble and style.
@@ -153,11 +130,7 @@ If rounds two and three both damage other parts, the exclusion is imprecise or t
 - Existing MIDI was used to prove a successful exclusion: those tracks were not generated with negative prompts and can only serve as workflow comparisons, not capability evidence.
 - The platform has no negative feature but attempts continue: use a positive arrangement such as solo piano or no vocals, reject unsuitable candidates, and verify asset permissions where editing or separation is needed.
 
-## Exercise and acceptance criteria
-
-Pick a target ensemble, write the positive description first, then run a with-and-without-exclusion comparison on a platform that supports exclusions, changing one item at a time and keeping both outputs. Criteria: capability was confirmed and recorded honestly; the positive description is identical in both runs; only one exclusion changed; the record notes whether the target decreased and whether other parts suffered; several samples were compared where randomness could not be fixed; and without a negative feature a positive arrangement plus filtering was used with permissions checked. Keep prompts, outputs and the verdict together, and ask another reader to restate your conclusion from the record alone; if they must ask which item had the effect, the comparison is not clean enough.
-
-## Related entries
+### Related entries
 
 See also: [[glossary:timbre]], [[glossary:tempo]], [[glossary:daw]].
 :::

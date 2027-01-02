@@ -21,18 +21,15 @@ instances:
 sources:
   - 工程快照、分支与命名规则——依据来自软件工程版本管理惯例与 DAW 文档。
   - 交付版本的响度与文件归档做法，对照母带与交付规范惯例整理。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能另存工程文件、给文件写名称，也能把两份音频导入同一工程做 A/B 对照。不需要先学软件工程，但要先接受一个前提：版本管理不是给文件改个名字，而是让每一次重要改动都能回去，也能说清改了什么。读完你应该能说清版本作为快照包含什么、为什么只追加不覆盖、关键节点该在什么时候存、保留几个版本合适，并能用可核查的对照比较两个版本。你还要知道，这里的主题演示只提供同一旋律的两种演奏素材，不能代替工程文件层面的快照管理。
-
 ## 要解决的事
 
 改坏了想回到昨天，覆盖保存却已经来不及。最终版、最终版二、最终版二改，最后连自己都不知道哪一版能交。
@@ -71,7 +68,7 @@ source_level: B
 {"src":"assets/images/prod-session-versioning.svg","alt":"工程版本管理的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Session Versioning: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 定义命名规则：日期、序号与一句变更说明，让每个快照不用打开就能判断是否目标版本。
 2. 在重要动作之前另存新文件，尤其是录音与混音之前，以及每天结束前存一个可交付版。
@@ -80,15 +77,7 @@ source_level: B
 5. 在工程说明里写清这一版改了速度、音色还是结构，让变更说明可检索。
 6. 用同一主题的两个版本做 A/B 对照，判断哪一版能交，并把结论限定在这两个版本。
 
-## 具体案例
-
-场景一：混音改坏了想回到昨天。若混音前存过快照，直接打开那一版；若没有，只能靠记忆重建。做法是把重要混音之前的快照变成纪律，而不是临时决定。
-
-场景二：同一作品的两份演奏。用两份文件练命名与 A/B 对照，把速度、力度与混响差别写进变更说明，而不是只标"最终版"。
-
-场景三：想试一个激进的编曲想法。在主线之外开分支试验，确认好再合并回来；不确认就丢弃，不污染主线版本序列。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 遇到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -101,23 +90,12 @@ source_level: B
 
 排查顺序是：先确认关键节点有没有快照，再看命名是否传递信息，然后核对快照内容是否完整，最后才做 A/B 判断。没有快照时，任何版本比较都无从谈起，必须先补上保存纪律。
 
-## 练习与验收标准
-
-练习一：为一份工程建立命名规则，写下日期、序号与一句变更说明三个字段。验收标准是你能不看内容就说出某一版改了什么。
-
-练习二：在混音前后各存一版，并故意改坏一版再回退。验收标准是你能回到混音前的状态，且快照里素材与插件状态齐全。
-
-练习三：用同一主题的两个演奏版本做 A/B 对照，把速度、力度与混响差别写成变更说明。验收标准是你能说明哪一版更好及理由，并把结论限定在这两个版本。
-
-完成这三步后，面对重要改动你应该先存快照、再动手、最后用 A/B 对照决定去留。如果第一反应是直接覆盖保存，回到排查表从关键节点有没有快照那一行重新开始。
-
 ## 相关条目
 
 进一步对照：[[glossary:daw]]、[[glossary:stems]]、[[glossary:lufs]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-session-versioning-en.svg","alt":"工程版本管理的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Session Versioning: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -154,12 +132,6 @@ Compare two performances of the same work and hear differences in tempo, dynamic
 
 Hear tempo and touch change across performances. A version is not just a filename; it records the choices of that moment in tempo, dynamics, reverb and balance. The example supplies two performances of one melody for A/B practice and cannot replace snapshot management at the project level — audio comparison tells you which sounds better, but returning to a version needs a complete project snapshot.
 
-## Easy to get wrong
-
-Versioning is not cloud backup. Backup prevents loss, versions prevent damage. More files are not safer either; unnamed copies only add confusion.
-
-Treating versioning as cloud backup means discovering after a bad edit that the backup holds the same overwritten file; backup solves loss, versions solve damage, and they complement rather than replace each other. Assuming more files are safer leaves a pile of unnamed copies with no way to tell which is usable, adding confusion. A related mistake is treating the version number as a quality label: a higher number does not mean better, only later. Which version is deliverable is decided by the change note and A/B comparison, not by the digit in the name.
-
 ## Actionable steps
 
 1. Define a naming rule with date, number and one line of change so each snapshot is identifiable without opening it.
@@ -168,14 +140,6 @@ Treating versioning as cloud backup means discovering after a bad edit that the 
 4. Keep three to five recent versions and archive older ones to cold storage rather than piling them in the working folder.
 5. Write in the session note whether tempo, sounds or structure changed, keeping the change note searchable.
 6. A/B two versions of the same theme to decide which is deliverable, and limit the conclusion to those two versions.
-
-## A concrete case
-
-Case one: a mix went wrong and you want yesterday back. If a snapshot was saved before mixing, open it directly; if not, rebuild from memory. Make saving before important mixes a discipline rather than a decision made on the spot.
-
-Case two: two performances of the same work. Use them to practise naming and A/B comparison, writing tempo, dynamics and reverb differences into the change note rather than labelling one final.
-
-Case three: you want to try an aggressive arrangement idea. Branch outside the main line, merge when confirmed, and discard otherwise so the main version sequence stays clean.
 
 ## Failure cases and checks
 
@@ -200,7 +164,7 @@ Exercise three: A/B two performances of the same theme and write tempo, dynamics
 
 With these done, an important edit should first prompt a snapshot, then the edit, and finally an A/B decision. If your first move is to overwrite the current file, return to the check table and start at whether a snapshot exists at the key point.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:daw]], [[glossary:stems]], [[glossary:lufs]].
 :::

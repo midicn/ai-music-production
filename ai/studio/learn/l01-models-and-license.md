@@ -17,17 +17,17 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/site-data/licenses.json
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/batches/batch-01/summary.json
-updated: "2026-12-30"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "四个模型的许可状态、营收门槛、署名要求与 batch-01 统计来自 licenses.json、library.json 与 summary.json（2026-12-30）；不构成法律意见。"
 reviewed_on: 2026-12-30
 next_review: 2027-06-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 市面上的音乐模型很多，midicn 的 batch-01 只选四个进池，原因不是它们都最强，而是它们覆盖了**人声/器乐、快/慢、宽松/附条件许可、大/小显存**四种真实取舍。这一课先认清它们，再谈怎么选。
 
 ```image
@@ -76,11 +76,9 @@ source_level: B
 ## 接下来
 
 进入 [第 02 课：第一首歌](../l02-first-song-workbench/)，用刚选的素材走完三步工作台；许可原文与四模型并排条款见 [许可与使用](../../license-and-use/)。
-
 :::
 
 ::: en
-
 There are many music models on the market; batch-01 keeps only four in the pool not because they are all the strongest, but because together they cover four real trade-offs: **vocals vs instrumentals, fast vs slow, permissive vs conditional licensing, and large vs small VRAM**. This lesson introduces them before choosing.
 
 ```image
@@ -129,5 +127,4 @@ You now know the three different layers of “can preview”, “can export” a
 ## Next
 
 Go to [Lesson 02: your first song](../l02-first-song-workbench/) and finish the three-step workbench with the asset you picked. For full licence text, see [Licence and use](../../license-and-use/).
-
 :::

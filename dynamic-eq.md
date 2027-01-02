@@ -21,18 +21,15 @@ instances:
 sources:
   - Udo Zölzer, DAFX.
   - Bristow-Johnson, Cookbook Formulae for Audio EQ Biquad Filter Coefficients.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能用静态 EQ 找到需要处理的频率，也知道压缩器的阈值、比率、启动与释放分别做什么；能在同一段音频上旁通插件并匹配电平。不需要先记住滤波器公式，但要能区分一个窄带突起和整体电平偏高。读完你应该能回答四件事：动态 EQ 为什么比静态切更不容易误伤弱奏；带通检测器与增益级怎样配合；为什么它适合处理共鸣而不是整体动态；什么时候侧链触发比自检测更合适。更重要的是，你要能在女声强句或钢琴强奏上做出"只有那一刻被压"的可核查对照，而不是看过几个预设就算会用。文中的 Q、range 与时间值是起点，最终按素材调整。
-
 ## 起点：一个问题
 
 静态 EQ 一旦切下去，安静段和响亮段都被切。动态 EQ 只在电平超过阈值时改变某个频段，像一位只在需要时伸手的助手。
@@ -71,21 +68,11 @@ source_level: B
 {"src":"assets/images/prod-dynamic-eq.svg","alt":"动态 EQ 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Dynamic EQ: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，在旁通状态下用静态 EQ 扫出问题的中心频率与大致带宽，记下它出现在哪些段落。第二步，把动态段放在该频率，Q 从 1–3 的起点区间试，range 从约 −3 dB 的起点开始。第三步，把阈值从高往低调到只有目标段落触发，确认弱奏完全不动。第四步，调启动与释放：启动以抓住瞬态又不咬音头为准，释放以跟随句子而不喘动为准。第五步，判断检测源：若目标频段跟随自身电平，用自检测；若想让另一件乐器决定动作时机，改接侧链并试听触发点。第六步，分别录下旁通与处理两版，匹配电平后循环问题段落，确认只有强处被改变。第七步，检查相邻频段有没有被误伤，并在整段里听一次，确认退出时机自然。
 
-## 具体案例
-
-库里的三条都是音乐参照，不含动态 EQ 的处理对照，所以要拿它们当问题位置的线索，在自己的系统里另做处理。
-
-第一个场景对应女声与钢琴那条：强句时 3 kHz 附近的突起只在那一刻需要压。做法是先用静态 EQ 扫到那个频率，记下它只在强句出现；然后把动态段放在那里，阈值调到平时不触发，只让强句动约 3 dB，并确认弱句与旁通一致。
-
-第二个场景对应灵魂乐鼓循环那条：底鼓有固定共鸣，弱击时不该被一起切掉。做法是把动态段的阈值放在弱击之上，用启动与释放对齐击打间隔；若弱击仍被压，降低 range 或把阈值再抬高一点，而不是改用静态切。
-
-第三个场景对应夜曲那条：低音区轰鸣只在大声和弦出现。做法是在强奏和弦上找到轰鸣频率，设一段窄带动态衰减，逐次确认弱奏琶音完全不变；若弱奏也变薄，先检查阈值，再检查检测频带是否过宽。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -100,32 +87,15 @@ source_level: B
 
 排查顺序建议固定为：频率、Q、range、阈值、启动、释放、检测源、旁通对照。先用静态 EQ 找到正确频率，再让动态段只处理强处。
 
-## 练习与验收标准
-
-练习一：在一段女声上找到只在强句出现的突起，设一段动态衰减。验收标准是你能否指出弱句与旁通一致，并说明判断来自电平匹配后的对照。
-
-练习二：把启动与释放各调两版，比较瞬态与喘动。验收标准是你能否说出音头被咬掉时该往哪个方向调启动，喘动时该往哪个方向调释放。
-
-练习三：用一件乐器的信号侧链触发另一件上的窄带衰减。验收标准是你能否说明为什么要用侧链，以及触发点与自检测有什么不同。
-
-练习四：把同一段设为提升方向，让弱处补回存在感。验收标准是你能否说明动态 EQ 不只衰减，并给出与静态提升的差别。
-
-完成这些后，你应该能把动态 EQ 用在会时有时无的共鸣上，而不是用它替代所有静态处理。做不到时，回到静态扫频重新确认问题频率。
-
 ## 相关条目
 
 进一步对照：[[glossary:eq]]、[[glossary:compressor]]、[[instrument:voice]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-dynamic-eq-en.svg","alt":"动态 EQ 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Dynamic EQ: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-This assumes you can locate a problem frequency with a static EQ, know what threshold, ratio, attack and release do on a compressor, and can bypass and level-match a plug-in. You do not need filter formulas first, but you should tell a narrow-band peak from a generally high level. By the end you should answer four questions: why dynamic EQ spares quiet passages better than a static cut; how a band-pass detector and gain stage work together; why it suits resonances rather than overall dynamics; and when a sidechain trigger beats self-detection. More importantly, you should make a checkable comparison on a strong vocal phrase or piano chord where only that moment is cut, rather than considering a few presets enough. The Q, range and time values here are starting points; adjust to the material.
 
 ## Starting point: a problem
 
@@ -155,25 +125,9 @@ Check two places: at the strong hit, whether the target band is actually pulled 
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C3", "G3", "C4", "E4", "G3", "C3"], "label": "Strong low piano notes", "label_en": "Strong low piano notes", "hint": "先听干声，再想象只有大声和弦才触发那 3 dB 衰减", "hint_en": "Hear it dry, then picture 3 dB of cut triggered only by the loud chord"}
 ```
 
-## Easy to get wrong
-
-That a dynamic EQ is just a compressor; that it replaces all manual automation; that it can only cut and never boost.
-
-The first mistake ignores bands: a compressor acts on everything, while a dynamic EQ acts on one selected range with both detector and gain stage frequency-selective. The second treats automatic detection as correct for every passage; arrangement changes, timbral shifts and deliberate emphasis still favour manual automation, and dynamic EQ only reduces repetitive work. The third comes from seeing only cut examples: set range positive and reverse the direction, and the band adds presence when the sound weakens. Another common error is sweeping for the problem frequency without matching level, so the louder pitch gets mistaken for the problem; use the same discipline when finding frequency.
-
 ## Actionable steps
 
 First, with the plug-in bypassed, sweep to find the problem's centre frequency and note which passages contain it. Second, place the dynamic band there, try Q in the starting range of 1 to 3 and range from about 3 dB. Third, bring the threshold down from high until only the target passages trigger, confirming quiet passages do not move. Fourth, set attack and release: attack should catch the transient without biting the attack, release should follow the phrase without pumping. Fifth, decide the detector source: self-detection when the band follows its own level, or a sidechain when another instrument should decide the timing. Sixth, record bypassed and processed versions, loop the problem passage at matched level and confirm only the loud part changed. Seventh, check neighbouring bands for collateral damage and listen through the whole passage for a natural release.
-
-## A concrete case
-
-The three library entries are musical references without dynamic-EQ comparisons, so use them as clues to where the problem lives and process your own renders.
-
-For the female voice and piano entry: the 3 kHz region protrudes only on strong phrases. Sweep to find that frequency and note that it appears only there, then place the dynamic band, set the threshold above normal singing and cut about 3 dB only on strong phrases, confirming soft phrases match bypass.
-
-For the soul drum loop: the kick has a fixed resonance and soft hits should not be cut. Set the threshold above soft hits and align attack and release with the gaps between hits; if soft hits still get cut, reduce range or raise the threshold instead of switching to a static cut.
-
-For the nocturne: low-end boom appears only on loud chords. Find the frequency on those chords, set a narrow dynamic cut and verify that the soft arpeggios stay unchanged; if they thin out, check the threshold first and then whether the detector band is too wide.
 
 ## Failure cases and checks
 

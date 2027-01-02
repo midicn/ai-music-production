@@ -21,18 +21,15 @@ instances:
 sources:
   - MIDI 1.0 规范的控制器编号表，对照 MMA 公开规范整理。
   - CC 与 RPN 的实际用法（合成器文档）。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能打开 DAW 的事件列表，看到每条消息的状态字节、控制器号与数值，也知道通道号写在状态字节里。不需要先会写 SysEx 或 RPN 的完整实现，但至少要能区分音符力度与控制器值。读完你应该能回答四个问题：CC 消息由哪三部分组成；常用编号各自约定了什么；表情与音量为什么要分开；RPN 为什么必须先选参数再写值。更重要的是，你要能在事件列表里定位一条 CC 的通道、编号与数值，并用回放确认它作用在哪个声部。
-
 ## 问题
 
 音符只说明按了哪个键、用了多大力；音量、踏板与滤波的明暗，都走控制变化。
@@ -73,7 +70,7 @@ CC 不等于自动化曲线，曲线只是编辑界面。CC7 不是力度。同�
 {"src":"assets/images/prod-control-change.svg","alt":"控制变化（CC）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Control Change: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一条素材，打开事件列表，先找出所有带 0xBn 状态字节的消息。
 2. 逐条读通道号、控制器号与数值，确认目标 CC 落在正确通道。
@@ -83,15 +80,7 @@ CC 不等于自动化曲线，曲线只是编辑界面。CC7 不是力度。同�
 6. 若使用 RPN，先发 100 与 101 选参数，再发 6 与 38 写值，并在回放后复查参数是否生效。
 7. 保存事件列表记录，作为交付时核查 CC 通道与编号的依据。
 
-## 具体案例
-
-设想钢琴回放时没有踏板。可核查的做法是：在事件列表里找 CC64，看它的通道号是否与钢琴音符一致、数值是否从低于 64 跨到高于 64；若通道不对，改到钢琴所在通道再回放。判断依据是事件列表里的三元组，不是耳朵猜。
-
-第二个场景是弦乐没有起伏。做法是查 CC11 是否存在，以及它落在哪个通道；库里的钢琴四重奏在弦乐通道上有大量 CC11，若你的文件里它们落在钢琴通道，表情就走错了对象。
-
-第三个场景是推子动了但音量不变。做法是先确认你推的是 CC7 还是别的控制器，再看它是否和音符在同一通道；若推的是 DAW 的自动化曲线而不是 MIDI CC，事件列表里不会出现对应消息。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -105,23 +94,12 @@ CC 不等于自动化曲线，曲线只是编辑界面。CC7 不是力度。同�
 
 排查顺序建议固定为：通道、控制器号、数值范围、发送顺序、接收端映射。先确认消息存在且落点正确，再谈音色。
 
-## 练习与验收标准
-
-练习一：在一条素材里找出一条 CC11，写出它的通道号、控制器号与数值范围。验收标准是你能从事件列表里读出 0xBn 状态字节对应的通道，而不是从轨道名猜。
-
-练习二：只发送 CC64 并回放，确认踏板开关的分界在 64。验收标准是你能在事件列表里指出数值跨过 64 的位置，并听到和弦叠起。
-
-练习三：用 100、101、6、38 写一个 RPN，再改成先写值后选参数，比较两次结果。验收标准是你能说明为什么顺序颠倒不生效。
-
-完成这三步后，你应该能用通道、编号、数值三元组定位一条 CC，并解释它在回放里的作用。做不到时，回到排查表按顺序重来。
-
 ## 相关条目
 
 进一步对照：[[glossary:midi-protocol]]、[[glossary:velocity]]、[[instrument:violin]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-control-change-en.svg","alt":"控制变化（CC）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Control Change: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -176,14 +154,6 @@ This source only plays a fixed violin phrase. It will not send CC11 and will not
 6. For an RPN, send 100 and 101 to select, then 6 and 38 to write, and re-check that the parameter took effect.
 7. Keep an event-list record as delivery evidence for CC channels and numbers.
 
-## A concrete case
-
-Take a piano that plays back with no pedal. A checkable approach: find CC64 in the event list, read its channel and see whether its value crosses from below 64 to above 64. If the channel is wrong, move it to the piano's channel and play back. The basis is the triple in the event list, not a guess by ear.
-
-A second case is strings with no movement. Check whether CC11 exists and where it landed. The piano quartet in the library carries many CC11 events on its string channel; if yours sit on the piano channel, expression went to the wrong part.
-
-A third case is a fader that moves with no level change. First confirm whether you are moving CC7 or another controller, then whether it shares a channel with the notes. If you moved a DAW automation curve rather than a MIDI CC, no matching 0xBn message will appear in the event list.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -198,7 +168,7 @@ A third case is a fader that moves with no level change. First confirm whether y
 
 Keep the checking order fixed: channel, controller number, value range, send order, receiver mapping. Confirm the message exists and lands correctly before discussing timbre.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: find a CC11 in one passage and write down its channel, controller number and value range. You pass when you can read the channel from the 0xBn status byte rather than from a track name.
 
@@ -208,7 +178,7 @@ Exercise three: write an RPN with 100, 101, 6 and 38, then write one with the va
 
 After these three, you should locate any CC by its channel, number and value triple and explain its effect in playback. If you cannot, go back to the check table in order.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:midi-protocol]], [[glossary:velocity]], [[instrument:violin]].
 :::

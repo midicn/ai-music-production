@@ -21,18 +21,15 @@ instances:
 sources:
   - Udo Zölzer, DAFX.
   - Giannoulis, Massberg and Reiss, Digital Dynamic Range Compressor Design, JAES 2012.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能分辨一条声音里的低频事件和高频事件，也能在 DAW 里找到多段处理器的分频点、旁通按钮和各段增益衰减表。不需要先学分频器设计，但要知道分频是把信号拆成几段再相加，这个拆和加本身就会留下痕迹。读完你应该能说明为什么一个频段触发的动作会带动整路声音；能列出多段处理引入的三类新问题——分频、时间响应和频带平衡；也能在一条鼓素材上做出全频压缩、只处理目标频段和完全旁通三种可核查的对照。
-
 ## 要解决的事
 
 全频压缩使用共同增益控制时，某个频段触发的动作会影响整路声音。多段压缩按频带独立检测和处理，可减少不需要的联动；但也会带来分频、时间响应和频带平衡的新问题，应先确认是否真的需要。
@@ -71,7 +68,7 @@ source_level: B
 {"src":"assets/images/prod-multiband-compression.svg","alt":"多段压缩的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Multiband Compression: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一条素材并复制出旁通参照。先听一遍，写出你怀疑过量的频段时间点，而不是先打开处理器。
 2. 打开多段处理器，关闭所有段的动态动作，只留下分频。把这份与旁通做等响度对照，确认分频本身没有造成明显音色变化。
@@ -80,13 +77,7 @@ source_level: B
 5. 确认单段有效后，才考虑增加第二段。每加一段都重复第 2 到第 4 步，不要一次开满所有段。
 6. 最终比较全频压缩、多段处理和旁通三份，匹配响度后再判断。若动态EQ能用更少的切分达到同样目的，优先试它。
 
-## 具体案例
-
-场景一：一条鼓循环，底鼓每次落下时镲片跟着变闷。可核查的做法是先把多段处理器的各段动态全关，只对比分频与旁通；确认分频本身无明显变化后，让低频段单独动作，观察镲片是否还随底鼓变化。如果仍变化，说明触发来自你没关掉的共同路径，而不是低频段本身。
-
-场景二：一段管弦素材，你想知道分频点附近有没有接缝。先旁通所有动态动作，只保留分频，把分频点在目标区域附近小幅移动，逐次比较。能核查的是接缝是否可闻，而不是默认分频点看起来是否合理。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -98,23 +89,12 @@ source_level: B
 
 排查顺序建议为：先确认分频本身干净，再确认只有一个目标段动作，最后才讨论增加段数。反过来做，问题会被不断叠加的新段掩盖。
 
-## 练习与验收标准
-
-练习一：在同一条鼓素材上做出全频压缩、只处理低频段和旁通三份，匹配响度后盲听。验收标准是你能说出高频是否仍随低频触发，并指出判断来自哪一份对照。
-
-练习二：只保留分频、关闭所有动态，把分频点小幅移动两次。验收标准是你能说明移动前后接缝是否可闻，而不是引用某个默认分频值。
-
-练习三：从一个频段的单段处理开始，逐步加到两段，每加一段都记录衰减读数和分频对照结果。验收标准是你能解释为什么需要第二段，以及它解决了第一段没解决的哪个问题。
-
-完成这三步后，面对新素材你应该先问哪个频段在何时过量，再问是否真的需要分频。如果第一反应是把段数拉满，回到排查表从分频对照重新走一遍。
-
 ## 相关条目
 
 进一步对照：[[glossary:compressor]]、[[glossary:eq]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-multiband-compression-en.svg","alt":"多段压缩的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Multiband Compression: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -151,12 +131,6 @@ Compare full-band compression, target-band processing and bypass on one audio so
 
 This drum passage is source material only; no multiband processor is loaded. To check the crossover itself, disable every band's dynamics in the DAW first and compare crossover against bypass. Then activate one band, log its reduction and compare at matched loudness. Skip the first step and you will mistake crossover artefacts for compression.
 
-## Easy to get wrong
-
-That multiband compression is multiband EQ; that more bands are always better; that splitting introduces no phase problems.
-
-Multiband EQ changes the level of fixed bands; multiband compression changes gain over time. They resemble each other only at the split. More bands mean more junctions around the crossovers to inspect, and phase and summing problems do not disappear because a product defaults them away.
-
 ## Actionable steps
 
 1. Pin one passage and duplicate it as a bypass reference. Listen once and write down when and where you suspect excess, before opening any processor.
@@ -165,12 +139,6 @@ Multiband EQ changes the level of fixed bands; multiband compression changes gai
 4. Move that band's crossover slightly in both directions. Return to step two's crossover-versus-bypass comparison each time and check for a new tone near the junction.
 5. Add a second band only after the first is confirmed useful. Repeat steps two to four for every band you add; do not switch them all on at once.
 6. Finally compare full-band compression, multiband processing and bypass at matched loudness. If dynamic EQ reaches the same result with fewer splits, try it first.
-
-## A concrete case
-
-Case one: a drum loop where cymbals dull out on every kick. A checkable approach is to switch off all band dynamics and compare the crossover alone with bypass; once that is clean, let the low band act alone and see whether the cymbals still react to the kick. If they do, the trigger is coming from a shared path you have not disabled, not from the low band itself.
-
-Case two: an orchestral passage where you suspect a seam near the crossover. Bypass all dynamics and keep only the split, then move the crossover point in small steps around the target region and compare each time. What you can verify is whether the seam is audible, not whether a default crossover point looks reasonable.
 
 ## Failure cases and checks
 
@@ -194,7 +162,7 @@ Exercise three: start with one band, then add a second, logging reduction readin
 
 With these done, a new passage should first prompt which band is excessive and when, and only then whether splitting is warranted. If your first move is to raise the band count, go back to the check table and start from the crossover comparison.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:compressor]], [[glossary:eq]], [[instrument:drum-kit]].
 :::

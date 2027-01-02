@@ -24,15 +24,15 @@ sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook（Cengage）鼓总线压缩章节
   - Michael Stavrou, Mixing with Your Mind（Flux Research）鼓组与并行处理章节
   - Universal Audio, API 2500 Bus Compressor 官方使用说明
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="鼓总线胶合：压缩、饱和与并行">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -83,10 +83,6 @@ source_level: B
   <text x="36" y="648" font-family="system-ui,sans-serif" font-size="10" fill="#6E6A64">本篇结构示意 · 依据本页小节标题生成</text>
 </svg>
 ```
-## 读者前提与学习目标
-
-这一篇假设你能把鼓件分别送到一条鼓总线，知道压缩器的阈值、比率、启动与释放各管什么，也懂旁通与电平匹配的基本操作。不需要先研究某款经典总线压缩器的电路，但要能在同一段鼓音频上反复开关处理并录下比较结果。读完你应该能回答四件事：胶合与压扁在听感上差在哪里；总线压缩、饱和与并行分别解决什么问题；为什么并行支路要画清路由；什么时候应该什么都不加。更重要的是，你要能先判断鼓组缺的是峰值控制、持续部分还是音色，再选一种工具，而不是三种一起上。文中的比率、时间与混量是动手起点，不是所有鼓组通用的配方。
-
 ## 胶合与压扁的区别
 
 鼓件分开录，起音时间、尾音长度、谐波都不同。胶合让它们共享一点包络与谐波，听起来像一个人在敲一套鼓；压扁则是每一下都被削到同一高度。前者保留军鼓的脆和底鼓的厚，后者让两者都变成墙。判断时旁通对比，听鼓组是否更像一件乐器，而不是只看压缩表动了多少。
@@ -139,21 +135,11 @@ source_level: B
 {"src":"assets/images/prod-drum-bus-glue.svg","alt":"鼓总线胶合：压缩、饱和与并行的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Drum Bus Glue: Compression, Saturation and Parallel: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，确认鼓组各件的路由与总线余量，记录处理前的峰值与短时响度。第二步，做一次纯旁通比较，先写下鼓组缺的是峰值控制、持续密度还是音色，只选一种工具开始。第三步，若选总线压缩，把阈值从高往低调到只有最强击打触发，再按节奏调启动与释放，控制在起点范围内试听。第四步，若选饱和，从轻微驱动开始，用并联混量从 5%–15% 的起点区间试，听镲片与低频是否先出现副作用。第五步，若选并行压缩，从静音开始逐渐加入，每次补偿总输出，按 −12 至 −6 dB 的起点区间试听密度变化。第六步，画清路由图，确认没有返回点绕回自身输入，并检查延迟补偿与单声道合并。第七步，匹配电平后做旁通与全处理的完整段落比较，记录参数与结论，再决定是否需要第二种工具。
 
-## 具体案例
-
-库里的三条都是鼓的素材参照，不含胶合处理前后对照，所以要拿它们当可渲染的起点，在自己的系统里施加处理再比较。
-
-第一个场景对应放克鼓点那条：节奏密集、间隙短，适合先听总线的峰值控制是否咬掉军鼓起音。做法是把素材渲染成音频，只加总线压缩，从高阈值往低调并匹配电平，逐次听起音是否变钝；若变钝，延长启动或降低比率，不用并行去补。
-
-第二个场景对应慢速鼓型那条：击打之间的空隙长，拖尾与抽吸最容易听清。做法是比较释放时间不同的两版，注意镲片是否在每次击打后被拉低又回升；若出现抽吸，延长释放或减小衰减量。
-
-第三个场景对应高密度鼓组编排那条：声部多、串音与房间声更明显，适合检验饱和与并行。做法是把两条支路分别做到只闻其长短，再合并听单声道；若低频先糊，降低饱和驱动；若房间声先脏，减小并行量或改走更干净的发送点。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -168,26 +154,12 @@ source_level: B
 
 排查顺序建议固定为：路由图、余量、工具选择、阈值与起音、释放、并行量、延迟与单声道、电平匹配。先在完全旁通下确认目标，再逐项引入变化。
 
-## 练习与验收标准
-
-练习一：在同一段鼓音频上只做总线压缩，分别改变启动与释放各两版，匹配电平后比较。验收标准是你能否指出哪一版保住了军鼓起音、哪一版出现镲片抽吸，并说出对应的参数方向。
-
-练习二：搭一条并行压缩支路，从静音起逐渐加入并补偿输出。验收标准是你能否说明自己听到的是密度增加还是只是更响，并给出停止增加并行量的依据。
-
-练习三：画出一版路由图，标出主总线、并行入口与返回点，并在单声道下检查。验收标准是你能否解释为什么返回不能绕回自身输入，以及延迟补偿缺失会造成什么。
-
-练习四：对一段已知已经符合目标的鼓素材决定不处理。验收标准是你能否给出不处理的理由，而不是默认每条鼓总线都要挂压缩。
-
-完成这些后，你应该能按缺口选工具，而不是把三种效果全部叠上。做不到时，回到纯旁通重新确认目标。
-
 ## 相关条目
 
 进一步对照：[[glossary:bus]]、[[glossary:compressor]]、[[glossary:parallel-compression]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
-
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Drum Bus Glue: Compression, Saturation and Parallel">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -242,10 +214,6 @@ source_level: B
 {"src":"assets/images/prod-drum-bus-glue-en.svg","alt":"鼓总线胶合：压缩、饱和与并行的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Drum Bus Glue: Compression, Saturation and Parallel: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## Prerequisites and learning goals
-
-This assumes you can route drum pieces to a single drum bus, know what threshold, ratio, attack and release do on a compressor, and can bypass and level-match a processor. You do not need the circuitry of a classic bus compressor first, but you should be able to toggle processing on the same drum audio and record the comparison. By the end you should answer four questions: how glue and squash differ to the ear; what bus compression, saturation and parallel compression each solve; why a parallel branch needs an explicit route; and when to add nothing at all. More importantly, you should decide whether the kit lacks peak control, sustain or tone before choosing one tool, rather than stacking all three. The ratios, times and blends below are starting points, not a recipe for every kit.
-
 ## Glue is not squash
 
 Drums recorded apart differ in attack, tail and harmonics. Glue lets them share a little envelope and harmonic content so they feel like one kit played by one person; squash cuts every hit to the same height. Glue keeps the snap of the snare distinct from the weight of the kick; squash turns both into a wall. Compare bypass and ask whether the kit sounds more like one instrument, not how far the meter moves.
@@ -288,25 +256,9 @@ Focus on three places: whether the snare stays crisp on the hit, whether cymbals
 {"type":"instrument","gm":"Taiko Drum","synth":"perc","phrase":["C2","C2","G1","C2"],"label":"Drum-attack reference","label_en":"Drum-attack reference","hint":"There is no bus-processing bypass here. Compare attack, sustain and loudness on the same drum audio through an actual bus compressor.","hint_en":"There is no bus-processing bypass here. Compare attack, sustain and loudness on the same drum audio through an actual bus compressor."}
 ```
 
-## Easy to get wrong
-
-That a moving meter means glue; that stacking more tools is more professional; that a parallel return can be patched anywhere; that compression restores lost waveform information.
-
-Taken one at a time: meter movement only shows gain change, not whether pieces feel like one instrument, so the judgement must return to listening. The tools have different jobs, and stacking them hides which one caused a change. When returning a parallel branch into the bus, check that no route leads from the return back to its own input, and verify latency compensation and mono summation. Finally, compression is dynamics processing, not waveform repair: clipped samples cannot be recovered by later gain, which matters most before a fixed-point export. One more detail: pre- or post-fader sending changes how bus fader moves affect the parallel level, so do not rely on defaults.
-
-## Executable steps
+## Walkthrough
 
 First, confirm each drum piece's route and bus headroom, recording pre-processing peak and short-term loudness. Second, listen to a pure bypass and write down whether the kit lacks peak control, sustain density or tone; choose one tool to start. Third, for bus compression, bring the threshold down from high until only the strongest hits trigger, then set attack and release by the groove within the starting range. Fourth, for saturation, start with gentle drive and try a parallel blend in the 5%–15% starting range, listening for cymbal harshness or muddy lows. Fifth, for parallel compression, bring it up from silence and compensate output each time, trying the −12 to −6 dB starting range for density. Sixth, draw the routing diagram, confirm no return feeds its own input, and check latency compensation and mono summation. Seventh, level-match and compare full passages bypassed versus processed, record settings and conclusions, then decide whether a second tool is needed.
-
-## Concrete cases
-
-The three library entries are drum references without before-and-after glue processing, so use them as material to render and process on your own system.
-
-For the funk drum events: the dense pattern with short gaps suits checking whether bus peak control bites the snare attack. Render the material, apply bus compression only, bring the threshold down from high with matched level, and listen each time for a blunted attack; if it blunts, lengthen attack or reduce ratio rather than fixing it with parallel compression.
-
-For the slow pattern: long gaps make tails and pumping easy to hear. Compare versions with different release times and listen for cymbals being pulled down and returning after each hit; if they pump, lengthen release or reduce the amount of reduction.
-
-For the dense drum arrangement: many parts make spill and room sound more obvious, which suits testing saturation and parallel. Build each branch so you can hear it alone, then sum and check mono; if lows turn muddy first, reduce saturation drive, and if the room turns dirty first, reduce the parallel blend or use a cleaner send point.
 
 ## Failure cases and checks
 

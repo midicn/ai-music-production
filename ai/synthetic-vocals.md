@@ -14,11 +14,12 @@ order: 1
 links: ["[[glossary:timbre]]", "[[instrument:voice]]", "[[glossary:vibrato]]"]
 instances: ["m21-000000 | 四声部圣咏可用于设计声部进入、长音收束与和声一致性的练习，但 MIDI 播放不是合成人声", "wikifonia-000212 | 民歌曲调适合练习宽音域、乐句起伏和换气安排，不证明任何模型的发音能力", "pdmx-000013 | 民歌旋律可作为音节、重音与音符对应的草稿，不替代实际歌词试唱"]
 sources: ["https://sv1.docs.dreamtonics.com/en/synthv/advanced-usage/note-properties", "https://sv1.docs.dreamtonics.com/en/synthv/basic-usage/pianoroll"]
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

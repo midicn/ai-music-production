@@ -22,20 +22,17 @@ sources:
   - Bob Katz, Mastering Audio.
   - Brainworx, bx_digital V3 user manual, mid-side EQ behaviour.
   - FabFilter, Pro-Q 4 user manual, mid/side processing mode.
-updated: 2026-12-18
+updated: 2027-01-02
 order: 456
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 把侧声道整体推 3 dB，镲片散开了，人声却退后了半步。中侧处理分开的是位置，不是音量。理解这一句，才知道为什么宽度动一下，中央就跟着变。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道左右声道如何构成立体声，也用过均衡与压缩。不必自己搭过矩阵电路，但要能听出单声道折叠后哪些内容消失了。读完应能做到：说清中声道与侧声道各由左右怎样算出；解释为什么放进侧声道的宽度在单声道里收不回来；按单声道检查每一次侧声道改动，并避免中央被拉空。相关术语可回查 [[glossary:mid-side]] 与 [[glossary:stereo-technique]]。
 
 ## 编码与还原
 
@@ -57,7 +54,7 @@ source_level: B
 {"src":"assets/images/prod-mid-side-mastering.svg","alt":"中侧处理的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Mid-Side Mastering: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先在立体声下听一遍，标出中央（人声、底鼓）与两侧（镲片、宽声部）各是哪一层。
 2. 在中声道修平衡，起点可设为轻压缩稳住人声与底鼓，不在这一步动宽度。
@@ -77,17 +74,11 @@ source_level: B
 {"type":"instrument","gm":"Pad 2 (warm)","synth":"bowed","phrase":["C3","G3","C4","E4"],"label":"铺底和弦，听中间与两侧","label_en":"A sustained pad, listen to centre and sides","hint":"先听整体，再想侧声道被衰减后，哪一层会先退到中间","hint_en":"Hear the whole, then ask which layer falls back to the centre when the side is cut"}
 ```
 
-## 具体案例
-
-oga-000004 是战斗音乐，声部铺得开，中侧分开后中央与两侧的取舍听得出来；它适合练习「哪一层可以安全地被推宽」。pdmx-000087 是钢琴织体，侧声道一动就与低音争夺中心，可用来验证「低频留在中间」这条原则——钢琴的宽织体一旦被扩到侧声道，低音区的中心就空了。
-
-musicnet-000090 是贝多芬四重奏，声部位置清楚，适合检查中置是否被拉空：四个声部各有位置，如果侧声道提升过量，中央的对话会失去支点。三条素材都在库中有真实 ID，可按 ID 检索核对；它们提供的是听音参照，不含已经做过中侧处理的母带。
-
 ## 听什么
 
 先听整体，再想侧声道被衰减后，哪一层会先退到中间。这是合成演示，没有可切换的中侧处理，所以它练的是对「中间与两侧」的分辨，不是某台设备的评测。听的时候先把注意力放在持续的和弦上，想象把两侧慢慢收窄，看哪一层最先消失；那一层就是侧声道内容。
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -104,11 +95,9 @@ musicnet-000090 是贝多芬四重奏，声部位置清楚，适合检查中置�
 
 这些故障的共同点是：中侧处理不创造信息，只重新分配位置。混音里的相位问题、电平不齐与过满的混响，都会被它放大而不是修复。因此遇到故障时，第一反应应是回到混音检查，而不是继续调中侧参数。把宽度留到最后一步，等于给它一个不会破坏前面工作的位置。
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，取一段宽织体素材，分别听立体声与单声道折叠，记录哪些层在单声道里消失，再把它们移回中声道重听。第二，逐渐提升侧声道，从轻微到中央变空，找出分界点，并折成单声道确认相关性表的变化。第三，把一段中侧提升放在限制器前后各做一次，比较峰值是否重新越线。
-
-验收标准是：能说清中声道与侧声道的加法与减法关系，以及为什么侧声道内容在单声道里会抵消；能按「先中后侧、先平衡后宽度」的顺序操作并每次做单声道检查；遇到中央变空、相关性偏负或峰值越线，能分别定位到侧声道提升过量、相位问题与处理顺序。做到这三点，中侧处理就从「把声音拉宽」变成了一个有边界的位置工具。
+[[glossary:mid-side]]、[[glossary:stereo-technique]]、[[glossary:eq]]
 :::
 
 ::: en
@@ -117,10 +106,6 @@ Lift the side channel by 3 dB and the cymbals spread while the vocal steps back.
 ```image
 {"src":"assets/images/prod-mid-side-mastering-en.svg","alt":"中侧处理的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Mid-Side Mastering: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know how left and right form a stereo image and have used EQ and compression. You need not have built a matrix circuit, but you should be able to hear what disappears when a stereo signal is folded to mono. By the end you should be able to: say how mid and side are computed from left and right; explain why width placed in the side cannot be recovered in mono; and check every side change in mono so the centre is not hollowed out. Revisit [[glossary:mid-side]] and [[glossary:stereo-technique]] for terminology.
 
 ## Encode and decode
 
@@ -158,17 +143,11 @@ Order is the core here: mid before side, balance before width. Push the side fir
 {"type": "instrument", "gm": "Pad 2 (warm)", "synth": "bowed", "phrase": ["C3", "G3", "C4", "E4"], "label": "A sustained pad, listen to centre and sides", "label_en": "A sustained pad, listen to centre and sides", "hint": "先听整体，再想侧声道被衰减后，哪一层会先退到中间", "hint_en": "Hear the whole, then ask which layer falls back to the centre when the side is cut"}
 ```
 
-## Concrete cases
-
-oga-000004 is battle music with wide parts, where the trade-off between centre and sides becomes audible once mid and side are separated; it suits practising which layers can safely be widened. pdmx-000087 is a wide piano texture where moving the side immediately fights the bass for the centre, useful for verifying "keep lows in the middle" — widening the piano's wide texture empties the low centre.
-
-musicnet-000090 is a Beethoven quartet with clearly placed parts, suited to checking whether the centre has been hollowed out: four voices each have a position, and excessive side lift removes the centre's anchor. All three have real library IDs and can be checked by ID; they supply listening references, not masters with mid-side processing already applied.
-
 ## What to listen for
 
 Hear the whole, then ask which layer falls back to the centre when the side is cut. This is a synthesis demo with no switchable mid-side processing, so it trains the distinction between centre and sides rather than evaluating a device. Focus on the sustained chord and imagine the sides slowly narrowing; the first layer to disappear is the side content.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

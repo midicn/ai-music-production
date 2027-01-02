@@ -30,11 +30,12 @@ instances:
 sources:
   - 产品定位、核心库与扩展包结构（厂商公开页面）。
   - 授权与许可转移方式，参考厂商授权说明。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -58,15 +59,7 @@ source_level: B
 
 先学 groove 搜索与拖拽、多输出、力度与微时序调整。先拿一首 8 小节的样曲试完整个流程，再读这里的鼓组、力度、微时序与律动三篇。
 
-## 读者前提与学习目标
-
-读前你需要知道力度是什么、groove 是演奏数据而不是音频，也知道多输出在 DAW 里意味着什么；不清楚时先读这里的鼓组、力度与律动三篇。学完这篇，你应该能回答：什么时候打开就能用的鼓音源就够了，什么时候该上 SD3；怎么用八小节样曲验证 groove 是否合用；以及成品化的混音会给后续调整带来什么限制。文中数值都是起点或示例。
-
-```image
-{"src":"assets/images/prod-toontrack-ezdrummer.svg","alt":"EZdrummer 鼓音源的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Toontrack EZdrummer: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
-## 可执行步骤
+## 上手操作
 
 1. 先确认授权方式与核心库安装，并给后续 EZX 扩展留出磁盘空间。
 2. 用 Tap2Find 或按风格与 BPM 搜索找到律动，拖进八小节工程。
@@ -75,10 +68,6 @@ source_level: B
 5. 打开多输出，把底鼓、军鼓与 room 分开，方便后面混音。
 6. 用总线压缩与并行失真做冲击，起点取少量，再等响 A/B。
 7. 需要换军鼓、调泄漏或重做 room 时，转到 SD3，而不是在这里硬调。
-
-## 具体案例
-
-用 groove-000000（138 BPM 放克鼓组）检验搜索与拖拽：这是最常被要求快速交付的律动，先看默认结果离可用还差多少。用 groove-000002（86 BPM 灵魂乐律动）检查 ghost note 与开镲：慢速下细节清楚，力度与微时序的影响一听就变。用 groove-000014（116 BPM 爵士放克，过门多）试 groove 编辑的灵活度。用 groove-000007（65 BPM 摇滚律动，动态跨度大）判断预设混音把强弱压了多少。四首都在实例清单里，可逐条回放复核。
 
 ## 怎么听出来：参数与听感的对应
 
@@ -90,7 +79,7 @@ source_level: B
 | 总线压缩少量 | 冲击更靠前 | 等响 A/B |
 | 换 EZX 扩展 | 风格更贴题 | 两库 A/B |
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -100,10 +89,6 @@ source_level: B
 | 风格覆盖不够 | 核心库有限 | 加 EZX 扩展或换库 |
 | 换机后打不开 | 授权绑定账户 | 按官方转移流程处理 |
 | 电鼓 hi-hat 不细 | 模块支持有限 | 换高端模块或重做映射 |
-
-## 练习与验收标准
-
-练习一：在 groove-000000 上用搜索找到 groove 并改成八小节样曲，验收：力度与微时序调整后不再像 loop。练习二：在 groove-000002 上处理 ghost note 与开镲，验收：慢速下细节清楚，强弱仍像人弹的。练习三：在 groove-000007 上做多输出与总线压缩，验收：动态跨度保住，冲击更靠前而不是整体变响。三项通过，才算把快速交付的鼓轨做成能用的素材。
 
 ```audiolab
 {"type":"instrument","drum":"38","synth":"perc","phrase":["36","38","42","36","38","42","38","46"],"label":"一条预制鼓律动","label_en":"A mix-ready drum pattern","hint":"先听军鼓与踩镲的力度差，再想真人鼓手会怎么改","hint_en":"Hear the level difference between snare and hats, then ask how a drummer would change it"}
@@ -135,11 +120,7 @@ For deep mixing and sample replacement, Superior Drummer 3; for broader multi-st
 
 Learn groove search and drag-and-drop, multiple outputs, and velocity with microtiming. Take one eight-bar song through the whole chain, then read the site's drum kit, velocity, and microtiming and groove entries.
 
-## Reader prerequisites and learning goals
-
-Before reading, you should know what velocity is, that a groove is performance data rather than audio, and what multiple outputs mean in a DAW. If not, read the drum kit, velocity and groove pages first. By the end you should be able to answer: when a ready-to-play drum instrument is enough and when SD3 is the better step; how to judge a groove on an eight-bar test; and what a mix-ready sound limits later. All values are starting points or examples.
-
-## Executable steps
+## Walkthrough
 
 1. Confirm the authorisation route and the core library installation, and leave disk space for later EZX expansions.
 2. Find a groove with Tap2Find or by style and tempo, then drag it into an eight-bar session.
@@ -148,14 +129,6 @@ Before reading, you should know what velocity is, that a groove is performance d
 5. Enable multiple outputs so kick, snare and room can be mixed separately.
 6. Add impact with bus compression and parallel distortion, starting small and checking at matched loudness.
 7. When a snare swap, bleed change or rebuilt room is needed, move to SD3 rather than forcing it here.
-
-## Concrete cases
-
-Use groove-000000 (a 138 BPM funk kit) to test search and drag: this is a common quick deliverable, so see how far the default result is from usable. Use groove-000002 (an 86 BPM soul groove) for ghost notes and open hats: the slow tempo makes detail clear, so velocity and microtiming changes are easy to hear. Use groove-000014 (116 BPM jazz funk with many fills) to test how flexible groove editing is. Use groove-000007 (a 65 BPM rock groove with wide dynamics) to hear how much the preset mix compresses soft against loud. All four tracks are in the instance list and can be replayed.
-
-```image
-{"src":"assets/images/prod-toontrack-ezdrummer-en.svg","alt":"EZdrummer 鼓音源的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Toontrack EZdrummer: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
 
 ## How to hear it: mapping parameters to sound
 
@@ -167,7 +140,7 @@ Use groove-000000 (a 138 BPM funk kit) to test search and drag: this is a common
 | Small bus compression | Impact moves forward | A/B at matched loudness |
 | EZX expansion swapped | Style fits better | Compare the two libraries |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -186,7 +159,7 @@ Exercise one: find a groove for groove-000000 and turn it into an eight-bar test
 {"type":"instrument","drum":"38","synth":"perc","phrase":["36","38","42","36","38","42","38","46"],"label":"一条预制鼓律动","label_en":"A mix-ready drum pattern","hint":"先听军鼓与踩镲的力度差，再想真人鼓手会怎么改","hint_en":"Hear the level difference between snare and hats, then ask how a drummer would change it"}
 ```
 
-## Related entries
+### Related entries
 
 See also: [[instrument:drum-kit]], [[glossary:velocity]], [[glossary:sampler]].
 :::

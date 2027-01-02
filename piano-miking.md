@@ -24,11 +24,12 @@ sources:
   - Eargle, The Microphone Book, 3rd ed., piano chapters
   - Everest, Master Handbook of Acoustics, low-frequency treatment in small rooms
   - DPA Microphones, 钢琴拾音指南（厂商文档）
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -58,10 +59,6 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["A1","E2","A2","E4","C#5","A5"],"label":"低音区与高音区的重量","label_en":"Weight from the bass to the top","hint":"先听低音的下潜与高音的起音，再想两支话筒各自偏向哪一边","hint_en":"Hear the bass weight and the treble attack, then picture which side each mic favours"}
 ```
 
-## 读者前提与学习目标：这是什么
-
-读这一节前，你只要知道三角钢琴的声音既来自琴弦也来自盖板反射，也知道两支话筒收到的同一演奏会在时间上略有差别。不必先学立体声拾音的全部体系，但要分清三件事：盖板决定亮度与宽度、话筒间距决定单声道折叠时掉多少中频、房间与机械声在不同任务里身份不同。学完应能回答三个问题：钢琴拾音是什么，为什么先定盖板再谈话筒，以及如何判断第二支话筒是在增加细节还是在增加反射。下文的二十到三十厘米、六十到一百厘米、十七厘米与一百一十度、十到二十度都是起点和示例，用来建立尺度感，不是固定设置；真正的判断来自你自己的单声道回听。
-
 ## 为什么这些判据成立
 
 钢琴的声音有一半从盖板反射出来，所以盖板决定了亮度与宽度，也决定了房间被收进多少。全开最亮最宽，但天花板与墙面的毛病一起进来；短撑让中频更实，适合流行伴奏；闭盖能隔离却发闷，只能拆前挡板或把话筒伸进琴腹补救——先问要不要隔离再定盖板，是为了让后续所有话筒决定有一个前提。间隔摆法把高低音区各交给一支话筒，宽度最自然，但声速约每秒三百四十米、一毫秒差三十四厘米，两支相距六十到一百厘米就意味着单声道折叠时中频会按时间差掉下去，间距越大掉得越早。XY 同点交叉最稳但窄，ORTF 相距十七厘米、夹角一百一十度介于两者之间，是为了在稳定与宽度之间提供两个参照。话筒别正对弦槌那一排是因为起音会尖，偏十到二十度能让锤头、琴弦与音板的比例回来。琴离墙半米以上，是为了不让低频在琴腹下面积成一片；地毯、毛毡和布压住踏板杂音，是因为机械声在独奏里属于演奏、在伴奏里就是噪声。小房间、琴靠墙、盖板全开时，第二支话筒收到的多是两次反射，单声道变薄、低频左右跳、人声进来钢琴后退，都是相位在作怪，加宽插件救不回来，只能移动话筒。
@@ -70,7 +67,7 @@ source_level: B
 {"src":"assets/images/prod-piano-miking.svg","alt":"钢琴拾音的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Piano Miking: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：怎么听出来
+## 上手操作
 
 1. 先问这次要不要隔离：起点是按任务选盖板——全开求亮与宽、短撑求中频实、闭盖求隔离，然后再谈落点。
 2. 按盖板定落点：起点是全开时弦上方二十到三十厘米、短撑时偏中高音区并避开弦槌、闭盖时拆前挡板或贴近音板。
@@ -81,11 +78,7 @@ source_level: B
 7. 判断机械声身份：起点是问这是独奏还是伴奏；独奏里踏板抬起与制音器落下属于演奏，伴奏里同样的声音就是噪声，换摆位比降噪插件直接。
 8. 回到本页 audiolab，先听低音的下潜与高音的起音，再想两支话筒各自偏向哪一边；若单声道里变薄、低频左右跳，起点是移动话筒而不是加宽。
 
-## 具体案例
-
-示例一：atepp-000075，斯克里亚宾《幻想奏鸣曲》慢乐章，低音与高音琶音同现，两支话筒的平衡一耳朵可辨；起点是用间隔摆法录一遍，再按单声道听一遍，确认高音区与低音区都由话筒覆盖。示例二：giantmidi-003263，萨蒂《裸体歌舞》整体很轻，踏板与房间尾巴比音符更响；起点是把踏板抬起与制音器落下的声音当演奏读一遍，再判断它们在该任务里是不是噪声。示例三：pdmx-000263，李斯特《超技练习曲》强奏多，低频与盖板反射容易让近点话筒过载；起点是检查近点话筒的落点，必要时改用偏中高音区或缩短间距。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的数值，厘米与角度都只是起点，结论要来自你自己的回听。
-
-## 失败案例与排查：哪里容易错
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查起点 |
 |---|---|---|
@@ -96,17 +89,12 @@ source_level: B
 | 第二支话筒只带来反射 | 小房间、琴靠墙、盖板全开 | 起点是移动话筒，或改用一支近点加一支两米外房间话筒 |
 | 人声一进来钢琴就退 | 相位导致频段抵消 | 起点是单声道检查，移动话筒而不是加宽 |
 
-## 练习与验收标准
-
-练习一：在同一架琴上分别用全开、短撑、闭盖各录一小段。验收：能说出盖板如何改变亮度、宽度与隔离，并说明为什么先定盖板再谈话筒。练习二：用间隔摆法相距六十到一百厘米录一遍，再按单声道听。验收：能说出间距与时间差的关系，并解释为什么间距越大中频掉得越早。练习三：把话筒从正对弦槌偏到十到二十度。验收：能听出锤头、琴弦与音板比例的变化，而不是只说声音更柔和。练习四：在 giantmidi-003263 上分别按独奏与伴奏两种身份判断踏板声。验收：能说明同样的机械声为何在一种情况下属于演奏、在另一种情况下是噪声。四项全过，才说明你能把钢琴拾音当成可核查的录音决定。
-
 ## 相关条目
 
 进一步对照：[[instrument:piano]]、[[glossary:stereo-technique]]、[[glossary:phase]]、[[glossary:room-treatment]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-piano-miking-en.svg","alt":"钢琴拾音的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Piano Miking: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -133,15 +121,7 @@ An open lid throws sound up and sideways, so ceiling, walls and floor all reach 
 
 Small room, piano against a wall, lid wide open: the second mic mostly collects another reflection rather than more detail. Thinning in mono, low end that wanders between speakers, a piano that steps back as soon as the vocal enters — phase explains all of it, and a widener will not repair it. Only moving a mic will. For solo and classical work that needs body and air, one close mic plus a room mic two metres out usually says more than a close pair.
 
-## Prerequisites and learning goals: what this is
-
-Before reading, you only need to know that a grand piano's sound comes from the strings and from lid reflections, and that two microphones capturing one performance differ slightly in arrival time. You need no full stereo system first, but you must separate three things: the lid sets brightness and width, mic spacing sets how much midrange survives mono folding, and room or mechanical sound changes identity with the task. By the end you should answer three questions: what piano miking is, why the lid is decided before the microphones, and how to tell whether a second mic adds detail or just reflections. The 20-to-30 cm, 60-to-100 cm, 17 cm and 110 degrees, and 10-to-20 degrees below are starting points and examples for a sense of scale, not fixed settings; the real judgement comes from your own mono listening.
-
-## Why these criteria hold
-
-Half of a grand piano's sound leaves through the lid, so the lid sets brightness and width and how much of the room enters. Fully open is brightest and widest but gathers ceiling and wall flaws; half stick tightens the midrange for pop backing; a closed lid isolates but sounds boxy, so the front panel comes off or the mic reaches over the soundboard — deciding isolation first gives every later mic decision a premise. A spaced pair gives bass and treble to separate mics with natural width, but sound travels about 340 m per second, or 34 cm per millisecond, so a 60-to-100 cm spacing means the midrange drops by the time difference when channels fold to mono; the wider the pair, the earlier it drops. XY at one point is stable but narrow, and ORTF at 17 cm and 110 degrees sits between, offering two references for stability against width. Mics must not face the hammer row because the attack turns brittle; angle them 10 to 20 degrees and hammer, string and soundboard settle into balance. Keeping the piano half a metre or more from the wall stops low end pooling under the soundboard, while rugs, felt and cloth mute pedal and clothing noise because mechanical sound belongs to a solo performance but is clutter behind a pop vocal. In a small room with the piano against the wall and the lid open, the second mic mostly collects another reflection; thinning in mono, wandering low end and a piano that retreats when the vocal enters are all phase, and a widener cannot repair them.
-
-## Executable steps: how to hear it
+## Walkthrough
 
 1. Ask how much isolation the session needs first: start with the lid — fully open for brightness and width, half stick for a solid midrange, closed for isolation — then talk about positions.
 2. Set the position from the lid: start with 20–30 cm above the strings when fully open, the mid-treble off the hammers for half stick, and the front panel off or near the soundboard when closed.
@@ -152,11 +132,7 @@ Half of a grand piano's sound leaves through the lid, so the lid sets brightness
 7. Decide the identity of mechanical sound: start by asking whether this is a solo or an accompaniment; pedal lift and damper fall belong to a solo performance but are noise behind a vocal, where moving a mic beats any denoiser.
 8. Return to the audiolab section above and hear the bass weight and treble attack, then picture which side each mic favours; if the mono version thins and the low end wanders, start by moving a mic rather than widening.
 
-## A concrete case
-
-Case one, atepp-000075, Scriabin's "Poème-fantaisie" slow movement, where low and high arpeggios appear together and the balance of two mics is obvious: start with a spaced pair, then listen in mono to confirm both registers are covered. Case two, giantmidi-003263, Satie's Gymnopédies, which are very light overall with pedal and room tail louder than the notes: start by reading the pedal lift and damper fall as part of the performance, then decide whether they are noise for this task. Case three, pdmx-000263, Liszt's Transcendental Études, with many loud passages where low end and lid reflections can overload a close mic: start by checking the close mic's position and move it to the mid-treble or reduce the spacing if needed. All three are in this page's instance list and can be re-listened to in the library; no figures beyond hearing are given here, and the centimetres and angles are starting points only. The conclusion must come from your own listening.
-
-## Failure cases and troubleshooting: where it goes wrong
+## Troubleshooting
 
 | Symptom | Likely cause | First check |
 |---|---|---|

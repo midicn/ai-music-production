@@ -22,21 +22,18 @@ instances:
 sources:
   - Gordon Reid, Sound On Sound Synth Secrets.
   - Curtis Roads, The Computer Music Tutorial.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 ## 难在哪
 
 同样的振荡器和滤波器，为什么一个像拨弦，一个像弦乐铺底？差别往往不在波形，而在包络的四个时间段。
-
-## 读者前提与学习目标
-
-开始前只需要分清两个词：时间是秒或毫秒，电平是大小。把这两件事分开，ADSR 就不难。你不需要先学复杂合成，只要知道声音有起有落就够。读完应做到四件事：准确说出四个阶段各自定义的是时间还是电平；把一个音量包络画成四段并标出按键与松键的时点；让同一个振荡器分别像拨弦和像风琴；用耳朵区分释放与混响。本节的毫秒数都是起点和示例，用来建立尺度感，不是固定设置。
 
 ## 它怎么工作
 
@@ -50,7 +47,7 @@ source_level: B
 {"src":"assets/images/prod-adsr-envelope.svg","alt":"包络 ADSR 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for The ADSR Envelope: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 选一个音色中性的振荡器，先确认按键期间它自己不会衰减。
 2. 把起音设到几毫秒这个起点，听它像拨弦还是打击。
@@ -69,11 +66,7 @@ source_level: B
 {"type":"instrument","gm":"Pad 2 (warm)","synth":"bowed","phrase":["C4","E4","G4","C5"],"label":"长起音与长释放的铺底","label_en":"A pad with a long attack and release","hint":"先听它的软起音，再想象起音 400 毫秒、释放 1.5 秒时，音符会怎样连成一片","hint_en":"Hear the soft attack, then imagine 400 ms of attack and 1.5 s of release blending the notes into one surface"}
 ```
 
-## 具体案例
-
-拿 oga-000163 做第一组对照：同一曲里锯齿主音短句与长铺底并存，主音起音快、释放短，铺底两头都慢，按可执行步骤逐项比较。第二组用 oga-000143，管钟与拉杆风琴同曲，管钟击发后一路衰减，风琴按住多久就响多久，这里最容易分清持续电平与衰减时间。第三组用 oga-000195，尼龙弦与闷音吉他交替，起音相近而衰减长度不同，适合专门听衰减一段。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -87,23 +80,12 @@ source_level: B
 
 把持续当成一段时间，其实它是电平；把释放当成混响，其实它属于音符本身；以为起音越短越清楚，过短会让音头变成咔哒声。
 
-## 练习与验收标准
-
-练习一：用同一个振荡器做出拨弦与风琴两种音色，写出四个阶段各自的设置。验收标准是能指出持续是电平、其余三段是时间，且两种音色的差别确实来自包络。
-
-练习二：在 oga-000143 上比较管钟与风琴，用文字描述击发后各自的变化。验收标准是能说清哪一个在持续下降、哪一个靠按键维持。
-
-练习三：找一个尾音被截断的预设，只调释放与复音相关设置去修正。验收标准是能说明尾音是被截断还是自然结束，并给出修正前后的一句对比。
-
-练习四：在同一音色上分别做出音头独立与音头融入持续两种效果，写出衰减时间的差别。验收标准是能用音头是否被单独听见作为判断依据，而不是只写毫秒数。
-
 ## 相关条目
 
 进一步对照：[[glossary:timbre]]、[[glossary:velocity]]、[[instrument:organ]]、[[period:modern]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-adsr-envelope-en.svg","alt":"包络 ADSR 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for The ADSR Envelope: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -111,10 +93,6 @@ source_level: B
 ## Where it gets hard
 
 With the same oscillator and filter, why does one patch read as a pluck and another as a pad? Often it is not the waveform but the four envelope stages.
-
-## Prerequisites and learning goals
-
-Before starting, separate two words: time is measured in seconds or milliseconds, level is a size. Keep those apart and ADSR stops being confusing. You do not need advanced synthesis first; knowing that a sound has a beginning and an end is enough. By the end you should be able to do four things: state for each of the four stages whether it defines a time or a level; draw an amplitude envelope in four pieces and mark key-down and key-up; make one oscillator read as a pluck and as an organ; and tell release apart from reverb by ear. The millisecond values here are starting points and examples for getting a sense of scale, not fixed settings.
 
 ## How it works
 
@@ -124,7 +102,7 @@ Attack rises to peak, decay falls to sustain, sustain holds while the key is dow
 
 An attack of a few milliseconds reads as a pluck or a hit; tens to hundreds of milliseconds read as a bow or breath. A short decay separates the attack, a long one joins it to sustain. High sustain reads as an organ, low as a pluck. A long release overlaps notes, a short one closes cleanly.
 
-## Executable steps
+## Walkthrough
 
 1. Choose a neutral oscillator and confirm it does not decay on its own while the key is held.
 2. Set attack to a few milliseconds as a starting point and hear whether it reads as a pluck or a hit.
@@ -143,11 +121,7 @@ Hear the saw lead and the long pad, noting the fast attack and short release of 
 {"type":"instrument","gm":"Pad 2 (warm)","synth":"bowed","phrase":["C4","E4","G4","C5"],"label":"A pad with a long attack and release","label_en":"A pad with a long attack and release","hint":"Hear the soft attack, then imagine 400 ms of attack and 1.5 s of release blending the notes into one surface","hint_en":"Hear the soft attack, then imagine 400 ms of attack and 1.5 s of release blending the notes into one surface"}
 ```
 
-## A concrete case
-
-Use oga-000163 for the first comparison: the same piece holds a short sawtooth lead and a long pad, the first with a fast attack and short release, the second slow at both ends; work through the executable steps one by one. The second pair is oga-000143, where tubular bells and a drawbar organ share the piece: the bells keep decaying after a strike while the organ sounds as long as it is held, which makes sustain level easy to separate from decay time. The third is oga-000195, where nylon and muted guitar alternate with a similar attack but different decay length, ideal for listening to decay alone. All three are in this page's instance list and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -156,10 +130,6 @@ Use oga-000163 for the first comparison: the same piece holds a short sawtooth l
 | The tail vanishes on key-up | Polyphony cuts release short | Reduce simultaneous voices or shorten release |
 | Cannot tell reverb from release | Two stages mixed together | Turn off reverb and hear the post key-up decay alone |
 | Hard and soft playing sound equally bright | Velocity not mapped to envelope amount | Add velocity-to-amount mapping and listen again |
-
-## Easy to get wrong
-
-That sustain is a length of time, when it is a level; that release is reverb, when it belongs to the note itself; that a shorter attack is always clearer, when too short clicks.
 
 ## Exercises and acceptance criteria
 

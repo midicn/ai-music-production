@@ -30,18 +30,15 @@ instances:
 sources:
   - Xfer Records 官方产品页的振荡器、波表编辑与调制说明；公开资料是主要依据。
   - 波表合成与减法合成的区别——依据来自合成惯例。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-你需要一个能加载插件的宿主、一对能听清低频的监听，以及一段自己弹的 C2–G2 低音动机；不需要先画波表，但要能分辨基频是否稳定、中频有没有多出一层谐波。读完应当会做四件事：说清波表位置与减法滤波各管什么；在贝斯与主奏之间按"稳低频、动中频"分工；用一个起点预设走完"改波表位置—调滤波—接调制"的验证；在表格里认出咔嗒、音高偏移与 CPU 飙高这几类失败并给出动作。下面写到的参数都是起点，不是标准值；先把这条立住，后面才不会把预设的熟悉感误当成曲子的需要。
-
 ## 它能完成什么
 
 - 做一条能撑住整首曲子的合成贝斯，低频稳、中频有咬合。
@@ -64,13 +61,9 @@ source_level: B
 {"src":"assets/images/prod-serum.svg","alt":"Serum（波表合成）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Serum (Wavetable Synth): 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，建一条只放 C2、G2、C2 的贝斯轨，关掉所有效果，把波表位置放在中间起点，听基频是否稳。第二步，把波表位置从起点慢慢推向亮端，每次只动这一个参数，记下中频从哪一刻开始多出"咬"的感觉；这一步是参数到听感的直接对应。第三步，把子振荡器开到低八度作为起点，再重复第二步，确认低频没有被波表位置带走。第四步，接一条 LFO 到波表位置，速率从慢起点试起，听音色变化是否落在节奏上而不是随机游走。第五步，加入滤波，把截止频率作为起点上下扫，只保留让主奏清楚的那一段。第六步，把这条轨放进 groove-000005 那种留出低频空间的鼓组里，看贝斯是否还占位；再放进 oga-000011 那种密集编配里，看中频是否被吃掉。第七步，冻结不用的轨，确认复音与效果同时上去时 CPU 是否还稳。每一步只改一个变量，改完做一次 A/B 再往下走。
-
-## 具体案例
-
-库里的四条都能听，但都不是 Serum 的工程文件，不能拿来听"某个预设"。oga-000011 是游戏 Boss 战配乐，低频与主奏都要顶住密集编配：把自制的贝斯动机叠进去，起点用子振荡器守 C2 基频，再推波表位置，听中频能否在满编里露出来；露不出来要回头看滤波，不是继续加失谐。oga-000004 是瞬态硬、层次多的战斗场景：用它检查调制速率——如果 LFO 的起伏与鼓点不同步，听感会从"有变化"变成"乱"。groove-000005 是 87 BPM 的嘻哈鼓组循环，留出的低频空间适合试贝斯占位：把低音轨单放，再把鼓组加回来，比较同一条音色的占位有没有被鼓底抢走。m21-002846《SynthaReel》以合成音色演奏里尔舞曲，旋律与音色互相牵扯：用它测波表位置的跨度——位置动得太多，旋律轮廓会被音色变化盖住。这些曲目只提供可听的参照，不能替你验证自己的监听或 CPU。
 
 ## 怎么听出来
 
@@ -87,7 +80,7 @@ source_level: B
 - 把预设当起点而不是终点：先清空调制矩阵再试，能更快听出每个参数自己的作用。
 - 导入波表前先看单周期长度与循环点，截不准的代价在试听的第一秒就出现。
 
-## 失败案例与排查
+## 常见故障定位
 
 下面几种情形在波表合成里最常见。左列是听到的现象，中列是被忽略的环节，右列是可执行的核查动作。
 
@@ -110,10 +103,6 @@ Vital 免费且调制方式接近；Pigments 的合成引擎更多；Massive X �
 
 先学波表位置与滤波的配合，再学调制矩阵的连线，最后学失谐与效果段的取舍。配合「波表合成」「软件合成器」「合成器」三篇读。把这一顺序当成验证顺序：每学一层，就在上面那条 C2–G2 动机上做一次 A/B，能把差别说出来才进入下一层。
 
-## 练习与验收标准
-
-验收看动作，不看说法。第一，能说清波表位置与滤波各改的是什么。第二，能只动一个参数做出一次可听出的中频变化。第三，能说明子振荡器为什么能守住低频。第四，能接一条 LFO 并说出它落在节奏的哪个位置。第五，能在两条参照曲目里指出同一音色占位成功与失败的各一次。第六，能在表格八种症状里认出至少三种并给出动作。六项里独立做到五项，就可以把 Serum 用进自己的编曲；做不到的回到对应那一节。
-
 ```audiolab
 {"type":"instrument","gm":"Synth Bass 1","synth":"bowed","phrase":["C2","G2","C2","E2","G2","C2"],"label":"合成贝斯的目标音色","label_en":"A target tone for a synth bass","hint":"先听基频的稳定，再想波表位置移动时中频会多出什么","hint_en":"Hear the steady fundamental first, then imagine what moves into the midrange as the wavetable position shifts"}
 ```
@@ -124,14 +113,9 @@ Vital 免费且调制方式接近；Pigments 的合成引擎更多；Massive X �
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-serum-en.svg","alt":"Serum（波表合成）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Serum (Wavetable Synth): 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-You need a host that loads plug-ins, a pair of monitors that reveal the low end, and a bass motif of your own around C2 to G2; you do not need to draw a wavetable first, but you must be able to tell whether the fundamental stays put and whether new harmonics appear in the mids. By the end you should be able to say what wavetable position and subtractive filtering each control; divide a bass and a lead by "hold the low end, move the mids"; take one starting preset through a position-filter-modulation check; and recognise clicks, pitch offset and CPU spikes in the table and name an action for each. Every number below is a starting point, not a standard value. Fix that idea first or the familiarity of a preset will keep being mistaken for what the song needs.
 
 ## What it lets you finish
 
@@ -151,13 +135,9 @@ A wavetable is an ordered set of single-cycle waveforms; as the oscillator scans
 
 There is one causal link you can check directly: push the wavetable position to its brightest end and the low end held by the sub does not move — what changes is the amount of harmonic material above the mids. Because the modulation routes are drawn, you can disconnect them one at a time and listen, rather than judging by overall impression. Take one wavetable layer plus a sub an octave down as a starting point, confirm the fundamental is steady, then move filter cutoff and resonance, and only then consider the effects section. Effects travel with the preset, so decide at sound-design stage whether to keep or remove them; changing that at mastering drags the whole chain with it.
 
-## Executable steps
+## Walkthrough
 
 First, build a bass track holding only C2, G2, C2, switch off all effects and put the wavetable position at its midpoint as a starting point; hear whether the fundamental is steady. Second, move the position slowly towards the bright end, changing only that one parameter, and note the moment the mids gain "grip"; this is the direct mapping from parameter to sound. Third, bring in the sub an octave down as a starting point and repeat the second step, confirming the wavetable position does not carry the low end with it. Fourth, connect one LFO to wavetable position, start at a slow rate, and hear whether the change lands on the beat or wanders. Fifth, add the filter and sweep cutoff from a starting point, keeping only the range that leaves the lead clear. Sixth, place the track under a drum loop like groove-000005 that leaves low-end space and check whether the bass still holds its place; then place it in a dense cue like oga-000011 and see whether the mids get eaten. Seventh, freeze unused tracks and confirm CPU stays stable when polyphony and effects rise together. Change one variable at a time and run an A/B before moving on.
-
-## Concrete cases
-
-All four references in the library are listenable, but none is a Serum project, so none lets you hear "a particular preset". oga-000011 is a game boss cue where low end and lead must both survive dense scoring: lay your own bass motif in, use the sub to hold C2 as a starting point, then push wavetable position and hear whether the mids emerge; if they do not, go back to the filter rather than adding more detune. oga-000004 has hard transients and many layers: use it to check modulation rate — if the LFO swell does not line up with the drums, the result turns from "changing" into "messy". groove-000005 is an 87 BPM hip-hop drum loop whose open low end suits a bass-placement test: play the bass alone, add the drums back, and compare whether the same tone keeps its place. m21-002846, SynthaReel, is a reel played on synth sounds where melody and timbre pull at each other: use it to test the span of wavetable position — move too far and the melodic outline is buried under timbral change. These tracks provide playable references; they cannot verify your monitors or your CPU.
 
 ## What to listen for
 
@@ -174,7 +154,7 @@ Break the parameter-to-sound map into three listens. First the foundation: play 
 - Treat presets as starting points rather than endings: clearing the modulation matrix first makes each parameter's own effect easier to hear.
 - Check cycle length and loop point before import; the cost of a bad cut is audible in the first second of playback.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 These are the detours most common in wavetable synthesis. The left column is what you hear, the middle the overlooked link, the right an action you can take.
 
@@ -196,10 +176,6 @@ Vital is free and modulates in a similar way. Pigments offers more synthesis eng
 ## First three things to learn
 
 Learn wavetable position against filtering, then how modulation routes are made, then the trade-offs of unison and effects. Read the pages on wavetable synthesis, software synths and the synthesizer alongside it. Treat that order as a verification order: at each layer, run one A/B on the C2–G2 motif above and only move on once you can say what changed.
-
-## Practice and acceptance criteria
-
-Judge actions, not claims. One: say what wavetable position and filtering each change. Two: produce one audible midrange change by moving a single parameter. Three: explain why the sub can hold the low end. Four: connect an LFO and say where it falls in the beat. Five: point to one successful and one failed placement of the same tone across two references. Six: recognise at least three of the eight symptoms in the table and give an action for each. Manage five of the six independently and the sound is ready for your own arranging; revisit the relevant section for the rest.
 
 ```audiolab
 {"type":"instrument","gm":"Synth Bass 1","synth":"bowed","phrase":["C2","G2","C2","E2","G2","C2"],"label":"合成贝斯的目标音色","label_en":"A target tone for a synth bass","hint":"先听基频的稳定，再想波表位置移动时中频会多出什么","hint_en":"Hear the steady fundamental first, then imagine what moves into the midrange as the wavetable position shifts"}

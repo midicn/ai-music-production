@@ -23,19 +23,16 @@ sources:
   - Native Instruments Kontakt 手册，KSP 脚本与连奏乐器的相关章节（官方文档）。
   - Curtis Roads, The Computer Music Tutorial, MIT Press，采样回放与包络处理。
   - 弦乐换弓与管乐吐音的演奏惯例，对照配器教材整理。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 把两个音叠在一起，采样器不会自动连起来，除非脚本在中间接过手。有的乐器靠过渡样本把两个音缝成一根线，有的乐器根本不该缝；分不清这两种情形，脚本只会把接缝越修越明显。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道采样器如何按 note-on 触发样本、note-off 如何结束或淡出样本，也知道一段弦乐或管乐录音里总带着起音与尾音。不必会写 KSP 或其他脚本语言，但要能听出两个音之间那道接缝。读完应能做到：说清连奏脚本到底监听什么事件；按乐器和音程选择过渡样本，而不是一套样本走天下；遇到声音发糊或句子发飘时，先排查门槛、延迟与释放处理，而不是急着加更多过渡。相关术语可回查 [[glossary:legato]] 与 [[glossary:sampler]]。
 
 ## 先听断在哪
 
@@ -61,7 +58,7 @@ source_level: B
 {"src":"assets/images/prod-legato-scripting.svg","alt":"连奏脚本的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Legato Scripting: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先关掉脚本，把目标乐句弹一遍，标出每一处接缝属于换弓、换弦、换把、吐音还是滑音。
 2. 打开单声部连奏，把重叠门槛设在几毫秒这一起点，弹一遍看是否漏触发；再逐步加长，直到双音头出现，然后退回到双音头出现前的位置。
@@ -77,12 +74,6 @@ source_level: B
 
 同一件乐器在不同音区也不完全一致：高把位的换弦距离短，低把位的换弦距离长，过渡样本若不分音区，高音会显得拖、低音会显得急。因此按乐器分只是第一步，按音区分才是第二步。
 
-## 具体案例
-
-musicnet-000067 是贝多芬第十五弦乐四重奏第一乐章，长句里的换弓与换弦正是连奏脚本要模仿的缝。它提供的是乐句材料：可以把其中一段旋律单独抽出来，在采样器上分别用开关脚本的两版弹一遍，听换弓处是否还留着厚边。
-
-pdmx-000065 是巴赫第一大提琴组曲，单声部线条没有和声遮挡，过渡音一假就听得出。这类素材最适合做严苛测试：任何其他声部都盖不住过渡样本的破绽。musicnet-000020 是巴赫第三大提琴组曲前奏，快速走句里每一次落指都可能触发过渡，适合检验门槛是否过宽——如果连快速重复音都被当成过渡，就该让轮替组接手。三条素材都在库中有真实 ID，可按 ID 检索核对，它们提供的是待处理的乐句，而不是已经写好的脚本。
-
 ## 听什么
 
 ```audiolab
@@ -91,7 +82,7 @@ pdmx-000065 是巴赫第一大提琴组曲，单声部线条没有和声遮挡�
 
 先听每个音之间的接缝，再想象脚本把后一个音的起音换成了过渡。这是合成演示，不含可切换的连奏脚本，因此它练的是听接缝的习惯，不是某套脚本的评测。听的时候把注意力放在第二音进入的那几毫秒：那里决定整条线是否成立。
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -107,12 +98,6 @@ pdmx-000065 是巴赫第一大提琴组曲，单声部线条没有和声遮挡�
 快速重复同一个音、又让它们略微重叠时，连奏脚本会把每次重复都当成过渡，声音反而糊成一片，这时该让[[glossary:sampler|采样器]]里的轮替组接手。超过八度的跳进，多数过渡样本只覆盖常见音程，硬触发不如留一个短缝。延迟也是代价：为了等过渡样本，播放器可能整体推迟几毫秒，实时演奏时这份延迟会传到手指上。脚本能修的是音符之间的接缝，修不了不合理的分句。
 
 还有一种更隐蔽的误用：把脚本当成修正演奏的工具。如果原始演奏的节奏本身不稳，过渡样本只会把不稳的地方包得更圆滑，却没有解决根因。遇到这种情形，先修演奏或分句，再考虑要不要上脚本。
-
-## 练习与验收标准
-
-做三个练习。第一，取一条单声部旋律，分别用开关脚本的两版弹三遍，记录每次接缝是「厚边」「黏连」还是「干净」，找出门槛的可用区间。第二，在同一条旋律上只改过渡电平，从过响到过轻各弹一遍，听出多出一个音与断开之间的分界。第三，换一件管乐器复测同一套参数，记录哪些参数必须跟着改。
-
-验收标准是：能说清脚本监听的是 note-on 与 note-off 的重叠，而不是音高本身；能按乐器与音程分别选出过渡样本，并解释为什么弦乐过渡不能直接套到长笛上；遇到双音头、尾音硬切、声音发糊或手感发飘，能分别定位到门槛、释放、电平与延迟中的某一处。做到这三点，连奏脚本就从玄学变成了可逐项核查的接缝处理。
 :::
 
 ::: en
@@ -121,10 +106,6 @@ Stack two notes and most samplers simply play both. A legato script is what turn
 ```image
 {"src":"assets/images/prod-legato-scripting-en.svg","alt":"连奏脚本的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Legato Scripting: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know how a sampler triggers a sample on note-on and ends or fades it on note-off, and that a recorded string or wind phrase always carries an attack and a tail. You do not need to write KSP or any scripting language, but you should be able to hear the seam between two notes. By the end you should be able to: say which events the script actually watches; choose transition samples by instrument and interval rather than using one set for everything; and, faced with muddiness or a loose feel, check the threshold, delay and release handling before adding more transitions. Revisit [[glossary:legato]] and [[glossary:sampler]] for terminology.
 
 ## Where the line breaks
 
@@ -162,12 +143,6 @@ A string legato is a bow change or a string crossing, and the transition carries
 
 The same instrument is not fully consistent across its range either: string crossings are short in high positions and long in low ones, so a sample that ignores the register drags in the highs and rushes in the lows. Choosing by instrument is only the first step; choosing by register is the second.
 
-## Concrete cases
-
-musicnet-000067 is Beethoven's String Quartet No. 15, first movement, whose long lines contain exactly the bow changes and string crossings a legato script has to imitate. It supplies phrasing material: extract one passage and play it twice on a sampler, with the script off and on, to hear whether a thick edge remains at the changes.
-
-pdmx-000065 is Bach's Cello Suite No. 1, a single-line texture with no harmony to hide behind, so a false transition is immediately audible. That makes it a strict test. musicnet-000020 is the prelude of Bach's Cello Suite No. 3, where every rapid placement could trigger a transition; it checks whether the threshold is too wide — if repeated notes are treated as transitions, round robin should take over. All three have real library IDs and can be checked by ID; they supply phrases to process, not finished scripts.
-
 ## What to listen for
 
 ```audiolab
@@ -176,7 +151,7 @@ pdmx-000065 is Bach's Cello Suite No. 1, a single-line texture with no harmony t
 
 Hear the seam between notes, then imagine the script replacing the next attack with a transition. This is a synthesis demo with no switchable legato script, so it trains the habit of hearing seams rather than evaluating any particular script. Put your attention on the few milliseconds as the second note arrives; that is where the whole line succeeds or fails.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|
@@ -193,7 +168,7 @@ On fast repeated notes the script treats every repeat as a transition and smears
 
 A subtler misuse is treating the script as a fix for performance. If the underlying timing is unsteady, the transition only wraps that unsteadiness in a smoother surface without solving the cause. Fix the playing or the phrasing first, then decide whether a script is needed.
 
-## Exercises and acceptance criteria
+### Exercises and acceptance criteria
 
 Run three exercises. First, take a single-line melody and play it three times with the script off and on, logging whether each seam is thick, sticky or clean, to find a usable threshold range. Second, change only the transition level on the same melody, from too loud to too quiet, and locate the boundary between an added note and a break. Third, retest the same settings on a wind instrument and record which parameters had to change.
 

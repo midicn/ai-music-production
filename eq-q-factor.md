@@ -21,18 +21,15 @@ instances:
 sources:
   - Bristow-Johnson, Cookbook Formulae for Audio EQ Biquad Filter Coefficients.
   - Udo Zölzer, DAFX.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能在 DAW 里找到一段钟形滤波，知道中心频率、增益和 Q 各自的输入位置，也做过至少一次推子提升而不只是拖动预设。不需要先学滤波器数学，但要知道 −3 dB 点是什么意思：它是增益下降到峰值一半的位置，带宽就按这两点之间的距离算。读完你应该能解释为什么同一中心频率、同一提升量，只改 Q 会从整段变厚变成某个音高在叫；也能在一条素材上分别指出宽 Q 和窄 Q 适用的场合，而不是把 Q 当成越高越精确的旋钮。
-
 ## 要解决的事
 
 提升同一个频点，Q 值一变，声音就从整段变厚变成某个音高在叫。Q 不决定提升多少，它决定这个提升占多宽。
@@ -71,7 +68,7 @@ Q 是中心频率与带宽之比，带宽按 −3 dB 点计算。Q 越高，受�
 {"src":"assets/images/prod-eq-q-factor.svg","alt":"EQ 的 Q 值的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for The Q of an EQ: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一条素材并复制出旁通参照。先用干声听一遍，记住它本来的厚度和共鸣位置。
 2. 把增益设成一个明显但不夸张的量作为起点，例如几个 dB；Q 先放在偏窄位置，例如 4 到 8 之间。
@@ -80,13 +77,7 @@ Q 是中心频率与带宽之比，带宽按 −3 dB 点计算。Q 越高，受�
 5. 把增益收到实际需要的量，再把 Q 放宽到刚好覆盖问题。每改一次都做旁通对照并匹配响度。
 6. 如果目标是衰减，重复第 2 到第 5 步，但重点检查窄切之后尾音有没有变长；必要时换用更宽的 Q。
 
-## 具体案例
-
-场景一：一条提琴旋律，你怀疑某几个音的音身共鸣过强。可核查的做法是先用偏窄 Q 在 200 Hz 到 800 Hz 扫过，找出让那几个音突然呜一下的中心频率；然后只在该频率做小幅衰减，把 Q 放宽到不影响相邻音的程度，最后用旁通对照确认共鸣被压住而整段厚度还在。
-
-场景二：女声与钢琴同时出现，你想给女声加一点厚度而不动钢琴。这时宽 Q 的低幅提升更合适，因为窄 Q 会先抓住某一个元音，让某几个字听起来像被单独挑出来。判断依据不是频谱图上的曲线好看，而是换到另一句歌词时，是否还只有同一个元音被挑出来。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -98,23 +89,12 @@ Q 是中心频率与带宽之比，带宽按 −3 dB 点计算。Q 越高，受�
 
 Q 的排查顺序建议为：先确认滤波器类型，再确认增益量，最后才动 Q。把 Q 当成第一位要调的旋钮，是大多数误用的起点。
 
-## 练习与验收标准
-
-练习一：在同一段提琴上，用同一中心频率和同一增益，分别做宽松 Q 与极窄 Q 两个版本，匹配响度后切换。验收标准是你能说出哪一个听起来是整段变厚、哪一个是某个音高在叫，并说明判断来自哪一次对照。
-
-练习二：只靠 Q 把同一个共鸣从可闻变成不可闻，记下中心频率、增益和 Q 三个值。验收标准是相邻音的厚度基本不变，且你能解释为什么中心频率没有跟着改。
-
-练习三：在一个窄切版本上找出尾音是否变长，再用宽 Q 重做一次。验收标准是你能区分幅度切削和时域振铃，不把后者当成前者导致的音质改善。
-
-完成这三步后，面对新的素材你应该先问要影响多宽的一段频谱，再决定 Q 的数值。如果第一反应仍是越高越精确，回到排查表从滤波器类型重新走一遍。
-
 ## 相关条目
 
 进一步对照：[[glossary:eq]]、[[instrument:piano]]、[[instrument:voice]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-eq-q-factor-en.svg","alt":"EQ 的 Q 值的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for The Q of an EQ: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -151,12 +131,6 @@ Sweep a violin or voice from 200 Hz to 800 Hz, keep the boost fixed and change o
 
 This source only plays a fiddle phrase. It does not load an EQ and will not change Q for you. To hear a sweep difference, set different Q values on one passage in the DAW and match overall level before and after.
 
-## Easy to get wrong
-
-That a higher Q is always better; that Q changes width but not phase; that a narrow cut has no side effects.
-
-The side effects of a narrow cut are easy to miss: phase change crowds around the cut frequency and the time domain grows a ring, which can sound like an extra tail. Shelf Q is another trap — it only sets how steep the turn is, not which frequency is chosen. Using it as a bell sweep tends to move a whole shelf rather than one point.
-
 ## Actionable steps
 
 1. Pin one piece of material, duplicate it and keep a bypass copy. Listen dry first and note its thickness and where resonances sit.
@@ -165,12 +139,6 @@ The side effects of a narrow cut are easy to miss: phase change crowds around th
 4. Stop at that frequency, hold gain steady and sweep Q from narrow to wide. Note when it sounds like one pitch calling out and when it sounds like a thicker range.
 5. Bring gain down to the amount you actually need, then widen Q until it just covers the problem. Make a bypass comparison and match loudness after each change.
 6. If the goal is a cut, repeat steps two to five but watch whether a tail appears after a narrow cut. Widen Q if it does.
-
-## A concrete case
-
-Case one: a fiddle line where a few notes sound boxy. A checkable approach is to sweep with a narrow Q from 200 Hz to 800 Hz and find the centre where those notes suddenly hum. Cut slightly at that frequency alone, widen Q until neighbouring notes are unaffected, then use bypass to confirm the boxiness is gone and the body remains.
-
-Case two: voice and piano together, where you want thickness on the voice without touching the piano. A low-level wide boost suits this, because a narrow one will grab a single vowel and make certain words stick out. The test is not how the curve looks; it is whether another line of lyrics still pulls out the same vowel.
 
 ## Failure cases and checks
 
@@ -194,7 +162,7 @@ Exercise three: on a narrow cut, find out whether the tail grew longer, then red
 
 With these done, a new piece of material should first prompt the question of how wide a stretch you want to affect, and only then a Q value. If your first thought is still that higher is more precise, go back to the check table and start from filter type.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:eq]], [[instrument:piano]], [[instrument:voice]].
 :::

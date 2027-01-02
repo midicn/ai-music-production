@@ -21,18 +21,15 @@ instances:
 sources:
   - 工程模板的组成与保存方式——依据来自 DAW 文档。
   - 模板中的路由、监听与导出设置，对照音乐制作工作流惯例整理。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能在 DAW 里新建轨道、建立总线、保存工程并调用导出预设，也知道监听链与导出设置放在哪里。不需要先做复杂工程，但要先接受一个前提：模板不是万能工程，而是一份预先搭好的骨架，用来省掉重复决定的时间。读完你应该能说清模板包含什么、不包含什么、为什么越简单越耐用、怎样按类型分模板，并能用可核查的对照判断模板是否改变了监听或总线音色。你还要知道，这里的电钢琴演示只用于比较同一短句在空白工程与模板里的差别，不能代替对模板结构的逐项检查。
-
 ## 卡住的地方
 
 每次从零建轨，命名、颜色、总线与监听都要重来，忙起来最容易漏。模板把这些决定提前做好，让注意力留给音乐。
@@ -71,7 +68,7 @@ source_level: B
 {"src":"assets/images/prod-session-templates.svg","alt":"工程模板的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Session Templates: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 确定模板类型，例如歌曲、配乐或播客，只保留这一类工程真正需要的轨道与总线。
 2. 先设置采样率、缓冲区大小与文件命名规则，再放总线与参考轨。
@@ -80,15 +77,7 @@ source_level: B
 5. 用同一段电钢琴短句在空白工程与模板里各听一次，比较监听链与总线音色。
 6. 每季度清理一次，删除不再用的插件与轨道，并复测模板是否仍按预期工作。
 
-## 具体案例
-
-场景一：歌曲模板。放一条节拍轨、几条音频轨与一组乐器轨，设置鼓与音乐的分组总线，导出预设对齐交付格式；不放播客或配乐专用的轨道。
-
-场景二：配乐模板。按弦乐、木管、铜管、打击建立分组总线，给参考轨留位置，便于按 cue 对齐画面；轨道数量按常做编制估算，不按最大编制堆满。
-
-场景三：游戏配乐模板。以短循环片段为基本单位，预置片段命名与段落标记，便于拼接；试听时用短小的城市循环检查片段结构是否顺手。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 打开模板后的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -101,23 +90,12 @@ source_level: B
 
 排查顺序是：先确认模板不含具体素材，再查全局设置与导出预设，然后看轨道与插件数量，最后才做听感比较。模板含素材时，所有设置检查都会被旧内容干扰，必须先清掉。
 
-## 练习与验收标准
-
-练习一：为歌曲工程建一个模板，只保留需要的轨道、总线与导出预设。验收标准是新建工程后无需删除任何旧素材，且导出格式与交付要求一致。
-
-练习二：用同一段电钢琴短句在空白工程与模板里各听一次。验收标准是你能说清差别是否来自监听链或总线，而不是乐器音色。
-
-练习三：清理一份用了半年的模板，删除不再用的插件与轨道后重新新建工程验证。验收标准是启动更快、设置仍按预期继承，且你没有为一次性项目保留骨架。
-
-完成这三步后，面对新项目你应该先选对模板，再验证设置，最后才开工。如果第一反应是为每个项目新建一个模板，回到排查表从模板是否含素材那一行重新开始。
-
 ## 相关条目
 
 进一步对照：[[glossary:daw]]、[[glossary:bus]]、[[glossary:stems]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-session-templates-en.svg","alt":"工程模板的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Session Templates: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -154,12 +132,6 @@ Play the same electric-piano phrase in an empty project and in the template. The
 
 Play it in an empty project and in the template, then compare space. The difference should come from the monitoring chain and buses, not the instrument; if the template sounds dull on opening, check what sits on the bus before touching the instrument preset. Hearing tells you that the template changed the sound, while the cause is found in the structure. This example only supplies a phrase and performs no structural check, so it cannot replace inspecting routing and plug-ins.
 
-## Easy to get wrong
-
-More templates is not more professional; one or two used often are enough. A template cannot make arranging decisions for you; it only removes repeated work.
-
-Assuming more templates means more professionalism tends to produce skeletons used once, adding maintenance cost; one or two regularly used are enough. Assuming a template can make arranging decisions is another mistake: it lays out tracks and buses, but melody and part distribution remain yours. A hidden risk is that a template freezes the last session's settings, including outdated plug-ins or a wrong monitoring chain, which makes regular cleaning more important than constant adding.
-
 ## Actionable steps
 
 1. Choose a template type such as song, cue or podcast and keep only tracks and buses that this type truly needs.
@@ -168,14 +140,6 @@ Assuming more templates means more professionalism tends to produce skeletons us
 4. Match export presets to the delivery format and verify inheritance by creating a new session from the saved template.
 5. Play the same electric-piano phrase in an empty project and in the template, comparing monitoring and bus tone.
 6. Clean quarterly by removing unused plug-ins and tracks, then retest that the template still behaves as expected.
-
-## A concrete case
-
-Case one: a song template. Keep one click track, several audio tracks and instrument tracks, set grouped buses for drums and music, and align export presets with the delivery format; leave out podcast and scoring tracks.
-
-Case two: a scoring template. Build grouped buses for strings, woodwinds, brass and percussion, leave a slot for the reference track to align with picture, and size the track count by the ensembles you regularly use rather than the largest possible one.
-
-Case three: a game-scoring template. Use short loop clips as the basic unit, pre-set clip names and section markers, and test with a short urban loop that the clip structure is convenient.
 
 ## Failure cases and checks
 
@@ -200,7 +164,7 @@ Exercise three: clean a template that has been in use for months, then create a 
 
 With these done, a new project should first prompt choosing the right template, then verifying settings, and only then starting work. If your first move is to create a new template for every project, return to the check table and start at whether the template holds material.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:daw]], [[glossary:bus]], [[glossary:stems]].
 :::

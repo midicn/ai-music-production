@@ -21,19 +21,16 @@ instances:
 sources:
   - 混音交母带的余量、采样率与是否含总线处理的惯例——依据来自后期制作惯例。
   - 母带只做全局判断而不重混的原则，对照母带工程教材惯例整理。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 混音与母带是两道不同的工序。混音决定作品内部怎么组织，母带决定它作为成品如何面对外界。把两件事混在一起做，最常见的结果是两边都没做好：内部比例没定，外部关口也没守。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道均衡、压缩与声像在混音里做什么，也见过限制器。不必做过母带，但要能听出单件乐器被压扁与整体被处理的差别。读完应能做到：说清混音与母带各自解决什么问题；按规格交付一个留有余量、不含最终限制器的混音；遇到人声后退或鼓变扁时，判断该回混音还是该收母带处理。相关术语可回查 [[glossary:limiter]] 与 [[glossary:maximizer]]。
 
 ## 问题
 
@@ -51,7 +48,7 @@ source_level: B
 {"src":"assets/images/prod-mixing-vs-mastering.svg","alt":"母带与混音的分工的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Mixing versus Mastering: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 在混音阶段解决频率冲突、动态与声像，确保单件乐器的取舍都在这一层完成。
 2. 导出与工程同采样率、24 bit 的版本，起点可设为留出若干 dB 的峰值余量。
@@ -67,12 +64,6 @@ source_level: B
 
 「遇到单件乐器的问题就回混音」是这条分工里最难执行也最重要的一句。它要求母带方克制、混音方负责，双方都把问题定位到正确的工序。如果母带阶段发现镲片太刺，正确做法是回混音调整那件乐器的音色与电平，而不是在母带上切一个窄带——后者会影响所有素材。共用参考曲则是为了统一「好」的标准，省去来回猜对方在听什么。
 
-## 具体案例
-
-pdmx-000435 是贝多芬第九的合唱与乐队层次，适合判断混音平衡是否已经完成：如果合唱与乐队的关系已经清楚，母带只需处理整体；如果层次本身混乱，母带无能为力。musicnet-000236 是勃拉姆斯钢琴四重奏的声部交织，能听出母带是否破坏内部比例——过度的全局压缩会把四个声部糊成一块。
-
-oga-000004 是短小的游戏战斗循环，适合练习混音交付与母带处理的边界：它短到可以反复对比，用来听「全局处理越界」发生在哪一步。三条素材都在库中有真实 ID，可按 ID 检索核对；它们提供的是听音参照，不是已经分好工序的工程文件。
-
 ## 听什么
 
 对比混音版与母带版，听人声位置、低频紧度和鼓的起音。若人声后退、鼓变扁，说明处理越界了。下面这段弦乐可以听声部是否仍然分得开。
@@ -83,7 +74,7 @@ oga-000004 是短小的游戏战斗循环，适合练习混音交付与母带处
 
 先听四个音各自的轮廓，再想母带压缩会不会把它们糊成一块。这是合成演示，没有真实的主链处理，练的是对「内部比例是否被破坏」的注意。做真实对比时，用 bypass 在母带处理前后对切，并保持响度一致，否则响度差会冒充比例差。
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -100,11 +91,9 @@ oga-000004 是短小的游戏战斗循环，适合练习混音交付与母带处
 
 还有一种误解是把母带当成「让声音变大」的步骤。响度确实是母带的目标之一，但它必须与音色一致性、交付规格一起考虑；为了响度牺牲内部比例，等于把混音的工作在母带里重做一遍，而且做得更粗糙。
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，取一段混音，分别挂与不挂总线限制器各听一遍，记录鼓瞬态与人声稳定性的变化。第二，把同一段分别做轻、中、重三档全局压缩，听四个声部从分开到糊成一块的分界。第三，为一段素材写一份交付说明，列出余量、位深、采样率与总线处理，请人按说明核对导出文件。
-
-验收标准是：能说清混音与母带各自解决什么问题，以及为什么把单轨问题留到母带效率更低；能按规格交付一个留有余量、不含最终限制器的混音；遇到人声后退、鼓变扁或声部糊住，能分别定位到总线处理、全局压缩过量与内部比例。做到这三点，两道工序就从「谁更响」变成了可明确交接的流程。
+[[glossary:limiter]]、[[glossary:maximizer]]、[[glossary:lufs]]
 :::
 
 ::: en
@@ -113,10 +102,6 @@ Mixing and mastering are separate stages. The mix builds the record inside; mast
 ```image
 {"src":"assets/images/prod-mixing-vs-mastering-en.svg","alt":"母带与混音的分工的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Mixing versus Mastering: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know what EQ, compression and panning do in a mix and have seen a limiter. You need not have mastered a record, but you should be able to hear the difference between a single instrument being squashed and a whole record being processed. By the end you should be able to: say what each stage solves; deliver a mix with headroom and no final limiter according to spec; and, faced with a receding vocal or flattened drums, decide whether to return to the mix or pull back the master processing. Revisit [[glossary:limiter]] and [[glossary:maximizer]] for terminology.
 
 ## The problem
 
@@ -146,12 +131,6 @@ Solve clashes, dynamics and panning in the mix, and export at the session rate a
 
 "If one instrument is wrong, return to the mix" is the hardest line to keep and the most important. It asks the mastering engineer to be restrained and the mixing engineer to be responsible, both locating the problem in the right stage. If a cymbal is too harsh at mastering, the right fix is to adjust that instrument's tone and level in the mix, not to cut a narrow band globally, which affects everything. A shared reference fixes the standard of "good" and removes the guesswork about what the other person is hearing.
 
-## Concrete cases
-
-pdmx-000435 is Beethoven's Ninth with its chorus and orchestral layers, suited to judging whether the mix balance is finished: if the relation between choir and orchestra is already clear, mastering only handles the whole; if the layers are muddy, mastering cannot help. musicnet-000236 is a Brahms piano quartet with interwoven parts, able to show whether mastering has damaged internal proportions — too much global compression turns four parts into one blur.
-
-oga-000004 is a short game battle loop, suited to practising the boundary between mix delivery and mastering: short enough to compare repeatedly, it shows where "global processing overstepped" happens. All three have real library IDs and can be checked by ID; they supply listening references, not session files with the stages already separated.
-
 ## What to listen for
 
 Compare the mix and master for vocal position, low-end tightness and drum attack. If the vocal moves back or drums flatten, processing has overstepped.
@@ -162,7 +141,7 @@ Compare the mix and master for vocal position, low-end tightness and drum attack
 
 Hear each note's outline, then ask whether master compression would smear them together. This is a synthesis demo with no real master chain, so it trains attention to whether internal proportions survive. For a real comparison, cut between the processed and bypassed master at matched loudness, or a loudness difference will masquerade as a difference in proportion.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

@@ -22,19 +22,16 @@ instances:
 sources:
   - Giannoulis, Massberg and Reiss, Digital Dynamic Range Compressor Design, JAES 2012.
   - Bobby Owsinski, The Mixing Engineer's Handbook, sidechain section.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 侧链压缩的价值不在泵感，而在于让一条声部在另一条出现时按可控的时机后退。这一篇把检测路径、触发与恢复写成可核查的步骤，并用真实素材说明什么时候该改用动态均衡或自动化。
-
-## 读者前提与学习目标
-
-你需要一个能把两条声部分开路由的工程：一条作为被压对象，另一条作为触发信号。还需要能观察增益衰减读数，并在整段回放里比较开关侧链前后的差别。不需要先记住某套舞曲参数，但要明白检测信号和被处理声音是两回事。读完应当会做三件事：说明谁触发、谁让位、让位持续多久；用增益衰减曲线核对触发是否落在预期的击打上；判断恢复是否及时，以及动态均衡或自动化是否更适合当前问题。没有真实的外部触发路由时，单独播放一个音色并不能展示侧链动作，这一点要先接受。
 
 ## 问题
 
@@ -52,13 +49,9 @@ source_level: B
 {"src":"assets/images/prod-sidechain-compression.svg","alt":"侧链压缩的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Sidechain Compression: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 把侧链设置写成固定流程。第一步，把被压声部接到压缩器的音频输入，把触发声部接到侧链输入，并用检测监听确认信号来源。第二步，将阈值设到只有目标击打才触发的位置，观察增益衰减是否每次落点都动。第三步，设定需要的最小让位量，宁可先小一点，再按需要增加。第四步，听被压声部是否在下一音之前恢复；恢复太晚就缩短释放，太早导致掩蔽就适当延长。第五步，在整段里比较侧链开关两种状态，匹配总体响度后再判断，避免把更响当成更好。第六步，如果只有某个频带冲突，改用动态均衡或自动化，只处理那一块。每步只改一个设置，改完回到整段。
-
-## 具体案例
-
-用工程里的真实素材可以把三种情形各核一次。规律底鼓可用作外部触发：把底鼓送进侧链、贝斯送进音频输入，确认每次落点都有增益衰减，并在贝斯轨道上比较有无让位。游戏配乐可以把鼓与贝斯分轨渲染，在宿主里接外部侧链，比较让位开与关的差别；这样触发信号与被压对象完全分离，便于核对路由。密集鼓点可测试释放是否及时恢复：在两次击打之间观察增益衰减是否回到零，并听合奏里贝斯有没有断档。这些素材提供的是可回放的场景；若手里没有可分轨的工程，单独播放一个音色并不能展示侧链行为。
 
 ## 听什么
 
@@ -68,7 +61,7 @@ source_level: B
 {"type":"instrument","gm":"Synth Bass 1","synth":"plucked","phrase":["E1","E1","G1","E1"],"label":"侧链练习的贝斯短句","label_en":"Bass material for sidechain practice","hint":"在 DAW 录下贝斯，另用底鼓送入压缩器外部侧链；观察每次触发的衰减与两次触发间的恢复。","hint_en":"Record the bass in a DAW and feed a separate kick into the compressor’s external sidechain. Observe reduction per trigger and recovery between triggers."}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 下面几种情形在侧链里反复出现。左列是听到的现象，中列是被忽略的环节，右列是可执行的动作。
 
@@ -85,10 +78,6 @@ source_level: B
 
 以为侧链只属于舞曲；以为释放越短越紧；以为侧链能替代编曲上的让位。实际上人声触发伴奏让位同样常见，释放长短要看音符长度与律动，短释放也可能导致调制失真。侧链处理的是信号出现时的音量关系，编曲上让两个声部错开时间，往往更根本。还有一种误会是把增益衰减读数当成效果保证：读数只说明压缩器动作了，触发点是否正确、恢复是否自然，仍要靠耳朵在整段里确认。把这几条误会放下，侧链才会从预设参数回到时机判断。
 
-## 练习与验收标准
-
-验收看能否独立走完一次设置。第一，能说清谁触发、谁让位、让位持续多久。第二，能用检测监听确认侧链输入来自预期的轨道，而不是靠猜。第三，能把阈值设到只有目标击打才触发，并用增益衰减曲线核对。第四，能说明恢复太晚该调释放而不是阈值，并说出过快动作可能带来的调制失真。第五，能在整段里匹配响度比较开关两种状态，而不是凭响度差下结论。第六，能说出至少一个改用动态均衡或自动化的理由。六项里独立做到五项，就可以把这套流程用到自己的工程；做不到的回到对应那一节。
-
 ## 相关条目
 
 进一步对照：[[glossary:sidechain]]、[[glossary:compressor]]、[[glossary:bus]]、[[instrument:drum-kit]]。
@@ -100,10 +89,6 @@ The value of sidechain compression is not the pump; it is making one part step b
 ```image
 {"src":"assets/images/prod-sidechain-compression-en.svg","alt":"侧链压缩的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Sidechain Compression: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-You need a session where two parts can be routed separately: one to be processed, one to act as the trigger. You also need to see gain-reduction readings and to compare sidechain off and on in full-section playback. You do not need to memorise dance-music settings, but you should understand that the detector signal and the processed sound are two different things. By the end you should be able to say who triggers, who gives way and for how long; check on the gain-reduction curve that the trigger lands on the intended hits; and judge whether recovery is timely, or whether dynamic EQ or automation suits the problem better. Without a real external-trigger route, a single preset sound cannot demonstrate sidechain behaviour — accept that before anything else.
 
 ## The problem
 
@@ -117,13 +102,9 @@ Choose the trigger, the reduced part and the intended ducking interval. A kick m
 
 Feed bass to the audio input and kick to the sidechain, verifying routing and detector audition. Set threshold for intended hits, then choose the required ducking. Adjust release so bass recovers at the needed point. If only one band conflicts, compare dynamic EQ or automation rather than ducking the whole bass. Ratio sets the ceiling of the movement, threshold decides when it starts and release decides when it ends; set the latter two first, then revisit ratio. Detector audition lets you hear the trigger itself and confirm it comes from the expected track. Judge everything in the full section, because the point of the sidechain only shows up in combination.
 
-## Executable steps
+## Walkthrough
 
 Make sidechain setup a fixed routine. First, route the part to be processed to the audio input and the trigger to the sidechain input, then confirm the source with detector audition. Second, set the threshold so only the intended hits trigger, and check that gain reduction moves on every hit. Third, choose the smallest ducking that works; start low and increase only if needed. Fourth, hear whether the processed part returns before the next note — shorten release if it is late, lengthen it slightly if early return leaves masking. Fifth, compare sidechain off and on across the full section and match overall loudness before judging, so louder is not mistaken for better. Sixth, if only one band conflicts, switch to dynamic EQ or automation and treat that band alone. Change one setting per step and return to the full section each time.
-
-## Concrete cases
-
-Real material in the library lets you check three situations. A regular kick can act as an external trigger: feed the kick into the sidechain and the bass into the audio input, confirm gain reduction on every landing, and compare ducking on and off on the bass track. A game cue allows drums and bass to be rendered separately and an external sidechain to be routed in a DAW, so the trigger and the processed part are fully separated and the routing is easy to verify. Dense hits test whether recovery is timely: watch gain reduction return to zero between hits and listen for gaps in the bass within the mix. These references provide playable scenarios; without a session you can split into tracks, a single preset sound will not show sidechain behaviour.
 
 ## What to listen for
 
@@ -133,7 +114,7 @@ Keep the same kick-and-bass passage, compare sidechain off and on, and note trig
 {"type":"instrument","gm":"Synth Bass 1","synth":"plucked","phrase":["E1","E1","G1","E1"],"label":"Bass material for sidechain practice","label_en":"Bass material for sidechain practice","hint":"Record the bass in a DAW and feed a separate kick into the compressor’s external sidechain. Observe reduction per trigger and recovery between triggers.","hint_en":"Record the bass in a DAW and feed a separate kick into the compressor’s external sidechain. Observe reduction per trigger and recovery between triggers."}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 These situations recur in sidechain work. The left column is what you hear, the middle the overlooked link, the right an action you can take.
 
@@ -149,10 +130,6 @@ These situations recur in sidechain work. The left column is what you hear, the 
 ## Common misconceptions
 
 That sidechain belongs only to dance music; that a shorter release is tighter; that sidechain replaces arrangement. A vocal ducking the backing is just as common, release length depends on note length and groove, and very short release can cause modulation distortion. A sidechain manages level relationships when a signal appears; writing the parts so they avoid each other in time is often more fundamental. Another trap is treating gain-reduction readings as a guarantee: they show the compressor moved, but whether the trigger lands correctly and recovery sounds natural still has to be heard in the full section. Drop those assumptions and sidechain work moves from preset values back to timing decisions.
-
-## Practice and acceptance criteria
-
-Judge whether you can complete a setup on your own. One: state who triggers, who gives way and for how long. Two: confirm with detector audition that the sidechain input comes from the intended track, not by guessing. Three: set the threshold so only the intended hits trigger, and verify it on the gain-reduction curve. Four: explain why late recovery calls for a release change rather than a threshold change, and name the distortion a too-fast action can cause. Five: compare sidechain off and on in the full section at matched loudness rather than from a level difference. Six: give one reason to use dynamic EQ or automation instead. Manage five of the six independently and the routine is ready for your own sessions; revisit the relevant section for the rest.
 
 ## Related entries
 

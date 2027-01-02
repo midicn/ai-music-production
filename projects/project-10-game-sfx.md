@@ -13,10 +13,12 @@ order: 1010
 sources:
   - 站内方法条目：job-game-sfx、fmod、granular-sampling、round-robin-and-articulations（2026-12-31 核对）。
   - 本页为站内项目练习规格，参数为起始参考值，不引用外部作品或受版权保护的素材。
-updated: 2026-12-31
+updated: 2027-01-02
 reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
+content_type: article
+source_level: B
 ---
 
 ::: zh

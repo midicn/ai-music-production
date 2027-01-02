@@ -17,15 +17,15 @@ sources:
   - https://github.com/multimodal-art-projection/YuE
   - https://github.com/openai/whisper
   - https://github.com/facebookresearch/demucs
-updated: "2026-12-17"
+updated: 2027-01-02
 reviewed_on: 2026-12-17
 next_review: 2027-06-15
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 器乐片段可以靠氛围过关，人声不行：一个字唱错、一口气断错位置，听众立刻出戏。这一课不要求你会声乐，而是给你一套**写词—试唱—核对—导出**的检查流程，并明确「可编辑」在不同工具里到底意味着什么。
 
 > 版本提醒：各模型对歌词语言、段落标签、旋律/曲谱编辑的支持不同，例如 ACE-Step 类模型以标签与歌词配合生成，YuE 系模型强调符号化/曲谱规划，MusicGen、Stable Audio Open 1.0 等则主要面向器乐或音频片段而非完整歌曲人声。使用前查当前模型卡，不要把某一家功能当成全部模型通用。
@@ -137,14 +137,13 @@ source_level: B
 
 返回[栏目目录](../lab-index/)；上一课：[第 5 课 · 生成控制](../lab-l05-generation-control/)。
 
-## 半音偏差与咬字音高
+### 半音偏差与咬字音高
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "interval", "a": "C4", "b": "C#4", "label": "C4–C#4 小二度", "label_en": "C4–C#4 minor second", "hint": "浏览器合成示意；用相邻半音核对唱词音高，再判断跑调是演唱、修音还是导出移调。", "hint_en": "Browser-synthesised illustration; use adjacent semitones to check sung pitch before blaming tuning or export.", "hint2": "先分开听两个音，再听合在一起的关系。"}
 ```
-
 :::
 
 ::: en
@@ -247,19 +246,6 @@ Do not generate a full three-minute song immediately. Take 2–4 chorus lines fo
 - **Training data and outputs**: check weight licences and platform terms separately; confirm commercial use, disclosure and client sublicensing in Lessons 13–14.
 - Do not generate defamatory, sexual, hateful or impersonating lyrics/voices; moderation and legal risk are project risks.
 
-## Self-check
-
-- [ ] Lyrics are laid out by section and phrase, and line counts/estimated seconds match the Lesson 4 timeline;
-- [ ] A short audition found at least one pronunciation or timing issue, with before/after recorded;
-- [ ] I checked at least two breaths/pauses and one phrase ending in a DAW/editor;
-- [ ] I can state whether I am delivering a mix, separated stems, dry vocal, MIDI or session;
-- [ ] I did not call separated stems "original dry vocals", and used no unauthorised voices or lyrics;
-- [ ] Any cloud stage has platform, date and terms-check result recorded.
-
-Next, handle the other half: split finished audio into stems, repair problems, mix and do local revisions instead of regenerating the whole track whenever something is wrong.
-
-Back to [the catalogue](../lab-index/); previous: [Lesson 5 · Generation Control](../lab-l05-generation-control/).
-
 ## Semitone offset and sung pitch
 
 This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
@@ -267,5 +253,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "interval", "a": "C4", "b": "C#4", "label": "C4–C#4 小二度", "label_en": "C4–C#4 minor second", "hint": "浏览器合成示意；用相邻半音核对唱词音高，再判断跑调是演唱、修音还是导出移调。", "hint_en": "Browser-synthesised illustration; use adjacent semitones to check sung pitch before blaming tuning or export.", "hint2": "先分开听两个音，再听合在一起的关系。"}
 ```
-
 :::

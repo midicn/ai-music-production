@@ -19,24 +19,15 @@ sources:
   - https://www.fmod.com/docs/2.04/studio/authoring-events.html
   - https://www.audiokinetic.com/
   - https://www.fmod.com/docs/2.04/studio/glossary.html
-updated: "2026-11-29"
+updated: 2027-01-02
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-循环素材在展示器里听一两次往往没问题，进游戏后却可能在几百次重复里暴露接缝：尾音被切、节拍错位、底噪突然跳变、电平轻微起伏。这类问题靠再听一遍很难稳定复现，必须把审计变成有固定步骤和记录的流程。
-
-本页面向音频设计师和集成工程师，学完应能对一段游戏循环做单变量接缝审计，定位断点属于素材、循环点、电平还是引擎播放设置。前提是已有可导出的循环文件和引擎中可重复触发的播放入口；相关背景见[游戏状态切换表](../game-state-transition-map/)与[AI 游戏音频](../ai-for-game-audio/)。本文不冒充模型输出，浏览器合成音不作能力证据，易变事实按 2026-11-29 核验。
-
-```image
-{"src":"assets/images/game-audio-loop.svg","alt":"游戏音频从循环、分层、状态切换进入中间件，再经过延迟、断网、长时运行与故障切换验收，最后交付运行时资产。","alt_en":"Game audio moves from loops and layers through state switching and middleware, then latency, offline, long-run and failover testing before runtime delivery.","caption":"自绘示意图：展示版好听不等于引擎里可用。","caption_en":"Original diagram: a polished demo is not proof of engine-ready audio.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## 接缝审计的对象与原则
 
 审计对象是循环点前后的一小段音频，以及引擎在这个点上的行为。它不是评价整段音乐好不好听，而是回答三个问题：循环点能否被准确识别；接缝处是否有可听断点；断点经过多次重复是否稳定出现。
@@ -45,7 +36,7 @@ source_level: B
 
 接缝问题按来源分四类：素材本身首尾波形不匹配；循环点设在了非零点或半拍上；首尾电平或噪声底不同；引擎播放引入缓冲或采样率转换。四类问题的处理方式不同，混在一起试会越改越乱。
 
-## 可执行步骤：定位接缝
+## 上手操作
 
 第一步，准备对照文件。导出原始循环一份作为基线，不改动。再准备若干副本，每个副本只改一个变量：一个只移动循环点，一个只做首尾交叉淡化，一个只对齐首尾电平，一个只改导出采样率。所有副本保存哈希和改动说明。
 
@@ -75,15 +66,7 @@ source_level: B
 
 通过线按轮次写。素材轮通过条件是原始素材在最优循环点下二十遍无明显断点；循环点轮通过条件是选定循环点二十遍无明显断点；电平轮通过条件是首尾电平与噪声底无跳变；播放轮通过条件是引擎内同样二十遍无明显断点。任何一轮出现明显断点，先定位再进入下一轮。轻微断点可以记录后进入下一轮，但必须在最终结论里写明残留。
 
-## 具体案例：二十遍循环试听
-
-设定一个可核查的练习：一段四小节环境音乐，导出为四十四点一千赫兹、二十四位立体声 WAV，循环点初步设在第四小节末尾。基线在展示器里单听无问题，但游戏里重复到第七遍左右出现轻微咔嗒。
-
-素材轮用四个副本各听二十遍：原始、首尾交叉淡化二十毫秒、只截掉尾部残余、只保留前两小节。记录显示交叉淡化副本明显咔嗒次数为零，其余副本仍有出现，于是把问题定位到素材首尾不匹配。
-
-循环点轮固定交叉淡化素材，把循环点从第四小节末尾移到第三小节末尾再听二十遍，咔嗒出现但节拍错位消失；说明第四小节末尾的对齐更好，保留原循环点。电平轮对齐首尾 RMS 后再听，未听到电平跳变。播放轮进引擎重复二十遍，仍然有轻微咔嗒，检查发现引擎启用了实时重采样；关闭重采样后复测通过。结论写清是哪一轮解决了哪一类断点，不写成某一次试听的印象。
-
-## 失败案例与排查
+## 常见故障定位
 
 失败一，一次改多项。表现为改完听起来好了，但说不出是哪一项起作用。排查方法是回看记录里的冻结项；正确做法是把改动拆回单变量轮次重做。
 
@@ -105,16 +88,6 @@ source_level: B
 :::
 
 ::: en
-## Reader prerequisites and learning goals
-
-A loop often sounds fine in a preview player, then reveals its seam after hundreds of repetitions in game: a cut tail, a beat slip, a jump in noise floor or a small level shift. Such faults are hard to reproduce by listening once more; auditing has to become a fixed procedure with records.
-
-This page is for audio designers and integration engineers. By the end you should be able to run a one-variable seam audit on a game loop and attribute a break to material, loop point, level or engine playback settings. You need an exportable loop file and a repeatable in-game trigger; see [game state transition map](../game-state-transition-map/) and [AI for game audio](../ai-for-game-audio/). This page does not impersonate model output and does not use browser-synthesized audio as capability evidence. Volatile facts are dated 2026-11-29.
-
-```image
-{"src":"assets/images/game-audio-loop.svg","alt":"游戏音频从循环、分层、状态切换进入中间件，再经过延迟、断网、长时运行与故障切换验收，最后交付运行时资产。","alt_en":"Game audio moves from loops and layers through state switching and middleware, then latency, offline, long-run and failover testing before runtime delivery.","caption":"自绘示意图：展示版好听不等于引擎里可用。","caption_en":"Original diagram: a polished demo is not proof of engine-ready audio.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## Object and principle of the audit
 
 The object is the short span of audio around the loop point plus the engine's behaviour at that point. This is not a judgement of whether the music is good; it answers three questions: can the loop point be located accurately, is there an audible break there, and does the break appear consistently across repetitions.
@@ -123,7 +96,7 @@ Two principles. First, same input and one variable at a time: to test the loop p
 
 Seam faults fall into four sources: mismatched first and last waveforms; a loop point placed off zero-crossing or off the beat; differing end levels or noise floors; and engine buffering or sample-rate conversion. Each has a different fix, so mixing them makes the audit progressively less clear.
 
-## Executable steps: locate the seam
+## Walkthrough
 
 Step one, prepare comparison files. Export the original loop as an untouched baseline. Prepare copies that each change one variable: one moves only the loop point, one applies only a short crossfade at the ends, one aligns only end levels, one changes only export sample rate. Save hashes and a change note for every copy.
 
@@ -153,15 +126,7 @@ Fix four break types: cut tail, beat slip, level jump and noise or floor shift. 
 
 State the pass line per round. Material round passes when the original material shows no obvious break over twenty passes at the best loop point; loop-point round passes when the chosen point shows none over twenty; level round passes when end levels and noise floor show no jump; playback round passes when the engine shows no obvious break over the same twenty. If a round shows an obvious break, locate it before starting the next. Slight breaks may proceed but must be written into the final conclusion as residual.
 
-## Concrete case: twenty-pass loop listening
-
-Use a checkable exercise. A four-bar ambient loop exported at 44.1 kHz, 24-bit stereo with the loop point initially at the end of bar four. The baseline is clean in preview but produces a slight click around the seventh repetition in game.
-
-In the material round, listen twenty times each to four copies: original, twenty-millisecond crossfade at the ends, tail residue trimmed only, and first two bars only. The crossfade copy shows zero obvious clicks while the others still produce them, so the fault is located to mismatched end material.
-
-In the loop-point round, fix the crossfaded material and move the point to the end of bar three for twenty passes; the click returns but the beat slip disappears, so the bar-four point is kept. In the level round, align end RMS and no level jump is heard. In the playback round, engine repetition still yields a slight click; inspection shows real-time resampling is enabled, and disabling it passes the retest. The conclusion states which round resolved which break type, not the impression from one listening session.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 Failure one, changing several items at once. Symptom: it sounds better but nobody can say which change worked. Check frozen items in the record; the fix is to split the change back into single-variable rounds.
 

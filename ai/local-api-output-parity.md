@@ -19,31 +19,22 @@ sources:
   - https://huggingface.co/docs/diffusers/en/using-diffusers/reusing_seeds
   - https://github.com/facebookresearch/audiocraft
   - https://github.com/facebookresearch/demucs
-updated: "2026-11-29"
+updated: 2027-01-02
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-本地模型和云端 API 常被当成两条可以互相替换的路线，但同一提示、同一参数在两端未必给出同一结果。这个页面教你做一件有限且可核查的事：在受控条件下比较两端的输出，并判断差异来自模型、参数、服务实现还是随机性。学完应能给出一份让别人照着就能重跑的对照记录。
-
-前提是你已经能分别在本地和 API 各跑通一次最小任务。若还没建立统一任务单，先读[批量生成与队列](../batch-generation-queue/)和[云端与本地模型](../cloud-vs-local-models/)。本页不冒充任何模型输出，也不把浏览器合成音当作能力证据；所有易变事实按 2026-11-29 核验。
-
-```image
-{"src":"assets/images/evaluation-rubric-heatmap.svg","alt":"可用性、可改性、一致性和权利四个维度分别按一分、三分、五分评估；任何一项为一分时暂停交付，并进行双人盲听。","alt_en":"Four dimensions—usability, editability, consistency and rights—are scored from one to five; any one-point score blocks delivery and triggers independent blind review.","caption":"自绘示意图：分数是筛子，不是法律意见或作品排名。","caption_en":"Original diagram: scores are a screening tool, not legal advice or a ranking of artworks.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## 对照的目的与边界
 
 对照要回答的是可复核性，不是谁更好听。一个结果如果能靠输入、版本、参数和随机条件重建，它就适合进入工程流程；如果每次都要靠运气复现，再好听也不适合批量生产。量表分数是筛选工具，不是作品排名，更不是法律意见。
 
 边界要先写清。两端模型标识可能不同，参数名也可能不同；把“看起来一样”的参数当成同一变量，是对照最常见的错误。凡是不能确认等价的项，一律记为未知，不记为相同。结论只覆盖你实测的这一次输入和这一组版本，不外推到整个产品。
 
-## 可执行步骤：建立最小对照
+## 上手操作
 
 第一步，固定输入。选一段你有权使用、时长不超过二十秒的素材或一个短提示，保存原始文件与哈希。两端使用同一份输入副本，不做隐式重采样或裁剪；若某端必须转换格式，把转换步骤写成可复现的操作并记录参数。
 
@@ -71,15 +62,7 @@ source_level: B
 
 分数必须附证据短句。写一致性四分，就要注明三次运行的哈希关系或结构差异；写权利三分，就要注明哪一项仍在等待书面确认。没有证据的分数不计入结论。
 
-## 具体案例：同一提示的本地与 API
-
-设定一个可核查的练习：一段十二秒器乐提示，要求前两秒进入主题、第八秒有一次明显落点、尾音干净、导出立体声 WAV。本地端使用你已锁版本的开放权重模型，API 端使用你账号当前可用的对应入口；两端参数只取能确认等价的那些，其余记未知。
-
-第一轮固定种子与参数，两端各跑三次。记录三次输出哈希是否一致，并逐条听结构落点。若本地三次一致而 API 三次不一致，结论写 API 端在本次条件下未表现出可复现性，而不是写 API 更差。
-
-第二轮只改种子，两端各跑一次。比较落点是否仍在第 24 秒对应的相对位置、尾音长度是否漂移。第三轮只改时长参数一档，看两端是否同样响应。三轮做完，你能得到一张表，明确哪些差异来自随机、哪些来自参数、哪些无法归类只能记未知。
-
-## 失败案例与排查
+## 常见故障定位
 
 失败一，把不同模型当成同一变量。表现为对照结论一会儿本地赢一会儿 API 赢。排查方法是核对两端模型标识与版本；正确做法是把模型层差异作为单独一轮，不与随机层混跑。
 
@@ -101,23 +84,13 @@ source_level: B
 :::
 
 ::: en
-## Reader prerequisites and learning goals
-
-Local models and cloud APIs are often treated as interchangeable routes, yet the same prompt and settings may not yield the same result on each. This page teaches a limited, checkable task: compare outputs under controlled conditions and decide whether a difference came from the model, the settings, the service implementation or randomness. By the end you should produce a record another person can rerun.
-
-You must already be able to complete one minimal task on each side. If you have no shared task schema yet, read [batch generation and queues](../batch-generation-queue/) and [cloud versus local models](../cloud-vs-local-models/). This page does not impersonate any model output and does not use browser-synthesized audio as capability evidence. All volatile facts are dated 2026-11-29.
-
-```image
-{"src":"assets/images/evaluation-rubric-heatmap.svg","alt":"可用性、可改性、一致性和权利四个维度分别按一分、三分、五分评估；任何一项为一分时暂停交付，并进行双人盲听。","alt_en":"Four dimensions—usability, editability, consistency and rights—are scored from one to five; any one-point score blocks delivery and triggers independent blind review.","caption":"自绘示意图：分数是筛子，不是法律意见或作品排名。","caption_en":"Original diagram: scores are a screening tool, not legal advice or a ranking of artworks.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## Purpose and boundary of the comparison
 
 The question is reviewability, not which result sounds better. A result that can be rebuilt from inputs, versions, settings and random conditions is fit for an engineering workflow; one that needs luck to reproduce is not, however pleasant it sounds. Scores are a screening tool, not a ranking of artworks and not legal advice.
 
 Set boundaries first. Model identifiers may differ and parameter names may differ; treating parameters that merely look alike as the same variable is the most common error in a comparison. Anything you cannot confirm as equivalent is recorded as unknown, never as identical. Conclusions cover only the input and versions you tested and are not extrapolated to a whole product.
 
-## Executable steps: build the smallest comparison
+## Walkthrough
 
 Step one, fix the input. Choose a short piece of material or a short prompt you are allowed to use, no longer than twenty seconds, and save the original file plus its hash. Both sides use the same copy with no implicit resampling or trimming; if one side requires a format conversion, write it as a reproducible operation and log its settings.
 
@@ -145,15 +118,7 @@ Use four dimensions scored one, three or five. Usability asks whether at least o
 
 Every score carries a short evidence note. A consistency score of four states the hash relationship or structural differences across three runs; a rights score of three states which item still awaits written confirmation. Scores without evidence do not enter the conclusion.
 
-## Concrete case: one prompt, local and API
-
-Use a checkable exercise: a twelve-second instrumental prompt with a theme in the first two seconds, a clear hit at second eight, a clean tail and a stereo WAV export. Use a version-pinned open-weight model locally and the corresponding entry point currently available on your account for the API; take only settings you can confirm as equivalent on both sides and mark the rest unknown.
-
-Round one fixes seed and settings with three runs each side. Record whether the three hashes match and listen to each hit placement. If local is stable across three and API is not, write that the API showed no reproducibility under these conditions rather than that the API is worse.
-
-Round two changes only the seed, one run each side. Check whether the hit still sits at the expected relative position and whether tail length drifts. Round three changes only the duration setting by one step and checks whether both sides respond alike. With three rounds done, a table states which differences came from randomness, which from settings and which remain unclassifiable as unknown.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 Failure one, treating different models as one variable. Symptom: the verdict flips between local and API. Check by verifying identifiers and versions on both sides; the fix is to make the model layer its own round, never mixed with randomness.
 

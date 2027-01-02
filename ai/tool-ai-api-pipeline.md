@@ -21,13 +21,14 @@ tool_jobs: ["交付", "声音设计", "编曲"]
 tool_verified: "2026-11-28"
 instances: []
 sources: ["https://platform.stability.ai/", "https://elevenlabs.io/docs/eleven-api/guides/cookbooks/sound-effects"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "接口流水线需要查看真实端点的请求、返回、鉴权与错误处理约定；一段音频能播放不代表任务轮询、重试、限流和成本记录已经实现。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

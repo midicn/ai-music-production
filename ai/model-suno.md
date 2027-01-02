@@ -24,15 +24,15 @@ model_verified: "2026-11-28"
 links: ["[[glossary:timbre]]", "[[glossary:stems]]", "[[period:contemporary]]"]
 instances: ["groove-000006", "groove-000007", "mutopia-000622", "abcmisc-001329"]
 sources: ["https://help.suno.com/en/articles/13670529", "https://help.suno.com/en/articles/13925249", "https://help.suno.com/en/articles/13924801", "https://suno.com/release-notes", "https://suno.com/terms", "官方帮助、发布说明与条款于 2026-11-28 核对；操作练习为复现协议，编辑未执行账号内生成、下载或 MIDI 测试。"]
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Suno">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -213,7 +213,6 @@ Let the city fade behind
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Suno">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>

@@ -17,17 +17,17 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/README.md
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/batches/batch-01/%E9%AA%8C%E6%94%B6%E6%8A%A5%E5%91%8A.md
-updated: "2026-12-30"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "现象、根因与修复来自 music-studio/README.md 第 5 节、batch-01 验收报告与 feedback/ledger.jsonl（2026-12-30）。"
 reviewed_on: 2026-12-30
 next_review: 2027-06-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 如果你在 4-01《走过的路》的旧版 MV 里觉得“唱的歌词和屏幕上的字幕对不上，甚至内容有差别”，那不是错觉。这是 batch-01 复核阶段发现并修掉的一类真实缺陷，也是为什么现在人声 MV 必须过歌词门禁、字幕必须按实际音轨对齐。
 
 ```image
@@ -62,11 +62,9 @@ source_level: B
 这次修复的是**选曲、演唱音轨与字幕同步**。画面仍沿用原来的 12/12/12/7 镜 keyframes/shots，个别镜头与歌词句是氛围对应而非逐字直译（例如 4-01 第 3 句对应镜头仍是弹吉他青年）。如果你要求每个镜头都严格演出该句歌词的字面场景，需要重生成对应 keyframes 与 shots；这是下一轮可选的精细化方向，不应被误解为已全部完成。
 
 下一步可读 [第 07 课：完整 MV](../../learn/l07-make-a-mv/) 了解现行字幕与画面规则，或 [更新记录](../../updates/) 查看本轮其他变更。
-
 :::
 
 ::: en
-
 If the old MV for theme 4-01 (“The Road We Walked”) felt as though the singing and the subtitles did not match — or even differed in content — that was not an illusion. It was a real class of defect found and fixed during batch-01 review, and the reason vocal MVs now must pass a lyric gate and take subtitle timings from the actual audio track.
 
 ```image
@@ -101,5 +99,4 @@ The old five-dimension proxy review considered vocal-band acoustics but **never 
 This fix covers **track choice, singing audio and subtitle sync**. Visuals still use the original 12/12/12/7 keyframes/shots, and some shots match a lyric's mood rather than its literal scene (for example, line 3 of 4-01 still shows a young guitarist). Making every shot literally perform its line requires regenerating keyframes and shots; that is an optional next refinement, not something already completed.
 
 Next, read [Lesson 07: a full MV](../../learn/l07-make-a-mv/) for current subtitle and visual rules, or [Updates](../../updates/) for the rest of this round.
-
 :::

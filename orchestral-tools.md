@@ -30,15 +30,15 @@ instances:
 sources:
   - 产品线、单件售卖方式与录音场地，对照厂商公开页面整理。
   - SINE 播放器的功能范围与授权条款（厂商文档）。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Orchestral Tools">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -89,10 +89,6 @@ source_level: B
   <text x="36" y="648" font-family="system-ui,sans-serif" font-size="10" fill="#6E6A64">本篇结构示意 · 依据本页小节标题生成</text>
 </svg>
 ```
-## 读者前提与学习目标
-
-你需要一块 SSD、一个能跑大采样库的宿主，以及一段自己写的八小节配器草稿；不需要先买齐整套，但要能听出厅堂比例、连奏接缝与声部厚度。读完应当会做四件事：说清"厅堂比 AIR 干"在选型上意味着什么；判断一段音乐缺的是声部深度还是整体冲击；用一条起点流程在模板里验证室内乐与大编制；在表格里认出连奏越界、厅堂残留、体积与授权这几类失败并给出动作。写到的麦克风比例与加载范围都是起点：先把这条立住，才不会按"整套更完整"的直觉下单。
-
 ## 适用工作
 
 按声部搭出一套柏林管弦，写传统配器而不是拼预制。用 Metropolis Ark 做预告片式的厚铜管与合唱冲击。单件买齐缺的声部，例如低音提琴或低音长号。用 Layers 做当代配乐的持续音与织体。在同一工程里把柏林弦乐与 Metropolis Ark 的铜管并置，也是常见做法。缺一支独奏乐器时，买对应的独奏模块即可。把分轨交出去，或在模板里只加载当前 cue 用到的模块。
@@ -109,13 +105,9 @@ source_level: B
 {"src":"assets/images/prod-orchestral-tools.svg","alt":"Orchestral Tools 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Orchestral Tools: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，在 musicnet-000308 这类弦乐五重慢乐章上，只加载需要的声部作为起点，听每个声部能否单独辨认。第二步，把近场麦克风作为起点，逐渐加入树麦，听厅堂比例从多少开始盖过旋律；这是麦克风比例的验证。第三步，在一段连奏上只用 keyswitch，起点把键位设在常用位置，听音程跨越时接缝是否露出。第四步，在 musicnet-000090 这类快速经过句上试交替弓法，起点把重复音交给 round-robin，听是否还出现机械的重复感。第五步，在 mutopia-000498 这类完整管弦上按段落加载模块，起点只加载当前段用到的声部，看动力层次能否撑住。第六步，在 oga-000002 这类管弦加电子的配乐里，把柏林模块与电子层并置，起点给管弦留出中频，听是否互相掩蔽。第七步，把 articulation set 的键位统一写进模板，换 cue 时不再重设。每步只改一处，改完回听一次。
-
-## 具体案例
-
-库里的四条都能作为核查参照，但都不是这套库的工程文件。musicnet-000308 是弦乐五重的慢乐章，声部独立、连奏多：用它检验室内乐写法，起点每个声部单独听，再看合起来是否还清楚。musicnet-000090 是四重奏的强奏与快速经过句：用它检验连奏音程与交替弓法的边界，起点在快速段切到 staccato，听是否比硬撑连奏更自然。mutopia-000498 是完整管弦乐的动力层次：用它对照成套模块能否撑住大编制，起点按段加载，听渐强是否断层。oga-000002 是游戏配乐的管弦加电子层：用它对照 hybrid 模板，起点给管弦留出中频，听电子层是否抢位置。这些曲目提供可听参照，不能替你判断自己机器的磁盘与内存余量。
 
 ## 怎么听出来
 
@@ -127,7 +119,7 @@ source_level: B
 
 补充两点：先在一首短曲上跑通一件模块，再决定要不要补齐其余声部；把键位与麦克风比例写进模板，否则每首曲子都会重新花时间在同样的设置上。
 
-## 失败案例与排查
+## 常见故障定位
 
 下面几种情形在使用这类管弦库时最常见。左列是听到的现象，中列是被忽略的环节，右列是可执行的核查动作。
 
@@ -150,10 +142,6 @@ source_level: B
 
 先学 articulation set 的键位组织、麦克风位置的比例、按 cue 只加载需要的模块。先在一首短曲里跑通，再读这里的管弦乐配器、采样库整理、legato 与 round-robin 三篇。把这三件事当成一条验证链：键位统一、比例可调、按段加载，才算真正用起这套库。
 
-## 练习与验收标准
-
-验收看动作，不看说法。第一，能说清"厅堂比 AIR 干"对选型的影响。第二，能在一件乐器上做出近场到树麦的两次比例对比。第三，能在连奏上听出接缝并换演奏法。第四，能确认快速重复音的 round-robin 是否生效。第五，能在一条 cue 上只加载需要的模块。第六，能在表格八种情形里认出至少三种并给出动作。六项里做到五项，就可以把这套库用进自己的配乐；做不到的回到对应那一节。
-
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 2","synth":"bowed","phrase":["C3","G3","C4","E4","G4"],"label":"柏林弦乐的中低音区","label_en":"Berlin strings in the lower middle","hint":"先听房间与近场的比例，再想这一句该用哪支麦克风","hint_en":"Hear the room against the close mic, then choose which signal the line needs"}
 ```
@@ -164,8 +152,6 @@ source_level: B
 :::
 
 ::: en
-
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Orchestral Tools">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -220,10 +206,6 @@ source_level: B
 {"src":"assets/images/prod-orchestral-tools-en.svg","alt":"Orchestral Tools 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Orchestral Tools: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## Prerequisites and learning goals
-
-You need an SSD, a host that runs large sample libraries and an eight-bar orchestral sketch of your own; you do not need to buy the whole collection first, but you must be able to hear the room balance, legato joins and section weight. By the end you should be able to say what "a tighter room than AIR" means for selection; judge whether a passage is missing section depth or overall impact; run one starting workflow that checks chamber and full-orchestra writing in a template; and recognise legato overreach, room residue, size and licence failures in the table and name an action for each. Microphone ratios and loading ranges below are starting points. Fix that idea first or you will buy on the instinct that a bigger set is more complete.
-
 ## Jobs it covers
 
 A Berlin orchestra can be assembled section by section for traditional orchestration rather than preset collage. Metropolis Ark supplies the thick brass and choir hits a trailer needs. Missing sections, such as double bass or bass trombone, can be bought one at a time. Layers covers the sustained tones and textures of contemporary scoring. Placing Berlin strings beside Metropolis Ark brass in one cue is standard practice. Stems can be delivered, or the template can load only the modules the current cue uses.
@@ -236,13 +218,9 @@ Samples are split into modules by section and articulation, all read by the SINE
 
 That structure decides two things: microphone ratios are adjusted per cue, so one instrument can serve different styles — set a starting ratio before comparing; and legato covers only recorded intervals, so fast scales cannot be left to it — use alternate bowings or switch to staccato. Buying by module means you fill gaps, but a wrong purchase cannot be recovered.
 
-## Executable steps
+## Walkthrough
 
 First, on a slow string-quintet movement like musicnet-000308, load only the parts needed as a starting point and hear whether each can be picked out. Second, take the close microphones as a starting point and add tree mics gradually, hearing at what ratio the room begins to cover the melody; this is the microphone-balance check. Third, use only keyswitches on a legato line, set keys at a common starting position and hear whether joins show on large intervals. Fourth, try alternate bowings on a fast passage like musicnet-000090, handing repeated notes to round-robin at a starting point and listening for mechanical repetition. Fifth, load modules by section on a full orchestral piece like mutopia-000498, starting with only the current section's parts and hearing whether the dynamic arc holds. Sixth, place Berlin modules beside an electronic layer in a cue like oga-000002, leaving the midrange clear for the orchestra at a starting point and hearing whether they mask each other. Seventh, write the articulation-set keys into the template so a new cue needs no reset. Change one thing at a time and play back after each.
-
-## Concrete cases
-
-All four references work as checks, but none is a project from this library. musicnet-000308 is a slow movement for string quintet with independent parts and much legato: use it for chamber writing, starting with each part alone before judging the ensemble. musicnet-000090 has strong passages and fast runs for quartet: use it for the edge of legato intervals, starting by switching to staccato in the fast section and hearing whether that beats forcing legato. mutopia-000498 is a full orchestral dynamic arc: use it to see whether the set holds a large ensemble, loading by section and hearing whether the crescendo breaks. oga-000002 is a game cue mixing orchestra and electronics: use it against a hybrid template, leaving the midrange clear for the orchestra at a starting point and hearing whether the electronic layer takes over. These tracks provide playable references; they cannot measure your own disk and RAM headroom.
 
 ## What to listen for
 
@@ -252,7 +230,7 @@ Place the check at three listening points. First the room: add tree mics from a 
 
 SINE is shallower than Kontakt: there is no deep sample editing or scripting, so complex mapping moves into the DAW. The room is still present, and close mics can sound thin, so a fully dry pop arrangement needs another library. Legato intervals are limited, and fast scales and repeated notes depend on alternate bowings or a switch to staccato; solo strings remain less expressive than a dedicated solo library. Size grows quickly: a module runs from a few gigabytes to tens, a full Berlin setup into the hundreds, an SSD is required, and a complete template loads slowly. Licences are perpetual, account-bound and non-transferable, and modules cannot be resold separately. Buying by module also means knowing what is missing up front; a wrong purchase cannot be recovered. The strength of this library is weight, not detail. Two more: run one module through a short piece before deciding to fill out the rest, and write keys and mic ratios into the template or every new piece repeats the same setup work.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 These are the detours most common with this kind of orchestral library. The left column is what you hear, the middle the overlooked link, the right an action you can take.
 
@@ -274,10 +252,6 @@ Spitfire offers a wetter, more complete film sound; EastWest puts several orches
 ## First three things
 
 Learn how an articulation set is keyed, how microphone positions change the image, and how to load only the modules a cue needs. Then read the site's orchestration, sample library organisation, legato, and round-robin entries. Treat these three as one verification chain: consistent keys, adjustable ratios and section-by-section loading.
-
-## Practice and acceptance criteria
-
-Judge actions, not claims. One: say what "a tighter room than AIR" means for selection. Two: make two ratio comparisons from close mics to tree mics on one instrument. Three: hear a legato join and change articulation. Four: confirm whether round-robin is cycling on repeated notes. Five: load only the modules a cue needs. Six: recognise at least three of the eight situations in the table and give an action for each. Manage five of the six and the library is ready for your scoring; revisit the relevant section for the rest.
 
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 2","synth":"bowed","phrase":["C3","G3","C4","E4","G4"],"label":"柏林弦乐的中低音区","label_en":"Berlin strings in the lower middle","hint":"先听房间与近场的比例，再想这一句该用哪支麦克风","hint_en":"Hear the room against the close mic, then choose which signal the line needs"}

@@ -30,11 +30,12 @@ tool_platforms: [通用]
 tool_price: 不适用
 tool_jobs: [选型, 协作]
 tool_verified: 2026-10-30
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -43,10 +44,6 @@ source_level: B
 ## 要判断什么
 
 先问对方要改到哪一层：平衡、时值、音符还是触发逻辑。再问版本与插件：有没有同款宿主、同大版本、同插件。最后问交付介质：文件多大、能否嵌入媒体、用什么盘传。
-
-## 读者前提与学习目标
-
-开始前只需要先问一个问题：对方拿到工程到底要改什么。只改平衡，给分轨；要挪片段，给交换格式；要改音符，给乐谱文件。本节提到的格式、采样率与时间码都是起点和示例，用来建立尺度感，不是固定规格。读完应做到四件事：按修改深度反推交换格式；说清 AAF 带不走什么；做一次空工程交换测试；把版本、帧率与起点写成双方确认的一页。你不需要先学完后期流程，只要知道交换的是数据不是意图就够。
 
 ## 选择表
 
@@ -60,7 +57,7 @@ source_level: B
 {"src":"assets/images/prod-daw-by-collaboration.svg","alt":"按协作与工程交换选的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Choosing a DAW by Collaboration and Exchange: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先问对方要改到哪一层：平衡、时值、音符还是触发逻辑，再决定交什么。
 2. 再问版本与插件：有没有同款宿主、同大版本、同插件，缺一项就先说明。
@@ -80,11 +77,7 @@ source_level: B
 - 工程版本不同，打开会提示缺失或静默替换。
 - 云盘同步工程时，二进制文件冲突会损坏工程。
 
-## 具体案例
-
-用本页四首实例对应四种可核查的交接：openscore-000001 是人声与钢琴的艺术歌曲，谱面与音频都要交给别人，是乐谱交换的参照；oga-000004 是分层战斗曲，层与层要分开交，是分轨交换的参照；musicnet-000248 是木管五重奏，五份分谱各自独立，是多方交付的参照；mutopia-000789 是人声与钢琴的叙事小品，速度与力度变化多，是交换后要不要重建的参照。核查动作是：先在第三首上确认分谱独立可用，再用第二首走分轨，用第一首走 MusicXML，最后用第四首检查速度与力度有没有在交换后重建。四首都列在本页实例里，可以在库中回听核查；这里不声称任何格式能带走全部信息。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -103,16 +96,6 @@ source_level: B
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","B4","A4","G4","E4","D4"],"label":"一段要被别人接着改的素材","label_en":"Material someone else has to keep editing","hint":"听句尾有没有留出余地，再想交换后哪一处最难重建","hint_en":"Hear whether the phrase leaves room, then judge what would be hardest to rebuild after the handoff"}
 ```
-## 练习与验收标准
-
-练习一：为 openscore-000001 做一次 MusicXML 交换测试，确认谱面与音频都能打开。验收标准是能列出对方需要重建的部分。
-
-练习二：用 oga-000004 走一次分轨交付，核对起点与采样率。验收标准是导入后没有时间偏移，分层仍然独立。
-
-练习三：用 musicnet-000248 做多方分谱交付，再拿 mutopia-000789 检查速度与力度。验收标准是能说明哪一项交换后必须重建。
-
-练习四：为一版真实交付写一页确认单，含版本、插件、帧率与起点。验收标准是另一团队照单能复核全部四项。
-
 ## 相关条目
 
 进一步对照：[[glossary:daw]]、[[glossary:stems]]、[[glossary:automation]]。
@@ -125,10 +108,6 @@ The first step in choosing for collaboration is not choosing software. It is ask
 
 Ask how deep the other side must edit: balance, timing, notes or trigger logic. Ask about versions and plug-ins: same host, same major version, same plug-ins. Ask about delivery media: file size, embedded or referenced audio, and which drive carries it.
 
-## Prerequisites and learning goals
-
-Start with one question: what does the other person actually need to change? Balance only, send stems. Move clips, send an interchange file. Change notes, send a score. The formats, sample rates and timecode values here are starting points and examples for scale, not fixed specifications. By the end you should be able to do four things: infer the format from the depth of edit; say what AAF leaves behind; run an empty-session exchange; and write a one-page confirmation of version, frame rate and time origin. You do not need post-production first — knowing that you exchange data, not intent, is enough.
-
 ## The decision table
 
 For picture post, export AAF from Pro Tools, keeping clip positions, levels and fades. For arranging and composition, use MusicXML, which Dorico, Sibelius and MuseScore all read. For a remote mixer, send stems with timecode, all at 48 kHz and 24 bit, starting at 0:00. For a game team, exchange Wwise or FMOD projects and bank versions with an event list. For a stage handoff, supply a project copy, a scene list and a spare machine.
@@ -137,7 +116,7 @@ For picture post, export AAF from Pro Tools, keeping clip positions, levels and 
 
 A short film to sound post: bounce the music in Cubase or Logic Pro, export AAF plus a reference video, confirm start timecode and frame rate, and attach a music cue sheet. A co-arranger abroad: send the melody as MusicXML for Dorico or Sibelius to engrave, send audio as stems, and never send the whole project. A game update: lock the Wwise project and the Unity plug-in version together, and update the event table when names change.
 
-## Executable steps
+## Walkthrough
 
 1. Ask how deep the edit goes: balance, timing, notes or trigger logic, then decide what to send.
 2. Ask about versions and plug-ins: same host, same major version, same plug-ins; flag anything missing.
@@ -157,11 +136,7 @@ A short film to sound post: bounce the music in Cubase or Logic Pro, export AAF 
 - Different project versions produce missing items or silent substitutions on open.
 - Cloud sync of a live project can corrupt binary files on a conflict.
 
-## A concrete case
-
-Map the four instances to four verifiable handoffs: openscore-000001 is an art song with voice and piano where both score and audio go to someone else, the score-exchange reference; oga-000004 is a layered battle cue whose layers must be delivered separately, the stem reference; musicnet-000248 is a woodwind quintet with five independent parts, the multi-party delivery reference; mutopia-000789 is a narrative piece with many tempo and dynamic changes, the reference for deciding what must be rebuilt after exchange. The verifiable action is to confirm independent parts on the third, run stems on the second, MusicXML on the first, and check tempo and dynamics on the fourth. All four are listed in this page's instances and can be re-listened to in the library; this entry makes no claim that any format carries everything.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -194,7 +169,7 @@ Exercise three: deliver separate parts for musicnet-000248, then check tempo and
 
 Exercise four: write a one-page confirmation for a real delivery with version, plug-ins, frame rate and time origin. The acceptance criterion is that another team can verify all four from your note.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:daw]], [[glossary:stems]], [[glossary:automation]].
 :::

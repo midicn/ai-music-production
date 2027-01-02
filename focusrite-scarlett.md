@@ -29,15 +29,15 @@ sources:
   - 厂商公开的输入输出、幻象电源与监听功能说明，参考官方页面。
   - 话放增益与低灵敏度动圈话筒的匹配关系；录音惯例是主要依据。
 tool_verified: 2026-10-30
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Focusrite Scarlett">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -114,15 +114,7 @@ source_level: B
 
 先学三件事：增益结构、直接监听与软件监听的区别、幻象电源什么时候开。再练一次两话筒摆位，把一支话筒录到 -12 dBFS 再谈音色。配合读话放、电容话筒、音频接口三条。
 
-## 读者前提与学习目标
-
-读前你需要知道话放增益、幻象电源与直接监听各管什么，也要能听出增益过大时的失真与底噪；如果还没接触过录音，先读「话放」与「电容话筒」。学完这篇，你应该能回答：两进两出够不够你的活；低灵敏度动圈为什么吃增益；以及怎么用一支木吉他与人声验证增益结构。文中电平值都是起点或示例。
-
-```image
-{"src":"assets/images/prod-focusrite-scarlett.svg","alt":"Focusrite Scarlett 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Focusrite Scarlett: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
-## 可执行步骤
+## 上手操作
 
 1. 接上话筒与 DI，确认需要的通道开幻象电源，其余关闭。
 2. 用要录的最强乐句试音，把增益调到峰值留有余量，起点是看 DAW 表头而非面板颜色灯。
@@ -131,10 +123,6 @@ source_level: B
 5. 低灵敏度动圈推到接近上限仍不够时，考虑前置放大器，而不是硬推到顶。
 6. 两路录唱与吉他时，先各录一条单独核对，再一起录并对齐。
 7. 接耳机口确认监听电平，录音中途避免拔插与劣质集线器。
-
-## 具体案例
-
-用库里的 thesession-000001（一支小提琴或长笛的单声部曲调）验证一路输入就够的场景：一支话筒录完，重点听底噪是否低于演奏。用 openscore-000009（人声加钢琴的短歌）验证两路同时录：一路唱一路伴，事后对齐修一修就能发。用 giantmidi-000916（独奏钢琴的起伏）练两话筒摆位：靠摆位而不是靠增益硬推，听琴箱共鸣是否自然。三首都在实例的清单里。
 
 ## 怎么听出来：参数与听感的对应
 
@@ -146,7 +134,7 @@ source_level: B
 | 高频提升开关 | 动圈听起来亮一些 | 与关闭版 A/B |
 | 换话筒摆位 | 明暗与空间感变化 | 固定增益只动话筒 |
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -156,14 +144,7 @@ source_level: B
 | 高频开关越开越假 | 固定曲线弥补不了话筒 | 关掉，改换话筒或摆位 |
 | 两路录完对不齐 | 没有先单独核对 | 重录并先对齐再合 |
 
-## 练习与验收标准
-
-练习一：用 thesession-000001 把单声部录到峰值有余量（起点值约 -12 dBFS）。验收：最强一句不失真，最弱一句底噪不明显。练习二：用 openscore-000009 两路录唱与琴。验收：对齐后听不出时间差。练习三：用 giantmidi-000916 做两话筒摆位。验收：不动增益只动摆位，琴箱共鸣更自然。三项通过，才算把增益结构学会。
-
-
 ## 四问自检：是什么、为什么、怎么听出来、哪里容易错
-
-收尾时用四句话自检。是什么——这页解决的是哪一类具体工作，而不是一张功能清单；为什么——判据来自工作流、参数与听感的对应，不是名字或价格；怎么听出来——用实例里的真实曲目做等响 A/B，先对齐响度再判断；哪里容易错——版本、授权、交接与主观响度差是最常见的翻车点。四句都写得出来，才算把判据学会。
 
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (steel)","synth":"plucked","phrase":["G2","D3","G3","B3","D4","B3","G3","D3"],"label":"一支话筒下的木吉他","label_en":"A steel-string guitar under one microphone","hint":"听拨弦的瞬态与琴箱共鸣，入门话放要接得住又不糊","hint_en":"Listen to the pick attack and body resonance; a budget preamp must hold it without blurring"}
@@ -252,11 +233,7 @@ On a smaller budget, the Behringer UMC range does the same job. Spending a littl
 
 Learn gain staging, the difference between direct and software monitoring, and when phantom power should be on. Then practise one two-microphone placement. Read the preamp, condenser microphone and audio interface entries alongside this one.
 
-## Reader prerequisites and learning goals
-
-Before reading, you should know what preamp gain, phantom power and direct monitoring do, and be able to hear distortion and noise when gain is pushed too far. If recording is new, read the preamp and condenser microphone pages first. By the end you should be able to answer: whether two in and two out is enough for your work; why a low-output dynamic eats gain; and how a guitar and a voice verify gain staging. All levels are starting points or examples.
-
-## Executable steps
+## Walkthrough
 
 1. Connect the microphone and DI; switch phantom power on only for channels that need it.
 2. Rehearse the loudest phrase and set gain with headroom, using the DAW meter as a starting point rather than the panel lights.
@@ -265,14 +242,6 @@ Before reading, you should know what preamp gain, phantom power and direct monit
 5. If a low-output dynamic still needs near-maximum gain, add an inline booster rather than pushing to the top.
 6. When recording voice and guitar on two inputs, check each alone first, then record together and align.
 7. Set the headphone level, and avoid unplugging or poor hubs mid-take.
-
-## Concrete cases
-
-Use thesession-000001 (a violin or flute single-line tune) for a one-input job: record it with one microphone and listen for noise below the performance. Use openscore-000009 (a short voice-and-piano song) for two inputs at once: one singing, one accompanying, aligned afterwards. Use giantmidi-000916 (solo piano dynamics) to practise two-microphone placement: rely on placement rather than gain, and hear whether the body resonance is natural. All three are in the instance list.
-
-```image
-{"src":"assets/images/prod-focusrite-scarlett-en.svg","alt":"Focusrite Scarlett 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Focusrite Scarlett: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
 
 ## How to hear it: mapping parameters to sound
 
@@ -284,7 +253,7 @@ Use thesession-000001 (a violin or flute single-line tune) for a one-input job: 
 | High-frequency switch | Dynamic mic sounds brighter | A/B with it off |
 | Changed mic placement | Brightness and space shift | Fix gain, move only the mic |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -297,15 +266,6 @@ Use thesession-000001 (a violin or flute single-line tune) for a one-input job: 
 ## Exercises and acceptance criteria
 
 Exercise one: record thesession-000001 with headroom (a starting point around -12 dBFS). Pass when the loudest phrase does not distort and the quietest is not noisy. Exercise two: record openscore-000009 on two inputs. Pass when no time offset is audible after alignment. Exercise three: place two microphones on giantmidi-000916. Pass when moving only the microphone improves the body resonance. All three mean gain staging is understood.
-
-
-## Self-check: what it is, why it works, how to hear it, where it goes wrong
-
-Close with four sentences. What it is: the specific job this page helps with, not a feature list. Why it works: the criteria come from workflow, parameters and what you hear, not from names or prices. How to hear it: use the real tracks in the instance list for level-matched A/B. Where it goes wrong: versions, licensing, handoff and unequal loudness are the common failures. If all four can be written in your own words, the criteria are learned.
-
-```audiolab
-{"type":"instrument","gm":"Acoustic Guitar (steel)","synth":"plucked","phrase":["G2","D3","G3","B3","D4","B3","G3","D3"],"label":"一支话筒下的木吉他","label_en":"A steel-string guitar under one microphone","hint":"听拨弦的瞬态与琴箱共鸣，入门话放要接得住又不糊","hint_en":"Listen to the pick attack and body resonance; a budget preamp must hold it without blurring"}
-```
 
 ## Related entries
 

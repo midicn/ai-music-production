@@ -30,11 +30,12 @@ tool_platforms: [macOS, Windows]
 tool_price: 订阅
 tool_jobs: [制谱, 分谱, 教学, 管弦乐]
 tool_verified: 2026-10-30
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -65,15 +66,7 @@ Dorico 在自动分谱与弹性间距上更强，新项目值得比较；MuseSco
 
 先学 Keypad 输入、Dynamic Parts、Magnetic Layout 的开关。读这里的打谱与排版规范、记谱软件导论、乐谱交换格式，用一首赞美诗走完总谱到分谱。
 
-## 读者前提与学习目标
-
-读前你需要知道总谱与分谱的区别，也知道 MusicXML 在换软件时承担什么角色；如果还没用过制谱软件，先看这里的记谱软件导论。学完这篇，你应该能回答：什么场景值得为 Sibelius 的院校与出版流程付订阅费；Dorico 与 MuseScore 分别在什么条件下更合适；以及怎么用一首赞美诗验证分谱是否随总谱同步。文中数值都是起点或示例，不代表固定设置。
-
-```image
-{"src":"assets/images/prod-sibelius.svg","alt":"Sibelius（记谱与院校生态）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Sibelius: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
-## 可执行步骤
+## 上手操作
 
 1. 先确认订阅或教育授权能覆盖你要用的机器，再决定离线工作时怎么归档。
 2. 从一份带歌词的赞美诗模板起步，用 Keypad 输入时值与临时记号，别急着做复杂编制。
@@ -82,10 +75,6 @@ Dorico 在自动分谱与弹性间距上更强，新项目值得比较；MuseSco
 5. 在 Review 模式里留下批注，把修改记录一起交给抄谱员或同事。
 6. 导出 PDF 与 MusicXML 各一份，再把 MusicXML 导回来看丢了哪些手动版面。
 7. 最后用平板打开一份分谱，确认翻页与字号在实际使用场景里可读。
-
-## 具体案例
-
-用 cyberhymnal-000005（四声部赞美诗加管风琴）走第一步：歌词、和声与管风琴伴奏都在同一份文件里，最适合检查四个声部各自的谱表是否对齐。用 musicnet-000248（木管五重奏乐章）试 Dynamic Parts：五份分谱的声部独立，抽谱后改一次总谱，看五份是否同步。用 pdmx-000600（进行曲短小、反复多）做学校乐队排练谱，检验多次反复后的页码与段落标记。用 pdmx-000007（交响曲钢琴缩编）判断密集谱面的排版边界：缩编把多个声部压在两行上，Magnetic Layout 解决不了所有碰撞。这四条曲目都在实例清单里，可逐条回放与复核。
 
 ## 怎么听出来：参数与听感的对应
 
@@ -97,7 +86,7 @@ Dorico 在自动分谱与弹性间距上更强，新项目值得比较；MuseSco
 | 改一次调号再抽谱 | 分谱随之更新 | 对比改动前后的分谱 |
 | MusicXML 往返 | 手动版面可能丢失 | 重新导入后逐页对照 |
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -107,10 +96,6 @@ Dorico 在自动分谱与弹性间距上更强，新项目值得比较；MuseSco
 | 密集页面仍有碰撞 | 自动避让有边界 | 手动微调该页 |
 | 老机器上滚动卡顿 | 大型总谱与多分谱 | 分批处理，关闭不必要的显示 |
 | 离校后无法启动 | 教育授权绑定机构 | 离校前确认个人授权路径 |
-
-## 练习与验收标准
-
-练习一：在 cyberhymnal-000005 上用 Keypad 输入一个四声部段落，验收：歌词与四个声部在总谱与分谱里都对齐。练习二：在 musicnet-000248 上改一次调号后重抽五份分谱，验收：五份分谱都反映改动且页码连续。练习三：在 pdmx-000007 上完成一次 MusicXML 往返，验收：能列出丢失的手动版面项并在 PDF 定稿里保留。三项通过，才算接上这套制谱流程。
 
 ```audiolab
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["C4","E4","G4","C5"],"label":"四个声部同唱一个和弦","label_en":"Four voices on one chord","hint":"听四个音是否齐，再想它们在分谱上要各自成页","hint_en":"Hear whether the four notes align, then picture each voice on its own part"}
@@ -149,11 +134,7 @@ Dorico is stronger on automatic part generation and elastic spacing, and new pro
 
 Keypad entry, Dynamic Parts, and when to switch Magnetic Layout off. Then read Engraving and Layout Rules, Introduction to Notation Software, and Score Exchange Formats, and take one hymn from score to parts.
 
-## Reader prerequisites and learning goals
-
-Before reading, you should know the difference between a full score and parts, and what MusicXML does when you move between programs. If you have not used notation software, start with the introduction to notation software on this site. By the end you should be able to answer: which situations justify paying for Sibelius's teaching and publishing chain; when Dorico or MuseScore fits better; and how to verify with one hymn that parts follow the score. All values here are starting points or examples, not fixed settings.
-
-## Executable steps
+## Walkthrough
 
 1. Confirm that a subscription or education licence covers the machines you use, and decide how to archive work for offline use.
 2. Start from a hymn template with lyrics; enter durations and accidentals with the Keypad before attempting complex scoring.
@@ -162,14 +143,6 @@ Before reading, you should know the difference between a full score and parts, a
 5. Leave comments in Review mode so revisions travel with the score to a copyist or colleague.
 6. Export both PDF and MusicXML, then import the MusicXML back to see which manual layout was lost.
 7. Open a part on a tablet and check that page turns and font size work in the real playing situation.
-
-## Concrete cases
-
-Start with cyberhymnal-000005 (a four-part hymn with organ): lyrics, harmony and accompaniment sit in one file, so it is the cleanest way to check that all four staves line up. Use musicnet-000248 (a wind quintet movement) for Dynamic Parts: five independent parts, so change the score once and see whether all five follow. Use pdmx-000600 (a short march with many repeats) for a school band rehearsal part, checking page numbers and repeat marks after several repeats. Use pdmx-000007 (a piano reduction of a symphony) to find the limit of automatic layout: a reduction squeezes several voices onto two staves, and Magnetic Layout cannot fix every collision. All four tracks are in the instance list and can be replayed.
-
-```image
-{"src":"assets/images/prod-sibelius-en.svg","alt":"Sibelius（记谱与院校生态）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Sibelius: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
 
 ## How to hear it: mapping parameters to sound
 
@@ -181,7 +154,7 @@ Start with cyberhymnal-000005 (a four-part hymn with organ): lyrics, harmony and
 | Change a key signature, then re-extract | Parts follow the score | Compare parts before and after |
 | MusicXML round trip | Manual layout may be lost | Re-import and compare page by page |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -200,7 +173,7 @@ Exercise one: enter a four-part passage with the Keypad on cyberhymnal-000005. P
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["C4","E4","G4","C5"],"label":"Four voices on one chord","label_en":"Four voices on one chord","hint":"Hear whether the four notes align, then picture each voice on its own part","hint_en":"Hear whether the four notes align, then picture each voice on its own part"}
 ```
 
-## Related entries
+### Related entries
 
 See also: [[glossary:score]], [[glossary:full-score]], [[instrument:voice]].
 :::

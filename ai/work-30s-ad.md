@@ -21,13 +21,14 @@ tool_verified: "2026-11-28"
 links: ["[[glossary:sync-license]]", "[[glossary:loudness-normalization]]", "[[glossary:cue]]"]
 instances: []
 sources: ["https://tech.ebu.ch/docs/r/r128s1.pdf", "https://helpx.adobe.com/premiere/desktop/add-audio-effects/apply-audio-effects/remix-in-premiere.html", "https://suno.com/terms/", "https://help.suno.com/en/articles/13925249"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "以下为虚构的澄野随行杯广告教学项目：画面按 25 fps、750 帧建立，48 kHz/24-bit WAV 与投放响度均为项目示例；实际交付必须逐项对照客户合同、投放平台和素材权利记录。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

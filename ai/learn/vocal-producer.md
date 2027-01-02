@@ -20,11 +20,12 @@ sources:
   - https://www.itu.int/rec/R-REC-BS.1770-5-202311-I/
 example_mode: "references"
 example_basis: "本页用可核查的歌词校对表、修音记录、授权链与交付清单作证据，不以曲目试听或浏览器合成示意冒充 AI 人声制作结论。"
-updated: "2026-12-01"
+updated: 2027-01-02
 reviewed_on: 2026-12-01
 next_review: 2027-05-30
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -33,7 +34,6 @@ source_level: B
 ```image
 {"src":"assets/images/lyric-writing-for-ai.svg","alt":"歌词从主题、叙事、押韵和段落结构出发，再经过音节、重音、换气和实际演唱检查。","alt_en":"Lyrics move from theme, narrative, rhyme and form through syllable, stress, breath and sung-performance checks.","caption":"自绘示意图：歌词写作、声音权利与模型能力分开核对。","caption_en":"Original diagram: lyric writing, voice rights and model capability are separate checks.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
 
 这条路径聚焦一个方向，适合带着具体问题来查。想从零开始系统学、按四阶段走完整门课，先看 [AI 音乐课 · 从零起步](../../course-index/)，16 课覆盖入门选型、提示词控制、成品制作到权利交付，学完再回到这条路径深化。
 ## 这条路径教你什么
@@ -109,7 +109,6 @@ Handing vocals to AI rarely fails at producing a singable voice. It fails at mak
 ```image
 {"src":"assets/images/lyric-writing-for-ai.svg","alt":"歌词从主题、叙事、押韵和段落结构出发，再经过音节、重音、换气和实际演唱检查。","alt_en":"Lyrics move from theme, narrative, rhyme and form through syllable, stress, breath and sung-performance checks.","caption":"自绘示意图：歌词写作、声音权利与模型能力分开核对。","caption_en":"Original diagram: lyric writing, voice rights and model capability are separate checks.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
 
 This path focuses on one direction and works best when you already have a question. To learn systematically from zero across all four stages, start with the [AI Music Course](../../course-index/) — 16 lessons from selection and prompting through production, rights and delivery — then come back here to go deeper.
 ## What this path teaches

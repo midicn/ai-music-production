@@ -22,18 +22,15 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, reverb and depth.
   - David Gibson, The Art of Mixing, front-to-back placement.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能在 DAW 里建立发送总线、给一条轨挂上混响并找到预延迟、衰减与湿声电平这些旋钮，也能分辨干声和它后面的尾巴。不需要先学声学，但要知道空间感不是"加多少湿声"，而是同一空间里不同元素的距离差。读完你应该能说明：为什么给每条轨都加湿声反而让所有声音退到同一个模糊的远处；如何用一个共享空间建立前中后；以及在一段持续音和一个鼓点上，靠什么对照判断主唱是否贴耳、尾巴是否盖住下一个字。
-
 ## 问题
 
 给每条轨都加一点混响，听起来却像隔着一层雾：人声不靠前，军鼓没有打击点，低频拖成一团。也有人把混响当成"专业感"的开关，越加越多，最后每个声音都站在同一个模糊的远处。
@@ -72,7 +69,7 @@ source_level: B
 {"src":"assets/images/prod-reverb-space.svg","alt":"混响的空间感的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Space and Reverb: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 建立一条混响发送总线，挂一短一长两个程序，所有声部从这里取空间，不各自单挂。
 2. 固定一段同时有人声和鼓的素材，保留未处理的干声作参照。
@@ -81,15 +78,7 @@ source_level: B
 5. 把长混响分配给军鼓与背景，主唱用短而窄的空间，逐轨调发送量而不是换程序。
 6. 在安静段落自动化发送量，做一次单声道与一次匹配响度的对照，确认尾巴没有盖住下一句。
 
-## 具体案例
-
-场景一：一条人声加一条军鼓。可核查的做法是让两者共用同一条混响总线，人声用二十到四十毫秒预延迟和短程序，军鼓用长程序，匹配湿声电平后听主唱是否仍在军鼓前面。判断依据是这段对照，不是预设名字。
-
-场景二：安静的主歌段落突然变湿。回到总线检查发送量自动化，看是否在段落切换处把主唱的发送抬高了；把发送量拉回前一段落的水平再做一次对照，而不是去改混响的衰减。
-
-场景三：低频在叠加后变浑。先把混响总线的高通从两百赫兹起向上扫，每档都匹配响度，听低频尾巴是否收住；不要同时改发送量和衰减，否则无法归因。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -101,23 +90,12 @@ source_level: B
 
 排查顺序建议为：先确认共用总线，再确认预延迟，然后确认湿声比例与高频衰减，最后才讨论换哪个混响程序。远近关系没建立时，换程序不会解决问题。
 
-## 练习与验收标准
-
-练习一：在同一段人声加军鼓素材上，只用发送量做出前中后三层。验收标准是你能指出哪一层靠前、哪一层靠后，并说明判断来自哪一次旁通对照。
-
-练习二：固定发送量，只改人声预延迟做一次对照。验收标准是你能说出预延迟改变的是尾巴进入的时机，而不是空间的大小。
-
-练习三：在安静段落做一次发送量自动化，再匹配响度重听。验收标准是你能确认尾巴没有盖住下一句，且单声道下低频没有变薄。
-
-完成这三步后，面对新素材你应该先建立共享总线，再分配远近，而不是先挑一个混响程序。如果第一反应是给每条轨单独挂混响，回到排查表从共用总线重新走一遍。
-
 ## 相关条目
 
 进一步对照：[[glossary:reverb]]、[[glossary:eq]]、[[instrument:cello]]、[[period:romantic]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-reverb-space-en.svg","alt":"混响的空间感的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Space and Reverb: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -169,14 +147,6 @@ Professionalism comes from ordered distance, not total wetness. The idea that mo
 5. Route the long reverb to snare and background, give the lead a short narrow space, and adjust send level per track rather than swapping programs.
 6. Automate send level in quiet sections, then run a mono check and a loudness-matched comparison to confirm the tail does not cover the next line.
 
-## A concrete case
-
-Case one: one vocal and one snare. A checkable approach is to have both draw from the same reverb bus, the vocal with twenty to forty milliseconds of pre-delay and the short program, the snare with the long program; match wet level and hear whether the lead still sits in front of the snare. The evidence is that comparison, not a preset name.
-
-Case two: a quiet verse suddenly turns wet. Return to the bus and check send automation for a node lifted at the section change; pull the send back to the previous section's level and listen again, rather than editing the reverb decay.
-
-Case three: the low end turns muddy when parts stack. Sweep the bus high-pass upward from two hundred hertz, matching loudness at each step and hearing whether the low tail tightens; do not change send level and decay together, or you cannot attribute the result.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -189,7 +159,7 @@ Case three: the low end turns muddy when parts stack. Sweep the bus high-pass up
 
 Check the shared bus first, then pre-delay, then wet level and high-frequency damping, and only then which reverb program to use. Without an ordered distance, changing programs will not solve it.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: on one passage with vocal and drums, build front, middle and back using send level alone. You pass when you can say which layer is in front and which is behind, and name the bypass comparison behind the judgement.
 
@@ -199,7 +169,7 @@ Exercise three: write a send automation move on a quiet passage, then listen aga
 
 With these done, a new passage should first prompt a shared bus and an assignment of distance, not the choice of a reverb program. If your first move is to insert reverb on every track, go back to the check table and start from the shared bus.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:reverb]], [[glossary:eq]], [[instrument:cello]], [[period:romantic]].
 :::

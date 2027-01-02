@@ -19,11 +19,12 @@ instances:
 sources:
   - https://www.ableton.com/en/live-manual/11/editing-midi-notes-and-velocities/
   - https://www.ableton.com/en/live-manual/12/using-grooves/
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -33,15 +34,11 @@ source_level: B
 
 全量量化能修好对不齐的问题，也顺手把演奏感一起修没。更麻烦的是网格选错，量化之后重音跑到反拍上，比量化之前更难听。还有一种情况是整段都不齐，那不是量化问题，是速度或起点没对齐。本页的 C1 曲目只作流程对照，不是 AI 模型输出。
 
-## 读者前提与学习目标
-
-前提：你能在 DAW 里导入 MIDI、选择网格与量化强度，并能复制轨道保留原始时序。学完后你应能做到四件事：先听再决定是否量化；按拍号与细分选对网格；只量化明显不对的音符并调强度；量化前后各存一版做 A/B 对照。
-
 ## 工作机制
 
 量化是把音符起点吸到最近的网格点，强度决定吸多少。对选定音符使用百分之百强度，通常会把其起点移到目标网格；五成到七成可作为试听起点，是否合适仍取决于素材与软件设置。网格必须跟音乐匹配，三连音、六八拍、摇摆八分不能用十六分网格硬套。量化可作用于起点、终点或两者，具体取决于软件选项；终点量化会改变时值。起点校正不会自动修好力度、踏板或所有音符长度问题，应分别检查。量化也会把琶音的滚奏压到同一格，几个音挤在一起，听感就变硬。
 
-## 可执行步骤
+## 上手操作
 
 1. 先听：别一导入就全选，先确认是少数音符不齐还是整段不齐；整段不齐要先查速度与起点。
 2. 选音符：只量化明显不对的音符，用软件里的量化选定音符。
@@ -57,18 +54,6 @@ source_level: B
 ```
 
 节奏控制按先对齐、再重音、再微调、最后轻度人性化的顺序处理；图中的微偏移数值只作示意，最终必须靠听感确认。
-
-## 具体案例：一次强度对照
-
-在 C1 曲目 abcmisc-000000 的副本上做三档强度对照，网格与选定音符保持一致，只改强度这一件事。下表是教学用的记录模板，结论以听感为准。
-
-| 轮次 | 网格 | 强度 | 观察点 |
-|---|---|---|---|
-| 1 | 按拍号选定 | 不量化 | 记录原始时序与重音位置 |
-| 2 | 同上 | 六成 | 重音是否仍在，是否只是变整齐 |
-| 3 | 同上 | 全量 | 装饰音与滚奏是否被压到同一格 |
-
-若第 3 轮装饰音消失而第 2 轮保留，说明全量过度；应选六成或更低，并手动找回律动。
 
 ## 听辨素材
 
@@ -88,15 +73,11 @@ Generated MIDI often sits slightly off the grid, so it drags or refuses to line 
 
 A blanket quantise fixes the alignment problem and removes the playing at the same time. Worse, the wrong grid can push accents onto the offbeat, which sounds less musical than the original error. When a whole passage is off, the cause is tempo or start point, not quantisation. The C1 tracks here are workflow comparisons, not AI model outputs.
 
-## Prerequisites and learning goals
-
-You can import MIDI in a DAW, choose a grid and quantisation strength, and duplicate a track to keep the original timing. By the end you should be able to listen before deciding whether to quantise; choose the grid by meter and subdivision; quantise only the notes that are clearly wrong and adjust strength; and keep a copy before and after for an A/B comparison.
-
 ## The working mechanism
 
 Quantising pulls each note onset to the nearest grid point, and strength decides how far. Full strength generally moves selected onsets to the target grid; try fifty to seventy percent as a starting point and listen in context. The grid has to match the music, because triplets, six-eight and swung eighths do not fit a sixteenth grid. Quantization can target starts, ends or both, depending on the software settings. Quantizing ends changes note lengths. Onset correction does not automatically fix velocity, pedal data or every length problem; check those separately. It also collapses rolled chords and arpeggios onto one point, which hardens the attack.
 
-## Executable steps
+## Walkthrough
 
 1. Listen first: do not select all on import; decide whether a few notes or the whole passage is off, and check tempo and start point for the latter.
 2. Select notes: quantise only the notes that are clearly wrong, using quantise selected notes.
@@ -131,7 +112,7 @@ If round three loses ornaments while round two keeps them, full strength is exce
 {"type":"rhythm","sig":"4/4","pattern":"T t T t T t T t","bpm":116,"label":"Synthesized rhythm","label_en":"Synthesized rhythm","hint":"A browser-synthesized exercise, not model output or a processing comparison.","hint_en":"A browser-synthesized exercise, not model output or a processing comparison."}
 ```
 
-## Related entries
+### Related entries
 
 See also: [[glossary:tempo]], [[glossary:rubato]], [[glossary:midi-protocol]].
 :::

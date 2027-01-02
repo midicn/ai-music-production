@@ -22,19 +22,16 @@ instances:
 sources:
   - Gordon Reid, Sound On Sound Synth Secrets.
   - Curtis Roads, The Computer Music Tutorial.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 一个音色为什么会在按住不放时慢慢变亮、变宽或颤动？如果每个旋钮只能固定一个值，声音就是死的。调制矩阵解决的正是「让谁去推谁」这件事。
-
-## 读者前提与学习目标：是什么与为什么
-
-读者需要知道 LFO 是慢速振荡器、ADSR 包络描述音量随时间的形状、力度是按键轻重的数值，见过合成器的调制面板即可。这里的「是什么」是一张把调制源连到调制目标的 routing 表，交点上的数值就是深度；「为什么」要单独学，因为「音色在动」这件事必须回答谁在推什么，含糊地说「加了调制」无法复现，也无法排查。读完应能回答：矩阵是什么、为什么它让声音活、怎么听出来哪个源在推哪个目标、哪里容易错。四问答完，才不会把调制与效果器混为一谈。
 
 ## 起点：一个问题
 
@@ -64,15 +61,11 @@ source_level: B
 {"src":"assets/images/prod-modulation-matrix.svg","alt":"调制矩阵的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for The Modulation Matrix: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 先清空所有路由，只留一条：LFO 推截止，深度从零慢慢加，听明暗起伏何时出现。再保持目标不变，把源换成包络，听一次性轨迹与周期循环的区别。然后加第二条路由，让力度推截止，弹重音与轻音比较亮度差。接着把其中一个深度改成负值，确认运动方向反转。最后叠两条源推同一目标，逐步增加深度，找出开始失真的临界点。每一步都写下「源→目标，深度正负，听感词」，形成可对照的记录表。
 
-## 具体案例
-
-库里的 oga-000329 在合成铜管里单独写入两百余个 CC1，调制轮只作用于这一层，说明源可以只推一个目标而不影响其他层。oga-000327 的弯音事件密集，音高作为调制目标被反复推动，适合观察目标被持续改写的样子。oga-000270 在多条通道各自写入 CC91 与 CC93，混响与合唱深度分开控制，说明效果发送也能作为独立目标。听这些例子时只关心路由关系，不要凭文件名推断具体合成结构；数值以实际解析为准。
-
-## 失败案例与排查
+## 常见故障定位
 
 按听感回查，先确认路由是否存在，再谈深度与方向。
 
@@ -83,10 +76,6 @@ source_level: B
 | 两个源互相抵消 | 叠加后代数和接近零 | 两条深度的相对符号 | 调整其中一条 |
 | 目标卡在边界 | 深度过大 | 深度与目标范围 | 降低深度留余量 |
 | 改音色没变化 | 把调制当成效果器 | 目标是内部参数还是效果 | 改在矩阵内指派 |
-
-## 练习与验收标准：怎么听出来、哪里容易错
-
-练习从单条路由开始：只设 LFO 推截止，盲听后说出目标；再换成力度推截止，比较重音与轻音。第二步是负值练习：把深度取反，确认自己能在播放前预测运动方向。验收标准写具体：能说出常见源与目标各三类，能解释负深度的作用，能说明叠加为什么要留余量。哪里容易错，就错在把调制当效果器、忽略负深度、把源越多当越好；这三点说清，本条即达标。
 
 ## 相关条目
 
@@ -124,17 +113,9 @@ On a long note, decide whether vibrato moves pitch or level. Then hear whether t
 {"type": "instrument", "gm": "Pad 2 (warm)", "synth": "bowed", "phrase": ["A3", "E4", "A4", "E5"], "label": "One LFO pushing two destinations", "label_en": "One LFO pushing two destinations", "hint": "先听长音，再想象 LFO 同时推音高与截止；颤音很浅，明暗起伏很慢，两者速度可以分开", "hint_en": "Hear the held note, then imagine one LFO pushing pitch and cutoff at once; the vibrato is shallow and the brightness moves slowly, so the two depths stay separate"}
 ```
 
-## Easy to get wrong
-
-That modulation means adding an effect; that more sources always improve a patch; that negative depth and summed routes can be ignored. Modulation changes internal parameters of the source, while an effect processes an already-sounding signal — different points of action, and mixing them up wastes time. More sources are not automatically better; summed routes cancel or fill headroom and hide layers. Negative depth is often skipped, yet it decides direction — the same LFO needs a negative value to push cutoff downward. Another error is treating the mod wheel as the only source, when velocity, key position and aftertouch can all serve.
-
-## Executable steps
+## Walkthrough
 
 Clear all routes and create one: LFO to cutoff, raising depth from zero until brightness movement appears. Keep the destination and swap the source to an envelope, hearing one-shot versus cyclic shape. Add a second route, velocity to cutoff, and compare loud against soft. Invert one depth and confirm the direction reverses. Finally stack two sources on one destination and raise depths until distortion begins. At each step write "source to destination, sign, listening word" into a comparison table.
-
-## A concrete case
-
-In the library, oga-000329 writes over two hundred CC1 events in a synth-brass part, with the mod wheel acting on that layer only, showing a source can push one destination without touching others. oga-000327 has dense pitch-bend events, with pitch as a destination repeatedly rewritten. oga-000270 writes CC91 and CC93 on separate channels, keeping reverb and chorus depth under separate control — effect sends can be destinations too. Focus on routing relations and do not infer synthesis structure from file names; verify figures by parsing.
 
 ## Failure cases and checks
 
@@ -152,7 +133,7 @@ Work back by symptom: confirm the route exists before discussing depth and direc
 
 Start with a single route: set only LFO to cutoff, name the destination blind, then swap to velocity to cutoff and compare loud against soft. Next, invert depth and predict the direction before playing. Acceptance is concrete: you can name three common sources and destinations, explain negative depth, and state why summing needs headroom. The places to go wrong are treating modulation as an effect, ignoring negative depth, and assuming more sources are better. Get those three right and this entry is learned.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:synthesizer]], [[instrument:moog-modular]], [[instrument:prophet-5]], [[period:modern]].
 :::

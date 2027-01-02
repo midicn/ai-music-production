@@ -21,18 +21,15 @@ instances:
 sources:
   - Välimäki, Parker and Savioja, Fifty Years of Artificial Reverberation, IEEE TASLP 2012.
   - Udo Zölzer, DAFX.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能听出一条声音的干声和它后面的尾音，也能在 DAW 里给一个发送总线挂上混响、找到预延迟、衰减和湿声电平这些旋钮。不需要先学数字信号处理，但要知道混响不是一个开关而是一组反射随时间的分布。读完你应该能分开两组容易混为一谈的词：房间、厅堂、板式和弹簧描述的是空间或装置，算法与卷积描述的是实现方式；也能在一条持续音上做出可核查的对照，说明匹配衰减和湿声电平之后，两种混响在早期反射和尾音密度上究竟差在哪里。
-
 ## 为什么会用到它
 
 房间、厅堂、板式和弹簧描述空间或装置特性，算法与卷积描述实现方式。两种分类不是互斥的：算法可以模拟板式，卷积也可以使用板式装置的脉冲响应。先确定需要的反射、衰减和音色，再选实现。
@@ -73,7 +70,7 @@ source_level: B
 {"src":"assets/images/prod-reverb-algorithms.svg","alt":"混响算法与卷积的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Reverb Algorithms and Convolution: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一条素材并复制出干声参照。持续和弦或带句间空隙的钢琴句都合适，因为它们能让尾巴单独露出来。
 2. 先用语言写下目标：早期反射多早、衰减多长、密度和音色大致如何。这一步不碰任何旋钮。
@@ -82,15 +79,7 @@ source_level: B
 5. 保留干声比例，做一次单声道检查，确认相加后没有某段频率被抵消或被过度抬高。
 6. 把同一设置换成另一段素材再听一遍。空间与编制相符才算合适，只在一个短句上成立的设置不算通用答案。
 
-## 具体案例
-
-场景一：一条持续和弦，你想比较房间与厅堂。可核查的做法是渲染出同一干声的两份，分别送入两种混响，匹配衰减与湿声电平后只比较尾巴的起部和密度。判断依据是匹配后的对照，不是默认值或预设名字。
-
-场景二：钢琴句间空隙里能听到外加混响的尾音。保留同一干声作参照，把湿声电平小幅改动，看尾音是否还盖过下一句的起音。如果下一句变含糊，问题在湿声电平或预延迟，不一定在衰减长度。
-
-场景三：一条持续弦乐要与外部混响比较。先匹配衰减与湿声电平，再比较密度；跳过匹配，你只会听出更湿的那一份。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -102,23 +91,12 @@ source_level: B
 
 排查顺序建议为：先匹配对比条件，再确认单声道，然后确认空间与编制相符，最后才讨论哪种实现更真实。条件不匹配时，任何关于真实感的结论都不成立。
 
-## 练习与验收标准
-
-练习一：在同一段持续和弦上做出房间与厅堂两份，匹配衰减与湿声电平后盲听。验收标准是你能指出哪一份尾音更密、哪一份起部更早，并说明判断来自哪一次对照。
-
-练习二：只调预延迟做一次对照，再只调湿声电平做一次。验收标准是你能分别说出两个旋钮改变了什么，而不是把两者都描述成空间变大。
-
-练习三：在钢琴句间空隙上检查尾音是否盖过下一句，再做单声道检查。验收标准是你能分别指出句间清楚度和单声道相加的问题归属哪个旋钮。
-
-完成这三步后，面对新素材你应该先描述想要的反射、衰减和音色，再选择实现。如果第一反应是找一条更真实的卷积响应，回到排查表从匹配对比条件重新走一遍。
-
 ## 相关条目
 
 进一步对照：[[glossary:reverb]]、[[glossary:bus]]、[[instrument:organ]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-reverb-algorithms-en.svg","alt":"混响算法与卷积的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Reverb Algorithms and Convolution: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -157,12 +135,6 @@ These examples locate an impression rather than prescribe settings. A clap revea
 
 This organ source is test material only; no reverb is loaded. To check the difference between two reverbs, apply a hall and a plate to one dry source in the DAW, match decay and wet level, then compare early reflections and tail density. An unmatched comparison only tells you which one is wetter.
 
-## Easy to get wrong
-
-That longer decay means a bigger space; that reverb hides tuning problems; that convolution is always more real than an algorithm.
-
-Decay length is only one dimension of space; the pattern of early reflections matters just as much. A short but dense room can feel more real than a long, sparse tail. Reverb smears pitch: it may pass unnoticed on a short phrase but expose more problems on a continuous melodic line, so it is no cover for intonation. Convolution is bound by its response and algorithms have their own sound; which is more real depends on the material.
-
 ## Actionable steps
 
 1. Pin one passage and keep the dry version as a reference. Sustained chords or piano lines with gaps work well because they let the tail stand alone.
@@ -171,14 +143,6 @@ Decay length is only one dimension of space; the pattern of early reflections ma
 4. Pick two implementations, a hall and a plate for example. Match decay and wet level first, then compare early reflections and tail density rather than length.
 5. Keep the dry balance and run a mono check to confirm that summing does not cancel or over-emphasise a band.
 6. Try the same setting on a second passage. A space that fits the arrangement is a fit; something that works on one phrase only is not a general answer.
-
-## A concrete case
-
-Case one: a sustained chord where you want to compare a room with a hall. Render two copies of the same dry source, send them through the two reverbs, match decay and wet level, then compare only the start of the tail and its density. The evidence is the matched comparison, not a default value or a preset name.
-
-Case two: gaps between piano phrases reveal an added tail. Keep the same dry source as a reference and nudge wet level to see whether the tail still covers the next phrase's onset. If the next phrase blurs, the problem is wet level or pre-delay, not necessarily decay length.
-
-Case three: sustained strings to compare with an external reverb. Match decay and wet level, then compare density. Skip the matching and you will only hear which version is wetter.
 
 ## Failure cases and checks
 
@@ -202,7 +166,7 @@ Exercise three: on piano gaps, check whether the tail covers the next phrase, th
 
 With these done, a new piece of material should first prompt a description of the reflections, decay and timbre you want, and only then a choice of implementation. If your first move is to search for a more realistic impulse response, go back to the check table and start from matched comparison conditions.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:reverb]], [[glossary:bus]], [[instrument:organ]].
 :::

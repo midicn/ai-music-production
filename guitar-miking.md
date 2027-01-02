@@ -24,19 +24,16 @@ sources:
   - Bobby Owsinski，The Recording Engineer's Handbook（Bobby Owsinski Media Group）— 吉他音箱与木吉他录音
   - Eargle, John，The Microphone Book（Focal Press）— 纸盆位置与双话筒相位
   - Shure，Microphone Techniques for Recording（厂商文档）— 乐器摆位与相位
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 电吉他录成纸片，多半是话筒站在纸盆最亮的一圈上；木吉他轰成一团，多半是对着音孔。这两件事都发生在拧增益之前。
-
-## 读者前提与学习目标
-
-你需要一台能调出目标音色的音箱或一把状态良好的木吉他、一支可移动的话筒，以及一段能反复弹的乐句；电吉他还要有房间可摆音箱，木吉他最好有第二支话筒做立体声试验。读完应当会做四件事：先定声源再定点，而不是先挑话筒；按防尘帽中心、边缘、外圈三档起点找到合适音色；用一毫秒约三十四厘米的距离账判断双话筒梳状滤波；把木吉他从音孔移到十二品并说明低频变化。下面的距离与角度都是起点，不是要保证的音色，先把这条立住，后面才不会用均衡去补摆位造成的问题。
 
 ## 音箱与纸盆：先定声源，再定点
 
@@ -62,19 +59,15 @@ source_level: B
 {"src":"assets/images/prod-guitar-miking.svg","alt":"吉他拾音的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Guitar Miking: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 把流程写成固定顺序。第一步，电吉他先让演奏者调到想要的音量与失真，木吉他先检查弦的状态与右手位置；声源没定好之前不动话筒。第二步，按起点摆位：音箱话筒离网布二到五厘米、偏轴十五到三十度，从防尘帽边缘开始；木吉他对准十二品、距离十五到二十五厘米、略偏琴颈。第三步，录同一段四小节，独听目标声，确认齿感与轰鸣都在可接受范围；每次只改距离或角度之一。第四步，若需要第二支话筒，先算距离账：要么并排贴紧，要么拉开一米以上，避开十到三十厘米这个最容易出现陷波的区间。第五步，合听两支，先查极性再谈比例；型号不同时先听音色差，决定谁主谁辅。第六步，做木吉他立体声时用 XY 或三十到五十厘米的 AB，合成单声道确认不塌陷。第七步，把音箱与墙的距离、房间的硬软也当作变量试一遍，再回到均衡微调。
-
-## 具体案例
-
-库里的三条都是可核查的吉他素材，可以自己按起点摆位做对照。塔雷加《阿德丽塔》旋律与低音分得开，音孔与十二品的低频差别容易听出：把话筒先放在音孔正前方十几厘米，再移到十二品同等距离，比较低音弦是否从轰鸣变清楚。梅尔茨 A 小调练习曲句短、音区集中，适合固定摆位后比较三档距离：在十五、二十、二十五厘米各录一遍，听指甲与琴弦的比例如何随距离变化。《西班牙罗曼史》分解和弦连续，音孔话筒最容易把低音弦收成轰鸣：用这条专门检查低频，先确认是哪几根弦在轰，再决定移动话筒还是改变演奏者的右手位置。这些曲目只提供可演奏的内容，不代表你的吉他或房间会有相同的低频问题。
 
 ## 哪里会坏
 
 话筒贴住网布，近讲效应把声音变厚，箱体震动也收成隆隆声。电吉他同时走 DI 和话筒，两轨之间的延迟要用耳朵对，不要只看波形；对齐到采样点，反而可能丢掉一点自然的厚度。房间很小、音箱很响时，近点话筒会把墙面反射一起收进来，听起来像蒙了一层；这时换话筒位置只是在几种妥协里挑一个，先加临时吸声或换个房间更有效。还有一种常见情况是失真开得过大，纸盆本身已经失真，话筒无论放哪里都只能录到失真的纸盆；此时先让演奏者收一点增益，再谈摆位。木吉他方面，椅子吱呀、衣服摩擦和指甲碰品丝的声音会被近距离话筒放大，这些声音来自演奏习惯，换话筒型号解决不了。
 
-## 失败案例与排查
+## 常见故障定位
 
 下面几种情形是吉他拾音常见的弯路。左列是你听到的现象，中列是被忽略的环节，右列是可执行的动作。
 
@@ -88,10 +81,6 @@ source_level: B
 | 声音像蒙了一层 | 近点话筒收到墙面反射 | 加临时吸声或换房间，不要只换话筒 |
 | 立体声单听正常、合单声道塌陷 | AB 间距造成中频抵消 | 改用 XY，或缩小间距后重测 |
 | 换了话筒还是隆隆响 | 箱体震动或房间低频 | 检查减震与音箱离墙距离 |
-
-## 练习与验收标准
-
-验收看动作，不看说法。第一，能说明为什么先定声源再定点，并举出一个具体动作。第二，能按三档起点摆出防尘帽中心、边缘与外圈，并说出各自的风险。第三，能用一毫秒约三十四厘米算出十厘米路程差会把第一个陷波放在哪一段。第四，能把木吉他从音孔移到十二品，并解释低频为什么减少。第五，能在表格八种症状里认出至少三种并给出动作。第六，能说明为什么立体声要先做单声道兼容检查。六项里独立做到五项，就可以把这套流程用到自己的录音；做不到的回到对应那一节。
 
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (steel)","synth":"plucked","phrase":["E3","B3","E4","G#4","B4","E4"],"label":"十二品与音孔之间的音色","label_en":"Tone between the 12th fret and the soundhole","hint":"先听起音里的指甲与琴弦，再想话筒移向音孔后低频会多出什么","hint_en":"Hear nail and string in the attack, then imagine the low end as the mic moves to the soundhole"}
@@ -108,10 +97,6 @@ A thin electric guitar usually comes from the mic sitting on the brightest ring 
 ```image
 {"src":"assets/images/prod-guitar-miking-en.svg","alt":"吉他拾音的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Guitar Miking: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-You need an amp that can produce the sound you want or a guitar in good condition, a movable microphone and a phrase you can repeat; electric guitar also needs a room for the cab, and acoustic guitar benefits from a second microphone for stereo trials. By the end you should be able to fix the source before the point rather than choosing a microphone first; find a usable tone from the three starting positions at the dust cap centre, its edge and the outer cone; use the one-millisecond-is-roughly-34-cm rule to predict comb filtering from two microphones; and move an acoustic microphone from the soundhole to the 12th fret while explaining what happened to the low end. The distances and angles below are starting points, not tones to guarantee — fix that idea first or EQ will keep being used to repair placement problems.
 
 ## The amp and the cone: fix the source, then the point
 
@@ -133,19 +118,15 @@ Two mics on one source arrive at different times, and the difference produces co
 
 Do not aim at the soundhole. It captures the cavity resonance and turns the low end to mud. Aim at the 12th fret from 15 to 25 cm, slightly toward the neck, and finger and string detail comes through. For width, use a small-diaphragm pair in XY, or space them 30 to 50 cm apart, then check mono. Right-hand position, nail length and a creaking chair change the result more than the mic model does. The soundhole also moves with body size, so a different guitar needs a new search for the point with the least bass. The 12th fret balances finger noise and body resonance and is a good starting point, not a rule. For stereo, keep an XY pair as close to one point as possible to avoid path differences; with AB spacing, fold both tracks to mono first and confirm nothing in the midrange cancels.
 
-## Executable steps
+## Walkthrough
 
 Turn the routine into a fixed order. First, let the player dial in the volume and distortion for electric guitar, or check string condition and right-hand position for acoustic; do not touch the microphone until the source is settled. Second, set the starting position: mic 2 to 5 cm off the grille and 15 to 30 degrees off axis starting at the cap edge for electric guitar, or 15 to 25 cm at the 12th fret slightly toward the neck for acoustic. Third, record four bars, solo the wanted sound and confirm the edge and the boom are acceptable; change only distance or angle at each step. Fourth, if a second microphone is needed, do the arithmetic: either tape them together or separate them by more than a metre, avoiding the ten-to-thirty-centimetre band where notches are most likely. Fifth, listen to the pair, check polarity before setting the blend, and with different models decide which one leads. Sixth, for acoustic stereo use XY or 30 to 50 cm AB and fold to mono to confirm it holds. Seventh, try the cab's distance to the wall and the hardness of the room as variables before making any EQ correction.
-
-## Concrete cases
-
-The three references in the library are checkable guitar material for your own placement trials. Tarrega's "Adelita" separates melody from bass so the low-end difference between the soundhole and the 12th fret is easy to hear: put the microphone directly in front of the soundhole at around fifteen centimetres, then move it to the 12th fret at the same distance and compare whether the bass strings stop booming. Mertz's A-minor study has short phrases and a narrow register, suited to comparing three distances from one fixed position: record at fifteen, twenty and twenty-five centimetres and hear how the balance of nail and string changes. "Spanish Romance" has continuous arpeggios, where a soundhole microphone most easily turns the low strings into a rumble: use it to identify which strings are booming before deciding whether to move the microphone or change the player's right hand. These pieces supply playable material; they do not prove your guitar or room has the same low-end problem.
 
 ## Where it breaks
 
 Push the mic against the grille cloth and proximity effect thickens the tone while cabinet vibration becomes rumble. When you track DI and mic together, align the two tracks by ear rather than by waveform alone; snapping them to the sample can cost a little natural weight. In a small room with a loud amp, the close mic collects wall reflections and the guitar sounds veiled; moving the mic only picks a different compromise, so add temporary absorption or change rooms first. Another common case is too much distortion: the cone itself is already distorting, so no microphone position will record anything but a distorted cone. Have the player back off the gain before discussing placement. On acoustic guitar, chair creaks, clothing rustle and nails hitting frets are amplified by a close microphone, and these come from playing habits, not from the microphone model.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 These are common detours in guitar miking. The left column is what you hear, the middle the overlooked link, the right an action you can take.
 
@@ -159,10 +140,6 @@ These are common detours in guitar miking. The left column is what you hear, the
 | The sound is veiled | Close mic collecting wall reflections | Add temporary absorption or change rooms, not just microphones |
 | Stereo fine but mono collapses | AB spacing cancelling the midrange | Switch to XY, or reduce the spacing and retest |
 | Rumble persists after swapping mics | Cabinet vibration or room low end | Check decoupling and the cab's distance from the wall |
-
-## Practice and acceptance criteria
-
-Judge actions, not claims. One: explain why the source is fixed before the point, with a concrete action. Two: set the three starting positions at dust cap centre, edge and outer cone and name each one's risk. Three: use the roughly-34-cm-per-millisecond rule to say where the first notch from a ten-centimetre path difference falls. Four: move an acoustic microphone from the soundhole to the 12th fret and explain why the low end drops. Five: recognise at least three of the eight symptoms and give an action for each. Six: explain why a stereo pair must be checked in mono first. Manage five of the six independently and the routine is ready for your sessions; revisit the relevant section for the rest.
 
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (steel)","synth":"plucked","phrase":["E3","B3","E4","G#4","B4","E4"],"label":"十二品与音孔之间的音色","label_en":"Tone between the 12th fret and the soundhole","hint":"先听起音里的指甲与琴弦，再想话筒移向音孔后低频会多出什么","hint_en":"Hear nail and string in the attack, then imagine the low end as the mic moves to the soundhole"}

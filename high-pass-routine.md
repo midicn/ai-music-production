@@ -22,18 +22,15 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, EQ chapter.
   - Udo Zölzer, DAFX.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能听出声音变薄或变浑，能在 EQ 插件里找到高通的切点、斜率与 Q，也知道旁通与电平匹配怎么做。不需要先记住每类乐器的固定数字，但要能判断一个声部真正有用的最低频在哪里。读完你应该能回答四件事：为什么机械地给每轨切 100 Hz 会出问题；怎样用扫频找到该声部的底；为什么切完要匹配电平；什么时候该切伴奏而不是切贝斯。更重要的是，你要能在自己的素材上做出"切点合适"与"切过了"的可核查对照，而不是照抄预设。文中的频率与斜率是起点，最终按编曲与素材决定。
-
 ## 问题
 
 高通常被当成每条轨必切的机械动作。切点选错，男声会变薄，钢琴会失去底座，鼓组会变得只剩敲击。
@@ -72,21 +69,11 @@ source_level: B
 {"src":"assets/images/prod-high-pass-routine.svg","alt":"高通滤波的日常用法的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for High-Pass in Daily Practice: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，旁通听这条声部，写出它真正有用的最低音或最低频，以及是否存在隆隆声、直流或次声。第二步，把斜率放在每倍频程十二分贝的起点，Q 放在零点七附近。第三步，把切点从很低的位置缓慢上推，听厚度什么时候开始消失，记下那个位置。第四步，把切点退回二三十赫兹，给演奏留余地，并做电平匹配后的旁通比较。第五步，在整段里听低频乐器进入时是否变浑；若变浑，先切伴奏，不切贝斯。第六步，检查相邻声部是否在同一区域争位置，按编曲决定谁保留厚度。第七步，最后才考虑总线高通，且只在整首确有直流或次声时谨慎使用；记录切点与判断依据。
 
-## 具体案例
-
-库里的三条都涉及中低频重叠，适合练习按声部定切点，它们本身不是高通对照。
-
-第一个场景对应旋律与钢琴低音同处中低频那条：切得太高会抽走支撑。做法是在钢琴轨上按扫频找它的底，把切点停在厚度开始消失之前；再在整段里确认旋律与低音同时出现时，钢琴仍提供底座。
-
-第二个场景对应流行鼓组那条：各件切点不同，镲片与底鼓要分开判断。做法是分别处理底鼓与镲片：底鼓保留体感、只切次声，镲片按窄带需求把切点推高到两百到四百赫兹的起点区间；最后合并听一次，确认鼓组既干净又有重量。
-
-第三个场景对应单声部民歌曲调那条：切点过高会削掉旋律厚度。做法是先用很低的切点确认原声厚度，再逐步上推到厚度刚要消失的位置并退回；验收点是清唱段仍然饱满，而不是只剩一条细线。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -101,32 +88,15 @@ source_level: B
 
 排查顺序建议固定为：声部有用最低频、扫频定位、切点与退回量、Q、电平匹配、编曲让位、总线复核。先找到该声部的底，再决定切在哪里。
 
-## 练习与验收标准
-
-练习一：在一段男声上用扫频找到厚度开始消失的位置。验收标准是你能否把切点停在它之下，并说明退回量来自听感而不是预设。
-
-练习二：对底鼓与镲片分别定切点。验收标准是你能否解释为什么两者不能用同一个数字，并给出各自保留的频率范围。
-
-练习三：做一次电平匹配后的旁通比较。验收标准是你能否区分"变小"与"变干净"，并说明判断依据来自哪一处听感。
-
-练习四：处理一段旋律与钢琴低音重叠的素材。验收标准是你能否让钢琴继续提供底座，而不是把两者一起切薄。
-
-完成这些后，你应该能把高通当作按声部定制的日常动作，而不是每轨必做的机械步骤。做不到时，回到扫频重新找该声部的底。
-
 ## 相关条目
 
 进一步对照：[[glossary:eq]]、[[glossary:bus]]、[[instrument:voice]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-high-pass-routine-en.svg","alt":"高通滤波的日常用法的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for High-Pass in Daily Practice: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-This assumes you can hear a sound get thin or muddy, find the cutoff, slope and Q controls on an EQ plug-in, and know how to bypass and level-match. You do not need fixed numbers for every instrument first, but you should be able to find the lowest frequency a part actually uses. By the end you should answer four questions: why mechanically cutting every track at 100 Hz causes problems; how to find a part's floor by sweeping; why level matching matters after the cut; and when to filter the accompaniment instead of the bass. More importantly, you should make a checkable comparison between a suitable corner and an excessive one on your own material instead of copying a preset. The frequencies and slopes here are starting points; the final decision follows the arrangement and the source.
 
 ## The problem
 
@@ -162,19 +132,9 @@ That every track needs a high-pass; that a higher corner is cleaner; that the fi
 
 Each mistake hides a blind spot. A high-pass is only needed when a part has unusable lows; a clean track will only lose its own thickness. A higher corner is not cleaner: past the useful range you lose the sound's support, and phase changes near the corner affect what you hear. Although the filter works on lows, the phase relationship near and above the corner also changes, so you cannot judge by low-frequency energy alone. Another error is cutting every drum piece at one value and treating kick body and cymbal needs as the same thing; drum pieces need separate corners. Separating clearing the useless from cutting the useful turns this daily action from damage into a tool.
 
-## Executable steps
+## Walkthrough
 
 First, listen bypassed and write down the lowest note or frequency this part truly uses and whether there is rumble, DC or subsonic content. Second, set the slope to a 12 dB per octave starting point and Q near 0.7. Third, raise the corner slowly from very low and note where thickness starts to disappear. Fourth, back off 20 to 30 Hz and compare bypassed at matched level. Fifth, listen through the whole passage for muddiness when the low instrument enters; if it turns muddy, filter the accompaniment before the bass. Sixth, check whether neighbouring parts compete in the same region and decide by arrangement who keeps the weight. Seventh, only then consider a master high-pass, and only if the whole mix has DC or subsonic content; record the corner and the reasoning.
-
-## Concrete cases
-
-The three library entries all involve low-mid overlap and suit practising a part-by-part corner; they are not high-pass comparisons themselves.
-
-For the melody with piano bass entry: cutting too high removes the support. Find the piano's floor by sweeping and set the corner below the point where thickness begins to go; then check in the full passage that the piano still supports the melody when both are present.
-
-For the pop drum kit entry: the pieces need different corners, so judge cymbals and kick separately. Treat the kick by preserving its body and cutting only subsonic content, while moving cymbals into the 200 to 400 Hz starting range; then sum and listen to confirm the kit is both clean and weighty.
-
-For the solo folk melody: an excessive corner cuts the melody's thickness. Confirm the original weight with a very low corner, raise slowly until thickness just begins to go and back off; the check is that the unaccompanied passage still sounds full rather than a thin line.
 
 ## Failure cases and checks
 
@@ -203,7 +163,7 @@ Exercise four: process a melody with overlapping piano bass. You pass when the p
 
 After these, you should treat a high-pass as a part-by-part daily action rather than a compulsory step on every track. If not, return to the sweep and find the part's floor again.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:eq]], [[glossary:bus]], [[instrument:voice]], [[instrument:drum-kit]].
 :::

@@ -22,21 +22,16 @@ sources:
   - Michael Vorländer, Auralization.
   - Kendall, The Decorrelation of Audio Signals and Its Impact on Spatial Imagery, Computer Music Journal.
   - Valhalla DSP, ValhallaVintageVerb user manual.
-updated: 2026-12-18
+updated: 2027-01-02
 order: 444
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能听出立体声与单声道的区别，也能在混响插件里找到宽度、扩散、预延迟这些旋钮，并在 DAW 里按一下单声道按钮。不需要先学信号处理，但要知道左右两路完全相同与左右两路互不相关，听感完全不同。读完你应该能说明：为什么把宽度推到最大，人声反而退成一条细线；四种加宽手段分别拿到什么"宽"；以及在一段持续和弦上，靠什么对照判断左右尾巴是否真的分开、单声道折叠后宽度是否只剩音量变化。
-
-把混响宽度推到最大，人声反而退成一条细线。宽度不来自湿声多少，而来自左右两路尾巴有多不相关。
-
 ## 相关性决定宽度
 
 左右完全相同的混响叠在中间，听感就是单声道。早期反射的到达时间与方向不同，扩散网络给出不同的尾音，缓慢调制让两路持续错开，宽度才出现。很多宽度旋钮做的只是改变侧声道比例，并没有增加新的反射。
@@ -82,7 +77,7 @@ source_level: B
 {"src":"assets/images/prod-reverb-width.svg","alt":"混响宽度的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Reverb Width: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一段持续和弦，保留干声旁通，先在混响里确认左右两路输出不是同一份复制。
 2. 做宽度 0、中间值、最大三版，匹配湿声电平后比较中央人声是否后退、尾巴是否盖住下一句。
@@ -91,15 +86,7 @@ source_level: B
 5. 在侧声道做一百二十到二百赫兹高通作为起点，确认低频回到中央且折叠后不消失。
 6. 换一段长尾素材复核，确认下一乐句的起音没有被尾巴遮住。
 
-## 具体案例
-
-场景一：一段弦乐持续和弦想更宽。可核查的做法是先提高扩散与调制，匹配湿声电平后做单声道折叠，看尾巴是否还保留；若只剩音量变化，说明两路仍相关，再试早期反射错开。
-
-场景二：加宽后中央人声退成细线。把宽度退回中间值，检查是否推得过高；再让低频回到中央，确认人声是否恢复厚度。判断依据是这两次对照，不是旋钮刻度。
-
-场景三：手机外放时低频少了一半。在侧声道做高通，把低频交回中央，再用单声道复核；不要靠加大整体音量来补，那只会让中高频更刺。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -111,23 +98,12 @@ source_level: B
 
 排查顺序建议为：先按单声道确认相关性，再确认低频归属，然后确认中央是否变空，最后才讨论加宽手段。相关性没确认时，任何"更宽"的调整都可能只是在放大问题。
 
-## 练习与验收标准
-
-练习一：在同一段持续和弦上做宽度 0、中间、最大三版，每版做单声道折叠。验收标准是你能指出哪一版在折叠后仍保留宽度、哪一版只剩音量变化，并说明判断依据。
-
-练习二：只调扩散与调制做一次对照，再只错开早期反射做一次。验收标准是你能说出扩散带来厚度、反射错开带来边缘，而不是把两者都说成"更宽"。
-
-练习三：对侧声道做高通后再折叠。验收标准是你能说明低频回到中央、折叠后不再消失，且中高频宽度保留。
-
-完成这三步后，面对新素材你应该先按单声道确认相关性，再决定要不要加宽。如果第一反应是把宽度推满，回到排查表从单声道检查重新走一遍。
-
 ## 相关条目
 
 进一步对照：[[glossary:reverb]]、[[glossary:stereo-technique]]、[[glossary:mid-side]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-reverb-width-en.svg","alt":"混响宽度的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Reverb Width: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -188,14 +164,6 @@ The cases for not widening are worth remembering on their own: where mono domina
 5. High-pass the side at one hundred twenty to two hundred hertz as a starting point and confirm the low end returns to the centre without disappearing on folding.
 6. Verify on a second passage with a long tail that the next phrase's attack is not covered.
 
-## A concrete case
-
-Case one: a sustained string chord you want wider. A checkable approach is to raise diffusion and modulation first, match wet level and fold to mono to see whether the tail survives; if it becomes only a level change, the sides are still correlated and you can try offsetting early reflections.
-
-Case two: after widening, the vocal retreats into a thin line. Pull width back to the middle and check whether the centre recovers; then return the low end to the centre and confirm the vocal regains body. The evidence is these two comparisons, not the knob position.
-
-Case three: on a phone speaker the low end halves. High-pass the side and return the low end to the centre, then check in mono; do not compensate with overall volume, which only makes the mids and highs harsher.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -208,7 +176,7 @@ Case three: on a phone speaker the low end halves. High-pass the side and return
 
 Check correlation in mono first, then low-end assignment, then whether the centre has hollowed out, and only then the widening method. Until correlation is confirmed, any adjustment toward "wider" may simply be amplifying the problem.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: from one sustained chord, make width 0, middle and maximum versions and fold each to mono. You pass when you can say which keeps its width on folding and which becomes only a level change, and name the evidence.
 
@@ -218,7 +186,7 @@ Exercise three: high-pass the side and fold to mono. You pass when you can say t
 
 With these done, a new passage should first prompt a mono correlation check, then a decision about widening. If your first move is to push width to maximum, go back to the check table and start from the mono check.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:reverb]], [[glossary:stereo-technique]], [[glossary:mid-side]].
 :::

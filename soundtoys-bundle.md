@@ -29,11 +29,12 @@ instances:
 sources:
   - Soundtoys 官方产品页的插件清单与授权方式说明（公开资料）。
   - 饱和、延迟与调制类效果的常见用法，参考混音惯例。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -62,15 +63,7 @@ source_level: B
 
 先学饱和的输入与输出补偿，再学延迟的反馈与滤波，最后学移调时的共振峰。配合「延迟」「谐波」「相位」三篇读。
 
-## 读者前提与学习目标
-
-读前你需要知道饱和会往信号里加谐波，延迟的反馈会产生重复，调制用短延迟与相位偏移做出摆动，也知道音高与共振峰不是一回事；这些概念在「延迟」「谐波」「相位」三篇里有铺垫。学完这篇，你应该能回答：什么时候值得用明显的染色，什么时候必须换透明插件；怎么在一条干净吉他上验证饱和与短延迟的量；以及 iLok 与版本约束怎么影响协作。文中数值都是起点或示例。
-
-```image
-{"src":"assets/images/prod-soundtoys-bundle.svg","alt":"Soundtoys（饱和、延迟与调制）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Soundtoys (Saturation, Delay and Modulation): 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
-## 可执行步骤
+## 上手操作
 
 1. 先确认 iLok 授权与插件格式在项目机器上可用，打开老工程前确认版本不低于制作时的版本。
 2. 在一条干吉他上做饱和：把输入推起，再用输出补偿把响度拉回，等响 A/B。
@@ -79,10 +72,6 @@ source_level: B
 5. 人声移调先设共振峰再动音高，听元音变化是否自然。
 6. 双轨人声或吉他做微小时值与音高差，起点少量，避免 chorus 感过头。
 7. 现场用之前给反馈设上限并留旁通；96 kHz 工程里高频失真要单独听。
-
-## 具体案例
-
-用 groove-000000（138 BPM 放克鼓组）判断饱和量：军鼓与踩镲的瞬态很密，饱和加多少立刻听得出来，起点取轻再往上推。用 mutopia-000005（阿瓜多古典吉他练习曲）检查延迟与调制：拨弦干净，任何起音被盖住都容易发现。用 oga-000004（游戏战斗配乐）比较失真与滤波：编制满、瞬态硬，这里取舍比纯音乐更明显，先用滤波试，再决定是否加失真。三首都在实例清单里，可逐条回放复核。
 
 ## 怎么听出来：参数与听感的对应
 
@@ -94,7 +83,7 @@ source_level: B
 | 反馈路径加滤波 | 回声逐次变暗 | 听重复的高频 |
 | 保留共振峰 | 移调后音色更自然 | 听元音是否失真 |
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -104,10 +93,6 @@ source_level: B
 | 老工程打不开 | 版本低于制作版本 | 升级到不低于原版本 |
 | 干声变糊 | 短延迟太长或调制太深 | 收短延迟、减小调制 |
 | 现场换机无声 | iLok 授权没迁 | 提前确认授权方式 |
-
-## 练习与验收标准
-
-练习一：在 groove-000000 上给鼓组加饱和，验收：等响 A/B 时军鼓起音仍清楚，没有只剩一团。练习二：在 mutopia-000005 上加短延迟与调制，验收：拨弦的起音没被盖住，回声落在节拍之后。练习三：在 oga-000004 上做一次失真与滤波的取舍，验收：战斗段瞬态不糊，且副歌前后的强弱对比能听出来。三项通过，才算把这套装成可用的工具。
 
 ```audiolab
 {"type":"instrument","gm":"Electric Guitar (clean)","synth":"plucked","phrase":["E3","G3","B3","E4","B3","G3"],"label":"一段干吉他，待加厚","label_en":"A dry guitar line to thicken","hint":"先听拨弦的起音，再想饱和会添哪些谐波、短延迟会不会糊掉它","hint_en":"Hear the pick attack first, then imagine which harmonics saturation adds and whether a short delay smears it"}
@@ -144,11 +129,7 @@ For more controlled saturation, FabFilter Saturn 2. For a whole vintage colour p
 
 Learn input drive against output compensation, then feedback and filtering in the delay, then formants when shifting pitch. Read the site's pages on delay, harmonics and phase alongside it.
 
-## Reader prerequisites and learning goals
-
-Before reading, you should know that saturation adds harmonics, that a delay's feedback creates repeats, that modulation uses short delays and phase offsets, and that pitch and formants are not the same thing; the pages on delay, harmonics and phase cover these. By the end you should be able to answer: when audible colour is worth using and when a transparent plug-in is required; how to verify the amount of saturation and short delay on one clean guitar; and how iLok and version constraints affect collaboration. All values are starting points or examples.
-
-## Executable steps
+## Walkthrough
 
 1. Confirm the iLok authorisation and plug-in formats work on the project machines, and that older sessions are opened with a version no earlier than the one used to make them.
 2. Add saturation on a clean guitar: raise the input, then bring level back with output compensation and compare at matched loudness.
@@ -157,14 +138,6 @@ Before reading, you should know that saturation adds harmonics, that a delay's f
 5. On a vocal, set formants before moving pitch, and listen for natural vowels.
 6. Use tiny timing and tuning differences on doubled vocals or guitars, starting small to avoid too much chorus effect.
 7. Before a live date, cap feedback and keep a bypass ready; on 96 kHz sessions, listen separately for high-frequency distortion.
-
-## Concrete cases
-
-Use groove-000000 (a 138 BPM funk kit) to judge saturation: dense snare and hat transients make the amount obvious immediately, so start light and push up. Use mutopia-000005 (an Aguado guitar study) to check delay and modulation: clean plucking makes any smeared attack easy to hear. Use oga-000004 (game battle music) to weigh distortion against filtering: a full arrangement and hard transients make the trade-off clearer than in solo music, so try filtering first and add distortion only if needed. All three tracks are in the instance list and can be replayed.
-
-```image
-{"src":"assets/images/prod-soundtoys-bundle-en.svg","alt":"Soundtoys（饱和、延迟与调制）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Soundtoys (Saturation, Delay and Modulation): 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
 
 ## How to hear it: mapping parameters to sound
 
@@ -176,7 +149,7 @@ Use groove-000000 (a 138 BPM funk kit) to judge saturation: dense snare and hat 
 | Filtering in the feedback path | Repeats darken over time | Hear the top of each repeat |
 | Formants retained | Timing-shifted timbre sounds natural | Listen for vowel distortion |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -195,7 +168,7 @@ Exercise one: add saturation to the kit on groove-000000. Pass when the snare at
 {"type":"instrument","gm":"Electric Guitar (clean)","synth":"plucked","phrase":["E3","G3","B3","E4","B3","G3"],"label":"一段干吉他，待加厚","label_en":"A dry guitar line to thicken","hint":"先听拨弦的起音，再想饱和会添哪些谐波、短延迟会不会糊掉它","hint_en":"Hear the pick attack first, then imagine which harmonics saturation adds and whether a short delay smears it"}
 ```
 
-## Related entries
+### Related entries
 
 See also: [[glossary:delay]], [[glossary:harmonics]], [[glossary:phase]].
 :::

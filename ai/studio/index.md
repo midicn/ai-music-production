@@ -17,17 +17,17 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/AI%E9%9F%B3%E4%B9%90%E5%B7%A5%E5%9D%8A%E4%B8%8E%E6%95%99%E5%AD%A6%E7%AE%A1%E7%BA%BF%E6%80%BB%E8%A7%84%E5%88%92-v3.md
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/catalog.json
-updated: "2026-12-31"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页数字取自公开仓库 music-studio 的 taxonomy、catalog、batch-01 summary 与验收报告；工作台与工具站入口依据 studio.midicn.com 与 2026-12-31 工作台 2.0 发布记录；220 主题是路线目标，当前已落地并验收的是 batch-01 的 10 个试点主题。"
 reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 **AI 音乐工坊**是「AI 做音乐」站的持续生产栏目：围绕 22 个类别、每类 10 个、共 220 个主题，用同一套本地模型池做同题生成、客观质检、对比评审和示范 MV，把过程中产生的曲目、提示词、工作流、修复记录全部沉淀成免费素材库与可复现的教学记录。它不是一次性的榜单，而是一条滚动运转的生产线：**每跑一个主题，就同时得到可对比的模型结果、可下载的素材和可写回学院站的经验**。
 
 本站目前处于试点批次 **batch-01**：10 个主题（4 个人声 + 6 个器乐）已跑通全链路，产出 **36 条模型级曲目**（36/36 客观 QA 通过，25 首 `open`、11 首 `pending_review`）和 **10 支示范 MV**（9 支 `open`、1 支随 pending 配乐挂起）。剩余 210 个主题按队列滚动推进；本页讲的流程、口径和入口对后续批次同样适用。
@@ -94,7 +94,6 @@ source_level: B
 :::
 
 ::: en
-
 **The AI Music Studio** is the continuous production section of AI Music. It works through 22 categories with 10 themes each — 220 themes in total — using one fixed pool of local models for same-brief generation, objective QA, comparative review and demo MVs. Every run leaves behind tracks, prompts, workflows and repair notes that become a free asset library and a reproducible teaching record. It is not a one-off leaderboard but a rolling production line: **each theme produces comparable model outputs, downloadable assets and lessons that feed back into the academy**.
 
 The section is currently in its pilot batch, **batch-01**: 10 themes (4 vocal, 6 instrumental) have completed the whole chain, producing **36 model-level tracks** (36/36 pass objective QA; 25 `open`, 11 `pending_review`) and **10 demo MVs** (9 `open`, 1 held with a pending-review soundtrack). The remaining 210 themes roll out in queues; the process, rules and entry points on this page apply to later batches as well.

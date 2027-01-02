@@ -21,18 +21,15 @@ instances:
 sources:
   - "https://downloads.izotope.com/docs/rx6/39-dither/index.html"
   - Lipschitz 与 Vanderkooy 关于抖动的公开论文.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你知道位深决定数字音频的量化精度，也能在导出窗口里找到位深与抖动选项，并能在同一音量下比较两份音频。不需要理解噪声整形的数学，但至少要分得清录音本底、量化失真和有损编码的失真。读完你应该能回答四件事：抖动为什么加在降位深的那一刻；随机噪声为什么能把跟着信号走的失真换成稳定细噪；噪声整形换来什么、又带来什么风险；为什么 24 位也不是绝对不用重新量化。更重要的是，你要能在弱奏尾音上做出加与不加的同素材对照，而不是凭插件名字评价算法。文中的幅度与位深说法是工作起点，具体设置随软件实现与交付规范变化。
-
 ## 问题
 
 降位深或把浮点混音落成定点文件时，最弱的部分会撞上量化台阶，得到跟着信号变化的失真。
@@ -71,21 +68,11 @@ source_level: B
 {"src":"assets/images/prod-dither.svg","alt":"抖动的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Dither: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，确认这次导出是不是最后一次降位深：若还要继续处理，先把抖动留到交付那一步。第二步，按交付对象确定位深：16 位定点交付加抖动，24 位交付通常不加，归档文件保留高精度。第三步，从无整形或轻整形起步，建立一份可重复的对照。第四步，导出两份文件，其余设置完全一致，只在抖动上有无区别。第五步，匹配电平后循环弱奏尾音，判断是稳定细噪还是随音高变化的沙声。第六步，若改用重整形，在低码率编码或黑胶用途上再听一次高频，确认没有嘶声。第七步，测一次真峰值，确认编码后仍有余量；保存未抖动的母版与抖动后的交付版，不把抖动后的文件再当母带继续处理。
 
-## 具体案例
-
-库里的三条都是音乐参照，不含抖动开关或噪声整形对照，所以要拿它们当弱奏素材，在自己的系统里另做导出。
-
-第一个场景对应钢琴改编那条：它的音符与低电平尾巴适合做淡出。做法是从同一份浮点渲染导出两份 16 位文件，只在抖动上区分，循环最后几秒，看量化台阶是否变成稳定细噪；若两版听不出差异，先确认素材是否真的低到让台阶显露。
-
-第二个场景对应歌声与钢琴那条：人声与伴奏同时收弱时，尾音最容易分辨沙声与细噪。做法是匹配电平后做盲听对照，判断哪一份是抖动版，并把判断依据写在交付说明里，而不是只记插件预设名。
-
-第三个场景对应渐弱段落那条：它适合检验噪声整形的用途差别。做法是分别用轻整形与重整形导出 16 位版，再做一次低码率预览；若预览高频出现嘶声，改用轻整形重导，不要在有损文件上补抖动。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -100,32 +87,15 @@ source_level: B
 
 排查顺序建议固定为：位深、抖动有无、抖动位置、整形档位、峰值余量、对照位置。先在弱处建立可听差别，再谈参数。
 
-## 练习与验收标准
-
-练习一：从同一浮点母带导出两份 16 位文件，一份加抖动一份不加，循环弱奏尾音盲听。验收标准是你能否指出哪一份是稳定细噪，并说明判断来自尾音而不是响处。
-
-练习二：把整形档位从轻到重各导一版，并在低码率编码后试听。验收标准是你能否说明重整形换来什么、带来什么风险，而不是只说越重越好。
-
-练习三：检查一份交付文件的位深、抖动状态与真峰值余量。验收标准是你能在不打开插件界面的情况下，说出这份文件是否需要抖动以及余量是否满足交付规范。
-
-练习四：确认一处抖动之后没有任何处理级。验收标准是你能在信号流里指出抖动的位置，并解释为什么限幅或增益不能再放到它后面。
-
-完成这些后，你应该能按交付场景决定抖动的开关、位置与整形档位。做不到时，回到排查表按顺序重来。
-
 ## 相关条目
 
 进一步对照：[[glossary:dither]]、[[glossary:bit-depth]]、[[glossary:noise-floor]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-dither-en.svg","alt":"抖动的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Dither: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-This assumes you know bit depth sets the precision of digital audio, can find bit depth and dither options in an export window, and can compare two files at the same volume. You do not need the mathematics of noise shaping, but you should tell the noise floor, quantization distortion and lossy-coding artifacts apart. By the end you should answer four questions: why dither belongs at the moment of bit-depth reduction; how random noise turns signal-linked distortion into steady hiss; what noise shaping buys and what risk it adds; and why 24 bits still involves requantisation. More importantly, you should make a same-material comparison with and without dither on a soft decay instead of judging an algorithm by a plug-in name. The amplitudes and bit depths mentioned here are starting points; exact settings depend on the implementation and delivery specification.
 
 ## The question
 
@@ -165,16 +135,6 @@ Two more misjudgements are common. First, treating dither as an enhancer and add
 
 First, confirm whether this export is the final bit-depth reduction; if more processing will follow, leave dither until delivery. Second, choose bit depth by destination: dither for 16-bit fixed-point delivery, normally none for 24-bit delivery, and high precision for archives. Third, begin with no shaping or light shaping to build a repeatable comparison. Fourth, export two files with every setting identical except dither. Fifth, match level, loop the soft decay and decide between steady hiss and pitch-linked grit. Sixth, if you use heavier shaping, listen to the highs again after low-bitrate encoding or vinyl preparation. Seventh, measure true peak and confirm margin after encoding; keep the undithered master and the dithered delivery copy, and do not treat the dithered file as a master for further work.
 
-## A concrete case
-
-The three library entries are musical references with no dither switch or shaping comparison, so use them as soft material and do the exports on your own system.
-
-For the piano arrangement: its notes and low-level tail suit a fade test. Export two 16-bit files from the same float render, differ only in dither, loop the last seconds and see whether quantization steps become steady hiss; if you hear no difference, first check whether the material is quiet enough for steps to show.
-
-For the voice-and-piano entry: with voice and accompaniment fading together, the tail separates grit from hiss easily. Compare blind at matched level, name which version is dithered and record the basis in the delivery note rather than just the preset name.
-
-For the fading passage: it suits testing how shaping changes with final use. Export 16-bit versions with light and heavy shaping, then make a low-bitrate preview; if the preview hisses in the highs, lighten shaping and re-export instead of adding dither to the lossy file.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -202,7 +162,7 @@ Exercise four: confirm that no processing stage follows the dither. You pass whe
 
 After these, you should decide dither's on/off state, position and shaping from the delivery case. If not, go back to the check table in order.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:dither]], [[glossary:bit-depth]], [[glossary:noise-floor]].
 :::

@@ -30,15 +30,15 @@ tool_platforms: [通用]
 tool_price: 不适用
 tool_jobs: [流程]
 tool_verified: 2026-10-30
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="一分钟短片配乐">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -91,10 +91,6 @@ source_level: B
 ```
 短片配乐的难点不是写一段好听的音乐，而是让它落在对的帧上、在对的地方转身，并且让剪辑师和混音师都能接着用。这一页把交付物、输入、步骤、案例和排查连成闭环，让你从拿到锁定版画面一路走到回执。
 
-## 读者前提与学习目标
-
-读这一页需要你有一版锁定的画面、支持视频轨的 DAW、能导出 stems 的工程，以及一份对方给的规格。你不需要先写完整段音乐，但必须能逐帧查看画面并读出时间码。读完应当能做到四件事：说清一条短片配乐要交哪些文件与 cue sheet；把画面和规格拆成可勾选的输入项；按固定顺序完成贴片、写主题、做 mockup、打印与核对；在交出去之前自己验一遍起点、hit point、相加和响度。这里的一分钟指画面长度而非音乐长度，音乐要覆盖到最后一帧；把这两件事分清，才不会出现音乐比画面短一截的情况。
-
 ## 你要交的是什么
 
 一条一分钟短片的配乐：与画面同起点，按项目帧率对齐，长度覆盖到最后一帧。交立体声混音、按组拆开的 stems（弦乐、管乐、打击、合成）、一条 30 秒短版，以及写明速度、调性与 hit point 的 cue sheet。cue sheet 里写清每条提示的用途，不要只写时间码。文件用 48 kHz、24 bit，按项目零点对齐；需要 handle 时另附一版首尾各带两帧余量的文件，剪辑师才有地方下刀。
@@ -111,17 +107,13 @@ source_level: B
 {"src":"assets/images/prod-job-film-cue.svg","alt":"一分钟短片配乐的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Scoring a One-Minute Film: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 把三步走落成一串可重复的动作。第一步，导入锁定版画面，把帧率与零点时间码写进工程设置；连看三遍，第一遍只记情绪走向，后两遍标出剪辑点、转场、台词、片名帧，写成 cue 表。第二步，按 cue 表决定哪里进音乐、哪里留白，并把第一个音的进入帧写进工程，不从 0:00 起笔。第三步，用四到八小节写主题，安排一次情绪转向放在后段，转场前留气口；每个 hit point 对一次帧，误差超过两帧就改音符位置而不是改画面。第四步，做 mockup 与打印，按组导出 stems、立体声混音和 30 秒短版，需要 handle 时另做首尾各两帧的版本。第五步，写 cue sheet，每条提示写用途而不只是时间码，速度、调性与帧率与工程一致。第六步，关掉参考音轨，从头对一遍画面，再请对方回执。每一步只核一类问题，返工时才能定点修改。
 
 ## 用到的工具与页面
 
 支持视频轨的 DAW 就够；这里的影视配乐导论与主题动机两页先读。选一条参考配乐定音色密度，但不要照抄旋律。画面改版时，先向剪辑师要锁定版，再开始写。要交给混音师时，按 Stems 交付的命名与等长规则做；响度按对方给的目标，没有目标就交未限制的混音，并附一版 -14 LUFS 的参考。片名出现前的那一拍，往往比整段配乐更重要。
-
-## 具体案例
-
-四条可播素材对应配乐的四个判断点。五十八秒的战斗曲（oga-000004）长度接近一分钟，适合听短曲怎样维持张力而不靠堆音量。一分半的场景曲（oga-000002）段落切换清楚，可对照画面转场处的处理，检查转场前有没有留气口。一分三十五秒的紧张段落（oga-000003）适合观察低音与打击怎样推动情绪，对照自己的情绪转向是否只靠加响度。探戈的强弱起伏与乐器进出（pdmx-000087）可参考一段音乐如何完成情绪转向。这些素材是可回放的参照场景，不代表可以借用其旋律；配乐仍需按同步使用的权利状态核对用途。
 
 ## 验收标准
 
@@ -131,7 +123,7 @@ source_level: B
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["C3","G3","C4","E4"],"label":"一分钟里的一次情绪转向","label_en":"One emotional turn inside a minute","hint":"听四个音怎样从低处抬起来，再想它该落在哪一帧","hint_en":"Hear the four notes rise, then decide which frame they should land on"}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 下面按现象、被忽略的环节和下一步动作排列，剪辑师或混音师退回时逐行核对。
 
@@ -147,10 +139,6 @@ source_level: B
 | 第一个音对不上画面 | 从 0:00 起笔没看帧 | 按约定帧重设进入点，逐帧确认 |
 | 留白处一切就跳 | 底噪与音乐段不一致 | 统一底噪与尾音，检查混响是否被切断 |
 
-## 练习与验收标准
-
-按下面的顺序练，每项能独立做到再进入下一项。第一，拿到锁定版画面和一句规格，能列出帧率、零点、片长、片名帧、台词段、转场、stem 分组、短版、handle、响度目标、cue sheet 字段与截止日十二项，缺项会主动问。第二，能连看三遍画面并写出 cue 表，第一遍只看情绪，不写代码。第三，能把第一个音落在约定帧，主要 hit point 误差不超过两帧。第四，能说出情绪转向放在后段的理由，并让转场前留有气口。第五，能导出等长同起点的 stems、混音和 30 秒短版，相加与原混音一致。第六，能写出 cue sheet，每条提示写用途与帧码，速度与调性与工程一致。六项里独立做到五项，这套流程能用于下一支短片；做不到的回到对应那一步重做一次。
-
 ## 权利与交付清单
 
 交付前把权利与文件分列清点。自己写的音乐由自己署名；参考配乐只用来定密度与情绪，不借用旋律。画面里用到的对白、音效或他人素材按原授权范围使用，并在说明里列出来源与核对记录。同步使用的授权对象、覆盖媒介、地区与期限要逐项确认，涉及商业或视频发布时按对方要求提交授权材料；不要把一句应该没问题当作核对结果。文件清单包括立体声混音、按组 stems、30 秒短版、需要时的 handle 版、cue sheet 与交付说明，说明里写明帧率、零点、速度、调性和联系人。目录里只留当前版本，旧版移到别处。有不清楚的地方先确认再交付。
@@ -165,7 +153,6 @@ source_level: B
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Scoring a One-Minute Film">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -223,10 +210,6 @@ Scoring a short is less about writing a lovely piece than about landing it on th
 {"src":"assets/images/prod-job-film-cue-en.svg","alt":"一分钟短片配乐的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Scoring a One-Minute Film: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## Prerequisites and learning goals
-
-You need a locked picture, a DAW with a video track, a session that can export stems, and a specification from the other side. You do not need the whole score written yet, but you must be able to step through the picture frame by frame and read timecode. By the end you should be able to list the files and cue sheet a short-film score contains, turn the picture and specification into tickable inputs, follow a fixed order of spotting, theme, mockup, printing and checking, and verify start frame, hit points, sums and loudness before delivery. One minute here refers to the picture, not to the music: the score must run to the last frame. Keeping those apart avoids a cue that ends before the film does.
-
 ## What you have to hand over
 
 A one-minute score locked to picture: same start as the film, aligned to the project frame rate, running to the last frame. Deliver a stereo mix, stems split by group (strings, winds, percussion, synth), a thirty-second cutdown, and a cue sheet listing tempo, key, hit points and the purpose of each cue. Use 48 kHz and 24 bit, aligned to the project zero; supply a separate version with two frames of handle at each end so the editor has a clean edge.
@@ -239,17 +222,13 @@ Collect both picture and specification before starting. Picture inputs are the l
 
 Spot the picture first. Read the cut, mark every edit, transition, line of dialogue and the frame where the title appears, and put those timecodes into the session. Decide where music is needed and where silence must stay. Second, write the theme: a four-to-eight-bar motif with one emotional turn placed late in the film; leave air before transitions instead of filling them. Third, mock it up and print it, check the start frame by frame, export stems and mix, then mute the reference and watch the film again.
 
-## Executable steps
+## Walkthrough
 
 Turn the three steps into a repeatable sequence. First, import the locked picture and enter the frame rate and zero timecode in the session settings; watch it three times, noting mood only on the first pass, then marking edits, transitions, dialogue and the title frame into a cue list. Second, decide where music enters and where silence stays from that list, and set the entry frame of the first note rather than starting at 0:00. Third, write a four-to-eight-bar motif and place one emotional turn late in the film, leaving air before transitions; check each hit point frame by frame and move notes rather than picture if the error exceeds two frames. Fourth, mock up and print: export grouped stems, the stereo mix and the thirty-second cutdown, with a two-frame handle version at each end if needed. Fifth, write the cue sheet so each cue states purpose, not just timecode, with tempo, key and frame rate matching the session. Sixth, mute the reference, watch the film from the top, and ask for a receipt. One class of check per step makes any rework local.
 
 ## Tools and pages
 
 A DAW with a video track is enough. Read the site pages Introduction to Film Scoring and Leitmotif in Film first. Use a reference score to set density, never to borrow its melody. When handing over to a mixer, follow the naming and equal-length rules in Delivering Stems. Deliver to the loudness target you were given; if there is none, send an unlimited mix plus a -14 LUFS reference. The beat before the title often matters more than the whole cue.
-
-## Concrete cases
-
-Four playable references map to four scoring decisions. A fifty-eight-second battle cue (oga-000004) is close to one minute and shows how tension is sustained without simply adding volume. A ninety-second scene cue (oga-000002) has clear sectional changes, useful for checking how a picture transition is handled and whether air was left before it. A ninety-five-second tense passage (oga-000003) shows how bass and percussion drive emotion, so you can check whether your own turn relies only on getting louder. The rise and fall of a tango with instruments entering and leaving (pdmx-000087) shows how one piece completes an emotional turn. These are replayable references, not melodies to borrow; the score still needs its sync use checked against the rights holder.
 
 ## Acceptance checks
 
@@ -259,7 +238,7 @@ The music starts and ends on the agreed frames. Main hit points are within two f
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["C3","G3","C4","E4"],"label":"一分钟里的一次情绪转向","label_en":"One emotional turn inside a minute","hint":"听四个音怎样从低处抬起来，再想它该落在哪一帧","hint_en":"Hear the four notes rise, then decide which frame they should land on"}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 Arranged by symptom, overlooked link and next action, so a rejection from an editor or mixer can be matched row by row.
 
@@ -274,10 +253,6 @@ Arranged by symptom, overlooked link and next action, so a rejection from an edi
 | A rights problem appears at release | A reference melody was written in | Stop release and verify the sync licence holder and scope |
 | The first note misses the picture | Writing began at 0:00 without checking frames | Reset the entry to the agreed frame and verify frame by frame |
 | Silence jumps at the boundary | Noise floor differs between passages | Match noise floor and tails, and check the reverb is not cut |
-
-## Practice and acceptance criteria
-
-Practise in this order and do not move on until each item stands on its own. First, given a locked picture and one line of specification, list twelve items: frame rate, zero, running time, title frame, dialogue, transitions, stem groups, cutdown, handle, loudness target, cue sheet fields and deadline; ask about anything missing. Second, watch the picture three times and write a cue list, judging mood only on the first pass. Third, land the first note on the agreed frame with main hit points within two frames. Fourth, justify placing the emotional turn late and leave air before the transition. Fifth, export equal-length stems, mix and thirty-second cutdown, and confirm the sum matches the mix. Sixth, write a cue sheet where each cue states purpose and frame code with tempo and key matching the session. Manage five of the six independently and the routine is ready for the next short; revisit the matching step for the rest.
 
 ## Rights and delivery checklist
 

@@ -21,19 +21,16 @@ instances:
 sources:
   - MIDI 1.0 规范对状态字节与数据字节的定义（MMA 公开规范）。
   - 本库 main 区文件的字节统计，由本地 SMF 解析脚本核对，数值随文件而定
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 MIDI 传送的不是声音，而是一串结构固定的短消息。看懂骨架，回放怪象就有落点：音跑到别的乐器、力度忽大忽小、长音突然断掉，都能在字节里找到对应的一处。
-
-## 读者前提与学习目标：是什么与为什么
-
-读这一条之前，只要知道音高、力度、通道这三个词大致指什么，并能读懂 0x 开头的十六进制写法就够了，不必先学会编程或电子电路。这里要回答的「是什么」很具体：一条通道消息由一个状态字节加一到两个数据字节组成，状态字节说明「做什么、给谁」，数据字节说明「做多少」。「为什么」要单独学，是因为同样的音在不同软件里表现不同时，人很容易归咎于音源或插件，却忽略了消息本身写错了。读完应当能回答四个问题：消息是什么、为什么会错位、怎么听出来、哪里容易错。四者合起来，才算真正读懂事件流，而不是背下几个字节值。
 
 ## 问题
 
@@ -63,15 +60,11 @@ MIDI 传送的不是声音，而是一串结构固定的短消息。看懂骨架
 {"src":"assets/images/prod-midi-message-structure.svg","alt":"MIDI 消息结构的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for MIDI Message Structure: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 拿一段可疑的文件，按下面的顺序走一遍。先把事件流按通道分组，列出每个通道出现的消息类型，看看有没有不该出现的鼓通道音符。再随机挑三个 Note On，把状态字节拆成类型与通道两半，核对高四位是否符合 0x9，低四位是否等于目标通道减一。然后把数据字节抄成两列，检查有没有落在 0x00 到 0x7F 之外的值。接着看同类消息连续出现时第二条是否省略了状态字节，若有，确认接收端也启用了同样的运行状态解析。最后把 delta time 累加，与实际播放时间对照。每一步都留下一个可复述的结论，例如「通道位正确、力度值越界」，而不是笼统的「文件有问题」。
 
-## 具体案例
-
-库里的 groove-000007 是单轨鼓循环，210 个音符都由三字节的通道消息构成，适合用来看同一个状态字节反复出现时的形态：鼓组落在第 10 通道，键号决定打哪件乐器，力度决定轻重。oga-000297 把 5 个通道与 1081 个音符装进一条轨，可以在同一条事件流里比较不同低四位的状态字节，看声部怎样靠通道位分开。oga-000025 有 17 条轨、16 个通道，音符、CC 与弯音同时出现，适合分辨 0x9、0xB、0xE 三类高四位各自的字节长度。听这些例子时，重点不是评价音乐，而是把听到的变化对应回具体的字节位置。数值都要以实际解析结果为准，这里的例子只示范观察方法。
-
-## 失败案例与排查
+## 常见故障定位
 
 把常见故障按现象列成表，排查时先找现象，再顺着核查点走，不要一上来就改文件。
 
@@ -82,10 +75,6 @@ MIDI 传送的不是声音，而是一串结构固定的短消息。看懂骨架
 | 力度忽大忽小 | 数据字节越界或被截断 | 第二个数据是否在 0x00 到 0x7F | 拆成两条消息或用 14 位控制器 |
 | 长音突然断 | 力度 0x00 被当作 Note Off | 检查 0x90 后是否跟 0x00 | 改用明确的 Note Off 状态 |
 | 整体提前或拖后 | delta time 读错 | 可变长度字节的累加值 | 按变量长度规则重算 |
-
-## 练习与验收标准：怎么听出来、哪里容易错
-
-练习从听辨开始：放一段只有单音的片段，先不看文件，凭耳朵说出它是像 piano 还是像鼓、力度是否平稳；再打开字节转储，把自己的判断逐项对回状态字节与数据字节，能对上两项以上就算过关。第二步是改错练习，故意把一条 Note On 的通道位加一，再听一次，确认自己能在回放前就指出「这个音会串到别的声部」。验收标准写清楚：能在十六进制里圈出状态字节和数据字节，能说出 0x9n 中 n 与界面通道的换算，能解释为什么 0x80 与 0x90 加零力度都可能表示音符结束。哪里容易错，就错在把通道当轨道、把 delta time 当音色、把运行状态当压缩；把这三点说清，这条就算掌握了。
 
 ## 相关条目
 
@@ -127,13 +116,9 @@ Messages are not samples, so deleting one leaves no sound. Channels count from 0
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "E4", "G4", "C5"], "label": "What three bytes can say", "label_en": "What three bytes can say", "hint": "听第一个音的音头，再想状态、键号与力度各占一个字节", "hint_en": "Hear the first attack, then picture status, key and velocity each taking one byte"}
 ```
 
-## Executable steps
+## Walkthrough
 
 Take a suspect file and walk through this order. Group events by channel, list the message types on each, and look for drum-channel notes where they do not belong. Pick three Note On events, split the status byte into type and channel, and check that the high nibble is 0x9 and the low nibble equals the target channel minus one. Copy the data bytes into two columns and check for values outside 0x00 to 0x7F. Then see whether a repeated message dropped its status byte, and confirm the receiver uses the same parsing. Finally sum the delta times and compare with playback time. Keep one repeatable conclusion per step — "channel bit correct, velocity out of range" — instead of a vague "file is broken".
-
-## A concrete case
-
-groove-000007 in the library is a single-track drum loop whose 210 notes are all three-byte channel messages, ideal for seeing the same status byte recur: drums sit on channel 10, the key number picks the piece of the kit, and velocity sets the weight. oga-000297 packs five channels and 1081 notes into one track, so a single stream lets you compare status bytes with different low nibbles and see how parts separate by channel. oga-000025 has 17 tracks and 16 channels with notes, CC and pitch bend together, which makes the byte lengths of the 0x9, 0xB and 0xE types easy to tell apart. Listen for the mapping from what you hear back to a byte position, not for a judgement of the music. Treat every figure as something to verify by parsing; these cases only show the method.
 
 ## Failure cases and checks
 
@@ -147,11 +132,11 @@ Lay out common faults by symptom and follow the check point rather than editing 
 | Long note cuts off | Velocity 0x00 read as Note Off | Does 0x90 have 0x00 after it | Use an explicit Note Off status |
 | Whole passage shifts | Delta time misread | Variable-length accumulated value | Recompute by variable-length rules |
 
-## Exercises and acceptance: how to hear it and where it goes wrong
+### Exercises and acceptance: how to hear it and where it goes wrong
 
 Start by ear: play a single-note passage without looking at the file, say whether it sounds like piano or drums and whether the dynamics are even, then open the byte dump and match each judgement back to a status or data byte. Two matches out of four is a pass. Next, deliberately add one to a Note On's channel bit and, before playing, predict "this note will jump to another part". Acceptance is concrete: you can circle the status and data bytes in a hex dump, explain the n-to-channel conversion in 0x9n, and say why both 0x80 and 0x90 with zero velocity can end a note. The places to go wrong are treating channel as track, delta time as timbre, and running status as compression. Get those three right and this entry is learned.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:midi-protocol]], [[glossary:bit-depth]], [[instrument:drum-kit]].
 :::

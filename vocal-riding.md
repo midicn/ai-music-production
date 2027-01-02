@@ -24,18 +24,15 @@ sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook（Cengage）人声电平与自动化章节
   - David Gibson, The Art of Mixing（Thomson）主唱重音与句法章节
   - iZotope, Nectar 官方文档中 Vocal Assistant 与电平自动化章节
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能在 DAW 里写推子自动化、调 clip gain，也能听出一句歌里哪些字是支点、哪些只是过门。不需要先学压缩器电路，但要知道人声的起伏来自三个不同尺度，不能全交给一个工具。读完你应该能说明：三层动态各自的归属；四种骑乘动作分别解决什么症状；以及在一段有支点的旋律上，靠什么对照判断自动化是否自然、压缩器有没有接过本该留给推子的部分。
-
 ## 先分清三层动态
 
 人声的起伏来自三处：演唱本身的强弱、句与句之间的电平差、字与字之间的微小抖动。骑乘只管第二层，压缩管第三层，第一层要保留。若把三者都交给压缩器，字头会变钝，长音会抽吸，情绪被压成一条直线。先听一遍无处理的干声，标出哪些词是支点，哪些只是过门。
@@ -75,7 +72,7 @@ source_level: B
 {"src":"assets/images/prod-vocal-riding.svg","alt":"人声骑乘：逐句电平与动态的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Vocal Riding: Line-by-Line Level and Dynamics: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先听一遍干声，标出每句的支点词与过门词，不碰任何旋钮。
 2. 把每句的 clip gain 对齐到同一视觉电平，并清掉明显气口噪声。
@@ -84,15 +81,7 @@ source_level: B
 5. 画完简化节点，避免锯齿；在小音量下检查哪些字听不见，只在那里补。
 6. 匹配整体响度做自动化前后对照，确认气口没被推高、长音没抖动、支点字被托起。
 
-## 具体案例
-
-场景一：句首总被伴奏吃掉。可核查的做法是提前一两个字起推，半分贝到两分贝随乐句缓入，匹配响度后对照；不要把上一句尾也推高。判断依据是这句的对照，不是自动化曲线的形状。
-
-场景二：长音在句尾渐弱。跟着气息在一到两秒内补一到三分贝，而不是用压缩硬顶；若长音开始一抖一抖，说明节点画得太密，需要简化。
-
-场景三：副歌整体比主歌高。先把整段静态降一到两分贝，再在句内补支点；不要只靠限制器压住副歌。这里的分贝是起点示例。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -104,23 +93,12 @@ source_level: B
 
 排查顺序建议为：先确认三层归属，再确认压缩量，然后确认节点密度，最后才讨论风格语境。层级没分清时，任何自动化动作都可能落在错误的尺度上。
 
-## 练习与验收标准
-
-练习一：在一段有支点的旋律上标出支点字，再写自动化托起它们。验收标准是你能说明哪些字被托起、哪些保持原样，并指出判断来自哪一次对照。
-
-练习二：对同一句做节点密集与节点简化两版。验收标准是你能指出哪一版让长音抖动，并说明简化为什么有效。
-
-练习三：在小音量下检查哪些字听不见，只在这些地方补。验收标准是你能说明为什么局部补比整轨加高更自然。
-
-完成这三步后，面对新人声你应该先分清三层动态，再决定推子动作。如果第一反应是整轨加高或多压几 dB，回到排查表从三层归属重新走一遍。
-
 ## 相关条目
 
 进一步对照：[[glossary:automation]]、[[glossary:compressor]]、[[glossary:gain-staging]]、[[instrument:voice]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-vocal-riding-en.svg","alt":"人声骑乘：逐句电平与动态的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Vocal Riding: Line-by-Line Level and Dynamics: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -173,14 +151,6 @@ This phrase with a turning point supplies listening material; no automation is w
 5. Simplify nodes after drawing to avoid zipper noise; check at low volume and lift only the words that disappear.
 6. Compare before and after at matched overall loudness, confirming breaths are not lifted, long notes do not wobble, and pivot words are supported.
 
-## A concrete case
-
-Case one: the first word keeps getting buried. A checkable approach is to lift one or two words early, half to two decibels eased into the phrase, then compare at matched loudness; do not push the previous line's tail. The evidence is that comparison, not the shape of the automation curve.
-
-Case two: a long note fades at the end. Follow the breath over one or two seconds with one to three decibels rather than holding it with compression; if the note starts to wobble, the nodes are too dense and need simplifying.
-
-Case three: the chorus sits higher than the verse. Lower the section statically by one to two decibels first, then ride the pivot words inside it; do not rely on the limiter. The figures are starting examples.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -193,7 +163,7 @@ Case three: the chorus sits higher than the verse. Lower the section statically 
 
 Check layer ownership first, then compression amount, then node density, and only then style context. Until the layers are separated, any automation move may land at the wrong scale.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: mark the pivot words on a phrase and write automation to lift them. You pass when you can say which words were lifted and which left alone, and name the comparison behind the judgement.
 
@@ -203,7 +173,7 @@ Exercise three: check at low volume which words disappear and lift only those. Y
 
 With these done, a new vocal should first prompt a separation of the three layers, then a fader decision. If your first move is to raise the whole track or add more compression, go back to the check table and start from layer ownership.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:automation]], [[glossary:compressor]], [[glossary:gain-staging]], [[instrument:voice]].
 :::

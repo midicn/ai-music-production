@@ -20,19 +20,16 @@ instances:
 sources:
   - ID3v2、Vorbis comment 与 MP4 原子的字段结构，对照公开规范整理。
   - 归档元数据的最小字段集（档案与图书馆惯例）。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 元数据不产生声音，却决定声音能不能被找到。一份曲库里如果标签口径混乱，同一部作品会被拆成十几个条目，随机播放把作曲家串成一团，归档也失去意义。越早把标签规范定下来，后面的返工越少。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道音频文件除声音数据外还有一块文字信息区，用来放曲名、艺术家等字段。不必记住每种格式的标签块名称，但要理解格式转换时标签可能丢失。读完应能做到：说清曲名、作曲家、作品号该分别放哪里；为一批文件定下统一的填写口径；在转换或批量修改后知道抽查什么。作品号的含义可回查 [[glossary:opus]]，工程文件相关背景可回查 [[glossary:daw]]。
 
 ## 问题
 
@@ -50,7 +47,7 @@ source_level: B
 {"src":"assets/images/prod-audio-metadata.svg","alt":"音频元数据的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Audio Metadata: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先定口径：艺术家一栏到底写作曲家还是演奏者，全库保持一致。
 2. 列一份最小字段集，至少含曲名、艺术家、作品名、乐章号与年份。
@@ -65,12 +62,6 @@ source_level: B
 
 口径没有唯一正确答案，但必须有且只有一个。演奏版多的曲库可以把艺术家留给演奏者、作曲家另立字段；以作品为中心的曲库则相反。关键在于写下规则并执行，而不是每个文件临时决定。备份之所以必须，是因为批量修改一旦跑错，逐文件恢复的成本远高于一次备份。抽查要覆盖中文曲名与封面图，这两项最容易被转换工具漏掉。
 
-## 具体案例
-
-mutopia-000178 的曲名、作曲家与 BWV 编号齐全，是标签完整的样本：一旦标签缺失，这条就退化成无名的托卡塔，检索时几乎找不到。它说明完整字段对可发现性的价值，可按 ID 检索核对。
-
-thesession-000083 是传统曲调，只有曲名与体裁，没有作曲家。这里的关键不是硬填一个名字，而是让字段空白如实保留——民间曲调本就无明确作曲者，编造署名比留空更有害。atepp-000195 是演奏版，带作品名与乐章号，正好承载曲名、作品名、乐章号这三层信息。三条素材展示了完整、空白、分层三种真实情形，都来自曲库条目。
-
 ## 听什么
 
 这一条听的不是声音，而是能否找到。随机播放时看标签能否让曲目可辨，同一作品的不同版本能否靠标签区分。在巴赫托卡塔、里尔舞曲与《月光》之间切换，看作曲家、体裁与乐章号是否各就各位。
@@ -81,7 +72,7 @@ thesession-000083 是传统曲调，只有曲名与体裁，没有作曲家。�
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5"],"label":"一段可命名的动机","label_en":"A motif that can be named","hint":"想象它被存成十个文件，标签决定你还能不能找回这一段","hint_en":"Imagine it saved as ten files, where tags decide whether you find this one again"}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -98,11 +89,9 @@ thesession-000083 是传统曲调，只有曲名与体裁，没有作曲家。�
 
 也有人以为标签填得越多越好，把演奏感受、听音笔记都塞进注释字段，结果字段失去一致性，检索反而更难。字段的价值在于结构化，自由文本应放在专门位置，不与标准字段混用。
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，取五份同类文件，按自己定的口径填好曲名、艺术家、作品名与乐章号，再按作曲家、作品号各搜一次，看是否都对。第二，把一份带中文曲名和封面的文件转一次格式，检查两项是否还在，丢了就换工具重试。第三，故意把作品号塞进曲名，体会检索会怎样坏掉，再改回正确字段。
-
-验收标准是：能说出自己曲库的艺术家栏写法及理由；能在转换后主动抽查中文与封面；能在看到同一作品的多个版本时，靠标签而不是文件名把它们区分开。做到这三点，元数据就从可有可无的文字变成了可靠的检索入口。
+[[glossary:opus]]、[[glossary:daw]]
 :::
 
 ::: en
@@ -111,10 +100,6 @@ Metadata produces no sound, yet it decides whether sound can be found. In a libr
 ```image
 {"src":"assets/images/prod-audio-metadata-en.svg","alt":"音频元数据的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Audio Metadata: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know that an audio file carries a separate text area besides sound data, holding fields such as title and artist. You need not memorise every format's tag block name, but you should understand that tags can be lost in conversion. By the end you should be able to: say where title, composer and work number belong; set one consistent convention for a batch of files; and know what to spot-check after conversion or bulk edits. The meaning of a work number can be revisited via [[glossary:opus]], and project-file background via [[glossary:daw]].
 
 ## The question
 
@@ -143,12 +128,6 @@ Decide first whether artist means composer or performer, and keep it consistent.
 
 There is no single right convention, but there must be one and only one. A library full of performances may reserve artist for the performer and give the composer a separate field; a work-centred library does the opposite. The point is to write the rule down and apply it, rather than deciding afresh per file. Backups are essential because a bad bulk run costs far more to undo file by file than a single backup costs to make. Spot-checks should cover Chinese titles and cover art, the two items converters most often drop.
 
-## Concrete cases
-
-mutopia-000178 has title, composer and BWV number all present, a sample of complete tagging: strip the tags away and it degrades to a nameless toccata, nearly impossible to find. It shows the value of full fields for discoverability and can be checked by ID.
-
-thesession-000083 is a traditional tune with only a title and genre and no composer. The lesson is not to fabricate a name but to leave the field honestly blank — folk tunes often have no identifiable composer, and an invented credit is worse than emptiness. atepp-000195 is a performance with work name and movement number, exactly the three layers of title, work and movement that tags should carry. The three show complete, blank and layered real cases from the library.
-
 ## What to listen for
 
 This entry is about finding, not hearing. In shuffle, see whether tags identify the track, and whether versions of one work stay distinct. Switch between a Bach toccata, a reel and Clair de lune, and check that composer, genre and movement each sit in the right field.
@@ -159,7 +138,7 @@ What you are checking is whether search results and playlists make sense. If one
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "E4", "G4", "C5"], "label": "A motif that can be named", "label_en": "A motif that can be named", "hint": "想象它被存成十个文件，标签决定你还能不能找回这一段", "hint_en": "Imagine it saved as ten files, where tags decide whether you find this one again"}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

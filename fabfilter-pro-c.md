@@ -29,15 +29,15 @@ instances:
 sources:
   - FabFilter 官方产品页的风格、膝点、前视与侧链说明（公开资料）。
   - 压缩器起音、释放与增益补偿的常用取值，参考混音惯例。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Pro-C（压缩）">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -115,15 +115,7 @@ source_level: B
 
 先学阈值与比率的配合，再学起音释放对瞬态的影响，最后学增益补偿与并行。配合「压缩器参数」「侧链」「并行压缩」三篇读。
 
-## 读者前提与学习目标
-
-读这篇之前，你需要听得出一条人声的强弱起伏、鼓点的瞬态，以及总线被压住时粘在一起和被压扁的区别；也要知道阈值、比率、起音与释放各自改变什么。如果还分不清起音快慢对瞬态的影响，先读「压缩器参数」。学完这篇，你应该能回答：什么时候需要压缩、什么时候其实该回去修频段；起音与释放如何按素材决定；以及怎么在 A/B 时不被自动增益骗到。文中的数值都是起点或示例。
-
-```image
-{"src":"assets/images/prod-fabfilter-pro-c.svg","alt":"Pro-C（压缩）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Pro-C (Compression): 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
-## 可执行步骤
+## 上手操作
 
 1. 复制原始轨道并全部旁通，固定监听电平。
 2. 把阈值从高往低扫，只让峰值附近的电平触发，作为起点。
@@ -132,10 +124,6 @@ source_level: B
 5. 释放按节奏设定，起点是让增益在两个音之间回到零，避免抽气或尾音被带起来。
 6. 做增益补偿并对齐响度后 A/B。需要密度又不想丢瞬态时，用干湿比在一个插件里做并行。
 7. 最后在整曲里核对，确认低频触发没有把高频一起压下去。
-
-## 具体案例
-
-用库里的 groove-000007（65 BPM 摇滚鼓循环）做起音释放练习：底鼓与军鼓瞬态间隔大，先把起音放慢听军鼓还在不在，再把释放缩短听有没有抽气。用 pdmx-000007（莫扎特第四十交响曲）看整体动态被收住多少：弦乐与木管起伏大，比较压缩前后强奏与弱奏的落差。用 musicnet-000020（巴赫第三无伴奏大提琴组曲前奏）旁观单声部的弓压变化，确认压缩动作跟的是演奏而不是噪声。三首都可按实例在库中回放复核。
 
 ## 怎么听出来：参数与听感的对应
 
@@ -147,7 +135,7 @@ source_level: B
 | 释放变长 | 声音变粘，可能抽气 | 在鼓点间听呼吸声 |
 | 开并行 | 密度上来、瞬态保留 | 对比干湿两条 |
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -157,14 +145,7 @@ source_level: B
 | 两版响度不等 | 自动增益在起作用 | 对齐响度后再 A/B |
 | 想要 1176 的染色却得不到 | 它是干净取向 | 换染色压缩器，别靠风格旋钮硬找 |
 
-## 练习与验收标准
-
-练习一：在 groove-000007 上用一条压缩器把军鼓瞬态留住，同时收住峰。验收：慢起音与快起音各做一版，你能指出哪版保留了敲击。练习二：在 pdmx-000007 上把强奏与弱奏落差压缩约一半（起点值），验收：整曲回放时落差仍在，但没有一段被压死。练习三：用干湿比做一次并行，验收：密度增加而瞬态仍在，且 A/B 响度一致。
-
-
 ## 四问自检：是什么、为什么、怎么听出来、哪里容易错
-
-收尾时用四句话自检。是什么——这页解决的是哪一类具体工作，而不是一张功能清单；为什么——判据来自工作流、参数与听感的对应，不是名字或价格；怎么听出来——用实例里的真实曲目做等响 A/B，先对齐响度再判断；哪里容易错——版本、授权、交接与主观响度差是最常见的翻车点。四句都写得出来，才算把判据学会。
 
 ```audiolab
 {"type":"instrument","drum":"36","phrase":["36","38","42","46","42","38","36"],"label":"一组鼓点，听瞬态","label_en":"A drum pattern to hear transients","hint":"先听军鼓的敲击，再想慢起音会削掉多少、快释放会不会抽气","hint_en":"Hear the snare hit first, then imagine what a slow attack removes and where a fast release pumps"}
@@ -255,11 +236,7 @@ Waves CLA-2A and CLA-76 supply colour. DMG Compassion offers flexible ratio, loo
 
 Learn threshold against ratio, attack and release against transients, then gain compensation and parallel use. Read the pages on compressor parameters, sidechain and parallel compression alongside it.
 
-## Reader prerequisites and learning goals
-
-Before reading, you should hear the rise and fall of a vocal line, the transient of a drum hit, and the difference between a bus that is glued and one that is squashed. You should also know what threshold, ratio, attack and release each change. If attack and release still sound alike, read compressor parameters first. By the end you should be able to answer: when compression is needed and when the real fix is a frequency decision; how the material decides attack and release; and how auto gain can fool an A/B. All values below are starting points or examples.
-
-## Executable steps
+## Walkthrough
 
 1. Duplicate the original and bypass everything; fix the monitoring level.
 2. Sweep the threshold from high to low so only peaks near the top trigger, as a starting point.
@@ -268,14 +245,6 @@ Before reading, you should hear the rise and fall of a vocal line, the transient
 5. Set release by rhythm, starting where gain returns to zero between hits, avoiding pumping or lifted tails.
 6. Compensate gain, match loudness, then A/B. For density without losing transients, use the dry/wet for parallel compression inside one instance.
 7. Check in the full song that a low trigger is not pulling the highs down with it.
-
-## Concrete cases
-
-Use groove-000007 (a 65 BPM rock drum loop) for attack and release: kick and snare transients are far apart, so slow the attack and hear whether the snare survives, then shorten the release and listen for pumping. Use pdmx-000007 (Mozart Symphony No. 40) to see how much overall dynamic is caught: strings and woodwinds swing widely, so compare the loud-to-quiet gap before and after. Use musicnet-000020 (Bach's Cello Suite No. 3 prelude) to watch a single line's bow pressure, confirming the compressor follows playing rather than noise. All three can be replayed from the library instances.
-
-```image
-{"src":"assets/images/prod-fabfilter-pro-c-en.svg","alt":"Pro-C（压缩）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Pro-C (Compression): 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
 
 ## How to hear it: mapping parameters to sound
 
@@ -287,7 +256,7 @@ Use groove-000007 (a 65 BPM rock drum loop) for attack and release: kick and sna
 | Longer release | Sound gets stickier, may pump | Listen between hits |
 | Parallel blend | Density rises, transients survive | Compare dry and wet |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -300,15 +269,6 @@ Use groove-000007 (a 65 BPM rock drum loop) for attack and release: kick and sna
 ## Exercises and acceptance criteria
 
 Exercise one: on groove-000007, keep the snare transient while catching peaks with one compressor. Pass when you can make a slow and a fast attack version and name which kept the hit. Exercise two: on pdmx-000007, halve the loud-to-quiet gap as a starting value. Pass when the gap survives full-song playback with no section crushed. Exercise three: do a parallel pass with dry/wet. Pass when density rises, transients stay, and A/B loudness matches.
-
-
-## Self-check: what it is, why it works, how to hear it, where it goes wrong
-
-Close with four sentences. What it is: the specific job this page helps with, not a feature list. Why it works: the criteria come from workflow, parameters and what you hear, not from names or prices. How to hear it: use the real tracks in the instance list for level-matched A/B. Where it goes wrong: versions, licensing, handoff and unequal loudness are the common failures. If all four can be written in your own words, the criteria are learned.
-
-```audiolab
-{"type":"instrument","drum":"36","phrase":["36","38","42","46","42","38","36"],"label":"一组鼓点，听瞬态","label_en":"A drum pattern to hear transients","hint":"先听军鼓的敲击，再想慢起音会削掉多少、快释放会不会抽气","hint_en":"Hear the snare hit first, then imagine what a slow attack removes and where a fast release pumps"}
-```
 
 ## Related entries
 

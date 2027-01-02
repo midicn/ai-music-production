@@ -29,18 +29,15 @@ sources:
   - 厂商公开的指向性、输出电平与开关功能说明——依据来自官方页面。
   - 低灵敏度动圈与话放增益的匹配，对照录音惯例整理。
 tool_verified: 2026-10-30
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-你需要一支动圈、一台增益足够的话放、一副监听，以及一个能反复说话或发声的声源；不需要先记住型号，但要能把话放推到可用电平并听出底噪。读完应当会做四件事：说清"靠外壳与近讲挡房间"是什么意思；判断自己的房间该用动圈还是电容；用一条起点流程完成"距离—增益—开关—回放"；在表格里认出底噪、闷、近讲失效与支架晃动这几类失败并给出动作。写到的距离与开关位置都是起点：先把这条立住，才不会把"不出错"误当成"好听"。
-
 ## 能替你做完什么
 
 在没做声学处理的房间里录到能用的人声，靠的是外壳与近讲，而不是房间。给播客、解说与课程录音，连续几小时音色稳定。近讲军鼓、底鼓或吉他音箱，声压大也不容易过载。录号角与和声组，多个声源挤在一起时指向性帮得上忙。同一支话筒兼顾说话与唱，出差也能带。在会议室里录访谈，桌面震动与键盘声相对不易进来。
@@ -57,13 +54,9 @@ source_level: B
 {"src":"assets/images/prod-shure-sm7.svg","alt":"Shure SM7 系列的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Shure SM7 Series: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，在 openscore-000005 这类艺术歌曲上把话筒放在嘴前五到十厘米的起点，录十秒，听低频厚度而不轰。第二步，把距离拉到两倍，再录十秒，听声音是否变薄、房间是否进来；这是近讲效应的直接验证。第三步，把话放增益从起点往上推到可用电平，听底噪是否跟着上来；底噪明显就先加一个前置放大器。第四步，切换低频滚降开关，起点只开一档，听低频被削掉多少。第五步，切换中高频提升，起点听齿音与清晰度是否变化。第六步，在 groove-000007 这类摇滚律动上近讲军鼓与底鼓，起点保持距离，看声压大时是否过载。第七步，在 wikifonia-000347 这类宣叙上听中频取向，起点不加处理，看句子起伏是否清楚。第八步，录一段说话回放检查齿音，再决定最终开关位置。每步只改一处，改完回放一次。
-
-## 具体案例
-
-库里的三条都能作为核查参照，但都不是用这支话筒录的。openscore-000005 是艺术歌曲的人声：用它检验距离感，起点五到十厘米，听低频厚而不轰。groove-000007 是六十五拍的摇滚律动：用它检验声压余量，起点近讲军鼓与底鼓，看是否过载。wikifonia-000347 是灵歌式的宣叙：用它听中频取向，起点不加处理，看句子起伏是否清楚。这些曲目提供可听参照，不能替你判断自己房间的反射与话放的底噪。
 
 ## 怎么听出来
 
@@ -80,7 +73,7 @@ source_level: B
 - 支架与线材别省，桌面的晃动会被录成低频噪声。
 - 判断要不要用它，先看房间条件与话放余量，而不是看播客里有多少人用。
 
-## 失败案例与排查
+## 常见故障定位
 
 下面几种情形在使用这类动圈时最常见。左列是听到的现象，中列是被忽略的环节，右列是可执行的核查动作。
 
@@ -103,10 +96,6 @@ source_level: B
 
 先学三件事：五到十厘米的距离、增益与底噪的取舍、两个开关各自的用途。再录一段说话回放检查齿音。配合读动圈话筒、话放、人声三条。把这三件事当成一条验证链：距离可控、底噪可接受、开关有依据，才算真正用起这支话筒。
 
-## 练习与验收标准
-
-验收看动作，不看说法。第一，能说清"靠外壳与近讲挡房间"的意思。第二，能用同一声源做出近讲与后退的两次对比。第三，能把话放推到可用电平并判断底噪是否可接受。第四，能说出两个开关各自改变什么。第五，能在表格八种情形里认出至少三种并给出动作。第六，能录一段说话并回放检查齿音。六项里做到五项，就可以把这支话筒用进自己的播客或录音；做不到的回到对应那一节。
-
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["D3","F3","A3","C4","A3","F3"],"label":"近讲的人声","label_en":"A voice close to the microphone","hint":"听中频的厚度与齿音的克制，距离一变，低频就跟着变","hint_en":"Listen to midrange weight and restrained sibilance; move away and the low end goes with it"}
 ```
@@ -117,14 +106,9 @@ source_level: B
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-shure-sm7-en.svg","alt":"Shure SM7 系列的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Shure SM7 Series: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-You need a dynamic microphone, a preamp with enough gain, monitors and a source you can reproduce at will — speech or voice; you do not need to memorise model numbers first, but you must be able to reach a usable level and hear the noise floor. By the end you should be able to say what "keeping the room out through housing and close work" means; judge whether your room calls for a dynamic or a condenser; run one starting workflow from distance through gain, switches and playback; and recognise noise floor, dullness, lost proximity and stand vibration in the table and name an action for each. Distances and switch positions below are starting points. Fix that idea first or "nothing goes wrong" will keep being mistaken for "sounds good".
 
 ## What it finishes for you
 
@@ -138,13 +122,9 @@ A dynamic capsule sits inside a large housing with an internal pop filter and ac
 
 That principle shows "needing gain" is structural, not a sign of a bad preamp: low output brings the front-end noise up with it. Solve gain before discussing tone. The switches must be set before recording, because adding EQ later is not the same as the microphone's own response; low-cut and mid-high lift solve different problems, so try them separately.
 
-## Executable steps
+## Walkthrough
 
 First, on an art song like openscore-000005, place the microphone five to ten centimetres from the mouth as a starting point, record ten seconds and hear low-end weight without boom. Second, double the distance, record another ten seconds and hear whether the sound thins and the room arrives; this is the direct proximity check. Third, push preamp gain from a starting point to a usable level and hear whether the noise floor rises with it; if it is obvious, add an inline booster first. Fourth, switch the low-cut at one step as a starting point and hear how much low end is removed. Fifth, switch the mid-high lift at a starting point and hear whether sibilance and clarity change. Sixth, close-mike a snare and a kick on a rock groove like groove-000007, keeping the starting distance and checking for overload. Seventh, listen for midrange orientation on a gospel-style recitative like wikifonia-000347 with no processing at a starting point and hear whether the phrases stay clear. Eighth, record speech and play it back for sibilance before fixing the final switch positions. Change one thing at a time and play back after each.
-
-## Concrete cases
-
-All three references work as checks, but none was recorded with this microphone. openscore-000005 is an art song: use it for distance, starting at five to ten centimetres and hearing weight without boom. groove-000007 is a 65 BPM rock groove: use it for headroom, close-miking snare and kick at a starting point and checking for overload. wikifonia-000347 is a gospel-style recitative: use it for midrange orientation, with no processing at a starting point and hearing whether the lines stay clear. These tracks provide playable references; they cannot measure the reflections of your room or your preamp's noise floor.
 
 ## What to listen for
 
@@ -161,7 +141,7 @@ Place the check at three listening points. First the distance: move back from th
 - Cables and stands are not the place to save money; desk vibration becomes low-frequency noise.
 - Decide whether to use it by looking at room conditions and preamp headroom, not by how many podcasts use it.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 These are the detours most common with this kind of dynamic. The left column is what you hear, the middle the overlooked link, the right an action you can take.
 
@@ -183,10 +163,6 @@ For a more natural broadcast low end, the Electro-Voice RE20 is the other road; 
 ## First three things
 
 Learn the five-to-ten-centimetre working distance, the trade between gain and noise, and what each switch does. Then record speech and listen for sibilance. Read the dynamic microphone, preamp and voice entries alongside this one. Treat these three as one verification chain: controllable distance, acceptable noise and a reason for each switch.
-
-## Practice and acceptance criteria
-
-Judge actions, not claims. One: say what "keeping the room out through housing and close work" means. Two: make a close and a pulled-back comparison on the same source. Three: reach a usable level and judge whether the noise floor is acceptable. Four: say what each switch changes. Five: recognise at least three of the eight situations in the table and give an action for each. Six: record speech and play it back for sibilance. Manage five of the six and the microphone is ready for your podcast or recording; revisit the relevant section for the rest.
 
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["D3","F3","A3","C4","A3","F3"],"label":"近讲的人声","label_en":"A voice close to the microphone","hint":"听中频的厚度与齿音的克制，距离一变，低频就跟着变","hint_en":"Listen to midrange weight and restrained sibilance; move away and the low end goes with it"}

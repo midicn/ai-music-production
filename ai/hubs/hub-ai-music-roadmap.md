@@ -25,11 +25,12 @@ order: 320
 sources:
   - "依据 midicn 已发布条目、AI 音乐工坊栏目与 Studio 公开管线整理（2027-01-01）。"
   - "关联条目的标题、摘要与链接可在对应站点页面核对。"
-updated: "2027-01-01"
+updated: 2027-01-02
 reviewed_on: "2027-01-01"
 next_review: "2027-07-01"
 freshness: "current"
 source_level: "B"
+content_type: article
 ---
 
 ::: zh
@@ -104,8 +105,8 @@ source_level: "B"
 
 想继续按天练习，进入[乐理 30 天听辨计划](https://theo.midicn.com/hubs/hub-theory-30-days/)；想了解音乐史脉络，读[音乐史时间线](https://hist.midicn.com/hubs/hub-music-history-timeline/)；想直接找免费素材与工具，看[免费音乐资源清单](https://midicn.com/hubs/hub-free-music-resources/)。
 
-
 本站入口：[AI 音乐分站首页](../../) · [AI 音乐商用许可总览](../../pillars/ai-music-commercial-license/)。
+:::
 
 ::: en
 The easiest mistake in learning AI music is installing a pile of tools and clicking generate. A steadier order is: understand what music is doing, learn to write a clear brief, then let models and tools do the work. This six-week route links midicn theory, history, glossary, AI music guides and Studio tools.
@@ -160,5 +161,5 @@ One complete track with production notes, clear licensing and basic QA. That is 
 
 Continue with the [30-day theory plan](https://theo.midicn.com/hubs/hub-theory-30-days/), the [music history timeline](https://hist.midicn.com/hubs/hub-music-history-timeline/), or the [free resource list](https://midicn.com/hubs/hub-free-music-resources/).
 
-
 On this station: [AI Music home](../../) · [commercial licence overview](../../pillars/ai-music-commercial-license/).
+:::

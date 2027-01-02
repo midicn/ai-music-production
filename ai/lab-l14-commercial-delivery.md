@@ -17,15 +17,15 @@ sources:
   - https://stability.ai/license
   - https://suno.com/terms
   - https://creativecommons.org/licenses/
-updated: "2026-12-17"
+updated: 2027-01-02
 reviewed_on: 2026-12-17
 next_review: 2027-06-15
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 很多项目不是「做不出来」而是「交不出去」：客户问「这能商用吗」「版权归我吗」「要不要标 AI」，你拿不出文件；或者交付后客户改了用途、投放平台加了投放预算，你才发现当初的许可/条款不覆盖。这一课把第 13 课的判断转成可签字、可验收、可交接的东西。
 
 > 声明：本课是工作流和条款清单，不是法律意见，也不构成合同模板的最终法律审查。正式合同请由具备执业资格的律师按你所在司法辖区和具体交易审阅。
@@ -193,14 +193,13 @@ DELIVERABLES/
 
 返回[栏目目录](../lab-index/)；上一课：[第 13 课 · 授权地图](../lab-l13-licence-map/)。
 
-## 交付前的拍点与时长核对
+### 交付前的拍点与时长核对
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "q q q q", "bpm": 100, "label": "交付核对拍点", "label_en": "Delivery check pulse", "hint": "浏览器合成示意；按约定速度数完完整段落，核对切点、尾音与命名的时长。", "hint_en": "Browser-synthesised illustration; count full sections at the agreed tempo to check cuts, tails and stated duration."}
 ```
-
 :::
 
 ::: en
@@ -359,19 +358,6 @@ Three actions at handoff:
 
 For your simulated project write three one-page documents: `LICENCE-REGISTER.md`, `CREDITS-AI-DISCLOSURE.md`, `DELIVERY-SHEET.md`. Then list three requirements a client is most likely to raise and how you would bound scope and liability in the contract.
 
-## Self-check
-
-- [ ] I classified the project by actual use and identified one scenario often misread as non-commercial;
-- [ ] Every commercial checklist line has evidence or an explicit yellow open item;
-- [ ] I wrote factual attribution/AI disclosure without "all human" or "no copyright" falsehoods;
-- [ ] I listed contract checks for scope, rights, acceptance, revisions, confidentiality and liability;
-- [ ] I assembled a clear delivery pack and verified files open, specs match and nothing forbidden is included;
-- [ ] I wrote a change/recall process and did not treat course content as formal legal advice.
-
-Next is the capstone: connect Lessons 0–14 into one real brief-to-delivery project, closing the whole course with the same archive and acceptance sheet.
-
-Back to [the catalogue](../lab-index/); previous: [Lesson 13 · Licence Map](../lab-l13-licence-map/).
-
 ## Beat and duration check before delivery
 
 This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
@@ -379,5 +365,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "q q q q", "bpm": 100, "label": "交付核对拍点", "label_en": "Delivery check pulse", "hint": "浏览器合成示意；按约定速度数完完整段落，核对切点、尾音与命名的时长。", "hint_en": "Browser-synthesised illustration; count full sections at the agreed tempo to check cuts, tails and stated duration."}
 ```
-
 :::

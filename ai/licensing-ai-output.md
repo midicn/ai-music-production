@@ -14,13 +14,14 @@ order: 10
 links: ["[[glossary:sync-license]]", "[[glossary:mechanical-license]]", "[[glossary:master-rights]]"]
 instances: []
 sources: ["https://www.wipo.int/web-publications/rights-clearance-a-guide-for-independent-filmmakers/en/3-rights-assessed-during-clearance.html", "https://www.copyright.gov/ai/"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页讨论创作者能许可的权利层次，需要核对实际合同、地区规则和人类贡献；普通曲目试听不能证明输出已取得录音、表演和作品层面的全部授权。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

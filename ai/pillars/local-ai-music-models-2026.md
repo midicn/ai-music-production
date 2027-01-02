@@ -35,11 +35,12 @@ sources:
   - "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
   - "https://huggingface.co/stabilityai/stable-audio-3-medium-base"
   - "https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline"
-updated: "2027-01-01"
+updated: 2027-01-02
 reviewed_on: "2027-01-01"
 next_review: "2027-07-01"
 freshness: "current"
 source_level: "B"
+content_type: article
 ---
 
 ::: zh
@@ -132,6 +133,11 @@ Stable Audio 3 Medium Base 是一款纯器乐模型，适合做背景音乐、�
 
 选好模型后，继续读[本地 AI 音乐工作站搭建](../local-ai-music-workstation/)与[从主题到 MV 的完整管线](../ai-song-to-mv-pipeline/)；想先听实际效果，可打开 [AI 音乐工坊](../../studio/) 的 batch-01 试听与下载。
 
+### 关联条目
+
+[[glossary:sample-rate]]、[[glossary:mastering]]、[[glossary:timbre]]
+:::
+
 ::: en
 The easiest mistake in choosing a local AI music model is to ask “which one ranks first?”. What matters is where your workflow is stuck: **fast drafts, complete sung lyrics, stable instrumental beds, or a legally deliverable production line**. Following midicn Studio's same-brief method, this page compares four local models under one theme card, one lyric sheet and one set of BPM, key, duration and seed values.
 
@@ -199,3 +205,4 @@ See the [local model benchmark](../../local-music-model-bench-2026-12/) and the 
 ## Next steps
 
 Read the [local AI music workstation guide](../local-ai-music-workstation/) and the [theme-to-MV pipeline](../ai-song-to-mv-pipeline/), or listen to batch-01 in the [AI Music Studio](../../studio/).
+:::

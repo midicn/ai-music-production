@@ -19,11 +19,12 @@ sources:
   - https://www.itu.int/rec/R-REC-BS.1116-3-201502-I/en
   - https://help.suno.com/en/
   - https://github.com/facebookresearch/demucs
-updated: "2026-11-29"
+updated: 2027-01-02
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -46,17 +47,11 @@ source_level: B
 ## 记录字段与通过线
 每条记录包含样本标识、歌词文本、听者编号与语言背景、试听次数、转写结果、错误词位置与类型。通过线写成条件，例如“至少三位独立听者在同一条件下逐词转写正确率达到项目约定比例，且需要重复播放的词不超过约定数量”。阈值由项目规格决定，不在本页固定。揭盲前先冻结记录，揭盲后只核对来源，不修改转写。量表分数是筛子，不是法律意见或作品排名。
 
-## 具体案例：同歌词两种演唱
-一段中文副歌有两个候选，音轨、响度与顺序都对齐后交给三位母语者转写。甲候选错误集中在两个连续辅音，乙候选错误分散且与伴奏鼓点重合。第二轮只换成纯人声，乙候选错误明显减少，说明问题主要是伴奏掩蔽而非咬字。若不做这层对照，很容易把伴奏问题归咎于模型演唱。结论只针对该歌词、该语言与当次版本，核验日写 2026-11-29。
-
-## 失败案例与排查
+## 常见故障定位
 常见失败包括响度未对齐、文件名泄露来源、让制作人本人给自己候选打分、听者互相讨论后趋于一致、以及用非母语者判断细微辅音。逐项回到冻结清单，一次只恢复一个变量。分离伴奏若带来金属声伪影，会额外干扰转写，要在记录中标注。不要为了通过测试而反复重听同一段并逐字纠正；那测的是记忆，不是清晰度。
 
 ## 声音权利与证据边界
 转写正确率说明可懂度，不说明声音授权、歌词版权或输出商用权利。使用真人声音做参考或克隆前，按核验日 2026-11-29 核对主体、范围、用途与撤回方式，见[声音授权链](../voice-cloning-consent/)。本页结果来自你自己的听测，是流程证据，不是某模型演唱能力的普遍结论，也不能替代正式的语言审校。
-
-## 练习与验收标准
-选一段有权使用的歌词和两个候选，按协议完成两轮转写测试，第二轮只改一个变量。提交歌词文本、去标识样本、听者记录、错误清单与结论。验收要求：至少三位独立听者按同一清单完成转写；响度对齐与随机顺序可复验；结论写成带日期、语言与版本的一句话。做到这些，人声清晰度才从主观印象变成可复核的交付证据。
 :::
 
 ::: en
@@ -82,12 +77,9 @@ Each record holds sample identifier, lyric text, listener number and language ba
 ## Worked case: same lyric, two deliveries
 A Chinese chorus has two candidates. With stems, level and order aligned, three native speakers transcribe them. Candidate A fails on two consecutive consonants; candidate B fails in scattered words that coincide with drum hits. In round two, only the vocal-only stem is used, and candidate B's errors drop markedly, pointing to accompaniment masking rather than diction. Without that comparison, the drum problem would be blamed on model singing. The finding applies only to that lyric, language and version, dated 2026-11-29.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 Common failures include unmatched levels, leaked filenames, the producer scoring their own candidate, listeners converging after discussion, and non-native listeners judging fine consonants. Return to the frozen checklist and restore one variable at a time. If separation adds metallic artefacts, note them because they add extra transcription noise. Do not replay the same line repeatedly and correct it word by word to pass the test; that measures memory, not clarity.
 
-## Voice rights and evidence boundary
+### Voice rights and evidence boundary
 Transcription accuracy describes intelligibility, not voice consent, lyric copyright or commercial rights. Before using a real voice as reference or for cloning, check subject, scope, use and withdrawal on verification date 2026-11-29, following [voice consent chain](../voice-cloning-consent/). Results here come from your own listening test: process evidence, not a general claim about a model's singing, and not a replacement for formal language review.
-
-## Exercise and acceptance criteria
-Pick a cleared lyric and two candidates, run two transcription rounds under the protocol, changing one variable in round two. Submit the lyric text, de-identified samples, listener records, error list and conclusion. Acceptance requires at least three independent listeners working from the same checklist, verifiable level matching and random order, and a conclusion written as one dated sentence with language and version. Only then is vocal clarity a reviewable delivery record.
 :::

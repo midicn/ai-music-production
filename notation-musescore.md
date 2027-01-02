@@ -24,11 +24,12 @@ sources:
   - MuseScore Studio Handbook，音符输入、分谱与导出章节（官方文档）。
   - Elaine Gould, Behind Bars, Faber，基础版面规则。
   - MusicXML 4.0 规范，跨软件交换的字段定义。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -37,10 +38,6 @@ source_level: B
 ## 先问这份谱给谁
 
 给演奏者读，还是给课堂投影，决定谱表大小、纸张与是否要六线谱。给业余乐团，分谱的翻页与排练号比总谱的缩编更重要。给自己改，MusicXML 与可编辑源文件比 PDF 更重要。先答这个问题，后面的模板选择才有依据。
-
-## 读者前提与学习目标
-
-开始前只要能认出五线谱与六线谱，并知道一份分谱是从总谱来的，就够用了。不需要先学复杂制谱，知道纸张与谱表大小会影响读谱即可。读完应做到四件事：根据读者决定模板与纸张；为吉他设置链接的标准谱与六线谱；按建谱、分谱、排版、交付的顺序检查任务；说出免费方案在复杂总谱与成品音频上的边界。文中的模板选择与纸张都是起点和示例，用来建立尺度感，不是固定做法。下面的可执行步骤、具体案例、失败排查与练习验收，是通向这些目标的具体路径。
 
 ## 模板与谱表
 
@@ -58,7 +55,7 @@ New Score 里选模板，再逐件加乐器；模板缺的声部手动补，别�
 {"src":"assets/images/prod-notation-musescore.svg","alt":"MuseScore 工作流的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for A MuseScore Workflow: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先回答这份谱给谁读：演奏者、课堂投影还是自己改，据此定纸张与谱表大小。
 2. 在 New Score 里选模板，逐件加乐器，缺的声部手动补，不复制谱表硬凑。
@@ -81,11 +78,7 @@ New Score 里选模板，再逐件加乐器；模板缺的声部手动补，别�
 
 表中每一项的错误都来自顺序或遗漏：模板缺声部是起点错，分谱忘看是漏项，谱表没链接是设置错，先断行后改纸是顺序错，只交一种格式是交付错。按表的顺序走，能把错误挡在扩大之前。
 
-## 具体案例
-
-拿 thesession-000000 做第一组对照：单声部舞曲的调号与反复清楚，适合课堂或社区乐团的短谱，照可执行步骤从第 1 步做到第 8 步。第二组用 nottingham-000001，单声部舞曲旋律短小，导入后改动少，适合检查模板与分谱。第三组用 mutopia-000005，阿瓜多吉他练习曲的六线谱与标准谱并排，最考验第 3 步的谱表链接；pdmx-000013 的《绿袖子》简易改编声部少，适合走完导出与分享。这些都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -106,16 +99,6 @@ New Score 里选模板，再逐件加乐器；模板缺的声部手动补，别�
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["E3","G3","B3","E4"],"label":"吉他谱上的两个声部","label_en":"Two voices on a guitar staff","hint":"听低音与旋律是否分得开，再想它们在六线谱与标准谱上怎样并排","hint_en":"Hear whether bass and melody stay apart, then picture them side by side in tab and staff notation"}
 ```
 
-## 练习与验收标准
-
-练习一：为一份短谱确定读者、纸张与谱表大小，并说明理由。验收标准是能说明读者如何决定模板选择，而不是凭习惯。
-
-练习二：在 mutopia-000005 上设置链接的标准谱与六线谱，改一处看另一处。验收标准是能确认两条谱表同步，并说出不链接会怎样。
-
-练习三：按任务对照表检查一份谱的建谱、分谱、排版与交付。验收标准是能指出每一步最容易错在哪里，并给出排查动作。
-
-练习四：比较内置音源与 DAW 回放。验收标准是能说明内置音源适合校对还是成品，以及复杂总谱的边界在哪里。
-
 ## 相关条目
 
 进一步对照：[[glossary:tablature]]、[[glossary:lead-sheet]]、[[instrument:classical-guitar]]。
@@ -132,10 +115,6 @@ For a school band, a community choir or a guitar class, MuseScore is usually eno
 
 A player reading at a stand, a class reading a projection and a guitarist reading tab need different staff sizes, paper and staves. For an amateur ensemble, page turns and rehearsal marks in the parts matter more than a condensed score. For your own edits, MusicXML and an editable source matter more than a PDF. Answer that question before choosing a template.
 
-## Prerequisites and learning goals
-
-Before starting, it is enough to recognise staff and tablature notation and know that a part comes from a score. You do not need advanced engraving first; knowing that paper and staff size affect reading is enough. By the end you should be able to do four things: choose a template and paper from the reader; set linked standard and tab staves for guitar; check tasks in the order of score, parts, layout and delivery; and state the limits of the free route on complex scores and finished audio. The template and paper choices here are starting points and examples for getting a sense of scale, not fixed practice. The executable steps, concrete case, troubleshooting and exercises below are the route to those goals.
-
 ## Templates and staves
 
 Pick a template in New Score, then add instruments one by one; add missing sections by hand instead of duplicating staves to fake them. For guitar, put standard notation and tablature on linked staves so both follow the same notes. Use a lyric line for a choir, not text boxes placed syllable by syllable. Set A4 or Letter and the staff size in millimetres early; changing it later moves every line break.
@@ -148,7 +127,7 @@ Step-time entry suits music with a clear rhythm: choose the duration, then the p
 
 The entry method depends on the material: step-time is safest for clear rhythm, real-time is faster for improvised material but quantisation turns legato into a grid. Dynamics, articulations and repeats must be dropped on notes, not bars, or they will not move with the note. Set spacing and fonts in Style before breaking lines by hand, because a style change triggers a reflow that wipes manual breaks. Fewer manual breaks make later edits cheaper.
 
-## Executable steps
+## Walkthrough
 
 1. Decide who reads the score — player, projected class or your own edits — and set paper and staff size accordingly.
 2. Pick a template in New Score and add instruments one by one, adding missing parts by hand rather than duplicating staves.
@@ -171,11 +150,7 @@ The entry method depends on the material: step-time is safest for clear rhythm, 
 
 Every error in the table comes from order or omission: a missing section is a wrong start, an unchecked part is an omission, unlinked staves are a wrong setting, breaks before paper is a wrong order, and one format only is a delivery error. Following the table catches errors before they grow.
 
-## A concrete case
-
-Use thesession-000000 for the first comparison: a single-line dance with clear key and repeats suits a short score for a class or community ensemble, so follow steps 1 to 8. The second pair is nottingham-000001, whose short dance melody needs few changes after import, ideal for checking template and parts. The third is mutopia-000005, whose Aguado study puts tab and staff side by side and most tests step 3; pdmx-000013, a simple Greensleeves arrangement with few parts, suits the full export and sharing pass. All are in this page's instance list and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -206,7 +181,7 @@ Exercise three: check a score's creation, parts, layout and delivery against the
 
 Exercise four: compare built-in playback with a DAW rendering. The acceptance criterion is saying whether built-in sounds suit proofing or a finished result and where the dense-score limit lies.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:tablature]], [[glossary:lead-sheet]], [[instrument:classical-guitar]].
 :::

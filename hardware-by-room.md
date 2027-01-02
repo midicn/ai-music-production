@@ -30,15 +30,15 @@ tool_platforms: [通用]
 tool_price: 不适用
 tool_jobs: [选型, 监听]
 tool_verified: 2026-10-30
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="按房间选声卡与监听">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -116,15 +116,7 @@ source_level: B
 
 先花一天移动音箱与座位，找低频最平的三个位置，再决定买什么。用同一段鼓与一段人声在音箱、耳机、手机上各听一遍。读这里的房间模式与驻波、监听音箱摆放、监听耳机与音箱三页。
 
-## 读者前提与学习目标
-
-读前你需要知道房间模式、第一反射点与近场听音距离各是什么，也要能听出低频在某个音上堆起来；如果还不熟悉监听，先读「房间模式与驻波」。学完这篇，你应该能回答：房间与设备谁先谁后；不同面积该配多大的箱体；以及怎么用一段鼓与人声在音箱、耳机、手机三方验证。文中距离与尺寸都是起点或示例。
-
-```image
-{"src":"assets/images/prod-hardware-by-room.svg","alt":"按房间选声卡与监听的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Choosing an Interface and Monitors by Room: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
-## 可执行步骤
+## 上手操作
 
 1. 量三件事：长宽高与座位位置、第一反射点是不是硬墙、低频在哪个频率堆起来。
 2. 按面积定听音距离与箱体：一米内的小房间用五寸，两米以上才考虑更大的箱体与更多功率。
@@ -133,10 +125,6 @@ source_level: B
 5. 缓冲从大往小试，起点是插件多了也不爆音，别一味求低。
 6. 没声学条件时用开放背耳机加校准与少量交叉馈送，靠单声道与参考曲判断。
 7. 用同一段鼓与人声在音箱、耳机、手机上各听一遍，交叉核对。
-
-## 具体案例
-
-用库里的 groove-000007（65 BPM 摇滚鼓循环）检查低频拖尾：房间低频最容易被它骗，移动座位后判断鼓是否还拖。用 musicnet-000069（弦乐四重奏慢乐章）检查中频染色与定位：中频密，容易听出房间染色。用 mutopia-000001（人声与钢琴）做小房间近场判断：动态自然，适合核对平衡。用 cyberhymnal-000005（管风琴赞美诗）判断空间：长音与房间混响叠在一起，是空间判断的参照。四首都在实例的清单里。
 
 ## 怎么听出来：参数与听感的对应
 
@@ -148,7 +136,7 @@ source_level: B
 | 校准开与关 | 频响更平 | 同一段鼓 A/B |
 | 换耳机 | 低频没有身体感 | 与音箱对比 |
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -158,14 +146,7 @@ source_level: B
 | 爆音或延迟大 | 缓冲与驱动不匹配 | 调缓冲、用 ASIO 或 Core Audio |
 | 贵监听仍不准 | 房间没处理 | 先移动音箱与座位 |
 
-## 练习与验收标准
-
-练习一：用 groove-000007 找三个低频最平的位置。验收：同一段鼓在三个位置的量感差别可辨但不过分。练习二：用 mutopia-000001 在音箱与耳机上各听一遍。验收：人声位置一致，低频不过量。练习三：用 cyberhymnal-000005 判断空间。验收：能说出哪些长音是录音里的、哪些是房间带来的。三项通过，才算把房间先于设备这件事落实。
-
-
 ## 四问自检：是什么、为什么、怎么听出来、哪里容易错
-
-收尾时用四句话自检。是什么——这页解决的是哪一类具体工作，而不是一张功能清单；为什么——判据来自工作流、参数与听感的对应，不是名字或价格；怎么听出来——用实例里的真实曲目做等响 A/B，先对齐响度再判断；哪里容易错——版本、授权、交接与主观响度差是最常见的翻车点。四句都写得出来，才算把判据学会。
 
 ```audiolab
 {"type":"instrument","gm":"Acoustic Bass","synth":"plucked","phrase":["E2","B2","E3","G3"],"label":"低频在这几个音上最容易堆","label_en":"Where the low end piles up","hint":"听哪个音突然变响，再想它是琴的问题还是房间的问题","hint_en":"Hear which note jumps out, then decide whether it is the bass or the room"}
@@ -260,11 +241,7 @@ An eight square metre bedroom: five-inch nearfields, two absorption panels, one 
 
 Spend a day moving speakers and seat, find the three positions with the flattest low end, then buy. Play one drum loop and one voice on speakers, headphones and a phone. Read Room Modes and Standing Waves, Monitor Placement, and Headphones versus Monitors alongside.
 
-## Reader prerequisites and learning goals
-
-Before reading, you should know what a room mode, a first reflection point and nearfield distance are, and be able to hear low end piling up at one note. If monitoring is new, read the room modes and standing waves page first. By the end you should be able to answer: whether the room or the gear comes first; what size of cabinet suits a given area; and how a drum and a voice cross-check on speakers, headphones and a phone. Distances and dimensions are starting points or examples.
-
-## Executable steps
+## Walkthrough
 
 1. Measure three things: dimensions and seat position, whether the first reflection points are hard wall, and which low frequency piles up.
 2. Set listening distance and cabinet size by area: a five-inch driver in a small room within a metre; a larger cabinet and more power only beyond two metres.
@@ -273,10 +250,6 @@ Before reading, you should know what a room mode, a first reflection point and n
 5. Try buffer sizes from large to small, starting where plug-ins do not crackle; do not chase the lowest number.
 6. With no acoustic options, use open-back headphones with calibration and a little crossfeed, judging from mono and reference tracks.
 7. Listen to the same drum passage and voice on speakers, headphones and a phone, and cross-check.
-
-## Concrete cases
-
-Use groove-000007 (a 65 BPM rock drum loop) for low-end tail: room lows are easily fooled, so move the seat and judge whether the kick still drags. Use musicnet-000069 (a slow string quartet) for mid colour and imaging: dense mids reveal room colouring. Use mutopia-000001 (voice and piano) for nearfield judgement in a small room: natural dynamics suit a balance check. Use cyberhymnal-000005 (an organ hymn) for space: long notes and room reverb overlap, making it a spatial reference. All four are in the instance list.
 
 ## How to hear it: mapping parameters to sound
 
@@ -288,7 +261,7 @@ Use groove-000007 (a 65 BPM rock drum loop) for low-end tail: room lows are easi
 | Calibration on or off | Response flattens | A/B the same drum passage |
 | Switch to headphones | No physical sense of bass | Compare with speakers |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -301,15 +274,6 @@ Use groove-000007 (a 65 BPM rock drum loop) for low-end tail: room lows are easi
 ## Exercises and acceptance criteria
 
 Exercise one: find three positions with the flattest lows using groove-000007. Pass when the same drum passage differs noticeably but not wildly. Exercise two: listen to mutopia-000001 on speakers and headphones. Pass when the voice stays in the same place and lows do not pile up. Exercise three: judge space on cyberhymnal-000005. Pass when you can name which long notes are in the recording and which come from the room. All three mean the room-before-gear rule is applied.
-
-
-## Self-check: what it is, why it works, how to hear it, where it goes wrong
-
-Close with four sentences. What it is: the specific job this page helps with, not a feature list. Why it works: the criteria come from workflow, parameters and what you hear, not from names or prices. How to hear it: use the real tracks in the instance list for level-matched A/B. Where it goes wrong: versions, licensing, handoff and unequal loudness are the common failures. If all four can be written in your own words, the criteria are learned.
-
-```audiolab
-{"type":"instrument","gm":"Acoustic Bass","synth":"plucked","phrase":["E2","B2","E3","G3"],"label":"Where the low end piles up","label_en":"Where the low end piles up","hint":"Hear which note jumps out, then decide whether it is the bass or the room","hint_en":"Hear which note jumps out, then decide whether it is the bass or the room"}
-```
 
 ## Related entries
 

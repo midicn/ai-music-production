@@ -21,21 +21,18 @@ instances:
 sources:
   - Curtis Roads, The Computer Music Tutorial — 用于核对多采样与力度分层的概念。
   - The New Grove Dictionary of Music and Musicians, entry Piano — 用于核对力度与音色的关系。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 ## 起点：一个问题
 
 同一个钢琴音色，为什么轻弹和重弹的音色不一样，而不只是音量变小？
-
-## 读者前提与学习目标
-
-先承认一件事：力度改变的不只是响度，还改变发声方式。知道这一点，就能理解为什么一个样本加拉音量不够用。读完应做到四件事：说清音区层与力度层各解决什么问题；判断一次渐强里有没有突然换脸；为钢琴安排一套起点式的音区与层数；识别层数堆叠带来的内存与加载代价。文中的四到八层、一到两个音区样本都是起点和示例，用来建立配置感，不是固定设置。
 
 ## 背后的机制
 
@@ -49,7 +46,7 @@ source_level: B
 {"src":"assets/images/prod-multisampling-and-velocity-layers.svg","alt":"多采样与力度层的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Multisampling and Velocity Layers: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 确定素材的音域，按每八度一到两个样本的起点划分音区。
 2. 在每个音区里确定力度层数，从四到八层这个起点考虑。
@@ -68,11 +65,7 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5"],"label":"轻与重不是同一张脸","label_en":"Soft and hard are not one face","hint":"切到真实音色再切回合成近似，注意强奏时高次泛音是否跟着增加，而不只是变响","hint_en":"Switch to the real timbre, then the synth approximation; hear whether hard playing adds upper partials rather than just level"}
 ```
 
-## 具体案例
-
-用 atepp-001114 做第一组：肖邦《叙事曲》从极弱到极强，力度层不足时音色会突然换脸，适合按渐强检查法找换脸时刻。第二组用 atepp-005385，拉威尔《绞刑架》大量极弱和弦，考验弱力度层的细节，重点听弱奏时低次谐波是否还在。第三组用 atepp-003121，贝多芬《迪亚贝利变奏曲》主题与进行曲段落在力度上跳变明显，适合检验切换点是否落在演奏常停留的值上。三首都来自本页实例列表，可以在库里核查；这里不给出层数或谐波的测量数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -87,23 +80,12 @@ source_level: B
 
 以为力度层只是音量档位；以为层数越多越真实；以为音区层可以随意取整。
 
-## 练习与验收标准
-
-练习一：为一架钢琴设计音区与力度层的配置表，写出每八度样本数与力度层数。验收标准是能说明音区层与力度层各自解决什么问题。
-
-练习二：在 atepp-001114 上听一段渐强，标出音色换脸的位置。验收标准是能把换脸与力度层不足联系起来，而不是只说「变响了」。
-
-练习三：找一处弱奏只剩音量的音色，只改弱层选样与层间过渡去修正。验收标准是能说明弱层细节与音量档位的区别，并给出修正前后的一句对比。
-
-练习四：把力度层数减到只剩一层，再与原来的多层版本并排听一段渐强。验收标准是能指出层数减少后最先消失的听感细节，并说明它对应哪一层。
-
 ## 相关条目
 
 进一步对照：[[glossary:velocity]]、[[glossary:timbre]]、[[instrument:piano]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-multisampling-and-velocity-layers-en.svg","alt":"多采样与力度层的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Multisampling and Velocity Layers: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -111,10 +93,6 @@ source_level: B
 ## Starting point: a problem
 
 On one piano patch, why does a soft note differ in colour from a hard one, not just in volume?
-
-## Prerequisites and learning goals
-
-Start by accepting one thing: dynamics change more than loudness — they change how the sound is produced. With that in place, it is clear why one sample with a volume envelope is not enough. By the end you should be able to do four things: say which problem key zones solve and which velocity layers solve; hear whether a crescendo changes face at some point; arrange a starting configuration of zones and layers for a piano; and recognise the memory and load cost of stacking layers. The four to eight layers and one or two samples per octave here are starting points and examples for building a sense of configuration, not fixed settings.
 
 ## The mechanism
 
@@ -124,7 +102,7 @@ On a real instrument, dynamics change the excitation and resonance of the string
 
 Pianos often use one or two samples per octave and four to eight velocity layers. Strings and winds use fewer, but expression layers still matter. Put switch points where players rarely hold, so a sustained note does not jump mid-breath. Use short crossfades or gentle level compensation between layers, not an obvious filter jump. Test with a slow crescendo from silence to full force.
 
-## Executable steps
+## Walkthrough
 
 1. Determine the range of the source and divide it at roughly one or two samples per octave.
 2. Decide the number of velocity layers in each zone, starting from the four to eight range.
@@ -143,11 +121,7 @@ Hear a crescendo and notice whether the tone changes face at some point. Hear re
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "E4", "G4", "C5"], "label": "Soft and hard are not one face", "label_en": "Soft and hard are not one face", "hint": "Switch to the real timbre, then the synth approximation; hear whether hard playing adds upper partials rather than just level", "hint_en": "Switch to the real timbre, then the synth approximation; hear whether hard playing adds upper partials rather than just level"}
 ```
 
-## A concrete case
-
-Use atepp-001114 for the first pair: a Chopin Ballade runs from very soft to very loud, and insufficient velocity layers make the tone change face, which suits the crescendo check. The second is atepp-005385, Ravel's Gibet, with many very soft chords that test detail in the soft layer; listen for whether low partials remain on soft playing. The third is atepp-003121, Beethoven's Diabelli Variations, whose theme and march sections jump clearly in dynamics, ideal for checking whether switch points land on values players hold. All three come from this page's instance list and can be checked in the library; no measured layer counts or partial figures are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -157,10 +131,6 @@ Use atepp-001114 for the first pair: a Chopin Ballade runs from very soft to ver
 | A high note suddenly turns dull | Resonance shift in the key zone | Add a sample for that register or move the split |
 | The transition sounds like a filter sweep | An obvious filter jump between layers | Use a short fade and gentle level compensation instead |
 | Loading is slow | More layers than needed | Reduce layers, keeping those with the clearest audible difference |
-
-## Easy to get wrong
-
-That velocity layers are just volume steps; that more layers are always more realistic; that key zones can be rounded off freely.
 
 ## Exercises and acceptance criteria
 

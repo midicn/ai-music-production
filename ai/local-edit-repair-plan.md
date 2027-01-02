@@ -16,13 +16,14 @@ instances: []
 sources:
   - https://help.suno.com/en/articles/6141505
   - https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页说明实际制作流程与文件核验方法，工作表示例为虚拟教学项目；须以工具说明和自己的输出文件核对，曲目试听或合成音不能证明生成服务的局部修改效果，因此用可核查的返修单、操作步骤与自绘图说明。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -32,15 +33,11 @@ source_level: B
 
 修改单需要记录源文件版本、选区、希望改变的内容、必须保留的内容和验收方式。各产品的替换、延长、音频条件功能不同，先确认当前工具是否支持所需选区与导出。判断不能靠「整体听着不对」，要靠时间段与保留范围。
 
-## 读者前提与学习目标
-
-前提：你能在 DAW 里定位到秒级时间点，能复制版本并保存实际参数，能带上下文试听接缝。学完后你应能做到四件事：把主观评价改写为时间段与动作；写全返修单六项字段；按工具能力选择最小干预；从切点前几秒开始核对接缝并给出通过或退回结论。
-
 ## 三种结果分别处理
 
 若生成工具支持选区替换，先复制一份版本，再提交局部修改并保存实际参数。若只有整首生成，可从另一个候选剪取合适片段，或重新制作需要的声部。若问题只是音量或时间位置，应先尝试可逆的 DAW 编辑，避免用整段重生成替代一个简单调整。
 
-## 可执行步骤
+## 上手操作
 
 1. 把主观描述改成时间段与动作，标明起止时间。
 2. 填返修单：源文件版本、选区、修改目标、保留区域、可用路线、验收方式。
@@ -59,22 +56,7 @@ source_level: B
 
 返修候选同样要经过写明拒绝理由、单变量复测与四项证据线，才归档为可用版本。局部替换的具体边界处理见[局部重绘与编辑](../inpainting-and-editing/)。
 
-## 具体案例：一张返修单
-
-下表是虚拟教学项目的一张返修单，字段齐全即可复算与复核。
-
-| 字段 | 虚拟教学案例 |
-|---|---|
-| 源文件与范围 | cue_v03.wav，00:24–00:28 |
-| 问题 | 收尾旋律遮住最后一句口播 |
-| 修改目标 | 降低该段旋律密度，保留节奏与完整尾音 |
-| 保留区域 | 00:00–00:23 及原有整体结构 |
-| 可用路线 | 局部替换；或在 DAW 中剪接、调整、重新演奏 |
-| 验收 | 带上下文听接缝；叠入口播；比较修改前后 |
-
-工具能力按三类记录：官方声明取自工具文档，编辑实测取自本机按本页步骤复现的结果，编辑推断仅作流程建议；版本、价格、许可与隐私条款按 2026-11-28 核对，不写永久承诺。
-
-## 失败案例与排查
+## 常见故障定位
 
 - 接缝只听切点：从切点前几秒开始听节奏推进、音高、空间和尾音，不能只听一刀。
 - 交叉淡化越长越好：按素材选择，过长会产生相位变化或节奏重影。
@@ -83,10 +65,6 @@ source_level: B
 - 返修改变了叙事重音：叠入对白复听完整段落，而不只是新片段。
 - 描述仍是「不够好」：改写成时间段与动作，否则无法验收。
 - 记录缺项：六项字段补齐后再提交；交付前可对照[质量清单](../quality-checklists/)。
-
-## 练习与验收标准
-
-选一段带瑕疵的素材，写一张完整的返修单并执行一次局部修补，交付返修单、修改前后对照与接缝结论。验收标准是：主观描述已改写为时间段与动作；六项字段齐全；确认过工具是否支持选区与导出；复制了版本并保存实际参数；从切点前几秒开始核对接缝；叠入对白复听完整段落；保留修改前参考与返修记录；失败能归到选区、路线、接缝或记录中的一类。做到这些，「不满意」就变成了一次可验收的修改。
 
 ## 相关条目
 
@@ -100,15 +78,11 @@ Turning "the chorus is not good enough" into "unclear final syllables at 00:24�
 
 Record source version, selection, requested change, protected material and acceptance check. Replacement, extension and audio-conditioning features vary by product; verify the actual selection and export capability first. Judge by a time range and a protected area, not by "the whole thing sounds wrong".
 
-## Prerequisites and learning goals
-
-You need to locate second-level time points in a DAW, duplicate versions with their actual settings, and audition seams with context. By the end you should be able to rewrite a subjective comment as a time range and an action; fill all six fields of a repair form; choose the smallest useful intervention for the tool's capability; and judge a seam from seconds before the cut with a clear pass-or-return verdict.
-
 ## Choose the smallest useful intervention
 
 For a service with region replacement, duplicate the version first and save the actual settings with the result. If only whole-piece generation is available, another candidate may provide an editable section, or the part may need to be recreated. Gain and placement problems often deserve reversible DAW edits before another generation round.
 
-## Executable steps
+## Walkthrough
 
 1. Rewrite the subjective comment as a time range and an action with start and end times.
 2. Fill the form: source version, selection, requested change, protected area, route, acceptance check.
@@ -142,7 +116,7 @@ The table is a fictional teaching project. With all fields filled, the repair ca
 
 Record tool capability in three categories: official statements come from tool documentation, editorial tests come from reproducing the steps on this machine, and editorial inferences are workflow suggestions only. Versions, prices, licences and privacy terms were checked on 2026-11-28; no permanent claim is made.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - Only the cut point was auditioned: start several seconds earlier and check rhythm, pitch, space and tails.
 - A longer crossfade assumed better: choose it to suit the material; too long produces phase changes or doubled rhythm.
@@ -152,11 +126,7 @@ Record tool capability in three categories: official statements come from tool d
 - The description is still "not good enough": rewrite it as a time range and action or it cannot be accepted.
 - Missing fields: complete all six before submitting; check against the [quality checklist](../quality-checklists/) before delivery.
 
-## Exercise and acceptance criteria
-
-Take a flawed passage, write a complete repair form and perform one local repair. Submit the form, a before-and-after comparison and a seam verdict. Pass when the subjective comment is rewritten as a time range and action; all six fields are filled; the tool's selection and export support was confirmed; a version was duplicated with actual settings saved; the seam was checked from seconds before the cut; the whole section was heard with dialogue; the pre-edit reference and log are kept; and each failure is classified as selection, route, seam or record. Then "not satisfied" has become a change you can accept.
-
-## Related entries
+### Related entries
 
 See also: [[glossary:daw]], [[glossary:phrase]].
 :::

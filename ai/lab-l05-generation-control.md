@@ -17,15 +17,15 @@ sources:
   - https://huggingface.co/stabilityai/stable-audio-open-1.0
   - https://github.com/ace-step/ACE-Step
   - https://github.com/Stability-AI/stable-audio-tools
-updated: "2026-12-17"
+updated: 2027-01-02
 reviewed_on: 2026-12-17
 next_review: 2027-06-15
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 同一个模型，输入方式不同，可控性差别很大。只写一句文字，适合找方向和铺垫氛围；给一段旋律，能约束音符走向；给片段续写，能把 15 秒扩成 60 秒；局部重绘，则允许你救回 90% 满意的曲子。这一课把这些输入通道讲清楚，并给出一套不浪费候选的生成流程。
 
 > 版本提醒：各类模型对「参考音频 / 旋律条件 / 续写 / 重绘」的支持不同，接口和参数更新很快。下面讲的是任务方法与检查点，具体按钮、参数名和最大时长以你所用模型当前官方 README 与模型卡为准。
@@ -196,14 +196,13 @@ run_id：
 
 返回[栏目目录](../lab-index/)；上一课：[第 4 课 · 可执行 brief](../lab-l04-executable-brief/)。
 
-## 续写与重绘的和声锚点
+### 续写与重绘的和声锚点
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "progression", "key": "C4", "degrees": ["I", "IV", "V", "I"], "beat": 0.85, "label": "C 大调 I–IV–V–I", "label_en": "C major I–IV–V–I", "hint": "浏览器合成示意；续写或局部重绘前先固定和声锚点，再检查入口与出口是否接上。", "hint_en": "Browser-synthesised illustration; fix harmonic anchors before continuation or inpainting and check entry and exit."}
 ```
-
 :::
 
 ::: en
@@ -365,19 +364,6 @@ Listening and boundary check result:
 - Never use unauthorised voices for reference or cloning; never create a fake "new song" by a real artist.
 - Check cloud terms for uploaded references and outputs under Lessons 3 and 13, and record the date.
 
-## Self-check
-
-- [ ] I can choose the right channel for overall direction / one region / more length / one reference dimension;
-- [ ] I ran at least one single-variable candidate batch from one brief and logged it;
-- [ ] I completed one continuation or section splice and checked tempo, beats, clicks and tails;
-- [ ] I completed one local inpaint with a clean interior and passing boundary checks;
-- [ ] My log records the reference licence source and dimensions;
-- [ ] I used no unauthorised reference or voice clone and did not treat regeneration as clearing rights.
-
-Next, focus on vocals: lyric layout, pronunciation checks, phrasing and breath, and which exports count as editable.
-
-Back to [the catalogue](../lab-index/); previous: [Lesson 4 · Executable Brief](../lab-l04-executable-brief/).
-
 ## Harmonic anchors for continuation
 
 This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
@@ -385,5 +371,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "progression", "key": "C4", "degrees": ["I", "IV", "V", "I"], "beat": 0.85, "label": "C 大调 I–IV–V–I", "label_en": "C major I–IV–V–I", "hint": "浏览器合成示意；续写或局部重绘前先固定和声锚点，再检查入口与出口是否接上。", "hint_en": "Browser-synthesised illustration; fix harmonic anchors before continuation or inpainting and check entry and exit."}
 ```
-
 :::

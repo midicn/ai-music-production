@@ -31,15 +31,15 @@ tool_platforms: [通用]
 tool_price: 不适用
 tool_jobs: [流程]
 tool_verified: 2026-10-31
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="游戏音效">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -129,10 +129,6 @@ source_level: B
 {"type":"instrument","gm":"Taiko Drum","synth":"struck","phrase":["D2","D2","A2"],"label":"命中与收尾的三个音","label_en":"Three hits for impact and release","hint":"前两下短，第三下落低，听尾音多长才不拖进下一次触发","hint_en":"Keep the first two short and let the third fall; hear how long a tail can run before it muddies the next trigger"}
 ```
 
-## 读者前提与学习目标：这是什么
-
-前提：你能把一个玩法拆成触发事件，知道峰值、余量与变体的意思。学完要能用一张事件表交出进引擎就能触发的短音效：长度按事件定、峰值留余量、变体按重复频率做。下文的毫秒、分贝与条数都是起点，具体值按项目调整。四要素对应四件事：是什么指事件化的音效单位，为什么指叠加与重复频率的约束，怎么听出来靠本页 audiolab，哪里容易错在末尾表里逐条排查。
-
 ## 为什么这些判据成立
 
 游戏音效的最小单位是事件：玩家点了什么、打中了什么、踩到了什么。先列事件表，写清触发条件、同时可能响几条、一分钟重复几次，再决定做几条变体；判断标准是重复频率，不是音色好不好听。只做一条，玩家听十次就腻；做十条，包体与维护成本一起涨。长度上限由同屏叠加决定：十个命中同时响，单条再干净也会糊，所以峰值留 3–6 dB 余量给总线压缩与音乐。混响要进引擎再做，烘进文件后换到洞穴就带着房间味。变体只随机音高会像玩具，改起音、尾音与一点长度才自然。
@@ -141,7 +137,7 @@ source_level: B
 {"src":"assets/images/prod-job-game-sfx.svg","alt":"游戏音效的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Game Sound Effects: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：怎么听出来
+## 上手操作
 
 1. 先列事件表：触发条件、同时响几条、一分钟重复几次，按重复频率决定变体条数。
 2. 按事件定长度与变体：UI 点击 60–200 毫秒、奖励 1–3 秒、命中 200–600 毫秒、脚步 100–300 毫秒、环境 20–60 秒，都是起点。
@@ -150,11 +146,7 @@ source_level: B
 5. 变体改起音、尾音与一点长度；循环首尾留同样长的尾巴，交叉淡化后导入 Wwise 或 FMOD。
 6. 听本页 audiolab 的三下，前两下短、第三下落低，听尾音多长才不拖进下一次触发。
 
-## 具体案例
-
-示例一：UI 点击。起点写法是 60–200 毫秒、2–3 条变体，起音清楚、尾音短，快速连点不糊成一片。示例二：命中音效。200–600 毫秒、3–5 条变体，起音硬、低频收住，峰值留余量，十个同时响也不削波。示例三：环境循环。20–60 秒、1–2 条变体，首尾留同样长的尾巴，交叉淡化后接缝听不出来。三例的共同点是：按事件定长度，按重复频率定变体，混响留给引擎。
-
-## 失败案例与排查：哪里容易错
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查起点 |
 |---|---|---|
@@ -165,18 +157,12 @@ source_level: B
 | 听出循环周期 | 环境循环太短 | 起点：延长到 20–60 秒并做交叉淡化 |
 | 程序找不到文件 | 命名靠 final2 | 起点：按事件、材质、序号命名 |
 
-## 练习与验收标准
-
-练习一：为一个小关卡列事件表，写出触发条件与重复频率。验收：每条事件都有变体条数与长度起点。练习二：做三条命中变体，只改起音、尾音与长度。验收：三条听感不同且没有变调感。练习三：把一个循环导入引擎，在监听里找接缝。验收：接缝听不出来，峰值留有余量。三项全过，才说明你把游戏音效当成了一张可核查的事件表。
-
 ## 相关条目
 
 进一步对照：[[glossary:sound-design]]、[[glossary:headroom]]、[[instrument:electronic-drums]]。
 :::
 
 ::: en
-
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Game Sound Effects">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -267,15 +253,7 @@ Deliver dry 48 kHz, 24 bit WAV files, with a seamless version and loop point for
 
 Reverb baked into the file turns dirty in another space. Pitch-only variants sound like toys. Peaks at zero clip once stacked. A one-second UI sound becomes noise under fast clicking. A ten-second ambience loop reveals its period. Names like final2 cannot be found by the programmer. Effects share the dialogue band and lines disappear in combat. Only large files are delivered, and the mobile package goes over budget.
 
-## Prerequisites and learning goals: what this is
-
-You can break a mechanic into triggering events and you know peak, headroom and variants. By the end you should use one event table to deliver short effects ready to trigger in the engine: length set by event, peak with headroom, variants set by repetition rate. Milliseconds, decibels and counts below are starting points; set them to the project. The four signals map to four questions: what an event-based sound unit is, why stacking and repetition constrain it, how to hear it in the audiolab, and where it goes wrong in the table at the end.
-
-## Why these criteria hold
-
-The smallest unit in game audio is the event: what the player clicked, hit or stepped on. Build an event list with the trigger condition, how many instances sound at once and how often it repeats in a minute, then decide how many variants to make; the test is repetition rate, not whether the timbre sounds good. One variant tires after ten repeats; ten variants raise package size and maintenance cost. The real ceiling on length comes from stacking: ten impacts at once turn a clean file into mud, so leave 3–6 dB of headroom for bus compression and music. Add reverb in the engine, or a file baked with a room carries that room into a cave. Pitch-only variants sound like toys; varying attack, tail and a little length sounds natural.
-
-## Executable steps: how to hear it
+## Walkthrough
 
 1. Build the event list: trigger condition, simultaneous count and repeats per minute, then set variant count from repetition rate.
 2. Set length and variants by event: UI click 60–200 ms, reward 1–3 s, impact 200–600 ms, footstep 100–300 ms, ambience 20–60 s, all as starting points.
@@ -284,11 +262,7 @@ The smallest unit in game audio is the event: what the player clicked, hit or st
 5. Vary attack, tail and a little length rather than pitch; leave equal tails on loops and crossfade before importing into Wwise or FMOD.
 6. Hear the audiolab's three hits: the first two short, the third falling, and ask how long the tail can run before it muddies the next trigger.
 
-## A concrete case
-
-Case one, UI clicks. Starting point: 60–200 ms with 2–3 variants, a clear attack and a short tail so fast clicking does not blur. Case two, impact effects. 200–600 ms with 3–5 variants, a hard attack and controlled low end, with headroom so ten at once do not clip. Case three, an ambience loop. 20–60 seconds with 1–2 variants, equal tails at both ends and a crossfade so the seam is inaudible. All three share one rule: length by event, variants by repetition rate, and reverb left to the engine.
-
-## Failure cases and troubleshooting: where it goes wrong
+## Troubleshooting
 
 | Symptom | Likely cause | First check |
 |---|---|---|

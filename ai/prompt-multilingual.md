@@ -14,13 +14,14 @@ order: 131
 links: ["[[glossary:phrase]]", "[[glossary:word-painting]]", "[[instrument:voice]]"]
 instances: []
 sources: ["https://dreamtonics.com/svstudio-resources/", "https://www.w3.org/TR/speech-synthesis/", "https://help.udio.com/en/articles/10716221-create-a-song-with-your-own-lyrics"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "多语言提示与歌词需分别核对语言支持、音素和发音控制；普通器乐播放不包含语言辨识证据，更不能证明声调、重音或连读正确。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

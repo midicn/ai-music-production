@@ -22,11 +22,12 @@ instances:
 sources:
   - Everest, F. Alton，Master Handbook of Acoustics（McGraw-Hill）— 相位与梳状滤波章节核对，未引用
   - Howard, David M. & Angus, Jamie，Acoustics and Psychoacoustics（Focal Press）— 延迟与听觉章节核对，未引用
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -54,10 +55,6 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Guitar (steel)","synth":"plucked","phrase":["C4","G4","C4","G4"],"label":"延迟实验的短句素材","label_en":"A short phrase for a delay experiment","hint":"先录下单一音色，等增益复制一路；分别测试零延迟、1毫秒延迟和极性反转，并保持监听音量。","hint_en":"Record one timbre and duplicate it at equal gain. Compare zero delay, 1 ms delay and polarity inversion at a stable monitoring level."}
 ```
 
-## 读者前提与学习目标：这是什么
-
-读这一节前，你只要知道两个相同的波形错开时间再相加，会得到与原来不同的频谱。不必先学复数与傅里叶分析，但要分清三件事：相位描述周期中的位置、延迟是时间移动、极性翻转是把整个波形乘以负一。学完应能回答三个问题：相位与延迟为什么会改变音色，梳状滤波的抵消位置怎么估算，以及如何用单声道检查把需要保留的空间与需要修正的抵消分开。下文的 1 毫秒、500 赫兹、1000 赫兹与每米 2.9 毫秒都来自原文的公式与示例，用来建立尺度感；实际录音的幅度、指向和反射不同，抵消深度也会不同。本节之后的所有判据都围绕三条线：哪几路信号相关、时间差有多大、最终要的是音色还是空间。
-
 ## 为什么这些判据成立
 
 两个等幅相同信号相隔 τ 秒相加时，抵消频率为(2k+1)/(2τ)，增强间隔为1/τ，这就是梳状滤波的数学来源；1 毫秒延迟的第一处抵消在 500 赫兹、后续梳齿相隔 1000 赫兹，正是这组公式的结果。实际录音若幅度、指向和反射不同，抵消不会都同样深，所以公式只能给出位置，不能给出深度。空气中传播每米约需 2.9 毫秒且受温度影响，意味着移动话筒几厘米就足以改变抵消位置，这就是"移动一点音色突然变空"的原因。先用正确的左右求和做单声道检查，是因为只有左右相加后才会暴露相关信号在求和时的损失；错误的求和会给出误导性结论。极性开关、移动话筒和样点延迟解决的是不同问题：极性翻转对全频段乘以负一，移动话筒改变时间与反射，样点延迟只改时间。需要空间感的近远拾音或立体声阵列不一定应移动到完全对齐，是因为完全对齐会同时抹掉想要保留的空间线索；把测量、路由与目标音色一起考虑，才能分清哪些抵消要修、哪些是代价。
@@ -66,7 +63,7 @@ source_level: B
 {"src":"assets/images/prod-phase-and-delay.svg","alt":"相位与延迟的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Phase and Delay: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：怎么听出来
+## 上手操作
 
 1. 先确认哪几路信号相关：起点是多话筒同一声源、并行处理与延迟效果这几类，只有相关信号才会在求和时产生梳状滤波。
 2. 用正确的左右求和做单声道检查，起点是按单声道按钮听低频与中央人声是否变薄，不要用错误的求和方式。
@@ -77,11 +74,7 @@ source_level: B
 7. 用公式估算位置：起点是把 1 毫秒对应的第一处抵消 500 赫兹与梳齿间距 1000 赫兹作为参照，再去听实际素材里对应的频段。
 8. 判断去留：起点是问自己梳状滤波是想要的颜色还是意外的空洞；需要空间感的近远拾音或立体声阵列可以不对齐，但要知道代价是什么。
 
-## 具体案例
-
-示例一：pdmx-000237，可渲染后复制同一音频，比较等增益求和与加入延迟后的频谱；起点是保留一份零延迟副本，另一份加 1 毫秒延迟，等增益求和后听第一处抵消是否落在 500 赫兹附近。示例二：essen-000517，单声部素材便于制作极性反转与延迟的独立对照；起点是先把极性反转与延迟分成两次单独测试，确认两者听感不同，再决定用哪一种。示例三：mutopia-000497，可观察配器层次，检查延迟造成的宽度时应固定渲染音色与声部设置；起点是固定音色与声部，只改变一路的延迟，听宽度变化是否来自时间差而不是配器差异。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出原文的测量数值，频率与时间都来自上文的公式与示例，结论要来自你自己的回听。
-
-## 失败案例与排查：哪里容易错
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查起点 |
 |---|---|---|
@@ -92,17 +85,12 @@ source_level: B
 | 宽度在单声道里消失 | 延迟造成的宽度依赖两路差异 | 起点是判断这是目标空间还是意外抵消 |
 | 梳齿位置与公式不符 | 幅度、指向或反射不同 | 起点是检查两路电平与反射，不要改公式 |
 
-## 练习与验收标准
-
-练习一：用 pdmx-000237 做零延迟与 1 毫秒延迟的等增益求和。验收：能说出第一处抵消在 500 赫兹附近、梳齿间隔 1000 赫兹，并解释它来自公式。练习二：在 essen-000517 上分别做极性反转与延迟对照。验收：能说明极性翻转是乘以负一、延迟是频率相关的相位变化，两者不能互换。练习三：移动一支话筒几厘米，听音色是否变空。验收：能用每米约 2.9 毫秒解释变化，而不是只说位置变了。练习四：在 mutopia-000497 上固定音色与声部，只改变一路延迟。验收：能区分目标空间与意外空洞，并说明为什么测量、路由与目标音色要一起考虑。四项全过，才说明你能把相位与延迟当成可核查的判断。
-
 ## 相关条目
 
 进一步对照：[[glossary:phase]]、[[glossary:comb-filtering]]、[[glossary:delay]]、[[glossary:monitoring]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-phase-and-delay-en.svg","alt":"相位与延迟的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Phase and Delay: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -131,15 +119,7 @@ Phase and polarity differ; a 180-degree flip is a special case. Inverting is not
 {"type":"instrument","gm":"Acoustic Guitar (steel)","synth":"plucked","phrase":["C4","G4","C4","G4"],"label":"A short phrase for a delay experiment","label_en":"A short phrase for a delay experiment","hint":"Record one timbre and duplicate it at equal gain. Compare zero delay, 1 ms delay and polarity inversion at a stable monitoring level.","hint_en":"Record one timbre and duplicate it at equal gain. Compare zero delay, 1 ms delay and polarity inversion at a stable monitoring level."}
 ```
 
-## Prerequisites and learning goals: what this is
-
-Before reading, you only need to know that two identical waveforms offset in time and then summed produce a spectrum different from the original. You need no complex numbers or Fourier analysis first, but you must separate three things: phase is position in a cycle, delay is a shift in time, and polarity inversion multiplies the whole waveform by minus one. By the end you should answer three questions: why phase and delay change timbre, how to estimate where comb-filter nulls fall, and how a mono check separates wanted space from cancellations that need fixing. The 1 ms, 500 Hz, 1000 Hz and 2.9 ms per metre below all come from the formulas and examples in the original text and give a sense of scale; real recordings differ in level, directivity and reflections, so null depths vary. Every criterion that follows turns on three lines: which paths are related, how large the time difference is, and whether the goal is timbre or space.
-
-## Why these criteria hold
-
-Summing identical equal-level signals separated by τ seconds gives nulls at (2k+1)/(2τ) and reinforcement spaced by 1/τ; that is the source of comb filtering. A 1 ms delay putting the first null at 500 Hz with teeth 1000 Hz apart is exactly that formula. Real recordings differ in level, directivity and reflections, so nulls are not all equally deep, which means the formula gives positions but not depths. Sound takes roughly 2.9 ms per metre and varies with temperature, so moving a mic a few centimetres is enough to shift a null — that is why the tone suddenly hollows out. Use correct left/right summing for a mono check because only a proper sum reveals losses from related signals; a wrong sum gives a misleading result. Polarity inversion, microphone movement and sample delay address different issues: inversion multiplies all frequencies by minus one, movement changes both time and reflections, and sample delay changes only time. Close/room captures or stereo arrays meant to convey space need not be fully aligned, because full alignment erases the intended spatial cues; measurement, routing and target sound must be considered together to tell which cancellations to fix and which are the price of space.
-
-## Executable steps: how to hear it
+## Walkthrough
 
 1. Confirm which paths are related, starting with multiple mics on one source, parallel processing and delay effects; only related signals comb when summed.
 2. Use correct left/right summing for a mono check, starting with the mono button and hearing whether bass and centre vocal thin out, not with a wrong sum.
@@ -150,11 +130,7 @@ Summing identical equal-level signals separated by τ seconds gives nulls at (2k
 7. Estimate the position with the formula, starting with 1 ms giving a first null at 500 Hz and teeth 1000 Hz apart, then listening for the corresponding bands in the actual material.
 8. Decide what to keep: start by asking whether the comb is wanted colour or an accidental hole. Close/room captures and stereo arrays may stay unaligned, but you should know the cost.
 
-## A concrete case
-
-Case one, pdmx-000237, where one audio source can be rendered and duplicated to compare equal-gain summation with and without delay: start by keeping a zero-delay copy, delaying the other by 1 ms, summing at equal gain, and hearing whether the first null falls near 500 Hz. Case two, essen-000517, a single line suited to separate polarity and delay comparisons: start by making polarity inversion and delay two separate tests, confirm they sound different, then choose one. Case three, mutopia-000497, where orchestral layers can be inspected and timbres and part settings must stay fixed when testing delay-based width: start by fixing timbre and parts and changing only one path's delay, then hear whether width comes from timing rather than orchestration. All three are in this page's instance list and can be re-listened to in the library; no measurement figures beyond the original text are given here, and the frequencies and times come from the formulas above. The conclusion must come from your own listening.
-
-## Failure cases and troubleshooting: where it goes wrong
+## Troubleshooting
 
 | Symptom | Likely cause | First check |
 |---|---|---|

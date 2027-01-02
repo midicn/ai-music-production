@@ -22,18 +22,15 @@ instances:
 sources:
   - Huber and Runstein, Modern Recording Techniques, equalisation chapter.
   - Sound On Sound, EQ Explained by Hugh Robjohns.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能听出声音的明暗与箱体感，知道频率、增益与 Q 大概各管什么，也能在插件里找到对应的旋钮并做旁通比较。不需要先记滤波器公式，但要明白"提升 3 dB"在不同形态里意味着不同的作用范围。读完你应该能回答四件事：三种 EQ 各自能调哪几个维度；为什么固定推子会漏掉真正的问题频率；窄带提升与搁架提升在听感上差在哪里；为什么相邻推子会叠加。更重要的是，你要能在同一段钢琴上分别做出窄带与搁架的对照，并说清哪一段被改变。文中的增益与 Q 是起点，不同素材的结论要自己听出来。
-
 ## 难在哪
 
 同样标着「提升 3 dB」，图示 EQ、参量 EQ 与搁架 EQ 得到的结果并不一样。分不清形态，参数再准也只是碰运气。
@@ -72,21 +69,11 @@ source_level: B
 {"src":"assets/images/prod-eq-types.svg","alt":"均衡器的三种形态的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Three Shapes of EQ: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，先听干声，写下问题属于固定频段、精确频率还是频段一端，并标出它出现在哪些段落。第二步，按问题选形态：固定频段用图示、精确共鸣用高 Q 参量、整体明暗用搁架。第三步，从约 1–3 dB 的起点开始，只动一个参数；窄带段落的 Q 从 1–4 的区间试，搁架从转角附近试。第四步，每改一次就旁通并匹配电平再听，确认变化发生在你想要的频率位置。第五步，用扫频定位：把增益临时加大、Q 提高，找到问题最集中的点，再回到较小增益。第六步，检查相邻推子或相邻频段有没有叠加出过量增益，必要时减少一处。第七步，在整段与全混音里各听一次，确认单独轨上的调整没有在整体里变成新麻烦。
 
-## 具体案例
-
-库里的三条都是钢琴与弦乐素材，不含处理前后的 EQ 对照，所以要拿它们当练习材料，在自己的插件上做同一素材的两种形态比较。
-
-第一个场景对应跨越三个八度的独奏钢琴那条：音域宽，适合分辨低架、钟形与高架各自动了哪一段。做法是在低架、中段钟形、高架各做一次几 dB 的提升，每次只动一处并匹配电平，记录哪一次改变的是厚度、哪一次改变的是亮度。
-
-第二个场景对应萨蒂《裸体歌舞》那条：织体稀疏，窄带提升的染色很容易听出。做法是找一个窄带做小幅提升，再换成同等增益的搁架，比较是"多出一条共鸣"还是"整片变亮"；若窄带染色明显，说明 Q 偏高，把它降下来再听。
-
-第三个场景对应弦乐慢板那条：频段连续，适合比较搁架与参量在整体亮度上的差别。做法是用搁架抬高频与用宽 Q 参量在中高频抬同样 dB，比较整体亮度是否连续；若参量版只在某处发亮，改用搁架或降低 Q。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -101,32 +88,15 @@ source_level: B
 
 排查顺序建议固定为：干声、问题归类、形态选择、增益与 Q、扫频定位、推子重叠、电平匹配、全混音复核。先确定问题是"哪一段"，再选工具。
 
-## 练习与验收标准
-
-练习一：在同一段钢琴上做窄带提升与高架提升各一版，匹配电平后盲听。验收标准是你能否指出哪版只动了一小块、哪版抬了整片，并说明判断来自哪一频率区域。
-
-练习二：用图示 EQ 相邻两推子分别抬与同时抬，比较叠加效果。验收标准是你能否说出重叠频段发生了什么，并给出只保留一处提升后的对照。
-
-练习三：用高 Q 参量段在萨蒂那条素材上做染色试验。验收标准是你能否找到染色出现的大致 Q 区间，并解释为什么它不适合整体增亮。
-
-练习四：为一段弦乐决定用搁架还是参量。验收标准是你能否按"整体亮度"与"局部发亮"区分两者，并说明选择依据。
-
-完成这些后，你应该能按问题的形状选 EQ 形态，而不是把三种界面当成一回事。做不到时，回到干声重新归类问题。
-
 ## 相关条目
 
 进一步对照：[[glossary:eq]]、[[glossary:bus]]、[[instrument:piano]]、[[period:classical]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-eq-types-en.svg","alt":"均衡器的三种形态的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Three Shapes of EQ: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-This assumes you can hear brightness and boxiness, know roughly what frequency, gain and Q control, and can find those controls in a plug-in and bypass it. You do not need filter formulas first, but you should understand that a 3 dB boost means different affected ranges in different shapes. By the end you should answer four questions: which dimensions each of the three shapes controls; why fixed sliders miss the actual problem frequency; how a narrow boost differs in sound from a shelf boost; and why adjacent sliders overlap. More importantly, you should make narrow-band and shelf comparisons on the same piano passage and say which region changed. The gains and Q values here are starting points; conclusions for other material must be heard for yourself.
 
 ## Where it gets hard
 
@@ -156,25 +126,9 @@ Practise in this order: sweep around 200 to 400 Hz to find where boxiness lives,
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "E4", "G4", "C5"], "label": "Piano material to process", "label_en": "Piano material to process", "hint": "先听干声，再分别试搁架与窄带提升", "hint_en": "Hear it dry, then try a shelf and a narrow boost"}
 ```
 
-## Easy to get wrong
-
-That EQ can fix anything, ignoring phase and resonance; that more sliders mean more precision, when fixed bands simply miss the frequency that matters.
-
-Three more. First, EQ changes phase as well as response, so narrow deep cuts need care where signals sum coherently; a spectrum view alone does not show the cost. Second, slider count is not precision: however many fixed bands there are, a problem between two of them can never be addressed, and a parametric band is the answer. Third, do not send every brightness problem to a shelf: if the harshness lives in one narrow band, a shelf lifts the whole top while trying to fix it. Another common misjudgement is comparing bypass without matching level, so loudness is mistaken for tone; match first, then judge.
-
 ## Actionable steps
 
 First, listen dry and write down whether the problem is a fixed band, an exact frequency or one end of the spectrum, and which passages contain it. Second, choose the shape by problem type: graphic for fixed bands, high-Q parametric for a precise resonance, shelf for overall brightness or weight. Third, start around 1 to 3 dB and change one parameter at a time; try Q in the 1 to 4 range for narrow bands and the corner region for shelves. Fourth, bypass and level-match after every change, confirming the change happened where you intended. Fifth, locate by sweeping: temporarily raise gain and Q to find the exact centre, then return to a smaller gain. Sixth, check whether adjacent sliders or bands summed into too much gain and reduce one place if needed. Seventh, listen in the full passage and in the whole mix to check that a single-track adjustment did not create a new problem elsewhere.
-
-## A concrete case
-
-The three library entries are piano and string material without before-and-after EQ comparisons, so use them as practice material and make two shape comparisons on your own plug-in.
-
-For the piano spanning three octaves: its range suits telling what a low shelf, a bell and a high shelf each change. Make one boost of a few dB in each region, one at a time with matched level, and note which changed weight and which changed brightness.
-
-For the Satie Gymnopédies entry: the sparse texture makes narrow-band colouring easy to hear. Boost one narrow band slightly, then switch to a shelf at the same gain, comparing an added resonance with a generally brighter top; if the narrow version colours the sound, lower Q and listen again.
-
-For the slow string movement: the spectrum is continuous, which suits comparing shelf and parametric brightness. Lift the highs with a shelf and then a wide-Q bell at the same dB, comparing continuous brightness with local glow; if the parametric version only brightens one spot, use the shelf or lower Q.
 
 ## Failure cases and checks
 

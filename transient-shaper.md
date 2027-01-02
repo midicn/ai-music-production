@@ -22,18 +22,15 @@ sources:
   - "https://docs.slatedigital.com/VMR/Transient_Shaper.html"
   - Udo Zölzer, DAFX.
   - Sound On Sound, transient shaping explained.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能听出一条鼓声里敲击的瞬间和随后拖下去的余响，也能在 DAW 里找到瞬态整形器的攻击与延音旋钮、旁通按钮和电平表。不需要先学包络跟随器的电路，但要知道音头指的是声音起振后很短的一段，延音指的是它后面继续存在的部分。读完你应该能说明电平相对检测为什么不需要用户设阈值；能解释电平独立不等于轻奏和重奏听起来一样；也能在同一条音频上做出旁通与处理的对照，分别听出鼓槌、鼓身和房间余响发生了什么。
-
 ## 起点：一个问题
 
 瞬态整形器按声音的起音与后续包络改变增益，常用于调整鼓的敲击感和余响。部分产品采用电平相对检测，不需要用户设置阈值；也有带灵敏度、阈值或多频段检测的设计，不能把一种架构当成所有产品的规则。
@@ -72,7 +69,7 @@ source_level: B
 {"src":"assets/images/prod-transient-shaper.svg","alt":"瞬态整形器的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Transient Shaper: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一条素材并复制出旁通参照。先确认没有削波，记下峰值离满刻度还有多少余量。
 2. 把所有旋钮归零，确认处理器在旁路以外不改变声音；若产品有灵敏度或阈值，先按说明设到能检到音头的位置。
@@ -81,13 +78,7 @@ source_level: B
 5. 分别用轻奏和重奏的鼓点重复第 3 和第 4 步。电平独立检测不保证两种力度听感一致，这一步要亲自确认。
 6. 最后同时小幅推两段，观察峰值是否超出余量；镲片上尤其要检查是否出现失真，必要时回退到只动一段。
 
-## 具体案例
-
-场景一：一条军鼓在混音里显得远，你想让鼓槌更清楚。可核查的做法是对同一条音频做小幅攻击提升与旁通两版，匹配电平后只听敲击瞬间是否变清楚；再确认鼓身厚度没有被牺牲。判断依据是同一段素材的前后对照，不是换了一条军鼓采样。
-
-场景二：同一条鼓素材用轻奏和重奏各录一遍。因为电平相对检测按当前电平比例判断音头，整体增益变化不应轻易改变检测；但轻奏和重奏的频谱与包络本来就不同，所以要分别做处理与旁通对照，分别记录听到的变化，不能拿重奏的结论去套轻奏。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -99,23 +90,12 @@ source_level: B
 
 排查顺序建议为：先确认检测有响应，再匹配电平，然后只动一段，最后才讨论两段同时处理。跳过电平匹配，几乎所有处理都会显得更好或更差。
 
-## 练习与验收标准
-
-练习一：在同一条鼓音频上做出小幅攻击提升、小幅攻击衰减和旁通三份，匹配响度后盲听。验收标准是你能说出哪一份保留了敲击瞬间、哪一份把它推后，并指出判断来自哪一次对照。
-
-练习二：固定攻击不动，只用延音做出更紧和更饱满两个版本。验收标准是你能说明鼓身与房间余响各发生了什么变化，而不是用更好或更快来概括。
-
-练习三：对轻奏和重奏分别做处理与旁通对照。验收标准是你能区分检测是否受整体增益影响，以及素材本身的频谱差异，不把两者混为一谈。
-
-完成这三步后，面对新素材你应该先确认检测是否抓到音头，再做等响度的同素材对照。如果第一反应是把两段都往上推，回到排查表从单段处理重新走一遍。
-
 ## 相关条目
 
 进一步对照：[[glossary:compressor]]、[[instrument:drum-kit]]、[[glossary:bus]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-transient-shaper-en.svg","alt":"瞬态整形器的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Transient Shaper: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -152,12 +132,6 @@ Compare bypassed and processed versions of the same audio at matched output leve
 
 This marimba source exists to compare an attack with its decay. No transient shaper is loaded. To verify an attack change, compare processed and bypassed versions of the same audio; switching to a different piece shows differences between pieces, not processing.
 
-## Easy to get wrong
-
-That a transient shaper is a compressor; that more attack always means louder; that it can replace EQ for clarity.
-
-A compressor works with threshold, ratio and timing; a transient shaper changes gain from the fast and slow parts of an envelope. One typically holds back what crosses a threshold, the other reshapes the balance between attack and sustain. More attack lifts the click but need not raise overall loudness; after matching level it is often just a more prominent attack. A clarity problem can also come from masking between bands, which is EQ's job rather than the shaper's.
-
 ## Actionable steps
 
 1. Pin one passage and duplicate it as a bypass reference. Confirm there is no clipping and note how much headroom remains.
@@ -166,12 +140,6 @@ A compressor works with threshold, ratio and timing; a transient shaper changes 
 4. Return attack to zero and move sustain alone. Cut a little for tightness, add a little for fullness, again at matched loudness.
 5. Repeat steps three and four on soft and hard drum hits. Level-independent detection does not guarantee the same result for both, so check it yourself.
 6. Finally push both controls a little together and watch the peak. Check cymbals especially for distortion and fall back to one control if needed.
-
-## A concrete case
-
-Case one: a snare that sits too far back. A checkable approach is a small attack lift and a bypass version of the same audio, matched in level, listening only to the strike and then confirming the body is not sacrificed. The evidence is a before-and-after on one passage, not a different snare sample.
-
-Case two: the same kit played softly and loudly. Level-relative detection judges attacks against the current level, so an overall gain change should not easily alter detection; but soft and hard hits differ in spectrum and envelope anyway. Make processed and bypass comparisons for each separately and record what you hear rather than carrying the loud conclusion over to the soft take.
 
 ## Failure cases and checks
 
@@ -195,7 +163,7 @@ Exercise three: make processed and bypass comparisons for a soft and a hard hit 
 
 With these done, a new passage should first prompt whether detection caught the attack and then a level-matched same-material comparison. If your first move is to push both controls up, go back to the check table and start from one control at a time.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:compressor]], [[instrument:drum-kit]], [[glossary:bus]].
 :::

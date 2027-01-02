@@ -21,21 +21,18 @@ instances:
 sources:
   - John Chowning, The Synthesis of Complex Audio Spectra by Means of Frequency Modulation.
   - Gordon Reid, Sound On Sound Synth Secrets.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 ## 难在哪
 
 只有两个振荡器，为什么能做出电钢琴、管钟、金属打击和厚贝斯？FM 合成用很少的零件，换来极宽的音色范围。
-
-## 读者前提与学习目标
-
-先知道一件事：改变音高之外的频率内容，会改变听感上的材质。你把调制想成一个振荡器去推另一个的频率就够，不必先学公式。读完应做到四件事：说清载波与调制器各做什么；判断某个比值落在谐波上还是谐波之间；用指数与包络做出金属音头加柔和尾音；听出音高稳定而频谱在变。文中提到的一比一、一比二等比值是起点和示例，用来对照听感，不是唯一正确的设置。
 
 ## 声音是怎么来的
 
@@ -49,7 +46,7 @@ source_level: B
 {"src":"assets/images/prod-fm-synthesis.svg","alt":"FM 合成的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for FM Synthesis: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先只留载波，听干净的正弦，确认音高稳定。
 2. 加入调制器，从一比一这个起点开始，慢慢推指数，听边带一层层出现。
@@ -68,11 +65,7 @@ source_level: B
 {"type":"instrument","gm":"Electric Piano 1","synth":"struck","phrase":["C4","E4","G4","B4"],"label":"电钢琴的金属音头","label_en":"The metallic head of an electric piano","hint":"先听音头的亮度与尾音的柔度，再想象把调制指数推高，边带会一层层加进来","hint_en":"Hear the bright head and soft tail, then imagine raising the modulation index as sidebands arrive layer by layer"}
 ```
 
-## 具体案例
-
-用 oga-000205 做第一组：电钢琴贯穿全曲，金属音头与柔和尾音是 FM 音色的典型组合，重点听指数包络是不是先亮后暗。第二组用 oga-000211，电钢琴与管钟并置，非谐波泛音造成的钟形听感最明显，适合比较整数比与非整数比。第三组用 oga-000143，管钟与金属铺底，击发瞬间的明亮泛音适合辨认 FM 类音色。三首都来自本页实例列表，可以在库里核查；这里不给出任何超出听感的频谱测量数据。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -86,23 +79,12 @@ source_level: B
 
 把 FM 当成颤音，颤音是慢速推音高，FM 是音频速率推频率；以为 FM 只能做电钢琴，它也能做贝斯与打击；以为加法合成更直接，FM 用更少的振荡器得到同样复杂的谱。
 
-## 练习与验收标准
-
-练习一：用两个振荡器从零搭出金属音头加柔和尾音，写出比值、指数和包络长度。验收标准是能说明哪一部分来自边带、哪一部分来自包络。
-
-练习二：在 oga-000211 上比较电钢琴与管钟，判断哪种听感来自非整数比。验收标准是能指出钟形泛音落在谐波之间的依据。
-
-练习三：找一处听起来像颤音的 FM 预设，只改调制频率与指数去修正。验收标准是能说明颤音与 FM 的区别，并给出修正前后的一句对比。
-
-练习四：把指数固定在低值，只改比值，分别在一比一、一比二与非整数比上写下听感。验收标准是能区分边带落在谐波上与落在谐波之间的两种音色。
-
 ## 相关条目
 
 进一步对照：[[glossary:timbre]]、[[instrument:dx7-fm]]、[[period:modern]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-fm-synthesis-en.svg","alt":"FM 合成的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for FM Synthesis: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -110,10 +92,6 @@ source_level: B
 ## Where it gets hard
 
 With two oscillators, how can one engine produce electric piano, bells, metallic percussion and a fat bass? FM covers a wide range with few parts.
-
-## Prerequisites and learning goals
-
-Start from one idea: changing frequency content beyond the pitch changes the material of a sound. It is enough to picture one oscillator pushing another's frequency; no formula is needed first. By the end you should be able to do four things: say what the carrier and the modulator each do; judge whether a ratio lands on harmonics or between them; use index and an envelope to make a metallic head with a soft tail; and hear that pitch stays stable while the spectrum changes. Ratios such as one to one and one to two here are starting points and examples for comparison, not the only correct settings.
 
 ## Where the sound comes from
 
@@ -123,7 +101,7 @@ One oscillator is the carrier, the other the modulator pushing it. Each push add
 
 The ratio sets the family; one to one leans woody, one to two hollow, non-integer bell-like. As the index rises, a sine grows sidebands, passing from electric piano to brass to noise. A short modulator envelope strikes metallically, a long one keeps the note bright. Feedback roughens the wave and suits bass and percussion.
 
-## Executable steps
+## Walkthrough
 
 1. Keep only the carrier first and hear the clean sine; confirm the pitch is stable.
 2. Add the modulator starting at a one-to-one ratio and raise the index slowly, hearing sidebands arrive layer by layer.
@@ -142,11 +120,7 @@ Hear the electric piano first, noting the metallic head and the softer tail. The
 {"type":"instrument","gm":"Electric Piano 1","synth":"struck","phrase":["C4","E4","G4","B4"],"label":"The metallic head of an electric piano","label_en":"The metallic head of an electric piano","hint":"Hear the bright head and soft tail, then imagine raising the modulation index as sidebands arrive layer by layer","hint_en":"Hear the bright head and soft tail, then imagine raising the modulation index as sidebands arrive layer by layer"}
 ```
 
-## A concrete case
-
-Use oga-000205 for the first pair: an electric piano runs through the piece with a metallic head and a soft tail, a typical FM combination; listen for whether the index envelope goes bright then soft. The second is oga-000211, where electric piano and tubular bells sit side by side and the bell-like sound from non-integer partials is clearest, which suits comparing integer and non-integer ratios. The third is oga-000143, where bells and a metallic bed give bright partials at the strike, useful for recognising FM-type sounds. All three come from this page's instance list and can be checked in the library; no spectral measurement figures beyond what can be heard are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -155,10 +129,6 @@ Use oga-000205 for the first pair: an electric piano runs through the piece with
 | The tone is harsh throughout | Index too high | Lower the index and work back up from the electric-piano range |
 | The tail stays too bright | Modulator envelope too long | Shorten the envelope so the head is bright and the tail soft |
 | The bass sounds loose | Too much feedback | Reduce feedback and keep only a little roughness |
-
-## Easy to get wrong
-
-That FM means vibrato, when FM pushes frequency at audio rate; that FM is only for electric pianos, when it also makes bass; that additive is more direct, when FM reaches a similar spectrum with fewer oscillators.
 
 ## Exercises and acceptance criteria
 

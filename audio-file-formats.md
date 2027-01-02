@@ -20,19 +20,16 @@ instances:
 sources:
   - WAV、AIFF、FLAC 的容器与编码结构，参考格式公开规范。
   - 有损编码在低码率下的表现；公开听测资料是主要依据。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 同一段音乐存成 WAV、FLAC 还是 MP3，听起来可能一样，体积却相差好几倍。选择不是音质排名，而是先想清楚这份文件要拿去做什么：归档、交付、流媒体还是临时试听。用途定了，格式自然就定了一半。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道位深和采样率决定一份 PCM 音频的数据量，也明白码率这个说法只出现在有损编码里。不必记牢每种容器的字段结构，但要能分清容器和编码是两件事。读完应能做到：说出未压缩、无损、有损三类的本质差别；按用途为一份文件选格式；解释为什么把有损文件转成 FLAC 不会变好。相关术语可回查 [[glossary:bit-depth]] 与 [[glossary:sample-rate]]。
 
 ## 问题
 
@@ -50,7 +47,7 @@ WAV 与 AIFF 是容器，里面装 PCM 样点，前者小端、后者大端。FL
 {"src":"assets/images/prod-audio-file-formats.svg","alt":"音频文件格式的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Audio File Formats: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先写清楚这份文件下一步给谁用、放在哪里、要保存多久。
 2. 归档选 WAV 或 FLAC；交付按接收方书面要求输出，常见为 24 位 WAV。
@@ -65,12 +62,6 @@ WAV 与 AIFF 是容器，里面装 PCM 样点，前者小端、后者大端。FL
 
 256 kbps 这个数字是起点，不是保证：复杂素材在同等码率下比简单素材更容易露出缺口。码率不是唯一变量，编码器版本和设置同样影响结果。反复转码之所以有害，是因为每次编码都会按新的心理声学判断再丢一次信息，丢失的部分不会回来。归档之所以推荐 WAV 或 FLAC，是因为它们要么不压缩要么无损压缩，多年后打开仍与今天一致；只留有损版本等于把选择的权力交给了当时的编码器。
 
-## 具体案例
-
-pdmx-000153 是二十六分钟的管风琴托卡塔，长时长把体积差异放得很大：未压缩 WAV 与无损 FLAC 的差别在这类素材上最直观，用来演示格式选择再合适不过，可按 ID 检索核对。
-
-groove-000000 是三十七秒的鼓循环，体积本来就小，格式选择对短素材几乎无所谓；它提醒我们别在缓存和临时文件上纠结格式。atepp-000195 是四分半的钢琴曲，是常见单曲长度，格式与码率的取舍在这类时长上最典型：听感差异能听出来，体积又不至于失控。三段素材分别覆盖长、短、典型三种时长，都来自曲库真实条目。
-
 ## 听什么
 
 在二十六分钟的管风琴托卡塔上比较未压缩与无损的体积，在三十七秒的鼓循环上听短素材的差异，在四分半的钢琴曲上听单曲长度的取舍。有损格式重点听镲片与高频泛音。
@@ -81,7 +72,7 @@ groove-000000 是三十七秒的鼓循环，体积本来就小，格式选择对
 {"type":"instrument","gm":"Church Organ","synth":"reed","phrase":["C3","G3","C4","E4","G4","C5"],"label":"长持续和弦","label_en":"A long sustained chord","hint":"同样的声音，未压缩与无损只差体积，有损则要听高频","hint_en":"Uncompressed and lossless differ only in size, while lossy asks you to hear the top"}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -98,11 +89,9 @@ WAV 音质一定比 FLAC 好，两者解压后完全相同。MP3 320 kbps 不等
 
 还有一种误解是把容器当成编码，以为把 MP3 装进 WAV 容器就变成了无损，实际上里面的数据没有变化。也有人认为位深越高文件越大音质越好，却忽略了接收方格式要求和实际动态范围；位深和格式的选择应随用途走，而不是越高越安心。
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，取一段三十秒素材，分别导出为 WAV、FLAC 和两种码率的有损格式，记录体积并蒙住自己比较听感，看看哪种差别真能听出来。第二，把一个有损文件连续转码三次，对比第一次和第三次，确认反复转码的代价。第三，为一首四分半的曲子分别设定归档、交付、流媒体三种用途，写出各自的格式与理由。
-
-验收标准是：能解释为什么 FLAC 体积更小却音质不变；能说出至少两种场景下有损格式是可接受的；能在不知用途时先追问用途而不是直接给格式。做到这三点，格式选择就从背参数表回到了看需求。
+[[glossary:bit-depth]]、[[glossary:sample-rate]]
 :::
 
 ::: en
@@ -111,10 +100,6 @@ The same piece saved as WAV, FLAC or MP3 may sound identical while differing sev
 ```image
 {"src":"assets/images/prod-audio-file-formats-en.svg","alt":"音频文件格式的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Audio File Formats: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know that bit depth and sample rate determine the data volume of a PCM file, and that bitrate is a term belonging to lossy coding. You need not memorise every container field, but you should separate container from codec. By the end you should be able to: state the essential difference among uncompressed, lossless and lossy; choose a format for a stated purpose; and explain why converting a lossy file to FLAC gains nothing. Revisit [[glossary:bit-depth]] and [[glossary:sample-rate]] for terminology.
 
 ## The question
 
@@ -143,12 +128,6 @@ Archive as WAV or FLAC, deliver 24-bit WAV, and upload in the platform's request
 
 The 256 kbps figure is a starting point, not a guarantee: complex material breaks down sooner than simple material at the same rate. Bitrate is not the only variable; encoder version and settings matter too. Repeated transcoding hurts because each pass applies a fresh psychoacoustic judgement and discards another layer that never returns. Archiving favours WAV or FLAC because they are either uncompressed or losslessly compressed and will still match today's bits years later; keeping only a lossy version hands the choice to the encoder of that moment.
 
-## Concrete cases
-
-pdmx-000153 is a twenty-six-minute organ toccata, and the long duration magnifies the size difference: the gap between uncompressed WAV and lossless FLAC is clearest on material like this, which makes it ideal for demonstrating format choice. It can be checked by ID in the library.
-
-groove-000000 is a thirty-seven-second drum loop, small to begin with, so format barely matters for short material — a reminder not to agonise over cache and scratch files. atepp-000195 is a four-and-a-half-minute piano piece, a typical single length where the format and bitrate trade is most representative: the difference is audible but the size stays manageable. The three cover long, short and typical durations and all come from real library entries.
-
 ## What to listen for
 
 On a twenty-six-minute organ toccata, compare uncompressed and lossless size. On a thirty-seven-second drum loop, hear how little format matters. On a four-minute piano piece, hear the trade at a typical single length. For lossy files, listen to cymbals and high overtones.
@@ -159,7 +138,7 @@ Match levels before comparing lossy files, or the louder version will be mistake
 {"type": "instrument", "gm": "Church Organ", "synth": "reed", "phrase": ["C3", "G3", "C4", "E4", "G4", "C5"], "label": "A long sustained chord", "label_en": "A long sustained chord", "hint": "同样的声音，未压缩与无损只差体积，有损则要听高频", "hint_en": "Uncompressed and lossless differ only in size, while lossy asks you to hear the top"}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

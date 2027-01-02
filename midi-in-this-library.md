@@ -21,19 +21,16 @@ instances:
 sources:
   - 本库 catalog 的字段定义与许可分档（库内文档）。
   - 本库文件的格式与事件统计，由本地 SMF 解析脚本核对，数值随文件而定
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 面对十三万个文件，怎么知道某一首里有什么？只看标题不够，得看事件与统计。本库把这件事做成了可查的字段，让每个文件既有身份，也有可核对的内容描述。
-
-## 读者前提与学习目标：是什么与为什么
-
-读者只需知道一个 SMF 里能读出轨道、通道、音符数与速度，不必熟悉数据库。这里的「是什么」指本库的呈现方式：每首曲子有一个 id、一条按来源与风格分组的路径，以及 catalog 里的一组字段；真正的内容是可解析的事件流。「为什么」要单独学，是因为标题常常来自文件名或采集源，既不能说明编制，也不能说明同一首曲子的哪个版本被引用。读完应能回答：库里的条目是什么、为什么要看字段而不只看标题、怎么听出来不同版本的差异、哪里容易错。四问答完，引用实例时就不会张冠李戴。
 
 ## 问题
 
@@ -63,15 +60,11 @@ source_level: B
 {"src":"assets/images/prod-midi-in-this-library.svg","alt":"MIDI 在本库中的样子的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for MIDI in This Library: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 先用一个 id 定位文件，把路径、来源、许可、时长与音符数抄成一行记录。再看 format 与轨数、通道数，判断它属于单轨还是多轨同步，以及通道位怎样分布。然后按需要解析某一类事件：想看通道分配就抽状态字节的低四位，想看表情就抽 CC 与弯音。接着听一遍，把能听到的现象与字段逐项对应，例如「第 10 通道对应鼓」。最后写引用理由时，只写这条理由真正依赖的字段，不堆无关统计。每一步都留下可复核的记录，别人拿到同一 id 应能重复你的结论。
 
-## 具体案例
-
-库里的 oga-000297 是单轨格式 0，5 个通道、1081 个音符、57.9 秒，适合看事件怎样挤在一条轨里。groove-000007 是单轨鼓循环，210 个音符、27.6 秒，依赖第 10 通道与 GM 鼓映射，适合讲通道位与键号的关系。pdmx-000594 是格式 1，47 条轨、15 个通道、15205 个音符、487.5 秒，可以看大编制里轨与通道的比例。三者放在一起比较，就能看出「标题相似与否」和「内容结构」几乎没有关系。所有统计都以实际解析为准，这里只示范怎样选实例与怎样写理由。
-
-## 失败案例与排查
+## 常见故障定位
 
 引用出错时，按下面的现象回查，不要凭印象改正文。
 
@@ -82,10 +75,6 @@ source_level: B
 | 同一曲子被重复引用 | 没记录复用时的听点 | 正文里的选择理由 | 换一个听点或换版本 |
 | 时长与听感不符 | 把计算值当音频长度 | catalog 时长字段含义 | 改述为计算值 |
 | 许可描述越界 | 没看来源与许可字段 | catalog 的许可档位 | 优先改选 main 实例 |
-
-## 练习与验收标准：怎么听出来、哪里容易错
-
-练习从选实例开始：给一个概念，例如「一音一通道」，从库里找出能说明它的文件，写出 id 与选择理由，再让同伴按 id 复现你的结论。第二步是换版本：找到同一首曲子的两个版本，分别听鼓与贝斯，说清差异来自音源还是文件本身。验收标准写具体：能区分 id 与文件名，能说明时长是计算值，能解释为什么轨数不等于通道数。哪里容易错，就错在用标题代替字段、把统计当固定事实、把许可当音质；这三点说清，本条即达标。
 
 ## 相关条目
 
@@ -127,13 +116,9 @@ Library files are not recordings. An id is not a file name. Catalog duration is 
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "E4", "G4", "C5"], "label": "One line of events in a file", "label_en": "One line of events in a file", "hint": "听这段钢琴，再想它在库里只是一个 id 与若干事件", "hint_en": "Hear the piano and picture it as an id plus a stream of events"}
 ```
 
-## Executable steps
+## Walkthrough
 
 Locate a file by id and copy its path, source, licence, duration and note count into one record. Check format, track and channel counts to decide whether it is single-track or synchronised and how channels are distributed. Parse only the events you need: low nibbles for channel allocation, CC and bend for expression. Listen once and map each audible detail to a field, such as "channel 10 is the drums". When writing the citation, include only the fields your reason actually depends on. Keep a record another person can reproduce from the same id.
-
-## A concrete case
-
-In the library, oga-000297 is format 0 single-track with five channels, 1081 notes and 57.9 seconds — good for seeing events packed into one track. groove-000007 is a single-track drum loop with 210 notes and 27.6 seconds, depending on channel 10 and GM drum mapping, ideal for channel bits and key numbers. pdmx-000594 is format 1 with 47 tracks, 15 channels, 15205 notes and 487.5 seconds, showing the track-to-channel ratio in a large scoring. Together they show that title similarity and content structure barely relate. Verify all figures by parsing; these entries model how to choose and justify an example.
 
 ## Failure cases and checks
 
@@ -147,11 +132,11 @@ When a citation goes wrong, work back by symptom rather than rewriting from memo
 | Duration contradicts listening | Computed value read as audio length | Meaning of the duration field | Restate as computed |
 | Licence described beyond scope | Source and fields ignored | Licence tier in catalog | Prefer a main example |
 
-## Exercises and acceptance: how to hear it and where it goes wrong
+### Exercises and acceptance: how to hear it and where it goes wrong
 
 Start with selection: given a concept such as "one channel per note", find a file in the library that shows it, write the id and a reason, then ask someone else to reproduce your conclusion from the id. Next, compare versions: find two versions of one piece, listen to drums and bass in each, and say which difference comes from the source and which from the file. Acceptance is concrete: you can distinguish an id from a file name, explain duration as a computed value, and say why track count is not channel count. The places to go wrong are using titles instead of fields, statistics as fixed facts, and licence tiers as quality labels. Get those three right and this entry is learned.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:midi-protocol]], [[glossary:daw]], [[instrument:midi-controller]].
 :::

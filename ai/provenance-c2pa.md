@@ -14,13 +14,14 @@ order: 150
 links: ["[[glossary:music-copyright]]", "[[glossary:isrc]]", "[[glossary:master-rights]]"]
 instances: []
 sources: ["https://spec.c2pa.org/specifications/specifications/2.5/specs/C2PA_Specification.html", "https://spec.c2pa.org/specifications/specifications/2.3/explainer/_attachments/Explainer.pdf", "https://spec.c2pa.org/specifications/specifications/2.4/music/guidance_applying_content_credential_music_assets.html", "https://spec.c2pa.org/specifications/specifications/2.4/softbinding/Decoupled.html", "https://c2pa.org/conformance/"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "来源凭证依靠签名、清单与资产绑定关系验证，须区分来源记录和内容真实性；单纯播放音频不会验证凭证链或证明素材获合法授权。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

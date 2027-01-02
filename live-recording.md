@@ -21,19 +21,16 @@ instances:
 sources:
   - Bartlett and Bartlett, Practical Recording Techniques, remote recording chapters
   - AES Convention paper on live concert recording practice and audience miking
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 现场录音没有第二次机会，也不能把人声拆出来重录。它换来的是一次成形的呼吸、真实的房间与观众；代价是错音、串音与无法完全掌控的平衡。开演前能做的准备，比开演后的补救重要得多。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道话筒、话放、调音台与录音机在信号链里的位置，也知道监听与录音是两件事。不必有大型演出经验，但要能听出直达声与房间声的比例。读完应能做到：画出一条现场录音的信号链并说出参照轨与备份的作用；按视线、安全、直达/混响比例与扩声覆盖决定主话筒位置；遇到低频堆积、声像变宽或人声被盖住时，知道先查摆位与时间差而不是先换设备。相关术语可回查 [[glossary:room-treatment]] 与 [[glossary:monitoring]]。
 
 ## 问题
 
@@ -51,7 +48,7 @@ source_level: B
 {"src":"assets/images/prod-live-recording.svg","alt":"现场录音的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Live Recording: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先确认主、备录音机各自使用独立存储，并格式化后试录一段，确认生成的是可读文件。
 2. 画好信号链图：舞台话筒到接口箱，接口箱到监听位的话放与录音机，调音台主输出另取一路作参照。
@@ -67,12 +64,6 @@ source_level: B
 
 时间差在现场尤其容易被忽略：观众话筒离舞台远，它的信号比近讲轨晚到，混合时会产生梳状滤波。处理方向不是删掉观众轨，而是先测出延迟量并对齐，再决定混多少。峰值余量则是给不可预知的欢呼留的：观众突然鼓掌或喊叫时，余量不足就会削波，而这部分无法重录。
 
-## 具体案例
-
-mutopia-001319 提供合唱音符与连句的参照，不是现场房间声录音。它的用途是先在可控条件下熟悉「连句」的听感，再去现场判断呼吸是否被乐句结构带出来。openscore-000667 是歌声与钢琴的 MIDI 声部，不记录真实话筒串音，正好用来说明音符数据不能推断舞台上的串音状态。
-
-m21-000576 是多声部进入与停顿的参照，不用于证明现场换气。它可以拿来练习听「谁先进、谁停」，但现场换气的真实质感仍须到录音里找。三条素材都在库中有真实 ID，可按 ID 检索核对；它们提供的是音乐参照，不构成对任何现场话筒摆位或房间声的证明。
-
 ## 听什么
 
 先听掌声与房间的比例，再听人声是否被乐器盖住。对比参照轨与主话筒，注意低频是否在现场堆积、串音是否让声像变宽。
@@ -83,7 +74,7 @@ m21-000576 是多声部进入与停顿的参照，不用于证明现场换气。
 
 听音符如何组成乐句。这是合成示例，不是现场录音，不能据此判断舞台串音、观众声或话筒距离。它练的是对「连贯」的耳朵，真正的现场问题仍要用现场素材检验。听的时候把参照轨与主话筒轨反复对切，先听比例，再听时间差。
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -102,11 +93,9 @@ m21-000576 是多声部进入与停顿的参照，不用于证明现场换气。
 
 这三条误解的共同点是高估了后期能力。直录缺的是房间，后期可以补混响却补不回真实的空间响应；话筒越多，串音与相位问题越难收拾，减少轨数常常比增加轨数更有效；现场当然可以修，但修的是电平、相位与比例，不是把错音换成另一个音。
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，在排练时画一条完整信号链，标出参照轨与备份存储，请第二人按图核对设备，看能否独立复述。第二，录一段带观众席话筒的片段，故意不对齐时间差，听梳状滤波，再测出延迟量对齐重听。第三，把主话筒从观众席后排换到按视线与扩声覆盖确定的位置，比较直达与混响比例的变化。
-
-验收标准是：能说出参照轨与备份各自解决什么问题；能按视线、安全、直达/混响比例与扩声覆盖四项解释主话筒位置；遇到低频堆积、声像变宽或人声被盖住，能分别定位到摆位、时间差与扩声平衡中的某一处。做到这三点，现场录音就从「碰运气的一次过」变成了可提前布置的工序。
+[[glossary:room-treatment]]、[[glossary:monitoring]]、[[instrument:voice]]
 :::
 
 ::: en
@@ -115,10 +104,6 @@ A live recording has no second chance and no way to redo a part. What it gives b
 ```image
 {"src":"assets/images/prod-live-recording-en.svg","alt":"现场录音的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Live Recording: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know where microphones, preamps, the console and the recorder sit in a signal chain, and that monitoring and recording are separate jobs. You need not have worked a large concert, but you should be able to hear the ratio of direct to room sound. By the end you should be able to: draw a live signal chain and say what the reference track and the backup are for; place the main array by sight lines, safety, direct/reverberant balance and PA coverage; and, faced with low-end build-up, a widened image or a buried voice, check placement and timing before changing gear. Revisit [[glossary:room-treatment]] and [[glossary:monitoring]] for terminology.
 
 ## The problem
 
@@ -148,12 +133,6 @@ Place the main array for sight lines, safety, direct/reverberant balance and PA 
 
 Timing is especially easy to overlook on a live stage: an audience microphone is far from the stage, so its signal arrives later than a close track and the two comb-filter when mixed. The fix is not to delete the audience track but to measure the offset, align it, then decide how much to blend. Headroom is there for the unpredictable cheer: when the crowd suddenly applauds, insufficient margin clips, and that cannot be re-recorded.
 
-## Concrete cases
-
-mutopia-001319 supplies choral notes and connected phrasing as a reference, not a recording of live room sound. Its use is to learn what "connected" sounds like under controlled conditions before judging whether real breath follows the phrase on site. openscore-000667 holds voice-and-piano MIDI parts that record no real microphone spill, a clean illustration that note data cannot tell you anything about stage bleed.
-
-m21-000576 is a reference for multiple entries and rests, not proof of live breathing. It can train the ear for "who enters first, who stops", but the real texture of a live breath must be found in an actual recording. All three have real library IDs and can be checked by ID; they supply musical references, not evidence about any microphone placement or room sound.
-
 ## What to listen for
 
 Start with the ratio of applause to room, then hear whether the voice is covered by the band. Compare the reference with the main pair and notice whether the low end piles up and whether bleed widens the image.
@@ -164,7 +143,7 @@ Start with the ratio of applause to room, then hear whether the voice is covered
 
 Hear how notes form a phrase. This is synthesis, not a live recording, and cannot establish stage spill, audience sound or microphone distance. It trains the ear for continuity; real live problems still need live material. When listening, cut repeatedly between the reference and the mains, judging ratio first and timing second.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

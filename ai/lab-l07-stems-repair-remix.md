@@ -17,15 +17,15 @@ sources:
   - https://github.com/adefossez/demucs
   - https://ffmpeg.org/
   - https://www.reaper.fm/userguide.php
-updated: "2026-12-17"
+updated: 2027-01-02
 reviewed_on: 2026-12-17
 next_review: 2027-06-15
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 生成结果里常见的毛病不是「整首不能用」，而是「鼓不错，人声有点糊」「第 14 秒有个爆音」「贝斯太抢」。如果每次都整首重生成，既浪费时间又很难收敛。本课教你用分轨、修复与重混，把这些局部问题变成可控的后期工作。
 
 ## 学习目标
@@ -169,14 +169,13 @@ A/B 结论：
 
 返回[栏目目录](../lab-index/)；上一课：[第 6 课 · 人声与可编辑导出](../lab-l06-vocals-lyrics-editability/)。
 
-## 分轨相加的和声核对
+### 分轨相加的和声核对
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "chord", "root": "C4", "quality": "maj7", "label": "C 大七和弦", "label_en": "C major seventh chord", "hint": "浏览器合成示意；先听完整和弦，再分解检查分轨相加后内声部是否被抵消或遮蔽。", "hint_en": "Browser-synthesised illustration; hear the full chord, then arpeggiate to check whether the stem sum cancels inner voices."}
 ```
-
 :::
 
 ::: en
@@ -309,19 +308,6 @@ Licence notes: source rights, model licence, training-data notes (if any)
 - Separation does not transfer rights: separating someone else's song does not grant you rights to the original.
 - Before commercial release, check source assets, separator weight licence and platform terms; for real voices, confirm the scope of consent.
 
-## Self-check
-
-- [ ] I kept an untouched original mix and named every separated/repaired version separately;
-- [ ] I completed at least one sum/residual check, solo check and combined A/B;
-- [ ] My notes state which stems are usable and which have bleed/artefacts;
-- [ ] I repaired at least one local issue (click, timing, noise or pitch) with before/after kept;
-- [ ] I can decide repair / inpaint / regenerate by scope and did not bury structural problems under heavy processing;
-- [ ] I checked code vs weight licence differences for the separator and did not treat stems as proof of source rights.
-
-Next, bring these tracks into a DAW: alignment, editing, MIDI work and arrangement completion so generated clips become a session you can keep building and hand off.
-
-Back to [the catalogue](../lab-index/); previous: [Lesson 6 · Vocals, Lyrics and Editable Exports](../lab-l06-vocals-lyrics-editability/).
-
 ## Checking the stem sum harmonically
 
 This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
@@ -329,5 +315,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "chord", "root": "C4", "quality": "maj7", "label": "C 大七和弦", "label_en": "C major seventh chord", "hint": "浏览器合成示意；先听完整和弦，再分解检查分轨相加后内声部是否被抵消或遮蔽。", "hint_en": "Browser-synthesised illustration; hear the full chord, then arpeggiate to check whether the stem sum cancels inner voices."}
 ```
-
 :::

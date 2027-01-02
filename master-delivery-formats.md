@@ -21,19 +21,16 @@ instances:
 sources:
   - 母带交付的位深、采样率与真峰值规格——依据来自发行与母带交付惯例。
   - 元数据、命名与 DDP 的用途，对照唱片制作与发行流程整理。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 交付不是把文件拖进文件夹。格式、位深、采样率、响度与命名都会影响后面的人怎么用，也影响听众最终听到什么。一份写清楚的交付说明，往往比多导一个版本更省事。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道采样率、位深与 PCM 的基本概念，也见过 WAV 与 MP3 文件。不必熟悉发行流程的每个环节，但要能听出有损压缩后高频与尾音的变化。读完应能做到：说清制作格式与交付格式的区别；按发行方要求给出格式、采样率、位深、真峰值与命名；在导出后用转码试听确认没有削波或尾音截断。相关术语可回查 [[glossary:true-peak-limiter]] 与 [[glossary:lufs]]。
 
 ## 问题
 
@@ -51,7 +48,7 @@ source_level: B
 {"src":"assets/images/prod-master-delivery-formats.svg","alt":"母带交付格式的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Master Delivery Formats: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先向发行方索取交付规格，逐条记下格式、采样率、位深、响度目标、真峰值与命名规则。
 2. 从最终母带导出 24 bit PCM 的 WAV，采样率保持与混音一致，不做无意义的升频。
@@ -67,12 +64,6 @@ source_level: B
 
 三个版本共用同一个响度目标，是为了让对方在切换时不需要重新适应；尾音一致，是为了让试听版代表正式版。说明文件要写「做过什么」而不是「听起来如何」，因为后者不可核查。备份至少保留两份并放在不同位置，交付后才发现源文件被覆盖是最常见的后悔。
 
-## 具体案例
-
-musicnet-000265 是弗雷钢琴四重奏的弱奏与尾音，适合检查交付文件的噪声与淡出：弱奏段落能暴露低位深或编码带来的底噪，尾音则能看出淡出是否被截断。pdmx-000855 是柴可夫斯基第六的强奏段落，适合对照交付版与有损预览的峰值，听强奏处是否因真峰值不足而在转码后失真。
-
-pdmx-001623 是舒伯特《未完成》的段落转换，适合练习按发行格式导出不同版本：同一段落分别按无损与试听格式导出，比较转换处的响度与尾音是否一致。三条素材都在库中有真实 ID，可按 ID 检索核对；它们提供的是用于听音检查的素材，不是已经完成的母带文件。
-
 ## 听什么
 
 听有损版的高频是否刺，低频是否失真，尾音是否被截。下面这段钢琴可以对照无损与压缩版的起音和余韵。
@@ -83,7 +74,7 @@ pdmx-001623 是舒伯特《未完成》的段落转换，适合练习按发行�
 
 先听无损，再听压缩版，注意高频与尾音的变化。这是合成演示，没有真实的有损编码链路，练的是对比方法而不是某个编码器的评测。做真实检查时，必须用导出的无损文件与其转码版对切，并保持响度一致，否则响度差会冒充音质差。
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -100,11 +91,9 @@ pdmx-001623 是舒伯特《未完成》的段落转换，适合练习按发行�
 
 还有一种误解是认为交付只需一个「最好的」文件。实际上发行链路常需要一组文件：无损母带、平台上传版、试听版，加上说明与备份。缺了说明，对方就要猜你的处理意图；缺了备份，一次误覆盖就无法恢复。
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，取一段包含弱奏与尾音的素材，分别以 24 bit 与 16 bit 导出，在放大后比较底噪，理解位深的实际影响。第二，把一段强奏素材分别以不同真峰值余量导出并转成有损格式，听哪一份在转码后出现失真。第三，为一首曲子导出无损、上传与试听三个版本，写一份交付说明，请人按说明核对格式、采样率、位深与命名。
-
-验收标准是：能说清制作格式与交付格式的区别，以及为什么 32 bit 浮点不等于更好的交付；能按发行方规格列出格式、采样率、位深、真峰值与命名的完整清单；遇到退回、转码失真或尾音截断，能分别定位到规格不符、真峰值不足与渲染范围。做到这三点，母带交付就从「导出一个文件」变成了一份可核查的清单。
+[[glossary:true-peak-limiter]]、[[glossary:lufs]]、[[glossary:limiter]]
 :::
 
 ::: en
@@ -113,10 +102,6 @@ Delivery is not dragging a file into a folder. Format, bit depth, sample rate, l
 ```image
 {"src":"assets/images/prod-master-delivery-formats-en.svg","alt":"母带交付格式的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Master Delivery Formats: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know the basics of sample rate, bit depth and PCM, and have seen WAV and MP3 files. You need not know every step of distribution, but you should be able to hear changes in highs and tails after lossy encoding. By the end you should be able to: say how a production format differs from a delivery format; state format, sample rate, bit depth, true peak and naming according to the distributor's spec; and check a transcoded copy for clipping or a cut tail. Revisit [[glossary:true-peak-limiter]] and [[glossary:lufs]] for terminology.
 
 ## The problem
 
@@ -146,12 +131,6 @@ Confirm the distributor's requirements first. Export the lossless master, the up
 
 The three versions share one loudness target so the recipient need not readjust when switching, and matching tails make the preview represent the master. The note should say what was done rather than how it sounds, because the latter cannot be checked. Keep at least two backups in different places; discovering an overwritten source after delivery is the most common regret.
 
-## Concrete cases
-
-musicnet-000265 is Fauré's piano quartet with quiet playing and long tails, suited to checking noise and fade in a delivered file: quiet passages expose noise from low depth or encoding, and the tail shows whether the fade was cut. pdmx-000855 is a loud passage from Tchaikovsky's Sixth, suited to comparing peaks between the delivered version and a lossy preview, listening for encoding distortion when the true-peak margin is too small.
-
-pdmx-001623 is a section transition in Schubert's Unfinished, suited to practising exports at different release formats: export the same passage lossless and as a preview, then compare loudness and tails across the transition. All three have real library IDs and can be checked by ID; they supply material for listening checks, not finished master files.
-
 ## What to listen for
 
 Hear whether the lossy version hardens highs, distorts lows or cuts the tail. The piano figure below compares attack and decay.
@@ -162,7 +141,7 @@ Hear whether the lossy version hardens highs, distorts lows or cuts the tail. Th
 
 Hear lossless first, then the encoded file, watching highs and tail. This is a synthesis demo with no real lossy chain, so it trains the comparison method rather than evaluating a codec. For a real check, cut between the exported lossless file and its transcode at matched loudness, or a loudness difference will masquerade as a quality difference.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

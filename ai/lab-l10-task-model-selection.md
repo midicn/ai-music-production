@@ -18,15 +18,15 @@ sources:
   - https://github.com/ace-step/ACE-Step
   - https://github.com/multimodal-art-projection/YuE
   - https://github.com/facebookresearch/demucs
-updated: "2026-12-17"
+updated: 2027-01-02
 reviewed_on: 2026-12-17
 next_review: 2027-06-15
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 模型列表每隔几周就会变，排行榜也经常把不同任务混在一起比较：拿「30 秒器乐质感」的分数去选一首带中文人声的完整歌曲，结果通常失望。这一课不给你一张「最强模型」表，而是教你用任务反推选型，并把选型结果变成可复查的记录。
 
 > 版本与许可提醒：下面提到的模型只作为**任务类型的代表**，不是排名；同一项目的不同版本、不同权重可能有不同许可。例如 MusicGen 多个官方权重为 CC BY-NC 4.0，Stable Audio Open 1.0 使用带条件的 Stability AI Community License，ACE-Step v1 为 Apache 2.0，YuE 系不同版本/组件的代码与权重许可可能不同，Demucs 代码 MIT 但权重与训练数据说明需另行核对。使用前以官方模型卡为准。
@@ -145,14 +145,13 @@ P0（必须满足）：
 
 返回[栏目目录](../lab-index/)；上一课：[第 9 课 · 混音、母带与交付](../lab-l09-mix-master-delivery/)。
 
-## 选型小测的节奏基准
+### 选型小测的节奏基准
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "q e e q q e e q", "bpm": 100, "label": "选型测试节奏型", "label_en": "Selection-test rhythm", "hint": "浏览器合成示意；同题小测固定节奏型、速度与结尾，模型间才具可比性。", "hint_en": "Browser-synthesised illustration; fix rhythm, tempo and ending across models so the comparison is fair."}
 ```
-
 :::
 
 ::: en
@@ -262,19 +261,6 @@ Measured data still to fill:
 - **Cloud export and sublicensing**: check client redistribution, attribution/AI disclosure and free-tier commercial limits;
 - This is a selection method, not legal advice.
 
-## Self-check
-
-- [ ] I wrote P0 for my real task and eliminated at least one candidate on a hard constraint;
-- [ ] I ran 15-second same-brief trials on 2–3 candidates and recorded version, VRAM/cost and results;
-- [ ] I chose with a weighted table and wrote an actionable backup/exit plan;
-- [ ] I distinguished mixed output, dry vocal, stems and MIDI, and was not misled by demo videos;
-- [ ] I recorded code licence, weight licence and platform terms separately;
-- [ ] I know which conclusions still lack measurements and invented no comparison scores.
-
-Next, upgrade "I feel it is better" to an auditable same-brief blind test: hide brand bias, fix parameters, score and reach a credible conclusion.
-
-Back to [the catalogue](../lab-index/); previous: [Lesson 9 · Mixing, Mastering and Delivery](../lab-l09-mix-master-delivery/).
-
 ## Rhythm basis for model selection
 
 This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
@@ -282,5 +268,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "q e e q q e e q", "bpm": 100, "label": "选型测试节奏型", "label_en": "Selection-test rhythm", "hint": "浏览器合成示意；同题小测固定节奏型、速度与结尾，模型间才具可比性。", "hint_en": "Browser-synthesised illustration; fix rhythm, tempo and ending across models so the comparison is fair."}
 ```
-
 :::

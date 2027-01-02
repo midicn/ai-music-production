@@ -15,15 +15,15 @@ links: []
 sources:
   - https://ai.midicn.com/evaluation-rubric/
   - https://ai.midicn.com/delivery-qc/
-updated: "2026-12-12"
+updated: 2027-01-02
 reviewed_on: 2026-12-12
 next_review: 2027-06-10
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 上一课你把权利判断落成了合同。这一课学**怎么把成品规范地交出去**：评估候选、按清单交付、管理版本。核心观念：**交付是一份可核对的清单，不是一条 mp3**——让对方能接着做，才是交付的目的。
 
 ## 这节课你将学到
@@ -98,12 +98,9 @@ source_level: B
 ## 课程导航
 
 [← 上一课：第 14 课 · 署名、披露与合同](../course-l14-attribution-contract/) · [📋 课程目录](../course-index/) · [下一课：第 16 课 · 实战工作流（毕业项目） →](../course-l16-capstone/)
-
-
 :::
 
 ::: en
-
 The last lesson turned rights judgment into a contract. This one teaches **how to hand the product over cleanly**: evaluate candidates, deliver by checklist, manage versions. The core idea: **delivery is a checkable checklist, not an mp3** — the goal is that the receiver can keep working.
 
 ## What you will learn in this lesson
@@ -178,6 +175,4 @@ You pass if you can do three things: ① name the four evaluation axes; ② expl
 ## Course navigation
 
 [← Previous: Lesson 14 · Attribution, Disclosure and Contract](../course-l14-attribution-contract/) · [📋 Catalogue](../course-index/) · [Next: Lesson 16 · Real-World Workflow (Capstone) →](../course-l16-capstone/)
-
-
 :::

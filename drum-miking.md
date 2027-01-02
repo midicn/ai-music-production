@@ -27,18 +27,15 @@ sources:
   - Eargle, John，The Microphone Book（Focal Press）— 鼓与打击乐拾音
   - Bartlett, Bruce，Practical Recording Techniques（Focal Press）— 鼓组摆位与串音
   - Mike Senior，Recording Secrets for the Small Studio（Focal Press）— 小房间鼓录音
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-你需要一套可以正常调音的鼓、一间能容忍一定音量的房间，以及足够多的话筒架和独立轨道；不需要成套高价话筒，但要能分别独听每一支话筒，并在合听时听出相位是否抵消。读完应当会做四件事：在碰话筒之前先判断问题属于鼓、房间还是拾音链；按底鼓、军鼓、镲片、通鼓、头顶、房间的顺序逐件摆位；用独听与合听确认极性和时间关系；说清什么时候少放话筒反而更好。下面的距离都是试验起点，不是标准答案，先把这条立住，后面才不会把换话筒当成万能解。
-
 ## 先让鼓组自己成立
 
 先检查鼓的调音、响弦、硬件杂响和演奏平衡，再选择话筒。录一小段正常力度的表演，确认问题来自乐器、房间还是拾音链；不要用固定的换鼓皮或换设备顺序代替实际检查。张紧鼓皮会改变音高与衰减，松一圈可能就少了那个轰轰的尾音；响弦贴得太紧会把军鼓变成沙沙声，太松又失去响应。硬件螺丝、踏板、镲片支架在重击时都会响，这些声音一旦进话筒，后期没有任何均衡能去掉。让鼓手在录音位上以演出力度打一遍，你在房间不同位置听，先找到这套鼓本身最好听的状态，再决定话筒往哪里放。
@@ -65,19 +62,15 @@ source_level: B
 {"src":"assets/images/prod-drum-miking.svg","alt":"鼓组拾音的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Drum Kit Miking: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 把整套流程写成固定顺序。第一步，让鼓手以演出力度打一遍，你在房间里听调音、响弦和硬件杂响，先修乐器。第二步，架好底鼓与军鼓上话筒，按起点距离摆位，录四小节正常力度的鼓点。第三步，独听底鼓与军鼓，确认目标声清楚、气流和踏板噪声在可接受范围；每步只改距离或角度之一。第四步，加军鼓下、踩镲和通鼓话筒，逐支独听，把串音最大的一支找出来，调整它的位置和指向。第五步，架头顶，用卷尺确认左右高度一致，合听后再微调其中一支的高度，直到立体声居中。第六步，做极性与时间检查：先翻转可疑话筒的极性，再决定要不要移动波形，保留移动前的版本。第七步，加房间话筒，匹配电平后合听，确认低频、军鼓位置和镲片没有变坏。最后，设门限并检查弱击与镲片尾音，按实际衰减调释放，再整段回放确认节奏没有起伏。
-
-## 具体案例
-
-库里的三条鼓组素材可以用来练判断，但都不是现成的话筒对照。放克鼓组节奏那条是节奏参照，不包含近讲话筒串音或相位记录：把它当节拍素材，自己用一套鼓以同样的律动录四小节，逐条独听近点，找出哪支话筒先收到别件的声音。爵士三拍鼓型的 ride 声部那条不是镲片话筒测试：用它练"少即是多"，只用一对头顶录同一段，听 ride 的泛音是否完整、军鼓是否还在正确位置，再决定是否值得加近点。6/8 鼓型的配器那条没有近点与房间话筒的对照：拿它练房间话筒的加入时机，先在近场录好，再退到两米以外录一条房间轨，音量从低往上推，找出房间开始帮忙而不是添乱的那一点。这些参照只提供节奏与配器，不能证明你的鼓或房间有同样的问题。
 
 ## 房间话筒不是备选
 
 房间话筒的位置按房间、扩声和目标空间比例选择，不必固定在鼓手前方某个高度。加入时先匹配音量，听低频、军鼓位置和镲片是否改变；比较极性或微调时间时，保留未移动版本作为参照。把房间话筒推子从零慢慢抬起，通常先在桶状共鸣里听到底鼓的体积，再听到军鼓被拉到身后；如果在某一点低频开始糊、军鼓位置开始飘，就退回上一点。近场话筒负责精确，房间话筒负责把整套鼓放回一个空间；两者的比例决定这段录音听起来像在录音棚还是在现场。如果房间本身不好听，房间话筒只会把问题录得更清楚，这时该先处理房间或减少话筒数量。
 
-## 失败案例与排查
+## 常见故障定位
 
 下面几种情形是鼓组拾音常见的弯路。左列是你听到的现象，中列是被忽略的环节，右列是可执行的动作。
 
@@ -96,10 +89,6 @@ source_level: B
 
 爵士、复古摇滚、小房间，一支话筒或一对头顶反而更完整，鼓手自己平衡力度，录音师只负责接住。反过来，鼓皮状态差、镲片太亮、房间又小又硬，多支话筒只会把问题放大：串音更多，相位更难对，混音时每一轨都要修。先处理鼓、房间和演奏，实在不行就用采样替换，别在相位上耗一整天。判断标准是每支新增话筒是否带来了近场与房间都无法提供的信息；如果说不出它负责哪一件活，就先撤掉它。少话筒也意味着后期更少的相位与门限问题，很多时候一对头顶加一支房间，已经足够把一套调好音的鼓录得完整。
 
-## 练习与验收标准
-
-验收看动作，不看说法。第一，能说出在碰话筒之前要检查的三类问题，并举出一个具体动作。第二，能按起点距离摆好底鼓、军鼓上、头顶和房间话筒，并解释每支负责哪一件活。第三，能用独听与合听判断极性，说明为什么波形对齐不是自动步骤。第四，能设一个按实际衰减调整的门限，并解释为什么弱击与镲片尾音要分别检查。第五，能在表格的八种症状里认出至少三种，并给出对应动作。第六，能说出至少两种应当减少话筒数量的情形。六项里独立做到五项，就可以把这套流程用到自己的录音；做不到的回到对应那一节。
-
 ```audiolab
 {"type":"instrument","gm":"Melodic Tom","synth":"perc","phrase":["C2","G2","C2","D2","G2","C3"],"label":"鼓点音色参照","label_en":"Drum-hit timbre reference","hint":"合成鼓音不保留原始话筒距离或串音。实际摆位比较应录同一套鼓并保留各话筒的独立轨道。","hint_en":"Synthesized drums do not retain original mic distance or spill. Record the same kit with separate microphone tracks to compare placement."}
 ```
@@ -110,14 +99,9 @@ source_level: B
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-drum-miking-en.svg","alt":"鼓组拾音的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Drum Kit Miking: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-You need a kit that can be tuned properly, a room that tolerates some volume, and enough stands and separate tracks; a matched set of expensive microphones is not required, but you must be able to solo each microphone and hear in the sum whether phase is cancelling. By the end you should be able to decide, before touching a microphone, whether the problem lies in the kit, the room or the signal chain; place kick, snare, cymbals, toms, overheads and room in that order; check polarity and timing by soloing and summing; and say when fewer microphones are the better answer. The distances below are trial starting points, not fixed answers — fix that idea first or changing microphones will keep looking like the universal solution.
 
 ## Let the kit sound right first
 
@@ -141,19 +125,15 @@ Distances in the table are trial starting points. Moving a microphone changes wa
 
 Listen separately and together to close, overhead and room microphones, checking polarity and timing. Waveform alignment is an editing choice that may alter wanted spatial character, not an automatic requirement. With gates, check quiet hits and cymbal tails; set release for actual decay rather than a fixed millisecond value. Start with polarity: sum two microphones, and if the snare or kick gets thinner and the bass disappears, flip one and listen again. Then timing: close microphones naturally arrive before overheads, and aligning them erases that distance information; only move waveforms when spill is clearly in the way, and keep the unaligned version. Set gates to the real decay — drum heads are short, cymbals long, and no single value suits both. A gate that opens too abruptly or releases too soon cuts quiet hits and chops cymbal tails into pieces.
 
-## Executable steps
+## Walkthrough
 
 Turn the whole session into a fixed order. First, have the drummer play at performance level while you listen in the room for tuning, wires and hardware rattles, and fix the instrument. Second, set the kick and snare-top microphones at their starting distances and record four bars at normal level. Third, solo the kick and snare to confirm the wanted sound is clear and airflow and pedal noise are acceptable; change only distance or angle at each step. Fourth, add snare bottom, hi-hat and toms, solo each one in turn, find the microphone with the most spill and adjust its position and aiming. Fifth, put up the overheads, use a tape measure to match left and right height, then fine-tune one side until the stereo image is centred. Sixth, check polarity and timing: flip the suspect microphone first, then decide whether any waveform needs moving, keeping the original. Seventh, add the room microphone, match its level and listen for changes in bass, snare position and cymbals. Finally, set gates, watch for quiet hits and cymbal tails, adjust release to real decay, and play the whole section to confirm the groove stays even.
-
-## Concrete cases
-
-The three drum references in the library train judgement but are not ready-made microphone comparisons. The funk-drum rhythm reference is a groove reference without close-mic spill or phase recordings: use it as a timing source, record your own four bars with the same feel, solo each close mic in turn and find which one picks up another piece first. The jazz-triple-meter ride reference is not a cymbal-microphone test: use it to practise less-is-more, record the passage with a single overhead pair and hear whether the ride's overtones stay whole and the snare stays in place before deciding to add close mics. The 6/8 drum arrangement has no close and room microphone comparison: use it to practise when to bring in a room mic — record close first, then add a track from two metres or more, push its fader up slowly and find the point where the room helps rather than clutters. These references supply rhythm and arrangement only; they cannot prove your kit or room has the same fault.
 
 ## The room mic is not optional
 
 Choose room-microphone position for the room, PA and desired ambience rather than one prescribed location. Add it at a controlled level and listen for changes in bass, snare position and cymbals. Keep an unshifted version while comparing polarity or timing adjustments. Bring the room fader up slowly: first you hear the kick's body grow, then the snare pulled behind the kit; if the low end turns muddy at some point and the snare starts to drift, go back to the previous setting. Close microphones provide precision, the room microphone puts the kit back into a space, and their ratio decides whether the recording sounds like a studio or a live room. If the room itself is unpleasant, the room microphone only records that more clearly — treat the room or reduce the microphone count first.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 These are common detours in drum miking. The left column is what you hear, the middle the overlooked link, the right an action you can take.
 
@@ -171,10 +151,6 @@ These are common detours in drum miking. The left column is what you hear, the m
 ## When not to add mics
 
 Jazz, retro rock and small rooms often sound more complete with one mic or a single overhead pair. The drummer balances the kit and the engineer just captures it. The opposite is true when the heads are tired, the cymbals are harsh and the room is small and hard: more microphones only amplify the problem with more bleed, harder phase work and another track to fix at mixdown. Fix the kit, the room and the playing first; if that fails, replace the shells with samples rather than spending the day chasing phase. The test for each added microphone is whether it brings information the close and room sounds cannot supply. If you cannot say what job it does, take it away. Fewer microphones also mean fewer phase and gate problems later, and a good overhead pair plus one room track is often enough for a well-tuned kit.
-
-## Practice and acceptance criteria
-
-Judge actions, not claims. One: name the three categories to check before placing a microphone and give an action for each. Two: set kick, snare top, overheads and room at their starting distances and explain what job each one does. Three: judge polarity by soloing and summing and explain why waveform alignment is not automatic. Four: set a gate from real decay and explain why quiet hits and cymbal tails need separate checks. Five: recognise at least three of the eight symptoms in the table and give an action for each. Six: name at least two cases where fewer microphones are better. Manage five of the six independently and the routine is ready for your sessions; revisit the relevant section for the rest.
 
 ```audiolab
 {"type":"instrument","gm":"Melodic Tom","synth":"perc","phrase":["C2","G2","C2","D2","G2","C3"],"label":"Drum-hit timbre reference","label_en":"Drum-hit timbre reference","hint":"Synthesized drums do not retain original mic distance or spill. Record the same kit with separate microphone tracks to compare placement.","hint_en":"Synthesized drums do not retain original mic distance or spill. Record the same kit with separate microphone tracks to compare placement."}

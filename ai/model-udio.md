@@ -24,15 +24,15 @@ model_verified: "2026-11-28"
 links: ["[[instrument:voice]]", "[[glossary:timbre]]", "[[glossary:harmony]]"]
 instances: ["mutopia-000546", "groove-000005", "groove-000007", "cyberhymnal-003336"]
 sources: ["https://help.udio.com/en/articles/12683565-changes-associated-with-the-universal-music-group-umg-partnership", "https://help.udio.com/en/articles/12874375-udio-warner-music-group-wmg-partnership", "https://help.udio.com/en/articles/10715838-create-your-first-song", "https://help.udio.com/en/articles/10716221-create-a-song-with-your-own-lyrics", "https://help.udio.com/en/articles/10732667-edit-your-song-music-and-lyrics", "https://help.udio.com/en/articles/11649525-sessions-udio-s-timeline-editing-view", "https://help.udio.com/en/articles/10754328-create-music-with-your-own-audio", "https://help.udio.com/en/articles/10739134-credits-and-credit-limits", "https://help.udio.com/en/articles/10756068-model-updates", "https://help.udio.com/en/articles/10756277-udio-public-api", "https://help.udio.com/en/articles/10748731-changelog-what-s-new-with-udio", "https://www.udio.com/blog/a-new-era", "https://www.udio.com/blog/udio-warner", "https://www.udio.com/blog/introducing-v1-5", "https://www.udio.com/terms-of-service", "https://www.udio.com/privacy-policy", "官方帮助、博客、条款与隐私政策于2026-11-28核对；本次未登录账号、未生成、未下载、未测试编辑或分轨，练习为复现协议而非实测报告。"]
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Udio">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -191,7 +191,6 @@ UMG 变更帮助在 2026-02-17 列出 Standard 每月 2400、Pro 每月 6000 cre
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Udio">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>

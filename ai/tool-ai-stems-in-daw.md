@@ -23,13 +23,14 @@ instances: []
 sources:
   - https://support.apple.com/en-lamr/guide/logicpro/lgcp61bae908/12.3/mac/15.6
   - https://github.com/facebookresearch/demucs/blob/main/README.md?plain=1
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "DAW 内分轨需要实际宿主版本、硬件与分离轨结果的核对；未经分离的音乐播放无法证明串音、伪影或轨道重组后的相位关系。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -46,10 +47,7 @@ DAW 内分轨把工程里的成品拆成可单独处理的轨，先问分离痕�
 | 替换主轨 | 低 | 伪影与串音明显 |
 | 替代多轨 | 不可 | 分离只能改处理 |
 
-## 读者前提与学习目标
-前提：你有支持分轨的宿主版本、一段可合法处理的音频，以及能做单声道检查的监听。学完后你应能用原曲做 A/B；检查单声道与梳状滤波；确认素材授权边界；判断分离轨该当音色层还是主轨。宿主与 Demucs 类模型的说明按核验日核对，具体结果要在自己的机器上实测。
-
-## 可执行步骤
+## 上手操作
 1. 确认授权：别人的成品拆开后仍是别人的录音。
 2. 留原曲：工程里保留一条原曲做对照。
 3. 分离：按四轨或细分模型导出，记录模型与版本。
@@ -64,19 +62,13 @@ DAW 内分轨把工程里的成品拆成可单独处理的轨，先问分离痕�
 {"src":"assets/images/audio-task-map.svg","alt":"流程分为需求、生成、分离编辑、混音交付四段，权利核验贯穿全程，下方提示先用小样本验证再比较工具。","alt_en":"The workflow splits into brief, generation, separation and editing, mixing and delivery, with rights checks throughout and a small-sample test first.","caption":"自绘示意图：先定位任务，再比较工具。","caption_en":"Original diagram: locate the task before comparing tools.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例
-从一段参考曲里分离出鼓 loop 用于节奏替换，solo 时听到残留的人声串音；改为只取军鼓的一小节并叠回原曲 10%，伪影被掩盖。伴奏版在监听耳机上正常，手机喇叭上出现梳状滤波，于是回到分离轨调整相位后重导。
-
-## 失败案例与排查
+## 常见故障定位
 - 人声带金属味与齿音毛刺：改用独立服务，或只取局部。
 - 镲片变成沙沙噪声：降低分离强度或换模型。
 - 单声道梳状滤波：调整相位，回听手机喇叭。
 - 各轨相加还原不了原曲：相位已被打破，保留原曲对照。
 - 以为拆开就成新素材：采样仍需清权。
 - 拿分离轨当多轨改演奏：分离只能改处理，不能改演奏。
-
-## 练习与验收标准
-对一段你有权处理的音频做分轨并交付原曲对照、A/B 记录、相位与单声道检查记录、使用说明。验收标准是：授权已确认；原曲保留；伪影与串音有记录；相加后相位已检查；分离轨作为音色层使用；伴奏版在手机喇叭复核。相关条目见 [盲听测试](../blind-listening-tests/) 与 [调用成本与配额](../ai-api-cost-map/)。
 
 ## 相关条目
 
@@ -97,10 +89,7 @@ Inside the session it can split a finished song into vocals, drums, bass and oth
 | Replacing a lead part | Low | Artefacts and bleed are obvious |
 | Replacing multitrack | Impossible | Separation only changes processing |
 
-## Prerequisites and learning goals
-You need a host version that supports separation, audio you may lawfully process and monitoring that allows a mono check. By the end you should be able to A/B against the original, check mono and comb filtering, confirm the source material's rights boundary, and decide whether a stem is a texture layer or a lead. Host and Demucs-style model notes are checked on the verification date, and results must be measured on your own machine.
-
-## Executable steps
+## Walkthrough
 1. Confirm rights: separating someone else's release still leaves it their recording.
 2. Keep the original: leave one copy in the session for comparison.
 3. Separate: export four or finer stems and record the model and version.
@@ -118,7 +107,7 @@ You need a host version that supports separation, audio you may lawfully process
 ## Worked case
 A drum loop separated from a reference still carries residual vocal bleed when soloed. Only one bar of snare is kept and blended with 10% of the original, which hides the artefact. The backing track sounds fine on monitors but comb-filters on a phone speaker, so the stems are phase-adjusted and re-exported.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 - Metallic residue and harsh sibilance on vocals: use a standalone service or take only a section.
 - Cymbals turn to hiss: reduce separation strength or change model.
 - Comb filtering in mono: adjust phase and listen again on a phone speaker.
@@ -126,10 +115,7 @@ A drum loop separated from a reference still carries residual vocal bleed when s
 - Assuming a split makes new material: sampling still needs clearance.
 - Using a stem as a multitrack to change the performance: separation only changes processing.
 
-## Exercise and acceptance criteria
-Separate a piece of audio you are allowed to process and submit the original comparison, an A/B record, a phase and mono check record, and a usage note. Pass when rights were confirmed, the original was kept, artefacts and bleed were documented, phase was checked after summing, stems were used as a texture layer, and the backing track was rechecked on a phone speaker. See [blind listening tests](../blind-listening-tests/) and [API cost and quotas](../ai-api-cost-map/).
-
-## Related entries
+### Related entries
 
 See also: [[glossary:stems]], [[glossary:phase]], [[glossary:mixdown]].
 :::

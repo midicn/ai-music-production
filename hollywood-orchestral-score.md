@@ -22,15 +22,15 @@ instances:
 sources:
   - Adler, Samuel，The Study of Orchestration（W. W. Norton）— 铜管与打击乐写法章节核对，未引用
   - Kalinak, Kathryn，Film Music — A Very Short Introduction（Oxford University Press）— 好莱坞配乐风格源流核对，未引用
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="好莱坞交响配乐风格">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -107,10 +107,6 @@ source_level: B
 
 大编制不等于好配乐，室内乐编制同样能写出电影感。铜管也不是越响越壮，写得密反而糊。另一点，现代好莱坞配乐大量使用合成器与采样，交响只是外壳的一部分。
 
-## 读者前提与学习目标
-
-这一篇面向想写交响化配乐、又怕盖住对白的人。你不需要一支真乐团，只要能听出中频被填满的速度。读完应能说清风格的核心是大编制还是明确性，能定主题音区避开人声，并能在打开对白轨时判断主题是否还认得出。目标是让情绪推到对白之上，又不盖住它。
-
 ## 是什么：先划清边界
 
 好莱坞交响配乐的核心不是编制大，而是用主题、和声与配器把情绪写得明确，并在混录里给对白让路。主题通常放在高音弦乐或圆号，中频留给对白，低频交给大提琴、低音提琴与定音鼓。高潮靠铜管加厚与打击乐推进，安静段撤掉中频，只留长音与高频。边界在于是否给对白留位：大编制不等于好配乐，室内乐编制同样能写出电影感；铜管也不是越响越壮，写得密反而糊。现代配乐大量使用合成器与采样，交响只是外壳的一部分。
@@ -123,7 +119,7 @@ source_level: B
 {"src":"assets/images/prod-hollywood-orchestral-score.svg","alt":"好莱坞交响配乐风格的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for The Hollywood Orchestral Score: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先定主题音区，放在高音弦乐或圆号，避开人声最敏感的中频。
 2. 把中频留给对白，低频交给大提琴、低音提琴与定音鼓。
@@ -132,15 +128,11 @@ source_level: B
 5. 打开对白轨做判断：主题若认不出，先减配器，不加音量。
 6. 检查低频是否给爆炸与脚步留出空间，必要时收窄底鼓与低音的频带。
 
-## 具体案例
-
-设想一个揭示镜头：圆号在高音区给出主题，中频留白给对白，低音提琴与定音鼓在下方托底；铜管在揭示点加厚一层，随后退回。对照《天鹅湖》主题由双簧管交给弦乐，颜色清楚而不堆密度；《舍赫拉查德》的铜管在织体上再加一层，木管与铜管交接；《埃格蒙特》序曲从阴郁引子走到凯旋尾声，靠动态跨度而不是单纯音量。演示里铜管叠一个和弦，中频几乎立刻被填满；此时若叠上对白，空间所剩无几——这正是要提前减配器的地方。
-
 ## 怎么听出来：逐项核查
 
 听交响配乐按四遍走。第一遍只听主题：是否在避开人声的音区，换配器后还认不认得出。第二遍听中频：铜管与弦乐是否给对白留了空隙，而不是铺满。第三遍听低频：爆炸与脚步有没有空间，还是被低音填死。第四遍打开对白轨做合成听，问自己主题是否还在；若不在，回到第二遍减配器。四遍都通过，风格才成立。若只听到响度增加，说明把大编制当成了配乐的全部。
 
-## 失败案例与排查
+## 常见故障定位
 
 | 症状 | 可能原因 | 排查与补救 |
 | --- | --- | --- |
@@ -150,17 +142,12 @@ source_level: B
 | 爆炸与脚步没空间 | 低频太厚 | 收窄底鼓与低音频带 |
 | 有乐队却没电影感 | 误以为编制等于风格 | 先写明确主题与动态，再谈编制 |
 
-## 练习与验收标准
-
-写一段十六小节配乐，主题放高音区，中频留白，铜管只用两次，并做一次打开对白轨的 A/B。验收标准：主题在避开人声的音区且可辨认；中频有明确留白；铜管只出现在转折与揭示；对白轨打开后主题仍在；低频给爆炸与脚步留了空间。若某项失败，先减配器与收窄频带，再加音量。练习测的是频率与动态管理，不是编制大小。
-
 ## 相关条目
 
 进一步对照：[[instrument:french-horn]]、[[instrument:timpani]]、[[period:romantic]]、[[glossary:register]]。
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="The Hollywood Orchestral Score">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -259,19 +246,11 @@ A large orchestra covers the voice easily: when strings and brass fill the midra
 5. Judge with the dialogue track open: if the theme is lost, thin the scoring rather than raise the level.
 6. Check that explosions and footsteps have space; narrow the kick and bass band if needed.
 
-## A concrete case
-
-Imagine a reveal: the horn states the theme high, the midrange stays open for dialogue, cellos and timpani hold the bottom, and brass adds one layer at the reveal before withdrawing. Compare the Swan Lake theme passing from oboe to strings — clear colour without piled density; Scheherazade, where brass adds another layer over the texture and winds hand off to brass; the Egmont overture moving from a dark introduction to a triumphant close through dynamic span, not sheer volume. In the demo, a brass chord fills the midrange almost at once; imagine dialogue over the same spot and very little room remains. That is where scoring must be thinned in advance.
-
-```image
-{"src":"assets/images/prod-hollywood-orchestral-score-en.svg","alt":"好莱坞交响配乐风格的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for The Hollywood Orchestral Score: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## How to hear it: a checklist
 
 Four passes. Pass one, theme: is it in a register clear of the voice and recognisable after rescoring. Pass two, midrange: do strings and brass leave gaps for dialogue or fill everything. Pass three, low end: do explosions and footsteps have space or is the bass solid. Pass four, playback with dialogue open: is the theme still there; if not, go back to pass two and thin the scoring. Only when all four pass does the style work. If all you hear is increased loudness, you have mistaken orchestral size for scoring.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check and fix |
 | --- | --- | --- |
@@ -281,11 +260,11 @@ Four passes. Pass one, theme: is it in a register clear of the voice and recogni
 | No room for explosions or footsteps | Low end too thick | Narrow the kick and bass band |
 | Orchestra without cinematic feel | Size mistaken for style | Write a clear theme and dynamic span first |
 
-## Exercises and acceptance criteria
+### Exercises and acceptance criteria
 
 Write sixteen bars of scoring with the theme high, the midrange open and brass used only twice, then A/B with the dialogue track open. Acceptance criteria: the theme sits clear of the voice and stays recognisable; the midrange has deliberate gaps; brass appears only at turns and reveals; the theme survives with dialogue open; the low end leaves room for explosions and footsteps. If any item fails, thin the scoring and narrow bands before raising the level. The exercise tests frequency and dynamic management, not orchestral size.
 
-## Related entries
+### Related entries
 
 See also: [[instrument:french-horn]], [[instrument:timpani]], [[period:romantic]], [[glossary:register]].
 :::

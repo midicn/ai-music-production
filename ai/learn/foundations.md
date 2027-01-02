@@ -20,11 +20,12 @@ sources:
   - https://www.copyright.gov/ai/
 example_mode: "references"
 example_basis: "本页用可核查的能力边界判据、单变量对照记录与决策表作证据，不以曲目试听或合成器示意代替原理结论。"
-updated: "2026-11-29"
+updated: 2027-01-02
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -33,7 +34,6 @@ source_level: B
 ```image
 {"src":"assets/images/when-not-to-use-ai.svg","alt":"当精确事件控制、权利、隐私、实时稳定或真人表达优先时，应改用非 AI 路线；图下方列出五类优先条件。","alt_en":"When precise event control, rights, privacy, real-time stability or human expression take priority, switch away from AI; five priority conditions are listed below.","caption":"自绘示意图：先判断该不该用，再决定怎么用。","caption_en":"Original diagram: decide whether to use AI before deciding how.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
 
 这条路径聚焦一个方向，适合带着具体问题来查。想从零开始系统学、按四阶段走完整门课，先看 [AI 音乐课 · 从零起步](../../course-index/)，16 课覆盖入门选型、提示词控制、成品制作到权利交付，学完再回到这条路径深化。
 ## 这条路径教你什么
@@ -88,7 +88,6 @@ Most first impressions of AI music come from striking demos, so "it generated so
 ```image
 {"src":"assets/images/when-not-to-use-ai.svg","alt":"When precise event control, rights, privacy, real-time stability or human expression take priority, switch away from AI; five priority conditions are listed below.","alt_en":"When precise event control, rights, privacy, real-time stability or human expression take priority, switch away from AI; five priority conditions are listed below.","caption":"Original diagram: decide whether to use AI before deciding how.","caption_en":"Original diagram: decide whether to use AI before deciding how.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
 
 This path focuses on one direction and works best when you already have a question. To learn systematically from zero across all four stages, start with the [AI Music Course](../../course-index/) — 16 lessons from selection and prompting through production, rights and delivery — then come back here to go deeper.
 ## What this path teaches

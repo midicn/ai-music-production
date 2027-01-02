@@ -29,11 +29,12 @@ instances:
 sources:
   - https://docs.acestudio.ai/
   - https://docs.acestudio.ai/daw-integration/ace-bridge-2.md
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -43,13 +44,7 @@ source_level: B
 
 适合人声必须逐字可控的工作：中文歌的咬字、需要手绘音高曲线的长音、主唱加和声的叠录设计，以及要在 DAW 与独立应用之间来回传 MIDI 的流程。不合适的情况也要说清：只要一段带伴奏的成品歌，或只需要模仿某个具体人声，这条流程不是最短路径。三条 C1 曲目只作流程对照，不是任何模型的输出，用它们检验逐字对齐方法是否稳定。
 
-## 读者前提与学习目标
-
-前提：你能准备带歌词的单声 MIDI，知道音高与力度编辑的基本操作，并能访问当前产品文档与账号。学完后你应能做到：区分歌词与旋律两类输入；逐字检查音高、时值与辅音位置；手绘音高曲线让长音不呈直线；核对具体声音、输入材料与当前条款，而不是只看软件名称。
-
 ## 喂什么，拿什么
-
-声乐流程以歌词和旋律音符为主要输入，导出前应检查音素、时值和表情。DAW 集成按当前 ACE Bridge 文档验证，不要把桥接插件等同于完整音源插件。可用声音、语言、乐器功能和输出格式应以当前产品文档及账号为准。本页把信息分三类：官方声明指当前文档与条款页写明的内容；编辑实测指在自己的宿主里实际跑通的步骤；编辑推断指基于流程经验的判断，遇到版本变化应重新核对。核验日为 2026-11-02，价格、可用声音与地区范围都可能变动。
 
 ## 图示：歌声三条路线
 
@@ -80,10 +75,6 @@ source_level: B
 
 核对所选声音的使用条款、输入素材权限，以及当前计划允许的导出和后续使用。保存软件、声音版本和当时条款记录；价格、可用声音与地区范围以当前官方页面及账号为准，不写永久承诺。替代：要开源、可自建声库，换 DiffSinger；要整首歌连伴奏一起出，换 Suno。它适合人声必须逐字可控的活。
 
-## 练习与验收标准
-
-取一条带歌词的八小节旋律，按上面流程做一次生成与编辑，交付歌词与 MIDI、逐字核对表、音高曲线修改记录、三条 C1 对照素材的检查表和一份结论。验收标准是：歌词与旋律输入分别记录；每个音节的时值、音高与辅音位置有核对记录；长音有手绘曲线且听感不直；叠和声前各声库单听通过；声明、实测与推断三类信息分开写；核验日写明；能用当前条款说明具体声音能否商用。做到这些，逐字可控才真正落在交付物上。
-
 ```audiolab
 {"type":"instrument","gm":"Synth Choir","synth":"vocal","phrase":["D4","F4","A4","G4","F4","E4","D4"],"label":"演唱旋律参照","label_en":"Vocal-melody reference","hint":"这段合成合唱不唱歌词，也未使用 ACE 声音；只听音高走向，不据此判断咬字或换气。","hint_en":"This synthetic choir sings no lyrics and uses no ACE voice; hear pitch direction without treating it as diction or breathing evidence."}
 ```
@@ -99,10 +90,6 @@ This entry focuses on ACE Studio's vocal-synthesis workflow: generating and edit
 ## The jobs it takes
 
 It suits work where every syllable must be controllable: diction in Chinese songs, long notes needing a drawn pitch curve, layered lead-and-backing harmony, and workflows moving MIDI between a DAW and a standalone app. The mismatches matter too: if you only need a finished song with backing, or want to imitate one specific person's voice, this workflow is not the shortest path. The three C1 tracks serve only as workflow comparisons and are not outputs of any model; use them to test whether your syllable-level method is stable.
-
-## Prerequisites and learning goals
-
-You need a single-line MIDI with lyrics, basic pitch and velocity editing, and access to current documentation and an account. By the end you should be able to distinguish lyrics from melody as two inputs; check pitch, timing and consonant placement syllable by syllable; draw pitch curves so long notes are not flat; and check the specific voice, input material and current terms rather than relying on the product name.
 
 ## What goes in, what comes out
 
@@ -124,7 +111,7 @@ Syllable-level alignment is the core advantage: timing, pitch and consonant plac
 | Good King Wenceslas, 32 seconds | Syllable and consonant landing | Check timing syllable by syllable; edit phonemes if needed |
 | Leoni, 31.5 seconds | Does layered harmony align | Align pitch and expression across voicebanks before combining |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - Diction is unclear: check phonemes and timing, edit consonant placement syllable by syllable, and do not hide the problem by speeding up.
 - A long note is flat: no pitch curve was drawn; add slow movement and vibrato onset per phrase.
@@ -136,10 +123,6 @@ Syllable-level alignment is the core advantage: timing, pitch and consonant plac
 ## Cost, licence, alternatives
 
 Check the selected voice's terms, input permissions and the current plan's export and subsequent-use conditions. Retain software and voice versions and the applicable terms; verify prices, available voices and regions on the current official pages and account, and make no permanent promises. Alternatives: DiffSinger for an open-source route with your own trained voicebank; Suno when you want a whole song with backing. This is the tool for work where every syllable of the vocal must be controllable.
-
-## Exercise and acceptance criteria
-
-Take an eight-bar melody with lyrics and run one generation-and-edit cycle. Submit the lyrics and MIDI, a syllable-by-syllable table, a pitch-curve edit record, a check table for the three C1 comparison tracks and a conclusion. Pass when lyrics and melody inputs are recorded separately; every syllable has timing, pitch and consonant checks; long notes have a drawn curve and do not sound flat; each voicebank passes a solo check before layering; official statements, editorial tests and editorial inference are separated; the verification date is stated; and current terms explain whether the specific voice can be used commercially. Then syllable-level control is actually present in the deliverable.
 
 ```audiolab
 {"type":"instrument","gm":"Synth Choir","synth":"vocal","phrase":["D4","F4","A4","G4","F4","E4","D4"],"label":"Vocal-melody reference","label_en":"Vocal-melody reference","hint":"This synthetic choir sings no lyrics and uses no ACE voice; hear pitch direction without treating it as diction or breathing evidence.","hint_en":"This synthetic choir sings no lyrics and uses no ACE voice; hear pitch direction without treating it as diction or breathing evidence."}

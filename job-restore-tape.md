@@ -31,15 +31,15 @@ tool_platforms: [通用]
 tool_price: 不适用
 tool_jobs: [流程]
 tool_verified: 2026-10-30
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="修复老录音">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -114,10 +114,6 @@ source_level: B
 
 避免覆盖原始转录、只留有损访问版、未记录处理步骤，或把不稳定载体反复试播。出现新伪影时退回上一版本，而不是继续叠加处理。保存载体与机器信息，才能解释数字文件代表了什么。
 
-## 读者前提与学习目标：这是什么
-
-前提：你能分辨转录母版、修复版与访问版，知道校验值与处理日志的作用。学完要能用一张存档清单把老录音做成可追溯的交付：先评估载体安全再转录，处理可回退，版本各自命名。下文的采样率、位深与频率都是起点，具体值按档案规范调整。四要素对应四件事：是什么指修复与存档的流程，为什么指载体脆弱性与可追溯性的约束，怎么听出来靠本页 audiolab，哪里容易错在末尾表里逐条排查。
-
 ## 为什么这些判据成立
 
 脆化、霉变、粘连或走带异常的磁带不应为“先留副本”而直接播放，应由熟悉该载体的人员评估；否则一次试播就可能永久损伤内容。确认可重放后，用维护良好的机器核对速度、轨宽、均衡与方位角，记录设置并完整转录，是因为这些参数决定了数字文件代表什么。处理在数字副本上进行，每一步保留可回退记录，出现新伪影时能退回上一版而不是继续叠加。去嗡前先测量稳定的电源基频与谐波，不能只按所在国家猜频率；宽带降噪一次或多次是否更好，用同一片段对照判断。不要为了补高频自动提升高频：先确认缺失信息与本来存在的音色。
@@ -126,7 +122,7 @@ source_level: B
 {"src":"assets/images/prod-job-restore-tape.svg","alt":"修复老录音的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Restoring an Old Recording: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：怎么听出来
+## 上手操作
 
 1. 先确定载体状态、录制格式与安全重放条件；不稳定载体交由熟悉该载体的人员评估。
 2. 确认可重放后，用合适且维护良好的机器核对速度、轨宽、均衡与方位角，记录设置并完整转录。
@@ -135,11 +131,7 @@ source_level: B
 5. 用同一片段对照判断一次或多次降噪；不自动提升高频，保留原始转录。
 6. 听本页 audiolab 的旋律参照：合成尾音不含磁带噪声，实际修复要留存未处理转录，并从同一录音制作处理与旁通版本。
 
-## 具体案例
-
-示例一：稳定磁带转录。起点写法是核对速度、轨宽、均衡与方位角后完整转录，保留未处理母版并记录机器设置。示例二：去嗡。起点做法是先测出稳定的电源基频与谐波，再设定去嗡范围，不按国家猜频率；对照旁通版确认音符未受损。示例三：出现金属声。起点做法是退回上一版，而不是继续叠加降噪；记录退回原因。三例的共同点是：先评估后转录，处理可回退，版本可追溯。
-
-## 失败案例与排查：哪里容易错
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查起点 |
 |---|---|---|
@@ -150,18 +142,12 @@ source_level: B
 | 高频被假造 | 自动提升高频 | 起点：区分缺失信息与本来音色 |
 | 只剩有损文件 | 覆盖原始转录 | 起点：保留未处理母版与校验值 |
 
-## 练习与验收标准
-
-练习一：为一盘磁带写出转录前的评估清单。验收：包含载体状态与重放安全两项。练习二：对同一片段做一次与多次降噪对照。验收：能说出哪一版伪影更少。练习三：为一份修复版写处理日志。验收：每步可回退，且记下机器与设置。三项全过，才说明你把老录音修复当成了一张可核查的存档清单。
-
 ## 相关条目
 
 进一步对照：[[glossary:noise-floor]]、[[glossary:sample-rate]]、[[glossary:dither]]。
 :::
 
 ::: en
-
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Restoring an Old Recording">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -241,15 +227,7 @@ Check complete transfer, channels, speed and time origin. Inspect for new metall
 
 Avoid overwriting the transfer, retaining only a lossy access file, losing processing records or repeatedly trying an unstable carrier. Revert when new artifacts appear rather than stacking more processing. Preserve carrier and machine details so the digital file can be interpreted.
 
-## Prerequisites and learning goals: what this is
-
-You can tell an unprocessed transfer from a restoration and an access copy, and you know what checksums and processing logs are for. By the end you should use one archive checklist to make an old recording traceable: assess the carrier before replay, keep processing reversible and name each version separately. Sample rates, bit depths and frequencies below are starting points; set them to the archive specification. The four signals map to four questions: what the restoration and archive path is, why carrier fragility and traceability constrain it, how to hear it in the audiolab, and where it goes wrong in the table at the end.
-
-## Why these criteria hold
-
-Brittle, mouldy, sticky or mechanically unstable tape should not be played merely to obtain a first copy; seek assessment by someone familiar with the carrier, or one trial pass can permanently damage the content. Once replay is judged safe, use a maintained machine and verify speed, track format, equalisation and azimuth, logging settings before a complete transfer, because these values determine what the digital file represents. Process copies with reversible records at every step, so a new artifact lets you return to the previous version instead of stacking more processing. Measure any stable mains fundamental and harmonics before choosing de-hum bands rather than guessing from the country. Compare one denoising pass with several on the same excerpt. Do not boost highs automatically to restore an old recording: distinguish lost information from original timbre first.
-
-## Executable steps: how to hear it
+## Walkthrough
 
 1. Determine carrier condition, recording format and safe replay conditions; refer an unstable carrier to someone familiar with it.
 2. Once replay is safe, use a suitable maintained machine and verify speed, track format, equalisation and azimuth, logging settings before a full transfer.
@@ -258,11 +236,7 @@ Brittle, mouldy, sticky or mechanically unstable tape should not be played merel
 5. Compare one denoising pass with several on the same excerpt and do not boost highs automatically; retain the raw transfer.
 6. Hear the audiolab's melodic reference: synthesized decays contain no tape noise, so preserve an unprocessed transfer and make processed and bypassed versions from the same recording.
 
-## A concrete case
-
-Case one, a stable tape transfer. Starting point: verify speed, track format, equalisation and azimuth, then transfer in full, keep the unprocessed master and log the machine settings. Case two, de-hum. Starting point: measure the stable mains fundamental and harmonics, set the de-hum bands from that rather than from the country, and compare with a bypassed version to confirm notes are intact. Case three, metallic artifacts appear. Starting point: return to the previous version instead of adding more denoising, and record why. All three share one rule: assess before transfer, keep processing reversible, and keep versions traceable.
-
-## Failure cases and troubleshooting: where it goes wrong
+## Troubleshooting
 
 | Symptom | Likely cause | First check |
 |---|---|---|

@@ -23,13 +23,14 @@ instances: []
 sources:
   - https://support.apple.com/en-ca/guide/logicpro/lgcpbf624405/mac
   - https://www.ableton.com/en/live-manual/12/
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "DAW 内置功能须分别核对伴奏生成、对齐与分轨功能的版本、输入及本地或云端边界；播放任意曲目不能证明这些功能在当前工程里可用、可逆或已获授权。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -38,10 +39,6 @@ source_level: B
 ## 问题：它到底省了什么
 
 过去做一件事要导出、打开另一个软件、再导回来，现在留在同一张工程里。省下的是往返时间，不是审美决定。一个明显的误判是把"功能存在"当成"结果可用"：建议和弦在理论上成立却常常正确而平庸，分离出来的分轨能拖进工程却未必干净。本页不把任何曲目试听当作证据，因为播放一段音乐无法说明某个按钮在当前版本、当前工程里是否可用、是否可逆。
-
-## 读者前提与学习目标
-
-前提：你能新建一条工程，导入一段音频，理解轨道、 tempo map 与旁通(A/B)的基本概念。学完后你应能做到四件事：分清每个内置功能是本地还是云端；用旁通做一次可复算的 A/B；确认处理结果是非破坏性且能回退；为关键工程保留一条不用助手的手工路径。
 
 ## 机制与边界
 
@@ -54,7 +51,7 @@ source_level: B
 | 协作者旧版打不开工具 | 依据版本依赖推断（编辑推断） | 2026-11-28 |
 | 价格、许可、处理区域 | 以厂商当前页面为准，未作永久承诺 | 2026-11-28 |
 
-## 可执行步骤
+## 上手操作
 
 1. 在帮助页查清目标功能属于本地推理还是云端上传，并记录文档版本与核验日。
 2. 复制一条轨道作为备份，确认处理结果写在新轨而非覆盖原轨。
@@ -71,22 +68,7 @@ source_level: B
 {"src":"assets/images/audio-task-map.svg","alt":"流程分为需求、生成、分离编辑、混音交付四段，权利核验贯穿全程，下方提示先用小样本验证再比较工具。","alt_en":"The workflow splits into brief, generation, separation and editing, mixing and delivery, with rights checks throughout and a small-sample test first.","caption":"自绘示意图：先定位任务，再比较工具。","caption_en":"Original diagram: locate the task before comparing tools.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例：一段现场音频对齐
-
-一条四十八秒的现场吉他音频被内置对齐功能写回 tempo map，随后做分离与粗混。处理前后各导出一次，按同一响度目标对照。
-
-| 检查点 | 处理前 | 处理后 | 判定 |
-|---|---|---|---|
-| 起点 | 0.31 秒 | 0.00 秒 | 已对齐 |
-| tempo map | 固定 120 BPM | 含三处微小变速 | 需人工确认 |
-| 分离人声轨 | 无 | 有轻微瞬态残留 | 可用但需修 |
-| 旁通 A/B | 原始 | 新轨 | 响度对齐后比较 |
-| 旧版协作者 | 可开工程 | 工具不可用 | 版本锁定成立 |
-| 手工复核 | 关掉助手 | 音乐仍成立 | 通过 |
-
-结论是对齐可用但变速标记要人工确认，且交付给旧版协作者时必须给出替代文件；分离轨作为草稿而非成品。
-
-## 失败案例与排查
+## 常见故障定位
 
 - 协作者旧版打不开工具：另存通用音频与 MIDI 副本，不把内置功能结果当唯一来源。
 - 上传功能在断网时失败：事先确认本地替代路径，不要用长文件做第一次测试。
@@ -94,10 +76,6 @@ source_level: B
 - 建议和弦正确而平庸：把助手当草稿生成器，取舍由你决定。
 - A/B 偏向更响的一版：先对齐整体响度，再听结构与时值。
 - 实时监听变卡：关闭本地推理或换到离线渲染，记录延迟变化。
-
-## 练习与验收标准
-
-选一条三十到六十秒的音频，在宿主里完成一次对齐、一次分离和一次旁通 A/B，并写清每项功能是本地还是云端。交付处理前后的工程、A/B 记录和一段无助手的手工复核结论。验收标准是：原轨未被覆盖；每项功能有核验日与来源类别；A/B 已做响度对齐；旧版协作者的替代文件已导出；分离伪影有具体处理；手工复核通过。做到这些，内置助手才是省时间的工具，而不是新的锁定点。
 
 ## 相关条目
 
@@ -111,10 +89,6 @@ Built-in AI moves chord expansion, drum replacement, audio alignment and stem se
 
 Work that once required exporting, opening another application and importing back now stays in one session. What is saved is travel time, not aesthetic decisions. A common misjudgement is treating "the feature exists" as "the result is usable": a suggested chord can be theoretically sound and still bland, and separated stems can be draggable into a session yet dirty. This page uses no track audition as evidence, because playing music cannot show whether a button works, is reversible or is authorised in the current version and current session.
 
-## Prerequisites and learning goals
-
-You need to create a session, import audio and understand tracks, tempo maps and bypass (A/B). By the end you should be able to tell local from cloud processing for each feature; run a reproducible A/B with bypass; confirm results are non-destructive and reversible; and keep a no-assistant manual path for critical sessions.
-
 ## Mechanism and boundaries
 
 Built-in features are rarely one large model. They are small tools attached to the host: chord suggestions read the session's MIDI and key, groove generation reads meter and style tags, while alignment and separation analyse audio and write tempo maps, markers or new tracks. Most operations are non-destructive, leaving the original and placing results below it. Five boundaries matter: version lock, where a session made with new tools may lose those tools on an older collaborator's host; cloud dependence, where offline work, long files or unsupported sample rates fail and material leaves the machine; degraded complex material, where dense counterpoint and free tempo leave marks; no aesthetic judgement; and local inference consuming CPU and memory while real-time monitoring adds latency.
@@ -126,7 +100,7 @@ Built-in features are rarely one large model. They are small tools attached to t
 | Older collaborator cannot open tools | Inferred from version dependency (editorial inference) | 2026-11-28 |
 | Price, licence, processing region | Per vendor's current page, no permanent promise | 2026-11-28 |
 
-## Executable steps
+## Walkthrough
 
 1. Check the help page to see whether each feature runs locally or in the cloud, recording the document version and verification date.
 2. Duplicate a track as a backup and confirm results land on a new track rather than overwriting the original.
@@ -158,7 +132,7 @@ A forty-eight-second live guitar take was aligned with a built-in feature writin
 
 Alignment is usable but the tempo shifts need human confirmation, and an older collaborator needs alternative files; the separated track is a draft, not a final.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - An older host cannot open the tools: export common audio and MIDI copies; never make built-in results the only source.
 - Upload-dependent features fail offline: confirm a local fallback in advance and avoid a long file for the first test.
@@ -167,11 +141,7 @@ Alignment is usable but the tempo shifts need human confirmation, and an older c
 - A/B favours the louder version: match integrated loudness before listening to structure and timing.
 - Real-time monitoring stutters: switch off local inference or render offline, and record the latency change.
 
-## Exercise and acceptance criteria
-
-Take a thirty-to-sixty-second audio clip, run one alignment, one separation and one bypass A/B in the host, and state whether each feature is local or cloud. Submit the before and after sessions, the A/B record and a no-assistant manual review conclusion. Pass when the original track is untouched; every feature has a verification date and source category; A/B was loudness-matched; alternative files exist for an older collaborator; separation artefacts have a concrete fix; and manual review passes. Then built-in assistants save time without becoming a new lock-in.
-
-## Related entries
+### Related entries
 
 See also: [[glossary:daw]], [[glossary:stems]], [[glossary:tempo]].
 :::

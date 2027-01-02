@@ -24,19 +24,16 @@ sources:
   - Ableton Live Reference Manual, 量化 MIDI 音符与 groove
   - Apple Logic Pro User Guide, 量化与时间校正
   - Steinberg Cubase Operation Manual, 量化面板与迭代量化
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 一段听起来不齐的钢琴，量化到十六分音符后往往不是齐了，而是死了。量化修的是时间，代价是演奏的微差，所以真正要先决定的不是强度设多少，而是哪里必须对齐、哪里必须保留。
-
-## 读者前提与学习目标：是什么与为什么
-
-读者需要知道音符有起点与终点、网格是最小时间单位、力度与时间是两类独立数据，用过任意音序器的量化面板即可。这里的「是什么」是把音符起点向网格靠拢的一种编辑，强度决定靠拢多少；「为什么」要单独讲，因为不齐有三种来源，只有一种该被对齐，其余两种要么保留要么补偿。读完应能回答：量化是什么、为什么不能一律推到网格、怎么听出来微差被抹掉、哪里容易错。四问答完，才知道什么时候不该点那个按钮。
 
 ## 先分清不齐的三种来源
 
@@ -76,15 +73,11 @@ source_level: B
 {"src":"assets/images/prod-midi-quantize-notes.svg","alt":"录制量化的取舍的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for The Cost of Quantizing: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 先复制原轨并命名，把原件静音留底。再完整听一遍，标出疑似误拖的一两个音，以及其他落点是否属于表达。然后选择网格：三连音段落用三连音网格，快速音型才用十六分，铺底用八分。接着设强度，从六十到八十的区间起步，别一上来拉满。然后确认量化作用对象是起点还是包含终点，检查踏板等控制器是否随动。处理完立即与原轨交替播放，比较句子方向与重音位置。最后保存时保留副本，别把原件覆盖掉。每一步都留下一个可回退的版本。
 
-## 具体案例
-
-库里的 atepp-000004 是斯克里亚宾《练习曲》Op.8 之十的霍洛维茨演奏，可听同一动机每次落点的差别；atepp-000005 是同一首的阿什肯纳齐版本，可对照句尾收束的时间；atepp-000006 是索科洛夫版本，同一和弦在不同演奏者手里落点不同。三份放在一起，就能看出「不齐」里有多少是表达：同一和弦在不同人手里根本不该落在同一位置。把这些版本当作听辨训练，而不是拿来做量化前后的对比素材；具体落点以实际解析为准，这里只示范怎样识别表达与误差。
-
-## 失败案例与排查
+## 常见故障定位
 
 处理完发现不对时，按现象回查，别继续叠加量化。
 
@@ -95,10 +88,6 @@ source_level: B
 | 踏板与手错开 | 控制器未随动 | CC 是否被一起处理 | 重做并勾选控制器 |
 | 音符长度变了 | 终点也被量化 | 量化对象是否含终点 | 只量化起点 |
 | 改不回原样 | 覆盖了原件 | 是否留有静音副本 | 从副本恢复 |
-
-## 练习与验收标准：怎么听出来、哪里容易错
-
-练习从听辨开始：找一段有 rubato 的录音，先不看数据，说出哪几个落点属于表达；再对照三个不同演奏者的版本，确认自己能把「表达」与「误拖」分开。第二步是操作：在副本上分别用六十分强度与一百分强度量化同一段，盲听后指出哪一份还像演奏。验收标准写具体：能说出三种不齐的来源，能解释为什么终点量化会改变长度，能说明强度区间的起点含义。哪里容易错，就错在把表达当误差、把网格当万能、把副本删掉；这三点说清，本条即达标。
 :::
 
 ::: en
@@ -146,15 +135,11 @@ A sixteenth grid over triplets moves notes to the wrong place. Full strength let
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "D4", "E4", "G4", "E4"], "label": "A motive lined up exactly", "label_en": "A motive lined up exactly", "hint": "Every note here is evenly spaced, much like a hard-quantized part; then ask where the tiny early and late notes went", "hint_en": "Every note here is evenly spaced, much like a hard-quantized part; then ask where the tiny early and late notes went"}
 ```
 
-## Executable steps
+## Walkthrough
 
 Duplicate the original track, name it, and mute the original as a backup. Listen through once and mark the one or two notes that seem dragged, noting whether other placements are expressive. Choose the grid: triplet grid for triplet passages, sixteenths only for fast figures, eighths for pads. Set strength from the sixty-to-eighty range to start; never begin at maximum. Confirm whether the operation targets starts or includes ends, and whether controllers follow. Compare the processed track against the original alternately, focusing on phrase direction and accent position. Save with the copy intact; never overwrite the original. Keep a fall-back version at each step.
 
-## A concrete case
-
-In the library, atepp-000004 is Horowitz playing Scriabin's Etude Op.8 No.10, where each return of the motive is placed differently; atepp-000005 is Ashkenazy's reading of the same piece, useful for comparing where phrases end; atepp-000006 is Sokolov's, with the same chords landing in different places. Together they show how much of "unsteadiness" is expression: the same chord should not land identically for different players. Use these as ear-training material rather than before/after quantizing examples. Verify placements by parsing; these entries only model how to separate expression from error.
-
-## Failure cases and checks
+### Failure cases and checks
 
 If the result sounds wrong, work back by symptom instead of layering more quantizing.
 
@@ -166,7 +151,7 @@ If the result sounds wrong, work back by symptom instead of layering more quanti
 | Note lengths changed | Ends were quantized | Does the target include ends | Quantize starts only |
 | Original cannot be restored | Original overwritten | Is there a muted copy | Recover from the copy |
 
-## Exercises and acceptance: how to hear it and where it goes wrong
+### Exercises and acceptance: how to hear it and where it goes wrong
 
 Start by ear: find a rubato recording and, without looking at data, name which placements are expressive; then compare three performers' versions and confirm you can separate expression from a dragged note. Next, operate: quantize one passage twice on copies at sixty and one hundred strength, then identify blind which still sounds played. Acceptance is concrete: you can name the three sources of unsteadiness, explain why end quantizing changes length, and state what the strength range starts from. The places to go wrong are treating expression as error, grids as universal, and deleting the backup. Get those three right and this entry is learned.
 :::

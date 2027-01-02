@@ -25,11 +25,12 @@ sources:
   - Dorico 官方文档的 Condensing 章节，缩编组、分裂与合并规则
   - Samuel Adler, The Study of Orchestration, W. W. Norton，木管与铜管的加倍写法
   - Elaine Gould, Behind Bars, Faber Music，总谱布局与分谱标记
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -38,10 +39,6 @@ source_level: B
 ## 缩编给谁看
 
 缩编总谱主要给指挥、作曲者与排练用：一眼看到声部关系、和声密度与进入顺序。录音与出版仍用完整总谱，每个演奏员一行，力度、换乐器与休止都写清楚。缩编是显示层，底下的分谱与源文件不动。把缩编谱发给演奏员，等于让每个人猜自己属于哪一声部。
-
-## 读者前提与学习目标
-
-开始前只要能从总谱上找到某个声部，并知道分谱是从总谱派生出来的，就够用了。不需要先学会配器，知道两支同组乐器经常共享节奏即可。读完应做到四件事：说出缩编与完整总谱各自的读者；判断哪几行可以合并、哪几行必须保持独立；解释合并后力度、换乐器与提示音符怎样处理；识别自动缩编在哪些情况下会反复分合。文中的分组与行数都是起点和示例，用来建立尺度感，不是固定做法。下面的可执行步骤、具体案例、失败排查与练习验收，是通向这些目标的具体路径。
 
 ## 哪些行能并
 
@@ -70,7 +67,7 @@ source_level: B
 {"src":"assets/images/prod-notation-condensing.svg","alt":"总谱缩编的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Condensing a Full Score: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先确认缩编的读者是谁，指挥、作曲还是排练，据此决定合并的程度。
 2. 从完整总谱里挑出节奏相同或互补的同组声部，列出可并的候选行。
@@ -91,11 +88,7 @@ source_level: B
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["G3","B3","D4","D4"],"label":"两个声部落到同一个音，缩编后只画一个音头","label_en":"Two parts land on the same pitch, drawn as one note head after condensing","hint":"听最后两个音重合，再想这一处在谱上标 a2 还是只写一个音","hint_en":"Hear the last two notes merge, then decide whether the page says a2 or just one note"}
 ```
 
-## 具体案例
-
-拿 pdmx-000007 做第一组对照：莫扎特《第四十交响曲》里长笛、双簧管、单簧管、巴松与圆号各占一轨，弦乐五部另起五行，照可执行步骤第 2 步挑出节奏一致的同组声部。第二组用 mutopia-000497，贝多芬第五第一乐章的 12 条轨按 one 到 twelve 编号，木管四支、圆号两支与弦乐五部各占一行，适合检查 1/2 与 3/4 的分组。第三组用 oga-000052，游戏配乐里四条同为 Synth Strings 2 的轨适合按功能并成两行，也最容易看出自动缩编的边界问题。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -109,16 +102,6 @@ source_level: B
 ## 容易弄错的
 
 缩编不是省纸，也不改变源文件；缩编行里的力度不能只写一份；分谱必须从缩编还原，不能把合并带进去。指挥看得清楚，不等于演奏员看得清楚。
-
-## 练习与验收标准
-
-练习一：在 pdmx-000007 上列出可并的候选行，并说明每一行丢掉了什么信息。验收标准是能指出合并的前提是节奏一致或互补，而不是乐器同组。
-
-练习二：在 mutopia-000497 上为圆号 1 到 4 设计两行缩编，写明力度与符干方向。验收标准是能说明 1/2 与 3/4 分组的理由，并让四支各自的力度可读。
-
-练习三：在 oga-000052 上比较自动缩编与手动锁定的结果。验收标准是能识别声部交叉与单边休止处的反复分合，并给出锁定方案。
-
-练习四：从一份缩编谱导出分谱并逐行核对。验收标准是确认力度、提示音符与排练号都在各自声部上，而不是留在合并行里。
 
 ## 相关条目
 
@@ -135,10 +118,6 @@ Put four horns on two staves and the conductor reads faster, while the horn play
 ## Who reads it
 
 A condensed score serves the conductor, the composer and the rehearsal: voice leading, harmonic density and the order of entries at a glance. Recording and publication keep the full score, one staff per player, with dynamics, instrument changes and rests spelled out. Condensing is a view; the parts and the source file stay untouched. Hand a condensed score to a player and you ask each one to guess their own line.
-
-## Prerequisites and learning goals
-
-Before starting, it is enough to find a part in a full score and know that parts are derived from the score. You do not need orchestration first; knowing that two instruments in a section often share a rhythm is enough. By the end you should be able to do four things: say who reads a condensed score and who reads a full one; judge which staves can merge and which must stay apart; explain how dynamics, instrument changes and cues are handled after a merge; and recognise when automatic condensing keeps splitting and recombining. The groupings and staff counts here are starting points and examples for getting a sense of scale, not fixed practice. The executable steps, concrete case, troubleshooting and exercises below are the route to those goals.
 
 ## Which staves can merge
 
@@ -163,7 +142,7 @@ Dynamics on a folded staff are printed twice or written as 1. loud 2. soft. Two 
 
 Marks tell the reader how many players are on a folded staff and what each one does. Writing dynamics twice is safer than once, because each player reads their own half. Cues and rehearsal marks must follow the voice, or deleting the source leaves an empty cue. Extracting parts unfolds every fold; a merge on the condensed page must never travel into a part.
 
-## Executable steps
+## Walkthrough
 
 1. Confirm who reads the condensed score — conductor, composer or rehearsal — and decide how far to merge.
 2. From the full score, pick same-section parts with matching or interlocking rhythms and list candidate staves.
@@ -184,11 +163,7 @@ The most hidden failure is one that looks right: two staves become one, the page
 {"type": "instrument", "gm": "String Ensemble 1", "synth": "bowed", "phrase": ["G3", "B3", "D4", "D4"], "label": "Two parts settle on one pitch and share a line after condensing", "label_en": "Two parts settle on one pitch and share a line after condensing", "hint": "Hear the last two notes merge, then decide whether the page says a2 or just one note", "hint_en": "Hear the last two notes merge, then decide whether the page says a2 or just one note"}
 ```
 
-## A concrete case
-
-Use pdmx-000007 for the first comparison: in Mozart's Fortieth, flute, oboes, clarinet, bassoon and horns each have a track and the five string parts another five, so follow step 2 to pick same-section staves with matching rhythm. The second pair is mutopia-000497, whose twelve tracks in Beethoven's Fifth are named one to twelve with four winds, two horns and five strings, ideal for checking the 1/2 and 3/4 pairing. The third is oga-000052, where four tracks on the same Synth Strings 2 patch can be folded into two lines by function, and where automatic condensing shows its boundary problems most clearly. All three are in this page's instance list and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -213,7 +188,7 @@ Exercise three: compare automatic condensing with a manually locked version on o
 
 Exercise four: extract parts from a condensed score and check them staff by staff. The acceptance criterion is confirming dynamics, cues and rehearsal marks sit on each voice, not on the merged staff.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:full-score]], [[glossary:short-score]], [[glossary:doubling]], [[glossary:part]], [[glossary:rehearsal-mark]].
 :::

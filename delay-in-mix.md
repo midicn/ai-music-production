@@ -22,19 +22,16 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, delay and spatial effects.
   - David Gibson, The Art of Mixing, rhythmic delay placement.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 延迟一开就乱，通常不是延迟不好听，而是重复没和歌曲对齐。它是节奏工具在先、空间工具在后；重复落在主唱停顿或鼓的空隙里才有价值，落在歌词上就变成干扰。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道延迟是把信号推迟后叠加，也明白附点音符和直音符的时值差别。不必记牢某首歌的设定，但要能在节拍上听出重复落在哪里。读完应能做到：按速度选一个时值起点；用发送方式统一控制效果；通过滤波和侧链让重复退到后面。相关术语可回查 [[glossary:delay]] 与 [[glossary:reverb]]，吉他背景可回查 [[instrument:acoustic-guitar]]。
 
 ## 问题
 
@@ -52,7 +49,7 @@ source_level: B
 {"src":"assets/images/prod-delay-in-mix.svg","alt":"延迟的用法的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Using Delay in a Mix: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 确认歌曲速度，按八分附点或四分音符选一个时值作为起点。
 2. 用发送而不用插入，让多个声部共享一个延迟并统一控制。
@@ -67,12 +64,6 @@ source_level: B
 
 发送方式让多个声部共享一条延迟，反馈和滤波只调一处，也更符合空间一致性的听感。百分之十五到三十的反馈是起点，不是保证：素材和风格不同，合适的重复次数也不同。三百赫兹高通与四千赫兹低通是让重复退到后面的起点，实际边界要按素材听。侧链衰减让人声一开口重复就让路，是兼顾节奏和清晰度的常用手段。乒乓延迟个性强，只给一个元素用能避免整首歌都在左右摇摆。
 
-## 具体案例
-
-groove-000000 是放克鼓组，节奏清楚，适合判断延迟音符是否对齐：在鼓的空隙里听重复有没有落拍，可按 ID 检索核对。
-
-oga-000018 是游戏城堡段，结构清楚，重复容易听出是否落进空隙，适合检验时值选择。openscore-000018 是练声曲，长句多，适合听延迟如何补住句尾而不盖住歌词。三条素材都真实存在，分别对应节奏对齐、空隙判断和句尾补充三种典型场景；它们都不是已经做好延迟的成品，需要自己另做处理对照。
-
 ## 听什么
 
 听重复是否落在拍点上，是否盖住下一个字，句尾是否自然消失。下面四个音先听原声，再想象每次重复落在哪里。
@@ -83,7 +74,7 @@ oga-000018 是游戏城堡段，结构清楚，重复容易听出是否落进空
 {"type":"instrument","gm":"Electric Guitar (clean)","synth":"plucked","phrase":["E4","B4","G4","D5"],"label":"重复落在空隙里","label_en":"Repeats that land in the gaps","hint":"听每个音之后的空位，再想八分附点会放在哪","hint_en":"Hear the space after each note and picture where a dotted eighth would sit"}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -98,11 +89,9 @@ oga-000018 是游戏城堡段，结构清楚，重复容易听出是否落进空
 
 以为延迟可以替代混响；以为反馈越多越宽；以为人声必须加延迟。延迟的重复是离散的、可数的，混响是密集的、连续的，两者职责不同；宽度也不由反馈量决定。人声是否需要延迟取决于歌曲，不是默认选项。
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，取一段放克鼓，按速度选八分附点和四分音符各做一版，单独听重复，判断哪个落进空隙。第二，把反馈从低往高试，找出中低频开始堆积的临界点，再加高通低通听是否改善。第三，在一句人声上加入侧链衰减，比较 opening 与关闭时句尾的清晰度。
-
-验收标准是：能说清延迟与混响的分工；能用发送方式让多个声部共享一条延迟；能判断重复是否落在空隙而不抢字。做到这三点，延迟就从制造空间的模糊效果，变成了可对齐节奏、可预测落点的实用工具。
+[[glossary:delay]]、[[glossary:reverb]]、[[instrument:acoustic-guitar]]、[[period:contemporary]]
 :::
 
 ::: en
@@ -111,10 +100,6 @@ When a delay turns a mix into mush, the problem is rarely the effect itself — 
 ```image
 {"src":"assets/images/prod-delay-in-mix-en.svg","alt":"延迟的用法的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Using Delay in a Mix: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know that delay puts a signal off in time and sums it back, and that dotted and straight note values differ in length. You need not memorise a song's settings, but you should hear where repeats fall against the beat. By the end you should be able to: pick a note value from tempo as a starting point; use a send for unified control; and push repeats back with filtering and ducking. Revisit [[glossary:delay]] and [[glossary:reverb]] for terminology, and [[instrument:acoustic-guitar]] for guitar background.
 
 ## The problem
 
@@ -143,12 +128,6 @@ Use a send rather than an insert so the effect stays under one control. Choose a
 
 A send lets several parts share one delay, so feedback and filtering are adjusted once and the sense of space stays consistent. Fifteen to thirty percent feedback is a starting point, not a promise: material and style change the right number of repeats. The 300 Hz high-pass and 4 kHz low-pass are starting points for pushing repeats back; adjust by ear. Ducking makes repeats yield whenever the vocal enters, a common way to keep both rhythm and clarity. Ping-pong is distinctive, so using it on one element avoids a whole song swaying left and right.
 
-## Concrete cases
-
-groove-000000 is a funk kit with a clear rhythm, ideal for judging whether delay notes align: listen in the drum gaps for whether repeats land on the beat. It can be checked by ID.
-
-oga-000018 is a game castle section with clear structure, where repeats reveal whether they fall into the gaps, good for testing note-value choice. openscore-000018 is a vocalise with long phrases, suited to hearing how delay fills a phrase end without covering the lyric. All three are real entries covering rhythmic alignment, gap judgement and phrase-end filling; none is a finished delay product, so build the comparison yourself.
-
 ## What to listen for
 
 Hear whether repeats land on the beat, cover the next word, or let the tail disappear naturally. The four notes below are dry; hear them, then picture where each repeat falls.
@@ -159,7 +138,7 @@ Judge three things at once: whether the landing is on the beat, whether it cover
 {"type": "instrument", "gm": "Electric Guitar (clean)", "synth": "plucked", "phrase": ["E4", "B4", "G4", "D5"], "label": "Repeats that land in the gaps", "label_en": "Repeats that land in the gaps", "hint": "听每个音之后的空位，再想八分附点会放在哪", "hint_en": "Hear the space after each note and picture where a dotted eighth would sit"}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

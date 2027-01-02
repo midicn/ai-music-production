@@ -14,13 +14,14 @@ order: 135
 links: ["[[glossary:reference-track]]", "[[glossary:tempo]]", "[[glossary:texture]]"]
 instances: []
 sources: ["https://facebookresearch.github.io/audiocraft/api_docs/audiocraft/models/musicgen.html", "https://huggingface.co/docs/diffusers/en/using-diffusers/reusing_seeds"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "提示排错需固定模型、输入与可控随机条件，再逐项改变参数；单个音乐结果无法区分提示冲突、采样波动与模型能力限制。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

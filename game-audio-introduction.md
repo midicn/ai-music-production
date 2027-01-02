@@ -21,15 +21,15 @@ instances:
 sources:
   - Marks, Aaron，The Complete Guide to Game Audio（Focal Press）— 循环与状态切换章节核对，未引用
   - Collins, Karen，Game Sound（MIT Press）— 游戏音乐的历史与功能核对，未引用
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="游戏音频导论">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -106,10 +106,6 @@ source_level: B
 
 游戏音乐不是电影配乐的缩短版，它要能被切断与重组。循环也不等于简单重复，接缝处常需要单独处理。另一点，音效与音乐由同一套总线管理，响度与动态要一起规划。
 
-## 读者前提与学习目标
-
-这一篇面向刚开始做游戏音频的人。你不需要先掌握某款中间件，但要接受一个前提：音乐不是按分钟播放的成品，而是被玩家行为触发、循环、拼接的素材。读完应能画出探索、战斗、胜利、失败、菜单的状态图，能为每个状态定循环与过渡，并能用切回探索是否突兀判断过渡质量。目标是让音乐在被切断和重组时仍然成立。
-
 ## 是什么：先划清边界
 
 游戏音乐不是电影配乐的缩短版。线性配乐有确定的开头与结尾，游戏没有：同一段可能被听三十秒，也可能十分钟，玩家还会暂停、死亡、重开。常见结构是场景循环、战斗层与提示音。循环要无缝接回开头，战斗层在开战时淡入，提示音短到不打断操作。边界在于能否被切断与重组：只有完整听完才成立的段落，不属于游戏音乐。音效与音乐由同一套总线管理，响度与动态要一起规划。
@@ -122,7 +118,7 @@ source_level: B
 {"src":"assets/images/prod-game-audio-introduction.svg","alt":"游戏音频导论的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Introduction to Game Audio: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 画状态图，列出探索、战斗、胜利、失败与菜单，以及状态间的触发事件。
 2. 为每个状态定一条循环，长度取三十秒到两分钟，并标出无缝接点。
@@ -131,15 +127,11 @@ source_level: B
 5. 在中间件里按状态映射素材，把循环点与过渡参数写进工程文档。
 6. 实测各状态切换，重点听切回探索是否突兀，再回头改过渡。
 
-## 具体案例
-
-设想一个小镇场景循环：配器留出重复空间，主题动机在三十二小节后回到起点，接缝处用长音掩盖。进入战斗时，鼓与低音层淡入，节奏密度拉高，探索层退出；战斗结束切回探索，若直接跳回循环开头会突兀，应写一条两小节的过渡把动态收下来。两秒的 fanfare 要在起承转合齐全的同时短到不挡操作，铜管三音上行就是一个起点。对照《培尔·金特》式的场景分段：戏剧配乐按场次安排材料，游戏把它改成按状态取用。
-
 ## 怎么听出来：逐项核查
 
 听一段游戏音乐按四步走。第一遍听循环接缝：结尾接回开头是否无缝，有没有可察觉的跳变。第二遍听状态切换：战斗层是否淡入而非硬切，退出时是否收在强拍。第三遍听提示音：是否短到不打断操作，又听得出结束。第四遍做状态串接测试：探索到战斗到失败到重开到探索，听哪一处最突兀，把问题定位到过渡而不是循环。四步都通过，素材系统才算可用。
 
-## 失败案例与排查
+## 常见故障定位
 
 | 症状 | 可能原因 | 排查与补救 |
 | --- | --- | --- |
@@ -149,17 +141,12 @@ source_level: B
 | 战斗层硬切进来 | 未按状态淡入 | 在中间件设置淡入，写进工程文档 |
 | 状态间响度跳变 | 音乐与音效没共用总线规划 | 统一总线与响度目标，重新规划 |
 
-## 练习与验收标准
-
-为一个假想关卡画状态图，写一条三十二小节循环、两条过渡和一条两秒提示音，然后按状态串接测试。验收标准：循环接缝听不出跳变；每条过渡都收在预定位置；提示音两秒内完成且有结束感；串接测试中最突兀的一处能被定位到具体过渡。若某项失败，先改过渡再改循环。练习测的是系统思维，不是写出多好听的主题。
-
 ## 相关条目
 
 进一步对照：[[glossary:sound-design]]、[[glossary:stems]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Introduction to Game Audio">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -258,19 +245,11 @@ Player action decides when music starts and stops — that is the fundamental co
 5. Map assets by state in the middleware and record loop points and transition parameters in the project document.
 6. Test each switch in play, listening especially for an abrupt return to explore, then revise the transition.
 
-## A concrete case
-
-Imagine a town loop: the scoring leaves room for repetition and the motive returns at bar 32, with a long tone covering the seam. Entering combat fades in drums and bass, raises rhythmic density and removes the explore layer; returning should not jump straight back to the loop start, so a two-bar transition brings the level down. A two-second fanfare needs a complete arc while staying out of the player's way — a three-note brass rise is a starting point. Compare the scene-by-scene arrangement of incidental music: games turn it into assets fetched by state rather than by cue.
-
-```image
-{"src":"assets/images/prod-game-audio-introduction-en.svg","alt":"游戏音频导论的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Introduction to Game Audio: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## How to hear it: a checklist
 
 Four passes. Pass one, the loop seam: does the ending join the start without a perceptible jump. Pass two, state changes: does the combat layer fade in rather than cut, and does the exit land on a strong beat. Pass three, stings: short enough not to interrupt, yet finished. Pass four, a chained run — explore, combat, failure, restart, explore — to find the most abrupt point and locate it in the transition rather than the loop. Only when all four pass is the asset system ready.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check and fix |
 | --- | --- | --- |
@@ -280,11 +259,11 @@ Four passes. Pass one, the loop seam: does the ending join the start without a p
 | Combat layer cuts in | No state-based fade | Set a fade in the middleware and document it |
 | Loudness jumps between states | Music and effects not planned on shared buses | Unify buses and loudness targets, replan |
 
-## Exercises and acceptance criteria
+### Exercises and acceptance criteria
 
 Draw a state chart for a hypothetical level, write a 32-bar loop, two transitions and a two-second sting, then run the chained test. Acceptance criteria: the seam is inaudible; each transition lands where planned; the sting finishes within two seconds; the most abrupt point in the chain can be traced to a specific transition. If any item fails, fix the transition before the loop. The exercise tests systems thinking, not how attractive the theme sounds.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:sound-design]], [[glossary:stems]], [[instrument:drum-kit]].
 :::

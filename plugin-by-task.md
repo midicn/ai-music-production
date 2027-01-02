@@ -30,19 +30,16 @@ tool_platforms: [通用]
 tool_price: 不适用
 tool_jobs: [选型, 混音]
 tool_verified: 2026-10-30
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 插件不是越多越好。先按任务列清单：修频率、控动态、造空间、救素材。原厂能做的先用原厂，第三方只在原厂做不到的那一处补。
-
-## 读者前提与学习目标
-
-你需要一首自己混到一半的曲子、宿主自带的原厂插件，以及一副能反复听同一段的监听；不需要先买任何第三方工具，但要能指出当前最刺耳的一处问题。读完应当会做四件事：说清"任务分工"比"插件清单"先行的理由；判断某个问题是插件能解还是素材问题；用一条起点流程做完一次 A/B 并记录结论；在表格里认出囤积、订阅、格式与预设照抄这几类失败并给出动作。写到的插件名与使用顺序都是示例：先把这条立住，才不会把"装了更多"误当成"混得更好"。
 
 ## 要判断什么
 
@@ -66,13 +63,9 @@ EQ 用宿主原厂做削减，共振用 Pro-Q 的动态均衡，母带用线性�
 {"src":"assets/images/prod-plugin-by-task.svg","alt":"按任务选插件的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Choosing Plug-ins by Task: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，在 pdmx-000007 上只用原厂 EQ 做一次削减，把最浑的低频削掉，听频段是否松开；这是"原厂够不够"的基线。第二步，在同一素材上试一个动态 EQ 作为起点，只处理那个反复出现的共振，做一次 A/B，写下它解决了什么。第三步，在 openscore-000005 上用原厂压缩做控制，起点用慢启动，听人声峰值是否被收住而语气还在。第四步，在 cyberhymnal-000000 上先用一个算法混响作为起点，再换卷积，听尾音与空间的差别；只保留更贴近素材的一种。第五步，在 atepp-001116 上打开频谱显示，起点只处理最明显的一条嘶声，听是否伤到钢琴的高频。第六步，每加一个插件就做一次 A/B 并记录：解决了什么、代价是什么；记录里写不出来的，就不该买。第七步，核对每个插件的格式与授权，在宿主里试一次离线导出，确认工程不依赖联网验证。
-
-## 具体案例
-
-库里的四条都能作为核查参照，但都不是某个插件的处理结果。pdmx-000007 是编制完整的交响曲：用它练 EQ 取舍，起点只用原厂削减最浑的频段，听密度是否下降。openscore-000005 是人声随钢琴起伏、动态大的歌曲：用它练压缩，起点用慢启动，听峰值收住后语气是否还在。cyberhymnal-000000 是管风琴长音：用它练混响，起点用算法混响，再换卷积，听尾音与空间如何分不开。atepp-001116 是标注为转制的钢琴录音：用它练修复，起点只处理最明显的一条嘶声，听高频有没有被削薄。这些曲目提供可听参照，不能替你判断自己宿主里原厂插件的能力。
 
 ## 怎么听出来
 
@@ -89,7 +82,7 @@ EQ 用宿主原厂做削减，共振用 Pro-Q 的动态均衡，母带用线性�
 - 先记录"原厂做不到什么"，再打开插件商店，顺序反了就会买多。
 - 判断要不要买，看半年后那条 A/B 记录，而不是看今天的演示效果。
 
-## 失败案例与排查
+## 常见故障定位
 
 下面几种情形在插件选型里最常见。左列是遇到的现象，中列是被忽略的环节，右列是可执行的核查动作。
 
@@ -112,21 +105,14 @@ EQ 用宿主原厂做削减，共振用 Pro-Q 的动态均衡，母带用线性�
 
 先只用原厂插件做完一首，再按最痛的一处补一个。每加一个插件，做一次 A/B 并记录它解决了什么。读这里的均衡器的三种形态、压缩器的五个参数、混响的空间感三页。把这句话当成流程：记录写得出来的留下，写不出来的退回去。
 
-## 练习与验收标准
-
-验收看动作，不看说法。第一，能说出"任务分工"先于"插件清单"的理由。第二，能在原厂插件上做出一次基线处理。第三，能用一次 A/B 说明某个插件到底解决了什么。第四，能指出一次副作用并修掉。第五，能核对格式与授权并完成离线导出。第六，能在表格八种情形里认出至少三种并给出动作。六项里做到五项，就可以按任务组织自己的插件；做不到的回到对应那一节。
-
 ```audiolab
 {"type":"instrument","gm":"Cello","synth":"bowed","phrase":["C3","G3","D4","A4"],"label":"先听这段的中低频","label_en":"Hear the low mids first","hint":"听哪个音最浑，再想 EQ 要削的是音高还是共振","hint_en":"Hear which note muddies the line, then decide whether EQ should cut level or resonance"}
 ```
+
 :::
 
 ::: en
 More plug-ins is not better. List tasks first: fix frequency, control dynamics, create space, rescue material. Use the stock set where it works, and add a third-party tool only where it does not.
-
-## Prerequisites and learning goals
-
-You need a half-mixed song of your own, the stock plug-ins in your host and monitors that let you replay the same passage; you do not need to buy anything third-party first, but you must be able to point at the single most irritating problem in the mix. By the end you should be able to say why task division comes before a plug-in list; judge whether a problem belongs to a plug-in or to the source; run one starting A/B workflow and write down the conclusion; and recognise hoarding, subscriptions, formats and copied presets in the table and name an action for each. Tool names and orders below are examples. Fix that idea first or "installed more" will keep being mistaken for "mixed better".
 
 ## What you are deciding
 
@@ -146,13 +132,9 @@ Podcast dialogue: Audition for noise reduction and loudness, RX for single-event
 
 All three start with the stock set; the difference appears only where the stock set fails — single-event repair for dialogue, colour and plate for pop, convolution space and dynamic EQ for film. Write the difference down and you will know which single tool to add.
 
-## Executable steps
+## Walkthrough
 
 First, on pdmx-000007, use only the stock EQ for one cut: remove the muddiest low band and hear whether the spectrum opens; this is the baseline for "is stock enough". Second, try one dynamic EQ as a starting point on the same material, treating only the recurring resonance, run an A/B and write down what it solved. Third, on openscore-000005, control dynamics with the stock compressor at a slow attack as a starting point and hear whether peaks are caught without flattening the delivery. Fourth, on cyberhymnal-000000, start with one algorithmic reverb, then switch to convolution, and hear the difference in tail and space; keep only the one closer to the material. Fifth, open a spectral display on atepp-001116 and treat only the most obvious hiss line as a starting point, hearing whether the piano's top end suffers. Sixth, for every plug-in added, run an A/B and record what it solved and what it cost; if the record cannot be written, the plug-in should not have been bought. Seventh, check format and licence for each plug-in and do an offline export to confirm the project does not depend on online verification.
-
-## Concrete cases
-
-All four references work as checks, but none is the result of a particular plug-in. pdmx-000007 is a full symphony: use it for EQ trade-offs, starting with a stock cut on the muddiest band and hearing whether density drops. openscore-000005 is a song whose vocal rides over piano with wide dynamics: use it for compression, starting with slow attack and hearing whether the delivery survives peak control. cyberhymnal-000000 is a long organ tone: use it for reverb, starting with an algorithmic type, then switching to convolution and hearing how tail and space refuse to separate. atepp-001116 is a marked transfer recording: use it for repair, treating only the most obvious hiss line at a starting point and hearing whether the top end thins. These tracks provide playable references; they cannot tell you what the stock plug-ins in your own host can do.
 
 ## What to listen for
 
@@ -169,7 +151,7 @@ Place the check at three listening points. First the A/B: hear the same passage 
 - Write down "what the stock set cannot do" before opening the plug-in store; reverse the order and you will overbuy.
 - Decide whether to keep a plug-in by reading the A/B note six months later, not by today's demo.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 These are the detours most common in plug-in selection. The left column is what you meet, the middle the overlooked link, the right an action you can take.
 
@@ -196,11 +178,8 @@ No shopping list here — only a division of labour: use the stock EQ for cuts, 
 
 Finish one track with stock plug-ins only, then add one tool at the sorest point. With every addition, run an A/B and write down what it solved; read Three Shapes of EQ, Five Compressor Settings, and Space and Reverb alongside. Treat that sentence as a workflow: notes you can write down stay, ones you cannot go back.
 
-## Practice and acceptance criteria
-
-Judge actions, not claims. One: say why task division comes before a plug-in list. Two: make one baseline pass with stock plug-ins. Three: use one A/B to say what a plug-in actually solved. Four: point to one side effect and fix it. Five: check format and licence and complete an offline export. Six: recognise at least three of the eight situations in the table and give an action for each. Manage five of the six and your plug-ins are organised by task; revisit the relevant section for the rest.
-
 ```audiolab
 {"type":"instrument","gm":"Cello","synth":"bowed","phrase":["C3","G3","D4","A4"],"label":"先听这段的中低频","label_en":"Hear the low mids first","hint":"听哪个音最浑，再想 EQ 要削的是音高还是共振","hint_en":"Hear which note muddies the line, then decide whether EQ should cut level or resonance"}
 ```
+
 :::

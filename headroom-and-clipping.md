@@ -21,18 +21,15 @@ instances:
 sources:
   - 浮点与定点满刻度的差别，对照数字音频惯例整理。
   - 增益结构的分级做法（录音工程公开资料）。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你知道 0 dBFS 是数字满刻度，能在 DAW 里逐级提高增益并看表头，也能导出定点文件后再检查波形。不需要先研究模数转换器的电路，但要明白录音、浮点内部运算与定点输出是三个不同的位置。读完你应该能回答四件事：余量到底属于哪一级；为什么各轨峰值数字不能相加当成总线峰值；为什么浮点越零后有时还能恢复、有时不能；怎样逐级找到失真最早出现的位置。更重要的是，你要能用同一测试音或录音做一条逐级追踪的对照，并区分"更响"与"削波"。文中的余量数值与步点是起点，结论必须按实际链路验证。
-
 ## 起点：一个问题
 
 Headroom是信号离下一个环节可接受上限的余量。定点文件与转换器通常以0 dBFS为数字满刻度，浮点内部节点可以表示更大数值；因此看到表头越零时，应先判断它在哪个环节，以及是否已经发生有界削波或非线性处理。
@@ -71,21 +68,11 @@ Headroom是信号离下一个环节可接受上限的余量。定点文件与转
 {"src":"assets/images/prod-headroom-and-clipping.svg","alt":"余量与削波的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Headroom and Clipping: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，画出从录音到交付的链路，标出每一级的上限与是否含有界或非线性处理。第二步，用同一段测试音或录音，在每一级前后各录一次，记录峰值与平均电平，建立基线。第三步，按小步点提高求和增益，每步观察哪一级先越零、是否出现新谐波或平顶。第四步，在越零的那一级做旁通或隔离测试，确认失真是否由该级的有界处理造成。第五步，若失真出现在浮点节点且后续无可逆损失，降低后级增益并重新逐级测量，确认恢复。第六步，若失真出现在转换器或定点输出，降低导出电平或按规范处理，并明白丢失的波形无法找回。第七步，按交付要求检查采样峰值与真峰值，匹配响度后比较处理前后，记录参数与结论。
 
-## 具体案例
-
-库里的三条都是可渲染的素材，不含削波对照，所以要拿它们当峰值测试材料，在自己的系统里逐级提高电平。
-
-第一个场景对应鼓组那条：它适合逐点提高求和电平。做法是把鼓渲染后复制多份，每次只提高一个步点的总线增益，检查哪一级先出现平顶或新谐波；把最早出现的位置记下来，作为这条素材的起点。
-
-第二个场景对应钢琴演奏数据那条：它适合峰值测量，但它不是含观众噪声的原始现场录音，不能据此谈论现场动态。做法是把数据渲染成音频后测峰值，再提高增益看哪一级先越限；结论来自渲染后的测量，不来自素材名称。
-
-第三个场景对应渐强段那条：渐强让峰值逐步接近上限。做法是渲染后检查求和峰值，分别在浮点链与定点导出里做同一段渐强；若定点版先出现平顶，说明削波发生在写入那一步，降低导出电平再试。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 看到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -100,32 +87,15 @@ Headroom是信号离下一个环节可接受上限的余量。定点文件与转
 
 排查顺序建议固定为：链路图、逐级基线、步点提升、最早失真级、是否可逆、交付峰值、响度匹配。先找到削波发生的位置，再谈处理方式。
 
-## 练习与验收标准
-
-练习一：画出一条从录音到导出的链路，标出各级上限。验收标准是你能否说出哪一级越零后仍可能恢复，并给出理由。
-
-练习二：用同一段素材做逐级测量，找到失真最早出现的位置。验收标准是你能否指出那一级，并说明它是否含有界处理。
-
-练习三：做浮点节点降增益恢复与定点导出后降增益的两版对照。验收标准是你能否解释为什么一版可能恢复而另一版不能。
-
-练习四：在渐强段上比较采样峰值与真峰值检查。验收标准是你能否按交付要求判断哪一版需要重导，而不是只看表头颜色。
-
-完成这些后，你应该能把余量问题定位到具体一级，而不是靠加限制器碰运气。做不到时，回到逐级基线重新测一遍。
-
 ## 相关条目
 
 进一步对照：[[glossary:headroom]]、[[glossary:bit-depth]]、[[glossary:compressor]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-headroom-and-clipping-en.svg","alt":"余量与削波的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Headroom and Clipping: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-This assumes you know 0 dBFS is digital full scale, can raise gain stage by stage in your DAW and read a meter, and can export a fixed-point file and inspect its waveform. You do not need converter circuitry first, but you should understand that recording, floating-point internal processing and fixed-point output are three different places. By the end you should answer four questions: which stage headroom belongs to; why individual track peak numbers cannot be added to get a bus peak; why crossing zero in float is sometimes recoverable and sometimes not; and how to find where distortion first appears. More importantly, you should follow one test tone or recording through the chain and tell louder from clipped. The margins and step sizes here are starting points; verify conclusions against your actual chain.
 
 ## Starting point: a problem
 
@@ -155,25 +125,9 @@ Practise by walking the chain: record before and after each stage, compare peaks
 {"type":"instrument","gm":"Electric Bass (finger)","synth":"plucked","phrase":["E1","E1","G1","A1","E1","E1","D1","E1"],"label":"Bass material for a peak test","label_en":"Bass material for a peak test","hint":"Measure this phrase’s peaks in a DAW and raise gain in small steps. Check before fixed-point output rather than assuming bass must clip first.","hint_en":"Measure this phrase’s peaks in a DAW and raise gain in small steps. Check before fixed-point output rather than assuming bass must clip first."}
 ```
 
-## Easy to get wrong
-
-That any meter crossing zero means clipping; that track peaks can be added; that later compression repairs clipping; that clipping only adds dirt and never increases loudness.
-
-Taken one at a time: crossing zero first asks which stage is involved, and a float node with no bounded stage after it may still recover through gain reduction; adding peaks ignores timing and phase, so only a measured signed sum is reliable; a compressor cannot reconstruct lost samples; and clipping changes average level and harmonics as well as peaks, so it can sound louder. A further misjudgement is assuming low frequencies clip first: which stage fails depends on material and chain, so do not conclude from the fact that bass carries energy. Measure rather than guess. Separating these keeps you from adding limiters everywhere the moment a meter turns red.
-
-## Executable steps
+## Walkthrough
 
 First, draw the chain from recording to delivery, marking each stage's ceiling and whether it contains bounded or nonlinear processing. Second, using the same test tone or recording, capture before and after each stage, recording peaks and average levels as a baseline. Third, raise summing gain in small steps, watching which stage crosses zero first and whether new harmonics or flat tops appear. Fourth, at the stage that crossed zero, bypass or isolate it to confirm whether its bounded processing caused the distortion. Fifth, if distortion appeared at a float node with no later irreversible loss, lower a later gain and re-measure stage by stage to confirm recovery. Sixth, if it appeared at a converter or fixed-point output, lower export level or handle it per specification, accepting that lost waveform cannot be restored. Seventh, check sample and true peaks for delivery, compare before and after at matched loudness, and record settings and conclusions.
-
-## A concrete case
-
-The three library entries are renderable material without clipping comparisons, so use them as peak test material and raise level stage by stage on your own system.
-
-For the drum kit: it suits raising summing level a step at a time. Render the kit, make copies, raise bus gain by one step at a time and check which stage first shows flat tops or new harmonics; note the earliest position as a starting point for that material.
-
-For the piano performance data: it suits peak measurement, but it is not an original live recording with audience noise and cannot support claims about live dynamics. Render it, measure peaks and raise gain to see which stage crosses first; conclusions come from the render, not the entry's name.
-
-For the crescendo: the gradual rise pushes peaks toward the ceiling. Render and inspect summed peaks, then run the same crescendo through a float chain and a fixed-point export; if the fixed-point version flats first, clipping happened at the write stage, so lower export level and retry.
 
 ## Failure cases and checks
 

@@ -16,16 +16,15 @@ sources:
   - https://arxiv.org/abs/2306.05284
   - https://www.ableton.com/en/manual/
   - https://github.com/facebookresearch/audiocraft
-updated: "2026-12-17"
+updated: 2027-01-02
 reviewed_on: 2026-12-17
 next_review: 2027-06-15
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="第 4 课 · 把需求写成可执行 brief：曲式、段落、配器、情绪与时长">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -214,18 +213,16 @@ source_level: B
 
 返回[栏目目录](../lab-index/)；上一课：[第 3 课 · 本地与云端混合工作流](../lab-l03-hybrid-local-cloud/)。
 
-## 可执行 brief 的节奏密度
+### 可执行 brief 的节奏密度
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "q q e e q q e e", "bpm": 92, "label": "平稳转密的节奏型", "label_en": "Steady-to-dense rhythm", "hint": "浏览器合成示意；把主歌与副歌的密度差写进 brief，比只写“有起伏”更可验收。", "hint_en": "Browser-synthesised illustration; write verse/chorus density into the brief instead of vague adjectives."}
 ```
-
 :::
 
 ::: en
-
 
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Lesson 4 · Turn a Brief into an Executable Task: Form, Sections, Instrumentation, Mood and Length">
@@ -403,19 +400,6 @@ Write `BRIEF-v01.md` for your 15–60 second project:
 - One prompt for your local model and one for a cloud model, keeping hard constraints identical;
 - Three P0 criteria that can be ticked during listening review.
 
-## Self-check
-
-- [ ] I can distinguish brief and prompt in one sentence and wrote the brief first;
-- [ ] I did the duration-to-bar arithmetic and section times add up to the deliverable length;
-- [ ] My mood words map to audible arrangement/energy changes, not just adjectives;
-- [ ] I separated hard constraints from preferences and wrote at least three judgeable P0 criteria;
-- [ ] References only use authorised dimensions and do not ask to copy a living artist or specific song;
-- [ ] One brief yields local and cloud prompts without changing core constraints.
-
-Next, generate from the brief: what text-to-music, reference audio, continuation and local inpainting each solve, and the input limits of common models.
-
-Back to [the catalogue](../lab-index/); previous: [Lesson 3 · Hybrid Local and Cloud Workflows](../lab-l03-hybrid-local-cloud/).
-
 ## Rhythm density in an executable brief
 
 This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
@@ -423,5 +407,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "q q e e q q e e", "bpm": 92, "label": "平稳转密的节奏型", "label_en": "Steady-to-dense rhythm", "hint": "浏览器合成示意；把主歌与副歌的密度差写进 brief，比只写“有起伏”更可验收。", "hint_en": "Browser-synthesised illustration; write verse/chorus density into the brief instead of vague adjectives."}
 ```
-
 :::

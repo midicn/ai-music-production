@@ -21,11 +21,12 @@ instances:
 sources:
   - 配器中音区与密度的平衡原则，对照配器教材公开说明整理。
   - 乐器音量与音区的关系（管弦乐法惯例）。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -34,10 +35,6 @@ source_level: B
 排练时最常见的抱怨是"听不见某声部"。指挥的第一反应常是让那声部大声点，但这通常没用：问题往往在音区被盖住、密度不对，或两件乐器共享同一段频谱。平衡是写出来的，不是喊出来的。
 
 判断一处失衡可以按三个可核查的位点走：这条线落在哪个音区、它周围的密度有多大、它与谁共享频谱。三个位点都能在总谱上圈出来，也都能在排练里用一次只改一个变量的办法验证。喊 louder 之所以无效，是因为它不改这三个位点中的任何一个。
-
-## 读者前提与学习目标
-
-开始前只需知道每个声部在不同音区的穿透力不同，写谱时的分配会直接决定谁能被听见。不必先学完整乐器音域表，只要能分清音区、密度与音色三件事就够。读完应做到四件事：说出为什么加大力度通常解决不了平衡；画一张声部音区图；用改音区或改密度代替加音量；在极弱织体里判断每个音是否站得住。本节提到的音区是起点和示例，用来建立尺度感，不是固定边界。
 
 ## 为什么会这样
 
@@ -55,7 +52,7 @@ source_level: B
 {"src":"assets/images/prod-section-balance.svg","alt":"声部平衡的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Section Balance: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 画一张音区图，把每个声部的主要活动范围标上去。
 2. 找出重要旋律与伴奏落在同一八度的位置，列为首批处理对象。
@@ -75,18 +72,13 @@ source_level: B
 ```audiolab
 {"type":"instrument","gm":"French Horn","synth":"brass","phrase":["F3","A3","C4","F4","E4","C4","A3","F3"],"label":"圆号的中音区","label_en":"Horn in its middle register","hint":"圆号在这个音区最温暖，也最容易被弦乐盖住","hint_en":"The horn is warmest here, and also easiest for strings to cover"}
 ```
-## 具体案例
-
-本页实例给出三种平衡考验。mutopia-000498 是贝多芬第五第二乐章，主题在不同声部轮转时平衡靠音区维持，适合听每次交接是否落在空出的位置。musicnet-000090 是贝多芬第十二四重奏，四件乐器的音量差异靠写法调和，适合听四件乐器是否各有位置，而不是靠指挥喊平衡。atepp-005385 是拉威尔《绞刑架》，极弱织体里每个音都必须站得住，适合逐个数有没有多余的声部。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
 ## 常见误解
 
 以为平衡就是让每个声部一样响。实际上平衡是让每条线在它需要的位置被听见，响度只是手段之一，而且往往不是最有效的那个。
 
 另一个误解是把"听不见"归因于写得太轻。更多时候是音区被占、密度过大或音色相撞，加力度只会让整段都变响，却仍然盖不住。判断顺序应当是先画音区图，再查密度，最后才看力度标记。
 
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -97,16 +89,6 @@ source_level: B
 | 音色相近的两件乐器互相遮蔽 | 靠得太近 | 拉开距离或让其中一件简化 |
 | 弱奏段落失去张力 | 为了让每个声部都响而压满力度标记 | 减少声部数目，保留动态余量 |
 | 极弱织体里有多余的音 | 没有逐个核查每个声部 | 逐个数，删掉站不住的声部 |
-
-## 练习与验收标准
-
-练习一：在 mutopia-000498 里追主题轮转。验收标准是能说出每次交接的新声部落在哪个音区，并判断它是否空出。
-
-练习二：给一段总谱画音区图。验收标准是能标出重叠位置，并指出该先改音区还是先改密度。
-
-练习三：在 musicnet-000090 里听四件乐器是否各有位置。验收标准是能说出哪两件最接近，以及音区图上如何体现。
-
-练习四：在 atepp-005385 里逐个数极弱织体的每个音。验收标准是能指出多余的声部，并解释为什么弱奏段落里加力度无效。
 
 ## 相关条目
 
@@ -119,10 +101,6 @@ source_level: B
 The most common rehearsal complaint is that a section cannot be heard. The conductor's first instinct is to ask for more volume, which rarely works: the part is usually covered by register, by density, or by another instrument sharing its spectrum. Balance is written, not shouted.
 
 Judge an imbalance with three checkable points: which register the line sits in, how dense its surroundings are, and who shares its spectrum. All three can be circled in the score and tested in rehearsal by changing one variable at a time. Asking for more volume fails because it changes none of them.
-
-## Prerequisites and learning goals
-
-Before starting, know that each section carries different power in different registers, so allocation in the score decides who can be heard. You need no full range chart; separating register, density and timbre is enough. By the end you should be able to do four things: say why more volume usually fails; draw a register map of the sections; replace added volume with a change of register or density; and judge whether every note stands in a very quiet texture. The registers named here are starting points and examples for scale, not fixed boundaries.
 
 ## Why it happens
 
@@ -140,7 +118,7 @@ Draw a register map first and mark where each section lives. Keep important melo
 
 A register map is the first step to making the problem visible: pitch on one axis, sections on the other, each line's activity drawn on it, and overlaps are the risks. Handle register first, then density, and only then level. Changing register costs least because voice-leading can stay; changing density alters texture; adding level uses up dynamic headroom, which is especially costly in soft passages. Thinning the texture works better than asking everyone to play more softly.
 
-## Executable steps
+## Walkthrough
 
 1. Draw a register map and mark each section's main activity range.
 2. Find places where an important melody and its accompaniment share an octave and list them first.
@@ -160,18 +138,13 @@ For a theme rotation, follow the theme itself and see which section takes it and
 ```audiolab
 {"type":"instrument","gm":"French Horn","synth":"brass","phrase":["F3","A3","C4","F4","E4","C4","A3","F3"],"label":"Horn in its middle register","label_en":"Horn in its middle register","hint":"The horn is warmest here, and also easiest for strings to cover","hint_en":"The horn is warmest here, and also easiest for strings to cover"}
 ```
-## A concrete case
-
-The instances give three balance tests. mutopia-000498, the slow movement of Beethoven's Fifth, keeps balance by register as the theme rotates among sections, ideal for hearing whether each handover lands in a cleared space. musicnet-000090, Beethoven's Quartet No. 12, reconciles loudness differences through writing, suited to hearing whether four instruments each hold a place rather than relying on the conductor. atepp-005385, Ravel's Le Gibet, requires every note to stand in a very quiet texture, useful for counting whether any part is redundant. All three are listed in this page's instances and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
 ## Common misconceptions
 
 Balance is not making every section equally loud. It is making each line audible where it needs to be; loudness is only one means and often not the most effective one.
 
 Another mistake is attributing inaudibility to writing that is too soft. More often the register is occupied, the density too high or the timbres collide, and more volume only makes everything louder without uncovering the line. Check the register map first, then density, and only then the dynamic markings.
 
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -193,7 +166,7 @@ Exercise three: hear whether four instruments each hold a place in musicnet-0000
 
 Exercise four: count every note of the quiet texture in atepp-005385. The acceptance criterion is identifying a redundant part and explaining why added volume fails in soft passages.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:register]], [[glossary:dynamics]], [[glossary:timbre]].
 :::

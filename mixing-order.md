@@ -22,19 +22,16 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, mix preparation and workflow.
   - David Gibson, The Art of Mixing, building a mix from foundation upward.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 顺序是一种省力工具：它让每一步都建立在上一步已经站住的基础上。这一节把地基、主次、细节的次序讲清楚，说明为什么后一步推翻前一步时必须回头，并给出可以逐段保存版本的执行流程。
-
-## 读者前提与学习目标
-
-开始前你需要一个声部已分轨的工程、一段能代表全曲的副歌，以及愿意先清理再动手的准备。你不必先学会所有插件，但要知道推子、均衡与总线处理的大致作用。读完这一节，你应能回答四件事：顺序为什么重要、判断某一步是否成立的依据是什么、怎样从清理工程走到自动化、以及哪些看似专业的习惯其实在制造碎片。学习目标是一句可执行的规则：每一步都能在整段里站住，才进入下一步。
 
 ## 是什么：问题
 
@@ -52,7 +49,7 @@ source_level: B
 {"src":"assets/images/prod-mixing-order.svg","alt":"混音顺序的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for The Order of Mixing: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 清理工程：命名轨、删掉空轨、统一增益、标出段落。
 2. 旁通所有处理，只用推子做静态平衡，先让鼓与贝斯在整段里稳定。
@@ -60,10 +57,6 @@ source_level: B
 4. 引入主唱或主奏，确定前景，并在副歌最满处检验它是否仍在前。
 5. 处理吉他、键盘与和声，填中景并为主次让位，再加效果与加花。
 6. 做总线处理与自动化，每完成一段存一版，隔一天回听后决定下一步。
-
-## 具体案例
-
-第一个案例是 oga-000002 的游戏场景编制。它层数多，按地基到主次的顺序最容易搭起来：先把节奏与低频底定住，再放主旋律，最后加环境层与装饰层；若装饰层加入后主旋律退后，就回到装饰层处理，而不是推高主旋律。第二个案例是 musicnet-000097 的弦乐四重奏。它只有四层，顺序错了会立刻听出来：先把大提琴与中提琴的低中音区定住，再加第一、第二小提琴；若先处理小提琴，后面会反复推翻低音区的平衡。第三个案例是 openscore-000008 的人声与钢琴。两者关系清楚，适合先定主唱再铺伴奏：主唱的前景位置一旦确定，钢琴的动态与频段落点就有了参照。三个案例从多层编制、四声部室内乐到人声加钢琴，说明同一顺序在不同规模下都成立。
 
 ## 怎么听出来：听什么
 
@@ -73,7 +66,7 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C3","G3","E4","C5"],"label":"一层一层搭起来","label_en":"Built one layer at a time","hint":"听低音、和声、旋律加入的先后","hint_en":"Hear the order in which bass, harmony and melody arrive"}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 | 通过标准 |
 |---|---|---|---|
@@ -87,10 +80,6 @@ source_level: B
 
 以为存在唯一正确的顺序；以为先加均衡更专业；以为独奏好听就能拼成好混音。三条误解分别把顺序当成教条、把插件当成资历、把局部当成整体。顺序的原则是稳定者优先，具体轨序可以随作品调整；先加均衡不比先做平衡更专业，只是更早暴露问题；独奏是检查音色的工具，不是判断混音的场合。把“在整段里站住”写在工程旁，每步对照一次，能挡住这三种偏差。
 
-## 练习与验收标准
-
-练习一：取一段工程，先只做地基，再逐步加入主次与细节，每加一层都在整段里检验一次。练习二：故意先处理细节层，记录它后来被地基推翻的次数，再按正确顺序重做对比。练习三：为一段节目建立分段版本，隔一天回听并记录当天没听出的问题。验收标准是：能说出地基、主次、细节的次序及理由；能判断某一步是否在整段里站住；能描述从清理工程到自动化的完整流程；看到独奏好听就能拼成好混音的说法时，能指出检验场合的问题。四项都做到，这一节就算读完。
-
 ## 相关条目
 
 进一步对照：[[glossary:bus]]、[[glossary:automation]]、[[instrument:drum-kit]]、[[period:contemporary]]。
@@ -102,10 +91,6 @@ Order is a labour-saving tool: it lets each step stand on a foundation already s
 ```image
 {"src":"assets/images/prod-mixing-order-en.svg","alt":"混音顺序的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for The Order of Mixing: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-You need a session with separated parts, a chorus that represents the whole piece, and a willingness to clean before editing. You do not need every plug-in, but you should know roughly what faders, EQ and bus processing do. By the end you should answer four questions: why order matters, what proves a step is valid, how to move from session cleanup to automation, and which professional-looking habits actually create fragments. The goal is one usable rule: a step is complete only when it holds across a full section.
 
 ## What it is: the problem
 
@@ -128,10 +113,6 @@ Clean the session, set consistent gain and mark the sections. Build a static bal
 5. Process guitar, keys and harmony to fill the middle and yield to the hierarchy, then add effects and ornaments.
 6. Add bus processing and automation, saving a version at each stage and listening the next day before continuing.
 
-## A concrete case
-
-The first case is the game scene in oga-000002, with many layers, easiest to build in foundation-to-hierarchy order: fix rhythm and low end, place the melody, then add ambience and decoration; if the decoration pushes the melody back, work on the decoration rather than raising the melody. The second is the string quartet in musicnet-000097, with only four parts, where a wrong order is immediately audible: settle cello and viola in the low middle first, then add violins; starting with the violins means repeatedly overturning the low balance. The third is the voice and piano in openscore-000008, with a clear relationship, suited to setting the vocal before the accompaniment: once the foreground is fixed, the piano's dynamic and spectral placement has a reference. The three cases show the same order holding in a dense arrangement, a chamber group and voice with piano.
-
 ## What to listen for
 
 Hear whether the chorus enters with a natural hierarchy, whether the lead is in front from its first word, and whether the low end stays steady throughout. The four notes below arrive in order; notice which layer is established first. The chorus entry is a starting example; the real check is any section change, where layers should grow out of an existing foundation rather than appear abruptly. Low end must be judged over a full section rather than one bar; if it jumps between sections, the foundation is not done and every later processor will follow its wobble. In the four notes, notice which layer arrives first rather than the timbre of each note.
@@ -140,7 +121,7 @@ Hear whether the chorus enters with a natural hierarchy, whether the lead is in 
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C3", "G3", "E4", "C5"], "label": "Built one layer at a time", "label_en": "Built one layer at a time", "hint": "听低音、和声、旋律加入的先后", "hint_en": "Hear the order in which bass, harmony and melody arrive"}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check | Pass condition |
 |---|---|---|---|
@@ -153,10 +134,6 @@ Hear whether the chorus enters with a natural hierarchy, whether the lead is in 
 ## Common misconceptions
 
 That one correct order exists; that starting with EQ is more professional; that good solos automatically add up to a good mix. These treat order as doctrine, plug-ins as seniority and the local as the whole. The principle is that stable parts come first, while the exact track order can follow the piece; starting with EQ is not more professional than building balance, it just exposes problems earlier; solo is a tool for timbre, not a context for judging a mix. Write holds across a full section beside the session and check each step against it.
-
-## Practice and acceptance criteria
-
-Practice one: take a session, build only the foundation, then add hierarchy and detail, testing each layer in the full section. Practice two: deliberately process a detail layer first, count how many times it is later overturned, then redo in the correct order and compare. Practice three: create section versions for a programme, listen the next day and note what you missed. Acceptance: you can name the foundation, hierarchy and detail order and why; you can tell whether a step holds across a full section; you can describe the workflow from cleanup to automation; and when someone claims good solos make a good mix, you can name the problem of testing context. All four mean this section is done.
 
 ## Related entries
 

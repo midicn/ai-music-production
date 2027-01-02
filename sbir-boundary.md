@@ -24,18 +24,15 @@ sources:
   - Everest, F. Alton，Master Handbook of Acoustics（McGraw-Hill）— 扬声器边界干涉与低频抵消
   - Newell, Philip，Recording Studio Design（Focal Press）— 控制室低频与扬声器嵌入
   - Toole, Floyd，Sound Reproduction（Focal Press）— 房间边界与低频响应
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你有一对近场监听音箱，能在听音位播放一段低音，也能把音箱前后挪动十几厘米再听一次。不需要先学房间声学，但要先接受一个前提：低频在某一段塌下去，问题可能不在音箱单元，而在音箱背后的边界。读完你应该能用电波速度除以四倍距离估算第一个深谷的频率，分清后墙、侧墙、地面与台面各管哪一段，说明为什么先挪再吸最后才均衡，并能判断一个凹陷是不是边界干涉——移动音箱后谷跟着移动，才是它。你还要知道这里的低音提琴演示只提供音符素材，不能替代在真实房间里前后挪箱的对照。
-
 ## 距离决定谷的位置
 
 音箱到后墙的距离 d 带来 2d 的路径差，第一个深谷落在声速除以四倍距离处：一米约 86 Hz，半米约 172 Hz，两米约 43 Hz。近墙摆放把谷推到中低频，远处摆放把谷压到更低、更难处理的位置。墙角会叠加侧墙与地面的反射，谷不止一个。
@@ -73,7 +70,7 @@ source_level: B
 {"src":"assets/images/prod-sbir-boundary.svg","alt":"边界干涉 SBIR 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Boundary Interference (SBIR): 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 在听音位放一段低音连续下行的素材，记录哪几个音听起来明显变空。
 2. 量出音箱到后墙、侧墙、地面与台面的距离，用声速除以四倍距离估算各处第一个深谷的频率。
@@ -82,15 +79,7 @@ source_level: B
 5. 距离调不动时再考虑吸声：低频用足够厚的多孔材料或共振结构，墙角薄海绵只解决中高频。
 6. 最后用均衡压峰，不对深谷做提升；处理后在同一点复听，与处理前逐段对照。
 
-## 具体案例
-
-场景一：人声发薄、贝斯少一层。量后墙距离，若在几十厘米到一米之间，用声速除以四倍距离估算谷是否落在 86 到 286 Hz；把音箱前后挪十几厘米复听，谷移动即可确认。
-
-场景二：小房间里谷不随音箱移动。先怀疑房间模式而不是边界干涉，处理模式比挪箱更划算；同时检查听音距离是否不足一米，直射声是否占主导。
-
-场景三：中低频出现空洞，但后墙距离已经很大。改查台面，台面距离短时谷落在 215 到 430 Hz，倾斜台面往往比增加吸声更有效。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -103,23 +92,12 @@ source_level: B
 
 排查顺序是：先量距离并算谷，再移动音箱验证谷是否跟随，然后决定挪、吸还是处理模式，最后才考虑均衡。谷不跟随移动时，所有针对边界的措施都不成立，应先换方向。
 
-## 练习与验收标准
-
-练习一：量出监听音箱到后墙的距离，用声速除以四倍距离算出第一个深谷频率，并在一段低音下行素材上找出对应的音。验收标准是你的估算与实际听感落在同一频段，而不是凭感觉猜距离。
-
-练习二：把音箱前后挪动十几厘米，前后各听一次同一段低音。验收标准是你能指出哪个音变实、哪个变空，并说明谷移动是边界干涉的判据。
-
-练习三：找一处不随移动而变化的凹陷，列出至少两种非边界原因。验收标准是你能说出房间模式、分频响应或桌面反射，并说明为什么此时挪墙不是优先项。
-
-完成这三步后，遇到低频塌陷你应该先算频率、再移动验证、最后才谈处理。如果第一反应是打开均衡去提升那个凹陷，回到排查表从谷是否移动那一行重新开始。
-
 ## 相关条目
 
 进一步对照：[[glossary:comb-filtering]]、[[glossary:nearfield-monitor]]、[[glossary:room-mode]]、[[instrument:double-bass]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-sbir-boundary-en.svg","alt":"边界干涉 SBIR 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Boundary Interference (SBIR): 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -170,14 +148,6 @@ The key is repeatability: move the speaker and if the notch frequency follows, i
 5. When distance cannot change, consider absorption: use real depth or a resonant structure at low frequencies; thin corner foam only treats the upper band.
 6. Use equalisation last and only to cut peaks; never boost a notch. Relisten from the same spot and compare section by section.
 
-## A concrete case
-
-Case one: the voice sounds thin and bass loses a layer. Measure the rear-wall distance; if it sits between tens of centimetres and a metre, estimate whether the notch falls at 86 to 286 Hz, then shift the speakers ten centimetres and listen again. A travelling notch confirms the diagnosis.
-
-Case two: a small-room dip does not move with the speakers. Suspect a room mode rather than boundary interference; treating the mode beats moving the wall, and a listening distance under a metre explains why direct sound dominates.
-
-Case three: a hollow low midrange with a large rear-wall distance. Check the console instead: a short console distance puts the notch at 215 to 430 Hz, and angling the surface often beats adding absorption.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -191,7 +161,7 @@ Case three: a hollow low midrange with a large rear-wall distance. Check the con
 
 Check distances and calculate the notch first, then move the speaker to verify travel, then decide among moving, absorbing and treating modes, and only then consider EQ. When the dip does not travel, every boundary-directed measure is invalid and you should change direction.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: measure the rear-wall distance of your monitors, compute the first notch from the speed of sound divided by four times distance, and locate the matching notes in a descending bass passage. You pass when your estimate and what you hear fall in the same band rather than coming from a guess.
 
@@ -201,7 +171,7 @@ Exercise three: find a dip that does not move and list at least two non-boundary
 
 With these done, a collapsed low band should first prompt a frequency calculation, then a movement test, and only then treatment. If your first move is to open an EQ and boost the dip, return to the check table and start at the "does it travel" row.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:comb-filtering]], [[glossary:nearfield-monitor]], [[glossary:room-mode]], [[instrument:double-bass]].
 :::

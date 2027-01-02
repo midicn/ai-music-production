@@ -17,17 +17,17 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/tree/main/music-studio
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/README.md
-updated: "2026-12-31"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "检测脚本、分档、权重目录、Runner 1.0.0 与 ComfyUI 步骤依据 Studio 部署页 studio-deploy.html 与 workbench/src/app.js（2026-12-31）。"
 reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 本地部署最容易犯的错，是先下载了几十 GB 权重才发现显存不够、环境缺件、或者模型目录放错。正确顺序是：**先用只读脚本检测机器，再按档选模型，最后才安装和冒烟**。本课全程不要求你成为运维工程师，但要求你别跳过第 1 步。
 
 ```image
@@ -86,11 +86,9 @@ source_level: B
 ## 接下来
 
 没有本地显卡或想比较第三方服务，进入 [第 05 课：第三方 API](../l05-api-byok/)；已经出歌了，就跳到 [第 06 课：对比与母带](../l06-compare-and-master/)。
-
 :::
 
 ::: en
-
 The most common local-deployment mistake is downloading tens of gigabytes of weights before discovering insufficient VRAM, missing dependencies or a wrong model folder. The right order is: **read-only machine check first, choose a model by tier second, install and smoke-test last**. You do not need to become an ops engineer, but do not skip step 1.
 
 ```image
@@ -149,5 +147,4 @@ For licences and credits see [Licence and use](../../license-and-use/); for pipe
 ## Next
 
 With no local GPU or to compare providers, continue to [Lesson 05: third-party API](../l05-api-byok/); if you already have a track, jump to [Lesson 06: comparison and mastering](../l06-compare-and-master/).
-
 :::

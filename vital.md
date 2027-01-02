@@ -30,11 +30,12 @@ instances:
 sources:
   - Vital 官方产品页的振荡器、频谱变换与授权档位说明；公开资料是主要依据。
   - 波表合成与调制矩阵的常见做法——依据来自合成惯例。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -68,15 +69,7 @@ Serum 的波表编辑与预设生态更成熟；Surge XT 同样免费且偏减�
 
 先学波表位置与滤波的分工，再学频谱变换的三个轴向，最后学调制矩阵的深度控制。配合「波表合成」「软件合成器」「合成器」三篇读。
 
-## 读者前提与学习目标
-
-读前你需要知道振荡器、滤波器、LFO 与包络各管什么，也大致明白波表是什么；不清楚时先读这里的波表合成、软件合成器与合成器三篇。学完这篇，你应该能回答：什么时候 Vital 比 Serum、Surge XT 或 Pigments 更合适；怎么在一段铺底里验证频谱变换与调制深度是否合用；以及免费档与付费档在交接时怎么处理。文中数值都是起点或示例。
-
-```image
-{"src":"assets/images/prod-vital.svg","alt":"Vital（免费波表合成）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Vital (Free Wavetable Synth): 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
-## 可执行步骤
+## 上手操作
 
 1. 先确认插件格式与授权档位，Pro Tools 用户先确认 AAX 是否提供；免费档的预设要自己建。
 2. 在空工程里载一层波表，先扫波表位置，听静态谐波怎么变。
@@ -85,10 +78,6 @@ Serum 的波表编辑与预设生态更成熟；Surge XT 同样免费且偏减�
 5. 让两个频段各自扫，做会分叉的音色，别一次把所有轴都推到底。
 6. 在调制矩阵里给一个 LFO 设小深度（起点），听参数是否真的活起来。
 7. 多层微失谐时核算 CPU，老机器上把音频线程与显示线程分开看。
-
-## 具体案例
-
-用 oga-000009（游戏《海滩》场景配乐，铺底长、变化慢）检验慢速调制是否自然，别让波表漂移听出周期。用 oga-000003（游戏《背刺》配乐，紧张段落低频与高频噪声层同时存在）试两个频段各自扫，做会分叉的音色。用 groove-000000（138 BPM 放克鼓组，节奏密）验证合成贝斯只占中低频一条缝时的滤波与频谱取舍。用 groove-000010（80 BPM 放克循环，速度慢）试长音与滑音里的调制深度。四首都在实例清单里，可逐条回放复核。
 
 ## 怎么听出来：参数与听感的对应
 
@@ -100,7 +89,7 @@ Serum 的波表编辑与预设生态更成熟；Surge XT 同样免费且偏减�
 | 两频段分叉 | 音色出现分裂感 | 静音一层再比 |
 | 调制深度加大 | 参数变化过头 | 等响 A/B |
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -110,10 +99,6 @@ Serum 的波表编辑与预设生态更成熟；Surge XT 同样免费且偏减�
 | 老机器显示卡顿 | 界面动画多 | 分开看音频线程与显示线程 |
 | 采样振荡器当采样器用 | 只做单音重放 | 换真正的采样器 |
 | Pro Tools 里没插件 | 未提供 AAX | 下载前先确认格式 |
-
-## 练习与验收标准
-
-练习一：在 oga-000009 上做一层铺底，验收：慢速调制听不出机械的周期。练习二：在 oga-000003 上做两频段分叉，验收：低频与噪声层各自可辨，合起来仍有紧张感。练习三：在 groove-000000 上做一条合成贝斯，验收：中低频那条缝里贝斯清楚，不与鼓打架。三项通过，才算把免费合成器用成可用的声部。
 
 ```audiolab
 {"type":"instrument","gm":"Pad 2 (warm)","synth":"bowed","phrase":["C3","G3","D4","E4"],"label":"一层待变形的铺底","label_en":"A pad waiting to be warped","hint":"先听它的静态谐波，再想频谱拉伸后哪一段会变亮","hint_en":"Hear the static harmonics first, then imagine which region brightens when the spectrum is stretched"}
@@ -155,11 +140,7 @@ Serum has the more mature wavetable editor and preset ecosystem. Surge XT is als
 
 Learn wavetable position against filtering, then the three axes of spectral warping, then modulation depth. Read the site's pages on wavetable synthesis, software synths and the synthesizer alongside it.
 
-## Reader prerequisites and learning goals
-
-Before reading, you should know what an oscillator, a filter, an LFO and an envelope do, and roughly what a wavetable is. If not, read the site's pages on wavetable synthesis, software synths and the synthesizer first. By the end you should be able to answer: when Vital fits better than Serum, Surge XT or Pigments; how to verify spectral warping and modulation depth on one pad; and how to handle the free and paid tiers during a handover. All values are starting points or examples.
-
-## Executable steps
+## Walkthrough
 
 1. Confirm plug-in formats and the licence tier first; Pro Tools users should check whether AAX is offered, and free-tier presets must be built yourself.
 2. Load one wavetable layer in an empty session and sweep its position to hear how static harmonics change.
@@ -168,14 +149,6 @@ Before reading, you should know what an oscillator, a filter, an LFO and an enve
 5. Sweep the two bands separately for a splitting tone instead of pushing every axis at once.
 6. Give one LFO a small depth in the matrix as a starting point and listen for audible movement.
 7. Count CPU when stacking detuned layers, and on older machines judge audio threads and display threads separately.
-
-## Concrete cases
-
-Use oga-000009 (a long, slowly changing beach cue) to check whether slow modulation sounds natural rather than cyclic. Use oga-000003 (a tense game cue with low end and high noise layers together) to sweep two bands separately for a splitting tone. Use groove-000000 (a dense 138 BPM funk kit) to test the filter and spectral choices when a synth bass can only occupy one slot in the low mids. Use groove-000010 (a slower 80 BPM funk loop) to try modulation depth in long notes and slides. All four tracks are in the instance list and can be replayed.
-
-```image
-{"src":"assets/images/prod-vital-en.svg","alt":"Vital（免费波表合成）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Vital (Free Wavetable Synth): 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
 
 ## How to hear it: mapping parameters to sound
 
@@ -187,7 +160,7 @@ Use oga-000009 (a long, slowly changing beach cue) to check whether slow modulat
 | Two bands split | Tone appears to break apart | Mute one layer and compare |
 | Modulation depth raised | Parameters move too much | Compare at matched loudness |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -206,7 +179,7 @@ Exercise one: make one pad layer on oga-000009. Pass when slow modulation has no
 {"type":"instrument","gm":"Pad 2 (warm)","synth":"bowed","phrase":["C3","G3","D4","E4"],"label":"一层待变形的铺底","label_en":"A pad waiting to be warped","hint":"先听它的静态谐波，再想频谱拉伸后哪一段会变亮","hint_en":"Hear the static harmonics first, then imagine which region brightens when the spectrum is stretched"}
 ```
 
-## Related entries
+### Related entries
 
 See also: [[instrument:wavetable-synthesis]], [[instrument:software-synth]], [[glossary:synthesizer]].
 :::

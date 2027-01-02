@@ -22,21 +22,18 @@ instances:
 sources:
   - Gordon Reid, Sound On Sound Synth Secrets.
   - Udo Zölzer, DAFX.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 ## 起点：一个问题
 
 同样一条锯齿波，截止调低像蒙住，调高又刺耳；共振一加，某个音突然跳到前面。滤波器到底在做什么，为什么这两个旋钮总是一起动？
-
-## 读者前提与学习目标
-
-先接受一个事实：波形不是只能整体变响或变轻，它的各个频段可以分别被削弱。知道这一点就够入门。读完应做到四件事：说清低通允许哪部分频率通过、哪部分被滚降；区分截止的位置与共振的峰高；预判扫截止时哪一类频率先消失；在安装或调试预设时按固定顺序排查亮度问题。文中的 12 dB、24 dB 与毫秒数都是起点和示例，用来对照听感，不是永久承诺。
 
 ## 工作方式
 
@@ -50,7 +47,7 @@ source_level: B
 {"src":"assets/images/prod-filter-and-resonance.svg","alt":"滤波器与共振的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Filters and Resonance: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 用一条持续的锯齿波做素材，先听干净的原样。
 2. 接低通，把截止放在高位作为起点，共振归零。
@@ -69,11 +66,7 @@ source_level: B
 {"type":"instrument","gm":"Lead 2 (sawtooth)","synth":"bowed","phrase":["A3","C4","E4","A4"],"label":"截止与共振的两次扫动","label_en":"Two sweeps of cutoff and resonance","hint":"先听原始的亮，再想象截止降到 400 Hz；共振推高时注意某个音先跳出来，而不是整体变响","hint_en":"Hear the bright source, then imagine the cutoff at 400 Hz; as resonance rises one note jumps forward rather than the whole sound getting louder"}
 ```
 
-## 具体案例
-
-用 oga-000163 做扫动验证：锯齿主音持续音多，推高截止时谐波会一层层露出，适合听消失顺序。接着听 oga-000286，锯齿主音与两种合成贝斯同场，把共振从低位推高，比较低频共振的突出感。最后用 oga-000111，锯齿低音与音乐盒高音对照，分别改截止，确认明暗差别确实来自截止位置而不是音区本身。这三首都来自本页实例列表，可以在库里核查；这里不给任何超出听感的范围数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -87,23 +80,12 @@ source_level: B
 
 以为截止就是音量旋钮；以为共振只是「更亮」；忽略滤波器有斜率与相位，叠两层时明暗与时间对齐会一起变。
 
-## 练习与验收标准
-
-练习一：用一条锯齿波分别设在低、中、高三个截止位置，写出每个位置先失去哪类频率。验收标准是能说出空气感与中频细节的消失顺序，而不是只写「变暗」。
-
-练习二：在 oga-000286 上把共振从零推到过高，记录某个音开始突出的时刻。验收标准是能区分「某个频带突出」与「整体变响」。
-
-练习三：找两层叠起来变薄的预设，只改斜率与截止去修正。验收标准是能说明相位抵消与单纯音色调别的区别，并给出修正后的一句听感对比。
-
-练习四：固定截止位置不动，只把共振从零推到你能接受的最高点，写下某个音开始突出的位置。验收标准是能说明共振抬的是截止附近而不是整个频谱，并给出一句回听方法。
-
 ## 相关条目
 
 进一步对照：[[glossary:timbre]]、[[instrument:minimoog]]、[[instrument:moog-modular]]、[[period:modern]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-filter-and-resonance-en.svg","alt":"滤波器与共振的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Filters and Resonance: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -111,10 +93,6 @@ source_level: B
 ## Starting point: a problem
 
 The same sawtooth sounds muffled with the cutoff low and harsh with it high; add resonance and one note steps forward. Why do these two controls move together?
-
-## Prerequisites and learning goals
-
-Start from one fact: a waveform need not only get louder or softer as a whole — its frequency bands can be reduced separately. That is enough to begin. By the end you should be able to do four things: say which frequencies a low-pass passes and which it rolls off; distinguish the position of the cutoff from the height of the resonant peak; predict which kind of frequency disappears first as the cutoff sweeps; and troubleshoot brightness problems in a fixed order when installing or editing a preset. The 12 dB and 24 dB figures and the millisecond values here are starting points and examples for comparison, not permanent promises.
 
 ## The working principle
 
@@ -124,7 +102,7 @@ A low-pass lets everything below the cutoff through and rolls off the rest at a 
 
 As the cutoff falls, sibilance and air go first, then midrange detail, until only lows remain. Moderate resonance gives a vocal edge; too much masks the fundamental. Envelope amount sets how much brighter the attack is, and key tracking opens the cutoff up high. A steep slope sweeps like a switch; a gentle one stays natural.
 
-## Executable steps
+## Walkthrough
 
 1. Use a sustained sawtooth as the source and hear it dry first.
 2. Insert a low-pass, put the cutoff high as a starting point, and set resonance to zero.
@@ -143,11 +121,7 @@ Play a sustained sawtooth and sweep the cutoff down. The level barely changes wh
 {"type": "instrument", "gm": "Lead 2 (sawtooth)", "synth": "bowed", "phrase": ["A3", "C4", "E4", "A4"], "label": "Two sweeps of cutoff and resonance", "label_en": "Two sweeps of cutoff and resonance", "hint": "先听原始的亮，再想象截止降到 400 Hz；共振推高时注意某个音先跳出来，而不是整体变响", "hint_en": "Hear the bright source, then imagine the cutoff at 400 Hz; as resonance rises one note jumps forward rather than the whole sound getting louder"}
 ```
 
-## A concrete case
-
-Use oga-000163 for the sweep check: the sawtooth lead holds long notes, so raising the cutoff reveals harmonics layer by layer, which makes the order of disappearance easy to hear. Next hear oga-000286, where a sawtooth lead sits with two synth basses; raise resonance from low and compare how the low end steps forward. Finally use oga-000111, which sets a sawtooth bass against a music-box treble; change the cutoff on each and confirm the brightness difference comes from cutoff position rather than from the register itself. All three are in this page's instance list and can be checked in the library; no range figures beyond what can be heard are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -156,10 +130,6 @@ Use oga-000163 for the sweep check: the sawtooth lead holds long notes, so raisi
 | One note gets scooped out | The resonant peak sits on that note | Move the cutoff away from the note |
 | Layered sound thins out | Filter phase causes cancellation | Match slope and cutoff across layers, then re-align |
 | High notes sound dull | Key tracking is off | Enable key tracking so cutoff follows pitch |
-
-## Easy to get wrong
-
-That cutoff is volume; that resonance means brighter; that a filter changes tone only, when slope and phase alter blend and timing.
 
 ## Exercises and acceptance criteria
 

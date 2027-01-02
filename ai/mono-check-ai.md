@@ -14,11 +14,12 @@ order: 141
 links: ["[[glossary:phase-check]]", "[[glossary:stereo-technique]]", "[[glossary:comb-filtering]]"]
 instances: ["groove-000006 | 固定鼓组可导成左右同相与反相版本，供练习低频折叠；曲库 MIDI 本身不是 AI 相位证据", "groove-000007 | 第二组固定节奏用于重复折叠测试，比较底鼓与军鼓在单声道中的稳定性", "mutopia-000818 | 声乐与钢琴材料用于练习主旋律、伴奏和折叠后可懂度；播放本身不证明生成素材兼容"]
 sources: ["https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/", "https://www.ableton.com/en/live-manual/11/audio-fact-sheet/"]
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

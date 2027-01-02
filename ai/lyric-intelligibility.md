@@ -17,15 +17,15 @@ instances:
   - mutopia-000546 | 《Sapphische Ode》的独立声乐旋律，适合练习逐字对齐与长乐句密度；不证明德语音素
   - openscore-000270 | 《Ich hab’ ein glühend Messer》的声乐与钢琴声部，适合分析密集文本下的重音和气口；不证明真人发音
 sources: ["https://docs.acestudio.ai/ai-vocal-synth/creating-ai-vocals/editing-lyrics.md", "https://docs.acestudio.ai/ai-vocal-synth/creating-ai-vocals/vocal-parameters"]
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="咬字清晰度">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -166,7 +166,6 @@ source_level: C
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Lyric Intelligibility">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>

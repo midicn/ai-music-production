@@ -16,15 +16,15 @@ sources:
   - https://github.com/facebookresearch/audiocraft
   - https://huggingface.co/stabilityai/stable-audio-open-1.0
   - https://github.com/facebookresearch/demucs
-updated: "2026-12-17"
+updated: 2027-01-02
 reviewed_on: 2026-12-17
 next_review: 2027-06-15
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 欢迎来到 AI 音乐实验室。第 0 课不安装模型，也不急着生成音乐；我们先做三件会让后面每一课都省事的事：**认清自己的硬件、建立统一的文件目录、写清楚授权底线**。很多本地部署失败，不是模型不行，而是环境混在一起、文件找不到、或者做到一半才发现许可不允许商用。
 
 ## 这节课你将学到
@@ -121,14 +121,13 @@ midicn-ai-lab/
 
 完成后进入[第 1 课 · 环境搭建：跑通第一个本地音乐模型](../lab-l01-first-local-model/)。返回[栏目目录](../lab-index/)。
 
-## 开工前的节拍器检查
+### 开工前的节拍器检查
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "q q q q", "bpm": 80, "label": "开工节拍器", "label_en": "Starting metronome", "hint": "浏览器合成示意；先确认拍号、速度和静音保护，再进入本地环境与目录准备。", "hint_en": "Browser-synthesised illustration; confirm metre, tempo and silence safety before environment setup."}
 ```
-
 :::
 
 ::: en
@@ -219,16 +218,6 @@ Before Lesson 1, complete this minimal assignment:
 3. In `README.md`, state one verifiable, modest goal — for example: "generate a 15-second 90 BPM drum-and-bass loop locally, saving prompt, settings, VRAM usage and listening notes";
 4. Run the system check once and write GPU, RAM and free disk into `ENVIRONMENT.md`.
 
-## Self-check
-
-- [ ] I know my VRAM, RAM and free disk, and have chosen a starting tier;
-- [ ] I created an isolated project folder and know the four files every run must keep;
-- [ ] I checked the licence of my first candidate model and recorded source, version and date;
-- [ ] I wrote one verifiable, modest Lesson 1 goal;
-- [ ] I am not using reference audio, lyrics or voice assets of unknown origin.
-
-When you are done, continue to [Lesson 1 · Environment Setup: Run Your First Local Music Model](../lab-l01-first-local-model/). Back to [the catalogue](../lab-index/).
-
 ## Metronome check before starting
 
 This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
@@ -236,5 +225,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "q q q q", "bpm": 80, "label": "开工节拍器", "label_en": "Starting metronome", "hint": "浏览器合成示意；先确认拍号、速度和静音保护，再进入本地环境与目录准备。", "hint_en": "Browser-synthesised illustration; confirm metre, tempo and silence safety before environment setup."}
 ```
-
 :::

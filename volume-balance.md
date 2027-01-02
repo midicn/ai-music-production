@@ -22,18 +22,15 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, fader balance chapter.
   - David Gibson, The Art of Mixing, visual mapping of level and pan.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能在 DAW 里把不同声部分到可独立调节的轨道，关闭会明显改变响度的处理，并保存两个版本的平衡做对照。不需要先学混音美学，但要知道推子只安排声部之间的关系，不负责编曲、均衡或动态处理。读完你应该能说明：为什么不存在"占混音八成"的固定比例；如何建立一版可回退的静态平衡；以及在一段完整音乐里，靠什么可重复的比较判断主线是否更清楚、其他声部有没有被压住。
-
 ## 先确定谁是前景
 
 音量平衡安排各声部在不同段落中的相对位置。没有固定的"占混音八成"比例，也不要求每个声部始终同样清楚。先明确该段落要听见的旋律、节奏与低音，再决定哪些材料需要突出。
@@ -72,7 +69,7 @@ source_level: B
 {"src":"assets/images/prod-volume-balance.svg","alt":"音量平衡的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Level Balance: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 关闭会明显改变响度的处理，降低监听音量，为总线留出余量。
 2. 选定编制较完整的一段，依次加入声部，每加一轨都说明它承担的功能。
@@ -81,15 +78,7 @@ source_level: B
 5. 检查稀疏段落与段落转换，用自动化调整，而不是整首共用一个推子位置。
 6. 换一档合理监听音量复核，并在整段里检查句头、持续音与句尾。
 
-## 具体案例
-
-场景一：主旋律在伴奏里不够突出。可核查的做法是保存当前平衡为 A，只把旋律相对伴奏提高一点做成 B，匹配响度后交替听相同位置。判断依据是 B 是否更清楚，且其他声部没有被压住。
-
-场景二：人声空隙里伴奏突然突出。检查该段落的平衡是否只适合满编段落，用自动化在空隙处稍作调整；不要靠整体降低伴奏来回避问题。
-
-场景三：某声部被遮住。分别检查音量、音区、时机、声像与音色，逐项做对照；不要直接认定"需要提高六分贝"。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -101,23 +90,12 @@ source_level: B
 
 排查顺序建议为：先确认对照条件，再确认段落差异，然后确认掩蔽来源，最后才讨论是否需要均衡或动态处理。对照条件不成立时，任何"更清楚"的结论都不成立。
 
-## 练习与验收标准
-
-练习一：为一段完整音乐建立静态平衡，并写出每个声部承担的功能。验收标准是你能说明为什么某声部在主歌与副歌需要不同位置，而不是给所有段落一个推子值。
-
-练习二：做一版 A 与只改一个关系的 B，匹配响度后盲听。验收标准是你能指出主线是否更清楚、其他声部是否被压住，并说明判断来自哪一次对照。
-
-练习三：在稀疏段落与转换处用自动化调整。验收标准是你能说明为什么满编段落的平衡不能直接套用，并指出调整落在哪个声部。
-
-完成这三步后，面对新素材你应该先确定前景，再建立静态平衡，然后做可重复的对照。如果第一反应是去找"占混音八成"的数字，回到排查表从确定前景重新走一遍。
-
 ## 相关条目
 
 进一步对照：[[glossary:bus]]、[[glossary:automation]]、[[instrument:voice]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-volume-balance-en.svg","alt":"音量平衡的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Level Balance: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -169,14 +147,6 @@ Judge across a full passage rather than a single waveform instant: check onsets,
 5. Check sparse sections and transitions, using automation instead of one fader position for the whole song.
 6. Recheck at another reasonable monitoring level and examine onsets, sustained notes and endings across the passage.
 
-## A concrete case
-
-Case one: the main melody is not prominent under the accompaniment. A checkable approach is to save the current balance as A, raise the melody slightly relative to accompaniment as B, match loudness and alternate the same passage. The evidence is whether B is clearer without pushing other parts under.
-
-Case two: accompaniment jumps forward in a vocal gap. Check whether that section's balance was copied from a fuller passage and use automation to adjust the gap, rather than lowering the accompaniment everywhere.
-
-Case three: a part is masked. Examine level, register, timing, pan and timbre one by one with comparisons; do not start from "it needs 6 dB more".
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -189,7 +159,7 @@ Case three: a part is masked. Examine level, register, timing, pan and timbre on
 
 Check the comparison conditions first, then section differences, then the source of masking, and only then whether EQ or dynamics are needed. When the comparison is not valid, no claim of clarity holds.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: build a static balance for a full passage and write the function of each part. You pass when you can say why one part needs different positions in verse and chorus rather than one fader value throughout.
 
@@ -199,7 +169,7 @@ Exercise three: use automation on sparse sections and transitions. You pass when
 
 With these done, new material should first prompt a foreground decision, then a static balance, then a repeatable comparison. If your first move is to search for an "eighty percent of the mix" number, go back to the check table and start from the foreground.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:bus]], [[glossary:automation]], [[instrument:voice]], [[instrument:drum-kit]].
 :::

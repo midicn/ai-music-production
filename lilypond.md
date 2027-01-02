@@ -23,19 +23,16 @@ sources:
   - LilyPond 官方 Notation Reference，音乐变量、谱表装配与版面设置章节
   - Mutopia Project 的公开乐谱源文件，LilyPond 源与导出 MIDI 可对照
   - Elaine Gould, Behind Bars, Faber Music，总谱与分谱排版的一般规范
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 四重奏分谱要改三个音，图形界面里得点开三个窗口；源文件里改三行，重跑一次，整份版面按新内容重排。这份效率不是免费的：你必须接受「写完先看不见」这件事，并用编译和错误日志代替眼睛。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道五线谱的谱表、谱号、拍号与歌词大致如何组织，也用过某种记谱软件。不必会编程，但要能接受用文本指令描述版面，例如「这一行归这个谱表」。读完应能做到：说清文本谱把什么变成可复用的变量、把什么留在装配层；把一个源文件拆成版本、音乐、装配、输出四层；遇到编译报错时按行号定位，而不是从头乱猜。相关术语可回查 [[glossary:score]] 与 [[glossary:midi-protocol]]。
 
 ## 文本换来的三件事
 
@@ -60,7 +57,7 @@ source_level: B
 {"src":"assets/images/prod-lilypond.svg","alt":"LilyPond 文本记谱的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for LilyPond and Text-Based Notation: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先写一个最小的单谱表文件：版本声明、一个音乐变量、一个谱表、一个输出块，编译通过后再往上加。
 2. 把反复出现的乐句抽成变量，并在至少两处引用它，改一次确认两处一起变。
@@ -82,12 +79,6 @@ source_level: B
 
 批量最容易翻车的地方是「参数表里写错一个值，几十份分谱一起错」。因此生成后要抽查首尾两份，确认标题与调性确实来自参数而不是上次的残留。分谱的换页也要单独看：总谱上合适的断句，到了单声部分谱可能正好把一行切在句中。
 
-## 具体案例
-
-mutopia-000042 是众赞歌，三条音乐轨的轨名还留着 \new 字样，能看出文本谱表怎样直接变成 MIDI 轨；三个音乐轨加一个歌词轨的结构，正是「装配层决定轨名」的直观例子。mutopia-001435 是《魔王》，声乐与钢琴上下谱表各占一轨，轨名 up 与 down 来自同一声部组的上下两行，适合说明一个谱表组如何拆成多条轨。
-
-mutopia-000497 是贝多芬第五第一乐章，12 条轨按 one 到 twelve 命名，木管、圆号与弦乐各占一行，可用来观察大型总谱的装配规模。三条素材都在库中有真实 ID，可按 ID 检索核对；它们展示的是文本谱表导出后的轨道结构，不是可播放的编曲示范。
-
 ## 听什么
 
 ```audiolab
@@ -96,7 +87,7 @@ mutopia-000497 是贝多芬第五第一乐章，12 条轨按 one 到 twelve 命�
 
 听第二遍是否与第一遍完全相同，再想图形界面里要复制几次。这段合成演示只用来建立「变量重复」的听感，导出 MIDI 的力度与连奏表达有限，不能当作演奏参考。真正要核对重复是否一致，还是要看源文件里的引用关系和导出的轨道数据。
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -113,11 +104,9 @@ mutopia-000497 是贝多芬第五第一乐章，12 条轨按 one 到 twelve 命�
 
 这些限制决定了文本记谱适合什么场景：版本多、复用多、批量多的曲目受益最大；一次性、强依赖特殊版面的谱面则未必划算。把限制写在流程里——例如协作者只提交修改清单、由会写源文件的人统一改——比指望所有人学会语法更现实。
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，写一个含四小节变量的文件，在两处引用它，改其中一个音，确认两处同时变化且版面重排正确。第二，故意漏写一处小节线，编译后按日志行号定位并修复，记录报错与真实问题的距离。第三，用同一模板导出两份只有调性不同的分谱，抽查标题、谱号与页码。
-
-验收标准是：能说清四层各自负责什么，以及为什么改音高不该牵动排版参数；能按日志行号定位最常见的语法错误；遇到分谱移调错误或版本升级后版面漂移，能说出先查参数表还是先查模板。做到这三点，文本记谱就从「看不见的排版」变成了可核查的数据流。
+[[glossary:score]]、[[glossary:midi-protocol]]、[[glossary:tablature]]
 :::
 
 ::: en
@@ -126,10 +115,6 @@ Three notes change in a quartet part. A graphical editor means opening three win
 ```image
 {"src":"assets/images/prod-lilypond-en.svg","alt":"LilyPond 文本记谱的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for LilyPond and Text-Based Notation: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know roughly how staves, clefs, time signatures and lyrics are organised, and have used some notation software. You need not program, but you must accept describing layout with text instructions — for instance, "this line belongs to this staff". By the end you should be able to: say what a text score turns into a reusable variable and what it leaves in the assembly layer; split a source file into version, music, assembly and output layers; and locate a compile error by line number rather than guessing. Revisit [[glossary:score]] and [[glossary:midi-protocol]] for terminology.
 
 ## What text buys you
 
@@ -172,12 +157,6 @@ Score and parts can come from one source: tag each passage, keep only the staves
 
 The classic batch failure is one wrong value in the parameter table corrupting dozens of parts at once. So sample the first and last generated part to confirm titles and keys came from the parameters rather than leftovers from a previous run. Page turns also need separate attention: a break that suits the score may cut a line in the middle of a phrase in a single-staff part.
 
-## Concrete cases
-
-mutopia-000042 is a chorale whose three music tracks still carry the word \new in their names, a direct view of how text staves become MIDI tracks; its three music tracks plus one lyric track show how the assembly layer decides track names. mutopia-001435 is Erlkönig, where the voice and the two piano staves occupy separate tracks named up and down from one staff group — a clear example of a group splitting into several tracks.
-
-mutopia-000497 is Beethoven's Fifth, first movement, with twelve tracks named one through twelve, each wind, horn and string line kept apart; it shows the scale of assembly in a large score. All three have real library IDs and can be checked by ID; they display the track structure produced by text staves, not playable arrangements.
-
 ## What to listen for
 
 ```audiolab
@@ -186,7 +165,7 @@ mutopia-000497 is Beethoven's Fifth, first movement, with twelve tracks named on
 
 Hear whether the second pass matches the first, then count the copying a GUI would need. This synthesized demo only builds the feeling of variable repetition; exported MIDI carries slurs and dynamics poorly, so it is no performance reference. To verify that a repeat is truly identical, look at the citations in the source and the exported track data.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

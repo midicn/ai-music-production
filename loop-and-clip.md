@@ -21,19 +21,16 @@ instances:
 sources:
   - 工程循环与片段循环的差别——依据来自 DAW 文档。
   - 循环接缝的尾音与渲染处理，对照数字音频工作流惯例整理。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 循环决定重复哪一段，片段决定这一段里装什么，两者常被混为一谈。把它们分开，重复就成了可编辑的结构；混在一起，导出时就会出现接缝被裁掉、尾音消失这类问题。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道时间线上的小节与拍号，也用过某种音序器或 DAW 的循环播放。不必熟悉某一款软件的具体按钮，但要能区分「播放头走到哪里回头」与「一个片段自己重复几次」。读完应能做到：说清工程循环点与片段循环点各自由谁带着走；把循环边界落在小节线上并留出尾音；导出前确认渲染范围，避免接缝被裁掉。相关术语可回查 [[glossary:sequence]] 与 [[glossary:tempo]]。
 
 ## 难在哪
 
@@ -51,7 +48,7 @@ source_level: B
 {"src":"assets/images/prod-loop-and-clip.svg","alt":"循环与片段的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Loops and Clips: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先把循环起止落在小节线上，长度取四或八的倍数，起点可设为四小节。
 2. 把要重复的乐句做成片段，检查片段内是否还有自己的循环点，避免双层循环。
@@ -67,12 +64,6 @@ source_level: B
 
 这几条做法围绕同一个目标：让接缝不发生。落在小节线上是为了让回卷与拍号对齐；留尾音是为了让上一个循环的自然衰减不被下一个音头切断；渲染成完整长度是为了让导出文件里真的包含这段衰减。少做其中任何一步，循环在编辑时听着没问题，导出后却会露出破绽。
 
-## 具体案例
-
-oga-000009 是半分钟的海滩场景配乐，短到能整段反复。它适合练习把整个段落当成一个循环单元，检查长尾音能否顺利接回开头。groove-000035 是三十秒的爵士放克过门，接缝处最容易听出问题，用来检验咔哒声与律动断拍最合适。
-
-groove-001103 是迪斯科循环，四拍结构适合按小节回卷，可用来练习把循环边界落在小节线上并听回卷是否稳。三条素材都在库中有真实 ID，可按 ID 检索核对；它们提供的是可循环的配乐与节奏素材，不是已经设置好循环点的工程文件。
-
 ## 耳朵要抓的点
 
 听接缝有没有咔哒声，尾音是否被切断，律动是否在回卷时断一拍。把循环点前后各留一小节，更容易听出问题。
@@ -83,7 +74,7 @@ groove-001103 是迪斯科循环，四拍结构适合按小节回卷，可用来
 
 听结尾能否直接接回开头。这是合成演示，没有真实录音的房间尾音，所以它练的是对「接得顺不顺」的注意力。听的时候特别留意最后一音的衰减：如果它在回卷处被硬切，换成带尾音的素材再听一次，差别会更明显。
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -100,11 +91,9 @@ groove-001103 是迪斯科循环，四拍结构适合按小节回卷，可用来
 
 还有一点容易被忽略：共享副本意味着所有引用一起变。如果你只想在第三遍加一层，直接改共享片段会让所有遍数都变，这时要先「制作独立」再改。共享与独立不是非此即彼，而是按需要切换的两种状态。
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，做一个四小节循环，故意把边界放在小节中间，听咔哒声，再移到小节线上重听。第二，用共享副本复制四次，改一次确认四处一起变，然后制作独立副本再改一次，确认只影响一处。第三，把同一循环分别按「止于循环终点」和「完整长度」渲染，对比尾音是否保留。
-
-验收标准是：能说清工程循环点与片段循环点分别由谁带着走；能列出让接缝消失的三件事——小节线、释放尾音、完整渲染；遇到咔哒声、尾音消失或律动断拍，能分别定位到边界位置、渲染范围与拍号对齐中的某一处。做到这三点，循环与片段就从「按播放键」变成了可控的编排结构。
+[[glossary:sequence]]、[[glossary:daw]]、[[glossary:tempo]]
 :::
 
 ::: en
@@ -113,10 +102,6 @@ A loop decides which passage repeats, while a clip decides what that passage con
 ```image
 {"src":"assets/images/prod-loop-and-clip-en.svg","alt":"循环与片段的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Loops and Clips: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know about bars and time signatures on a timeline and have used a sequencer or a DAW's loop playback. You need not know the exact buttons of any one program, but you should be able to separate "where the playhead turns around" from "how many times a clip repeats itself". By the end you should be able to: say whether the project loop point or the clip loop point travels with what; place loop boundaries on bar lines and leave a release tail; and confirm the render range before export so the seam survives. Revisit [[glossary:sequence]] and [[glossary:tempo]] for terminology.
 
 ## Where it gets hard
 
@@ -146,12 +131,6 @@ Place loop boundaries on bar lines and use lengths of four or eight bars. Copy c
 
 These practices share one goal: making the seam disappear. Bar lines align the wrap with the metre; the release tail keeps the previous note's decay from being cut by the next attack; full-length rendering makes sure the exported file really contains that decay. Skip any one and a loop that sounds fine while editing will show its flaw after export.
 
-## Concrete cases
-
-oga-000009 is a half-minute beach-scene cue, short enough to repeat as a whole. It suits practising treating an entire passage as one loop unit and checking whether a long tail can still return to the start. groove-000035 is a thirty-second jazz-funk turnaround whose seam is the most likely place for problems, ideal for checking clicks and a dropped beat.
-
-groove-001103 is a disco loop whose four-beat structure suits bar-aligned wrapping; use it to place boundaries on bar lines and hear whether the wrap stays steady. All three have real library IDs and can be checked by ID; they supply loopable music and rhythm material, not session files with loop points already set.
-
 ## What the ear catches
 
 Check for a click at the seam, a cut tail, or a lost beat when playback wraps. One bar on each side of the loop makes faults easier to hear.
@@ -162,7 +141,7 @@ Check for a click at the seam, a cut tail, or a lost beat when playback wraps. O
 
 Hear whether the end returns to the start. This is a synthesis demo with no real room tail, so it trains attention to smoothness rather than anything about a specific recording. Listen closely to the decay of the last note: if it is hard-cut at the wrap, try material with a real tail and the difference becomes obvious.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

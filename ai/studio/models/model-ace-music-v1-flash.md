@@ -17,17 +17,17 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/site-data/licenses.json
   - https://huggingface.co/ACE-Music/ACE-Music-V1-Flash
-updated: "2026-12-30"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "许可条款来自 ACE-Music-V1-Flash LICENSE 快照；评分、耗时与 pending_review 状态来自 batch-01/summary.json、licenses.json 与 library.json（2026-12-30）。"
 reviewed_on: 2026-12-30
 next_review: 2027-06-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 **ACE Music V1 Flash INT8** 是四个模型里体积最小、速度第二快的一个：INT8 权重登记 6.44 GiB，10 首平均 33.7 秒。它的人声与器乐都能做，但有两个必须提前知道的事实：许可对“服务化”另行授权，且 batch-01 的 10 首全部是 `pending_review`，**站点只提供试听，不放进公开下载包**。
 
 ```image
@@ -78,11 +78,9 @@ ACE Music V1 Flash 使用 ACE Music v1 Flash Community License。允许免费商
 **不适合**：想直接下载开放素材做视频的人（当前 10 首全部仅试听）；准备做公开音乐生成网站的人（需先取得 ACE Music 书面授权）；要求无条件 MIT 式商用的人。
 
 延伸阅读：[许可与使用](../../license-and-use/) 与 [在线工作台的三步流程](../../learn/l02-first-song-workbench/)。
-
 :::
 
 ::: en
-
 **ACE Music V1 Flash INT8** is the smallest and second-fastest model in the pool: registered INT8 weights of 6.44 GiB and 33.7 seconds per track on average across ten tracks. It handles vocals and instrumentals, but two facts matter up front: the licence requires separate permission for music-generation services, and all ten batch-01 tracks are `pending_review`, so **the site offers previews only and keeps them out of public download bundles**.
 
 ```image
@@ -133,5 +131,4 @@ It was the automated pick on theme 19-01, which left that theme without a public
 **Less suitable** for downloading open assets into videos today (all ten tracks are preview-only), public music-generation websites without written permission, or users who want unconditional MIT-style commercial terms.
 
 Further reading: [Licence and use](../../license-and-use/) and [the three-step workbench](../../learn/l02-first-song-workbench/).
-
 :::

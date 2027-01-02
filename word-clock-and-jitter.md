@@ -21,18 +21,15 @@ instances:
 sources:
   - 时钟分配与抖动对转换的影响，参考音频接口厂商技术文档。
   - AES11 数字音频参考时钟的用途；公开标准说明是主要依据。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能把两台以上数字设备连起来，知道主时钟与从时钟的区别，也能在放克鼓组的踩镲上听金属尾音是否发干。不需要先学锁相环设计，但要知道采样点必须等间隔，时钟决定间隔，抖动让间隔忽长忽短。读完你应该能说明：为什么多设备必须约定谁定节拍；抖动为什么先让高频变刺；以及在踩镲、弱奏高音与管风琴合轨上，靠什么对照判断问题是线、主时钟还是设备本身。
-
 ## 卡住的地方
 
 两台以上数字设备连在一起，就必须商量谁定节拍。各自用自己的晶振，采样点会一点点错开，合起来声音发虚；如果时钟本身不稳，采样点在时间上前后抖，转换时就多出不该有的边带。
@@ -65,7 +62,7 @@ source_level: B
 {"src":"assets/images/prod-word-clock-and-jitter.svg","alt":"字时钟与抖动的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Word Clock and Jitter: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 列出系统中所有数字设备，指定一台为主时钟，其余全部设为跟随。
 2. 用七十五欧姆 BNC 线做分支分配，避免菊花链；长线检查终端匹配。
@@ -74,15 +71,7 @@ source_level: B
 5. 在同一素材上做时钟方案对照：先换线，再换主时钟，最后才考虑换设备。
 6. 在踩镲、弱奏高音与合轨声像上逐一听辨，并在多轨叠加后复核是否变脏。
 
-## 具体案例
-
-场景一：放克鼓组的踩镲尾音发干发刺。可核查的做法是换一根 BNC 线重录同一段，匹配电平后比较尾音；若改善，问题在线材而非设备。判断依据是这次对照，不是指标表。
-
-场景二：德彪西弱奏高音的位置感不稳。先确认主时钟是否唯一，再换一个主时钟做对照；每次只改一项，分清是同步关系还是抖动。
-
-场景三：管风琴多路合轨后声像变虚。检查各路是否跟同一个主时钟，再确认转换器是否在主时钟一侧；若仍虚，才考虑设备本身的时钟质量。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -94,23 +83,12 @@ source_level: B
 
 排查顺序建议为：先确认唯一主时钟，再确认线材与终端，然后确认转换器位置，最后才怀疑设备。低成本、可逆的检查先做，能避免把钱花在错误的环节上。
 
-## 练习与验收标准
-
-练习一：在两台以上数字设备的系统里指定唯一主时钟，并画出连接关系。验收标准是你能说明谁跟谁，并指出为什么不能互相跟随。
-
-练习二：在同一素材上做换线与换主时钟两次对照。验收标准是你能指出踩镲尾音或高音稳定性在哪一次对照中改善，而不是笼统地说"变干净了"。
-
-练习三：在管风琴合轨上检查声像聚拢程度。验收标准是你能说明声像变虚来自同步关系还是抖动，以及判断来自哪一次检查。
-
-完成这三步后，面对时钟问题你应该先确认同步关系，再按换线、换主时钟、换设备的顺序排查。如果第一反应是换一台更贵的设备，回到排查表从唯一主时钟重新走一遍。
-
 ## 相关条目
 
 进一步对照：[[glossary:sample-rate]]、[[glossary:latency]]、[[glossary:monitoring]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-word-clock-and-jitter-en.svg","alt":"字时钟与抖动的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Word Clock and Jitter: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -156,14 +134,6 @@ These even sixteenths are a rhythmic reference only; no device is connected. To 
 5. Compare clock arrangements on the same material: swap the cable, then the master, then consider changing the device.
 6. Listen on the hi-hat, quiet high notes and organ image, then recheck after tracks stack up.
 
-## A concrete case
-
-Case one: a funk kit's hi-hat tail sounds dry and brittle. A checkable approach is to swap the BNC cable and re-record the same passage, match levels and compare the tail; if it improves, the fault was the cable, not the device. The evidence is that comparison, not a specification sheet.
-
-Case two: quiet high notes in Debussy feel unstable. Confirm there is only one master, then swap the master for comparison; change one thing at a time to tell sync problems from jitter.
-
-Case three: the organ's combined tracks blur the image. Check that all paths follow the same master and that the converter is on the master side; only then consider the device's own clock quality.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -176,7 +146,7 @@ Case three: the organ's combined tracks blur the image. Check that all paths fol
 
 Check the single master first, then cable and termination, then converter position, and only then suspect the device. Cheap, reversible checks come first so money is not spent on the wrong link.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: in a system with two or more digital devices, designate a single master and draw the connections. You pass when you can say who follows whom and why devices must not follow each other.
 
@@ -186,7 +156,7 @@ Exercise three: check image focus on combined organ tracks. You pass when you ca
 
 With these done, a clock problem should first prompt a check of the sync relationship, then the cable-master-device order. If your first move is to buy a more expensive device, go back to the check table and start from the single master clock.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:sample-rate]], [[glossary:latency]], [[glossary:monitoring]].
 :::

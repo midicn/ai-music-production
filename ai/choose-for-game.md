@@ -26,23 +26,18 @@ instances:
 sources:
   - https://www.audiokinetic.com/
   - https://www.fmod.com/
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 这一页对应三种能交付的活：给两分钟的关卡做一段三十秒可无缝循环的背景乐；给 Boss 战做一套随血量增减的强度层；给独立游戏预告做四十五秒的成品。三者对能不能改、能不能进引擎的要求完全不同，先分清是哪一种，再谈软件。
 
 ## 适用工作
-
-本页把游戏音频拆成三条交付线：无缝循环、分层状态、一次性成品。判断依据是循环点、参数规则、资产格式与运行时表现，不是某段音乐好不好听；固定播放一条成品无法证明它能进引擎。三条 C1 曲目只用来做流程对照，不是 AI 模型输出。
-
-## 读者前提与学习目标
-
-前提：你能导出 wav 或 ogg，知道目标引擎支持的格式与循环标记写法，并能搭一个最小中间件工程。学完后你应能做到四件事：按交付形态分路线；把循环点做在零交叉上；给每一层写清强度参数；在引擎里做延迟与长时运行验收。工具表述分三类：官方声明来自厂商文档，编辑实测来自本机小样本，编辑推断会明确标注；版本、价格、许可与隐私按核验日 2026-11-28 核对，不作永久承诺。授权不明的素材不进构建包。
 
 ## 原理
 
@@ -54,7 +49,7 @@ source_level: B
 {"src":"assets/images/choosing-a-tool.svg","alt":"先定义交付物，再检查控制、文件、权利、成本和隐私，最后才试听音质。","alt_en":"Define the deliverable, then check control, files, rights, cost and privacy before comparing sound quality.","caption":"自绘示意图：任何硬门不满足，先换路线。","caption_en":"Original diagram: change route when any hard gate fails.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 定义交付物：循环文件、分层工程加资产清单，还是一次性成品。
 2. 按硬门筛路线：交付形态、参数控制、文件规格、授权范围、成本、隐私。
@@ -64,18 +59,7 @@ source_level: B
 6. 在引擎里测延迟、断网、长时运行与故障切换，不达标就回工。
 7. 每轮只改一个变量，保留可回退的版本。
 
-## 具体案例：Boss 战的三层强度
-
-一套 Boss 战音乐分三层：基础层常驻，紧张层在血量低于 60% 时淡入 1.5 秒，高潮层在低于 30% 时进入并保持 2 秒交叉淡化。素材来自手工分层，循环点均落在零交叉，导出为 48 kHz wav 并附循环标记。用三条 C1 曲目做流程对照：一条检查接缝、一条检查层叠、一条检查命名与格式。引擎里连跑二十分钟，未出现层切换卡顿与音量跳变。
-
-| 层 | 进入条件 | 淡入时间 | 对照用途 |
-|---|---|---:|---|
-| 基础 | 全程 | — | 循环点检查 |
-| 紧张 | 血量低于 60% | 1.5 秒 | 层叠检查 |
-| 高潮 | 血量低于 30% | 2 秒交叉 | 参数切换检查 |
-| 格式 | 48 kHz wav | — | 标记与命名 |
-
-## 失败案例与排查
+## 常见故障定位
 
 - 带前奏与混响尾巴的成品硬循环：接缝一定听得出来，改成零交叉循环点并修尾音。
 - 交给引擎 MP3 后循环点不准：换 wav 或 ogg，并写明元数据与循环标记。
@@ -83,10 +67,6 @@ source_level: B
 - 运行时按需生成战斗音乐：延迟与费用都不可控，改为预生成加参数切换。
 - 生成人声当角色语音：换回配音流程，别把合成音色当台词。
 - 授权不明素材进了构建包：在打包前清权，不通过就换素材。
-
-## 练习与验收标准
-
-做一个三十秒关卡循环加两套强度层，交付循环文件、参数表、资产命名表与引擎验收记录。验收标准是：循环点落在零交叉且尾音已修；格式与标记按引擎规格；每层有明确进入条件与淡入时间；用三条 C1 曲目完成流程对照并记录结果；引擎里完成延迟、断网与二十分钟长时运行；授权状态逐项写明；不把合成示意当模型输出。做到这些，你交付的是运行时可用的音频，不是一段好听的展示版。
 
 ## 听一听：合成节奏对照
 
@@ -106,10 +86,6 @@ Three deliverable jobs matter here: a thirty-second seamlessly loopable bed for 
 
 This page splits game audio into three delivery lines: seamless loops, layered states and one-off finishes. Evidence is loop points, parameter rules, asset formats and runtime behaviour, not whether a track sounds good; fixed playback of a finished piece cannot prove it works in an engine. The three C1 tracks are workflow comparisons only, not AI model output.
 
-## Prerequisites and learning goals
-
-You can export wav or ogg, know the target engine's format and loop-marker conventions, and can build a minimal middleware project. By the end you should be able to classify work by deliverable form; place loop points on zero crossings; document each layer's intensity parameter; and run latency and long-session acceptance in the engine. Tool claims are labelled as official statements from vendor documents, editor measurements from small local tests, or explicitly marked editorial inference. Version, price, licence and privacy were checked on 2026-11-28 and are not permanent promises. Material with unclear licensing never enters a build.
-
 ## How it works
 
 Four routes, judged on control, deliverable, learning cost and rights exposure. Generating a full piece and cutting it to loop gives low control: the loop point is yours to find, tails need repair, the seam shows on the returning bar, the deliverable is wav or ogg with hand-written markers, and rights risk is high. Middleware plus hand-built layers, meaning Wwise or FMOD with a DAW, gives the most control, with intensity, randomness and parameter mapping all yours; the deliverable is a middleware project plus an asset list; learning cost is highest and risk lowest. Generative runtime passes parameters rather than notes and requires handling latency, failure and caching, with cost rising by play time and no offline use. A library plus batch variants is mostly choosing and bolting together, with in-game use and redistribution governed by the end-user terms. Background is in [game audio](../ai-for-game-audio/) and [interactive layers](../interactive-layers/), with delivery in [delivering to an engine](../delivering-to-engine/).
@@ -120,7 +96,7 @@ Four routes, judged on control, deliverable, learning cost and rights exposure. 
 {"src":"assets/images/choosing-a-tool.svg","alt":"先定义交付物，再检查控制、文件、权利、成本和隐私，最后才试听音质。","alt_en":"Define the deliverable, then check control, files, rights, cost and privacy before comparing sound quality.","caption":"自绘示意图：任何硬门不满足，先换路线。","caption_en":"Original diagram: change route when any hard gate fails.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## Executable steps
+## Walkthrough
 
 1. Define the deliverable: a loop file, a layered project plus asset list, or a one-off finish.
 2. Apply hard gates: delivery form, parameter control, file spec, licence scope, cost and privacy.
@@ -141,7 +117,7 @@ A boss cue had three layers: a bed that stays throughout, a tension layer fading
 | Climax | Below 30% health | Two-second crossfade | Parameter switch check |
 | Format | 48 kHz wav | — | Markers and naming |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - A finished piece with an intro and reverb tail looped hard: the join always shows, so use zero-crossing loop points and repair tails.
 - MP3 handed to the engine gives inexact loops: switch to wav or ogg with written metadata and markers.
@@ -150,17 +126,13 @@ A boss cue had three layers: a bed that stays throughout, a tension layer fading
 - Generated vocals used as character speech: return to a voice-acting workflow instead of treating synthesis as dialogue.
 - Unlicensed material inside a build: clear it before packaging or replace it.
 
-## Exercise and acceptance criteria
-
-Build a thirty-second level loop plus two intensity layers. Submit the loop file, a parameter sheet, an asset-naming table and an engine acceptance record. Pass when loop points sit on zero crossings with tails repaired; format and markers follow the engine spec; each layer has an entry condition and fade time; three C1 tracks were used for documented workflow comparison; the engine passed latency, offline and twenty-minute run checks; licence status is written per asset; and no synthesized exercise is presented as model output. Then you are delivering engine-ready audio, not a polished demo.
-
 ## Listen: synthesized rhythm comparison
 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s s e s s s e s s s e s s s e s","bpm":132,"label":"Synthesized rhythm","label_en":"Synthesized rhythm","hint":"A browser-synthesized exercise, not model output or a processing comparison.","hint_en":"A browser-synthesized exercise, not model output or a processing comparison."}
 ```
 
-## Related entries
+### Related entries
 
 See also: [[glossary:sound-design]], [[glossary:stems]], [[glossary:tempo]].
 :::

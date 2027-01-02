@@ -17,17 +17,17 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/tree/main/music-studio/workbench
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/README.md
-updated: "2026-12-31"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "步骤、按钮、校验与导出行为依据 workbench/src/app.js 与线上 studio.midicn.com/workbench（2026-12-31 复核）。"
 reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 这一课不要求你安装任何模型。我们直接用现成素材，在 `studio.midicn.com/workbench/` 里按三步界面把“主题 → 配乐与画面 → 720p MP4”完整走一遍：**1 选主题或示例、2 准备配乐与画面、3 预览并导出成片**；分镜和歌词字幕默认已配好，收在“可选调整”里，需要时再微调。工作台是纯前端页面：**不需要登录，不上传项目文件，不调用后台生成**；草稿和本地素材保存在本机浏览器，也可以随时导出 JSON。
 
 ```image
@@ -71,11 +71,9 @@ source_level: B
 ## 接下来
 
 进入 [第 03 课：提示词与 seed](../l03-prompt-and-seed/) 学习如何写同题 brief；如果你打算用自己的模型，直接看 [第 04 课：本地部署](../l04-local-deploy/) 或 [第 05 课：第三方 API](../l05-api-byok/)。
-
 :::
 
 ::: en
-
 This lesson needs no local model. Using ready assets in `studio.midicn.com/workbench/`, we will walk the three-step interface from topic to score, visual and a 720p MP4: **1 pick a topic or demo, 2 prepare score and visual, 3 preview and export**. Shots and lyrics are pre-filled under “Optional adjustments” for fine-tuning. The workbench is a pure front-end page: **no login, no project uploads, no backend generation**; drafts and local media stay in your browser, and you can export JSON at any time.
 
 ```image
@@ -119,5 +117,4 @@ Follow the attribution and AI-label guidance in [Licence and use](../../license-
 ## Next
 
 Continue to [Lesson 03: prompts and seeds](../l03-prompt-and-seed/) to write a shared brief; if you plan to use your own model, go straight to [Lesson 04: local deployment](../l04-local-deploy/) or [Lesson 05: third-party API](../l05-api-byok/).
-
 :::

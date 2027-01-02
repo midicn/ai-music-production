@@ -21,18 +21,15 @@ instances:
 sources:
   - SMF 规范对格式 0 与格式 1 的区分（MMA 公开规范）。
   - DAW 导入导出时的轨与通道路由规则，参考软件文档。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能在 DAW 里导入和导出 MIDI 文件，也知道音符消息里带着通道号。不需要先读完整份规范，但至少要能打开事件列表，看到控制器号、音色切换与速度事件。读完你应该能回答四个问题：轨和通道各是什么的单位；SMF 0 与 SMF 1 在结构上差在哪；为什么连续控制器需要追捕；导出时格式 0 与格式 1 该怎么选。更重要的是，你要能用事件列表和回放核查映射结果，而不是靠轨道颜色和名字猜。
-
 ## 问题
 
 同一份文件导入两台 DAW，轨数可能不同，声部也可能错位。有人以为一条轨就是一个通道，导出之后就乱了。
@@ -73,7 +70,7 @@ SMF 0 把所有事件塞进一条轨，SMF 1 按轨分装再共享时间轴。DA
 {"src":"assets/images/prod-midi-and-daw.svg","alt":"MIDI 与 DAW 的交互的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for MIDI and the DAW: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一份 MIDI 文件，在两台 DAW 里各导入一次，记录两次显示的轨数。
 2. 打开事件列表，逐轨读通道号，确认鼓声部所在的通道与音色切换出现的位置。
@@ -83,15 +80,7 @@ SMF 0 把所有事件塞进一条轨，SMF 1 按轨分装再共享时间轴。DA
 6. 导出格式 1 后重新导入，检查轨数、通道表与速度事件是否保留；再导出格式 0 做同样核查。
 7. 保存事件列表截图或记录，作为交付时的核查依据。
 
-## 具体案例
-
-设想一份文件导入后鼓声部变成了钢琴。可核查的做法是：在事件列表里找到鼓音符所在的轨，读出这些音符的通道号；如果它不是通道 10，就在导入映射或轨道输出里改到正确通道，再回放确认。判断依据是通道字节与回放音色，不是轨名。
-
-第二个场景是两条弦乐共用一条表情曲线。做法是分别在事件列表里看两条轨的 CC 事件，确认它们是否落在同一通道；若共用，给其中一条改到独立通道，再单独推一条的表情，看另一条是否不动。
-
-第三个场景是播放头从中间开始，弦乐没有起伏。做法是检查控制器追捕是否开启，并从段落开头重新播放作对照；若开头正常而中间无声变化，问题在状态恢复而不是曲线本身。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -105,23 +94,12 @@ SMF 0 把所有事件塞进一条轨，SMF 1 按轨分装再共享时间轴。DA
 
 排查顺序建议固定为：先确认通道号，再查端口映射，然后查 Tempo Map，最后才看控制器追捕。轨道显示只作参考。
 
-## 练习与验收标准
-
-练习一：把同一份文件导入两台 DAW，记录两次轨数，并在事件列表里数出实际通道数。验收标准是你能说明为什么轨数不同不影响消息里的通道号。
-
-练习二：找到鼓声部所在通道，改一次映射并回放。验收标准是鼓组回到打击乐音色，且你能指出事件列表里是哪一条消息证明了这一点。
-
-练习三：导出格式 1 与格式 0 各一份，重新导入后核对通道表与速度事件。验收标准是你能在两份文件里都找到相同的通道与速度信息，并说明各自适合什么用途。
-
-完成这三步后，你应该能把轨、通道、端口与 Tempo Map 分开核查，而不是靠轨道外观判断。做不到时，回到排查表按顺序重来。
-
 ## 相关条目
 
 进一步对照：[[glossary:daw]]、[[instrument:sequencer]]、[[glossary:midi-protocol]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-midi-and-daw-en.svg","alt":"MIDI 与 DAW 的交互的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for MIDI and the DAW: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -176,14 +154,6 @@ This source only plays a fixed piano phrase. It will not import a file or displa
 6. Export format 1 and re-import it, checking that track count, channel table and tempo events survived; do the same for format 0.
 7. Keep an event-list record or screenshot as the check evidence at delivery.
 
-## A concrete case
-
-Take a file whose drum part turns into a piano after import. A checkable approach: find the track carrying the drum notes in the event list, read their channel number, and if it is not channel 10, correct the import mapping or track output and play back to confirm. The basis is the channel byte and the heard sound, not the track name.
-
-A second case is two string parts sharing one expression curve. Look at the CC events on both tracks to see whether they land on the same channel. If they do, give one an independent channel, push expression on one alone and confirm the other does not move.
-
-A third case is a playhead starting mid-file with no string movement. Check whether controller chase is enabled and compare a restart from the beginning with a start in the middle. If the beginning behaves correctly and the middle does not, the problem is state recovery rather than the curve.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -198,7 +168,7 @@ A third case is a playhead starting mid-file with no string movement. Check whet
 
 Keep the checking order fixed: channel number, port mapping, tempo map, controller chase. Track display is only a reference.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: import the same file into two DAWs, record both track counts and count the actual channels in the event list. You pass when you can explain why different track counts do not change the channel numbers inside messages.
 
@@ -208,7 +178,7 @@ Exercise three: export format 1 and format 0, re-import both and check the chann
 
 After these three, you should separate track, channel, port and tempo map when checking a file instead of judging by its appearance. If you cannot, go back to the check table in order.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:daw]], [[instrument:sequencer]], [[glossary:midi-protocol]].
 :::

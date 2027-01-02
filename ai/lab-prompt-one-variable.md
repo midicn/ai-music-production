@@ -16,20 +16,17 @@ sources:
   - https://huggingface.co/docs/diffusers/en/using-diffusers/reusing_seeds
   - https://help.suno.com/en/
   - https://stability.ai/guides/stable-audio-3-prompt-guide
-updated: "2026-11-29"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页用同输入一次只改一个变量的对照流程作证据，记录提示版本、种子与结果差异；不冒充模型输出，浏览器合成与示意音不构成模型能力证据。"
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-改提示词最常见的问题是同时改好几处，结果好了却不知道是哪处起作用，坏了也不知道该退哪一步。这一页是实测条目，面向已经能调用一个生成入口、能保存每次输入与输出的人。读完应能固定除一个变量以外的全部条件，设计对照轮次，记录可复核的字段，并按事先写好的判定规则判断这次改动是否有效。目标是让提示修改可追溯，不是证明某个提示词模板万能。
-
 ## 本页的证据边界
 
 本页所有结论来自你自己的对照记录，不来自宣传页、示例截图或浏览器合成音。浏览器里实时合成的声音只解释流程，不是模型输出，也不能证明某入口具备某项能力。示例提示里的方括号是变量标记，不是跨模型通用语法；某入口是否支持某种写法要按当前文档核验。输出的权利与商用范围按使用条款单独核对，提示写得再好也不等于取得权利。易变功能与价格按 2026-11-29 核验日记录，过期重新核对。
@@ -46,15 +43,11 @@ source_level: B
 
 每次运行至少记十一项：运行编号、模型与版本、账号档位与地区、提示全文与改动位置、非提示参数、种子值、运行时间、输出文件校验值、结构是否符合预期、音质或可改性问题、以及权利或条款备注。结构字段写可观察事实，例如是否出现桥段、是否在第二十秒落点，不写“更好听”。音质问题写具体位置，例如第二节人声破音。权利备注记下核验过的条款链接与日期。记录表与音频一起归档，别人应能只凭记录表重跑。
 
-## 可执行步骤
+## 上手操作
 
 第一步，写清本次要回答的问题，例如“把铺底从两个减到一个是否能减少掩蔽”，只保留一个变量。第二步，建立基线 A0，按固定条件生成两到三次，确认结果波动范围。第三步，改第一个变量的一个档位得到 B1，其余文字、参数、种子完全相同。第四步，按同样条件生成 B1 两到三次，与 A0 做随机对照，隐藏版本名。第五步，先按结构字段判断，再看音质字段，最后才看整体偏好。第六步，回到 A0 另起 B2，测试第二个变量，不在 B1 上叠加。第七步，按判定规则写下有效、无效或不确定，并给出下一轮建议。第八步，归档提示版本、记录表与全部输出文件。
 
-## 具体案例：铺底数量是否减少掩蔽
-
-虚构项目有一段 30 秒器乐，基线提示写两个铺底层加鼓与贝斯，问题是在中段听不清主音。问题被写成一句：把铺底从两层减到一层，是否能减少掩蔽。A0 用原提示、固定种子与固定参数生成三次，三次都在第 12 至 18 秒出现主音后退。B1 只把提示里的铺底数量从两层改为一层，其余措辞、参数与种子不动，同样生成三次；三次中主音后退都不明显。随机对照请两名听者指出主音更清楚的版本，两人都能指出 B1。结论写“本入口在本设置下，减少一层铺底与改善主音可懂度相关”，不写“少铺底一定更好”，也不把结果外推到其他模型。
-
-## 失败案例与排查
+## 常见故障定位
 
 第一种失败是同一轮里改了乐器、速度和排除项三处，结果变化无法归因；排查方法是回到 A0，只重做其中一处。第二种是种子不同却当成单变量对照，结果差异其实来自随机；排查方法是固定种子，或对 A0 与 B1 各重复三次并只看稳定差异。第三种是看到一次好结果就写下结论，把随机波动当效果；排查方法是要求多次同向才判有效，否则记不确定。第四种是把输出当成可用的商用素材而不核对条款；排查方法是权利字段独立填写，未知即暂停。第五种是把浏览器合成示意当模型输出证据；排查方法是只用真实导出做记录。
 
@@ -68,10 +61,6 @@ source_level: B
 :::
 
 ::: en
-## Prerequisites and learning goals
-
-The usual failure in prompt editing is changing several things at once, so a better result cannot be attributed and a worse one cannot be rolled back. This is a measurement entry for readers who can already call a generation entry point and save every input and output. By the end you should be able to hold all conditions except one fixed, design comparison rounds, record checkable fields and decide against a rule written in advance whether the change worked. The goal is traceable prompt revision, not a universal template.
-
 ## Evidence boundary of this page
 
 Every conclusion here comes from your own comparison record, not from a marketing page, an example screenshot or browser-synthesised sound. Sound synthesised in the browser illustrates the procedure only; it is not model output and cannot prove an entry point has a capability. Brackets in example prompts are variable markers, not universal model syntax; whether an entry point supports a notation must be checked in its current documentation. Output rights and commercial scope are checked separately under the terms of use; a well-written prompt does not confer rights. Volatile features and prices are recorded with a verification date of 2026-11-29 and must be rechecked when that date passes.
@@ -88,15 +77,11 @@ The fixed input records seven things: entry point and account tier, model or che
 
 Each run records at least eleven items: run number, model and version, account tier and territory, full prompt and the changed location, non-prompt settings, seed value, run time, output checksum, whether structure matched the brief, quality or editability issues, and rights or terms notes. Write structure facts as observations, such as whether a bridge appears or whether a hit lands at second twenty, never as “sounds better”. Write quality issues with a location, such as vocal distortion in section two. Rights notes record the checked terms link and date. Archive the record table with the audio so another person can rerun from the table alone.
 
-## Executable steps
+## Walkthrough
 
 Step one, write the question this test answers, such as “does reducing pads from two to one reduce masking”, keeping one variable. Step two, build baseline A0 and generate two or three times under fixed conditions to learn the fluctuation range. Step three, change one step of one variable to produce B1 with wording, settings and seed otherwise identical. Step four, generate B1 two or three times under the same conditions and compare with A0 in random order with names hidden. Step five, judge structure fields first, quality fields second and overall preference last. Step six, return to A0 for B2 rather than stacking on B1. Step seven, write effective, ineffective or uncertain under the decision rule and suggest a next round. Step eight, archive prompt versions, the record table and all outputs.
 
-## Concrete case: does pad count reduce masking
-
-A fictional project has a 30-second instrumental with a baseline prompt of two pad layers plus drums and bass, and the problem that the lead disappears in the middle. The question is written as one sentence: does reducing pads from two to one reduce masking. A0 uses the original prompt, fixed seed and fixed settings for three runs; all three show the lead receding between seconds 12 and 18. B1 changes only the pad count from two to one, leaving all other wording, settings and seed untouched, for three runs; none shows the same receding. Two listeners in a randomised comparison both point to B1 as the clearer lead. The conclusion is written as “in this entry point and these settings, reducing one pad layer correlated with improved lead intelligibility”, not “fewer pads are always better”, and it is not extended to other models.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 First, changing instruments, tempo and exclusions in one round so the result cannot be attributed; fix it by returning to A0 and redoing one item at a time. Second, comparing different seeds as if they were a one-variable test when the difference came from randomness; fix it by fixing the seed or repeating A0 and B1 three times each and keeping only stable differences. Third, declaring a result after one good run and mistaking fluctuation for effect; fix it by requiring several runs in the same direction or recording uncertain. Fourth, treating output as commercially usable without checking terms; fix it by filling the rights field separately and pausing on unknown. Fifth, treating a browser-synthesised illustration as model output evidence; fix it by recording only real exports.
 

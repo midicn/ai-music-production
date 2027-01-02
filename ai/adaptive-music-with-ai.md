@@ -19,29 +19,24 @@ instances:
 sources:
   - https://www.audiokinetic.com/
   - https://www.fmod.com/
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-自适应音乐要同时回答两个问题：这一刻听哪几层，下一段从哪里接进来。用 AI 直接生成四条"同一首曲子的不同强度版本"，往往速度差两拍、调差半音、和声进行也不一样，引擎一交叉淡化就露馅。本页把约束拆成可执行的骨架与检查步骤，三条 C1 曲目只作流程对照，不是模型输出。
-
 ## 问题：四条"同一首曲子"对不上
 
 生成模型按自己的和声逻辑走，不会自动满足共享速度、调性与小节边界。四条分别生成的强度版本，单听每条都成立，叠在一起就成了四首歌。错不在音质，在于生成前没有先定骨架。中间件的行为以官方文档为准，核验日 2026-11-28；关于哪类错位最常听到的判断来自编辑实测与推断。
-
-## 读者前提与学习目标
-
-前提：你能导出带 BPM 标记的分轨或 MIDI，并能在音频中间件或 DAW 里做小节级切换。学完应做到：先搭骨架再生成；把纵向分层与横向重排分开设计；用三条参考曲目做流程对照；在交叉淡化失败时定位到骨架、切换点或层间相位中的一类。
 
 ## 原理：纵向分层与横向重排
 
 纵向分层靠共享速度、调性与和声网格，各层只改变密度和音区。横向重排靠小节边界，切换点必须落在乐句结束或强拍上，最好提前半小节准备。层数越多，共享骨架越要简单，否则每加一层都要重新对齐。把这两件事分开，出错时才知道改哪一处。
 
-## 可执行步骤
+## 上手操作
 
 1. 先做四到八小节的和声与节奏骨架，定死调、速度、每小节和弦。
 2. 以骨架为条件生成各层，或干脆用同一段 MIDI 换配器。
@@ -67,17 +62,7 @@ source_level: B
 {"src":"assets/images/audio-task-map.svg","alt":"流程分为需求、生成、分离编辑、混音交付四段，权利核验贯穿全程，下方提示先用小样本验证再比较工具。","alt_en":"The workflow splits into brief, generation, separation and editing, mixing and delivery, with rights checks throughout and a small-sample test first.","caption":"自绘示意图：先定位任务，再比较工具。","caption_en":"Original diagram: locate the task before comparing tools.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例：三条 C1 曲目做流程对照
-
-下面三条是 C1 参考曲目，用来对照流程是否成立，不是 AI 模型输出。拿 oga-000000 的规整边界检查各层是否同一网格进入；拿 oga-000001 的密度变化检查只改密度与音区会不会串调；拿 oga-000002 的余量结尾测试切换点是否落在乐句末。
-
-| 曲目 | 对照用途 | 要看的结果 | 不通过时的动作 |
-|---|---|---|---|
-| oga-000000 | 层进入是否同网格 | 各层首拍对齐 | 回骨架重设起始小节 |
-| oga-000001 | 密度与音区变化 | 调性不漂移 | 减少层间音区重叠 |
-| oga-000002 | 切换点位置 | 落在乐句末 | 转场单独做两小节 |
-
-## 失败案例与排查
+## 常见故障定位
 
 - 交叉淡化时调性打架：回到骨架，确认各层调与和弦一致，别在淡化器上找答案。
 - 层数一多就乱：简化共享骨架，每加一层重新对齐。
@@ -85,10 +70,6 @@ source_level: B
 - 所有层同时打开出现相位抵消：检查是否由同一段素材改配器，必要时重录一层。
 - 把合成节奏当成可用循环资产：它只用于数拍，真实资产必须在引擎里验收。
 - 生成前骨架被改：锁定骨架版本，每次改动留一条记录。
-
-## 练习与验收标准
-
-做四小节骨架，生成三条强度层，按上面七步接进中间件，交付骨架说明、三层导出表与一张对照表。验收标准是：调、速度、每小节和弦写明；各层 BPM 与起始小节齐全；切换点量化到小节且淡入不超过半拍；转场单独成段；三层同时与逐层试听都无调性或相位冲突；三条 C1 曲目各有一条对照结论；合成节奏只作数拍用途。分层资产的处理见[交互分层](../interactive-layers/)，导出规格见[交付到引擎](../delivering-to-engine/)。做到这些，你交付的是能在引擎里跑的资产，而不是四条互不相干的曲子。
 
 ## 相关条目
 
@@ -102,15 +83,11 @@ Adaptive music has to answer two questions at once: which layers are heard now, 
 
 A generation model follows its own harmonic logic and does not automatically share tempo, key and bar lines. Four separately generated intensity versions each work alone, but stacked together they become four different songs. The fault is not audio quality; no skeleton was fixed before generation. Middleware behaviour follows official documentation verified on 2026-11-28; which mismatches are most audible is editorial testing and inference.
 
-## Prerequisites and learning goals
-
-You need exports with BPM-labelled stems or MIDI and a way to switch on bar lines in middleware or a DAW. By the end you should be able to build a skeleton before generating; design vertical layering and horizontal resequencing separately; use three reference tracks for process comparison; and classify a failed crossfade as a skeleton, switch-point or inter-layer phase problem.
-
 ## How it works: vertical layering and horizontal resequencing
 
 Vertical layering depends on a shared tempo, key and harmonic grid, with each layer changing only density and register. Horizontal resequencing depends on bar lines, so switches land at the end of a phrase or on a strong beat, ideally prepared half a bar early. The more layers there are, the simpler the shared skeleton must be, or each addition needs realigning. Keep the two designs separate so a fault points to one place.
 
-## Executable steps
+## Walkthrough
 
 1. Build a four to eight bar skeleton of harmony and rhythm, fixing key, tempo and the chord per bar.
 2. Generate each layer against that skeleton, or reuse one MIDI part with different orchestration.
@@ -146,7 +123,7 @@ These three C1 tracks are reference material for checking whether the process ho
 | oga-000001 | Density and register change | Key stays put | Reduce overlap in register |
 | oga-000002 | Switch-point position | Lands at phrase end | Write a separate two-bar transition |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - Key clashes during a crossfade: return to the skeleton and confirm key and chords match, rather than adjusting the fader.
 - chaos as layers accumulate: simplify the shared skeleton and realign after each addition.
@@ -155,11 +132,7 @@ These three C1 tracks are reference material for checking whether the process ho
 - A synthesized rhythm mistaken for a usable loop: it is only for counting beats; real assets must be accepted in the engine.
 - The skeleton changed before generation: lock its version and log every change.
 
-## Exercise and acceptance criteria
-
-Build a four-bar skeleton, generate three intensity layers, wire them into middleware through the seven steps, and submit the skeleton note, a three-layer export table and a comparison sheet. Pass when key, tempo and per-bar chords are written down; BPM and start bar appear on every layer; switches are quantized to the bar with fades under half a beat; transitions stand on their own two bars; all-layers and one-at-a-time listening show no key or phase clash; each C1 track has a comparison conclusion; and the synthesized rhythm is used only for counting. See [interactive layers](../interactive-layers/) for layering work and [delivering to engine](../delivering-to-engine/) for export specifications. Then you are delivering an asset that runs in an engine, not four unrelated songs.
-
-## Related entries
+### Related entries
 
 See also: [[glossary:stems]], [[glossary:tempo]].
 :::

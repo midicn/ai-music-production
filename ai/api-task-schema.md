@@ -17,21 +17,18 @@ sources:
   - https://elevenlabs.io/docs/api-reference/music/compose
   - https://docs.stability.ai/api-reference/stable-audio/audio-to-audio.md
   - https://replicate.com/docs/topics/predictions/data-retention
-updated: "2026-11-29"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页给出 API 任务字段、状态机与重试规则的核对清单，须按当前接口文档与实测响应验证；普通曲目试听不能证明任务状态、幂等或数据处理方式，因此以接口说明、流程步骤与自绘图为证据。"
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 调用 API 不是把提示词发过去就结束。一个可维护的生成系统靠的是任务单：它让每次请求有身份、有输入哈希、有版本、有状态、有费用和可回退的输出。没有任务单，重试就是重复扣费，缓存会用错版本，失败也无法复盘。
-
-## 读者前提与学习目标
-
-前提是你已经用某个接口跑通一次调用，能保存请求参数与响应，并知道密钥不能写进代码或日志。目标是读完能写出一张任务单，包含必填字段、状态机、重试与幂等规则、缓存键以及权利字段，并能故意制造一次失败来验证恢复路径。
 
 ## 图示：任务在流水线中的位置
 
@@ -39,7 +36,7 @@ source_level: B
 {"src":"assets/images/api-local-pipeline.svg","alt":"请求经过输入、鉴权、队列和可替换的推理节点，再按策略重试并写入带版本键的缓存，随后导出音频或 MIDI；监控贯穿延迟、失败和用量。","alt_en":"Requests pass through input, authentication, a queue and a replaceable inference node, then policy-based retries and versioned caching before audio or MIDI export, with latency, failure and usage monitoring throughout.","caption":"自绘示意图：控制面留在本机，执行节点可按同一任务协议切换本地或远端。","caption_en":"Original diagram: keep the control plane local and switch execution nodes between local and remote under one task protocol.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：写一张完整任务单
+## 上手操作
 
 1. 给任务唯一 ID，写清用途、负责人和所属项目；任务 ID 用于追踪与幂等，不承载秘密。
 2. 写输入与参数：输入哈希、提示、模型标识与版本、关键参数、时长、格式、候选数。原始客户素材只保留引用与哈希，不写进日志。
@@ -64,13 +61,7 @@ source_level: B
 
 字段顺序只影响阅读，不影响校验；缺字段的任务不进入队列。接口参数名与取值按当前文档核对，核验日 2026-11-29。
 
-## 具体案例：一条失败后恢复的任务
-
-一条任务提交后进入排队，运行阶段因网络超时失败。系统按任务 ID 与输入哈希判定幂等，未重复提交同一份输入；重试采用有限次数与退避，第二次成功返回导出文件。整个过程保留两次尝试的时间、错误类别与耗时，并记录此时的模型版本与账号档位。
-
-随后另一次任务遇到限流，按响应头中的等待提示处理，不盲目重试；第三条任务因参数错误失败，直接判为业务错误并转人工修正，不进入重试队列。三条任务的权利字段都写为未知时，即使音频已生成，也不进入交付包。这个案例说明状态机如何防止重复扣费与错误放行，不代表任何服务的真实错误码或计费规则。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 症状 | 常见原因 | 排查与修正 |
 |---|---|---|
@@ -89,18 +80,10 @@ source_level: B
 ## 相邻主题与互链
 
 [API 与应用](../api-vs-app/)决定是否需要接口，[云端与本地模型](../cloud-vs-local-models/)决定执行节点，[模型横向对照](../ai-model-matrix/)提供候选比较；[批量生成与队列](../batch-generation-queue/)把单任务扩展到批处理，[版本管理](../versioning-ai-projects/)说明升级后的复测基线。任务单是这些页面的共同底座。
-
-## 练习与验收标准
-
-为一条 45 秒器乐任务写完整任务单：填齐身份、输入、输出、运行、预算和权利字段，画出六态状态机，写出幂等键与缓存键，并设定重试上限。然后分别制造一次超时、一次限流和一次参数错误，记录状态迁移与费用变化。验收标准是：字段没有空白；三类错误走不同路径；同一输入不会重复计费；缓存键含模型版本；日志无密钥与客户素材；权利未知会阻断交付；恢复后输出能追溯到输入与参数。做到这些，接口调用就从一次尝试变成可维护的生产步骤。
 :::
 
 ::: en
 Calling an API does not end when the prompt is sent. A maintainable generation system runs on a task schema: every request has an identity, an input hash, a version, a state, a cost and a reversible output. Without one, retries become duplicate charges, caches use the wrong version, and failures cannot be reviewed.
-
-## Reader prerequisites and learning goals
-
-The prerequisite is having made one successful API call, saved the request parameters and response, and understood that secrets never enter code or logs. The goal is to write a task schema with required fields, a state machine, retry and idempotency rules, a cache key and rights fields, then deliberately cause a failure to verify the recovery path.
 
 ## Diagram: where a task sits in the pipeline
 
@@ -133,12 +116,6 @@ The prerequisite is having made one successful API call, saved the request param
 
 Field order affects reading, not validation; an incomplete task does not enter the queue. Parameter names and ranges follow current documentation at verification date 2026-11-29.
 
-## Concrete case: one failed and recovered task
-
-A task is submitted, enters the queue and fails during running because of a network timeout. The task ID plus input hash makes the retry idempotent, so the same input is not submitted again; retry uses bounded attempts with backoff, and the second attempt returns an export. Both attempts keep timestamps, error class and elapsed time, along with the model version and account tier at the time.
-
-A later task hits a rate limit; the wait hint in the response is honoured instead of blind retries. A third task fails on an invalid parameter, is classed as a business error and is routed to a human rather than the retry queue. All three would still be kept out of the delivery package if their rights fields were unknown, even after audio was produced. This case shows how the state machine prevents duplicate charges and wrong release; it claims no provider's real error codes or billing rules.
-
 ## Failure case and troubleshooting
 
 | Symptom | Common cause | Check and fix |
@@ -158,8 +135,4 @@ The idempotency key is the task ID plus input hash, preventing the same input fr
 ## Related topics and cross-links
 
 [API versus App](../api-vs-app/) decides whether an interface is needed, [cloud and local models](../cloud-vs-local-models/) chooses the execution node and the [model comparison matrix](../ai-model-matrix/) compares candidates. [Batch generation and queues](../batch-generation-queue/) scales one task to a batch, and [version management](../versioning-ai-projects/) covers the retest baseline after an upgrade. The task schema is the shared foundation beneath them.
-
-## Exercise and acceptance criteria
-
-Write a complete task schema for a forty-five-second instrumental: fill identity, input, output, runtime, budget and rights fields, draw the six-state machine, define the idempotency and cache keys, and set a retry ceiling. Then cause one timeout, one rate limit and one parameter error, recording transitions and cost changes. Pass when no field is blank, the three error types take different paths, the same input is never charged twice, the cache key includes the model version, logs contain no keys or client material, unknown rights block delivery, and every output traces to its input and settings. Then an API call becomes a maintainable production step rather than a single attempt.
 :::

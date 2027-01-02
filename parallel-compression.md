@@ -22,19 +22,16 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, parallel compression section.
   - Huber and Runstein, Modern Recording Techniques, dynamics processing.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 并行压缩把干声与重压声并排放在一起，目标是同时保住音头和密度。这一篇先讲怎么核对两路相加是否干净，再讲混入的顺序，最后用整段等响度比较判断密度是否真的改善。
-
-## 读者前提与学习目标
-
-你需要一段能复制出两条相同路径的素材，最好是可循环的鼓组，并且宿主支持延迟补偿。要能在两条路径都不处理时做一次增益匹配，也要能在整段里旁通与开启并行返回。读完应当会做三件事：确认两路相加没有延迟、极性或滤波造成的异常；从支路静音开始逐步混入，听清持续声与背景声如何被抬高；在匹配响度后判断音头与密度是否同时改善。并行压缩不是把所有素材都变好的开关，它是一种有适用条件的选择，先确认条件再谈参数。
 
 ## 问题
 
@@ -52,13 +49,9 @@ source_level: B
 {"src":"assets/images/prod-parallel-compression.svg","alt":"并行压缩的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Parallel Compression: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 把并行压缩写成固定流程。第一步，复制原始轨道，建立干声路径与压缩返回，并确认两路都没有处理。第二步，把两路增益匹配到相加后不出现明显变厚或变薄，核对延迟补偿与极性，必要时反转支路极性再听一次。第三步，只在支路加入压缩，原路径保持不动；先设较高比率和较快启动，让支路承担密度。第四步，从支路静音开始逐渐混入，每次只加一点，听持续声与背景声抬起的程度。第五步，按素材调整比率、启动和释放，支路高通只在确有必要时加，并留意它对相位关系的影响。第六步，在整段里匹配响度旁通比较，确认音头和密度同时成立。每步只改一处，结果才可归因。
-
-## 具体案例
-
-用工程里的真实素材可以把三种情形各核一次。鼓组可以渲染出来，建立干声和压缩返回，匹配输出响度后比较瞬态与持续声：先把支路推到零，确认两路相加干净，再逐格混入。固定循环的鼓段适合反复比较并行比例：先检查延迟补偿与等响度，再在同样的两小节之间来回切换，避免被段落差异干扰。合唱可作动态练习：并行压缩会改变强弱比例，并非保证强声完全不变，所以要听整体起伏是否还合理，而不是只看弱声有没有被抬起来。这些素材提供的是可回放的场景，不是可以照抄的压缩参数。
 
 ## 听什么
 
@@ -68,7 +61,7 @@ source_level: B
 {"type":"instrument","gm":"Taiko Drum","synth":"perc","phrase":["C2","C2","G2","C2"],"label":"并行压缩的鼓声素材","label_en":"Drum material for parallel compression","hint":"在 DAW 复制同一鼓声，一路压缩后混回；核对延迟补偿，等响度比较音头、持续声和尾音。","hint_en":"Duplicate one drum recording in a DAW, compress one path and blend it back. Check latency compensation and compare attack, sustain and decay at matched loudness."}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 下面几种情形在并行压缩里反复出现。左列是听到的现象，中列是被忽略的环节，右列是可执行的动作。
 
@@ -85,10 +78,6 @@ source_level: B
 
 以为并行压缩等于并联均衡；以为重压声越大越好；以为所有素材都适合并行压缩。并联均衡改变的是频率内容，并行压缩改变的是两条时间路径的叠加，二者不能互换。重压声只是密度的来源，混入过量会先把背景抬到前台。串联压缩同样能保留瞬态，是否并行取决于素材与目标。还有一种误会是把更响当成更密：不做等响度比较，任何关于密度的判断都不可靠。把这几条误会放下，并行压缩才会从固定套路回到有条件的选择。
 
-## 练习与验收标准
-
-验收看能否独立建成一条干净的并行链。第一，能说明并行压缩与串联压缩各自适用什么目标。第二，能在两路都不处理时做增益匹配，并核对延迟补偿与极性。第三，能从支路静音开始逐格混入，并说出持续声与背景声的变化。第四，能判断支路高通是否必要，并说明它可能影响相位关系。第五，能在整段里匹配响度旁通比较，区分更响与更密。第六，能指出至少一种不适合并行压缩的素材，并给出改用串联的理由。六项里独立做到五项，就可以把这套流程用到自己的工程；做不到的回到对应那一节。
-
 ## 相关条目
 
 进一步对照：[[glossary:compressor]]、[[glossary:bus]]、[[instrument:drum-kit]]、[[period:contemporary]]。
@@ -100,10 +89,6 @@ Parallel compression places a dry path and a crushed path side by side to keep b
 ```image
 {"src":"assets/images/prod-parallel-compression-en.svg","alt":"并行压缩的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Parallel Compression: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-You need material you can duplicate into two identical paths, ideally a loopable drum kit, and a DAW with delay compensation. You should be able to match gain with both paths unprocessed and to bypass the parallel return in a full section. By the end you should be able to confirm that the two paths add up without delay, polarity or filtering artefacts; bring the branch up from silence and hear how sustain and background rise; and decide after level matching whether attack and density improved together. Parallel compression is not a switch that improves every source — it is a choice with conditions, and the conditions come before the settings.
 
 ## The problem
 
@@ -117,13 +102,9 @@ If a parallel branch thins, blurs or doubles attacks, check delay, polarity and 
 
 First compare the two paths unprocessed at matched gain, then compress the branch with the original unchanged. Bring the branch up from silence and listen for raised sustain and background sound. Choose ratio, timing and any branch high-pass for the source; low-frequency filtering is not always needed and may change phase relationships. Raise the blend a little at a time and return to the full section to check that attacks remain and sustain thickens. If opening the branch pulls the background forward, the blend is too high or the compression too deep; if nothing changes, the routing may be wrong or the gains unmatched. Loudness matching runs through the whole process, otherwise louder is easily mistaken for denser.
 
-## Executable steps
+## Walkthrough
 
 Make parallel compression a fixed routine. First, duplicate the source into a dry path and a compressed return, with neither processed. Second, match the two gains so their sum is neither obviously thicker nor thinner, and check delay compensation and polarity — flipping the branch polarity once is a useful test. Third, compress only the branch and leave the original alone; start with a high ratio and fast attack so the branch carries density. Fourth, bring the branch up from silence a little at a time, listening to how far sustain and background rise. Fifth, adjust ratio, attack and release for the source, adding a branch high-pass only if genuinely needed and watching its effect on phase. Sixth, bypass and compare in the full section at matched loudness, confirming attack and density together. Change one thing per step so the result is attributable.
-
-## Concrete cases
-
-Real material in the library lets you check three situations. A kit can be rendered, then dry and compressed returns built and compared for attack and sustain at matched output loudness: push the branch to zero first to confirm a clean sum, then blend it in gradually. A fixed drum loop is useful for comparing parallel ratios repeatedly: check delay compensation and loudness first, then switch between the same two bars so section differences do not colour the result. A choir offers dynamic practice; parallel compression changes relative levels rather than guaranteeing unchanged loud passages, so listen for whether the overall contour still makes sense rather than only whether quiet parts came up. These references provide playable scenarios, not compression settings to copy.
 
 ## What to listen for
 
@@ -133,7 +114,7 @@ Compare bypass and parallel versions in the full mix at matched loudness, checki
 {"type":"instrument","gm":"Taiko Drum","synth":"perc","phrase":["C2","C2","G2","C2"],"label":"Drum material for parallel compression","label_en":"Drum material for parallel compression","hint":"Duplicate one drum recording in a DAW, compress one path and blend it back. Check latency compensation and compare attack, sustain and decay at matched loudness.","hint_en":"Duplicate one drum recording in a DAW, compress one path and blend it back. Check latency compensation and compare attack, sustain and decay at matched loudness."}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 These situations recur in parallel compression. The left column is what you hear, the middle the overlooked link, the right an action you can take.
 
@@ -149,10 +130,6 @@ These situations recur in parallel compression. The left column is what you hear
 ## Common misconceptions
 
 That parallel compression is parallel EQ; that more compressed signal is better; that every source suits the technique. Parallel EQ changes frequency content while parallel compression changes the sum of two time paths — they are not interchangeable. The crushed signal is only a source of density, and too much of it pushes the background forward first. Serial compression can preserve attacks too, so whether to go parallel depends on the source and the goal. Another trap is equating louder with denser: without a loudness-matched comparison, any claim about density is unreliable. Set those aside and parallel compression moves from a fixed recipe back to a conditional choice.
-
-## Practice and acceptance criteria
-
-Judge whether you can build a clean parallel chain on your own. One: state what parallel and serial compression each suit. Two: match gain with both paths unprocessed and check delay compensation and polarity. Three: bring the branch up from silence a little at a time and describe what happens to sustain and background. Four: decide whether a branch high-pass is needed and explain how it can affect phase. Five: bypass and compare in the full section at matched loudness, separating louder from denser. Six: name one source that does not suit parallel compression and justify using serial instead. Manage five of the six independently and the routine is ready for your own sessions; revisit the relevant section for the rest.
 
 ## Related entries
 

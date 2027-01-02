@@ -24,18 +24,15 @@ sources:
   - Audio Engineering Society, AES5-2018，专业音频应用的首选采样频率（标准）
   - ITU-R BS.1770-4，节目响度与真峰值测量（标准）
   - Avid Pro Tools Reference Guide，会话采样率与采样率转换的行为说明（产品文档）
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能导出不同采样率的音频文件、看懂文件属性里的采样率与位深，也能在交付前测一次真峰值。不需要先掌握采样定理，但要知道"更高采样率"不等于"更清楚"，采样率在交付环节首先是兼容性问题。读完你应该能说明：为什么 48 kHz 是兼容选择而非音质等级；为什么转换只做一次、且必须放在限制器之前；以及在镲片密集的打击乐与钢琴泛音上，靠什么对照判断转换有没有改变尾音光泽或引入振铃。
-
 ## 48 kHz 是兼容选择，不是音质等级
 
 把一段 44.1 kHz 的成品转成 48 kHz，不会变得更清楚；它只是换了一个时基，方便视频工程接收。反过来，48 kHz 的素材要进 CD，也得回到 44.1。交付环节的采样率先看兼容，音质排在后面。
@@ -85,7 +82,7 @@ source_level: B
 {"src":"assets/images/prod-sample-rate-delivery.svg","alt":"交付采样率的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Delivery Sample Rate: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先向接收方确认交付采样率与位深，把答案写进交付清单，不凭"越高越好"决定。
 2. 保持工程在制作采样率，交付前只转换一次，选带抗混叠滤波的离线设置。
@@ -94,15 +91,7 @@ source_level: B
 5. 在同一批交付里统一采样率，检查每个文件的属性，避免混着 44.1 与 48。
 6. 从同一高采样率源导出两版做盲听对照，确认高频空气感与尾音光泽符合预期。
 
-## 具体案例
-
-场景一：44.1 kHz 母带要交付给视频团队。可核查的做法是按对方要求转 48 kHz，只转一次，再测真峰值；不要先把 44.1 升到 96 再降到 48。
-
-场景二：限制器之后才发现采样率不对。先在成品上留约 1 dB 余量再转换，转换后重测真峰值；若超标，退回限制器阶段重新处理，而不是直接交付。
-
-场景三：一批文件导入剪辑软件后整体偏移。逐个检查文件属性，找出混在里面的另一种采样率，统一后重新交付。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -114,23 +103,12 @@ source_level: B
 
 排查顺序建议为：先确认接收方要求，再确认转换次数，然后确认顺序与真峰值，最后才讨论质量设置。要求没问清时，后面的技术处理可能全是无用功。
 
-## 练习与验收标准
-
-练习一：为一份 44.1 kHz 母带写出三种接收方的交付设置。验收标准是你能说明采样率跟接收方走，而不是选一个"最高"的通用值。
-
-练习二：做一次"转换—限制—测真峰值"的流程，再做一次反序流程作对照。验收标准是你能说明为什么限制器之后转换会破坏真峰值余量。
-
-练习三：检查一批文件的采样率属性，并做一次盲听对照。验收标准是你能指出混用采样率造成的偏移，并说明高频差别来自实际转换而非演示素材。
-
-完成这三步后，面对交付你应该先问清接收方，再只转换一次并复测。如果第一反应是把 44.1 升到 96 求"更清楚"，回到排查表从接收方要求重新走一遍。
-
 ## 相关条目
 
 进一步对照：[[glossary:sample-rate]]、[[glossary:true-peak]]、[[glossary:bit-depth]]、[[glossary:latency]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-sample-rate-delivery-en.svg","alt":"交付采样率的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Delivery Sample Rate: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -193,14 +171,6 @@ This high-register overtone passage supplies listening material; no conversion i
 5. Use one rate across a delivery batch and check each file's properties to avoid mixing 44.1 and 48.
 6. Export two versions from one high-rate source and listen blind to confirm top-end air and tail sheen meet expectations.
 
-## A concrete case
-
-Case one: a 44.1 kHz master going to a video team. A checkable approach is to convert to 48 kHz as requested, once, then measure true peak; do not go 44.1 to 96 and then down to 48.
-
-Case two: the wrong rate is discovered after limiting. Leave about 1 dB of margin on the finished file before converting, measure true peak afterwards; if it exceeds the ceiling, return to the limiting stage rather than delivering.
-
-Case three: a batch drifts after import. Check each file's properties, find the odd rate out, standardise and redeliver.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -213,7 +183,7 @@ Case three: a batch drifts after import. Check each file's properties, find the 
 
 Check the receiver's requirement first, then conversion count, then order and true peak, and only then quality settings. Until the requirement is clear, the technical work may be wasted effort.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: write delivery settings for a 44.1 kHz master for three different receivers. You pass when you can say the rate follows the receiver rather than picking one "highest" universal value.
 
@@ -223,7 +193,7 @@ Exercise three: check a batch of files' rate properties and do a blind compariso
 
 With these done, delivery should start by asking the receiver, then converting once and re-measuring. If your first move is to upconvert 44.1 to 96 for "clarity", go back to the check table and start from the receiver's requirement.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:sample-rate]], [[glossary:true-peak]], [[glossary:bit-depth]], [[glossary:latency]].
 :::

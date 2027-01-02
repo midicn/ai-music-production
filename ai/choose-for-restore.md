@@ -23,13 +23,14 @@ instances: []
 sources:
   - https://www.adobe.com/
   - https://www.izotope.com/
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页讨论语音增强与修复的取舍，需要按原件噪声类型、可编辑范围和上传条件核对当前产品用途与处理记录；合成 MIDI 不含原录音底噪，无法评判降噪质量或授权边界，故不作为证据。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -38,10 +39,6 @@ source_level: B
 ## 它能完成什么
 
 本页按目标分活并向硬门要答案：听得清、可发布、可追溯。判断依据是原件噪声类型、可编辑范围和处理前后记录，不是某段听起来变干净的回放；固定播放一条合成 MIDI 没有底噪，也无法证明降噪没有吃掉齿音与空间感。
-
-## 读者前提与学习目标
-
-前提：你手上有未处理的原件，能导出并逐段 A/B，能记录每一步的参数。学完后你应能做到四件事：先定修到什么程度再选路线；区分档案母版与发行版本；把处理链写成可复核的记录；识别哪些情况已经不是修复而是重制。工具表述分三类：官方声明来自厂商文档，编辑实测来自本机小样本，编辑推断会明确标注；版本、价格、许可与隐私按核验日 2026-11-28 核对，不作永久承诺。权利同样要单独核：分离轨不改变原录音的权利状态，平台许可不等于著作权，也不等于不侵权。
 
 ## 它怎么工作
 
@@ -53,7 +50,7 @@ source_level: B
 {"src":"assets/images/choosing-a-tool.svg","alt":"先定义交付物，再检查控制、文件、权利、成本和隐私，最后才试听音质。","alt_en":"Define the deliverable, then check control, files, rights, cost and privacy before comparing sound quality.","caption":"自绘示意图：任何硬门不满足，先换路线。","caption_en":"Original diagram: change route when any hard gate fails.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 留一份未处理的原件，只在工作副本上操作。
 2. 写下目标：送人、上播客还是发行，以及允许改到什么程度。
@@ -63,19 +60,7 @@ source_level: B
 6. 档案版保留原件与处理链，发行版才允许修得激进。
 7. 涉及分离轨的新发行先清权，不授权就不进入交付。
 
-## 具体案例：一段有空调声的采访
-
-一段二十分钟采访在 3 分 10 秒到 6 分 40 秒有空调噪声。先走分离路线，把人声单独取出做降噪，回放发现齿音被削掉、房间感变干；改为一体化套件，只在噪声段画选区，分三步处理：50 Hz 嗡声窄切、宽带降噪减 6 dB、齿音动态削减 2 dB。每步做等电平 A/B，处理链写进记录。档案版保留原录音，播客版用处理后的文件。
-
-| 步骤 | 参数 | 作用范围 | 判定 |
-|---|---|---:|---|
-| 嗡声窄切 | 50 Hz | 3:10 至 6:40 | 保留 |
-| 宽带降噪 | 减 6 dB | 同一段 | 保留 |
-| 齿音动态削减 | 2 dB | 人声 | 保留 |
-| 分离路线试错 | 齿音丢失 | 全段 | 放弃 |
-| 档案版 | 未处理原件 | 全段 | 另存 |
-
-## 失败案例与排查
+## 常见故障定位
 
 - 修完像新的却不像真的：补出来的高频不是录到的信息，回退到较温和的设置。
 - 一次连开三个降噪：喷气声与齿音一起被削掉，按步骤拆开逐项 A/B。
@@ -83,10 +68,6 @@ source_level: B
 - 分离轨直接做新发行：分离不改变权利状态，先清权再发布。
 - 七十八转唱片被补成宽频：不要声称那是原始音质，标注处理方式。
 - 云端上传后条款不覆盖用途：核对当前条款，不确定就选本地路线。
-
-## 练习与验收标准
-
-取一段带底噪的采访录音，按七个步骤完成一次修复选型，交付原件副本、噪声标注表、处理链记录和发行版说明。验收标准是：原件未被覆盖；目标与允许改动程度写明；六项硬门逐项有结论；每一步只有一件事且有等电平 A/B；档案版与发行版分开；分离轨的授权状态有明确记录；不写法律保证。做到这些，修的是可解释的问题，而不是把素材磨成一版更好听的假象。
 
 ## 相关条目
 
@@ -100,10 +81,6 @@ Restoration stops at the source material, not the software. Three jobs need sepa
 
 This page sorts work by target and asks hard gates for answers: audible, releasable, traceable. Evidence is the noise type in the original, the editable range and before/after records, not a clip that happens to sound cleaner; fixed playback of a synthetic MIDI carries no noise floor and cannot prove sibilance or room tone survived.
 
-## Prerequisites and learning goals
-
-You have an untreated original, can export and A/B section by section, and can record each step's parameters. By the end you should be able to decide how far to repair before choosing a route; separate archival masters from release versions; write a reviewable processing chain; and recognise when the job has become re-creation rather than restoration. Tool claims are labelled as official statements from vendor documents, editor measurements from small local tests, or explicitly marked editorial inference. Version, price, licence and privacy were checked on 2026-11-28 and are not permanent promises. Rights need separate clearance: separation does not change the rights status of the recording, and platform permission is neither copyright ownership nor a guarantee of non-infringement.
-
 ## How it works
 
 Four routes, judged on control, deliverable, learning cost and rights exposure. Separate first, then treat each stem, using Demucs or LALAL.AI plus per-stem work: control is medium, you can fix the voice alone at the cost of bleed and watery artefacts, the deliverable is stems or a remix, and redistribution still needs clearance. A restoration suite such as iZotope RX gives the most control, with hum, noise, clicks and spectral repair painted in locally; the deliverable is a repaired master with a written processing chain and local processing. One-click cloud enhancement such as Adobe Enhance gives the least control and few parameters, often inventing high end and a plastic vocal; the deliverable is an enhanced file, but upload, permitted use and redistribution follow the terms. Transcribing to MIDI and replaying delivers a new recording, with credit and rights counted separately. Background is in [fixing artifacts](../fixing-artifacts/) and [stem separation tools](../stem-separation-tools/), with finishing in [mastering](../mastering-ai-generated/).
@@ -114,7 +91,7 @@ Four routes, judged on control, deliverable, learning cost and rights exposure. 
 {"src":"assets/images/choosing-a-tool.svg","alt":"先定义交付物，再检查控制、文件、权利、成本和隐私，最后才试听音质。","alt_en":"Define the deliverable, then check control, files, rights, cost and privacy before comparing sound quality.","caption":"自绘示意图：任何硬门不满足，先换路线。","caption_en":"Original diagram: change route when any hard gate fails.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## Executable steps
+## Walkthrough
 
 1. Keep an untouched original and work only on a copy.
 2. Write the target: give away, publish as a podcast or release, and how far change may go.
@@ -136,7 +113,7 @@ A twenty-minute interview carried air-conditioner noise from 3:10 to 6:40. The s
 | Separation trial | Sibilance lost | Whole file | Reject |
 | Archive copy | Untreated original | Whole file | Store separately |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - Repaired until it sounds new but false: invented high frequencies are not recorded information, so return to gentler settings.
 - Three reducers in one pass: plosives and sibilance disappear together, so split the passes and A/B each one.
@@ -145,11 +122,7 @@ A twenty-minute interview carried air-conditioner noise from 3:10 to 6:40. The s
 - A 78 rpm transfer widened to full bandwidth: label the processing instead of calling it the original sound.
 - Uploaded material whose terms do not cover the use: check current terms, or choose a local route.
 
-## Exercise and acceptance criteria
-
-Take a noisy interview and complete one restoration selection through the seven steps. Submit a working copy, a noise map, a processing chain and a release note. Pass when the original is untouched; the target and allowed degree of change are written; all six gates have conclusions; each pass changes one thing with a level-matched A/B; archive and release files differ; the rights state of separated stems is recorded; and no legal guarantee is written. Then you are repairing explainable problems instead of polishing the material into a convincing falsehood.
-
-## Related entries
+### Related entries
 
 See also: [[glossary:headroom]], [[glossary:monitoring]], [[glossary:mastering]].
 :::

@@ -25,11 +25,12 @@ sources:
   - Paul Gilreath, The Guide to MIDI Orchestration, 采样乐队的动态层与连奏
   - Andrea Pejrolo and Rich DeRosa, Acoustic and MIDI Orchestration for the Contemporary Composer, Focal Press
   - Vienna Symphonic Library, 乐器文档中的连奏与力度层说明
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -40,10 +41,6 @@ source_level: B
 片子要改十版，还是只交一版；镜头里有没有乐手；音乐是背景还是主角。这些问题决定真录的比例。需要频繁改调的广告，全采样更省；片尾要署上乐手名字的纪录片，真录的那几件乐器就是凭据。先定用途，再谈音色。
 
 用途可以直接换算成三条判据。修改次数越多，采样越占优，因为改一个音不必重新约人；乐手是否在画面里出现，决定了真录是不是必须；音乐是背景还是主角，决定了细节值不值得花钱。三条都指向"少改、露脸、主角"时，真录的比例就该提高。
-
-## 读者前提与学习目标
-
-开始前只需知道采样是把真实乐器的录音按音高与力度分层，播放时按需要取用；真录是请乐手现场演奏。不必先学完整个采样器，只要能分清动态层与连奏过渡是两件事就够。读完应做到四件事：说出用途如何决定真录比例；判断动态层会在哪里露接缝；找出最值得录的声部；把 mockup 当参考而不是标准答案。本节的分工与预算描述是起点和示例，用来建立尺度感，不是固定方案。
 
 ## 动态与连奏差在哪：听哪里会断
 
@@ -68,7 +65,7 @@ source_level: B
 {"src":"assets/images/prod-sample-orchestra-vs-real.svg","alt":"采样乐队与真乐队的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Sample Orchestra vs Real Players: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 列出交付条件：修改次数、乐手是否出镜、音乐是背景还是主角。
 2. 在总谱上标出所有独奏、弱奏与渐强段落，写出哪几句最怕采样露馅。
@@ -95,11 +92,7 @@ source_level: B
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["D3","A3","D4","F4","A4"],"label":"弦乐组的一条连线","label_en":"A string section line","hint":"先听合成近似，再切到采样，注意音头与尾音哪一处更整齐","hint_en":"Hear the synth first, then the sampled strings, and notice which attack and tail sound too even"}
 ```
 
-## 具体案例
-
-本页实例给出三种可听的差别。pdmx-000065 是巴赫《第一大提琴组曲》，单声部大提琴的弓速与换弓都露在外面，采样最难遮，适合判断真录是否必要。musicnet-000097 是贝多芬《第八弦乐四重奏》第一乐章，四把琴各占一个通道，可听四声部怎样互相让路，适合核对多少声部值得单独录。pdmx-000120 是科普兰《普通人的号角》，铜管齐奏的音头与层次最考验采样能否站得住，适合听齐奏是否合成一层。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -110,20 +103,9 @@ source_level: B
 | mockup 很干净但真录没有呼吸 | 全对齐网格且满力度 | 留出力度与时间的余地，不要把 mockup 当标准 |
 | 改一个音要重新约人 | 选了全真录方案 | 按用途重新评估，考虑独奏真录加采样 |
 | 录音当天找不到感觉 | 按谱面顺序从头录 | 先排最难的八小节，再处理其余 |
-
-## 练习与验收标准：判断达标
-
-练习一：在 pdmx-000065 里听弓速与换弓。验收标准是能说明为什么单声部大提琴最难用采样遮，并指出哪些细节必须现场录。
-
-练习二：写一个跨越两个力度层的长音。验收标准是能听出层断点出现的位置，并说明交叉淡化缓和了什么、没有消除什么。
-
-练习三：在 musicnet-000097 里听四声部怎样互相让路。验收标准是能判断哪些声部值得单独录，理由落在可听性而不是乐器名。
-
-练习四：为同一段音乐做全采样与混合两版。验收标准是能说出各适合什么用途，并解释为什么 mockup 只能当参考。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-sample-orchestra-vs-real-en.svg","alt":"采样乐队与真乐队的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Sample Orchestra vs Real Players: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -133,10 +115,6 @@ source_level: B
 Will the film be revised ten times or delivered once? Are players visible on screen? Is the music background or foreground? Those answers set the ratio of live playing. An advert with constant retiming is cheaper fully sampled; a documentary that credits players earns credibility from the instruments you record. Decide the use before the timbre.
 
 The use converts into three checks. More revisions favour samples, because one changed note need not bring players back. A visible performance makes live playing mandatory. A foreground score justifies spending on detail. When all three point to few changes, visible players and a leading role, the live proportion should rise.
-
-## Prerequisites and learning goals
-
-Before starting, know that sampling stores recordings of a real instrument in pitch and velocity layers, played back on demand, while live recording asks players to perform in the room. You need not learn the whole sampler; separating dynamic layers from legato transitions is enough. By the end you should be able to do four things: say how the use sets the live ratio; judge where a layer break will show; find the parts most worth recording; and treat a mockup as a reference rather than an answer. The divisions and budgets described here are starting points and examples for scale, not fixed plans.
 
 ## Where dynamics and legato differ: what the ear catches
 
@@ -157,7 +135,7 @@ Solo strings, solo woodwind, brass swells and pop-string slides are the hardest 
 
 The table is for judgement rather than copying: first ask whether the revision cost is acceptable, then where the risk falls. Solos that will be heard get live recording first, buried pads get samples first, and the middle follows the budget.
 
-## Executable steps
+## Walkthrough
 
 1. List the delivery conditions: number of revisions, whether players appear on screen, and whether the music is background or foreground.
 2. Mark every solo, soft passage and swell in the score and name the phrases samples would spoil.
@@ -184,11 +162,7 @@ The trap is mistaking editability for musicality. Grid alignment makes every not
 {"type": "instrument", "gm": "String Ensemble 1", "synth": "bowed", "phrase": ["D3", "A3", "D4", "F4", "A4"], "label": "A string section line", "label_en": "A string section line", "hint": "Hear the synth first, then the sampled strings, and notice which attack and tail sound too even", "hint_en": "Hear the synth first, then the sampled strings, and notice which attack and tail sound too even"}
 ```
 
-## A concrete case
-
-The instances give three audible differences. pdmx-000065, Bach's First Cello Suite, exposes bow speed and changes on one line, the hardest thing to fake with samples, making it a test of whether live recording is needed. musicnet-000097, the first movement of Beethoven's Eighth Quartet, gives four parts four channels, showing how many parts are worth recording separately. pdmx-000120, Copland's Fanfare for the Common Man, tests whether brass attacks and layers stand up in a sample library. All three are listed in this page's instances and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -200,7 +174,7 @@ The instances give three audible differences. pdmx-000065, Bach's First Cello Su
 | One changed note means new players | Full live orchestra was chosen | Reassess against the use and consider live solos plus samples |
 | The players cannot find the feel on the day | The session followed the score order | Rehearse the hardest eight bars first |
 
-## Exercises and acceptance criteria: judging the result
+### Exercises and acceptance criteria: judging the result
 
 Exercise one: listen to bow speed and bow changes in pdmx-000065. The acceptance criterion is saying why an exposed cello line is hardest to fake with samples and which details must be recorded live.
 

@@ -14,13 +14,14 @@ order: 185
 links: ["[[glossary:timbre]]", "[[glossary:stems]]", "[[glossary:music-copyright]]"]
 instances: []
 sources: ["https://www.itu.int/rec/R-REC-BS.1116-3-201502-I/en", "https://www.itu.int/rec/r-rec-bs.1534/en"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页讨论分维度评价与主观听测，需要设定任务目标、对照样本和一致播放条件；普通MIDI回放不能替代真实候选的盲听记录或交付评分。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

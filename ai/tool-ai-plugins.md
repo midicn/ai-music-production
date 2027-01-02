@@ -23,13 +23,14 @@ instances: []
 sources:
   - https://helpcenter.celemony.com/M5/doc/melodyneAssistant5/en/M5tour_QuickStart_assistant?env=live
   - https://downloads.izotope.com/docs/ozone8/master-assistant/index.html
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "插件条目要核对修音与母带助手的实际控制范围，并在宿主里比较旁通与处理结果；普通音频播放不能证明插件格式、授权或处理延迟。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -45,10 +46,7 @@ source_level: B
 | 清理 | 底噪与口水声 | 判断保留多少房间感 |
 | 母带 | 均衡压缩限幅 | 判断动态与段落取舍 |
 
-## 读者前提与学习目标
-前提：你有宿主软件、一套可旁通的插件，以及可回退的工程版本。学完后你应能确认插件格式与授权方式；用旁通做 A/B；把处理结果渲染一份并检查相位；决定哪些环节常驻插件、哪些交给独立软件。插件格式与控制范围以厂商核验日文档为准，不写永久承诺。
-
-## 可执行步骤
+## 上手操作
 1. 核对格式：VST3、AU、AAX 买对再装。
 2. 确认授权：机器或加密狗激活，先解决协作方与离线演出场景。
 3. 保留原始轨：处理前复制未处理版本。
@@ -63,19 +61,13 @@ source_level: B
 {"src":"assets/images/audio-task-map.svg","alt":"流程分为需求、生成、分离编辑、混音交付四段，权利核验贯穿全程，下方提示先用小样本验证再比较工具。","alt_en":"The workflow splits into brief, generation, separation and editing, mixing and delivery, with rights checks throughout and a small-sample test first.","caption":"自绘示意图：先定位任务，再比较工具。","caption_en":"Original diagram: locate the task before comparing tools.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例
-一条人声用修音插件处理，旁通 A/B 后发现颤音被压平、齿音发硬；把强度调低并只修明显走音的音，再渲染检查相位与单声道，最终保留一版可发布人声。总线母带助手先给试听版，专辑定稿再交母带师复核。
-
-## 失败案例与排查
+## 常见故障定位
 - 插件打不开：格式买错或宿主大版本升级导致旧插件失效。
 - 协作方打开工程没声音：授权未解决，设置不会响。
 - 录音时有延迟：实时分离与修音不能挂监听链。
 - 分离后有金属味与串音：改用独立软件或只取局部。
 - 修音过度颤音变平：降低强度、缩小处理范围。
 - 母带把瞬态压成一块：减少压缩，保留段落动态。
-
-## 练习与验收标准
-选一条人声做一次插件修音并交付原始轨、旁通 A/B 记录、渲染结果与相位检查记录。验收标准是：格式与授权已核对；原始轨保留；A/B 在同电平下比较；实时与离线路径分工明确；渲染后单声道与相位已检查；预设与版本已存档。相关条目见 [盲听测试](../blind-listening-tests/) 与 [调用成本与配额](../ai-api-cost-map/)。
 
 ## 相关条目
 
@@ -95,10 +87,7 @@ It can split a mixed stereo file into vocals, drums, bass and other so one layer
 | Cleanup | Noise floor and mouth clicks | Decide how much room to keep |
 | Mastering | EQ, compression, limiting | Judge dynamics and section balance |
 
-## Prerequisites and learning goals
-You need a host, a set of bypassable plug-ins and a reversible session. By the end you should be able to confirm plug-in format and authorisation, run a bypass A/B, print a result and check phase, and decide what stays on the chain and what goes to a standalone tool. Formats and control ranges follow vendor documentation on the verification date, with no permanent promise.
-
-## Executable steps
+## Walkthrough
 1. Check format: buy the right one among VST3, AU and AAX.
 2. Confirm authorisation: machine or dongle licensing must work for collaborators and offline shows.
 3. Keep the original: copy the untreated track before processing.
@@ -116,7 +105,7 @@ You need a host, a set of bypassable plug-ins and a reversible session. By the e
 ## Worked case
 A vocal is tuned with a plug-in; bypass A/B shows the vibrato flattened and sibilance hardened. The intensity is lowered and only obvious pitch errors are corrected, then a render is checked for phase and mono before a release-ready vocal is kept. A mastering assistant provides the preview version, while the album master goes to an engineer for review.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 - The plug-in will not open: wrong format, or a host upgrade broke an older build.
 - A collaborator opens the session with no sound: authorisation is unresolved, so the settings do not play.
 - Latency while recording: live separation and tuning cannot sit on the monitoring chain.
@@ -124,10 +113,7 @@ A vocal is tuned with a plug-in; bypass A/B shows the vibrato flattened and sibi
 - Over-tuning flattens vibrato: reduce intensity and narrow the range.
 - The master crushes transients into a slab: reduce compression and keep section dynamics.
 
-## Exercise and acceptance criteria
-Tune one vocal with a plug-in and submit the original track, a bypass A/B record, a render and a phase-check record. Pass when format and authorisation were checked, the original is kept, A/B was compared at matched level, real-time and offline paths are separated, mono and phase were checked after rendering, and presets and versions are archived. See [blind listening tests](../blind-listening-tests/) and [API cost and quotas](../ai-api-cost-map/).
-
-## Related entries
+### Related entries
 
 See also: [[glossary:plugin]], [[glossary:stems]], [[glossary:latency]].
 :::

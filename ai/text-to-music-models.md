@@ -16,21 +16,18 @@ instances: []
 sources:
   - https://arxiv.org/abs/2306.05284
   - https://facebookresearch.github.io/audiocraft/api_docs/audiocraft/models/musicgen.html
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "文本生成音乐的条件输入、采样参数和模型架构应查研究原文与官方接口，播放曲库曲目不能证明任何模型能力；本页用可核查资料与逐步核验流程替代曲目试听。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 这一页写给准备把一句话变成可用音频的制作者。读完你应先分清云端闭源、开放权重和本地部署三条路线，理解采样为什么带来随机性，并用可复现的步骤完成一次小批量筛选。所有模型版本、价格、下载、分轨、许可与隐私条款按 2026-11-28 核对，不作为永久承诺。
-
-## 读者前提与学习目标
-
-前提：你听过生成音频，知道提示词、随机种子和导出格式大致是什么。目标有三个：分清官方声明、编辑实测与编辑推断；按固定种子跑一次多样本对照；用对照表判断哪条路线适合当前交付。若你要的是可控人声而不是器乐音频，先读[歌声合成：VOCALOID 系](../model-vocaloid-family/)；比较成本口径见[调用成本与配额](../ai-api-cost-map/)。
 
 ## 一张图分清三条模型路线
 
@@ -70,16 +67,12 @@ source_level: B
 
 一张对照表只能帮助筛选，不能替代条款核验。若结论依赖某个未核实的单价或导出能力，先做小规模试点再决定。
 
-## 失败案例与排查
+## 常见故障定位
 
 - 同一个提示每次结果差很多：采样随机性在起作用，没有固定种子。排查时固定种子与参数，再跑一次确认差异来源。
 - 中段松散、结构不像完整曲子：文本对曲式的约束弱。排查时缩小生成长度，分段生成后在 DAW 里拼接，别指望一句话给出完整曲式。
 - 想要分轨却发现平台不提供：分轨能力随版本变化。排查时按核验日查当前导出说明，需要分轨就换支持分轨的路线或用[分轨与格式](../file-formats-and-stems/)里的方法。
 - 把相似音色当成侵权证据或许可证明：听感不能证明训练数据来源。排查时只记录可查条款，权利问题按[训练数据与同意](../training-data-and-consent/)处理。
-
-## 练习与验收标准
-
-练习：写一条包含风格、乐器、速度与排除项的提示，固定种子生成多条候选，只改乐器描述再生成一组。交付一份条件记录、两张对照表和一页筛选结论。验收标准是：种子与版本可追溯；两组差异能用单变量解释；每条路线都写清核验日；不把曲库播放当作模型能力证据；不把平台许可写成著作权或不侵权保证。做到这些，你比较的是可复现的流程，而不是一次偶然的好听样本。
 
 ## 相关条目
 
@@ -88,10 +81,6 @@ source_level: B
 
 ::: en
 This page is for producers about to turn one sentence into usable audio. By the end you can separate closed cloud, open-weight and local routes, explain why sampling brings randomness, and run a reproducible small-batch selection. All model versions, prices, downloads, stems, licences and privacy terms were checked on 2026-11-28 and are not permanent commitments.
-
-## Prerequisites and learning goals
-
-Prerequisites: you have heard generated audio and broadly know what a prompt, a random seed and an export format are. Goals: separate official statements, editor tests and editor inferences; run one multi-sample comparison at a fixed seed; use a comparison table to pick a route for the current delivery. If you need a controllable vocal rather than instrumental audio, read [Singing synthesis: VOCALOID and Synthesizer V](../model-vocaloid-family/); for cost bases see [API cost and quotas](../ai-api-cost-map/).
 
 ## One diagram: three model routes
 
@@ -131,16 +120,12 @@ Versions, prices, downloads, stem support, licences and privacy policies change 
 
 A table narrows the choice but does not replace terms review. If the decision rests on an unverified price or export capability, run a small pilot first.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - One prompt gives wildly different results: sampling randomness without a fixed seed. Pin the seed and parameters, then rerun to locate the source of the difference.
 - A loose middle that does not feel like a complete piece: text constrains form weakly. Generate shorter sections and assemble them in a DAW instead of expecting one sentence to deliver a full form.
 - Stems are needed but the platform does not offer them: stem support changes by version. Check current export documentation against the verification date, then switch routes or use the methods in [stems and formats](../file-formats-and-stems/).
 - A similar timbre treated as infringement evidence or a licence proof: listening cannot establish training provenance. Record only checkable terms and handle rights questions under [training data and consent](../training-data-and-consent/).
-
-## Exercise and acceptance criteria
-
-Exercise: write one prompt covering style, instrument, tempo and exclusions, generate several candidates at a fixed seed, then generate another set changing only the instrument description. Submit one condition record, two comparison tables and a one-page screening conclusion. Pass when seed and version are traceable, each difference is explained by one variable, every route carries a verification date, library playback is never used as evidence of model capability, and platform permission is never written as copyright ownership or non-infringement. You are then comparing a reproducible process, not one lucky pleasing sample.
 
 ## Related entries
 

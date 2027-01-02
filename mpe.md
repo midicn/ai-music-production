@@ -24,19 +24,16 @@ sources:
   - https://cdn-resources.ableton.com/resources/pdfs/push-manual/3/2024-11-05/push3-manual-en.pdf
   - MPE 规范对 Zone、主通道与成员通道的约定，对照 MMA 公开规范整理。
   - 每音弯音与 RPN 6 的配置方式（公开实现文档）。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 传统通道消息由整条通道共享。和弦里想把一个音推高，其他音也会跟着弯；想让一个音变亮，整条通道都变。MPE 的做法是把每个音放到独立通道，让表情跟着音走而不是跟着通道走。
-
-## 读者前提与学习目标：是什么与为什么
-
-读者需要知道通道是状态字节低四位的地址，弯音、CC 与通道压力都是通道消息，理解一个通道上的消息会被该通道所有音共享。这里的「是什么」是 MPE 这种一音一通道的分配方式，以及主通道与成员通道的分工；「为什么」要单独学，因为弦乐四重奏、吉他推弦与合成器独奏都需要每音独立表情，而普通通道消息做不到。读完应能回答：MPE 是什么、为什么要占这么多通道、怎么听出来每音表情独立、哪里容易错。四问答完，才知道为什么通道会突然不够用。
 
 ## 问题
 
@@ -66,15 +63,11 @@ MPE 不是新协议，仍是 MIDI 1.0 消息。它不是复音触后的别名。
 {"src":"assets/images/prod-mpe.svg","alt":"MPE 复音表达的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for MPE: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 先确认控制器与音源都开启 MPE 模式，再读两端的弯音范围，确保主通道与成员通道的设置符合预期。然后用 RPN 6 设定 Zone，记下主通道与成员通道的编号。接着弹一个和弦，逐个音施加弯音，听是否只有目标音移动；再逐个施加压力与 CC74，确认亮度变化只落在该音上。录完后检查通道分配是否完整，尤其不要执行合并通道操作。最后把成员通道数与复用情况写进工程说明。每一步都留下可核对的结果，例如「第三个音的弯音只影响自己」，而不是笼统的「表情正常」。
 
-## 具体案例
-
-库里的 oga-000087 有 11 个通道，其中弯音最密的一条有 5725 条，但 34 个音共享同一条曲线，正好是普通通道消息共享表情的反例。oga-000327 有 14 个通道共 5848 条弯音，主音与节奏吉他各占一条通道，可以看出按声部分配时的边界。oga-000003 的 176 条弯音有 173 条在第 1 通道，150 个音一起承受，说明共享通道时表情几乎不能独立。听这些文件时重点看弯音事件落在哪些通道上，具体数值以实际解析为准，这里只示范怎样判断共享还是独立。
-
-## 失败案例与排查
+## 常见故障定位
 
 按现象回查，先确认模式与范围，再谈表情曲线。
 
@@ -85,10 +78,6 @@ MPE 不是新协议，仍是 MIDI 1.0 消息。它不是复音触后的别名。
 | 多个音一起变亮 | 成员通道被复用 | 通道分配记录 | 增加通道或减少同时音数 |
 | 压力改变整条通道 | 把通道压力当复音触后 | 消息类型与模式 | 在 MPE 模式下使用成员通道 |
 | 录音后表情丢失 | 执行了合并通道 | 通道与控制器数据 | 保留原通道分配 |
-
-## 练习与验收标准：怎么听出来、哪里容易错
-
-练习从对比开始：先用普通模式弹一个四音和弦，只弯其中一个音，听整条通道一起移动；再切到 MPE 模式重复，确认只有目标音移动。第二步是压力测试，给四个音不同压力，说出亮度是否各自变化，并回查它们所在的通道。验收标准写具体：能说明 MPE 仍是 MIDI 1.0 消息，能解释为什么成员通道数不等于复音数，能说出 RPN 6 的作用。哪里容易错，就错在把 MPE 当新协议、把成员通道当复音数、把通道压力当复音触后；这三点说清，本条即达标。
 
 ## 相关条目
 
@@ -130,13 +119,9 @@ MPE is not a new protocol but MIDI 1.0 messages. It is not another name for poly
 {"type": "instrument", "gm": "Violin", "synth": "bowed", "phrase": ["C4", "E4", "G4", "C5"], "label": "One channel, one expression", "label_en": "One channel, one expression", "hint": "听和弦共享同一条曲线，想象 MPE 把每个音分到独立通道", "hint_en": "Hear the chord share one curve and imagine MPE giving each note its own channel"}
 ```
 
-## Executable steps
+## Walkthrough
 
 Confirm both controller and source are in MPE mode, then read bend ranges on both ends so master and member settings match expectations. Set the zone with RPN 6 and record master and member channel numbers. Play a chord and bend each note in turn, checking that only the target moves; then apply pressure and CC74 individually, confirming brightness changes only on that note. After recording, check that channel assignments survived — especially that no merge-channels was run. Finally write member count and reuse into the session notes. Keep a checkable result per step, such as "third note's bend affects only itself", not "expression looks fine".
-
-## A concrete case
-
-In the library, oga-000087 has 11 channels, the densest bend channel carrying 5725 events while 34 notes share that one curve — a clear counterexample to independent expression. oga-000327 has 14 channels and 5848 bends, with lead and rhythm guitar each on one channel, showing the boundary when allocating by part. oga-000003 has 176 bends, 173 of them on channel 1, with 150 notes sharing them — shared channels leave almost no independence. Focus on which channels carry bend events; verify figures by parsing. These entries only show how to judge shared versus independent.
 
 ## Failure cases and checks
 
@@ -150,11 +135,11 @@ Work by symptom: mode and range first, expression curve second.
 | Pressure changes whole channel | Channel pressure read as poly aftertouch | Message type and mode | Use member channels in MPE mode |
 | Expression lost after recording | Channels merged | Channel and controller data | Preserve original assignments |
 
-## Exercises and acceptance: how to hear it and where it goes wrong
+### Exercises and acceptance: how to hear it and where it goes wrong
 
 Start with a comparison: in ordinary mode bend one note of a four-note chord and hear the whole channel move; switch to MPE and repeat, confirming only the target moves. Next, pressure test: give four notes different pressures, say whether brightness changes individually, and check their channels. Acceptance is concrete: you can state that MPE is still MIDI 1.0, explain why member channels are not polyphony, and say what RPN 6 does. The places to go wrong are treating MPE as a new protocol, member channels as polyphony, and channel pressure as poly aftertouch. Get those three right and this entry is learned.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:midi-protocol]], [[instrument:violin]], [[instrument:midi-controller]].
 :::

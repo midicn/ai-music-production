@@ -33,11 +33,12 @@ sources:
   - "https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/core/qa_audio.py"
   - "https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline"
   - "https://studio.midicn.com/"
-updated: "2027-01-01"
+updated: 2027-01-02
 reviewed_on: "2027-01-01"
 next_review: "2027-07-01"
 freshness: "current"
 source_level: "B"
+content_type: article
 ---
 
 ::: zh
@@ -135,6 +136,11 @@ AI 音频常把所有乐器糊在正中间，或混响加得太湿导致人声�
 
 在[从主题卡到成片的七步管线](../ai-song-to-mv-pipeline/)里把 QA 设为硬门禁；用[本地模型横评地图](../local-ai-music-models-2026/)挑选人声更清楚的模型；发布前核对[AI 音乐商用许可总览](../ai-music-commercial-license/)。
 
+### 关联条目
+
+[[glossary:loudness-normalization]]、[[glossary:true-peak]]、[[glossary:reverb]]
+:::
+
 ::: en
 The usual problem with AI-generated audio is not that it is too quiet. It is inconsistent loudness, mud in the low end, vocals buried by accompaniment, abrupt cut-offs and hidden clipping. Mixing and QA aim to bring output to a deliverable baseline, not to rewrite the song.
 
@@ -187,3 +193,4 @@ Check the raw vocal stem. If lines are unintelligible before mixing, regenerate 
 ## Next steps
 
 Make QA a hard gate in the [seven-step pipeline](../ai-song-to-mv-pipeline/), pick clearer vocal models with the [local model map](../local-ai-music-models-2026/), and check [licensing](../ai-music-commercial-license/) before release.
+:::

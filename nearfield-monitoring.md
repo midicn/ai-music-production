@@ -22,21 +22,18 @@ instances:
 sources:
   - Newell, Philip，Recording Studio Design（Focal Press）— 近场监听与房间关系章节核对，未引用
   - Toole, Floyd，Sound Reproduction（Focal Press）— 听音位置与低频边界增益章节核对，未引用
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 ## 要解决的事
 
 近场监听把音箱放在一米左右，听者主要听到直达声。它让中频判断更可靠，但小口径低频有限。问题是何时信它，何时换一套系统。
-
-## 读者前提与学习目标
-
-开始前只要知道声音会随距离与房间而变化，并且能听出人声是否清楚，就够用了。不需要先学会声学测量，知道贴墙会抬高低频、桌面会染色中频即可。读完应做到四件事：说出近场箱为什么中频可信、低频不可信；按高音单元齐耳、离墙留距的顺序摆位；解释为什么音量要控制在起点区间；用耳机复核判断小箱的低频是否可信。文中的距离、音量与频率数值都是起点和示例，用来建立尺度感，不是固定设置。下面的可执行步骤、具体案例、失败排查与练习验收，是通向这些目标的具体路径。
 
 ## 背后的逻辑
 
@@ -58,7 +55,7 @@ source_level: B
 {"src":"assets/images/prod-nearfield-monitoring.svg","alt":"近场监听的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Nearfield Monitoring: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 把两只音箱放到一米左右的起点距离，高音单元与耳朵齐平，形成等边三角形。
 2. 让音箱离墙留出距离，避免边界增益把低频抬高。
@@ -75,11 +72,7 @@ source_level: B
 
 人声站得住，意思是它在混音里有清楚的位置，不会被伴奏吃掉。钢琴中低音区浑浊，通常不是录音问题，而是小箱无法还原那一段的细节。鼓的瞬态清楚与否，决定了节奏能不能听出来。换到耳机后低频突然多出一截，就是近场箱低频不可信的直接证据；反过来在小箱上把低频推得很满，到耳机里往往会轰头。
 
-## 具体案例
-
-拿 mutopia-000546 做第一组对照：人声与钢琴集中在中频，近场最容易听出鼻音与掩蔽，照可执行步骤第 5 步用熟悉的材料校准中频。第二组用 groove-000000，放克鼓循环的瞬态与底鼓在小箱上是否立得住一听便知，适合检验第 6 步。第三组用 oga-000057，钢琴与两种贝斯同场，可检查低频延伸与中低频厚度，也最容易暴露小箱低频不可信。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -94,23 +87,12 @@ source_level: B
 
 以为近场就是准确，贵的就是平的。近场只保证中频可信，低频与超低频必须另找参照。开大音量只会让等响曲线替你做决定。
 
-## 练习与验收标准
-
-练习一：按可执行步骤第 1 到第 4 步摆位与校准，记录音箱距离、高音单元高度与工作音量。验收标准是能说明每一步为什么这么做，而不是照抄数值。
-
-练习二：在 mutopia-000546 上判断人声鼻音与掩蔽，再换耳机复核。验收标准是能指出中频可信的具体表现，并说明低频为什么不能只信小箱。
-
-练习三：在 oga-000057 上比较小箱与耳机的低频，写出两边判断的差别。验收标准是能说明哪一边更可信，以及过度补偿会在哪里暴露。
-
-练习四：做一次单声道检查。验收标准是能听出相位抵消造成的消失，并给出摆位或接线的排查方向。
-
 ## 相关条目
 
 进一步对照：[[glossary:nearfield-monitor]]、[[glossary:reference-monitor]]、[[glossary:monitoring]]、[[glossary:room-mode]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-nearfield-monitoring-en.svg","alt":"近场监听的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Nearfield Monitoring: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -118,10 +100,6 @@ source_level: B
 ## The problem to solve
 
 Nearfield monitoring places speakers about a metre away, so the listener hears mostly direct sound. That makes the midrange dependable, but small woofers run out of low end. The question is when to trust them and when to check on another system.
-
-## Prerequisites and learning goals
-
-Before starting, it is enough to know that sound changes with distance and room, and to hear whether a voice is clear. You do not need acoustic measurement first; knowing that a wall lifts bass and a desk colours the midrange is enough. By the end you should be able to do four things: say why nearfields are trustworthy in the midrange and not in the bass; place them with tweeters at ear height and space behind; explain why level sits in a starting range; and use headphones to confirm whether the small speakers' low end is reliable. The distance, level and frequency figures here are starting points and examples for getting a sense of scale, not fixed settings. The executable steps, concrete case, troubleshooting and exercises below are the route to those goals.
 
 ## The logic behind it
 
@@ -139,7 +117,7 @@ Calibrate level and placement, then check the midrange on a familiar voice and p
 
 The order cannot be reversed: fix level and placement before judging material, or you cannot tell whether the problem is the setup or the mix. A familiar voice and piano are the best references because you remember how they normally sound. Desk reflection colours the midrange, so raising or tilting the monitors often helps more than changing them. A mono check exposes phase problems because cancellation between the two channels suddenly becomes obvious.
 
-## Executable steps
+## Walkthrough
 
 1. Place the two speakers roughly a metre away as a starting point, tweeters at ear height in an equilateral triangle.
 2. Leave space behind the cabinets so boundary gain does not lift the bass.
@@ -156,11 +134,7 @@ Does the voice hold its place, does the piano's middle-low register turn muddy, 
 
 A voice holds its place when it has a clear position in the mix and is not swallowed by accompaniment. A muddy piano middle-low is usually not a recording fault but a limit of what the small box can reproduce. Clear drum transients determine whether the rhythm can be followed. When bass suddenly appears on headphones, that is direct evidence the nearfield's low end is unreliable; conversely, bass pushed hard on the small box usually booms in headphones.
 
-## A concrete case
-
-Use mutopia-000546 for the first comparison: voice and piano sit in the midrange, where nearfields most easily reveal nasal tone and masking, so follow step 5 with familiar material. The second pair is groove-000000, whose funk loop's transients and kick either hold up on a small box or not, ideal for step 6. The third is oga-000057, where piano and two basses together test low-end extension and mid-low thickness, and most quickly expose an unreliable low end. All three are in this page's instance list and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -185,7 +159,7 @@ Exercise three: compare small-box and headphone bass on oga-000057 and write dow
 
 Exercise four: do a mono check. The acceptance criterion is hearing cancellation caused by phase and giving a placement or wiring direction to investigate.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:nearfield-monitor]], [[glossary:reference-monitor]], [[glossary:monitoring]], [[glossary:room-mode]].
 :::

@@ -22,18 +22,15 @@ instances:
 sources:
   - Giannoulis, Massberg and Reiss, Digital Dynamic Range Compressor Design, JAES 2012.
   - Huber and Runstein, Modern Recording Techniques, dynamics chapter.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你已经能把一条轨道推到合适的音量，也知道增益衰减表读的是检测器认为超过阈值的部分，而不是输出音量。不需要先学完整个信号链，但至少要能在 DAW 里找到压缩器的五个旋钮、旁通按钮和增益衰减读数。读完你应该能回答四个问题：阈值该跟着什么走；比率改变的是哪一段斜率；启动与释放各自控制增益变化的哪个阶段；拐点为什么会让同一条曲线听起来像两种处理。更重要的是，你要能在同一条音频上做出可重复的旁通对照，而不是靠换一首歌来判断设置好坏。
-
 ## 这件事难在哪
 
 「压一下」这句话里至少藏着五个参数。只动阈值，声音会忽然变扁；把启动与释放配好，压缩才像在托住演奏，而不是把它按平。
@@ -72,7 +69,7 @@ source_level: B
 {"src":"assets/images/prod-compressor-parameters.svg","alt":"压缩器的五个参数的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Five Compressor Settings: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一条素材，不要边比较边换曲。先在 DAW 里复制出两份完全相同的片段，一份做旁通参照。
 2. 旁通所有压缩，记下素材本身的峰值与响度大致位置，确认没有削波。
@@ -81,13 +78,7 @@ source_level: B
 5. 保持阈值不动，分别只改启动、只改释放、只改拐点，每改一次就做一次旁通对照，并记下你听到的具体变化。
 6. 打开补偿增益，把处理前后的整体响度匹配到大致相同，再重新听一遍。不匹配响度的对照几乎一定会让更响的那个显得更好。
 
-## 具体案例
-
-设想一条军鼓与贝斯同时出现的短循环，你只怀疑军鼓的音头被压平。可核查的做法是：先把压缩完全旁通，单独听军鼓，确认音头本身的形状；然后只开压缩，把启动从几十毫秒逐步收短，每次都渲染出同一段音频的副本，按上一步匹配响度后比较。你能核查的不是某个插件面板上的数字，而是音头边缘还在不在这件可听可复现的事。
-
-第二个场景是人声强句忽然变薄。不要先去动比率，先确认阈值是否跟着这一句的电平走：把强句位置单独循环，调阈值直到衰减读数出现，再听弱句是否仍完整保留。如果弱句消失，问题在阈值或拐点，不在比率。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -99,23 +90,12 @@ source_level: B
 
 排查顺序建议固定为：补偿增益、启动、释放、阈值、拐点、比率。先排除电平错觉，再排除时间常数，最后才讨论稳态曲线。
 
-## 练习与验收标准
-
-练习一：在同一条鼓循环上做出快启动与慢启动两个渲染，匹配响度后让别人盲听，看能否指出哪个保留了音头。验收标准是你能说出判断依据来自哪一次对照，而不是来自插件名字。
-
-练习二：固定比率与拐点，只用阈值制造强句被压、弱句完整的结果，并记录强句和弱句各自的衰减读数。验收标准是弱句读数为零或接近零，同时强句有明确衰减。
-
-练习三：把 9 dB 静态例子自己算一遍，再说明为什么真实启动阶段的读数不会严格等于 6 dB。验收标准是你能区分静态曲线算术与实际时间响应。
-
-完成这三步后，你应该能在不看预设的情况下，从旁通状态出发，用不超过六次调整得到可解释的设置。做不到时，回到排查表按顺序重来，不要继续叠加旋钮。
-
 ## 相关条目
 
 进一步对照：[[glossary:compressor]]、[[glossary:sidechain]]、[[glossary:bus]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-compressor-parameters-en.svg","alt":"压缩器的五个参数的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Five Compressor Settings: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -152,12 +132,6 @@ Play a drum loop and listen to the edge of the snare, then pull attack from 30 m
 
 This source only plays a bass phrase. It does not load a compressor and will not vary attack for you. There is one way to verify an attack difference: render the same audio twice, once with a fast attack and once with a slow one, match output level, then compare.
 
-## Easy to get wrong
-
-That compression is a volume knob; that a higher ratio means louder; that the fastest attack is always safest.
-
-All three come from the same habit: reading the reduction meter as loudness, or treating one number as a prescription across material. The knee is just as easy to overlook. A soft knee eases in then tightens; a hard knee changes slope right at threshold. Around that point the two can differ more in practice than another 1 dB of threshold would.
-
 ## Actionable steps
 
 1. Pin one piece of material. Do not change songs mid-comparison. Duplicate one passage in the DAW and keep one copy as the bypass reference.
@@ -166,12 +140,6 @@ All three come from the same habit: reading the reduction meter as loudness, or 
 4. Adjust threshold alone until the intended loud phrase shows acceptable reduction, then stop. Do not touch another control.
 5. Hold threshold still and change only attack, then only release, then only knee. Make a bypass comparison after each change and write down what you actually heard.
 6. Enable makeup gain, match approximate loudness before and after, and listen again. An unmatched comparison will almost always make the louder version sound better.
-
-## A concrete case
-
-Take a short loop with snare and bass together where you suspect the snare attack has been flattened. A checkable approach: bypass compression completely, hear the snare alone and confirm the shape of its own attack; then enable compression and shorten attack in steps, rendering a copy of the same audio each time. Match loudness as in the previous step and compare. What you can verify is not a number on a plugin panel but whether the edge of the attack is still there — something you can hear and reproduce.
-
-A second case is a loud vocal phrase that suddenly thins out. Do not reach for ratio first. Check whether threshold follows that phrase: loop the loud phrase on its own, bring threshold down until reduction appears, then see whether the quiet phrases stay intact. If they disappear, the problem is threshold or knee, not ratio.
 
 ## Failure cases and checks
 
@@ -195,7 +163,7 @@ Exercise three: work through the 9 dB static example yourself, then explain why 
 
 After these three, you should be able to start from bypass and reach an explainable setting in no more than six moves without looking at a preset. If you cannot, go back to the check table in order instead of stacking more controls.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:compressor]], [[glossary:sidechain]], [[glossary:bus]], [[instrument:drum-kit]].
 :::

@@ -24,7 +24,7 @@ sources:
   - 厂商公开的产品说明、平台与免费方式（2026-10 复核）。
   - 循环、鼓手与智能乐器的功能范围，参考官方文档。
   - 与 Logic 的工程兼容关系；官方支持文档是主要依据。
-updated: 2026-12-18
+updated: 2027-01-02
 tool_kind: daw
 tool_vendor: Apple
 tool_form: 桌面应用
@@ -36,10 +36,10 @@ reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="GarageBand">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -118,15 +118,7 @@ source_level: B
 
 先学三件事：循环与鼓手、智能乐器与录音、导出与升级到 Logic。配合「数字音频工作站」「编曲与作曲的分界」「响度表」读。
 
-## 读者前提与学习目标
-
-读前你需要知道循环、鼓手与智能乐器各是什么，也要能听出一个 demo 与成品的差别；如果还不清楚 DAW 是什么，先读「数字音频工作站」。学完这篇，你应该能回答：什么阶段该留在 GarageBand、什么阶段该上 Logic；循环如何跟着工程速度走；以及怎么用一段短歌验证录音到导出的整条链路。文中设置都是起点或示例。
-
-```image
-{"src":"assets/images/prod-garageband.svg","alt":"GarageBand 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for GarageBand: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
-## 可执行步骤
+## 上手操作
 
 1. 先选一个空工程，定好速度与调，作为起点。
 2. 从循环浏览器拖入鼓与贝斯，确认循环速度跟随工程。
@@ -135,10 +127,6 @@ source_level: B
 5. 在手机或平板上记录动机，回到 Mac 继续；注意文件管理与云同步。
 6. 导出成品，或把工程用 Logic Pro 打开继续做，确认升级后仍能改音符与音色。
 7. 交付前确认格式与响度够用。
-
-## 具体案例
-
-用库里的 mutopia-000001（人声加钢琴的短歌）对照入门工程的录音与混音层次：先只放人声与钢琴，确认层次不被循环盖住。用 abcmisc-000433（一分半传统圆舞曲）练循环与简单编曲：把循环拖进时间线，只取需要的一层。用 groove-000007（不到半分钟摇滚鼓循环）设置鼓手复杂度：从低到高试，判断背景是否太满。用 oga-000020（一分钟城堡场景配乐）做短片配乐的入门做法：用循环拼出段落。四首都在实例的清单里。
 
 ## 怎么听出来：参数与听感的对应
 
@@ -150,7 +138,7 @@ source_level: B
 | 智能乐器手势 | 和弦直接出声 | 换和弦判断 |
 | 导出格式 | 交付可用性不同 | 在另一设备试听 |
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -160,14 +148,7 @@ source_level: B
 | 移动版文件丢失 | 云同步与文件管理问题 | 手动备份 |
 | 复杂变化做不出来 | 自动化颗粒度粗 | 回 Logic 做 |
 
-## 练习与验收标准
-
-练习一：用 mutopia-000001 做出人声不被盖住的 demo。验收：静音人声后背景仍成立，打开后人声清晰。练习二：用 abcmisc-000433 把循环改成不同速度。验收：改速后循环仍对齐。练习三：用 groove-000007 设置鼓手。验收：复杂度从低到高各做一版，能指出哪版留出人声空间。三项通过，才算把入门流程走完。
-
-
 ## 四问自检：是什么、为什么、怎么听出来、哪里容易错
-
-收尾时用四句话自检。是什么——这页解决的是哪一类具体工作，而不是一张功能清单；为什么——判据来自工作流、参数与听感的对应，不是名字或价格；怎么听出来——用实例里的真实曲目做等响 A/B，先对齐响度再判断；哪里容易错——版本、授权、交接与主观响度差是最常见的翻车点。四句都写得出来，才算把判据学会。
 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e q e q e q e","bpm":100,"label":"100 BPM 的入门节拍","label_en":"A beginner pulse at 100 BPM","hint":"先跟着拍手，再想循环里的哪一层该省掉","hint_en":"Clap along first, then decide which layer the loop can lose"}
@@ -256,11 +237,7 @@ To go deeper, Logic Pro is the same-family upgrade. For cross-platform work, Stu
 
 Learn three things first: loops with the drummer, smart instruments and recording, and exporting or moving up to Logic. Read the entries on the DAW, the line between arranging and composing, and loudness metering.
 
-## Reader prerequisites and learning goals
-
-Before reading, you should know what loops, a drummer and smart instruments are, and be able to hear the difference between a demo and a finished piece. If a DAW itself is new, read the Digital Audio Workstation page first. By the end you should be able to answer: when to stay in GarageBand and when to move to Logic; how loops follow the project tempo; and how a short song verifies the path from recording to export. All settings are starting points or examples.
-
-## Executable steps
+## Walkthrough
 
 1. Start an empty project and set tempo and key as a starting point.
 2. Drag drums and bass from the loop browser, confirming the loops follow the project tempo.
@@ -269,14 +246,6 @@ Before reading, you should know what loops, a drummer and smart instruments are,
 5. Capture an idea on a phone or tablet and continue on the Mac; watch file management and cloud sync.
 6. Export a finished file, or open the project in Logic Pro and confirm notes and sounds can still be edited there.
 7. Before delivery, check that format and loudness are sufficient.
-
-## Concrete cases
-
-Use mutopia-000001 (a short voice-and-piano song) for recording and mixing layers in a starter project: place only voice and piano first, and confirm loops do not cover them. Use abcmisc-000433 (a ninety-second waltz) for loops and simple arranging: drag loops into the timeline and take only the layer you need. Use groove-000007 (a short rock drum loop) to set drummer complexity: try low to high and judge whether the background is too full. Use oga-000020 (a one-minute castle cue) for starter picture scoring: assemble sections from loops. All four are in the instance list.
-
-```image
-{"src":"assets/images/prod-garageband-en.svg","alt":"GarageBand 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for GarageBand: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
 
 ## How to hear it: mapping parameters to sound
 
@@ -288,7 +257,7 @@ Use mutopia-000001 (a short voice-and-piano song) for recording and mixing layer
 | Smart instrument gesture | A chord sounds directly | Change chords and listen |
 | Export format | Delivery usefulness differs | Try it on another device |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -301,15 +270,6 @@ Use mutopia-000001 (a short voice-and-piano song) for recording and mixing layer
 ## Exercises and acceptance criteria
 
 Exercise one: make a demo from mutopia-000001 where the voice is not covered. Pass when the background holds with the voice muted and the voice is clear when open. Exercise two: retempo abcmisc-000433. Pass when loops still align after the change. Exercise three: set the drummer on groove-000007. Pass when you can make low and high complexity versions and name which leaves room for the voice. All three mean the starter workflow is complete.
-
-
-## Self-check: what it is, why it works, how to hear it, where it goes wrong
-
-Close with four sentences. What it is: the specific job this page helps with, not a feature list. Why it works: the criteria come from workflow, parameters and what you hear, not from names or prices. How to hear it: use the real tracks in the instance list for level-matched A/B. Where it goes wrong: versions, licensing, handoff and unequal loudness are the common failures. If all four can be written in your own words, the criteria are learned.
-
-```audiolab
-{"type":"rhythm","sig":"4/4","pattern":"q e q e q e q e","bpm":100,"label":"A beginner pulse at 100 BPM","label_en":"A beginner pulse at 100 BPM","hint":"Clap along first, then decide which layer the loop can lose","hint_en":"Clap along first, then decide which layer the loop can lose"}
-```
 
 ## Related entries
 

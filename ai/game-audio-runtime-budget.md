@@ -19,24 +19,15 @@ sources:
   - https://www.fmod.com/docs/2.04/studio/glossary.html
   - https://www.audiokinetic.com/
   - https://www.fmod.com/docs/2.04/studio/authoring-events.html
-updated: "2026-11-29"
+updated: 2027-01-02
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-一段循环在展示器里播放流畅，进游戏后却可能和玩法系统一起抢 CPU：同时发声数超过预算、采样率被重采样、效果链在移动设备上掉帧。运行时预算就是把这些开销提前写成数值上限，并在真机上逐项验收，而不是等上线后再优化。
-
-本页面向音频设计师、技术音频和性能优化工程师，学完应能为一段玩法写出声音数、内存、CPU 和延迟的预算表，并设计对应的实测记录。前提是你能在目标设备上读取性能计数并触发代表性场景；背景见[游戏状态切换表](../game-state-transition-map/)与[AI 游戏音频](../ai-for-game-audio/)。本文只讲可核查流程，不承诺任何设备的固定性能数字，易变事实按 2026-11-29 核验。
-
-```image
-{"src":"assets/images/game-audio-loop.svg","alt":"游戏音频从循环、分层、状态切换进入中间件，再经过延迟、断网、长时运行与故障切换验收，最后交付运行时资产。","alt_en":"Game audio moves from loops and layers through state switching and middleware, then latency, offline, long-run and failover testing before runtime delivery.","caption":"自绘示意图：展示版好听不等于引擎里可用。","caption_en":"Original diagram: a polished demo is not proof of engine-ready audio.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## 运行时预算的构成
 
 预算表至少覆盖五类：同时发声数、内存占用、CPU 开销、触发到出声的延迟、存储与带宽。每类写数值上限、测量条件、测量工具和超限时动作。上限不是从别的项目抄来的常数，而是按目标设备、目标场景和项目内容实测后协商出来的约束。
@@ -45,7 +36,7 @@ source_level: B
 
 五类要一起看。降低声音数通常会减少 CPU，但可能让分层变薄；提前加载样本会降低首次触发延迟，却会抬高内存峰值。预算表的作用是让这些取舍有记录可查，而不是靠某个人的记忆。
 
-## 可执行步骤：建立预算表
+## 上手操作
 
 第一步，确定目标场景。选三到五个最重的场景，例如大规模战斗、密集脚步、多语音对话、开放区域环境。每个场景写清玩法条件、预期同时发生的音频事件和持续时间。只测轻场景会得出过于乐观的预算。
 
@@ -69,15 +60,7 @@ CPU 记录总占用和音频线程耗时两个值。总占用受其他系统影�
 
 延迟按事件类型分别测。一次性音效、状态切换音乐和流式加载的延迟机制不同，混在一起平均会掩盖问题。记录触发到出声的时间，并标注是否包含加载等待。
 
-## 具体案例：一款移动游戏的预算
-
-设定一个可核查的练习：目标设备为中端手机，目标帧率六十帧。选三个场景：探索、十人战斗、菜单。预算先由团队商定上限，例如同时发声数上限三十二、常驻音频内存十六兆字节、音频线程平均耗时不超过总帧预算的百分之十、状态切换触发延迟低于一百二十毫秒。这些数值是练习设定，不是通用标准。
-
-探索场景测三轮，记录同时发声数十八、内存峰值十二兆字节、音频线程耗时百分之七、切换延迟九十毫秒，通过。十人战斗测三轮，同时发声数达到四十一、内存峰值十九兆字节、音频线程耗时百分之十六、延迟一百六十毫秒，四项中三项超限。
-
-排查按层拆解：发现脚步声每个角色各占一个实例，十人叠加产生十个实例；音乐层与环境层各自双声道常驻；状态切换等待流式缓冲填满。对应动作是脚步按距离合并为最多四个实例、环境改流式、战斗音乐预加载前两小节。复测后四项回到上限以内，记录写清每项改动前后的数值，不写大约改善。
-
-## 失败案例与排查
+## 常见故障定位
 
 失败一，用开发机代替目标设备。表现为开发机流畅而真机掉帧。排查方法是核对设备型号与系统版本是否写进记录；正确做法是目标设备复测独立成一步，开发机只用于初筛。
 
@@ -107,16 +90,6 @@ CPU 记录总占用和音频线程耗时两个值。总占用受其他系统影�
 :::
 
 ::: en
-## Reader prerequisites and learning goals
-
-A loop that plays smoothly in a preview player may compete with gameplay for CPU in engine: too many concurrent voices, unexpected resampling, or effect chains that drop frames on mobile devices. A runtime budget writes these costs as numeric ceilings up front and verifies them item by item on target hardware, instead of optimising after release.
-
-This page is for audio designers, technical audio staff and performance engineers. By the end you should be able to write a budget table for a gameplay slice covering voice count, memory, CPU and latency, plus the measurement records that support it. You need access to performance counters and repeatable scenario triggers on target devices; see [game state transition map](../game-state-transition-map/) and [AI for game audio](../ai-for-game-audio/). This page covers checkable process only, promises no fixed performance figure for any device, and dates volatile facts to 2026-11-29.
-
-```image
-{"src":"assets/images/game-audio-loop.svg","alt":"游戏音频从循环、分层、状态切换进入中间件，再经过延迟、断网、长时运行与故障切换验收，最后交付运行时资产。","alt_en":"Game audio moves from loops and layers through state switching and middleware, then latency, offline, long-run and failover testing before runtime delivery.","caption":"自绘示意图：展示版好听不等于引擎里可用。","caption_en":"Original diagram: a polished demo is not proof of engine-ready audio.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## Components of a runtime budget
 
 A budget table covers at least five categories: concurrent voices, memory, CPU cost, trigger-to-sound latency, and storage and bandwidth. Each category states a numeric ceiling, measurement conditions, the tool used and the action when the ceiling is exceeded. A ceiling is not a constant copied from another project; it is a constraint agreed after measurement on target devices in target scenarios.
@@ -125,7 +98,7 @@ Voice count is the number of concurrently playing audio instances, including mus
 
 Read the five together. Lowering voice count often reduces CPU but thins the layers; preloading samples reduces first-trigger latency but raises peak memory. The budget table makes these trade-offs reviewable rather than dependent on someone's memory.
 
-## Executable steps: build the budget
+## Walkthrough
 
 Step one, choose target scenarios. Pick three to five heaviest cases such as large combat, dense footsteps, multi-voice dialogue and open-area ambience. For each, write gameplay conditions, expected concurrent audio events and duration. Measuring only light scenarios yields overly optimistic budgets.
 
@@ -149,15 +122,7 @@ Record both total CPU load and audio-thread time. Total load is affected by othe
 
 Measure latency per event type. One-shot effects, state-change music and streaming loads have different mechanisms, and averaging them together hides problems. Record trigger-to-sound time and mark whether loading wait is included.
 
-## Concrete case: budgeting a mobile game
-
-Use a checkable exercise. Target a mid-range phone at sixty frames per second with three scenarios: exploration, ten-character combat and menu. The team agrees on ceilings, for example thirty-two concurrent voices, sixteen megabytes of resident audio memory, audio-thread time under ten percent of the frame budget and state-change latency below one hundred twenty milliseconds. These figures are exercise settings, not universal standards.
-
-Exploration measured three times gives eighteen voices, twelve megabytes peak, seven percent audio thread and ninety milliseconds latency, all passing. Ten-character combat measured three times gives forty-one voices, nineteen megabytes, sixteen percent and one hundred sixty milliseconds, with three of four items over limit.
-
-Break down by layer: each character triggers a separate footstep instance, producing ten; music and ambience each stay resident in stereo; state change waits for a streaming buffer to fill. Actions are to merge footsteps by distance to at most four instances, stream ambience and preload the first two bars of combat music. Retest brings all four items under ceiling; the record states before and after values for each change, not a vague improvement.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 Failure one, using a development machine instead of the target device. Symptom: smooth on desktop, frame drops on phone. Check whether device model and OS version appear in the record; the fix is an independent retest on target hardware, with the development machine used only for screening.
 

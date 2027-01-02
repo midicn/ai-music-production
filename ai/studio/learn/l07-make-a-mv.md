@@ -17,17 +17,17 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/README.md
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/batches/batch-01/%E9%AA%8C%E6%94%B6%E6%8A%A5%E5%91%8A.md
-updated: "2026-12-31"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "MV 规格、字幕同步、已修复问题与画面边界依据 music-studio/README.md 与 batches/batch-01/验收报告.md；工作台步骤依据 workbench/src/app.js（2026-12-31）。"
 reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 一首歌通过 QA 与歌词门禁后，下一步才是 MV。工坊的 MV 不是“给整首歌配一段视频模型乱动的画面”，而是一条有明确规格、字幕对齐与来源记录的精剪示范：**先用 best-pick 配乐，再按画面分镜生成关键帧与镜头，最后合成字幕与声音**。
 
 ```image
@@ -71,11 +71,9 @@ batch-01 修复过一个关键问题：早期人声 MV 选错配乐、字幕按�
 5. 打开 MP4 同时下载的 `provenance.json`（或再导出项目 JSON 查看 `provenance`），确认每个素材都标了来源与许可状态。
 
 发布的署名、AI 标注与 `pending_review` 红线见 [许可与使用](../../license-and-use/)；整条管线的规则见 [AI 音乐工坊的 S0–S6 流程](../../how-it-works/)。
-
 :::
 
 ::: en
-
 After a song passes QA and the lyric gate comes the MV. A studio MV is not “a video model moving over the whole song”; it is an edited demonstration with explicit specs, subtitle alignment and provenance: **use the best-pick score first, generate keyframes and shots from the storyboard, then composite subtitles and audio**.
 
 ```image
@@ -119,5 +117,4 @@ The workbench condenses the main flow into three steps — **1 pick a topic or d
 5. Open the `provenance.json` downloaded alongside the MP4 (or export the project JSON and inspect `provenance`) to confirm every asset records its source and licence status.
 
 For credits, AI labelling and the `pending_review` red line see [Licence and use](../../license-and-use/); for all pipeline rules see [the S0–S6 workflow](../../how-it-works/).
-
 :::

@@ -21,19 +21,16 @@ instances:
 sources:
   - 多段压缩的分频、斜率与相位取舍——依据来自动态处理与母带教材惯例。
   - 多段处理只修正问题频段的原则，对照母带工程惯例整理。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 多段处理把频谱分成几块，分别控制动态。它的价值是让一个问题频段不要拖累整首。用得好，听众听不出处理过；用得不好，分频点附近会留下断层，整首的相位也变得脆弱。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道均衡与压缩各自做什么，也听过底鼓引起的整体抽吸。不必熟悉多段压缩器的内部电路，但要能听出「低频一敲、全曲一起缩」与「只压低频」的差别。读完应能做到：判断问题是否真的来自某个频段；从两段开始逐步增加，而不是一上来分很多段；每次调整都用 bypass 对比，并检查分频点附近的相位与单声道折叠。相关术语可回查 [[glossary:limiter]] 与 [[glossary:maximizer]]。
 
 ## 问题
 
@@ -51,7 +48,7 @@ source_level: B
 {"src":"assets/images/prod-multiband-mastering.svg","alt":"母带多段处理的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Multiband Mastering: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先问问题是否真的来自某个频段，能用均衡解决就不要上多段。
 2. 从两段开始，起点可把分频点设在 100 到 200 Hz 之间，而不是一次分很多段。
@@ -67,12 +64,6 @@ source_level: B
 
 「能用均衡解决就不要上多段」是这条做法里最省事的一步。如果问题只是某些频率过强，均衡直接衰减即可，不需要引入动态处理与分频相位；多段的代价是分频点附近的相位风险，这个代价只有在问题确实是动态性的时候才值得付。确认值得之后，仍从两段起步：两段已经能解决大多数「低频抽吸、中频挤」的问题。
 
-## 具体案例
-
-musicnet-000257 是德沃夏克四重奏，中频密集，适合听多段处理是否让人声区变薄：如果中频被压过头，四个声部的轮廓会一起消失。pdmx-001129 是贝多芬第五的低频与定音鼓冲击，适合观察低频段是否抽吸——把低频段单独拿掉，听全曲是否跟着忽大忽小。
-
-groove-000008 是灵魂乐鼓循环，低频稳定，适合对照分频点前后的鼓组：把分频点移过底鼓的主要能量区，听鼓组是否从完整变成断层。三条素材都在库中有真实 ID，可按 ID 检索核对；它们提供的是听音参照，不含已经做好多段处理的母带。
-
 ## 听什么
 
 听底鼓出现时低频是否整体下沉，人声是否变薄，镲片是否突然更亮。下面这段钢琴的低音与和弦可以听分频点附近有没有断层。
@@ -83,7 +74,7 @@ groove-000008 是灵魂乐鼓循环，低频稳定，适合对照分频点前后
 
 注意低音与中高音之间是否还连成一件乐器。这是合成演示，没有真实的多段处理链路，练的是对「断层」的注意。真实检查时把处理前后用 bypass 对切并保持响度一致，再折成单声道听分频点附近有无抵消；响度差会冒充音质差，单声道则能暴露立体声里藏着的相位问题。
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -100,11 +91,9 @@ groove-000008 是灵魂乐鼓循环，低频稳定，适合对照分频点前后
 
 还有一种误解是把多段当成「更精细的均衡」。均衡直接改变频响，多段改变的是不同频段的动态，两者解决的问题不同：频率过强用均衡，动态不稳才用多段。把多段当均衡用，既引入相位代价，又没有解决真正的动态问题。
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，取一段带底鼓的素材，分别用全频压缩和只压低频段各做一版，听高频是否还跟着抽吸。第二，把分频点移过底鼓的主要能量区，听鼓组是否从完整变成断层，再移回原处重听。第三，把同一段多段处理前后折成单声道，检查分频点附近有无抵消，并记录段数增加后变化。
-
-验收标准是：能说清多段处理的价值在于「只修问题频段」，以及为什么分得越细相位风险越大；能从两段起步并用 bypass 与单声道检查每一步；遇到全曲抽吸、人声变薄或分频点断层，能分别定位到全频压缩、中频过量与分频相位。做到这三点，多段处理就从「分得越多越高级」回到了只修该修的频段。
+[[glossary:limiter]]、[[glossary:maximizer]]、[[glossary:lufs]]
 :::
 
 ::: en
@@ -113,10 +102,6 @@ Multiband processing splits the spectrum and controls each range. Its value is k
 ```image
 {"src":"assets/images/prod-multiband-mastering-en.svg","alt":"母带多段处理的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Multiband Mastering: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know what EQ and compression each do and have heard the whole mix duck when a kick lands. You need not know a multiband compressor's internal circuit, but you should be able to hear the difference between "the kick pulls everything down" and "only the low band is controlled". By the end you should be able to: judge whether a problem really comes from one band; start with two bands and add gradually; and compare every adjustment with bypass while checking phase near the crossover and in mono. Revisit [[glossary:limiter]] and [[glossary:maximizer]] for terminology.
 
 ## The problem
 
@@ -146,12 +131,6 @@ Ask whether the problem really comes from one band; if EQ solves it, skip multib
 
 "if EQ solves it, skip multiband" is the most economical step here. If a few frequencies are simply too strong, direct attenuation is enough and there is no need to introduce dynamic processing and crossover phase. Multiband's cost is phase risk near the crossover, a price worth paying only when the problem is genuinely dynamic. Even then, start with two bands: they already handle most cases of low-end pumping and a crowded mid.
 
-## Concrete cases
-
-musicnet-000257 is a Dvořák quartet with a dense midrange, suited to hearing whether multiband processing thins the vocal region: if the mids are over-compressed, all four parts lose their outlines. pdmx-001129 is Beethoven's Fifth with its low end and timpani impact, suited to observing low-band pumping — remove the low band alone and hear whether the whole record swells and shrinks.
-
-groove-000008 is a soul drum loop with a steady low end, suited to comparing the kit before and after the crossover: move the crossover across the kick's main energy and hear the kit go from whole to split. All three have real library IDs and can be checked by ID; they supply listening references, not masters with multiband processing already applied.
-
 ## What to listen for
 
 Hear whether the low end ducks when the kick lands, whether the vocal thins, and whether cymbals brighten.
@@ -162,7 +141,7 @@ Hear whether the low end ducks when the kick lands, whether the vocal thins, and
 
 Does bass and mid still sound like one instrument? This is a synthesis demo with no real multiband chain, so it trains attention to a "gap" rather than evaluating a device. For a real check, cut between processed and bypassed versions at matched loudness, fold to mono to hear cancellation near the crossover, and remember that a loudness difference will masquerade as a quality difference while mono exposes phase hidden in stereo.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

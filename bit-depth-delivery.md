@@ -25,19 +25,16 @@ sources:
   - Audio Engineering Society, AES3-2009，数字音频接口的字长与传输规定（标准）
   - Ken C. Pohlmann, Principles of Digital Audio，量化、抖动与噪声整形（教材）
   - BBC 交付技术规范，音频交付文件的位深与文件形态要求（机构规范）
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 交付位深是个容易凭直觉做错的选择：既然 24 位比 16 位高，交 24 位总不会错吧？答案取决于接收方要什么。把位深当成音质档位往上堆，既可能不符合规范，也可能把降位与抖动的责任推给下游。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道位深描述每个样点的幅度精度，也明白把 16 位材料转成 24 位不会凭空恢复细节。不必亲手设计抖动算法，但要能分清原始素材位深、内部运算格式和最终交付格式。读完应能做到：按书面要求确定交付格式；说明抖动为什么只放在最后一次降位；在导出后核对文件属性、真峰值和头尾。相关术语可回查 [[glossary:bit-depth]]、[[glossary:dither]]、[[glossary:noise-floor]] 与 [[glossary:true-peak]]。
 
 ## 位深不是音量档位
 
@@ -68,7 +65,7 @@ source_level: B
 {"src":"assets/images/prod-bit-depth-delivery.svg","alt":"交付位深的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Delivery Bit Depth: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 拿到接收方的书面格式要求，逐项记录位深、采样率、通道和响度规范。
 2. 保存高精度母版，记录最终量化与抖动的设置。
@@ -87,12 +84,6 @@ source_level: B
 
 这五项是操作清单，不是理论要点：每一项都能在交付前用几分钟完成，却能在出问题时省下大量返工。文件体积常被误用为音质指标，实际上它与编码方式和位深都有关，单独看说明不了问题。记录抖动设置的目的是让下一次导出可复现，而不是靠回忆。
 
-## 具体案例
-
-atepp-000195 是钢琴弱奏素材，适合另制 16 位导出并测量结果：弱奏最容易暴露重新量化的失真，用它检验抖动设置是否合适，比用响亮素材更敏感，可按 ID 检索核对。
-
-giantmidi-003263 是和弦尾音的参照，本身不包含加或不加抖动的两个版本，所以不能拿它宣称抖动有效；它的用途是作为听音材料，检验尾音在导出后是否自然。musicnet-000265 是室内乐声部参照，不能据此决定交付所需位深——声部素材不携带交付要求，要求只来自接收方。三条素材都真实存在，都只能当测试材料，不能替代规范。
-
 ## 会坏在哪
 
 容易出错的是把升位深当作修复信息、只留最终有损文件、忘记记录抖动设置，或在交付文件上继续修改却不重新检查。加过抖动不等于噪声必然随音乐起伏；噪声调制、量化误差与编码伪影需要分别检查。
@@ -105,7 +96,7 @@ giantmidi-003263 是和弦尾音的参照，本身不包含加或不加抖动的
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["E4","G4","B4","E5"],"label":"交付前的弱奏参照","label_en":"Quiet-passage delivery reference","hint":"弱奏可帮助选择测试片段，交付位深仍应按规范确定。这里没有16/24位开关，也没有抖动对照。","hint_en":"Quiet passages can help choose test material; delivery depth follows the specification. There is no 16/24-bit switch or dither comparison here."}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -116,11 +107,9 @@ giantmidi-003263 是和弦尾音的参照，本身不包含加或不加抖动的
 | 导出后改了增益却直接发旧文件 | 是否回到母版重做 | 从高精度母版重新生成交付 |
 | 噪声随音乐起伏被一律归因于抖动 | 噪声调制、编码伪影是否排查 | 分开检查三类机制 |
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，取一段钢琴弱奏，导出 16 位两份，一份不加抖动一份按处理器说明加抖动，匹配电平后比较尾音，记录能否可靠分辨。第二，按一份虚构的交付清单逐项导出，再用文件属性和峰值检查核对每一条。第三，故意在交付文件上改一次增益再导出，观察量化被重复的次数，然后从母版重做一遍。
-
-验收标准是：能说清位深、采样率、抖动分别由谁决定；能在拿到交付要求时列出必须核对的清单；能解释为什么加过抖动的文件不能当母版继续使用。做到这三点，交付就从凭经验点导出变成了按规范执行。
+[[glossary:bit-depth]]、[[glossary:dither]]、[[glossary:noise-floor]]、[[glossary:true-peak]]
 :::
 
 ::: en
@@ -129,10 +118,6 @@ Delivery depth is a choice that intuition often gets wrong: since 24 bits is mor
 ```image
 {"src":"assets/images/prod-bit-depth-delivery-en.svg","alt":"交付位深的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Delivery Bit Depth: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know that depth describes the amplitude precision of each sample, and that converting 16-bit material to 24 bits restores no detail. You need not design a dither algorithm, but you should separate source depth, internal processing format and final delivery format. By the end you should be able to: set the delivery format from a written requirement; explain why dither belongs only on the final reduction; and check properties, true peak and boundaries after export. Revisit [[glossary:bit-depth]], [[glossary:dither]], [[glossary:noise-floor]] and [[glossary:true-peak]] for terminology.
 
 ## Bit depth is not a volume setting
 
@@ -178,12 +163,6 @@ Dither breaks the correlation between quantisation error and signal, turning dis
 
 These five are an operating checklist, not theory: each takes a few minutes before delivery and saves extensive rework when something goes wrong. File size is often mistaken for a quality measure, yet it depends on coding and depth, neither of which alone explains anything. Logging dither settings makes the next export reproducible instead of a matter of memory.
 
-## Concrete cases
-
-atepp-000195 is quiet-piano material, suitable for a separate 16-bit export and measurement: quiet passages expose requantisation distortion most readily, making this more sensitive than loud material for judging dither settings. It can be checked by ID.
-
-giantmidi-003263 is a chord-tail reference containing no dithered and undithered versions, so it cannot prove dither works; its use is as listening material to check whether tails remain natural after export. musicnet-000265 is a chamber-music part reference and cannot determine required delivery depth — parts carry no delivery requirements, which come only from the receiver. All three are real entries, usable as test material but not as substitutes for a specification.
-
 ## Where it breaks
 
 Common errors include treating increased depth as restored information, keeping only a final lossy file, losing dither settings, or editing delivery files without rechecking. Dither does not inherently make noise pump with the music; noise modulation, quantisation error and codec artifacts are separate issues.
@@ -192,7 +171,7 @@ The sneakiest error is tweaking a delivery file and sending it as is, leaving tw
 
 The quiet passage referenced above helps choose test material; delivery depth still follows the specification. There is no 16/24-bit switch and no dither comparison here.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

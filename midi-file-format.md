@@ -23,19 +23,16 @@ sources:
   - https://midi.org/standard-midi-files
   - SMF 1.0 规范对 MThd 与 MTrk 的结构定义（MMA 公开规范）。
   - format 0、1、2 与 division 的用法，参考音序器文档。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 文件格式决定事件怎样排队，也决定拆轨与变速是否方便。同样一段演奏，存成一条轨还是多条轨，编辑体验完全不同；文件打不开、速度不对、轨道挤在一起，往往要从文件头找原因。
-
-## 读者前提与学习目标：是什么与为什么
-
-读者需要先知道一条 MIDI 消息是状态字节加数据字节，理解通道与事件的区别，见过音序器的轨道界面即可，不必会写解析器。这里的「是什么」指 SMF 这套容器：它用 MThd 写全局信息，用 MTrk 装事件，format 0 与 format 1 决定轨道怎样组织。「为什么」要单独学，因为同一段音乐在不同软件里被拆得七零八落时，问题多半出在格式选择而不是音源；导出前花一分钟确认格式，比事后逐轨对照省时得多。读完应能回答：文件是什么、为什么格式会影响编辑、怎么听出来两种格式回放一致、哪里容易错。四问都答得出，才算会使用而不是只会双击打开。
 
 ## 问题
 
@@ -65,15 +62,11 @@ source_level: B
 {"src":"assets/images/prod-midi-file-format.svg","alt":"MIDI 文件格式的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for MIDI File Format: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 拿到一个文件，先看 MThd：读出 format 与 ntrks，判断它是单轨还是多轨同步。再确认 division 的单位，是每四分音符 tick 数还是 SMPTE，这决定后面所有时间换算。然后检查第一条 MTrk 是否含有速度 0x51 与拍号 0x58，缺速度时软件会用自己的默认值，回放自然不同。接着逐条 MTrk 检查是否以 0x2F 结束，并抽查 delta time 的累加是否 monotone。最后用同一音源回放，与原始版本对照速度与声部进入顺序。每一步都写下一个可核查的结论，例如「format 1，18 条轨，速度事件齐全」，而不是「看起来正常」。
 
-## 具体案例
-
-库里的 oga-000297 是 format 0，单条 MTrk 装着 5 个通道与 1081 个音符，适合观察「一条轨里如何靠通道位区分声部」。musicnet-000300 是 format 1，有 18 条 MTrk，速度表里有多次变速，可以检验速度事件与时间线是否同步。oga-000077 同样是 format 1，32 条 MTrk 却只用 16 个通道，正好说明轨道数与通道数不是一回事。听这些文件时，把注意力放在速度曲线与声部进入先后，而不是旋律好不好听。具体数值以实际解析为准，这里只示范应该看哪几处。
-
-## 失败案例与排查
+## 常见故障定位
 
 按现象列表排查，先看文件头，再看时间线，最后才怀疑音符内容。
 
@@ -84,10 +77,6 @@ source_level: B
 | 各轨不同步 | 误把 format 2 当同步多轨 | format 字段是否为 2 | 改用 format 1 导出 |
 | 踏板或力度错位 | 拆轨时漏掉控制器 | 新轨的 CC 数据是否齐全 | 拆分前复制控制器 |
 | 回放与参考不一致 | 缺速度事件，用了默认值 | 首轨是否有 0x51 | 补写速度事件 |
-
-## 练习与验收标准：怎么听出来、哪里容易错
-
-练习从读头开始：打开一个 format 1 文件，只看 MThd 就说出 format、ntrks 和 division 单位；再导出成 format 0，确认 ntrks 变成 1 而通道数不变。第二步是变速对照：找一首有多次变速的文件，静音所有声部，只听速度变化，确认自己能指出变化落在哪条轨的哪个事件上。验收标准写具体：能解释 14 字节的头里各字段的作用，能说出 0x2F 只结束当前轨，能区分轨道数与通道数。哪里容易错，就错在把 format 2 当多轨同步、把扩展名当音色保证、把 MTrk 当成整首曲子；这三点说清，本条即达标。
 
 ## 相关条目
 
@@ -129,13 +118,9 @@ Track count is not channel count. Every track in format 1 shares one timeline. T
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "D4", "E4", "G4", "C5"], "label": "One track or many", "label_en": "One track or many", "hint": "两种存法听感相同，差别在文件里的事件怎样排队", "hint_en": "Both storage ways sound alike, the difference is how events queue inside the file"}
 ```
 
-## Executable steps
+## Walkthrough
 
 Take a file and read MThd first: extract format and ntrks to see whether it is single-track or synchronised. Confirm the division unit — ticks per quarter or SMPTE — since all later time maths depends on it. Check whether the first MTrk contains tempo 0x51 and time signature 0x58; without a tempo event the software uses its own default, which explains playback differences. Then make sure each MTrk ends with 0x2F and spot-check that delta times accumulate monotonically. Finally play it with the same sound source and compare against the reference for tempo and entry order. Record one checkable conclusion per step, such as "format 1, 18 tracks, tempo events present", not "looks fine".
-
-## A concrete case
-
-In the library, oga-000297 is format 0 with one MTrk carrying five channels and 1081 notes, good for seeing how parts separate by channel inside one track. musicnet-000300 is format 1 with 18 MTrk chunks and several tempo changes, useful for checking that tempo events stay aligned with the timeline. oga-000077 is also format 1, with 32 MTrk chunks but only 16 channels — a direct demonstration that track and channel counts differ. Focus on the tempo curve and entry order rather than the melody. Verify figures by parsing; these entries only show what to look at.
 
 ## Failure cases and checks
 
@@ -149,11 +134,11 @@ Work by symptom: header first, timeline second, note content last.
 | Pedal or velocity shifted | Controllers dropped when splitting | CC data in new tracks | Copy controllers before split |
 | Playback differs from reference | No tempo event, default used | Does the first track have 0x51 | Insert a tempo event |
 
-## Exercises and acceptance: how to hear it and where it goes wrong
+### Exercises and acceptance: how to hear it and where it goes wrong
 
 Start by reading headers: open a format 1 file and state its format, ntrks and division unit from MThd alone, then export it as format 0 and confirm ntrks becomes 1 while channel count does not change. Next, compare tempo: mute all parts in a file with several tempo changes and listen only to the speed shifts, naming which event on which track causes each. Acceptance is concrete: you can explain the fields in the 14-byte header, say that 0x2F closes only the current track, and distinguish track count from channel count. The places to go wrong are treating format 2 as synchronized tracks, the extension as a timbre guarantee, and MTrk as the whole song. Get those three right and this entry is learned.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:midi-protocol]], [[glossary:sample-rate]], [[glossary:daw]].
 :::

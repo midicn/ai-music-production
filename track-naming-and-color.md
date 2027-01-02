@@ -21,11 +21,12 @@ instances:
 sources:
   - 轨道命名与总线对应的做法，参考 DAW 文档。
   - 颜色分组与可读性的经验；音乐制作工作流惯例是主要依据。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -55,10 +56,6 @@ source_level: B
 
 颜色不是装饰，它在编码乐器族。长描述在推子里会被截断，反而更难认。事后改名可以，但会打断已经建立的肌肉记忆。
 
-## 读者前提与学习目标：这是什么
-
-读这一节前，你只需要知道一个工程里会有几十条轨，而混音台窄到只显示名字的前几个字；也知道轨道可以送进总线，按族分组。你不必先学完某款软件的快捷键，但要分清名字与颜色各自承担什么：名字说出这条轨是什么，颜色说出它属于哪一族，两者都不负责解释音色。学完应能回答三件事：命名与配色是什么，为什么命名要在录音前完成，以及怎么从三秒内找轨与独奏一个颜色组来检验工程是否可读。本页提到的五种颜色、三秒与十五分钟都是起点示例，用来建立第一次整理的尺度；真正的判断要来自你自己的工程。后面所有判据都围绕三条线：名字说不说得清角色，颜色是不是全局统一，以及总线名与子轨是否对得上。
-
 ## 为什么这些判据成立
 
 混音台里一排默认名字与灰色，唯一的静音轨藏在两条之间；回到旧工程要先独奏二十分钟，才知道当初搭了什么。这说明默认状态不提供索引，索引必须由命名与配色补上。按角色加来源命名，例如底鼓、贝斯 DI、第一小提琴，能让他人一眼知道轨在做什么；同一种乐器有多条时才加编号，避免名字里堆满无用数字。按族配色，鼓一色、低频一色、键盘一色、吉他一色、人声一色、效果一色，全局统一，眼睛才能靠色带定位；颜色控制在五到六种，是因为再多就读不动。红色留给录音待命轨、别处不用，是因为这个颜色一旦被滥用，待命状态就失去警示作用。总线名与子轨对应，是因为路由问题常常藏在名字不一致里：一组听起来不像一件事，多半是命名掩盖了路由决定。备用 take 用前缀标出、不混在正常轨里，是因为试听版本插进流程会让人误选。命名在录音前完成，因为那一刻记得最清楚；事后改名可以，但会打断已经建立的肌肉记忆。名字要短，窄推子下不被截断；长描述反而更难认。
@@ -67,7 +64,7 @@ source_level: B
 {"src":"assets/images/prod-track-naming-and-color.svg","alt":"轨道命名与配色的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Track Naming and Colour: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：怎么听出来
+## 上手操作
 
 1. 在录音前先建轨并命名，起点是角色加来源；同一种乐器有多条才加编号。
 2. 按族配色，起点是鼓、低频、键盘、吉他、人声、效果各一色，全工程统一。
@@ -78,11 +75,7 @@ source_level: B
 7. 独奏一个颜色组，起点是听它是否构成一个完整的层；若不像一件事，先查路由再改名字。
 8. 回到本页 audiolab，听按声部拆开的一层是否像整体，再决定它归哪一组；若你能说出分组依据，这套判据已经可用。
 
-## 具体案例
-
-示例一，进行曲声部多，适合按乐器族命名与配色：起点是先把铜管、木管、弦乐与打击分成几组，再给每组一色；试听时独奏一色，听它是不是一个完整的层。示例二，交响曲各声部层次多，适合练分组色带与总线路由：起点是让总线名对应子轨，随后逐组独奏，检查有没有子轨其实送错了组。示例三，分层配乐含多类音色，适合按功能而非音源命名：起点是给推进层、铺底层与点缀层各起功能名，再听它们在混音里是否各自占位。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值，颜色数量与三秒都只是起点示例，结论要来自你自己的工程检查。
-
-## 失败案例与排查：哪里容易错
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查起点 |
 |---|---|---|
@@ -93,10 +86,6 @@ source_level: B
 | 选错试听版本 | 备用 take 混在正常轨里 | 起点是给 take 加前缀，移到正常流程之外 |
 | 名字在推子里被截断 | 名字写得过长 | 起点是缩短到角色加来源，删掉描述性后缀 |
 | 改名后手感变乱 | 事后改名打断肌肉记忆 | 起点是录音前定名，必要时记录旧名对照 |
-
-## 练习与验收标准
-
-练习一：给一条新轨写出角色加来源的名字。验收：他人不看说明也能说出这条轨做什么。练习二：为一个二十轨工程配五到六种颜色。验收：独奏任意一色时，眼睛能先于名字找到整组。练习三：核对总线名与子轨的对应关系。验收：每组听起来像一件事，没有送错组的子轨。练习四：把备用 take 加前缀并移出主流程。验收：三秒内能找到任意正常轨，且不会误选试听版。四项全过，才说明你能把命名与配色当成工程的索引，而不是收尾时的美化。
 
 ## 相关条目
 
@@ -134,15 +123,7 @@ Ask whether you can find any track within three seconds. Solo a colour family an
 
 Colour is not cosmetic when it encodes family. Long descriptive names do not help in a mixer strip, because they get truncated. Renaming later breaks the memory you built.
 
-## Prerequisites and learning goals: what this is
-
-Before reading, you only need to know that a session holds dozens of tracks and the mixer strip shows only the first few characters of a name, and that tracks can be routed to buses and grouped by family. You need no complete shortcut course, but you must separate what names and colours do: a name says what a track is, a colour says which family it belongs to, and neither explains the timbre. By the end you should answer three questions: what naming and colouring are, why names are decided before recording, and how a three-second find plus a soloed colour group tests whether a session is readable. The colours, the three seconds and the twenty minutes here are starting examples for learning to organise; the real judgement must come from your own session. Every criterion turns on three lines: whether the name states a role, whether colours are consistent across the session, and whether bus names match their children.
-
-## Why these criteria hold
-
-A mixer full of default names in default grey hides the one muted track between two others; returning to an old project costs twenty minutes of soloing to learn what was built. Default state provides no index, so naming and colouring must supply one. Naming by role and source, such as kick, bass DI or violin one, tells another person what a track does; number a part only when several share the role, so names do not fill with useless digits. Colouring by family, one colour each for drums, low end, keys, guitars, voices and effects, gives the eye a band to locate, and keeping the palette to five or six colours is what leaves it readable. Reserving red for record-armed tracks and using it nowhere else keeps the warning meaningful. Matching bus names to child tracks matters because routing faults often hide in a name mismatch: if a group does not sound like one thing, naming is probably covering a routing decision. Alternate takes get a prefix and stay out of the normal flow so an audition cannot pick the wrong one. Naming before recording matters because memory is strongest at that moment; renaming later is possible but breaks muscle memory. Names must be short enough for a narrow strip, since long descriptions get truncated and become harder to read.
-
-## Executable steps: how to hear it
+## Walkthrough
 
 1. Create and name tracks before recording, starting with role plus source; add a number only when several share the same instrument.
 2. Colour by family, starting with one colour each for drums, low end, keys, guitars, voices and effects, consistent across the whole session.
@@ -153,11 +134,7 @@ A mixer full of default names in default grey hides the one muted track between 
 7. Solo one colour group, starting by asking whether it forms a complete layer; if not, check routing before changing names.
 8. Return to the audiolab on this page and hear whether the layer split by part sounds like one thing. If you can say why it belongs in that group, the criteria are working.
 
-## A concrete case
-
-Case one: a march with many parts suits naming and colouring by instrument family. Start by grouping brass, woodwinds, strings and percussion, give each group a colour, then solo one colour and hear whether it is a complete layer. Case two: a symphony with many layers suits colour bands and bus routing. Start by matching bus names to children, then solo each group and check whether any child actually routes elsewhere. Case three: a layered game cue with many sound types suits naming by function rather than source. Start by naming the drive layer, the bed and the accent layer, then hear whether each holds its place in the mix. All three are in this page's instances and can be re-listened to in the library; no measurement figures beyond what can be heard are given here, and colour counts and three seconds are starting examples only. The conclusion must come from your own session check.
-
-## Failure cases and troubleshooting: where it goes wrong
+## Troubleshooting
 
 | Symptom | Likely cause | First check |
 |---|---|---|

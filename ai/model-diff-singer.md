@@ -26,21 +26,18 @@ instances: []
 sources:
   - https://github.com/MoonInTheRiver/DiffSinger
   - https://github.com/MoonInTheRiver
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "DiffSinger 的声库、分支与许可必须按官方仓库和版本记录核验；合成合唱试听只代表旋律，无法证明音素推理、声库权属或训练同意，故本页用可查资料与操作步骤说明。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 这一页写给已经会用 DAW、想离线产出歌声音频的制作者。读完你应能判断某个分支自称的能力是否有据可查，按固定版本跑通一次歌词到干声的流水线，并说清自建声库要额外准备什么。全部事实按 2026-11-28 可核对的仓库说明整理，不作为永久承诺。
-
-## 读者前提与学习目标
-
-前提：你熟悉 MIDI 音符、时间轴与音频导出，能读懂仓库说明里的安装步骤。目标有三个：分清官方声明、编辑实测与编辑推断；用可控变量完成一次推理核验；列出授权与版本留证清单。若只想快速试听人声，先读[歌声合成：VOCALOID 系](../model-vocaloid-family/)；若要比较三条模型路线，见[文本生成音乐模型](../text-to-music-models/)。
 
 ## 一张图分清歌声合成路线
 
@@ -80,16 +77,12 @@ source_level: B
 
 先用一到两句短歌词完成测试，再放大到三十到六十秒片段。估算工时时把安装、排错与试听都计入，而不是只算推理时间。
 
-## 失败案例与排查
+## 常见故障定位
 
 - 导入 MIDI 后没有声音：该前端并不直接读取 MIDI。排查时先看输入规范，再跑仓库自带示例，确认音素与音高链路。
 - 咬字错、长音发飘：词典版本与声库不匹配，或换声库后没有重验音素表。排查时固定词典，逐句核对多音字与连音。
 - 想商用却说不清权属：代码 MIT 不等于声库可商用。排查时按[声音克隆的同意](../voice-cloning-consent/)列清单，补齐演唱者同意与训练来源证据。
 - 环境升级后工程打不开：未锁定版本。排查时保留原始输入、干声与依赖清单，回到已记录的版本再导出。
-
-## 练习与验收标准
-
-练习：选一句四到八秒的自有歌词，固定一个分支与声库版本，跑两次，一次原样，一次只改一个控制参数。交付一张版本记录表、两份干声和一页授权清单。验收标准是：版本可追溯到提交号；两次差异能用单变量解释；声库许可与演唱者同意各有证据；不把社区声库音色当作可商用许可；所有易变事实都带核验日。做到这些，你判断的是可复现的流水线，而不是一段听起来像歌的音频。
 
 ## 相关条目
 
@@ -98,10 +91,6 @@ source_level: B
 
 ::: en
 This page is for producers who already use a DAW and want offline singing audio. By the end you can tell whether a fork's claimed capability has a checkable basis, run one lyric-to-dry-vocal pass at pinned versions, and list what a custom voice additionally requires. All facts are recorded against sources checkable on 2026-11-28 and are not permanent commitments.
-
-## Prerequisites and learning goals
-
-Prerequisites: you know MIDI notes, a timeline and audio export, and can follow the install steps in a repository's documentation. Goals: separate official statements, editor tests and editor inferences; complete one verification run with controlled variables; list the permissions and version records to keep. For a quick vocal audition, start with [Singing synthesis: VOCALOID and Synthesizer V](../model-vocaloid-family/); to compare three model routes, see [Text-to-music models](../text-to-music-models/).
 
 ## One diagram: three singing-synthesis routes
 
@@ -141,16 +130,12 @@ Versions, downloads, licences and privacy terms all change. Record a verificatio
 
 Finish one or two short lines before scaling to a thirty-to-sixty-second passage. Count installation, debugging and audition in the estimate, not inference time alone.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - MIDI imports but produces no sound: that front end does not read MIDI directly. Check the input specification and run the repository's own example first.
 - Wrong diction and drifting long notes: the dictionary does not match the voice, or phonemes were not rechecked after a voice swap. Pin the dictionary and check polyphonic words and liaisons line by line.
 - Commercial use with unclear ownership: MIT code does not make a voicebank commercially usable. Use the checklist in [Consent for voice cloning](../voice-cloning-consent/) and collect performer-consent and training-provenance evidence.
 - A project breaks after an environment upgrade: versions were not pinned. Keep raw inputs, dry renders and a dependency list, then return to the recorded version to export.
-
-## Exercise and acceptance criteria
-
-Exercise: choose a four-to-eight-second original lyric, pin one fork and one voice version, and run twice, once unchanged and once with a single control parameter altered. Submit a version record, two dry renders and a one-page permissions list. Pass when the version traces to a commit hash, the difference is explained by one variable, both voice licence and performer consent have evidence, a community timbre is never treated as a commercial licence, and every volatile fact carries a verification date. You are then judging a reproducible pipeline, not a piece of audio that merely sounds like a song.
 
 ## Related entries
 

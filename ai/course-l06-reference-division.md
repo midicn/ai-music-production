@@ -15,15 +15,15 @@ links: []
 sources:
   - https://ai.midicn.com/genre-and-reference-words/
   - https://ai.midicn.com/reference-audio-conditioning/
-updated: "2026-12-12"
+updated: 2027-01-02
 reviewed_on: 2026-12-12
 next_review: 2027-06-10
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 上一课你学了八层结构。这一课深入其中两层——③配器与⑥参考，因为它们最容易写错。核心观念：**风格标签是捷径也是陷阱，参考曲比风格标签更精确；文字和参考音频各管一摊。**
 
 ## 这节课你将学到
@@ -55,9 +55,9 @@ source_level: B
 
 「配器丰富」没用。要写清：谁在演奏、怎么演奏、占多大比重。主次不分，AI 会把所有乐器堆满，糊成一团。看一组对比：
 
-> ❌ **坏描述**：「配器丰富，有气势。」——AI 不知道谁主谁次，只能把所有乐器堆满。
+>  **坏描述**：「配器丰富，有气势。」——AI 不知道谁主谁次，只能把所有乐器堆满。
 >
-> ✅ **好描述**：「弦乐组铺底占 60%（长音、弱奏），钢琴奏主旋律占 30%（中音区、清晰），木管点缀占 10%（句尾呼应），鼓组不进。」——每个乐器有角色、有比重、有进出不进。
+>  **好描述**：「弦乐组铺底占 60%（长音、弱奏），钢琴奏主旋律占 30%（中音区、清晰），木管点缀占 10%（句尾呼应），鼓组不进。」——每个乐器有角色、有比重、有进出不进。
 
 好描述的三个要素：**谁在演奏**（乐器）、**怎么演奏**（奏法/音区）、**占多大比重**（主次/进退）。写配器时对照这三条，就不会糊。
 
@@ -97,12 +97,9 @@ source_level: B
 ## 课程导航
 
 [← 上一课：第 5 课 · 提示词解剖](../course-l05-prompt-layers/) · [📋 课程目录](../course-index/) · [下一课：第 7 课 · 迭代修改与单变量实验 →](../course-l07-iteration-loop/)
-
-
 :::
 
 ::: en
-
 The last lesson taught you the eight-layer structure. This one goes deep into two of them — ③ instrumentation and ⑥ reference — because they are the easiest to get wrong. The core idea: **style tags are a shortcut and a trap; a reference track is more precise than style tags; text and reference audio each control what they are good at.**
 
 ## What you will learn in this lesson
@@ -134,9 +131,9 @@ But reference tracks have a cost: they **bring the reference's rights along**. B
 
 "Rich instrumentation" is useless. Write who plays, how, and at what weight. Without a clear hierarchy, AI stacks every instrument and it turns to mush. Compare a pair:
 
-> ❌ **Bad**: "Rich instrumentation, powerful." — AI cannot tell lead from backup, so it stacks everything.
+>  **Bad**: "Rich instrumentation, powerful." — AI cannot tell lead from backup, so it stacks everything.
 >
-> ✅ **Good**: "Strings as the bed at 60% (sustained, soft), piano as lead at 30% (mid register, clear), woodwind accents at 10% (answering at phrase ends), no drums." — every instrument has a role, a weight, an enter-or-exit.
+>  **Good**: "Strings as the bed at 60% (sustained, soft), piano as lead at 30% (mid register, clear), woodwind accents at 10% (answering at phrase ends), no drums." — every instrument has a role, a weight, an enter-or-exit.
 
 Three elements of a good description: **who plays** (instrument), **how** (technique/register), **at what weight** (hierarchy/enter-exit). Check these three and you will not turn to mush.
 
@@ -176,6 +173,4 @@ You pass if you can do three things: ① explain why a reference track beats sty
 ## Course navigation
 
 [← Previous: Lesson 5 · Prompt Anatomy](../course-l05-prompt-layers/) · [📋 Catalogue](../course-index/) · [Next: Lesson 7 · Iterative Refinement and Single-Variable Experiments →](../course-l07-iteration-loop/)
-
-
 :::

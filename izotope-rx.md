@@ -30,15 +30,15 @@ sources:
   - "https://www.izotope.com/community/blog/audio-artifacts"
   - iZotope 官方产品页的模块与独立应用说明（公开资料）。
   - 谱减降噪、去嗡与去咔嗒的常见做法，参考修复惯例。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="RX（修复）">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -113,15 +113,7 @@ RX用于分析和处理录音中的噪声、点击、失真或其他局部问题
 
 先学噪声采样与降噪量的临界点，再学频谱修复的选区，最后学去嗡与去咔嗒的顺序。配合「音频修复」「本底噪声」「瞬态」三篇读。
 
-## 读者前提与学习目标
-
-读前你需要知道本底噪声、瞬态与相位各是什么，也要能分辨语音可懂度被损伤与噪声被去掉的区别；如果还不熟悉修复，先读「音频修复」与「本底噪声」。学完这篇，你应该能回答：修复能到什么程度取决于什么；为什么先保留原件再验证模块；以及怎么用带噪的实际录音验证降噪临界点。文中做法都是起点或示例，不保证无痕去掉任何声音。
-
-```image
-{"src":"assets/images/prod-izotope-rx.svg","alt":"RX（修复）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for RX (Restoration): 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
-## 可执行步骤
+## 上手操作
 
 1. 先保留原件，建立原始、处理与差分三类监听版本，别在原轨上直接覆盖。
 2. 取代表片段，用其中的噪声样本做降噪起点，逐步加大直到细节开始受损。
@@ -130,10 +122,6 @@ RX用于分析和处理录音中的噪声、点击、失真或其他局部问题
 5. 检查瞬态、语音可懂度与低电平细节，确认没有把需要的信息一起去掉。
 6. 批处理前用多种代表片段与异常文件验证，不只测一条。
 7. 保存处理设置，导出可独立打开的最终音频，交接前核对版本、模块与许可条件。
-
-## 具体案例
-
-RX 的处理对象必须是获授权的实际录音，库里的曲目是音符参照，不含带噪录音与处理前后对比。因此这里用 thesession-022200（传统曲调的音符参照）作音高与节奏参照，确认修复不能改变音符本身；用 mutopia-000001（声乐与钢琴的谱面声部）说明它不是待分离的混合录音，别拿它练分离；用 essen-000009（民歌旋律的符号记录）说明它不含田野录音的环境声。要验证降噪临界点，请用自己的授权录音，并在差分监听里核对。
 
 ## 怎么听出来：参数与听感的对应
 
@@ -145,7 +133,7 @@ RX 的处理对象必须是获授权的实际录音，库里的曲目是音符�
 | 去咔嗒 | 爆音消失 | 听瞬态是否还在 |
 | 批处理 | 效率提高、风险也放大 | 多种片段先验证 |
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -155,14 +143,7 @@ RX 的处理对象必须是获授权的实际录音，库里的曲目是音符�
 | 批处理批量翻车 | 只测了一条片段 | 多种代表片段与异常文件先验证 |
 | 交接后对方打不开 | 版本或许可条件不明 | 核对版本、模块与许可 |
 
-## 练习与验收标准
-
-练习一：用一段获授权带噪录音做噪声采样与降噪，验收：在差分监听里能指出细节开始受损的临界点。练习二：做一次频谱选区修复，验收：选区外的声音没有变化。练习三：用 thesession-022200 的音符参照核对音高，验收：修复后的音高与节奏没有偏移。三项通过，才算把修复的边界学会。
-
-
 ## 四问自检：是什么、为什么、怎么听出来、哪里容易错
-
-收尾时用四句话自检。是什么——这页解决的是哪一类具体工作，而不是一张功能清单；为什么——判据来自工作流、参数与听感的对应，不是名字或价格；怎么听出来——用实例里的真实曲目做等响 A/B，先对齐响度再判断；哪里容易错——版本、授权、交接与主观响度差是最常见的翻车点。四句都写得出来，才算把判据学会。
 
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["G4","A4","B4","D5","B4","A4","G4"],"label":"弦乐音符参照","label_en":"String-note reference","hint":"这里没有带噪录音或RX处理。应使用获授权的实际录音，检查修复前后被保留和被损伤的细节。","hint_en":"There is no noisy recording or RX processing here. Use authorised actual recordings to assess detail retained or damaged by restoration."}
@@ -249,11 +230,7 @@ Compare candidate tools on the same difficult excerpt for result, time, reversib
 
 Learn noise sampling and the point where reduction starts to damage, then how to make a spectral selection, then the order of de-hum and de-click. Read the site's pages on audio restoration, noise floor and transients alongside it.
 
-## Reader prerequisites and learning goals
-
-Before reading, you should know what noise floor, transients and phase are, and be able to tell damaged speech intelligibility from removed noise. If restoration is new, read the audio restoration and noise floor pages first. By the end you should be able to answer: what determines how far restoration can go; why the original is preserved before modules are tested; and how authorised noisy recordings verify the reduction threshold. The methods below are starting points or examples, not a promise of transparent removal.
-
-## Executable steps
+## Walkthrough
 
 1. Preserve the original and build original, processed and difference-audition versions; never overwrite the source track.
 2. Take a representative excerpt, sample its noise as a starting point, and increase reduction until detail starts to suffer.
@@ -262,14 +239,6 @@ Before reading, you should know what noise floor, transients and phase are, and 
 5. Check attacks, speech intelligibility and low-level detail, confirming wanted information is not removed with the noise.
 6. Before batching, test several representative passages and outlier files, not just one.
 7. Save the settings, export independently readable final audio, and confirm versions, modules and licence conditions before handoff.
-
-## Concrete cases
-
-RX must process authorised recordings; library tracks here are note references and contain no noisy recordings or before-and-after comparisons. Use thesession-022200 (a traditional-tune note reference) as a pitch and rhythm reference, confirming restoration must not change the notes themselves. Use mutopia-000001 (scored voice-and-piano parts) to show it is not a mixed recording for separation practice. Use essen-000009 (symbolic folk-melody data) to show it contains no field-recording ambience. To verify the reduction threshold, use your own authorised recording and check it in the difference audition.
-
-```image
-{"src":"assets/images/prod-izotope-rx-en.svg","alt":"RX（修复）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for RX (Restoration): 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
 
 ## How to hear it: mapping parameters to sound
 
@@ -281,7 +250,7 @@ RX must process authorised recordings; library tracks here are note references a
 | De-click | Clicks disappear | Check that the transient survives |
 | Batching | Faster work, bigger risk | Test several passages first |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -294,15 +263,6 @@ RX must process authorised recordings; library tracks here are note references a
 ## Exercises and acceptance criteria
 
 Exercise one: sample noise and reduce it on an authorised noisy recording. Pass when you can name the point where detail begins to suffer in the difference audition. Exercise two: make one spectral selection repair. Pass when sound outside the selection is unchanged. Exercise three: check pitch against thesession-022200. Pass when restored pitch and rhythm have not shifted. All three mean the boundaries of restoration are understood.
-
-
-## Self-check: what it is, why it works, how to hear it, where it goes wrong
-
-Close with four sentences. What it is: the specific job this page helps with, not a feature list. Why it works: the criteria come from workflow, parameters and what you hear, not from names or prices. How to hear it: use the real tracks in the instance list for level-matched A/B. Where it goes wrong: versions, licensing, handoff and unequal loudness are the common failures. If all four can be written in your own words, the criteria are learned.
-
-```audiolab
-{"type":"instrument","gm":"Violin","synth":"bowed","phrase":["G4","A4","B4","D5","B4","A4","G4"],"label":"String-note reference","label_en":"String-note reference","hint":"There is no noisy recording or RX processing here. Use authorised actual recordings to assess detail retained or damaged by restoration.","hint_en":"There is no noisy recording or RX processing here. Use authorised actual recordings to assess detail retained or damaged by restoration."}
-```
 
 ## Related entries
 

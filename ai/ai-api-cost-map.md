@@ -14,13 +14,14 @@ order: 123
 links: ["[[glossary:licensing]]", "[[glossary:stems]]", "[[glossary:sync-license]]"]
 instances: []
 sources: ["https://replicate.com/docs/topics/billing", "https://replicate.com/docs/topics/predictions/rate-limits"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页核算订阅、积分、按量、本地硬件、人工返工、失败重试、存储与维护的总成本；所有金额、积分和工时均为虚构教学值，不构成任何服务报价。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

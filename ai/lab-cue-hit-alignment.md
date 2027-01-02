@@ -19,11 +19,12 @@ sources:
   - https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/
   - https://www.fmod.com/docs/2.04/studio/glossary.html
   - https://www.itu.int/rec/R-REC-BS.1116-3-201502-I/en
-updated: "2026-11-29"
+updated: 2027-01-02
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -46,17 +47,11 @@ source_level: B
 ## 记录字段与通过线
 每点记录提示表编号、目标时间码、实际时间码、帧差、测量方式、渲染路径与文件哈希。通过线写成条件，例如“全部指定落点在最终导出文件中误差不超过约定帧数，且十五秒与六秒剪版切点同样达标”。未通过的点要写出具体帧差与方向，不写“差不多对准”。帧率与时间码基准写在记录表头部，核验日写 2026-11-29。响度与切点要按具体投放规格验收，不照搬别的项目。
 
-## 具体案例：品牌落点晚了两帧
-一支三十秒广告的品牌出现点设在第十九秒。第一遍导出后测量发现音乐峰值比画面晚两帧，超出正负一帧的容差。第二轮只把该事件在提示表里前移两帧重新渲染，其余不动，复测后落在容差内。若当时直接整体加速音乐来“追上”，其他落点就会被带偏。结论是该事件的时间标注需要修，而不是整段素材不可用。剪版切点按同一方法逐项复测，不因母版通过就默认通过。
-
-## 失败案例与排查
+## 常见故障定位
 常见失败包括帧率设置与画面不符、时间码起点被当成零导致整体偏移、编辑工程播放对齐但导出引入延迟、把峰值时间当成听感起点、以及剪版切点重新计算时漏掉口播避让。逐项对照冻结清单，一次只恢复一个变量。不要用整体平移来修单点误差；那会把问题移到别处。若音乐来自生成工具，先确认生成时长与导出时长一致，再看落点，避免把长度差误判为对齐差。
 
 ## 权利、规格与证据边界
 落点达标只说明时间对齐，不说明音乐素材授权、画面同步权或投放规格已满足。目标帧率、容差和响度按客户与平台文件核验，核验日写 2026-11-29，不写永久承诺。你测得的帧差来自自己的画面参考与导出文件，是流程证据，不是某生成工具的时间精度指标，也不是对作品质量的评价。
-
-## 练习与验收标准
-用一段带时间码的参考画面和一份提示表，完成两轮落点核对，第二轮只改一个变量。提交提示表、母版、导出文件、逐点测量表与剪版复测结果。验收要求：另一人按同一帧率与时间码基准能复现帧差；每个失败点都有数值与方向；结论写成带日期、帧率和目标时间码的一句话。做到这些，音乐落点才从“听起来卡上了”变成可交付的验收证据。
 :::
 
 ::: en
@@ -82,12 +77,9 @@ For each hit, log cue number, target timecode, actual timecode, frame difference
 ## Worked case: the brand hit is two frames late
 A thirty-second ad places its brand hit at second nineteen. The first export measures the music peak two frames after picture, outside a plus or minus one-frame tolerance. In round two, only that event is moved two frames earlier in the cue sheet and re-rendered; nothing else changes, and the retest falls inside tolerance. Speeding up the whole track to catch up would have pushed every other hit off. The fix was the event's time annotation, not unusable material. Retest cutdown points the same way; passing the master does not pass the cutdowns.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 Common failures include a frame rate that does not match the picture, a timecode origin treated as zero causing a global offset, a session that plays in sync but introduces render latency, treating peak time as the perceived onset, and losing narration space when recalculating cutdowns. Work through the frozen checklist and restore one variable at a time. Do not correct a single point with a global shift; that moves the problem elsewhere. If music came from a generation tool, confirm generated and exported durations match before judging hits, so a length error is not read as alignment error.
 
-## Rights, spec and evidence boundary
+### Rights, spec and evidence boundary
 Hits that align prove timing only; they do not clear music licence, picture sync rights or placement specifications. Verify frame rate, tolerance and loudness against the client and platform files on 2026-11-29, with no permanent promise. Your frame differences come from your own picture reference and export: process evidence, not a generation tool's timing specification and not a judgement of artistic quality.
-
-## Exercise and acceptance criteria
-Use a timecoded picture reference and a cue sheet, run two alignment checks, changing one variable in round two. Submit the cue sheet, master, export, point-by-point measurements and cutdown retest. Acceptance requires that another person using the same frame rate and timecode origin reproduces the frame differences, that every failure has a number and direction, and that the conclusion is one dated sentence with frame rate and target timecode. Hit alignment then becomes reviewable acceptance evidence.
 :::

@@ -30,15 +30,15 @@ tool_platforms: [通用]
 tool_price: 不适用
 tool_jobs: [流程]
 tool_verified: 2026-10-30
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="翻唱与二次创作">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -91,10 +91,6 @@ source_level: B
 ```
 翻唱和改编最容易在两处翻车：调定高了唱不下来，权利没理清发不出去。这一页把交付物、输入、步骤、案例和排查连成闭环，让你在录音之前把决定做完，交付时把授权与文件一起点清。
 
-## 读者前提与学习目标
-
-读这一页需要你有一份原曲的旋律与和声信息、能试唱的场地、任意一款 DAW，以及知道这首作品打算用在哪里。你不需要先拿到授权才来读，但必须在发布之前把授权对象核对完。读完应当能做到四件事：说清一版翻唱要交哪些文件与说明；把需求拆成用途、调性、速度、编曲方式、版本和权利人六类输入；按固定顺序完成定调、伴奏、录唱、混音与权利核对；在交付前用一张清单同时检查声音文件和授权材料。这里说的改编不等于换几个音色，它必须有可说清的改动项；说不清改了什么，就不要按改编申报。
-
 ## 你要交的是什么
 
 一版翻唱或改编：先决定是照原编曲唱，还是换一种编曲重做。交立体声混音、伴奏版（无人声）、主唱与和声 stems，以及一份写明原曲、词曲作者与改编方式的说明。若原曲有说唱段，先决定保留还是改写，别到录音当天才定。若用于视频或商业场景，另附你已核对的权利文件。文件用 48 kHz、24 bit，伴奏与混音等长、同起点。
@@ -111,17 +107,13 @@ source_level: B
 {"src":"assets/images/prod-job-cover-song.svg","alt":"翻唱与二次创作的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Covers and Derivative Work: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 把三步走拆成固定动作。第一步，把用途与作品信息写进说明，逐条确认拼写；同时定下调、速度与说唱段的处理方式，把这三个决定写进工程名，录唱当天不再改。第二步，用测速工具确认原曲速度，用移调插件试调，最后以真声唱得舒服为准；照原曲和声走向搭伴奏，或明确换一种律动，并在说明里写下换掉的是哪一项。第三步，录主唱，再叠和声，段落之间留出换气声；人声推到前面，伴奏让位。第四步，导出伴奏版与主唱、和声 stems，检查与混音等长、同起点，伴奏版里没有残余人声。第五步，逐条核对词曲、原录音与同步使用的授权对象、范围和期限，把结果写进交付说明。第六步，按平台要求填元数据，附上改编说明与已核对的权利文件。每一步只做一个决定，返工时才知道改哪一步。
 
 ## 用到的工具与页面
 
 任何 DAW 都行，先读这里的编曲与作曲的分界，以及词典里的机械复制权。用测速工具确认原曲 BPM，用移调插件试调，但最终以真声唱得舒服为准。和声从三度、六度开始写，别一上来就四部。参考曲只用来定风格，不要直接把原唱贴进工程。需要发布时，按平台要求提交元数据与授权信息，并把改编说明留给合作方。
-
-## 具体案例
-
-四条可播素材对应翻唱的四个核对点。民歌旋律的完整呈现（pdmx-001104）适合听原曲骨架保留到什么程度仍能认出来，可对照你的改编有没有丢掉可辨识的轮廓。三十七秒的短旋律、句法清楚（mutopia-001682）适合练换调与重新配器，因为改动前后都能直接听清。传统曲调的简洁版本（thesession-021012）可对照照唱与改编的差别，决定自己这一版属于哪一种。旋律叙事清楚、伴奏克制（pdmx-000442）适合参考主次位置，检查人声是否始终在前。这些素材是可回放的参照，不代表可以照抄其旋律或录音；翻唱仍需按原曲的权利状态核对用途。
 
 ## 验收标准
 
@@ -131,7 +123,7 @@ source_level: B
 {"type":"progression","key":"C4","degrees":["I","vi","IV","V"],"beat":0.8,"label":"一条常见的和声骨架","label_en":"A common harmonic skeleton","hint":"先听四个和弦，再想新编曲换掉哪一个还能认出原曲","hint_en":"Hear the four chords, then decide which one can change while the song stays recognisable"}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 下面按现象、被忽略的环节和下一步动作排列，退回意见到了就逐行对照。
 
@@ -145,10 +137,6 @@ source_level: B
 | 调没定就开录，全部重来 | 伴奏比人声先做 | 定调与速度写进工程名之后再录唱 |
 | 听众认不出原曲 | 改编幅度太大却仍按翻唱宣传 | 对照原曲骨架，减少改动项或改称改编 |
 | 说唱段到录音当天才决定 | 用途与处理方式没提前定 | 开工前写清保留还是改写 |
-
-## 练习与验收标准
-
-按下面的顺序练，每项能独立复述再进入下一项。第一，给出一首原曲和一个用途，能列出作品信息、调、速度、编曲方式、版本、权利人、截止日与格式八项，缺项会主动问。第二，能用原曲旋律试唱，找到副歌不吃力的调，并说明改了或不改速度的理由。第三，能写出改编说明，逐条点名调、速度、律动、配器中改了哪几项。第四，能导出伴奏版与 stems，确认等长同起点且伴奏里没有残余人声。第五，能分别说出词曲、原录音和同步使用由谁授权、覆盖哪些用途与期限。第六，能把作者与作品名逐字核对进元数据，并附上已核对的权利文件。六项里独立做到五项，这套流程能用于下一版翻唱；做不到的回到对应那一步重做一次。
 
 ## 权利与交付清单
 
@@ -164,7 +152,6 @@ source_level: B
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Covers and Derivative Work">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -222,10 +209,6 @@ Covers and reworks tend to fail in two places: the key is too high to sing, or t
 {"src":"assets/images/prod-job-cover-song-en.svg","alt":"翻唱与二次创作的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Covers and Derivative Work: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## Prerequisites and learning goals
-
-You need the original melody and harmony information, a place to sing, any DAW, and a clear answer to where the piece will be used. You do not need the licence before reading this, but you must have verified it before release. By the end you should be able to list the files and notes a cover delivery contains, turn a request into six kinds of input — use, key, tempo, arrangement, versions and rights holders — follow a fixed order from key choice through backing, vocal, mix and rights checks, and run one checklist over both the audio files and the authorisation material. A rework here is not a change of presets: it must have changes you can name. If you cannot say what changed, do not declare it a rework.
-
 ## What you have to hand over
 
 A cover or a rework: decide first whether you are singing over the original arrangement or rebuilding it. If the original has a rap verse, decide whether to keep or rewrite it before the recording day, not on it. Deliver a stereo mix, an instrumental without voice, lead and harmony stems, and a note naming the original song, its writers and what you changed. If it is used in video or commercially, add the rights documents you have checked. Use 48 kHz and 24 bit, with the instrumental and the mix at equal length and the same start point.
@@ -238,17 +221,13 @@ Put six kinds of input into one note before starting. First, use: practice, perf
 
 Set key and tempo first. Sing the original melody and find the key where the chorus is not a strain, then decide whether the tempo changes. Second, build the backing: follow the original harmonic path, or state clearly that the groove is new. Record the lead, stack harmonies, and leave room to breathe between sections. Third, mix and verify: voice forward, backing yielding, export the instrumental and stems, then confirm one by one who licenses the composition, the recording and the sync use, and which uses each licence covers.
 
-## Executable steps
+## Walkthrough
 
 Break the three steps into fixed actions. First, write the use case and work information into the note and check spellings one by one, then settle the key, tempo and treatment of the rap verse; put those three decisions in the session name so the recording day does not reopen them. Second, confirm the original BPM with a tempo tool and try keys with a transpose plug-in, letting the unaided voice decide; build the backing along the original harmonic path or state a new groove, and note which single item changed. Third, record the lead, stack harmonies and leave breath between sections; bring the voice forward and let the backing yield. Fourth, export the instrumental and the lead and harmony stems, check equal length and start against the mix, and confirm there is no vocal residue in the instrumental. Fifth, verify who licenses the composition, the original recording and the sync use, and write the scope and term into the note. Sixth, fill in the platform metadata and attach the change note and the rights documents you checked. One decision per step makes any rework easy to place.
 
 ## Tools and pages
 
 Any DAW will do. Read the site page Arranging Versus Composition first, then the glossary entry Mechanical License. Use a tempo tool to confirm the original BPM and a transpose plug-in to try keys, but let the unaided voice decide. A reference track is for style only; do not paste the original recording into the session. At release, submit the metadata and licence information the platform asks for, and pass the change note to collaborators.
-
-## Concrete cases
-
-Four playable references map to four checks in a cover. The full presentation of a folk melody (pdmx-001104) shows how much of the original outline can survive and still be recognised, so you can check whether your rework lost its identifiable outline. A thirty-seven-second melody with clear syntax (mutopia-001682) suits key change and re-instrumentation practice because both versions can be heard clearly. The plain version of a traditional tune (thesession-021012) makes the difference between singing straight and reworking audible, helping you decide which one you made. Clear melodic narrative with restrained accompaniment (pdmx-000442) is a reference for priority and for checking that the voice stays in front. These are replayable references, not material to copy; the cover still needs its use checked against the original work's rights.
 
 ## Acceptance checks
 
@@ -258,7 +237,7 @@ The voice stays in tune and the chorus is not shouted. Instrumental and lead sha
 {"type":"progression","key":"C4","degrees":["I","vi","IV","V"],"beat":0.8,"label":"一条常见的和声骨架","label_en":"A common harmonic skeleton","hint":"先听四个和弦，再想新编曲换掉哪一个还能认出原曲","hint_en":"Hear the four chords, then decide which one can change while the song stays recognisable"}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 Arranged by symptom, overlooked link and next action, so a rejection note can be matched row by row.
 
@@ -272,10 +251,6 @@ Arranged by symptom, overlooked link and next action, so a rejection note can be
 | Everything is recorded again because the key was unset | Backing was built before the key was fixed | Write key and tempo into the session name before recording |
 | Listeners cannot recognise the song | The rework drifts too far for a cover claim | Compare with the original outline and reduce changes, or call it a rework |
 | The rap verse is decided on the recording day | Use and treatment were never settled | Decide keep or rewrite before starting work |
-
-## Practice and acceptance criteria
-
-Practise in this order and do not move on until each item stands on its own. First, given an original song and a use case, list eight items: work information, key, tempo, arrangement, versions, rights holders, deadline and format; ask about anything missing. Second, sing the original melody and find a key where the chorus is not a strain, then justify whether the tempo changed. Third, write a change note naming exactly which of key, tempo, groove and instrumentation changed. Fourth, export the instrumental and stems and confirm equal length and start with no vocal residue. Fifth, state separately who licenses the composition, the original recording and the sync use, and what each covers. Sixth, check writer and title spellings into the metadata and attach the rights documents. Manage five of the six independently and the routine is ready for the next cover; revisit the matching step for the rest.
 
 ## Rights and delivery checklist
 

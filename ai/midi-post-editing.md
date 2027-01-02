@@ -16,11 +16,12 @@ instances: ["atepp-001283", "abcmisc-000554", "giantmidi-004005", "musicnet-0000
 sources:
   - https://www.ableton.com/en/manual/editing-midi/
   - https://helpcenter.celemony.com/M5/doc/melodyneAssistant5/en/M5tour_QuickStart_assistant?env=live
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

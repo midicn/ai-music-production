@@ -21,18 +21,15 @@ instances:
 sources:
   - Välimäki, Parker and Savioja, Fifty Years of Artificial Reverberation, IEEE TASLP 2012.
   - Huber and Runstein, Modern Recording Techniques, reverberation chapter.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能在混响插件里找到预延迟旋钮，也能在同一句人声上做旁通对照、听出尾音相对干声是早还是晚。不需要先学心理声学，但要知道耳朵会把时间间隔很短的两个声音融合成一个，把间隔较长的声音听成先后两件事。读完你应该能说明：为什么随手设二十毫秒常常让字音变糊；二十毫秒以内与三十到六十毫秒以上分别发生什么；以及在一条人声和一次军鼓上，靠什么对照判断辅音是否还清楚、房间是否从贴身移到了身后。
-
 ## 难在哪
 
 预延迟常被当成"混响开始前的一点空隙"，于是随手设 20 ms。它其实决定了直达声与空间是否被听成同一件事，也决定了人声还清不清楚。
@@ -71,7 +68,7 @@ source_level: B
 {"src":"assets/images/prod-pre-delay.svg","alt":"预延迟的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Pre-Delay: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一条带辅音的人声，保留干声旁通，混响的衰减与湿声电平先设好不再动。
 2. 把预延迟归零做一版，再分别设三十、六十毫秒各做一版，三版匹配响度。
@@ -80,15 +77,7 @@ source_level: B
 5. 把预延迟按歌曲速度换算成音符时值试一次，确认反射落在节拍上是否符合风格。
 6. 选定点后换另一段人声复核，确认辅音仍清楚；只在一条素材上成立的数值不算通用答案。
 
-## 具体案例
-
-场景一：一句人声的"s"音被尾音盖住。可核查的做法是只把预延迟从零提到三十毫秒，匹配响度后对比辅音；若仍不清楚，再提到六十毫秒，而不是去改衰减长度。
-
-场景二：军鼓的房间听起来贴在鼓上。把预延迟从十毫秒提到五十毫秒做对照，听房间是否移到身后；若出现金属般的梳状滤波感，回到中间值重听。
-
-场景三：想让反射有节奏感。按歌曲速度把预延迟换算成音符时值设一次，听反射是否落在节拍上；若与节奏冲突，退回毫秒设定。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -100,23 +89,12 @@ source_level: B
 
 排查顺序建议为：先固定衰减与湿声电平，再只改预延迟，然后确认辅音与回声的边界，最后才讨论是否换算成音符时值。其他参数没固定时，关于预延迟的结论都不可靠。
 
-## 练习与验收标准
-
-练习一：在同一句人声上做 0、30、60 毫秒三版，匹配响度后盲听。验收标准是你能指出哪一版辅音最清楚、哪一版被尾音盖住，并说明判断来自哪一次对照。
-
-练习二：只改预延迟，在军鼓上做贴身与身后两版。验收标准是你能说出预延迟改变的是反射进入的时机，而不是尾音长度。
-
-练习三：按歌曲速度换算一次音符时值，再退回毫秒设定。验收标准是你能说明节奏化反射是否适合当前风格，而不是默认它一定更好。
-
-完成这三步后，面对新素材你应该先把衰减和湿声电平固定，再单独调预延迟。如果第一反应是随手填二十毫秒，回到排查表从固定其他参数重新走一遍。
-
 ## 相关条目
 
 进一步对照：[[glossary:reverb]]、[[glossary:delay]]、[[instrument:voice]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-pre-delay-en.svg","alt":"预延迟的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Pre-Delay: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -153,12 +131,6 @@ Take one vocal line with pre-delay at 0, 30 and 60 ms and hear whether the s and
 
 This sustained choir supplies material only; no reverb is loaded. To check pre-delay, put a reverb on the same dry source in the DAW, change only pre-delay for 0, 30 and 60 ms versions, match wet level and listen version by version: whether consonants such as s and t stay clear and whether the tail sits against or apart from the dry sound. An unmatched comparison turns a loudness difference into a supposed space difference.
 
-## Easy to get wrong
-
-That pre-delay is a delay effect; that longer always means bigger; that reverb should begin right against the direct sound.
-
-Pre-delay and a delay effect do different jobs: the first makes reverb reflections enter later while remaining one space event; the second produces a recognisable repeat. The idea that longer always means bigger ignores the fact that overly long reflections are heard as a separate event and detach from the room. Believing reverb should start right against the direct sound lands exactly inside the fusion window, where consonants are covered. Another common misjudgement is treating pre-delay as a fix for every space problem — it governs the timing between direct sound and reflections, not tail length, density or tone, which belong to decay and wet level.
-
 ## Actionable steps
 
 1. Pin one vocal line with consonants, keep a bypassed dry version, and set the reverb's decay and wet level first and leave them fixed.
@@ -167,14 +139,6 @@ Pre-delay and a delay effect do different jobs: the first makes reverb reflectio
 4. Repeat the comparison on a snare, hearing whether the room moves from close to behind, and watch for comb colouring at very short values.
 5. Try converting pre-delay to a note value at the song's tempo and check whether reflections land on the beat in a way that suits the style.
 6. Try the chosen point on a second vocal line and confirm consonants stay clear; a figure that works on one passage only is not a general answer.
-
-## A concrete case
-
-Case one: the s in a vocal line is covered by the tail. A checkable approach is to raise only pre-delay from zero to thirty milliseconds, match loudness and compare the consonant; if it is still unclear, go to sixty rather than changing decay length.
-
-Case two: a snare's room feels glued to the hit. Compare ten against fifty milliseconds and hear whether the room moves behind; if a metallic comb colour appears, return to a middle value.
-
-Case three: you want rhythmic reflections. Set pre-delay from a note value at the song's tempo and hear whether reflections land on the beat; if they clash with the rhythm, go back to a millisecond setting.
 
 ## Failure cases and checks
 
@@ -198,7 +162,7 @@ Exercise three: convert to a note value once, then return to a millisecond setti
 
 With these done, a new passage should first prompt fixed decay and wet level, then a single adjustment of pre-delay. If your first move is to dial in twenty milliseconds, go back to the check table and start by fixing the other controls.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:reverb]], [[glossary:delay]], [[instrument:voice]].
 :::

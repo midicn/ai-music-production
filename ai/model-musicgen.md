@@ -24,15 +24,15 @@ model_verified: "2026-11-28"
 links: ["[[glossary:melody]]", "[[glossary:midi-protocol]]", "[[instrument:piano]]"]
 instances: ["mutopia-000059", "abcmisc-001329", "groove-000002", "oga-000005"]
 sources: ["https://github.com/facebookresearch/audiocraft", "https://github.com/facebookresearch/audiocraft/blob/main/docs/MUSICGEN.md", "https://github.com/facebookresearch/audiocraft/blob/main/model_cards/MUSICGEN_MODEL_CARD.md", "https://github.com/facebookresearch/audiocraft/blob/main/LICENSE_weights", "https://github.com/facebookresearch/audiocraft/blob/main/CHANGELOG.md", "https://github.com/facebookresearch/audiocraft/blob/main/docs/MUSICGEN_STYLE.md", "https://github.com/facebookresearch/audiocraft/blob/main/model_cards/MUSICGEN_STYLE_MODEL_CARD.md", "2026-11-28 核对 Meta AudioCraft 官方文档、模型卡、权重许可与更新记录；未执行模型推理、微调、商用授权或音质实测，练习为复现协议。"]
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="MusicGen">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -201,7 +201,6 @@ MusicGen、MusicGen-Style、JASCO 和 AudioGen 同属 AudioCraft，但不是同�
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="MusicGen">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>

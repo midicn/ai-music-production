@@ -19,31 +19,22 @@ sources:
   - https://replicate.com/docs/topics/predictions/data-retention
   - https://elevenlabs.io/docs/api-reference/music/compose
   - https://docs.stability.ai/api-reference/stable-audio/audio-to-audio.md
-updated: "2026-11-29"
+updated: 2027-01-02
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-当一段音乐从手工试一次变成每天几十次，失败方式就从提示词写得好不好，转成任务怎么排队、超时怎么恢复、重复请求怎么不重复扣费。本页面向会写脚本、能把一次生成封装成函数的开发者和制作人，学完应能把单条调用改造成可观察、可恢复的批量队列。
-
-你需要先有一份可独立运行的最小任务：固定输入、模型、参数、输出格式和输出目录。还没做到这一步，先读[API 任务单](../api-task-schema/)与[API 与应用](../api-vs-app/)。本文只讲工程流程，不宣称任何产品的当前配额或永久价格，涉及易变事实均按 2026-11-29 核验。
-
-```image
-{"src":"assets/images/api-local-pipeline.svg","alt":"请求经过输入、鉴权、队列和可替换的推理节点，再按策略重试并写入带版本键的缓存，随后导出音频或 MIDI；监控贯穿延迟、失败和用量。","alt_en":"Requests pass through input, authentication, a queue and a replaceable inference node, then policy-based retries and versioned caching before audio or MIDI export, with latency, failure and usage monitoring throughout.","caption":"自绘示意图：控制面留在本机，执行节点可按同一任务协议切换本地或远端。","caption_en":"Original diagram: keep the control plane local and switch execution nodes between local and remote under one task protocol.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## 任务单先于队列
 
 队列不是把一堆请求塞进线程那么简单。先把每条任务写成同一份字段：任务 ID、用途、输入引用或哈希、模型或检查点、参数、输出格式、候选数、预算上限、超时、权利状态、验收规则。字段缺一项，队列就只能凭运气判断成功与失败。
 
 任务 ID 必须由任务内容派生，而不是用递增序号。同一输入、同一模型、同一参数应得到同一 ID；这样中断后重跑能识别已完成项，不会重复生成。输入是客户原始素材时，任务日志只留脱敏引用和哈希，不把素材正文写进队列记录。
 
-## 可执行步骤：从单条到批量
+## 上手操作
 
 第一步，把现有单次调用包成纯函数：输入任务单，输出文件加一份运行记录。先连续跑三次同一任务，确认输入、输出和失败行为可解释，再谈并发。
 
@@ -61,15 +52,7 @@ source_level: B
 
 设置三道硬上限：单任务最大等待、整批最大候选数、整批总预算。任一上限触发就停止派发新任务，把剩余项标记成暂停并写明原因，而不是悄悄无限重试。
 
-## 具体案例：两百条候选的排程
-
-设定一个可核查的练习场景：为一支三十秒器乐广告生成两百条候选，分四个音色方向，每方向五十条。任务单固定时长、段落标记、第 24 秒落点和导出格式，只让音色方向作为变量。
-
-执行器每次取一条任务，先查已完成表。若同一键已有成功记录，直接复用输出并记录复用；否则调用生成节点。并发先设为二，跑完二十条后检查失败率和单条耗时；稳定后提到四，再跑二十条复核。
-
-结果记录成一张表：任务 ID、方向变量、状态、尝试次数、开始与结束时间、输出哈希、错误类别、人工选择。两百条跑完时，你能准确回答每个方向各有多少条通过硬门、哪一类失败最多、总耗费是否落在预算内。若答案需要靠回忆，说明记录字段不合格。
-
-## 失败案例与排查
+## 常见故障定位
 
 失败一，重复扣费。原因是任务 ID 用递增序号，重跑时全部变成新任务。排查方法是故意中断队列后重跑，核对已完成任务是否被再次调用；正确做法是任务 ID 由输入与参数派生。
 
@@ -99,23 +82,13 @@ source_level: B
 :::
 
 ::: en
-## Reader prerequisites and learning goals
-
-When a piece of music moves from one manual attempt to dozens a day, the failure modes stop being about prompt quality and start being about how tasks queue up, how timeouts recover and how repeated requests avoid duplicate charges. This page is for developers and producers who can script and can wrap a single generation in a function. By the end you should be able to turn one call into an observable, resumable batch queue.
-
-You need a working minimal task first: fixed input, model, settings, output format and output directory. If you do not have that yet, read the [API task schema](../api-task-schema/) and [API versus App](../api-vs-app/). This page covers engineering flow only; it claims no current quotas or permanent prices for any product, and all volatile facts are dated 2026-11-29.
-
-```image
-{"src":"assets/images/api-local-pipeline.svg","alt":"请求经过输入、鉴权、队列和可替换的推理节点，再按策略重试并写入带版本键的缓存，随后导出音频或 MIDI；监控贯穿延迟、失败和用量。","alt_en":"Requests pass through input, authentication, a queue and a replaceable inference node, then policy-based retries and versioned caching before audio or MIDI export, with latency, failure and usage monitoring throughout.","caption":"自绘示意图：控制面留在本机，执行节点可按同一任务协议切换本地或远端。","caption_en":"Original diagram: keep the control plane local and switch execution nodes between local and remote under one task protocol.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## The task schema comes before the queue
 
 A queue is not simply many requests thrown at threads. First write every task with the same fields: task ID, purpose, input reference or hash, model or checkpoint, settings, output format, candidate count, budget cap, timeout, rights status and acceptance rules. Miss one field and the queue can only guess what success means.
 
 Derive the task ID from task content, never from an incrementing counter. The same input, model and settings must yield the same ID, so an interrupted run can identify finished items instead of regenerating them. When the input is raw client material, store only a redacted reference and hash in the log, not the material itself.
 
-## Executable steps: from one task to a batch
+## Walkthrough
 
 Step one, wrap the existing call as a pure function: it takes a task schema and returns a file plus a run record. Run the same task three times in a row and confirm that input, output and failure behaviour are explainable before adding concurrency.
 
@@ -133,15 +106,7 @@ Idempotency is the safety rope. Task ID plus input hash forms a unique key used 
 
 Set three hard caps: maximum wait per task, maximum candidates per batch and total batch budget. When any cap trips, stop dispatching, mark remaining items as paused with a reason, and never fall into silent infinite retry.
 
-## Concrete case: scheduling two hundred candidates
-
-Use a checkable exercise. Generate two hundred candidates for a thirty-second instrumental ad across four timbre directions, fifty each. The task schema fixes duration, section markers, a hit at second 24 and export format; only timbre direction varies.
-
-The executor takes one task, checks the completed table first. If the same key has a success record, reuse the output and log the reuse; otherwise call the generation node. Start concurrency at two, inspect failure rate and per-task time after twenty items; if stable, raise to four and recheck after another twenty.
-
-Record the result as a table: task ID, direction variable, status, attempts, start and end time, output hash, error class and human choice. With two hundred done, you can say exactly how many per direction cleared the hard gates, which error class dominated and whether total spend stayed in budget. If the answer needs memory rather than the table, the fields are wrong.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 Failure one, duplicate charges. Cause: task IDs came from an incrementing counter, so a rerun created new tasks. Check by interrupting a queue on purpose and rerunning, then verify finished tasks were not called again; the fix is deriving the ID from input and settings.
 

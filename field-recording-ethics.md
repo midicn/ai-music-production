@@ -21,15 +21,15 @@ instances:
 sources:
   - American Folklore Society, Statement on Ethics — 用于核对田野采集的知情同意。
   - UNESCO, Convention for the Safeguarding of the Intangible Cultural Heritage — 用于核对传统音乐采集与社区参与。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="现场采样的伦理">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -104,10 +104,6 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["D4","F4","A4","G4","F4","D4"],"label":"一段像民歌的短句","label_en":"A folk-like phrase","hint":"先听真实音色里的拨弦噪声，再想这段录音若来自具体的人，署名与同意该放在哪里","hint_en":"Hear the finger noise in the real timbre, then ask where credit and consent belong if this came from a real person"}
 ```
 
-## 读者前提与学习目标
-
-这一篇假设你已经在做田野录音，或者准备把街头、村庄、仪式上的声音放进作品。你不需要法律背景，但要接受一个前提：录音不是「抓到就算」，而是一段关系的开始。读完你应该能回答三个问题——录之前该问谁、问什么；录的时候该留下哪些记录；发行之后对方反悔了怎么办。这三个答案比任何设备清单都重要，因为它们决定素材能不能用、用了会不会伤人。
-
 ## 是什么：先划清边界
 
 现场采样伦理处理的不是音质好不好，而是谁的声音、谁的地点、谁有权决定它去哪里。它覆盖三层：个人声音（歌声、方言、口述）、文化材料（仪式、劳动号子、传统曲调）、场景信息（背景对话、地名、时间）。三层常常叠在同一条录音里，所以边界要按最严格的那一层算。只要有一条可辨认的人声，就不能按环境声处理。匿名也不是改个名字：如果声音本身能被认出，化名没有意义。
@@ -120,7 +116,7 @@ source_level: B
 {"src":"assets/images/prod-field-recording-ethics.svg","alt":"现场采样的伦理的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Ethics of Field Recording: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 写一段不超过一页的说明，列出用途、平台、期限、是否商用、是否允许改编。
 2. 找到真正能授权的人：演唱者、组织者、社区代表，而不是在场随便一个人。
@@ -129,15 +125,11 @@ source_level: B
 5. 入库时把许可与限制写进元数据，和音频放在一起，不要只写在邮件里。
 6. 约定撤回通道：对方改主意时，谁负责下架、多久生效、已发行的部分怎么办。
 
-## 具体案例
-
-设想一条澧水船工号子的录音：领唱与应和完整保留，但背景里有旁人报出的地名与姓名。曲调本身可能属于传统，可这次演唱有具体的人，地名能定位到村。正确的处理是先把背景对话剪掉，再向领唱确认用途与署名，最后在元数据里写明来自某次劳动场景且非商业。如果只把文件名改成无名号子就发布，等于把可辨认的信息留在音频里、把授权责任抹在纸面上——这正是最容易出事的那种匿名。另一条对照是社区曲库：演奏者上传的曲调，转发与改编要保留来源链接，否则贡献者被抹掉。
-
 ## 怎么听出来：逐项核查
 
 听自己的录音时按四步走。第一遍只听背景，找可辨认的对话、人名、门牌与手机铃声。第二遍听歌声与方言，问自己：熟人能不能听出是谁。第三遍听环境，确认有没有录进私人空间——厨房、病房、更衣室都不算公共场所。第四遍听结构，劳动号子要看领唱与应和是否完整，剪掉应和会改变它的意思。四遍都过，才算可以进入编辑流程。任何一遍有疑问，就退回上一步，不要抱着后期再处理的侥幸。
 
-## 失败案例与排查
+## 常见故障定位
 
 | 症状 | 可能原因 | 排查与补救 |
 | --- | --- | --- |
@@ -147,17 +139,12 @@ source_level: B
 | 后来者无法追溯授权 | 元数据只记到县 | 补录参与者与许可形式，建立可检索的档案记录 |
 | 号子被剪成音效后语义改变 | 去掉了应和或劳动场景 | 恢复完整段落，或明确标注为片段而非原貌 |
 
-## 练习与验收标准
-
-找一个你自己的环境录音，按上面的四遍听法做一次标注，列出所有可辨认信息。再写一份一页的授权说明，假设你要把它用在可下载的作品里。验收标准：说明里用途、平台、期限、署名、撤回五项齐全；标注里至少指出一处你原本没注意的背景信息；能说清曲调无主与这次录音无主的区别。若三项都做不到，不要发布素材，先补流程。这一练习的目的不是考记忆，而是让先问再录变成肌肉反应。
-
 ## 相关条目
 
 进一步对照：[[glossary:sample-clearance]]、[[glossary:public-domain]]、[[glossary:creative-commons]]。
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Ethics of Field Recording">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -224,14 +211,6 @@ Prepare a short explanation covering use, platform and duration. Log the date, p
 
 Hear your own recording and check the background for recognisable conversation or names. Hear singing and dialect and judge whether they identify one person. Hear ambience and check for private spaces captured by accident. Hear a work song and notice whether the call-and-response is preserved intact.
 
-## Easy to get wrong
-
-That public space means free recording; that traditional tunes have no rights holders; that changing a name completes anonymisation.
-
-```audiolab
-{"type": "instrument", "gm": "Acoustic Guitar (nylon)", "synth": "plucked", "phrase": ["D4", "F4", "A4", "G4", "F4", "D4"], "label": "A folk-like phrase", "label_en": "A folk-like phrase", "hint": "Hear the finger noise in the real timbre, then ask where credit and consent belong if this came from a real person", "hint_en": "Hear the finger noise in the real timbre, then ask where credit and consent belong if this came from a real person"}
-```
-
 ## Who this is for and what you will learn
 
 This assumes you are already recording in the field, or about to put street, village or ceremony sound into a piece. No legal background is needed, but one premise is: a recording is not something you simply capture, it is the start of a relationship. By the end you should answer three questions — who to ask and what, what to log while recording, and what happens if someone changes their mind after release. Those answers matter more than any equipment list, because they decide whether the material can be used at all.
@@ -253,19 +232,11 @@ Consent must be obtained before recording because sound, once captured, is hard 
 5. Store the licence and restrictions in metadata beside the audio, not only in an email.
 6. Agree a withdrawal route: who takes it down, how fast, and what happens to copies already released.
 
-## A concrete case
-
-Take a recording of a boatmen's work song: the call and response are intact, but background talk gives a place name and a person's name. The tune may be traditional, yet this performance has a specific singer and the location can be pinned to a village. The right move is to cut the background talk, confirm purpose and credit with the lead singer, and write in metadata that it comes from a work scene and is non-commercial. Simply renaming the file as anonymous leaves identifiable information in the audio and wipes the authorisation on paper — the classic failure. A contrasting case is a community tune bank: tunes uploaded by players keep their source link when shared or adapted, so contributors are not erased.
-
-```image
-{"src":"assets/images/prod-field-recording-ethics-en.svg","alt":"现场采样的伦理的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Ethics of Field Recording: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## How to hear it: a checklist
 
 Four passes over your own recording. Pass one, listen only to the background for recognisable talk, names, house numbers and phone rings. Pass two, listen to singing and dialect and ask whether an acquaintance could identify the person. Pass three, listen to the ambience and confirm no private space was captured — a kitchen, ward or changing room is not a public place. Pass four, listen to structure: a work song must keep its call and response, since cutting the response changes its meaning. Only when all four pass does the file enter editing. Any doubt sends it back a step; do not rely on fixing it in post.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check and fix |
 | --- | --- | --- |
@@ -279,7 +250,7 @@ Four passes over your own recording. Pass one, listen only to the background for
 
 Take one of your own ambience recordings, mark it with the four-pass method, and list every identifiable detail. Then write a one-page authorisation note assuming the file will be used in a downloadable piece. Acceptance criteria: the note covers purpose, platform, duration, credit and withdrawal; the marking finds at least one background detail you had missed; you can explain the difference between a tune being ownerless and this recording being ownerless. If any item fails, do not publish the material — fix the process first. The point is not memorisation but making ask-before-record a reflex.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:sample-clearance]], [[glossary:public-domain]], [[glossary:creative-commons]].
 :::

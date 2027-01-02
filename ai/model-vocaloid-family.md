@@ -22,21 +22,18 @@ instances: []
 sources:
   - https://www.vocaloid.com/en/vocaloid6/
   - https://sv2.docs.dreamtonics.com/en/home
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页比较歌声合成编辑器的歌词、音符与表达控制，必须按厂商文档和各声库 EULA 逐项核验；试听类似人声无法证明具体声库的许可范围、声优同意或当前功能清单，故以可查资料与操作步骤说明。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 这一页写给要交付一条音准可控的人声轨、但暂时不进棚的制作者。读完你应能说清音符与歌词如何变成可导出的干声，按固定版本做一次对照测试，并把商用、署名与角色形象的边界写成可查记录。所有版本、价格、下载、导出和许可信息按 2026-11-28 核对，不作为永久承诺。
-
-## 读者前提与学习目标
-
-前提：你会在钢琴卷帘里画音符，能导入 MIDI，也知道什么是干声与分轨。目标有三个：分清官方声明、编辑实测与编辑推断；用同一份工程只改声库做一次对照；列出授权与角色形象使用的核验清单。若要比较开源歌声方案，先读[DiffSinger 开源歌声合成](../model-diff-singer/)；若要区分语音克隆与歌声库，见[文本生成音乐模型](../text-to-music-models/)。
 
 ## 一张图分清歌声合成路线
 
@@ -76,16 +73,12 @@ source_level: B
 
 一段三十到六十秒的人声通常先做四小节短段测试，再扩展到整段。改一个字或一个音不必重录，但每次改动都要留一个可回退版本。
 
-## 失败案例与排查
+## 常见故障定位
 
 - 多音字唱错且粗听不出来：未逐字指定发音。排查时打开逐字发音表，核对中文声调与旋律走向，必要时改字或改旋律。
 - 长音发飘、换气像读谱：颤音周期过于规律、换气点落在小节线上。排查时手画表情曲线，把气口放在乐句里，再与真人示范对照。
 - 角色形象用法越界：买了声库不等于买到角色形象的全部用途。排查时按[声音克隆的同意](../voice-cloning-consent/)与[署名与披露](../attribution-and-disclosure/)列清单，逐项写清允许与禁止。
 - 与真人录音拼接不自然：噪声底与空间感不匹配。排查时补环境声或做匹配处理，不要靠母带掩盖源头差异。
-
-## 练习与验收标准
-
-练习：取一段八小节旋律，用同一份工程导出两条人声，一条只改声库、一条只改颤音参数。交付两份干声、一张版本记录表和一页授权清单。验收标准是：音高与时值在对照中保持一致；差异能用单变量解释；多音字与气口逐项检查过；商用、署名和角色形象各有 EULA 证据；版本与核验日齐全。做到这些，你交付的是可复核的工程流程，而不是一次碰巧好听的导出。
 
 ## 相关条目
 
@@ -94,10 +87,6 @@ source_level: B
 
 ::: en
 This page is for producers who need a pitch-exact vocal track without booking a studio. By the end you can explain how notes and words become an exportable dry stem, run one controlled comparison at pinned versions, and record the boundaries for commercial use, credit and character likeness. All version, price, download, export and licence facts were checked on 2026-11-28 and are not permanent commitments.
-
-## Prerequisites and learning goals
-
-Prerequisites: you can draw notes on a piano roll, import MIDI, and distinguish a dry stem from a multitrack session. Goals: separate official statements, editor tests and editor inferences; swap only the voicebank on one project for a comparison; list the checks for permissions and character likeness. For an open-source singing alternative, read [DiffSinger](../model-diff-singer/); to separate speech cloning from voicebanks, see [Text-to-music models](../text-to-music-models/).
 
 ## One diagram: three singing-synthesis routes
 
@@ -137,16 +126,12 @@ Versions, prices, downloads, export formats and licences all change. Record a ve
 
 A thirty-to-sixty-second vocal usually starts with a four-bar test before the full passage. Changing one word or note needs no retake, but every change should leave a reversible version.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - A polyphonic word is sung wrong and passes a casual listen: pronunciation was not set per character. Open the pronunciation table, check Chinese tones against the melody, and change the word or line if needed.
 - Long notes drift and breaths read like sight-reading: vibrato is too regular and breaths land on the barline. Draw expression curves, move breaths into the phrase, and compare with a human reference.
 - Character likeness used beyond scope: buying a voicebank does not buy every use of the character. Use the checklists in [Consent for voice cloning](../voice-cloning-consent/) and [Attribution and disclosure](../attribution-and-disclosure/) to write allowed and forbidden uses.
 - Splicing against a real recording sounds unnatural: noise floor and space do not match. Add room tone or a matching chain rather than hiding source differences at the master.
-
-## Exercise and acceptance criteria
-
-Exercise: take an eight-bar melody and export two vocals from the same project, one changing only the voicebank and one changing only the vibrato parameter. Submit two dry stems, a version record and a one-page permissions list. Pass when pitch and duration stay consistent across the comparison, each difference is explained by one variable, pronunciation and breaths were checked item by item, commercial use, credit and likeness each have EULA evidence, and versions and verification dates are complete. You are then delivering a reviewable project process, not one lucky export.
 
 ## Related entries
 

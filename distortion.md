@@ -21,18 +21,15 @@ instances:
 sources:
   - Udo Zölzer, DAFX.
   - Julius O. Smith, Physical Audio Signal Processing, nonlinear distortion sections.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能听出单音和和弦的区别，能在插件里找到 drive、input、output 与 blend 这类旋钮，也知道把输出电平匹配回去再做比较。不需要推导谐波公式，但要知道削波意味着波形被削平，以及旁通比较为什么必须匹配电平。读完你应该能回答四件事：失真、过载与模糊为什么不是同一条曲线的三个档位；新增谐波与互调分别从哪来；为什么处理贝斯时不能高通整条信号；怎样在同一段干声上做出可重复的旁通对照。更重要的是，你要能从单音到双音再到和弦逐步辨认变化，而不是靠预设名字判断音色。文中给出的旋钮数值是动手起点，实际结果取决于电路或算法，不等于固定配方。
-
 ## 为什么会用到它
 
 Distortion、overdrive与fuzz通常指不同设计和风格的非线性效果，不能排成同一算法由轻到重的三个档位。它们可能同时改变谐波、动态和频响，实际行为要看电路或算法。
@@ -71,21 +68,11 @@ Distortion、overdrive与fuzz通常指不同设计和风格的非线性效果，
 {"src":"assets/images/prod-distortion.svg","alt":"失真与过载的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Distortion and Overdrive: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，固定一段干声并确认输出电平的参照值，后面每一步都匹配电平再听。第二步，从单音开始，把 drive 从小到大逐格试，记录音头变化与新增谐波出现的临界点。第三步，换成双音与和弦，确认互调是否让和声变糊；如果糊得早，降低输入或加重前置滤波。第四步，确定是否需要处理贝斯类低频素材：若需要，建立干声低频支路与失真中高频支路，检查分频点与延迟对齐，不对整条信号高通。第五步，设置并行量，从静音起逐渐加入，每次补偿总输出，避免把更响误认为更好。第六步，用 tone 或前后滤波收拾过刺或过闷的频段，再回到旁通确认改动是否值得。第七步，检查峰值与真峰值，确认后续环节仍有余量，并保存干声版本以备复查。
 
-## 具体案例
-
-库里的三条都是音符素材，不是已经处理好的失真对照，所以要拿它们当可核查的起点，在自己的系统里渲染后再比较。
-
-第一个场景对应持续和弦那条：把和弦渲染成音频，复制两份，一份旁通一份经过实际失真器，只用 drive 做区别并匹配输出。听和弦里有没有出现不属于原音的和频或差频；若有，记录是哪个 drive 值开始出现，作为这条素材的起点。
-
-第二个场景对应铜管齐奏那条：声部的密度高，互调更容易暴露。做法是先单音、再齐奏，比较音符之间是否出现新的粗糙感；若齐奏明显更糊，优先降低输入电平或减轻 drive，而不是靠后置滤波掩盖。
-
-第三个场景对应吉他音符那条：素材没有录音中的指尖噪声，适合单独听非线性产生的谐波。做法是分别试全湿与并行两版，判断想要的是音头的咬劲还是持续的厚度；若并行版让音头变重影，检查两路的延迟对齐再决定是否保留。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -100,30 +87,15 @@ Distortion、overdrive与fuzz通常指不同设计和风格的非线性效果，
 
 排查顺序建议固定为：干声、输入电平、drive、多音互调、分频与对齐、并行量、滤波、峰值。先在单音上确认变化来源，再进入和弦。
 
-## 练习与验收标准
-
-练习一：用同一段干声做旁通与全湿两版，匹配电平后只听单音。验收标准是你能否说出新增来自哪一类谐波变化，并说明判断依据不是音量差。
-
-练习二：对同一素材分别做单音、双音、和弦三次试听。验收标准是你能否指出互调从哪一步开始出现，并给出降低输入电平后的对照结果。
-
-练习三：为一段低频素材搭一条干声加失真的并行支路，并做延迟对齐。验收标准是你能否在不看参数的情况下说明为什么不对整条信号高通，以及对齐前后听感差在哪里。
-
-完成这三步后，你应该能用一条可控的处理链讨论失真，而不是用预设名字替代判断。做不到时，回到单音和旁通比较重新建立基线。
-
 ## 相关条目
 
 进一步对照：[[glossary:harmonics]]、[[glossary:clipping]]、[[instrument:electric-guitar]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-distortion-en.svg","alt":"失真与过载的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Distortion and Overdrive: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-This assumes you can tell a single note from a chord, find drive, input, output and blend controls on a plug-in, and know to match output level before comparing. You do not need harmonic formulas, but you should know that clipping means a flattened waveform and why bypass comparisons must be level-matched. By the end you should answer four questions: why distortion, overdrive and fuzz are not three strengths of one curve; where added harmonics and intermodulation come from; why you cannot high-pass an entire bass signal; and how to make a repeatable bypass comparison on the same dry audio. More importantly, you should identify changes as you move from one note to two notes to a chord instead of judging by preset names. The knob values given here are starting points; the result depends on the circuit or algorithm and is not a fixed recipe.
 
 ## Why reach for it
 
@@ -153,25 +125,9 @@ Work in this order: play one sustained note and remember its original harmonic b
 {"type": "instrument", "gm": "Distortion Guitar", "synth": "plucked", "phrase": ["E2", "E2", "B2", "B2", "G3", "G3", "D3"], "label": "Guitar-chord timbre", "label_en": "Guitar-chord timbre", "hint": "A distorted-guitar preset is not switchable clipping. Compare added harmonics by routing the same dry audio through an actual distortion processor.","hint_en": "A distorted-guitar preset is not switchable clipping. Compare added harmonics by routing the same dry audio through an actual distortion processor."}
 ```
 
-## Easy to get wrong
-
-That distortion only makes a sound dirty; that digital distortion must sound worse than analog; that more drive is always better.
-
-Each mistake hides a different blind spot. First, distortion rewrites dynamics and spectrum together: blunted attacks, lengthened tails and denser intermodulation are all results, not just a noise layer. Second, digital implementations can control curves and filtering precisely, and analogue circuits are not automatically musical; the useful checks are input level, filter placement and peaks, not the medium. Third, past a point, more drive adds compression and peaks rather than texture, so back off and work with blend or filtering. A related error is switching between guitar presets and calling that a distortion comparison: it changes the whole sound design rather than one controllable chain.
-
 ## Actionable steps
 
 First, fix a passage of dry audio and a reference output level, matching level after every later change. Second, starting with a single note, step drive up from minimum and note where the attack changes and where new harmonics appear. Third, move to two notes and a chord, checking whether intermodulation muddies the harmony; if it does early, lower input or add pre-filtering. Fourth, decide whether the material is bass-like: if so, build a dry low branch plus a distorted upper branch, check crossover and delay alignment, and never high-pass the whole signal. Fifth, bring the parallel blend up from silence, compensating total output each time so louder is not mistaken for better. Sixth, tame harsh or dull bands with tone or pre/post filtering, then return to bypass to confirm the change is worth keeping. Seventh, check sample and true peaks, leave margin for the next stage, and keep the dry version for later review.
-
-## A concrete case
-
-The three library entries are note material, not finished distortion comparisons, so use them as checkable starting points and render them on your own system first.
-
-For the sustained-chord entry: render the chord, copy it, and run one copy through a real distortion unit with only drive differing and output matched. Listen for sum or difference tones that were not in the original chord, and record the drive value where they first appear as a starting point for that material.
-
-For the brass-unison entry: the dense unison exposes intermodulation easily. Compare a single note with the unison and listen for new roughness between the parts; if the unison muddies first, reduce input or drive rather than hiding the problem with post-filtering.
-
-For the guitar-note entry: the absence of recorded finger noise makes nonlinear harmonics easier to isolate. Try full wet and parallel versions and decide whether you want bite in the attack or thickness in the sustain; if the parallel version doubles the attacks, check delay alignment before keeping it.
 
 ## Failure cases and checks
 

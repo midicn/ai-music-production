@@ -17,15 +17,15 @@ sources:
   - https://huggingface.co/stabilityai/stable-audio-open-1.0
   - https://stability.ai/license
   - https://ffmpeg.org/
-updated: "2026-12-17"
+updated: 2027-01-02
 reviewed_on: 2026-12-17
 next_review: 2027-06-15
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 很多人把「本地部署」和「云端工具」当成站队问题：要么全部自己跑，要么全部交给平台。实际做项目时，更常见的答案是**混合**：把需要保密、要反复试参数或希望掌控权重的环节留在本地；把本地难做的人声、长曲、快速多候选或临时算力交给云端。关键是让每一次交接都可控。
 
 ## 学习目标
@@ -149,14 +149,13 @@ source_level: B
 
 返回[栏目目录](../lab-index/)；上一课：[第 2 课 · 模型与权重管理](../lab-l02-models-weights-quantisation/)。
 
-## 本地与云端的共同和声骨架
+### 本地与云端的共同和声骨架
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "progression", "key": "C4", "degrees": ["I", "vi", "IV", "V"], "beat": 0.9, "label": "C 大调 I–vi–IV–V", "label_en": "C major I–vi–IV–V", "hint": "浏览器合成示意；本地与云端用同一和声骨架交接，才能比较差异来自模型还是提示。", "hint_en": "Browser-synthesised illustration; hand off the same harmonic skeleton so differences isolate the model or prompt."}
 ```
-
 :::
 
 ::: en
@@ -271,19 +270,6 @@ Teams often compare the price of one generation and ignore selection and rework.
 - **Licences differ per stage**: cloud generation and local post-processing each have terms; check each stage for commercial work rather than labelling the whole chain "AI-generated, no rights issues".
 - This lesson is a workflow and verification method, not legal advice.
 
-## Self-check
-
-- [ ] I completed `DATA-ROUTING.md` with red/yellow/green labels and reasons for every asset;
-- [ ] I can explain why two tasks stay local and two go to the cloud;
-- [ ] I completed one lossless local→cloud or cloud→local handoff to the spec;
-- [ ] I recorded platform/model, date, prompt, settings, plan and terms-check date;
-- [ ] I estimated time and rework cost, not just per-generation price;
-- [ ] I uploaded no red assets and did not treat a platform-only copy as the final master.
-
-Next, move from "which tool" to "what piece": turn a feeling into an executable brief that others can follow and you can verify.
-
-Back to [the catalogue](../lab-index/); previous: [Lesson 2 · Models and Weights](../lab-l02-models-weights-quantisation/).
-
 ## Shared harmonic skeleton
 
 This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
@@ -291,5 +277,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "progression", "key": "C4", "degrees": ["I", "vi", "IV", "V"], "beat": 0.9, "label": "C 大调 I–vi–IV–V", "label_en": "C major I–vi–IV–V", "hint": "浏览器合成示意；本地与云端用同一和声骨架交接，才能比较差异来自模型还是提示。", "hint_en": "Browser-synthesised illustration; hand off the same harmonic skeleton so differences isolate the model or prompt."}
 ```
-
 :::

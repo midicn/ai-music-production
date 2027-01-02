@@ -21,19 +21,16 @@ instances:
 sources:
   - Udo Zölzer, DAFX.
   - Sound On Sound, chorus and vibrato explained.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 合唱听起来像变宽了，于是常被归进空间效果的抽屉。它其实靠的是几毫秒级的时间摆动，让同一条信号与自己错开，产生音高与相位的微小差别。明白这一点，速率、深度和湿声比例就不再是玄学旋钮。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道延迟是把信号推迟一段时间再叠加，也明白调制是用一个慢速信号周期性改变参数。不必会推导梳状滤波公式，但要能听出音高起伏和两侧差异。读完应能做到：说清合唱与混响、颤音的区别；在干声和浅速合唱之间做可靠比较；判断低频使用该效果后单声道是否还成立。相关术语可回查 [[glossary:delay]] 与 [[glossary:bus]]，吉他音色背景可回查 [[instrument:electric-guitar]]。
 
 ## 起点：一个问题
 
@@ -51,7 +48,7 @@ source_level: B
 {"src":"assets/images/prod-chorus.svg","alt":"合唱效果的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Chorus: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 选一条音高稳定、频谱不太复杂的素材，如长音弦乐或清音吉他。
 2. 先听干声，记住原始的宽度和音高稳定度。
@@ -66,12 +63,6 @@ source_level: B
 
 慢速浅度的合唱接近双轨录音，是最常用的起点；速率或深度上去后就进入颤音 territory，钢琴这种音高明确的乐器会显得走音。立体声模式把两路分到左右，宽度立刻增加，但也带来单声道兼容问题：低频若不做单声道处理，折叠后会因为相位差而变薄甚至抵消。湿声比例不是越大越宽，过大反而让直达声失去焦点。把每个旋钮的结果都回到素材上判断，比记住某个推荐值更有效。
 
-## 具体案例
-
-pdmx-000070 是持续稳定的弦乐长音，合唱的轻微音高摆动与加宽在这类素材上最容易听出，可按 ID 检索核对。用它做干湿对照，能清楚听到摆动从哪里开始变得不自然。
-
-oga-000009 是游戏场景铺底音色，本来就宽，加合唱后正好判断宽度是否过头——这类素材提醒我们，宽度不是越多越好。mutopia-001412 是钢琴与弦乐混合，低音区加合唱后是否失焦一听便知，适合用来检验单声道兼容。三条素材都真实存在，分别对应长音、宽铺底和混合低音三种典型场景。
-
 ## 耳朵要抓的点
 
 用清音电吉他弹一个长音，先听干声，再加合唱，注意音高轻微起伏与两侧差异。换到低音区，听它是否开始失焦。
@@ -82,7 +73,7 @@ oga-000009 是游戏场景铺底音色，本来就宽，加合唱后正好判断
 {"type":"instrument","gm":"Electric Guitar (clean)","synth":"plucked","phrase":["E3","B3","E4","G4"],"label":"清音吉他","label_en":"Clean guitar","hint":"先听干声，再加浅速合唱","hint_en":"Hear it dry, then add a slow, shallow chorus"}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -97,11 +88,9 @@ oga-000009 是游戏场景铺底音色，本来就宽，加合唱后正好判断
 
 把合唱当混响；以为声部越多越厚；在低频上大量使用却不检查单声道。把空间效果与调制效果混为一谈，会让调节目标从一开始就错；把数量当质量，则会让摆动变得混乱而不是更自然。
 
-## 练习与验收标准
+### 关联条目
 
-做三个练习。第一，取一段弦乐长音，先听干声，再以慢速浅度加入合唱，记录宽度和摆动开始可闻的起点。第二，逐步提高速率与深度，找出钢琴开始像走音的临界点，说明它和颤音的区别。第三，在低频素材上加入合唱，分别听立体声和折叠单声道的结果，判断是否需要把低频保持单声道。
-
-验收标准是：能用一句话说清合唱、混响和颤音各自的机制；能在干湿比较中可靠指出音高起伏与宽度变化；能在低频使用时主动做单声道检查。做到这三点，合唱就从制造宽度的万能效果变成了有边界的调制工具。
+[[glossary:delay]]、[[glossary:bus]]、[[instrument:electric-guitar]]
 :::
 
 ::: en
@@ -110,10 +99,6 @@ Chorus sounds like width, so it gets filed under space effects. It really works 
 ```image
 {"src":"assets/images/prod-chorus-en.svg","alt":"合唱效果的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Chorus: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know that delay puts a signal off in time and sums it back, and that modulation uses a slow control signal to change a parameter periodically. You need not derive comb-filter equations, but you should hear pitch movement and differences between sides. By the end you should be able to: tell chorus from reverb and vibrato; compare dry and a slow shallow chorus reliably; and decide whether low-frequency use survives mono fold-down. Revisit [[glossary:delay]] and [[glossary:bus]] for terminology, and [[instrument:electric-guitar]] for guitar background.
 
 ## Starting point: a problem
 
@@ -142,12 +127,6 @@ Slow and shallow reads as double tracking, good on vocals and strings. Fast and 
 
 A slow, shallow chorus resembles double tracking and is the usual starting point; raise rate or depth and you enter vibrato territory, where a pitch-definite instrument like piano sounds out of tune. Stereo mode splits paths left and right for instant width but raises a mono-compatibility issue: low frequencies, if not kept mono, thin out or cancel when folded down. A larger wet mix is not automatically wider; too much makes the direct sound lose focus. Judge each knob's result against the material rather than memorising a recommended value.
 
-## Concrete cases
-
-pdmx-000070 is sustained, stable string notes, where chorus's slight pitch wobble and widening are easiest to hear. Check it by ID and use it for a dry/wet comparison to hear where the wobble starts to sound unnatural.
-
-oga-000009 is a game-scene pad already wide, so adding chorus shows whether width goes too far — a reminder that width is not the more the better. mutopia-001412 is a piano-and-strings mix where low-register chorus may lose focus, ideal for checking mono compatibility. All three are real entries covering sustained notes, wide pads and mixed low registers.
-
 ## What the ear should catch
 
 Hold a long note on a clean electric guitar, first dry, then with chorus, and notice the slight pitch movement and the difference between sides. Move down to the low register and hear whether it starts to lose focus.
@@ -158,7 +137,7 @@ For pitch movement, a sustained note is easier to judge than a complex chord; fo
 {"type": "instrument", "gm": "Electric Guitar (clean)", "synth": "plucked", "phrase": ["E3", "B3", "E4", "G4"], "label": "Clean guitar", "label_en": "Clean guitar", "hint": "先听干声，再加浅速合唱", "hint_en": "Hear it dry, then add a slow, shallow chorus"}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|
@@ -168,10 +147,6 @@ For pitch movement, a sustained note is easier to judge than a complex chord; fo
 | Piano sounds out of tune | Rate or depth too high | Lower rate and depth back to a slow shallow start |
 | Direct sound loses focus | Wet mix too high | Reduce wet mix and keep the direct sound in focus |
 | Loudness differs between comparisons | Levels matched? | Match levels before judging width and tone |
-
-## Easy to get wrong
-
-That chorus is reverb; that more voices mean more thickness; that heavy use on bass is safe without a mono check. Confusing space with modulation sets the wrong tuning goal from the start, and treating quantity as quality makes the wobble chaotic rather than natural.
 
 ## Exercises and acceptance criteria
 

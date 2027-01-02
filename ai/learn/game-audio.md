@@ -14,11 +14,12 @@ order: 4
 links: ["[[glossary:stems]]", "[[glossary:daw]]", "[[glossary:tempo]]"]
 instances: ["groove-000006 | 用于练习循环接缝与节奏网格", "groove-000007 | 用于比较分层切换与微时序", "mutopia-000622 | 作为主题动机与结构参照，不冒充模型输出"]
 sources: ["https://github.com/facebookresearch/audiocraft", "https://stability.ai/guides/stable-audio-3-prompt-guide", "https://www.audiokinetic.com/en/products/wwise", "https://www.fmod.com/"]
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -31,7 +32,6 @@ source_level: C
 ```image
 {"src":"assets/images/game-audio-loop.svg","alt":"游戏音频从循环、分层、状态切换进入中间件，再经过延迟、断网、长时运行与故障切换验收，最后交付运行时资产。","alt_en":"Game audio moves from loops and layers through state switching and middleware, then latency, offline, long-run and failover testing before runtime delivery.","caption":"自绘示意图：展示版好听不等于引擎里可用。","caption_en":"Original diagram: a polished demo is not proof of engine-ready audio.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
 
 这条路径聚焦一个方向，适合带着具体问题来查。想从零开始系统学、按四阶段走完整门课，先看 [AI 音乐课 · 从零起步](../../course-index/)，16 课覆盖入门选型、提示词控制、成品制作到权利交付，学完再回到这条路径深化。
 ## 开始前：定义玩法与音频状态
@@ -115,7 +115,6 @@ This path suits learners who can edit simple audio and want to enter game audio.
 ```image
 {"src":"assets/images/game-audio-loop.svg","alt":"游戏音频从循环、分层、状态切换进入中间件，再经过延迟、断网、长时运行与故障切换验收，最后交付运行时资产。","alt_en":"Game audio moves from loops and layers through state switching and middleware, then latency, offline, long-run and failover testing before runtime delivery.","caption":"自绘示意图：展示版好听不等于引擎里可用。","caption_en":"Original diagram: a polished demo is not proof of engine-ready audio.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
 
 This path focuses on one direction and works best when you already have a question. To learn systematically from zero across all four stages, start with the [AI Music Course](../../course-index/) — 16 lessons from selection and prompting through production, rights and delivery — then come back here to go deeper.
 ## Before you start: define play and audio states

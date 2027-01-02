@@ -23,13 +23,14 @@ instances: []
 sources:
   - https://basicpitch.spotify.com/about?wptouch_preview_theme=enabled
   - https://www.engineering.atspotify.com/2022/6/meet-basic-pitch
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "音频转谱应检查检测出的音高、起音与音符，再与原录音逐段校订；播放原曲不能证明自动声部分配、节奏记谱或导出结果准确。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -46,10 +47,7 @@ source_level: B
 | 自由速度演奏 | 低 | 需先做 tempo map |
 | 出版级谱面 | 低 | 仍需人工排版 |
 
-## 读者前提与学习目标
-前提：你有原始录音、一个能显示音高与时间的编辑器，以及记谱软件。学完后你应能为录音建立 tempo map；检查声部拆分是否正确；逐小节对照原音校订；判断哪些段落值得自动转、哪些直接手打。Basic Pitch 等开源方案的说明以官方页面为准，不写永久承诺。
-
-## 可执行步骤
+## 上手操作
 1. 准备音频：质量差时先降噪与分离，再转谱。
 2. 建 tempo map：自由速度、渐慢先标出速度变化。
 3. 转谱：导出 MusicXML 或 MIDI，保留置信度标记。
@@ -64,19 +62,13 @@ source_level: B
 {"src":"assets/images/audio-task-map.svg","alt":"流程分为需求、生成、分离编辑、混音交付四段，权利核验贯穿全程，下方提示先用小样本验证再比较工具。","alt_en":"The workflow splits into brief, generation, separation and editing, mixing and delivery, with rights checks throughout and a small-sample test first.","caption":"自绘示意图：先定位任务，再比较工具。","caption_en":"Original diagram: locate the task before comparing tools.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例
-一段两分钟钢琴独奏转谱后，系统把左手伴奏与右手旋律混成一个声部；建立 tempo map 并手工拆分后，逐小节校订出七处装饰音时值偏差，最后在记谱软件中补上踏板线与指法，才达到排练可用。
-
-## 失败案例与排查
+## 常见故障定位
 - 四重奏被记成两个声部：手工拆分，或改用原始分轨分别转。
 - 自由速度与渐慢导致时值偏离：先做 tempo map 再转。
 - 装饰音被写成十六分音符：按听觉与风格手动改写为倚音。
 - 转出的谱子不能直接打印：预留逐小节校订时间。
 - 移调乐器与反复记号缺失：这些不属于音高检测，人工补写。
 - 原录音噪音大：先降噪与分离，能显著减少错音。
-
-## 练习与验收标准
-选一段六十秒单声部旋律做自动转谱并校订，交付 tempo map、转换后的 MusicXML、校订记录与最终谱面。验收标准是：速度变化已标注；声部分配正确；逐小节对照有记录；装饰音与记谱习惯已人工补；谱面在记谱软件中可打印。相关条目见 [调用成本与配额](../ai-api-cost-map/)。
 
 ## 相关条目
 
@@ -97,10 +89,7 @@ It can turn a solo recording into editable notes, so revisions happen on the pag
 | Rubato performance | Low | Needs a tempo map first |
 | Publication-grade score | Low | Still needs human engraving |
 
-## Prerequisites and learning goals
-You need the original recording, an editor that shows pitch against time, and notation software. By the end you should be able to build a tempo map for the recording, check whether voices were split correctly, proofread bar by bar against the audio, and decide which passages to automate and which to type. Open-source schemes such as Basic Pitch are described from their official pages, with no permanent promise.
-
-## Executable steps
+## Walkthrough
 1. Prepare audio: denoise and separate first if the source is poor.
 2. Build a tempo map: mark tempo changes for rubato and ritardando.
 3. Transcribe: export MusicXML or MIDI and keep confidence flags.
@@ -118,7 +107,7 @@ You need the original recording, an editor that shows pitch against time, and no
 ## Worked case
 In a two-minute piano solo, the system merges the left-hand accompaniment with the right-hand melody. After building a tempo map and splitting voices by hand, seven ornament-duration errors are found in bar-by-bar proofreading. Pedal lines and fingering are added in the notation software before the score is usable at rehearsal.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 - A quartet arrives as two voices: split by hand, or transcribe from the original stems separately.
 - Rubato and ritardando distort durations: build a tempo map before transcribing.
 - An ornament is written as a semiquaver: rewrite it as a grace note by ear and style.
@@ -126,10 +115,7 @@ In a two-minute piano solo, the system merges the left-hand accompaniment with t
 - Transposing instruments and repeat signs are missing: these are outside pitch detection and must be added.
 - A noisy recording causes wrong notes: denoise and separate first for a clear reduction in errors.
 
-## Exercise and acceptance criteria
-Transcribe a sixty-second monophonic melody and proofread it. Submit the tempo map, the converted MusicXML, a proofreading record and the final score. Pass when tempo changes are marked, voice assignment is correct, a bar-by-bar comparison exists, ornaments and notation practice were added by hand, and the score prints from notation software. See [API cost and quotas](../ai-api-cost-map/).
-
-## Related entries
+### Related entries
 
 See also: [[glossary:score]], [[glossary:ornaments]], [[glossary:midi-protocol]].
 :::

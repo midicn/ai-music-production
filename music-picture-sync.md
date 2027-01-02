@@ -21,11 +21,12 @@ instances:
 sources:
   - Chion, Michel，Audio-Vision — Sound on Screen（Columbia University Press）— 音画关系与同步概念核对，未引用
   - Kalinak, Kathryn，Film Music — A Very Short Introduction（Oxford University Press）— 对位与反差写法核对，未引用
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -34,10 +35,6 @@ source_level: B
 ## 问题
 
 铺音乐不难，难的是决定哪里必须对齐、哪里必须让开。全片对齐会像音效，完全不对齐又像两张皮。同步点就是这份合同里的条款。
-
-## 读者前提与学习目标
-
-开始前只要能数出画面里的规律动作，并在音乐里听出一组的第一个音，就够用了。不需要先学配乐史，知道重音与动作可以同帧也可以错开即可。读完应做到四件事：说出硬同步与软同步的区别；举出对位与反差各一个例子；从一段画面里挑出三到五个必须对齐的点；用关画面听、关音乐看的方式检验两边是否都成立。文中提到的三到五个点只是起点和示例，用来建立尺度感，不是固定数量。下面的可执行步骤、具体案例、失败排查与练习验收，是通向这些目标的具体路径。
 
 ## 音画关系
 
@@ -59,7 +56,7 @@ source_level: B
 {"src":"assets/images/prod-music-picture-sync.svg","alt":"音画关系的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Music and Picture: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 通看画面，数出脚步、开门、切镜等重复动作，记下它们的节奏。
 2. 从这些动作里挑出三到五个必须对齐的点，其余留给音乐自己的句法。
@@ -76,11 +73,7 @@ source_level: B
 
 连奏之所以能制造追逐感，是因为它不给听者落脚的间隙，画面的快速动作正好借用了这股惯性。主题与画面同时呼吸时，句法的起落与动作的起落重合，听者会把两者当成一件事。循环重音的好处是每个小节都一样，数同步点时不会迷路。听演示音型时，先找到每组的第一个音，再想象画面切点落在那里；换成落在组内其他位置，立刻会感到别扭。
 
-## 具体案例
-
-拿 pdmx-001413 做第一组对照：《野蜂飞舞》的连续音型可作追逐段落的同步参考，照可执行步骤第 5 步把切点对到重音上，再退回半拍比较。第二组用 pdmx-000203，《天鹅湖》场景与主题同步推进，适合观察音乐如何跟随动作，重点听句法与动作是否同时呼吸。第三组用 oga-000024，游戏追逐曲的短循环重音落点清楚，方便数同步点，也最容易试出对位与反差的差别。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -94,16 +87,6 @@ source_level: B
 ## 常见误解
 
 同步不等于每个动作都要有音。音乐也不总跟着情绪走，反差同样是有意写法。另一点，换掉参考曲后同步点往往还在，但句法已经不对，需要重写而不是硬贴。
-
-## 练习与验收标准
-
-练习一：在 pdmx-000203 上数出画面里的重复动作，挑出三到五个必须对齐的点。验收标准是能说明为什么选这些点，以及其余部分为什么可以交给音乐自己的句法。
-
-练习二：对同一个切点分别做硬同步与软同步，描述两者的听感差别。验收标准是能说出哪一处把注意力交给动作、哪一处交给情绪。
-
-练习三：在 oga-000024 的循环上试一次对位、一次反差，各写一句效果说明。验收标准是能举出画面没有说而音乐说了的信息，或两者互相质疑的具体时刻。
-
-练习四：关画面听、关音乐看各一遍。验收标准是两边都能独立成立，并能指出换掉参考曲后需要重写而不是硬贴的地方。
 
 ## 相关条目
 
@@ -121,10 +104,6 @@ Picture and music each have a timeline. Music and picture is how they lock toget
 
 Laying music over an image is easy. Deciding where it must align and where it must give way is not. Align everything and the score behaves like sound effects; align nothing and the two feel pasted together. Sync points are that contract.
 
-## Prerequisites and learning goals
-
-Before starting, it is enough to count regular actions in the image and hear the first note of a group in the music. You do not need scoring history first; knowing that an accent can share a frame with an action or be offset from it is enough. By the end you should be able to do four things: tell hard sync from soft sync; give one example each of counterpoint and contrast; pick three to five points that must align in a scene; and check whether both sides stand up by listening without picture and watching without music. The three to five points are a starting point and example for getting a sense of scale, not a fixed number. The executable steps, concrete case, troubleshooting and exercises below are the route to those goals.
-
 ## Music and picture
 
 Hard sync puts an accent on the same frame as an action; soft sync aligns only the mood. Counterpoint lets the music state what the image does not, such as a character smiling over a descending bass. Contrast sets a cheerful dance against violence. The three can alternate in a scene.
@@ -141,7 +120,7 @@ Three to five is a starting point: too few and music and picture walk apart, too
 {"type": "instrument", "gm": "Flute", "synth": "blown", "phrase": ["A4", "B4", "C5", "D5", "E5", "D5", "C5", "B4"], "label": "A run that can be cut to", "label_en": "A run that can be cut to", "hint": "数每一组的第一个音，画面切点通常落在这些重音上", "hint_en": "Count the first note of each group; cuts usually land on those accents"}
 ```
 
-## Executable steps
+## Walkthrough
 
 1. Watch the picture and count repeated actions such as footsteps, doors and cuts, noting their rhythm.
 2. Pick three to five points from those actions that must align, leaving the rest to the phrase.
@@ -158,11 +137,7 @@ Hear Flight of the Bumblebee create chase, the Swan Lake theme breathe with the 
 
 Legato creates chase because it leaves the listener no foothold, and the rapid action on screen borrows that momentum. When a theme and the scene breathe together, the rise and fall of the phrase matches the rise and fall of the action, and the listener treats them as one thing. A loop is useful because every bar is the same, so counting sync points cannot go astray. In the demo run, find the first note of each group and imagine a cut there; move the cut inside the group and the discomfort is immediate.
 
-## A concrete case
-
-Use pdmx-001413 for the first comparison: the continuous run of Flight of the Bumblebee suits a chase sequence, so align a cut to an accent following step 5 and then pull it back half a beat. The second pair is pdmx-000203, where Swan Lake advances scene and theme together, ideal for seeing how music follows action and whether the phrase breathes with it. The third is oga-000024, whose short chase loop has unmistakable accents, easy for counting sync points and for trying counterpoint and contrast. All three are in this page's instance list and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -187,7 +162,7 @@ Exercise three: try one counterpoint and one contrast on the oga-000024 loop, wr
 
 Exercise four: listen without picture and watch without music. The acceptance criterion is that both stand alone and that you can point to where a replaced temp track needs rewriting rather than hard fitting.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:cue]], [[glossary:program-music]], [[period:romantic]].
 :::

@@ -24,19 +24,16 @@ sources:
   - The New Grove Dictionary of Music and Musicians 中 mode 与 modal harmony 条目
   - Walter Piston, Harmony（W. W. Norton）关于调式与功能和声差别的章节
   - Diether de la Motte, Harmonielehre（Bärenreiter）关于教会调式与和弦选择的章节
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 把 D 多利亚的曲子配成 D 小调，第一小节就可能已经错了：音没弹错，功能错了。多利亚的大六度不是经过音，而是要被听见的音。调式编曲的关键，是让那个特征音在正确的时刻清楚地出现。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道大调与小调音阶的差别，也能认出常见的三和弦。不必背过全部教会调式，但要能在键盘上找到大六度、降二度、降七度与升四度。读完应能做到：说清调式不是「换个起点排音阶」，而是中心加特征音；为四种调式选出不把它拉回大小调的和弦；把特征音交给听得见的声部。相关术语可回查 [[glossary:mode]] 与 [[glossary:cadence]]。
 
 ## 调式是中心加特征音
 
@@ -61,7 +58,7 @@ source_level: B
 {"src":"assets/images/prod-modal-arranging.svg","alt":"调式编曲的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Arranging in Modes: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先确定调式中心，再写出这个调式的音阶，标出它的特征音。
 2. 找出特征音出现在哪几个和弦里，从这些和弦开始搭建和声。
@@ -83,12 +80,6 @@ source_level: B
 
 「听得见」包含三个条件：音区不拥挤、时值够长、音色够突出。缺一个都可能让特征音被盖住。尤其是密集和声加九音十一音时，特征音很容易被埋掉，这时与其再加一层，不如先减掉几个音，让那个特征音露出来。
 
-## 具体案例
-
-thesession-010338 是《多利亚之路》，多利亚调式的传统曲调，第六级怎么落一听便知，最适合用来建立对特征音的直觉。giantmidi-006017 是斯韦林克的《多利亚调式幻想曲》，模仿声部围绕同一个调式中心，可用来听「中心不变、声部流转」的写法。
-
-giantmidi-008642 是贝内沃利的 E 混合利底亚前奏曲，降七级是它的色彩来源，适合对照混合利底亚与 G 大调的差别——只差一个音，性格完全不同。三条素材都在库中有真实 ID，可按 ID 检索核对；它们提供的是调式听音材料，不是已经完成的编曲方案。
-
 ## 听什么
 
 ```audiolab
@@ -97,7 +88,7 @@ giantmidi-008642 是贝内沃利的 E 混合利底亚前奏曲，降七级是它
 
 听 B 还是降 B，调式就在这一个音上。这段演示把多利亚与 D 小调的差别压缩到一个音，练的是对特征音的敏感。真实编曲里，特征音可能被埋在内声部，因此需要先把和弦拆开，确认那个音确实能被听见，再谈整体效果。
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -114,11 +105,9 @@ giantmidi-008642 是贝内沃利的 E 混合利底亚前奏曲，降七级是它
 
 这三种错误都指向同一个倾向：用大小调的习惯去写调式。导音与功能进行属于大小调的语言，色彩过度则来自「复杂等于高级」的误解。把注意力从「和弦够不够特别」转回「特征音有没有被听见」，这些错误自然减少。
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，在键盘上分别弹出 D 多利亚与 D 小调，只换六度那一个音，听两种性格的差别。第二，为一个多利亚旋律配四个和弦，逐个检查是否把调式拉回 D 小调，把不合格的换掉或转位。第三，把多利亚的六度分别埋在密集和弦里、放在最高声部、交给一件突出乐器，比较三种情况下它是否听得见。
-
-验收标准是：能说清调式是中心加特征音，以及四种调式各自的特征音；能用「是否拉回大小调」这一提问筛选和弦；遇到听起来像小调、特征音听不出或色彩过度，能分别定位到导音、声部安排与色彩音数量。做到这三点，调式编曲就从「换一套音阶」变成了围绕特征音的明确取舍。
+[[glossary:mode]]、[[glossary:modal-mixture]]、[[glossary:cadence]]、[[instrument:harpsichord]]
 :::
 
 ::: en
@@ -127,10 +116,6 @@ Set a D Dorian tune as D minor and the first bar may already be wrong. No note i
 ```image
 {"src":"assets/images/prod-modal-arranging-en.svg","alt":"调式编曲的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Arranging in Modes: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know how major and minor scales differ and be able to recognise common triads. You need not have memorised every church mode, but you should be able to find the major sixth, flat second, flat seventh and sharp fourth on a keyboard. By the end you should be able to: say that a mode is a centre plus a characteristic degree rather than a scale started elsewhere; choose chords for four modes that do not pull them back to major or minor; and give the characteristic note to a voice you can hear. Revisit [[glossary:mode]] and [[glossary:cadence]] for terminology.
 
 ## A centre plus a characteristic degree
 
@@ -173,12 +158,6 @@ A characteristic note buried in a thick chord does not exist. Put it in the top 
 
 "Audible" has three conditions: an uncluttered register, a long enough duration and a distinct timbre. Miss one and the note may be masked. With dense voicings full of ninths and elevenths especially, the characteristic note is easily buried; rather than adding another layer, remove notes so it can emerge.
 
-## Concrete cases
-
-thesession-010338 is The Road to Dorian, a traditional tune in Dorian where hearing how the sixth lands is immediate — the best way to build an intuition for the characteristic note. giantmidi-006017 is Sweelinck's Fantasia in Dorian, with imitative parts circling one modal centre, useful for hearing "centre fixed, parts moving".
-
-giantmidi-008642 is Benevoli's prelude in E Mixolydian, with the flat seventh as its source of colour, a good contrast with G major — one note apart, entirely different character. All three have real library IDs and can be checked by ID; they supply material for listening to modes, not finished arrangements.
-
 ## What to listen for
 
 ```audiolab
@@ -187,7 +166,7 @@ giantmidi-008642 is Benevoli's prelude in E Mixolydian, with the flat seventh as
 
 B or B flat, the mode turns on that one note. This demo compresses the difference between Dorian and D minor into a single note, training sensitivity to the characteristic degree. In real arranging the note may be buried in an inner part, so first take the chord apart and confirm the note can actually be heard before judging the overall effect.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

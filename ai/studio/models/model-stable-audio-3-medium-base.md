@@ -17,17 +17,17 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/site-data/licenses.json
   - https://huggingface.co/stabilityai/stable-audio-3-medium-base
-updated: "2026-12-30"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "许可条款来自 Stability AI Community License 与 NOTICE 快照；batch-01 6 首器乐统计来自 batch-01/summary.json 与 library.json（2026-12-30）。"
 reviewed_on: 2026-12-30
 next_review: 2027-06-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 **Stable Audio 3 Medium Base** 在四模型池里定位很清楚：**只做纯器乐**，不参与任何带歌词的人声主题；batch-01 里只跑了 6 个器乐主题，6 首全部 open。它平均 17.6 秒生成，是四个模型里最快的，平均代理分 41.2，适合当器乐主题的快速基线与风格对照。
 
 ```image
@@ -79,11 +79,9 @@ Stable Audio 3 Medium Base 使用 Stability AI Community License，允许一定�
 **不适合**：任何需要人声或歌词演唱的主题；年收入超过 100 万美元又未取得企业授权的商业项目；把 Base 权重和蒸馏版权重混用的人。
 
 延伸阅读：[MiniMax Music 3](../model-minimax-music-3/)（器乐强对照）与 [AI 音乐工坊的 S0–S6 流程](../../how-it-works/)。
-
 :::
 
 ::: en
-
 **Stable Audio 3 Medium Base** has a clear place in the four-model pool: **instrumentals only**, with no sung lyrics or vocal themes. It ran six instrumental tracks in batch-01, all open, at 17.6 seconds each — the fastest of the four — with a mean proxy score of 41.2. Treat it as a fast instrumental baseline and texture reference.
 
 ```image
@@ -135,5 +133,4 @@ The numbers show that score is not the only measure. A model that never ranks fi
 **Less suitable** for any theme needing vocals or lyrics, commercial projects above USD 1 million revenue without an enterprise licence, or mixing Base weights with distilled weights.
 
 Further reading: [MiniMax Music 3](../model-minimax-music-3/) as the strong instrumental counterpart, and [the S0–S6 pipeline](../../how-it-works/).
-
 :::

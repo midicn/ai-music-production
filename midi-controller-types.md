@@ -22,18 +22,15 @@ sources:
   - "https://midi.org/midi-1-0-control-change-messages"
   - MIDI 1.0 规范的控制器编号与 RPN、NRPN 机制，参考 MMA 公开规范。
   - 高分辨率控制器的高低字节配对规则；通用 MIDI 规范是主要依据。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能打开事件列表，看到 CC 消息的状态字节、控制器号与数值，也知道状态字节里的通道号。不需要先读完设备的 MIDI 实现表，但至少要能区分 7 位数值与 14 位配对值。读完你应该能回答四个问题：连续、开关、库选择与参数四类 CC 各做什么；高低字节怎样拼成 14 位值；为什么库选择必须在 Program Change 之前；为什么同一编号在不同音源上含义不同。更重要的是，你要能在事件列表里核查编号、通道与数值，并用目标音源验证映射。
-
 ## 问题
 
 同一个推子，在有的音源上是音量，在别处却是滤波。CC 号不是第几个旋钮，而是有约定的地址。
@@ -74,7 +71,7 @@ CC 不是自动化曲线。CC 号不是厂商音色参数。所有 CC 都只到 
 {"src":"assets/images/prod-midi-controller-types.svg","alt":"MIDI 控制器类型的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for MIDI Controller Types: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一条素材，打开事件列表，逐条读 CC 的状态字节、通道号、控制器号与数值。
 2. 把消息按用途分组：连续控制、开关控制、库选择、参数控制。
@@ -84,15 +81,7 @@ CC 不是自动化曲线。CC 号不是厂商音色参数。所有 CC 都只到 
 6. 在同一音源上分别改变 CC7、CC11、CC1，记录电平与音色的变化。
 7. 查目标设备的 MIDI 实现表，确认高分辨率 CC 与 RPN 支持，并把验证结果写进交付说明。
 
-## 具体案例
-
-设想一段钢琴回放没有延音。可核查的做法是：在事件列表里找 CC64，看数值是否从 0–63 跨到 64–127，并确认它与钢琴音符在同一通道；若不跨过 64，踏板不会开。判断依据是数值分界与回放，不是音源坏了。
-
-第二个场景是表情曲线没有效果。做法是查 CC11 是否存在、落在哪个通道，再单独推它验证；库里的钢琴四重奏在弦乐通道上有大量 CC11，若你的文件里它们落在别的通道，表情就走错了对象。
-
-第三个场景是推子只能调出粗台阶。做法是查是否有 CC0 到 31 与 CC32 到 63 的配对消息，试算 MSB × 128 + LSB，并确认接收端支持 14 位；若音源只认 7 位，配对消息会变成两个独立控制器。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -106,23 +95,12 @@ CC 不是自动化曲线。CC 号不是厂商音色参数。所有 CC 都只到 
 
 排查顺序建议固定为：编号、通道、数值范围、消息顺序、接收端映射。先确认消息存在且格式正确，再谈音色。
 
-## 练习与验收标准
-
-练习一：在一条素材里找出一条 14 位控制，写出 MSB、LSB 与配对后的值。验收标准是你能用 MSB × 128 + LSB 算出结果，并说明接收端为何必须支持配对。
-
-练习二：核查一份文件的库选择与 Program Change 顺序，以及 RPN 选择与 Data Entry 顺序。验收标准是你能指出两类顺序各在事件列表的哪个位置，并解释顺序颠倒为何不生效。
-
-练习三：在同一音源上分别改变 CC7、CC11、CC1，记录电平与音色变化。验收标准是你能否认出 CC1 在本音源上的实际映射，而不是套用颤音的通用说法。
-
-完成这三步后，你应该能用编号、通道、数值与顺序四类判据定位 CC，并在目标音源上验证映射。做不到时，回到排查表按顺序重来。
-
 ## 相关条目
 
 进一步对照：[[glossary:midi-protocol]]、[[instrument:midi-controller]]、[[glossary:velocity]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-midi-controller-types-en.svg","alt":"MIDI 控制器类型的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for MIDI Controller Types: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -177,14 +155,6 @@ This source only plays a fixed violin phrase with no separate volume, expression
 6. Change CC7, CC11 and CC1 separately on one instrument and record level and timbre changes.
 7. Check the device's MIDI implementation chart for high-resolution CC and RPN support and write the verification result into the delivery note.
 
-## A concrete case
-
-Take a piano that plays back without sustain. A checkable approach: find CC64 in the event list, see whether its value crosses from 0–63 to 64–127, and confirm it shares a channel with the piano notes. If it never crosses 64, the pedal never opens. The basis is the value boundary and playback, not a broken sound source.
-
-A second case is an expression curve with no effect. Check whether CC11 exists, where it landed, and push it alone. The piano quartet in the library carries many CC11 events on its string channel; if yours sit elsewhere, expression reached the wrong part.
-
-A third case is a fader with visible steps. Check whether CC0 to 31 and CC32 to 63 appear as pairs, try MSB × 128 + LSB and confirm the receiver supports 14 bits. If the source only reads 7 bits, the pair becomes two independent controllers.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -199,7 +169,7 @@ A third case is a fader with visible steps. Check whether CC0 to 31 and CC32 to 
 
 Keep the checking order fixed: number, channel, value range, message order, receiver mapping. Confirm the message exists and is well formed before discussing timbre.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: find a 14-bit control in one passage and write down the MSB, the LSB and the paired value. You pass when you can compute the result with MSB × 128 + LSB and explain why the receiver must support pairing.
 
@@ -209,7 +179,7 @@ Exercise three: change CC7, CC11 and CC1 separately on one instrument and record
 
 After these three, you should locate any CC by number, channel, value and order and verify its mapping on the target source. If you cannot, go back to the check table in order.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:midi-protocol]], [[instrument:midi-controller]], [[glossary:velocity]].
 :::

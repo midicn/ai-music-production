@@ -21,18 +21,15 @@ instances:
 sources:
   - MIDI 1.0 规范的通道消息与端口概念，对照 MMA 公开规范整理。
   - GM 对第 10 通道的鼓组约定（通用 MIDI 规范）。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你知道音符消息的状态字节里带有通道号，也能在 DAW 里给轨道指定输出端口。不需要先配置多个硬件接口，但至少要能分清工程里的轨道面板与事件列表里的通道字节。读完你应该能回答四个问题：端口与通道各是什么层级；为什么不同端口可以有相同通道号；两轨共用通道会发生什么；16 个通道不够时该怎么办。更重要的是，你要能用事件列表和逐轨回放确认通道与端口分配，而不是靠轨道数量推断。
-
 ## 问题
 
 通道是消息的地址，端口是通道的容器。两者都数得清，却经常被混为一谈。
@@ -73,7 +70,7 @@ source_level: B
 {"src":"assets/images/prod-midi-channels-and-ports.svg","alt":"MIDI 通道与端口的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for MIDI Channels and Ports: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一份工程，打开事件列表，逐轨读出消息里的通道号。
 2. 给每个声部定一个通道，把鼓声部留在第 10 通道，并在事件列表里确认。
@@ -83,15 +80,7 @@ source_level: B
 6. 两个软件互联时用虚拟回环对接，并在两端确认端口映射。
 7. 16 个通道用满时，增加端口而不是让声部共用，并记录最终分配表。
 
-## 具体案例
-
-设想两条弦乐推一条的 CC7 时另一条也跟着变。可核查的做法是：在事件列表里读两条轨的通道号，如果相同，给其中一条改到空闲通道，再单独推 CC7 验证另一条是否不动。判断依据是通道字节和回放结果，不是轨道面板上的行号。
-
-第二个场景是鼓声部听起来像钢琴。做法是找到鼓音符的通道号并核对它是否落在 GM 约定的鼓通道；库里的文件把鼓固定在第 10 通道，如果你的鼓音符落在其他通道，就改回并用打击乐音色回放确认。
-
-第三个场景是 16 个通道用满后还有新声部。做法是增加端口，把新声部放到新端口的空闲通道上，并在工程里标清端口；不要让它和现有声部共用通道，否则两轨会互相带动控制器。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -105,23 +94,12 @@ source_level: B
 
 排查顺序建议固定为：通道字节、端口归属、编号起点、接收模式、端口数量。先用回放确认地址，再谈音区与音色。
 
-## 练习与验收标准
-
-练习一：在一份文件里逐轨读出通道号，画出轨道与通道的对应表。验收标准是你能在事件列表里找到通道字节，并说明为什么轨道数可以多于通道数。
-
-练习二：制造两轨共用通道的情况，推一条轨的 CC7 验证另一条是否变化，再改到独立通道重测。验收标准是你能在改通道前听到串扰、改完后听不到。
-
-练习三：在两个端口上配置相同通道号，分别回放确认互不干扰。验收标准是你能在工程里指出端口与通道组合，并说明为什么同号通道在不同端口上不冲突。
-
-完成这三步后，你应该能把轨道、通道与端口分开核查，并解释通道不够时该拆端口而不是共用。做不到时，回到排查表按顺序重来。
-
 ## 相关条目
 
 进一步对照：[[glossary:midi-protocol]]、[[glossary:daw]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-midi-channels-and-ports-en.svg","alt":"MIDI 通道与端口的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for MIDI Channels and Ports: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -176,14 +154,6 @@ This source only plays a fixed piano phrase. It will not display channel numbers
 6. For two connected programs, use a virtual loopback and confirm port mapping on both ends.
 7. When 16 channels run out, add a port rather than sharing, and record the final assignment table.
 
-## A concrete case
-
-Take two string tracks where pushing CC7 on one also moves the other. A checkable approach: read both tracks' channel numbers in the event list. If they match, move one to a free channel, push CC7 alone again and confirm the other no longer moves. The basis is the channel byte and the playback result, not the row number in the track panel.
-
-A second case is a drum part that sounds like piano. Find the drum notes' channel and check it against the GM drum convention. The library file keeps drums on channel 10; if yours sits elsewhere, move it back and confirm with a percussion sound in playback.
-
-A third case is needing another part after all 16 channels are used. Add a port, place the new part on a free channel there and label the port clearly in the project. Do not let it share a channel with an existing part, or the two will move each other's controllers.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -198,7 +168,7 @@ A third case is needing another part after all 16 channels are used. Add a port,
 
 Keep the checking order fixed: channel byte, port assignment, numbering start, receive mode, port count. Confirm the address by playback before discussing range and timbre.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: read each track's channel in one file and draw a track-to-channel table. You pass when you can find the channel byte in the event list and explain why track count can exceed channel count.
 
@@ -208,7 +178,7 @@ Exercise three: configure the same channel number on two ports and play each sep
 
 After these three, you should separate track, channel and port when checking a project and explain why a full set of channels calls for another port rather than sharing. If you cannot, go back to the check table in order.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:midi-protocol]], [[glossary:daw]], [[instrument:drum-kit]].
 :::

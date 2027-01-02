@@ -16,25 +16,20 @@ instances: []
 sources:
   - https://www.wipo.int/en/web/treaties/ip/berne/index
   - https://www.wipo.int/web-publications/rights-clearance-a-guide-for-independent-filmmakers/en/3-rights-assessed-during-clearance.html
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页讨论不同地区的音乐权利与许可，需要核对条约框架、具体使用方式及适用法律；曲目回放不能证明跨境授权、地域范围或权利已清理。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-在本国写得很完整的授权，到了另一个国家，可能连「谁有权收钱」都答不上来。本页把跨境项目拆成可逐行核对的清权表和操作步骤。本页不构成法律意见；平台许可不等于著作权，也不等于不侵权，具体授权由权利人与适用法律决定。
-
 ## 问题：全球两个字解决不了什么
 
 权利、集体管理、出口管制、配音发行是四条不同的线，不会因为合同里写了「全球」就自动打通。一条广告在本国上线没问题，换到另一个地区，可能同时缺同步许可、母带授权、当地集体管理记录和声音同意书。把「全球」当作结论，等于把四个待确认项一次性遮住。
-
-## 读者前提与学习目标
-
-前提：你能列出投放地区、语种、平台与使用的素材来源，并取得授权文本的快照。学完后你应能做到四件事：把四条线分开核对；按地区建清权表；识别配音与合成声音需要额外确认的项；写出待确认、阻断与已清理三种结论之一。
 
 ## 四条线与权利分层
 
@@ -47,7 +42,7 @@ source_level: B
 
 作品、录音、表演、声音形象各归各。一份同步许可可能只覆盖影音同步，不覆盖复制与发行；一份母带许可可能只覆盖特定地区。平台声称「全球可用」，也不等于每个国家的集体管理组织都收得到钱。条约框架提供底线，具体使用方式仍要按当地法律核对；本页核验日为 2026-11-28，条款可能变化，不写永久承诺。
 
-## 可执行步骤：按地区建清权表
+## 上手操作
 
 1. 列出全部投放地区、语种、平台与剪版版本，作为清权表的列。
 2. 对每个地区逐行写作品、录音、表演、声音四类权利的来源、期限与联系人。
@@ -64,22 +59,7 @@ source_level: B
 {"src":"assets/images/rights-checklist.svg","alt":"用途、素材来源、声音同意、模型条款、署名披露与地域期限六项并列核验，任一未知进入待确认，任一否即阻断。","alt_en":"Six checks cover use, source, voice consent, model terms, credit and territory; any unknown waits and any no blocks release.","caption":"自绘示意图：平台许可不等于著作权，也不等于不侵权。","caption_en":"Original diagram: platform terms are not copyright ownership and not a guarantee of non-infringement.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例：一条广告投放三个地区的清权表
-
-以下为虚拟教学项目，不代表任何真实授权状态或法律结论。
-
-| 行 | 地区 A | 地区 B | 地区 C | 结论 |
-|---|---|---|---|---|
-| 同步许可 | 已取得，12 个月 | 已取得，6 个月 | 待确认 | 阻断 C |
-| 母带授权 | 覆盖 A | 仅覆盖 B | 未覆盖 | 阻断 C |
-| 集体管理 | 本地组织覆盖 | 互惠待确认 | 无记录 | 待确认 B、C |
-| 声音同意 | 单一语种 | 含配音语种 | 含合成声音 | 待确认 C |
-| 平台分区 | 已列出 | 字幕版本齐 | 缺字幕版本 | 待确认 C |
-| 出口限制 | 不涉及 | 不涉及 | 需专业判断 | 待确认 C |
-
-六行里有四行在地区 C 未通过，因此不能因为合同写了「全球」就放行。清权表要留下来源、期限、联系人与核验日期，而不是只留最终文件；相关披露写法见[署名与披露](../attribution-and-disclosure/)。
-
-## 失败案例与排查
+## 常见故障定位
 
 - 以为全球授权真的覆盖全球：按地区拆行，逐项写来源与期限。
 - 以为集体管理组织之间自动互惠：索取书面覆盖说明，记录查询日期。
@@ -88,10 +68,6 @@ source_level: B
 - 把字幕版本当作发行完成：确认平台分区与 cue sheet，参照[配乐时间表](../cue-sheet-template/)。
 - 合成声音漏问来源：补查原始声音的主体与同意书范围。
 - 出口管制只问文件能否寄出：按服务形态核对远程访问与本地处理是否受限。
-
-## 练习与验收标准
-
-选一个虚拟的广告项目，设定三个投放地区与两种语言，做一张至少六行的清权表。验收标准是：每个地区都有独立列；作品、录音、表演、声音四类权利分别出现；至少三项写明核验日期与来源；未知项写「待确认」而非空白；任一项为否时结论写「阻断」；结尾明确声明本表不构成法律保证。做到这些，你得到的是一张能交给律师继续核对的清权表，而不是一句「全球可用」。
 
 ## 相关条目
 
@@ -105,10 +81,6 @@ A licence that looks complete at home can arrive in another country unable to an
 
 Rights, collective management, export control and dubbing are four separate lines. Writing "worldwide" in a contract does not connect them. An ad that clears at home may simultaneously lack a sync licence, a master authorisation, a local collecting-society record and voice consent abroad. Treating "worldwide" as a conclusion hides four open questions at once.
 
-## Prerequisites and learning goals
-
-You need the territories, languages, platforms and sources of every asset, plus snapshots of the licence texts. By the end you should be able to keep the four lines separate; build a clearance table by territory; identify the extra checks for dubbing and synthetic voice; and write one of three verdicts: cleared, pending or blocked.
-
 ## Four lines and layered rights
 
 | Variable | Common local practice | What to confirm across borders | Possible cost |
@@ -120,7 +92,7 @@ You need the territories, languages, platforms and sources of every asset, plus 
 
 The composition, the recording, the performance and the voice are separate. A sync licence may cover audiovisual synchronisation but not reproduction and distribution; a master licence may cover one territory only. A platform claiming global availability does not mean every national collecting society receives money. Treaties set a floor, but each use must be checked under local law. Verification date for this page is 2026-11-28; terms can change and no permanent promise is made.
 
-## Executable steps: build a clearance table by territory
+## Walkthrough
 
 1. List all territories, languages, platforms and cutdown versions as table columns.
 2. For each territory, add a row for composition, recording, performance and voice, with source, term and contact.
@@ -152,7 +124,7 @@ The following is a fictional teaching project and does not describe any real lic
 
 Four rows fail in territory C, so "worldwide" in the contract is not enough to release. Keep sources, terms, contacts and verification dates in the table, not just the final file; see [Attribution and Disclosure](../attribution-and-disclosure/).
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - Assuming worldwide means worldwide: split by territory and write source and term for each row.
 - Assuming collecting societies reciprocate automatically: request written coverage and record the query date.
@@ -162,11 +134,7 @@ Four rows fail in territory C, so "worldwide" in the contract is not enough to r
 - Missing provenance for synthetic voice: check the source speaker and the scope of that consent.
 - Asking only whether a file can be shipped: check remote access and local processing by service shape.
 
-## Exercise and acceptance criteria
-
-Take a fictional ad with three territories and two languages and build a clearance table of at least six rows. Pass when every territory has its own column; composition, recording, performance and voice each appear as a row; at least three rows carry a source and verification date; unknowns say "pending" instead of being blank; any "no" produces a "blocked" verdict; and the closing note states that the table is not legal advice. Then you have a table a lawyer can take further, not a single word called "worldwide".
-
-## Related entries
+### Related entries
 
 See also: [[glossary:sync-license]], [[glossary:mechanical-license]], [[glossary:neighboring-rights]].
 :::

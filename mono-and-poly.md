@@ -22,19 +22,16 @@ instances:
 sources:
   - Gordon Reid, Sound On Sound Synth Secrets.
   - Curtis Roads, The Computer Music Tutorial.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 为什么有些合成器一按新键，上一个音就断了；有些却能同时按住六个音？单音与复音不只是规格，它决定了句子怎么写，也决定长尾音会不会被突然截断。
-
-## 读者前提与学习目标：是什么与为什么
-
-读者需要知道声部是合成器里能独立发声的一个单元，理解按键会占用声部、松键后会释放声部，见过合成器的声部数设置即可。这里的「是什么」是两种发声方式：单音同时只有一个音，复音可以同时多个音；「为什么」要单独学，因为选错模式会让句子写法失效——单音上写和弦只会听到最后一个音，复音上写单线又失去滑音与连奏的控制。读完应能回答：两者是什么、为什么影响编曲、怎么听出来声部被占满、哪里容易错。四问答完，才知道该给哪一层分配声部。
 
 ## 这件事难在哪
 
@@ -64,15 +61,11 @@ source_level: B
 {"src":"assets/images/prod-mono-and-poly.svg","alt":"单音与复音的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Mono and Poly: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 先设成单音模式，滑音时间从零起点慢慢加大，弹一条三音旋律，听它从跳变变成滑唱。再开连奏，重听同一条旋律，确认音头只出现一次。然后切到复音模式，设一个较小的声部数作为起点，按住和弦逐个加音，数出声部耗尽的时刻。接着把释放时间拉长，重复和弦测试，观察偷音何时出现。最后把声部分给两层，重复测试，确认每层实际可用的声部数。每一步都记下可核对的现象，例如「第六个和弦音偷掉了第一个音的尾巴」。
 
-## 具体案例
-
-库里的 oga-000269 是单通道主奏，几乎不叠音，句子始终是一条单线，适合练单音线条的听法。oga-000143 的风琴同时按出六个音，厚和弦靠复音堆起来，适合数同时发声的音数。oga-000330 的钢琴、电钢琴与贝斯各自成声部，复音数被分给多层，适合观察声部分配。听这些例子时只关心声部行为，不要据文件名推断具体合成结构；数值以实际解析为准。
-
-## 失败案例与排查
+## 常见故障定位
 
 按现象回查，先确认模式，再看声部占用。
 
@@ -83,10 +76,6 @@ source_level: B
 | 音高滑过头 | 滑音时间过长 | 滑音参数 | 缩短滑音时间 |
 | 音头重复出现 | 连奏未开启 | 连奏设置 | 开启连奏 |
 | 同音名无法叠加 | 分频式复音限制 | 复音类型 | 换用普通复音模式 |
-
-## 练习与验收标准：怎么听出来、哪里容易错
-
-练习从盲听开始：听三条旋律，分别处于单音、单音加滑音、复音模式，说出各是哪一个，再核对设置。第二步是声部压力测试：在固定声部数下逐音加入和弦，预测第几个音会触发偷音，再试听验证。验收标准写具体：能解释声部数为什么会被释放尾音占用，能说明滑音与连奏的区别，能说出分频式复音的同音名限制。哪里容易错，就错在把复音数当和弦上限、以为单音简单、忽略长释放吃声部；这三点说清，本条即达标。
 
 ## 相关条目
 
@@ -124,17 +113,9 @@ Hear a single-channel lead and notice that only one note sounds at any moment, w
 {"type": "instrument", "gm": "Lead 1 (square)", "synth": "reed", "phrase": ["A3", "C4", "E4", "A4"], "label": "Hear a single line, then imagine three notes at once", "label_en": "Hear a single line, then imagine three notes at once", "hint": "先听一次只响一个音的旋律，再想象三个音同时按下；单音的滑音与断句会立刻变成和弦的厚度","hint_en":"Hear one note at a time, then imagine three keys held together; the glide and phrasing of a mono line become the thickness of a chord"}
 ```
 
-## Easy to get wrong
-
-That voice count only limits chords; that mono is always simpler, when glide and dynamics are harder to control on a single line; that long releases do not consume voices. Voice count also affects tails after a mono-like passage: the longer the release, the longer a voice stays occupied, and the sooner a chord steals it. Nor is mono incapable of expression — with only one line, glide time, velocity and legato details matter more. Octave-divider polyphony is also easily mistaken for ordinary poly; its no-repeat rule is a hard constraint.
-
-## Executable steps
+## Walkthrough
 
 Set mono mode and raise glide time from a zero starting point, playing a three-note line to hear it change from jump to sung slide. Enable legato and replay, confirming the attack appears once. Switch to poly, set a small voice count as a starting point, hold a chord and add notes one by one until voices run out. Then lengthen release and repeat, observing when stealing begins. Finally split voices across two layers and repeat to learn each layer's real count. Record a checkable observation per step, such as "the sixth chord note stole the first note's tail".
-
-## A concrete case
-
-In the library, oga-000269 is a single-channel lead with almost no doubling, always one line — good for mono listening. oga-000143 has an organ playing six notes together, with thick chords built from polyphony, suited to counting simultaneous notes. oga-000330 has piano, electric piano and bass as separate parts, with polyphony shared across layers, useful for observing allocation. Focus on voice behaviour and do not infer synthesis structure from file names; verify figures by parsing.
 
 ## Failure cases and checks
 
@@ -152,7 +133,7 @@ Work by symptom: mode first, voice occupancy second.
 
 Start blind: hear three lines in mono, mono with glide, and poly, name each, then check the setting. Next, stress voices: at a fixed count, add chord notes one by one and predict which note triggers stealing, then verify by listening. Acceptance is concrete: you can explain why release tails occupy voices, distinguish glide from legato, and state the no-repeat rule of octave-divider polyphony. The places to go wrong are treating voice count as a chord ceiling, assuming mono is simple, and ignoring long releases eating voices. Get those three right and this entry is learned.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:portamento]], [[instrument:minimoog]], [[instrument:polysynth]], [[period:modern]].
 :::

@@ -15,15 +15,15 @@ links: []
 sources:
   - https://ai.midicn.com/copyright-of-ai-output/
   - https://ai.midicn.com/licensing-ai-output/
-updated: "2026-12-12"
+updated: 2027-01-02
 reviewed_on: 2026-12-12
 next_review: 2027-06-10
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 阶段四开始。前面三阶段你学会了把音乐做出来、做得能听。这一课解决最关键的一跃：**从「做出来」到「敢交付」**。核心观念：**能听不等于能用，好听不等于能交付**——权利决定你能不能用、能不能交付。
 
 ## 这节课你将学到
@@ -65,10 +65,10 @@ source_level: B
 > | 地区 | 中国大陆 + 海外投放 | 投放清单 |
 > | 输入来源 | 纯文字提示，无参考曲 | 提示词存档 |
 > | 声音同意 | 无人声克隆 | 不适用 |
-> | 商用范围 | 需平台付费档 | ⚠️ 待查当前账号条款 |
+> | 商用范围 | 需平台付费档 | 注意： 待查当前账号条款 |
 > | 披露 | 片尾注「AI 辅助制作」 | 披露文案已备 |
 >
-> 注意「商用范围」标了 ⚠️ 待查——**未知项不能放行**，要先补证据（查平台条款）才能交付。这就是交付前必做的一遍。
+> 注意「商用范围」标了 注意： 待查——**未知项不能放行**，要先补证据（查平台条款）才能交付。这就是交付前必做的一遍。
 
 ```rights-check
 {"title":"AI 输出权利核验","title_en":"Rights check for AI output","description":"逐项核对用途、地区、媒介、输入来源、声音同意、商用范围与披露；填写证据，未知或空白不能放行。","description_en":"Check purpose, territory, media, input sources, voice consent, commercial scope and disclosure. Record evidence; unknown or blank items cannot clear delivery."}
@@ -109,12 +109,11 @@ source_level: B
 
 ## 权利地图：核对调性与素材来源
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "scale", "notes": ["C4", "D4", "E4", "G4", "A4", "C5"], "label": "C 大调五声音阶", "label_en": "C major pentatonic", "hint": "浏览器合成示意；把输入调性、生成参数和许可来源一并记录，权利判断才有可核对的线索。", "hint_en": "Browser-synthesised illustration; log input key, generation settings and licence source so rights review has traceable evidence."}
 ```
-
 :::
 
 ::: en
@@ -160,10 +159,10 @@ This rights-check tool walks you through a single-project verification. First lo
 > | Territory | Mainland China + overseas | Distribution list |
 > | Input sources | Text prompt only, no reference | Prompt archive |
 > | Voice consent | No voice cloning | N/A |
-> | Commercial scope | Needs platform paid tier | ⚠️ Pending: check current account terms |
+> | Commercial scope | Needs platform paid tier | 注意： Pending: check current account terms |
 > | Disclosure | End-card "AI-assisted" | Disclosure copy ready |
 >
-> Note "commercial scope" is marked ⚠️ pending — **unknowns cannot clear**; gather evidence first (check platform terms) before delivery. This is a must-do pass before delivery.
+> Note "commercial scope" is marked 注意： pending — **unknowns cannot clear**; gather evidence first (check platform terms) before delivery. This is a must-do pass before delivery.
 
 ```rights-check
 {"title":"Rights check for AI output","title_en":"Rights check for AI output","description":"Check purpose, territory, media, input sources, voice consent, commercial scope and disclosure. Record evidence; unknown or blank items cannot clear delivery.","description_en":"Check purpose, territory, media, input sources, voice consent, commercial scope and disclosure. Record evidence; unknown or blank items cannot clear delivery."}
@@ -209,5 +208,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "scale", "notes": ["C4", "D4", "E4", "G4", "A4", "C5"], "label": "C 大调五声音阶", "label_en": "C major pentatonic", "hint": "浏览器合成示意；把输入调性、生成参数和许可来源一并记录，权利判断才有可核对的线索。", "hint_en": "Browser-synthesised illustration; log input key, generation settings and licence source so rights review has traceable evidence."}
 ```
-
 :::

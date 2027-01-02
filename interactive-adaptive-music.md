@@ -21,15 +21,15 @@ instances:
 sources:
   - Collins, Karen，Game Sound（MIT Press）— 自适应与交互音乐分类核对，未引用
   - Marks, Aaron，The Complete Guide to Game Audio（Focal Press）— 分层与过渡实现核对，未引用
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="交互音乐与自适应音频">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -106,10 +106,6 @@ source_level: B
 
 自适应不是随机播放，规则必须可预测。分层越多也不越好，层数过多会让混音失去空间。另一点，过渡时间通常以毫秒到几秒计，写得太快会像故障。
 
-## 读者前提与学习目标：这是什么
-
-前提：你能听出同一段音乐里逐层加入的配器，知道淡入淡出与触发阈值是什么意思。学完要能用一张状态表判断自适应音乐是否成立：每个状态是否可听辨、层数是否克制、切换是否有迟滞。下文的层数、毫秒与分贝都是起点，具体关卡按玩法调整。四要素对应四件事：是什么指分层与分支的机制，为什么指连续性与可读性的约束，怎么听出来靠本页 audiolab，哪里容易错在末尾表里逐条排查。
-
 ## 为什么这些判据成立
 
 战斗开始就硬切一首新曲会打断沉浸感，始终播放同一首又跟不上局势；自适应要解决的是切换的平滑与状态的可读性。垂直分层让同一段音乐的高强度层随时淡入，水平重组在段落之间跳转，两者都要求每层能单独成立。层数控制在三到五层，是因为层太多会让混音失去空间，耳朵也分不出状态。切换阈值留出迟滞，是为了避免玩家在边界来回触发。判断标准是闭眼听能否说出当前状态；说不出来，是层的区分不够，而不是音量不够。过渡时间通常以毫秒到几秒计，写得太快会像故障。
@@ -118,7 +114,7 @@ source_level: B
 {"src":"assets/images/prod-interactive-adaptive-music.svg","alt":"交互音乐与自适应音频的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Interactive and Adaptive Music: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：怎么听出来
+## 上手操作
 
 1. 先定状态：列出探索、战斗、Boss、休息等状态，写清每个状态由哪个参数触发。
 2. 给每层分工：底层维持调性与脉冲，中层加和声与低音，高层给高点与打击；每层都能单独成立。
@@ -127,11 +123,7 @@ source_level: B
 5. 设置过渡：以毫秒到几秒为起点，写得太快会像故障，太慢则跟不上画面。
 6. 听本页 audiolab，每两个音当作一层，听厚度怎样改变紧张度，再闭眼说出当前状态。
 
-## 具体案例
-
-示例一：垂直分层战斗曲。起点写法是底层鼓与低音维持脉冲，玩家接近敌人时淡入中层铜管，进入战斗再淡入高层打击；撤掉高层后底层仍成立。示例二：氛围循环。低强度层长期不抢注意力，用缓慢的参数变化维持听感，长时间播放也不疲劳。示例三：Boss 战。比普通战斗多出高频与打击乐，材料更密，但状态切换仍靠迟滞与过渡，不靠硬切。三例的共同点是：状态先定、层能独立、切换可预测。
-
-## 失败案例与排查：哪里容易错
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查起点 |
 |---|---|---|
@@ -142,17 +134,12 @@ source_level: B
 | 过渡像故障 | 时间太短 | 起点：以毫秒到几秒为起点 |
 | 长时间听疲劳 | 层内没有变化 | 起点：用参数做缓慢变化而不是加层 |
 
-## 练习与验收标准
-
-练习一：为一段关卡列出状态表与触发参数。验收：每个状态都有唯一可听辨的层组合。练习二：把同一段音乐分三层写出进入与退出门槛。验收：进出门槛不同，边界不会来回触发。练习三：闭眼听三段自适应片段，说出当前状态。验收：三段都说对，且能说出靠哪一层判断。三项全过，才说明你把自适应音乐当成了一张可核查的状态表。
-
 ## 相关条目
 
 进一步对照：[[glossary:stems]]、[[glossary:automation]]、[[glossary:cue]]。
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Interactive and Adaptive Music">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -234,15 +221,7 @@ Hear drums and bass hold the rhythm alone in the battle cue, the ambient loop st
 
 Adaptive is not random playback; its rules must be predictable. More layers are not better, since too many leave no room in the mix. Transitions are measured in milliseconds to seconds; too fast sounds like a glitch.
 
-## Prerequisites and learning goals: what this is
-
-You can hear layers entering the same piece and you know what a fade and a trigger threshold are. By the end you should use one state table to judge adaptive music: whether each state is audible, whether the layer count is restrained, and whether switches carry hysteresis. Layer counts, milliseconds and decibels below are starting points; set them to the gameplay. The four signals map to four questions: what layering and branching are, why continuity and legibility constrain them, how to hear it in the audiolab, and where it goes wrong in the table at the end.
-
-## Why these criteria hold
-
-Hard-cutting a new track when combat starts breaks immersion, and one track throughout fails to follow the situation; adaptive music needs smooth switching and legible states. Vertical layering fades a high-intensity layer into the same music, while horizontal re-sequencing jumps between segments, and both require each layer to stand alone. Keep three to five layers as a starting point because too many leave no room in the mix and the ear cannot tell the states apart. Add hysteresis to thresholds so the player cannot trigger them back and forth at the boundary. The test is whether a listener with eyes closed can name the state; if not, the layers are not distinct enough, not too quiet. Transitions run from milliseconds to seconds; too fast sounds like a glitch.
-
-## Executable steps: how to hear it
+## Walkthrough
 
 1. Define the states first: exploration, combat, boss, rest, and write which parameter triggers each.
 2. Give each layer a job: the base holds key and pulse, the middle adds harmony and bass, the top adds peaks and percussion; each layer stands alone.
@@ -251,11 +230,7 @@ Hard-cutting a new track when combat starts breaks immersion, and one track thro
 5. Set transitions from milliseconds to seconds as a starting point; too fast is a glitch and too slow lags the picture.
 6. Hear the audiolab, treating each pair of notes as a layer; notice how thickness changes tension, then name the state with eyes closed.
 
-## A concrete case
-
-Case one, a vertically layered battle cue. Starting point: drums and bass hold the pulse at the base, mid brass fades in as the player nears an enemy, and top percussion enters on combat; the base still stands with the top removed. Case two, an ambient loop. The low-intensity layer never grabs attention, and slow parameter changes keep it alive over a long stretch without fatigue. Case three, a boss fight. Compared with ordinary combat it adds high end and percussion with denser material, yet the switch still relies on hysteresis and transitions rather than a hard cut. All three share one rule: states defined first, layers standing alone, switches predictable.
-
-## Failure cases and troubleshooting: where it goes wrong
+## Troubleshooting
 
 | Symptom | Likely cause | First check |
 |---|---|---|

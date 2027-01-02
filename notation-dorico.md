@@ -24,11 +24,12 @@ sources:
   - Steinberg Dorico 操作手册，Setup、Write、Engrave 与 Condensing 章节（官方文档）。
   - Elaine Gould, Behind Bars, Faber，总谱与分谱的版面规则。
   - MusicXML 4.0 规范，谱面交换的字段定义。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -37,10 +38,6 @@ source_level: B
 ## 先建编制，别急着打音符
 
 Setup 里把演奏者、乐器与人数定下来，再决定这份工程分几个 Flow。一个乐章一个 Flow，或一套配乐一段一个 Flow，速度、调号与排练号各自独立。编制写错，Condensing 会把不该合并的声部并到一行，分谱也跟着错。模板里先选纸张与谱表大小，页面定得越早，后面手动避让越少。
-
-## 读者前提与学习目标
-
-开始前只要能说出一份总谱里有哪些乐器、每样几件，并知道分谱是从总谱派生的，就够用了。不需要先学完所有命令，知道 Setup、Write、Engrave 大致分工即可。读完应做到四件事：按 Setup 到 Export 的顺序列出六个阶段；说明编制变动为什么会连带影响缩编与分谱；在总谱改动后完成三处回头检查；解释为什么顺序反了返工最久。文中的阶段顺序与检查项都是起点和示例，用来建立尺度感，不是固定流程。下面的可执行步骤、具体案例、失败排查与练习验收，是通向这些目标的具体路径。
 
 ## 六个阶段
 
@@ -67,7 +64,7 @@ Dorico 的分谱由总谱派生，改总谱后分谱跟着变。分谱里手动�
 {"src":"assets/images/prod-notation-dorico.svg","alt":"Dorico 工作流的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for A Dorico Workflow: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 在 Setup 里定下演奏者、乐器与人数，核对移调设置，再决定分几个 Flow。
 2. 在模板里先选纸张与谱表大小，把页面定得越早越好。
@@ -84,11 +81,7 @@ Dorico 的分谱由总谱派生，改总谱后分谱跟着变。分谱里手动�
 
 三处检查对应三种不同的连带影响：编制变动改变合并关系，删除声部改变提示来源，手动间距改变不会跨文件传递。只看屏幕容易漏掉问题，因为屏幕上的显示与导出的 PDF 在字体和分页上可能有差别。逐页翻 PDF 是最后的保险。
 
-## 具体案例
-
-拿 m21-000001 做第一组对照：四声部众赞歌的声部进行规矩，适合走完编制、录入、分谱的全程，照可执行步骤从第 1 步做到第 8 步。第二组用 musicnet-000248，木管五重奏的五件乐器各有分谱，缩编与分谱的先后最容易在这里出错，适合检验第 6 与第 7 步。第三组用 openscore-000008，舒伯特《魔王》的人声与钢琴两个谱表，歌词落位与伴奏间距一起考验版面；mutopia-000498 的声部多、系统长，适合检查缩编后的总谱。这些都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -109,16 +102,6 @@ Dorico 的分谱由总谱派生，改总谱后分谱跟着变。分谱里手动�
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["D4","E4","F4","G4","A4"],"label":"总谱上的一行，分谱上的一个乐句","label_en":"One staff in the score, one phrase in the part","hint":"听五个音的呼吸，再想它在总谱与分谱上各要占几行","hint_en":"Hear the breath across five notes, then picture the space it needs in score and part"}
 ```
 
-## 练习与验收标准
-
-练习一：在 m21-000001 上按 Setup 到 Export 走完六个阶段，记录每一步的检查项。验收标准是能说明为什么要先建编制、后录音符，而不是照抄阶段名称。
-
-练习二：在 musicnet-000248 上改动一次编制，再做三处回头检查。验收标准是能说出 Condensing、提示谱与版面覆盖各受什么影响。
-
-练习三：给一份分谱单独设版面，并与总谱比较。验收标准是能说明为什么总谱整齐不代表分谱好读，以及手动覆盖为什么不跨文件传递。
-
-练习四：用 MusicXML 导入一份外部谱，列出带过来与带不过来的内容。验收标准是能区分语义信息与手动坐标，并解释顺序错在哪里。
-
 ## 相关条目
 
 进一步对照：[[glossary:score]]、[[glossary:full-score]]、[[glossary:clef]]。
@@ -134,10 +117,6 @@ Opening Dorico and typing notes first is how rework begins. Until the ensemble, 
 ## Build the ensemble first
 
 In Setup, fix the players, instruments and section sizes, then decide how many flows the project needs. One flow per movement, or one per cue, keeps tempo, key and rehearsal marks separate. A wrong ensemble makes Condensing merge voices that should stay apart, and the parts inherit the mistake. Choose paper and staff size in the template; the earlier the page is fixed, the less manual collision work later.
-
-## Prerequisites and learning goals
-
-Before starting, it is enough to name the instruments in a full score, how many of each, and know that parts are derived from the score. You do not need every command first; knowing roughly what Setup, Write and Engrave do is enough. By the end you should be able to do four things: list the six stages from Setup to Export; explain why an ensemble change also affects condensing and parts; perform the three post-edit checks; and say why the wrong order costs the most rework. The stage order and check items are starting points and examples for getting a sense of scale, not a fixed procedure. The executable steps, concrete case, troubleshooting and exercises below are the route to those goals.
 
 ## Six stages
 
@@ -160,7 +139,7 @@ Dorico derives parts from the score, so a score edit reaches the part. Manual mo
 
 Derived means the score is the source and the part is the result. A manual override is only a temporary patch, and when the source changes the patch may land in the wrong place. Give each part its own layout because what a player sees differs completely from what a conductor sees. A tidy score says nothing about whether a part reads well — those are separate questions.
 
-## Executable steps
+## Walkthrough
 
 1. Fix players, instruments and section sizes in Setup, check transpositions, then decide how many flows you need.
 2. Choose paper and staff size in the template, settling the page as early as possible.
@@ -177,11 +156,7 @@ First, condensing: after adding, removing or transposing an instrument, do the m
 
 The three checks cover three kinds of knock-on effect: an ensemble change alters merge relationships, deleting a voice alters cue sources, and manual spacing does not cross files. Trusting the screen misses problems because display and exported PDF can differ in fonts and pagination. Turning every page of the PDF is the final insurance.
 
-## A concrete case
-
-Use m21-000001 for the first comparison: a four-part hymn with regular voice leading suits the full pass from ensemble to parts, so follow steps 1 to 8. The second pair is musicnet-000248, whose five woodwinds each have a part and where the order of condensing and parts most often goes wrong, ideal for steps 6 and 7. The third is openscore-000008, where Schubert's Erlkönig puts voice and piano on two staves and tests lyric placement against accompaniment spacing; mutopia-000498 has many parts and long systems, suitable for checking the condensed score. All are in this page's instance list and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -212,7 +187,7 @@ Exercise three: give one part its own layout and compare it with the score. The 
 
 Exercise four: import an external score through MusicXML and list what survived and what did not. The acceptance criterion is distinguishing semantic information from manual coordinates and locating where the order went wrong.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:score]], [[glossary:full-score]], [[glossary:clef]].
 :::

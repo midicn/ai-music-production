@@ -21,17 +21,17 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/songs/01-shanfeng-mv/docs/07-assembly-and-qc.md
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/songs/01-shanfeng-mv/docs/08-reproduce-step-by-step.md
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/songs/01-shanfeng-mv/records/mv/final_verify.json
-updated: "2026-12-29"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页数字全部来自公开复现仓库的运行日志、横评记录与最终校验文件：耗时、帧数、响度与哈希都可逐项复核，不依赖转述或听感。"
 reviewed_on: 2026-12-29
 next_review: 2027-06-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 《山风跑过的地方》是「山野民谣·五首」的第一首：从清晨山梁唱到黄昏牧铃，画面全部是风景，没有人物、没有对白。成片长 111.458 秒、24 个镜头、1920×1080 / 24 fps，全流程在一台 RTX 5090 Laptop（24 GB 显存）上离线跑完。先看 MV（720p 预览，带完整音轨与字幕），再听成片所用的母带原曲（111.44 秒）：
 
 ```video
@@ -189,7 +189,6 @@ source_level: B
 :::
 
 ::: en
-
 Where the Mountain Wind Runs is the first of five original landscape folk songs: it travels from a morning ridge to evening cowbells, and every frame is scenery — no people, no dialogue. The film runs 111.458 seconds in 24 shots at 1920×1080 / 24 fps, built fully offline on one RTX 5090 Laptop (24 GB VRAM). Start by watching the MV (720p preview, with complete audio and subtitles), then listen to the master used in the film (111.44 s):
 
 ```video

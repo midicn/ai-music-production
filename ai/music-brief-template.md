@@ -11,7 +11,7 @@ title: "项目需求单：先把交付写清楚"
 title_en: "A Project Brief: Define the Deliverable"
 summary: "把用途、段落、输入素材与验收条件写成一份可复制的制作说明。"
 summary_en: "Turn use, sections, inputs and acceptance criteria into a reusable production brief."
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页说明实际制作流程与文件核验方法，工作表示例为虚拟教学项目；须以工具说明和自己的输出文件核对，普通MIDI或合成试听不能证明生成服务的效果。"
 instances: []
@@ -20,6 +20,7 @@ reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

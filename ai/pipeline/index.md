@@ -16,17 +16,17 @@ instances: []
 sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/songs/01-shanfeng-mv/README.md
-updated: "2026-12-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本专栏以公开复现仓库的选型记录、运行日志与校验文件为事实来源：耗时、帧数、响度、哈希都能在仓库里逐项复核，不靠试听印象或转述作证据。"
 reviewed_on: 2026-12-28
 next_review: 2027-06-26
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 「管线实战」是 AI 做音乐站的案例库：**一页一支作品，把从一句歌词到一支可播放成片的全部决定摊开写**。用了什么软件和模型、候选项怎么比、每一步的输入输出和耗时、哪里返工、怎么混编成片、许可边界在哪，以及从哪一行命令开始复现——每出一支新作品，就新增一篇案例页。
 
 所有可复现的脚本、数据、日志与原始记录都放在 GitHub 仓库 [`local-ai-lyrics-song-music-mv-pipeline`](https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline)；站内页面只做提炼、对照与阅读引导。每个数字都能在仓库里找到出处：耗时来自运行日志，选型结论来自横评记录，规格来自最终校验文件；仓库里没有的数字，这里也不写。
@@ -73,7 +73,6 @@ source_level: B
 :::
 
 ::: en
-
 "Production pipelines" is the case library of the AI music site: **one page per piece, laying out every decision from a lyric sheet to a playable film**. Which software and models were used, how candidates were compared, what went into and out of each step and how long it took, where rework happened, how the final cut was assembled, where the licence line sits, and which command reproduces it — each new piece adds a case page.
 
 Every reproducible script, data file, log and raw record lives in the GitHub repository [`local-ai-lyrics-song-music-mv-pipeline`](https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline); the pages here only distil, compare and guide the reading. Every number has a source in the repository: timings come from run logs, selection verdicts from benchmark records, specifications from the final verification file. If a number is not in the repository, it is not written here.

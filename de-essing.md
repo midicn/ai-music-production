@@ -23,19 +23,16 @@ sources:
   - "https://www.fabfilter.com/help/pro-ds/using/advancedcontrols"
   - Bobby Owsinski, The Mixing Engineer's Handbook, vocal sibilance and de-essing.
   - David Gibson, The Art of Mixing, vocal consonant preservation.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 齿音处理的目标是保住歌词，而不是消灭高频。近距离拾音与明亮话筒会把擦音放大，压缩之后更跳，但如果用均衡把这一带整体切掉，歌词会发闷、唇齿音消失，人声像隔着一层布。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道均衡是静态地改变频段能量，而动态处理只在超过条件时才动手，也明白擦音承载部分词义。不必记住某个固定频率，但要能在整段歌词里标出刺耳位置。读完应能做到：判断问题是少数音节还是每个字；比较片段增益、宽带与分频三种做法；在匹配电平下听处理后是否伤到相邻元音。术语可回查 [[glossary:de-esser]] 与 [[glossary:eq]]，人声背景可回查 [[instrument:voice]]。
 
 ## 问题
 
@@ -53,7 +50,7 @@ source_level: B
 {"src":"assets/images/prod-de-essing.svg","alt":"齿音处理的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for De-essing: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 取一段实际人声音频，确认它含有歌词发音与擦音。
 2. 连续听整段歌词，标出每次刺耳的位置，统计是少数还是普遍。
@@ -68,12 +65,6 @@ source_level: B
 
 按性别预设频率是常见捷径，但声音差异和话筒差异会改变擦音位置，预设只能当起点。宽带模式不必只留给极端情况，它在某些单人声上反而自然；分频模式也不是默认更安全，它可能损伤高频细节。哪种都要试。最大衰减的作用是设上限，防止一次压得过狠。匹配电平的比较尤其重要，否则变轻的版本会被误判为更干净。
 
-## 具体案例
-
-openscore-000007 是法语歌曲的音符参照，不包含字头与气声的录音，因此无法直接检验齿音处理；它的用途是作为旋律参照，真正的判断要用带擦音的演唱录音，可按 ID 检索核对。
-
-openscore-000021 是歌曲旋律参照，不含压制齿音前后的音频，所以不能拿它宣称某次处理有效；适合当作测试材料，自己另做前后对照。openscore-000024 是高音声部参照，不能把音符泛音当成真实擦音——高音音符的频率高，不等于存在语言擦音。三条素材都真实存在，都属于音符数据，都不构成齿音处理的证据。
-
 ## 听什么
 
 在同一段实际人声音频中，比较旁通与处理后的s、sh及相邻元音，检查是否含混或过暗。高音音符的频率高，不等于存在语言擦音；判断应针对实际发音而不是音符音区。
@@ -84,7 +75,7 @@ openscore-000021 是歌曲旋律参照，不含压制齿音前后的音频，所
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["A4","E5","A5"],"label":"高音区旋律参照","label_en":"High-register melody reference","hint":"高音区音符与歌词擦音是不同现象。本段没有歌词发音，也没有去齿音处理。","hint_en":"High notes and sibilant consonants are different phenomena. This block contains neither lyric pronunciation nor de-essing."}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -101,11 +92,9 @@ openscore-000021 是歌曲旋律参照，不含压制齿音前后的音频，所
 
 还有一种误解认为高音区天然多擦音，于是对高音声部一律加重处理。高音音符的泛音和语言擦音是不同现象，前者是音色，后者是辅音，必须针对实际发音判断。
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，取一句带擦音的演唱，连续听并标出刺耳位置，判断是少数音节还是每个字。第二，分别用片段增益、宽带和分频模式处理同一句，在匹配电平下比较，记录哪种最自然。第三，故意把宽带模式的最大衰减推高，找出歌词开始发糊的临界点。
-
-验收标准是：能说清去齿音与切高频的区别；能在处理后确认辅音仍可辨；能判断某个刺耳问题该回到拾音环节还是用动态处理。做到这三点，齿音处理就从固定套路变成了按素材判断的工作。
+[[glossary:de-esser]]、[[glossary:eq]]、[[instrument:voice]]、[[period:romantic]]
 :::
 
 ::: en
@@ -114,10 +103,6 @@ The goal of de-essing is to preserve the lyric, not to erase high frequencies. C
 ```image
 {"src":"assets/images/prod-de-essing-en.svg","alt":"齿音处理的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for De-essing: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know that EQ changes a band's energy statically while dynamic processing only acts when a condition is met, and that fricatives carry part of the meaning. You need not memorise a fixed frequency, but you should mark stinging spots across a full lyric. By the end you should be able to: tell whether the problem is a few syllables or every word; compare clip gain, wide-band and split-band approaches; and check at matched level whether neighbouring vowels suffered. Terminology can be revisited via [[glossary:de-esser]] and [[glossary:eq]], vocal background via [[instrument:voice]].
 
 ## The problem
 
@@ -146,12 +131,6 @@ Locate actual sibilance with detector audition, then compare clip gain, wide-ban
 
 Presetting frequency from gender is a common shortcut, but voice and microphone differences move sibilance, so a preset is only a starting point. Wide-band mode need not be reserved for extremes; on some single vocals it sounds more natural. Split-band mode is not automatically safer, since it can harm top detail. Try all of them. Maximum reduction is a ceiling preventing one hit from being over-pressed. Level-matched comparison matters especially, or the quieter version will be misjudged as cleaner.
 
-## Concrete cases
-
-openscore-000007 is French-song notes without recorded consonant attacks or breath, so it cannot directly test de-essing; its use is as a melody reference, and real judgement requires a sung recording with fricatives. It can be checked by ID.
-
-openscore-000021 is a song-melody reference without before-and-after de-essing audio, so it cannot support a claim that a treatment worked; use it as test material and build your own comparison. openscore-000024 is high vocal-part notes, and their harmonics must not be mistaken for real sibilance — a high note's frequency does not imply a consonantal fricative. All three are real entries of note data, none of which constitutes evidence about de-essing.
-
 ## What to listen for
 
 Compare s, sh and neighbouring vowels in bypassed and processed versions of the same vocal audio, checking intelligibility and dulling. A high musical note does not by itself contain a sibilant consonant; judge the pronunciation rather than register.
@@ -162,7 +141,7 @@ Watch s and sh against their adjacent vowels: a softened fricative with untouche
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["A4","E5","A5"],"label":"High-register melody reference","label_en":"High-register melody reference","hint":"High notes and sibilant consonants are different phenomena. This block contains neither lyric pronunciation nor de-essing.","hint_en":"High notes and sibilant consonants are different phenomena. This block contains neither lyric pronunciation nor de-essing."}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

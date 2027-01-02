@@ -22,19 +22,16 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Ornamentation（Oxford University Press），用于核对装饰与加花的类型
   - Robert Gauldin, Harmonic Practice in Tonal Music, 2nd ed.（W. W. Norton, 2004），用于核对旋律变奏与句法关系
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 旋律之间的空档要不要填，是编曲里最容易被过度处理的地方。加花的目的是把两句连起来，而不是证明演奏者会多少音。先判断空档需不需要被解释，再决定加不加，这条顺序不能反。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道旋律的乐句与呼吸点是什么，也听过主题与变奏。不必会即兴演奏，但要能听出句尾的短句是重复上一句的节奏，还是另起一条新旋律。读完应能做到：说清加花与装饰、对位旋律的分别；在谱面上标出呼吸点并只在附近加花；遇到主题被淹没或每次加花雷同时，知道先减数量还是先改结尾。相关术语可回查 [[glossary:ornaments]] 与 [[glossary:counter-melody]]。
 
 ## 问题
 
@@ -52,7 +49,7 @@ source_level: B
 {"src":"assets/images/prod-melodic-fills.svg","alt":"旋律加花的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Melodic Fills: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先在谱面上标出每句的呼吸点，起点可设为一处长音或一次休止。
 2. 只在这些呼吸点前后加花，其他空档保留空白。
@@ -68,12 +65,6 @@ source_level: B
 
 「第二次只改结尾」是关键技巧：它保留听众已经记住的开头，又提供一点新信息，比换一整条音型更像自然生长。第三次留空则制造对比，让第四次出现更有分量。这套「变—不变—空—回」的节奏，比每次都加新花更耐听。加花是否成功，最终看主题有没有被衬托得更清楚，而不是加花本身是否漂亮。
 
-## 具体案例
-
-atepp-007131 是莫扎特《小星星变奏曲》，主题先朴素陈述，后续变奏逐层加装饰。它适合用来验证一条原则：先让听众记住朴素主题，再加花才有对比基础。atepp-000591 是舒伯特即兴曲的主题与变奏，同一旋律反复出现，装饰程度逐次提高，可用来听「逐层」是怎么实现的——不是一次加满，而是每次多一层。
-
-giantmidi-001388 是巴托克《匈牙利农民歌曲即兴曲》，民歌旋律反复出现，每次加花不同，适合对照「同一材料、不同装饰」的写法。三条素材都在库中有真实 ID，可按 ID 检索核对；它们提供的是主题与变奏的听音材料，不涉及编曲者的具体加花方案。
-
 ## 听什么
 
 听变奏曲主题，第一次陈述通常最朴素，后面才逐渐加装饰。再听民谣或爵士标准曲，句尾的短句往往重复上一句的节奏型，而不是新旋律。
@@ -84,7 +75,7 @@ giantmidi-001388 是巴托克《匈牙利农民歌曲即兴曲》，民歌旋律
 
 听短句怎样从长音落下再回到主音，而不是继续展开。这段合成演示练的是「收」的感觉：加花如果继续展开，就会变成第二条旋律；落回主音，才是连接。听的时候注意最后两个音是不是把前面拉起来又放回原处，这是判断加花是否克制的直接方法。
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -101,11 +92,9 @@ giantmidi-001388 是巴托克《匈牙利农民歌曲即兴曲》，民歌旋律
 
 另一种误解是把加花与对位旋律混为一谈。对位旋律是独立的第二条线，有自己的走向和句法；加花只是主题之间的短连接，不能独立存在。判断方法是把主题抽走：如果对位旋律仍能成立，那是第二旋律；如果剩下的是一堆无意义短句，那才是加花。
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，取一段八小节旋律，标出呼吸点，只在其中两处加花，其余留空，听呼吸是否还在。第二，同一处加花写三版：原样、只改结尾、完全换音型，比较哪版最像自然生长。第三，把加花移到主题所在音区，听两条线如何互相盖住，再下移到中音区重听。
-
-验收标准是：能说清加花与对位旋律的分别，以及为什么「不加」常常比「加什么」更重要；能在谱面上标出呼吸点并只在其附近加花；遇到主题被淹没、加花雷同或句子失去呼吸，能分别定位到长度、音区、变化方式与空档数量。做到这三点，旋律加花就从「炫技」回到了服务主题的连接手段。
+[[glossary:ornaments]]、[[glossary:theme-variations]]、[[glossary:counter-melody]]、[[period:romantic]]
 :::
 
 ::: en
@@ -114,10 +103,6 @@ Whether to fill the gaps between phrases is where arranging is most often overdo
 ```image
 {"src":"assets/images/prod-melodic-fills-en.svg","alt":"旋律加花的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Melodic Fills: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know what a phrase and its breathing point are, and have heard a theme and variations. You need not improvise, but you should be able to hear whether a short figure at a cadence repeats the previous rhythm or starts a new melody. By the end you should be able to: say how a fill differs from an ornament and from a counter-melody; mark breathing points in a score and add figures only near them; and, faced with a buried theme or repetitive fills, decide whether to reduce the count or change the ending. Revisit [[glossary:ornaments]] and [[glossary:counter-melody]] for terminology.
 
 ## The problem
 
@@ -147,12 +132,6 @@ Mark the breathing point of each phrase and add only around it. Keep each fill t
 
 "Change only the ending" is the key device: it keeps what the listener already learned and adds a little new information, which reads more like natural growth than a wholly new figure. Leaving the third pass empty creates contrast and gives the fourth more weight. This rhythm of vary — stay — empty — return wears better than adding a new figure each time. A fill succeeds when the theme stands out more clearly, not when the fill itself is beautiful.
 
-## Concrete cases
-
-atepp-007131 is Mozart's Variations on "Twinkle, Twinkle", where the theme is stated plainly and later variations add decoration layer by layer. It verifies a principle: the listener must first remember the plain theme for the decoration to have contrast. atepp-000591 is a Schubert impromptu with theme and variations in which the same melody returns with increasing ornament, useful for hearing how "layer by layer" works — not all at once but one more layer each time.
-
-giantmidi-001388 is Bartók's Improvisations on Hungarian Peasant Songs, where a folk melody returns with a different fill each time, a good contrast of "same material, different decoration". All three have real library IDs and can be checked by ID; they supply material for listening to theme and variation, not an arranger's specific fill plan.
-
 ## What to listen for
 
 In a theme and variations, the first statement is usually plain and decoration arrives later. In folk or jazz standards, the short phrase at a cadence often repeats the previous rhythm rather than introducing new melody.
@@ -163,7 +142,7 @@ In a theme and variations, the first statement is usually plain and decoration a
 
 Hear the short figure fall and return home. This synthesized demo trains the feeling of "closing": a fill that keeps expanding becomes a second melody, while one that lands back on the tonic becomes a connection. Listen to whether the last two notes lift the line and then put it back — that is the direct test of whether a fill is restrained.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

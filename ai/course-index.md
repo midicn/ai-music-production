@@ -16,15 +16,15 @@ sources:
   - https://www.ableton.com/en/manual/
   - https://www.copyright.gov/ai/
   - https://help.suno.com/en/
-updated: "2026-12-17"
+updated: 2027-01-02
 reviewed_on: 2026-12-17
 next_review: 2027-06-15
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 这门课从零起步，不需要编程或乐理基础。16 课分四个阶段，每课都有讲解、自绘示意图、互动练习和一篇「下一课」导航。按顺序学，或用目录跳到与你目标相关的一课。
 
 > 想动手把模型装到本地、跑通全流程并做模型横向对比？学完基础地图后，继续进入本站主打实战栏目 [AI 音乐实验室：本地部署与全流程实作](../lab-index/)。
@@ -65,19 +65,17 @@ source_level: B
 
 每课末尾有「本课验收」，做完再进入下一课。不确定从哪开始，就从[第 1 课](../course-l01-what-ai-music-is/)读起；想直接动手，跳到[第 4 课](../course-l04-first-track/)做第一段可验证曲。
 
-
 <!-- section-hubs-20261231 -->
 
 延伸阅读：[146 篇 AI 音乐专题导读索引](../guides/index/)。
 
 ## 从五声音阶开始听
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "scale", "notes": ["C4", "D4", "E4", "G4", "A4", "C5"], "label": "C 大调五声音阶", "label_en": "C major pentatonic", "hint": "浏览器合成示意；课程起步先用五个音建立听觉抓手，再进入模型与工具。", "hint_en": "Browser-synthesised illustration; start the course with five notes as a listening anchor before models and tools."}
 ```
-
 :::
 
 ::: en
@@ -133,5 +131,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "scale", "notes": ["C4", "D4", "E4", "G4", "A4", "C5"], "label": "C 大调五声音阶", "label_en": "C major pentatonic", "hint": "浏览器合成示意；课程起步先用五个音建立听觉抓手，再进入模型与工具。", "hint_en": "Browser-synthesised illustration; start the course with five notes as a listening anchor before models and tools."}
 ```
-
 :::

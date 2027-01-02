@@ -24,11 +24,12 @@ sources:
   - Buhler, Nevelsteen and Deemer, Hearing the Movies（Oxford University Press）关于混合配乐与音色分层的章节
   - Karen Collins, Game Sound（MIT Press）关于电子与管弦混合编制的章节
   - Curtis Roads, The Computer Music Tutorial（MIT Press）关于合成音色与空间处理的章节
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -64,10 +65,6 @@ source_level: B
 {"type":"instrument","gm":"Synth Bass 1","synth":"plucked","phrase":["D2","D2","F2","G2","A2","G2","F2","D2"],"label":"低频只能有一个主人","label_en":"Only one owner for the low end","hint":"听合成低音与弦乐低音是否在抢同一个音区","hint_en":"Hear whether synth and string bass fight for one register"}
 ```
 
-## 读者前提与学习目标：这是什么
-
-前提：你能听出一件真乐器与一个合成音色的区别，知道侧链与混响的基本作用。学完要能用一张角色表判断混合编制是否成立：每个角色是否只有一个主承担者，低频是否只有一个定义音高的声部，以及撤掉合成器后音乐是否还站得住。下文的频段、毫秒与分贝都是起点，具体数值随曲风调整。四要素对应四件事：是什么指角色分工本身，为什么指空间与低频的物理约束，怎么听出来靠本页 audiolab，哪里容易错在末尾表里逐条排查。
-
 ## 为什么这些判据成立
 
 真乐器与合成器合起来像两首歌，原因不是音色不好，而是两者抢了同一个角色。角色先定、音色后挑，才不会三件乐器做同一件事。真乐器自带房间与力度起伏，合成器默认干、每一拍都一样；把它们放进同一空间，靠的是匹配早期反射而不是加一个大混响。低频最容易打架：两件同时定义音高，听觉就失去锚点；用侧链让几毫秒，比用均衡硬切更稳，硬切切出的洞会让低频变薄。判断标准是可回退的：撤掉合成器后音乐还站得住，说明它在补充；站不住，说明它在替真乐器干活。
@@ -76,7 +73,7 @@ source_level: B
 {"src":"assets/images/prod-hybrid-acoustic-electronic.svg","alt":"混合编制的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Hybrid Acoustic and Electronic Scoring: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：怎么听出来
+## 上手操作
 
 1. 列出五个角色：脉冲、低频、和声重量、纹理、高点，每个角色只给一个主承担者，写成一张表。
 2. 分配低频：合成低音与贝斯、底鼓与低音提琴，只留一件定义音高，另一件错开八度或错开时间。
@@ -85,11 +82,7 @@ source_level: B
 5. 安排领奏：合成器守住时间与音准，真乐器做长音、渐强与句尾，两者交替。
 6. 听本页 audiolab 的合成低音，先判断它与弦乐低音是否在抢同一音区，再想撤掉它后低频是否还成立。
 
-## 具体案例
-
-示例一：合成低音加真贝斯。起点写法是合成低音定义音高，真贝斯只做质感层并错开八度；侧链让合成低音给底鼓让出几毫秒。示例二：真弦乐加合成铺底。弦乐占中高频与和声重量，Pad 只在下方铺底并让出中频，两者共用同一房间。示例三：交替领奏段落。主歌由合成器守住脉冲，副歌交给真弦乐做渐强，交替处用共用混响粘合，不靠压缩。三例的共同点是：角色单一、空间统一、低频唯一。
-
-## 失败案例与排查：哪里容易错
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查起点 |
 |---|---|---|
@@ -99,10 +92,6 @@ source_level: B
 | 主歌副歌空间不同 | 空间不统一 | 起点：全曲共用一套混响参数 |
 | 中频糊成一片 | 锯齿铺满，没给真乐器让位 | 起点：Pad 让出中频，降低密度 |
 | 表情被磨平 | 合成器稳定压过真乐器 | 起点：交替领奏，长音交给真乐器 |
-
-## 练习与验收标准
-
-练习一：为一段混合编制列出五角色表，标出每件乐器的主承担者。验收：没有两个角色标在同一件乐器上。练习二：独奏低频组，说出哪件在定义音高。验收：能指出唯一主人并说出让位方案。练习三：撤掉全部合成器听一遍，再撤掉全部真乐器听一遍。验收：两种情形都能说出缺了什么。三项全过，才说明你把混合编制当成了一张可核查的角色表。
 
 ## 相关条目
 
@@ -146,15 +135,7 @@ The usual failure is doubling everything: strings plus synth strings, bass plus 
 {"type": "instrument", "gm": "Synth Bass 1", "synth": "plucked", "phrase": ["D2", "D2", "F2", "G2", "A2", "G2", "F2", "D2"], "label": "Only one owner for the low end", "label_en": "Only one owner for the low end", "hint": "Hear whether synth and string bass fight for one register", "hint_en": "Hear whether synth and string bass fight for one register"}
 ```
 
-## Prerequisites and learning goals: what this is
-
-You can hear the difference between a real instrument and a synth, and you know what sidechain and reverb do. By the end you should use one role table to judge a hybrid ensemble: whether each role has a single owner, whether the low end has one pitch-defining part, and whether the music still stands with the synths muted. Frequencies, milliseconds and decibels below are starting points; adjust them to the style. The four signals map to four questions: what role division is, why space and the low end constrain it, how to hear it in the audiolab, and where it goes wrong in the table at the end.
-
-## Why these criteria hold
-
-Real instruments plus synths sound like two songs stacked not because the timbres are bad but because both claim the same role. Assign roles before choosing sounds, or three instruments end up doing one job. A real instrument brings a room and changing force; a synth arrives dry and repeats every beat exactly. Putting them in one space means matching early reflections, not adding a large reverb. The low end fights hardest: when two parts define the pitch at once, the ear loses its anchor. A few milliseconds of sidechain holds better than a hard equaliser cut, because the cut leaves a hole that thins the bottom. The test is reversible: if the music stands with the synths muted, they were adding; if it collapses, they were doing the instruments' work.
-
-## Executable steps: how to hear it
+## Walkthrough
 
 1. List five roles: pulse, low end, harmonic weight, texture and peak, and give each role one owner in a table.
 2. Split the low end: between synth bass and bass guitar, or kick and double bass, keep one pitch owner and offset the other by octave or timing.
@@ -163,11 +144,7 @@ Real instruments plus synths sound like two songs stacked not because the timbre
 5. Alternate the lead: let the synth hold time and tuning while the real players shape long notes, crescendos and phrase endings.
 6. Hear the audiolab bass: ask whether it fights the string bass for one register, then whether the low end still holds when it is removed.
 
-## A concrete case
-
-Case one, synth bass plus real bass. Starting point: the synth defines the pitch, the real bass becomes a texture layer an octave away, and the synth sidechains a few milliseconds for the kick. Case two, real strings plus a synth pad. The strings take the mid-highs and harmonic weight, the pad sits below and yields the midrange, and both share one room. Case three, an alternating lead. The synth holds the pulse in the verse, real strings shape a crescendo in the chorus, and a shared reverb glues the join instead of compression. All three share one rule: one owner per role, one space, one pitch owner in the low end.
-
-## Failure cases and troubleshooting: where it goes wrong
+## Troubleshooting
 
 | Symptom | Likely cause | First check |
 |---|---|---|

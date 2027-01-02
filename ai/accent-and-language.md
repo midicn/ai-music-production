@@ -16,31 +16,26 @@ instances: []
 sources:
   - https://docs.acestudio.ai/
   - https://www.vocaloid.com/en/
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页讨论合成人声的语种、口音与音素时序，应核对具体声库与发音编辑说明；普通 MIDI 不含演唱歌词，试听一段旋律不能证明口音或语言可懂度，因此以可核查资料、操作步骤与自绘图为证据，不把语法判断寄托在合成音上。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-判断一条合成人声，"像不像"排在"听不听得懂"后面。一句外语唱错重音，听者会听成另一个词；这与音色是否漂亮无关。本页把语种覆盖、音素位移与韵律规则拆成可核查的步骤，依据来自声库文档、发音编辑说明与自绘路线图，而不是一段固定试听。
-
 ## 问题：把口音当成音色开关
 
 给工具下"带伦敦口音的女声"这类指令，多数产品返回的是一个音色预设。真正发生变化的应该是两件事：音素表换了，韵律规则也换了。同一个模型唱英语再唱法语，辅音、元音、重音位置都得跟着变；只换音色，得到的是一把外国嗓子按母语习惯念外语。要判断能不能用，先确认它唱的是哪种语言、哪个变体，再谈音色像不像。工具声明的支持语种属于官方声明，核验日为 2026-11-28；哪些错误更常见是编辑实测与推断，不是厂商承诺。
-
-## 读者前提与学习目标
-
-前提：你能导出带歌词的合成人声，并找得到一位该语言的母语听者。学完应做到四件事：把"语种覆盖"与"口音像不像"分开核对；指出音素替换、重音错位、节奏拉平三类走样；按语言写出一条验收清单；在母语者审听不通过时决定返工还是改用真人。
 
 ## 原理：换的是音素与韵律
 
 三类走样各有机理。音素替换是模型把没见过的元音塞进最近的母语类别，法语鼻化音被读成带鼻音的 on、德语 ü 变成 u。重音错位在英语里最伤意思，名词与动词同形只靠重音区分，唱错就换了词义。节奏拉平让每个音节拿到相同时长，日语的长音与促音、中文的轻声被抹掉；这一类最容易被忽略，因为它不影响像不像人，只影响听不听得懂。把三类分开记录，返工才有方向。
 
-## 可执行步骤
+## 上手操作
 
 1. 先定语言与变体：把产品页写的支持语种记下来，并确认是否覆盖你要的那个方言。
 2. 拿原文做底稿：逐行标出重音、长音、连诵与轻声，作为听者核对依据。
@@ -58,18 +53,7 @@ source_level: B
 {"src":"assets/images/vocaloid-family-map.svg","alt":"语音驱动克隆、歌声库角色和通用文本到歌声三列分别比较输入、可控性、署名、风险与适用场景，底部提示混用路线也要分别记录授权。","alt_en":"Speech-driven cloning, voicebank characters and general text-to-singing are compared by input, control, credit, risk and fit, with a note to record rights for every route used.","caption":"自绘示意图：先看输入是什么，再决定用哪条歌声路线。","caption_en":"Original diagram: identify the input before choosing a voice-synthesis route.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例：一句英法混唱的验收
-
-一段三十秒的demo里有一句英语主歌接一句法语桥段。把伴奏降到最低后，请两位母语者分别圈错：英语句里 record 的名词与动词重音被唱成同一种，判为重音错位；法语句里鼻化元音都被读成普通元音，判为音素替换。第三次试听把两句分开单独审，法语句仍错，说明不是混音问题。
-
-| 句子 | 听者圈错位置 | 归类 | 处理 |
-|---|---|---|---|
-| 英语 record | 重音落在第一音节，动词也如此 | 重音错位 | 改重音标注后重生成 |
-| 法语 bridge | 鼻化元音变普通元音 | 音素替换 | 换覆盖该音素的声库 |
-| 伴奏占比 | 降到最低后错误仍在 | 非混音问题 | 不调均衡，回到音素层 |
-| 复测 | 单变量修改后仅一句通过 | 部分可用 | 通过的留用，另一句交真人 |
-
-## 失败案例与排查
+## 常见故障定位
 
 - 找了外语很好的同事当听者：改找该语言母语者，流利不等于能辨音素。
 - 伴奏太响盖住辅音：把伴奏压到最低再审听，确认错误是否来自混音。
@@ -77,10 +61,6 @@ source_level: B
 - 一次改三处：每次只改一个变量，否则无法判断哪一处起了作用。
 - 产品页写支持就下单：确认覆盖的是具体变体，小语种与方言尤其要核实，核验日 2026-11-28。
 - 法律、医疗、儿童内容交给合成声承担关键信息：改为真人录制，合成只做和声或小样。
-
-## 练习与验收标准
-
-选一句含至少两种语言的歌词，按上面七步做一次审听，交付原文标注、两位听者的圈错记录、错误归类和一张返工表。验收标准是：语言与变体写明；伴奏已降到最低；错误归到音素、重音或节奏三类之一；每次只改一个变量；母语者复听通过才留用；未覆盖的变体明确交真人；工具版本与核验日有记录。相关路线对比见[保留人味](../preserving-human-expression/)与[人声修音](../vocal-tuning-ai/)。做到这些，你判断的是可懂度，不是音色偏好。
 
 ## 相关条目
 
@@ -94,15 +74,11 @@ For a synthetic voice, sounding human comes after being understood. One stressed
 
 Ask a tool for an accented female voice and most products return a timbre preset. What should change is phoneme inventory and prosody rules. A model that sings English and then French has to change consonants, vowels and stress placement; swap only the timbre and you get a foreign voice reading a foreign language with its native habits. Establish which language and which variety it sings before judging the tone. Supported-language claims are official statements verified on 2026-11-28; which errors are most common is editorial testing and inference, not a vendor promise.
 
-## Prerequisites and learning goals
-
-You need an exported synthetic vocal with lyrics and a native listener of that language. By the end you should be able to separate language coverage from accent quality; name the three failure types, phoneme substitution, misplaced stress and levelled rhythm; write one acceptance checklist per language; and decide whether to rework or use a human when native review fails.
-
 ## How it works: phonemes and prosody change
 
 Each failure has a mechanism. Phoneme substitution pushes an unseen vowel into the nearest native category, so a French nasal becomes a plain vowel with nasality and German ü becomes u. Misplaced stress hurts meaning most in English, where a noun and a verb share spelling and differ only in stress. Levelling gives every syllable the same length, erasing Japanese long vowels and geminates or Chinese neutral tones. Levelling is easiest to miss because the voice still sounds human; only the meaning suffers. Log the three types separately so rework has a direction.
 
-## Executable steps
+## Walkthrough
 
 1. Fix the language and variety: record what the product page claims and confirm it covers the variety you need.
 2. Prepare a source text: mark stress, long vowels, liaison and neutral tones line by line as the listener's reference.
@@ -131,7 +107,7 @@ A thirty-second demo joins an English verse to a French bridge. With the backing
 | Backing level | Errors remain with backing down | Not a mix issue | Leave EQ alone, return to phonemes |
 | Retest | One line passes after a single-variable change | Partly usable | Keep the passing line, assign the other to a human |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - A fluent colleague stood in for a native listener: use a native speaker; fluency is not phoneme discrimination.
 - The backing covered consonants: drop it to a minimum and recheck whether the fault comes from the mix.
@@ -140,11 +116,7 @@ A thirty-second demo joins an English verse to a French bridge. With the backing
 - A product page claimed support and you bought in: confirm the specific variety, especially for minority languages, verified on 2026-11-28.
 - Synthetic voice carries critical information in legal, medical or children's content: use a human; keep synthesis for backing or demos.
 
-## Exercise and acceptance criteria
-
-Pick a line with at least two languages and run the seven steps once. Submit the marked source text, two listeners' error marks, a classification and a rework table. Pass when the language and variety are written down; the backing was lowered; each error is classed as phoneme, stress or rhythm; one variable changed per pass; native re-review approves before reuse; uncovered varieties are explicitly assigned to a human; and the tool version and verification date are recorded. Compare routes in [preserving human expression](../preserving-human-expression/) and [vocal tuning](../vocal-tuning-ai/). Then you are judging intelligibility, not timbre preference.
-
-## Related entries
+### Related entries
 
 See also: [[instrument:voice]], [[glossary:timbre]], [[glossary:legato]].
 :::

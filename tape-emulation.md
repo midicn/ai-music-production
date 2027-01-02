@@ -22,18 +22,15 @@ instances:
 sources:
   - Zölzer, Udo，DAFX — Digital Audio Effects（Wiley）— 磁带饱和与抖晃建模章节核对，未引用
   - Sound On Sound, tape emulation explained — 速度、偏磁与高频损失描述核对，未引用
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能在磁带插件里找到驱动量、速度、抖晃与噪声这几组控制，也能在一条拨弦上听出亮边与圆润的差别。不需要先学模拟录音史，但要知道磁带同时改变频响、饱和、抖晃与底噪，四件事方向不同。读完你应该能说明：为什么"磁带等于暖"是过于简单的说法；这四种变化各自来自哪里；以及在镲片、钢琴尾音与贝斯上，靠什么对照判断高频是否被抹掉、低频是否变松、整体是否变窄。
-
 ## 起点：一个问题
 
 磁带常被当作温暖的代名词。它实际同时改变频响、饱和、抖晃与底噪，四件事方向不同，叠加起来才是所谓磁带味。
@@ -72,7 +69,7 @@ source_level: B
 {"src":"assets/images/prod-tape-emulation.svg","alt":"磁带模拟的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Tape Emulation: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一条拨弦或鼓组素材，保留旁通版，并把处理版与旁通版对齐响度。
 2. 先只调驱动量做对照，听谐波比例与峰值变化，确认是胶水还是效果。
@@ -81,15 +78,7 @@ source_level: B
 5. 调噪声电平，让它低于素材本底；若听见一层额外嘶声，说明噪声过高。
 6. 把饱和放在均衡之前，做一次单声道与一次换素材复核，确认宽度与尾音可接受。
 
-## 具体案例
-
-场景一：一条拨弦想更圆润。可核查的做法是轻推驱动量、对齐响度后听亮边是否被抹掉一截；若尾音也变短，说明磁头损失参与了，再决定是否补高频。
-
-场景二：鼓组整体变窄。先检查是否同时调了宽度与磁头损失，退回单一变量；再换另一段素材复核，确认窄化是否来自磁带模拟本身。
-
-场景三：整轨加上磁带后出现音高漂移。降低抖晃深度，逐档听漂移是否可闻；不要靠均衡去掩盖音高问题。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -101,23 +90,12 @@ source_level: B
 
 排查顺序建议为：先对齐响度，再确认驱动量，然后确认速度与抖晃，最后才讨论噪声与均衡。响度没对齐时，任何关于暖与厚的判断都不可靠。
 
-## 练习与验收标准
-
-练习一：在同一条拨弦上做旁通与轻推、重推几版，对齐响度后盲听。验收标准是你能说出亮边、尾音与低频各自怎么变，并指出这些变化来自哪一项控制。
-
-练习二：只改抖晃深度做一次对照。验收标准是你能说明慢变造成音高漂移、快变造成颤音，而不是把两者都叫做"磁带味"。
-
-练习三：只改噪声电平做一次对照。验收标准是你能说出噪声应低于素材本底，并能听出额外嘶声出现的临界点。
-
-完成这三步后，面对新素材你应该先把磁带拆成四组判断，再决定要哪几项。如果第一反应是套一个复古预设，回到排查表从对齐响度重新走一遍。
-
 ## 相关条目
 
 进一步对照：[[instrument:tape-music]]、[[glossary:noise-floor]]、[[glossary:harmonics]]、[[glossary:headroom]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-tape-emulation-en.svg","alt":"磁带模拟的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Tape Emulation: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -169,14 +147,6 @@ Equating tape with warmth ignores the narrowing, slowing and noise it also bring
 5. Set noise below the source floor; if you hear an extra layer of hiss, the noise is too high.
 6. Put saturation before EQ, then check in mono and on a second passage to confirm width and tail are acceptable.
 
-## A concrete case
-
-Case one: a plucked line you want rounder. A checkable approach is to push drive lightly, match loudness and hear whether the bright edge is shaved; if the tail also shortens, head loss is involved and you can decide whether to restore top end.
-
-Case two: a drum kit narrows. Check whether width and head loss were changed together, return to one variable, then verify on another passage to see whether narrowing comes from the tape emulation itself.
-
-Case three: a whole track drifts in pitch after tape. Lower wow depth and listen step by step for the drift; do not use EQ to hide a pitch problem.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -189,7 +159,7 @@ Case three: a whole track drifts in pitch after tape. Lower wow depth and listen
 
 Match loudness first, then drive, then speed and wow, and only then noise and EQ. With unmatched loudness, no judgement about warmth or thickness is reliable.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: from one plucked passage, make bypassed, light and heavy versions and listen blind at matched loudness. You pass when you can say how the edge, tail and lows each changed and name the control behind each.
 
@@ -199,7 +169,7 @@ Exercise three: compare once changing only noise level. You pass when you can sa
 
 With these done, new material should first prompt four separate judgements before you decide which tape elements you want. If your first move is to load a vintage preset, go back to the check table and start from matched loudness.
 
-## Related entries
+### Related entries
 
 See also: [[instrument:tape-music]], [[glossary:noise-floor]], [[glossary:harmonics]], [[glossary:headroom]].
 :::

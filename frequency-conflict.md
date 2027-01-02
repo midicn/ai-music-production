@@ -22,19 +22,16 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, frequency masking and EQ chapters.
   - David Gibson, The Art of Mixing, frequency range ownership.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 频率冲突是混音里最容易被再提升一点毁掉的问题。这一篇把避让讲成一套可核查的顺序：先确认谁在主、谁在抢，再决定改编曲还是改均衡，最后用整段回放验证主次有没有回来。
-
-## 读者前提与学习目标
-
-你需要一段包含至少两件同时发声乐器的工程，最好还有一首响度对齐的参考曲；不需要精确的分析仪读数，但要能在整段回放里分辨某条声部有没有回来。读完应当会做三件事：指出某个频段在同一时刻由谁主导；用静音动作区分编曲问题与音色问题；在次要声部上做一到三 dB 的窄衰减，并说明为什么不是去提升主角。频段数字只是定位线索，不是要填的坑，先把这一点立住，后面的步骤才不会被频谱显示带偏。
 
 ## 问题
 
@@ -52,13 +49,9 @@ source_level: B
 {"src":"assets/images/prod-frequency-conflict.svg","alt":"频率冲突与避让的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Frequency Conflict and Carving: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 把避让写成固定流程。第一步，在整段里找出听不清的那一刻，记下时间点，不要凭印象判断是哪一条。第二步，静音最可疑的声部，若主信息立刻回来，问题在编曲；先试换八度或改节奏，再试挪声像。第三步，编曲改不动时，在次要声部上做一到三 dB 窄衰减，中心频率对着冲突那块，而不是提升主角。第四步，若冲突随音量起伏出现，改用侧链或动态均衡，先设慢触发、小量，再按需要收紧。第五步，每改一步都回到整段，确认主次有没有回来，而不是看频谱有没有变平。第六步，把监听音量降到平时以下再听一次，小音量最容易暴露中频掩蔽。
-
-## 具体案例
-
-用工程里的真实素材可以把三类频段各核一遍。弦乐四重奏的四个声部音区接近，掩蔽关系一听就明白：先静音一条，看主旋律是否从堆叠里浮出来。游戏战斗段层数多，适合找谁在抢同一块中低频：在整段里逐条静音最低的两三条，比较低频是否由紧变松。木管六重奏音色接近，和弦排列稍密就会互相遮盖：把其中一件乐器换低八度或改变进入时间，再听轮廓是否分开。这些素材用来练习定位，不代表你的工程一定有同样的问题；每篇引用的曲目只作为可回放的参照，而不是可直接套用的参数。
 
 ## 听什么
 
@@ -68,7 +61,7 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C3","E3","G3","B3"],"label":"低音区挤在一起","label_en":"A crowded low register","hint":"先听整体厚度，再分辨每个音还剩下多少轮廓","hint_en":"Hear the thickness first, then how much outline each note keeps"}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 下面几种情形是避让时常见的弯路。左列是你听到的现象，中列是被忽略的环节，右列是可执行的动作。
 
@@ -85,10 +78,6 @@ source_level: B
 
 以为每个声部都必须厚，其实很多声部在混音里只需要占据一小块频段就够；以为提升被遮住的频段就能听清，实际提升会同时抬高掩蔽源；以为频谱越平越好，频谱的坑往往是编曲留出的空间，填平反而制造新的冲突。还有一种误会是把同时响当成必须同时响，错开半拍往往比任何均衡都有效。把这些误会逐条放下，避让才会从插件操作回到编曲判断。
 
-## 练习与验收标准
-
-验收看动作，不看说法。第一，能在整段里指出一处冲突发生的确切时间点。第二，能用一次静音让主信息回来，并据此判断问题属于编曲还是音色。第三，能在次要声部上做一到三 dB 的衰减，并解释为什么没有去提升主角。第四，能说出至少一个改编曲优于改均衡的例子。第五，能解释为什么频谱上的坑不必填平。第六，能说明动态避让触发要慢、量要小的理由。六项里独立做到五项，就可以把这套流程用到自己的工程；做不到的回到对应那一节。
-
 ## 相关条目
 
 进一步对照：[[glossary:eq]]、[[glossary:sidechain]]、[[instrument:piano]]、[[period:classical]]。
@@ -100,10 +89,6 @@ Frequency conflicts are the mix problem most easily ruined by one more boost. Th
 ```image
 {"src":"assets/images/prod-frequency-conflict-en.svg","alt":"频率冲突与避让的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Frequency Conflict and Carving: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-You need a session with at least two parts sounding at once, ideally with a loudness-matched reference as well. You do not need precise analyser readings, but you should be able to hear in a full section whether a part has come back. By the end you should be able to say which part owns a band at a given moment; use a mute to tell an arrangement problem from a tone problem; and cut a supporting part by one to three dB while explaining why you did not boost the lead. Frequency numbers are locators, not holes to fill — fix that idea first or the spectrum display will keep leading you astray.
 
 ## The problem
 
@@ -117,13 +102,9 @@ At any moment, each band should have one owner. Judge conflict across a full sec
 
 Change the arrangement first: move an octave, alter the rhythm, shift the pan, so two parts no longer occupy the same band at the same time. Then apply static EQ, cutting one to three dB on the supporting part rather than boosting the lead. For constant overlap, use sidechain or dynamic EQ with a slow trigger and a small amount. Return to the full section after every move. The priority is arrangement before EQ, cutting before boosting, static before dynamic: if an earlier layer solves it, do not go deeper. Dynamic treatment is easy to overdo — keep the amount small so the ducking stays in the background instead of becoming an obvious level swing. After each move, confirm that the hierarchy is back, not that the spectrum looks flatter.
 
-## Executable steps
+## Walkthrough
 
 Make carving a fixed routine. First, find the exact moment in the full section where something becomes unintelligible and note the time; do not trust memory about which part is to blame. Second, mute the most suspect part. If the main information returns, the problem is arrangement — try an octave or a rhythm change, then a pan change. Third, if arrangement cannot move, cut one to three dB on the supporting part with a narrow bell centred on the contested band, rather than boosting the lead. Fourth, if the conflict tracks level changes, use sidechain or dynamic EQ, starting with a slow trigger and a small amount, tightening only as needed. Fifth, return to the full section after every change and check the hierarchy, not the display. Sixth, listen once below your usual monitor level; small speakers expose midrange masking most readily.
-
-## Concrete cases
-
-Real material in the library lets you check all three frequency ranges. A string quartet has four parts in a narrow register, so masking is easy to hear: mute one and see whether the melody lifts out of the stack. A dense game-battle cue has many layers, which is useful for finding who owns the contested low mids: mute the lowest two or three parts in turn and compare whether the bottom tightens. A wind sextet has similar timbres, so a slightly close voicing causes parts to cover one another: drop one instrument an octave or shift its entry, then listen for separate outlines. These references train locating, they do not prove your own session has the same fault, and they are not presets to copy.
 
 ## What to listen for
 
@@ -133,7 +114,7 @@ Hear whether the low end stays tight and the bass remains clear after each kick.
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C3", "E3", "G3", "B3"], "label": "A crowded low register", "label_en": "A crowded low register", "hint": "先听整体厚度，再分辨每个音还剩下多少轮廓", "hint_en": "Hear the thickness first, then how much outline each note keeps"}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 These are common detours when carving. The left column is what you hear, the middle the overlooked link, the right an action you can take.
 
@@ -149,10 +130,6 @@ These are common detours when carving. The left column is what you hear, the mid
 ## Common misconceptions
 
 That every part must sound thick — most parts only need a small slice of spectrum in a mix. That boosting a masked band restores clarity — the boost raises the masking source along with it. That a flat spectrum is the goal — the gaps are often space left by the arrangement, and filling them creates new conflicts. That sounding together means having to sound together — offsetting by half a beat is often more effective than any EQ. Set those aside and carving moves from plug-in operation back to arrangement judgement.
-
-## Practice and acceptance criteria
-
-Judge actions, not claims. One: point to the exact moment a conflict occurs in a full section. Two: use one mute to bring the main information back and decide whether the cause is arrangement or tone. Three: make a one-to-three dB cut on a supporting part and explain why you did not boost the lead. Four: give an example where changing the arrangement beats changing EQ. Five: explain why a spectrum gap does not need filling. Six: explain why dynamic carving needs a slow trigger and a small amount. Manage five of the six independently and the routine is ready for your own sessions; revisit the relevant section for the rest.
 
 ## Related entries
 

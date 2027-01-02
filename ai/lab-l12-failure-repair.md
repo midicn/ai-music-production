@@ -17,15 +17,15 @@ sources:
   - https://github.com/facebookresearch/audiocraft
   - https://huggingface.co/docs/huggingface_hub/guides/cli
   - https://ffmpeg.org/
-updated: "2026-12-17"
+updated: 2027-01-02
 reviewed_on: 2026-12-17
 next_review: 2027-06-15
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 本地 AI 音乐的问题很少只有一种：跑不起来、跑起来没声、有声音但难听、好听但改不了、改完却不能交付。如果每次遇到问题都靠重装或整首重生成，你会把大量时间花在同一个坑里。这一课把常见失败按「症状 → 先查什么 → 最小修复 → 何时放弃」整理成手册。
 
 ## 学习目标
@@ -151,14 +151,13 @@ source_level: B
 
 返回[栏目目录](../lab-index/)；上一课：[第 11 课 · 同题盲测](../lab-l11-blind-model-test/)。
 
-## 先排查速度漂移
+### 先排查速度漂移
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "q q e e q q e e", "bpm": 96, "label": "用于排查的节奏型", "label_en": "Rhythm pattern for troubleshooting", "hint": "浏览器合成示意；生成异常时先用熟悉节奏核对速度、拍点与导出偏移，再改模型参数。", "hint_en": "Browser-synthesised illustration; check tempo, beats and export offset with a familiar rhythm before changing model settings."}
 ```
-
 :::
 
 ::: en
@@ -275,19 +274,6 @@ Prevention (README / pinned version / duration limit):
 - Logs may contain paths, account names, prompts or assets; redact before public help requests.
 - For commercial licence questions, record official terms and dates and consult a professional where needed; this lesson is not legal advice.
 
-## Self-check
-
-- [ ] My `ISSUES.md` records at least one real problem with symptom, minimal repro, fix and verification;
-- [ ] I can distinguish "minimal example also fails" from "only my project fails" and choose direction;
-- [ ] I resolved one VRAM issue by the OOM order, or recorded that this hardware cannot run it and chose an alternative;
-- [ ] I can give first checks and repair paths for silence, truncation, pops, mud, bad timing, bleed and loop seams;
-- [ ] I know which problems should stop repair and switch to inpaint/regenerate/model change/asset removal;
-- [ ] My troubleshooting leaked no keys or private data and used no unknown scripts or weights.
-
-Next, the licence map: separate weights, training data, code, platform terms and output rights layer by layer, and build an auditable project licence file.
-
-Back to [the catalogue](../lab-index/); previous: [Lesson 11 · Same-Brief Blind Test](../lab-l11-blind-model-test/).
-
 ## Check tempo drift first
 
 This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
@@ -295,5 +281,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "q q e e q q e e", "bpm": 96, "label": "用于排查的节奏型", "label_en": "Rhythm pattern for troubleshooting", "hint": "浏览器合成示意；生成异常时先用熟悉节奏核对速度、拍点与导出偏移，再改模型参数。", "hint_en": "Browser-synthesised illustration; check tempo, beats and export offset with a familiar rhythm before changing model settings."}
 ```
-
 :::

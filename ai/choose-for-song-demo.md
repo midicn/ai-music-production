@@ -26,11 +26,12 @@ instances:
 sources:
   - https://docs.acestudio.ai/
   - https://www.ableton.com/en/manual/
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -39,10 +40,6 @@ source_level: B
 ## 适用工作
 
 本页按改一次的成本分活：整曲重生成、段落重编、逐音修改。判断依据是交付文件、可编辑范围与条款状态，不是哪一版听起来更完整；固定播放一条成品无法证明它能否被编曲人接着改。三条 C1 曲目只用于流程对照，不是 AI 模型输出。
-
-## 读者前提与学习目标
-
-前提：你有一份歌词与旋律，能导出分轨或 MIDI，并能说清这版 Demo 给谁听。学完后你应能做到四件事：按听者分路线；区分整曲重生成与小节级重编；检查转 MIDI 后的音符是否真的可改；在公开发布前把条款状态写清。工具表述分三类：官方声明来自厂商文档，编辑实测来自本机小样本，编辑推断会明确标注；版本、价格、许可与隐私按核验日 2026-11-28 核对，不作永久承诺。平台许可不等于著作权，也不等于不侵权。
 
 ## 原理
 
@@ -54,7 +51,7 @@ source_level: B
 {"src":"assets/images/choosing-a-tool.svg","alt":"先定义交付物，再检查控制、文件、权利、成本和隐私，最后才试听音质。","alt_en":"Define the deliverable, then check control, files, rights, cost and privacy before comparing sound quality.","caption":"自绘示意图：任何硬门不满足，先换路线。","caption_en":"Original diagram: change route when any hard gate fails.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 写出这版 Demo 给谁听：朋友、制作人还是短视频，并写明允许改到什么程度。
 2. 按硬门筛路线：交付形态、可编辑范围、文件格式、条款状态、成本、隐私。
@@ -64,20 +61,7 @@ source_level: B
 6. 导出时同时给立体声、分轨与 MIDI，文件名写明速度与调性。
 7. 每轮只改一个变量，保留可回退的版本与条款核验日。
 
-## 具体案例：给制作人的一版 Demo
-
-一首 96 BPM 的歌要给制作人投一版能改调改段的 Demo。先用文本生成出三条草稿，换一个和弦只能整首重生成；改走编曲路线，在 DAW 里写四个段落，副歌换和弦只动两小节。把三条 C1 曲目用于流程对照：第一条比较整曲与编曲的可改性，第二条比较段落返工次数，第三条验证转 MIDI 后的音符能否逐音修改。最终交付立体声、四条分轨与 MIDI，文件名写明 96 BPM 与调性。
-
-| 环节 | 记录值 | 判定 |
-|---|---:|---|
-| 速度 | 96 BPM | 写入文件名 |
-| 段落数 | 4 | 小节级可改 |
-| 副歌改动 | 2 小节 | 不需整曲重生成 |
-| 生成草稿 | 3 条 | 仅作方向参考 |
-| 对照曲目 | 3 条 C1 | 流程对照 |
-| 条款核验日 | 2026-11-28 | 已记录 |
-
-## 失败案例与排查
+## 常见故障定位
 
 - 把生成整曲当编曲稿交给编曲人：对方要从零听写，改走分轨加 MIDI 交付。
 - 合成人声被当成歌手试音带：标注来源，重新走真人录音。
@@ -85,10 +69,6 @@ source_level: B
 - 没核条款就拿生成人声做品牌固定声音：条款状态未明前不发布。
 - 转 MIDI 后音符时值乱：逐音核对并修，不要以为拆轨就等于可编辑。
 - 越改越慢：检查是否在用整曲重生成解决小节问题，换路线而不是继续抽签。
-
-## 练习与验收标准
-
-用同一段歌词做三条 Demo：一条文本生成、一条编曲草稿、一条弹唱录音。交付路线筛选表、对照记录、分轨与 MIDI 文件以及条款状态说明。验收标准是：听者与可改程度写明；六项硬门逐项有结论；编曲版至少有一处小节级修改记录；转 MIDI 后有逐音核对结果；三条 C1 曲目用于流程对照并写明用途；导出含立体声、分轨与 MIDI；不把合成示意当模型输出，也不写永久许可承诺。做到这些，你选的是能改到位的路线，不是一晚上最容易出声的那条。
 
 ## 听一听：合成和弦进行对照
 
@@ -108,10 +88,6 @@ One narrow question settles the route: you have a song and need a demo, so which
 
 This page sorts work by the cost of one revision: whole-song regeneration, section-level rewriting or note-level editing. Evidence is the delivered files, editable range and terms status, not which version sounds most complete; fixed playback of a finished track cannot prove an arranger can take it further. The three C1 tracks serve workflow comparison only, not AI model output.
 
-## Prerequisites and learning goals
-
-You have lyrics and a melody, can export stems or MIDI, and can say who will hear this demo. By the end you should be able to classify work by listener; distinguish whole-song regeneration from bar-level rewriting; check whether transcribed MIDI is genuinely editable; and write down terms status before public release. Tool claims are labelled as official statements from vendor documents, editor measurements from small local tests, or explicitly marked editorial inference. Version, price, licence and privacy were checked on 2026-11-28 and are not permanent promises. Platform permission is neither copyright ownership nor a guarantee of non-infringement.
-
 ## How it works
 
 Four routes, judged on control, deliverable, learning cost and rights exposure. Text-to-song services such as Suno and Udio give the least control: prompts and section tags set style and rough form, never single notes; the deliverable is a stereo master, stems need a further separation pass, learning cost is an afternoon, and commercial scope, credit and training data follow current terms. Generate then rebuild by splitting with Demucs or LALAL.AI and transcribing to MIDI gives medium control over estimated notes, with the generator's terms still applying. The arrangement route, a DAW with MIDI generation and a singing synthesizer such as ACE Studio, gives high control over every note and breath, with MIDI and mixable stems as the deliverable and the highest learning cost. Playing and singing it yourself gives the most control at the cost of performance skill. Background is in [section-by-section generation](../section-by-section-generation/) and [harmony control](../harmony-control/), with vocals in [singing synthesis](../model-ace-studio/).
@@ -122,7 +98,7 @@ Four routes, judged on control, deliverable, learning cost and rights exposure. 
 {"src":"assets/images/choosing-a-tool.svg","alt":"先定义交付物，再检查控制、文件、权利、成本和隐私，最后才试听音质。","alt_en":"Define the deliverable, then check control, files, rights, cost and privacy before comparing sound quality.","caption":"自绘示意图：任何硬门不满足，先换路线。","caption_en":"Original diagram: change route when any hard gate fails.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## Executable steps
+## Walkthrough
 
 1. Write down who hears this demo: a friend, a producer or a short video, plus how far change may go.
 2. Apply hard gates: delivery form, editable range, file format, terms status, cost and privacy.
@@ -145,7 +121,7 @@ A song at 96 BPM needed a demo a producer could transpose and rework. Three gene
 | Comparison tracks | Three C1 | Workflow comparison |
 | Terms check date | 2026-11-28 | Recorded |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - Handing a generated full song to an arranger as a chart: they transcribe from scratch, so deliver stems plus MIDI instead.
 - Synthetic vocals presented as a singer's audition: label the source and return to a real recording.
@@ -154,17 +130,13 @@ A song at 96 BPM needed a demo a producer could transpose and rework. Three gene
 - Transcribed MIDI with erratic note timing: check and repair note by note; separation alone does not mean editability.
 - Revisions getting slower: check whether whole-song regeneration is being used to solve a bar-level problem, and change route.
 
-## Exercise and acceptance criteria
-
-Make three demos from the same lyric: one generated, one arranged, one played and sung. Submit a route table, comparison record, stems and MIDI, plus a terms-status note. Pass when the listener and allowed degree of change are written; all six gates have conclusions; the arranged version records at least one bar-level change; transcribed MIDI has a note-by-note check; three C1 tracks are used for documented workflow comparison; the export includes stereo, stems and MIDI; and no synthesized exercise is presented as model output or as a permanent licence promise. Then you have chosen a route that can actually be revised, not merely the one that makes a sound fastest.
-
 ## Listen: synthesized chord progression comparison
 
 ```audiolab
 {"type":"progression","key":"C4","degrees":["I","V","vi","IV"],"beat":0.9,"label":"Synthesized chord sequence","label_en":"Synthesized chord sequence","hint":"A browser-synthesized exercise, not model output or a processing comparison.","hint_en":"A browser-synthesized exercise, not model output or a processing comparison."}
 ```
 
-## Related entries
+### Related entries
 
 See also: [[glossary:stems]], [[glossary:daw]], [[glossary:tempo]].
 :::

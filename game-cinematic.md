@@ -24,15 +24,15 @@ sources:
   - Marks, Aaron，The Complete Guide to Game Audio（Focal Press）— 过场、循环与状态切换章节。
   - Collins, Karen，Game Sound（MIT Press）— 游戏叙事与音乐功能章节。
   - AES（Audio Engineering Society）关于游戏音频与交互音乐的公开论文 — 过场与可玩段衔接的做法核对。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="游戏过场">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -111,10 +111,6 @@ source_level: B
 
 过场音乐不能依赖玩家一定看完。跳过、加载失败、语言版本不同都会改变时长；只写一个完整版，等于把风险留给引擎。也不要把过场当成预告片：预告片靠三幕与 hit point，过场靠叙事状态与可退出。若音乐在可玩段还在继续，玩家会分不清何时该操作。过场越接近电影，越要提前确认跳过点与混音优先级。
 
-## 读者前提与学习目标
-
-这一篇面向已经做过场景循环、要接过场的人。你不需要电影配乐的全部经验，但要接受一个前提：过场有确定的镜头，却没有确定的观看时长。读完应能和关卡设计确认状态表，写出可进可出的音乐段，并交付可跳过版与完整版共用的起点。目标是音乐在进入可玩段时干净退出，玩家不会分不清何时该操作。
-
 ## 是什么：先划清边界
 
 过场不是电影片段。电影有固定时长，过场没有：玩家可以跳过，平台可能加载延迟，镜头还会被 QTE 或对话选项打断。音乐要写成可进出——开头有清晰进入点，中段有可循环铺垫，结尾有可硬切收束。不要写只有完整听完才成立的长句。边界在于是否依赖玩家看完：只要音乐假定玩家一定听到结尾，它就不适合过场。音频文件按状态命名，引擎才能按事件取用。
@@ -127,7 +123,7 @@ source_level: B
 {"src":"assets/images/prod-game-cinematic.svg","alt":"游戏过场的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Game Cinematics: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 和关卡设计确认状态：过场进入、可跳过、QTE、对话选择、回到可玩。
 2. 为每个状态指定一个音乐段或一个参数，写成状态表交给音频程序。
@@ -136,15 +132,11 @@ source_level: B
 5. 进入可玩段时选择强拍收束或零点五到一秒淡化，不做半空悬置。
 6. 按状态名导出文件，实测跳过与加载延迟两种情形。
 
-## 具体案例
-
-设想一段过场：冷开场的合唱与弦乐在三秒内给出主题，对话段用少换和声的长音让出台词，QTE 处铜管在强拍落点与画面动作对齐，退出时收在下一小节的强拍。合唱进来时弦乐让出中频，主题才浮得出来。若玩家在对话段跳过，引擎切到可跳过版，从同一个起点进入短收束，不留残响。对照《the ritual》里合唱、弦乐与钢琴交替，主题先出现再变形；对照《elegy for the summer of 4096》的合成弦乐与钢琴铺底，适合长镜头情感段。
-
 ## 怎么听出来：逐项核查
 
 听过场音乐按四步走。第一遍听进入点：主题是否在三秒内可辨认，而不是慢慢铺出来。第二遍听对话段：长音是否让出台词，中频有没有被占满。第三遍听落点：QTE 的强拍是否与画面动作对齐。第四遍专门听退出：从过场切到可玩段时，是收在强拍还是短淡化，有没有拖在半空。再单独听可跳过版，确认尾音干净且与完整版起点一致。四步都通过，才算可交付。
 
-## 失败案例与排查
+## 常见故障定位
 
 | 症状 | 可能原因 | 排查与补救 |
 | --- | --- | --- |
@@ -154,17 +146,12 @@ source_level: B
 | 主题认不出来 | 开头进入点不清晰 | 三秒内给出可辨认动机 |
 | 音乐延续到可玩段 | 状态表没交给程序 | 补状态表，按事件取用素材 |
 
-## 练习与验收标准
-
-取一段自制过场，写出状态表、四段音乐与可跳过短版，然后模拟完整观看、中途跳过与加载延迟三种情形。验收标准：主题三秒内可辨认；对话段不抢台词；QTE 落点与画面一致；退出收在强拍或一秒内淡化；可跳过版尾音干净且与完整版同起点。若某项失败，先改状态表与退出点，再加配器。练习测的是交互可靠性，不是配乐华丽程度。
-
 ## 相关条目
 
 进一步对照：[[glossary:cue]]、[[glossary:stems]]、[[glossary:texture]]、[[glossary:sound-design]]。
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Game Cinematics">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -264,19 +251,11 @@ Skipping, failed loading and different language versions all change duration; on
 5. On exit, resolve on a strong beat or fade within half a second to one second; never hang in mid-air.
 6. Export files named by state and test both skipping and loading delays.
 
-## A concrete case
-
-Imagine a cinematic: a choir and strings state the theme within three seconds, a dialogue bed uses few chord changes to stay out of the lines, brass lands on a strong beat at the QTE, and the music closes on the next bar's downbeat. When the choir enters, the strings clear the midrange so the theme can surface. If the player skips during dialogue, the engine switches to the skippable version, entering from the same start into a short close with no tail. Compare the ritual, where choir, strings and piano alternate and the theme appears then transforms; compare elegy for the summer of 4096, whose synthetic strings and piano bed suit a long emotional shot.
-
-```image
-{"src":"assets/images/prod-game-cinematic-en.svg","alt":"游戏过场的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Game Cinematics: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## How to hear it: a checklist
 
 Four passes. Pass one, entry: is the theme recognisable within three seconds rather than slowly emerging. Pass two, dialogue: do long tones stay out of the lines without filling the midrange. Pass three, landing: does the QTE's strong beat align with the action. Pass four, exit: does the move to gameplay resolve on a beat or fade briefly, never hanging. Then hear the skippable version alone, confirming a clean tail and a shared start. Only when all four pass is the piece deliverable.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check and fix |
 | --- | --- | --- |
@@ -286,11 +265,11 @@ Four passes. Pass one, entry: is the theme recognisable within three seconds rat
 | Theme unrecognisable | No clear entry point | State a recognisable motive within three seconds |
 | Music continues into gameplay | State table never reached the programmer | Add the table and fetch assets by event |
 
-## Exercises and acceptance criteria
+### Exercises and acceptance criteria
 
 Take a self-made cinematic, write a state table, four sections and a skippable short version, then simulate full viewing, mid-way skip and loading delay. Acceptance criteria: the theme is recognisable within three seconds; dialogue stays clear; QTE landing matches the picture; the exit resolves on a beat or fades within a second; the skippable tail is clean and shares the full version's start. If any item fails, fix the state table and exit point before adding more scoring. The exercise tests interaction reliability, not orchestral richness.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:cue]], [[glossary:stems]], [[glossary:texture]], [[glossary:sound-design]].
 :::

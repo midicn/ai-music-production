@@ -18,17 +18,17 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/core/qa_audio.py
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/core/lyric_check.py
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/core/review_theme.py
-updated: "2026-12-30"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "阈值与规则来自 music-studio/core/{qa_audio,lyric_check,review_theme}.py 与 batch-01 验收报告（2026-12-30）。"
 reviewed_on: 2026-12-30
 next_review: 2027-06-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 当同一主题出现四个模型版本，你需要一套**不靠嗓门大**的判断方式。工坊的顺序是：先过硬门禁（12 项客观 QA），人声主题再过歌词门禁（100% 行被唱到），最后才看五维代理分做横向参考；**代理分不是人工听感，定稿前必须自己听**。
 
 ```image
@@ -75,7 +75,6 @@ source_level: B
 :::
 
 ::: en
-
 When one theme has four model versions, you need a way to judge **that does not depend on who shouts loudest**. The studio order is: pass hard gates first (12 objective QA checks), then the lyric gate for vocal themes (100% of lines sung), and only then read the five-dimension proxy score for comparison. **The proxy score is not human listening — listen yourself before finalising.**
 
 ```image

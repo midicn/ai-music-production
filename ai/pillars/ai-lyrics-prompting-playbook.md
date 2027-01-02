@@ -33,11 +33,12 @@ sources:
   - "https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline"
   - "https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/core/lyric_check.py"
   - "https://studio.midicn.com/"
-updated: "2027-01-01"
+updated: 2027-01-02
 reviewed_on: "2027-01-01"
 next_review: "2027-07-01"
 freshness: "current"
 source_level: "B"
+content_type: article
 ---
 
 ::: zh
@@ -149,6 +150,11 @@ AI 唱歌的难点是“字要装进旋律里”。写歌词时按下面的顺�
 
 把提示词放进完整流程：读[从主题卡到成片的七步管线](../ai-song-to-mv-pipeline/)；生成后读[AI 混音与质量验收](../ai-music-mixing-qa/)；需要核对模型许可时回到[AI 音乐商用许可总览](../ai-music-commercial-license/)。
 
+### 关联条目
+
+[[glossary:strophic-form]]、[[glossary:meter]]、[[glossary:timbre]]
+:::
+
 ::: en
 “Write me a nice ancient-style song” is a wish, not a prompt. Models execute **specific, non-conflicting, checkable constraints**. This playbook covers theme cards, singable lyrics, a layered prompt template, negative constraints, seeds and same-brief comparison for local AI music.
 
@@ -207,3 +213,4 @@ Sampling randomness, seed, model version, quantisation, steps, CFG and memory st
 ## Next steps
 
 Put prompts into the [seven-step pipeline](../ai-song-to-mv-pipeline/), then review output with [AI mixing and QA](../ai-music-mixing-qa/). Check [commercial licensing](../ai-music-commercial-license/) before release.
+:::

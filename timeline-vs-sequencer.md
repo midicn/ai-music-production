@@ -21,11 +21,12 @@ instances:
 sources:
   - 时间线与音序器的界面差异——依据来自 DAW 文档与音序软件说明。
   - 速度轨、吸附与片段时间基准的用法，对照数字音频工作流惯例整理。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -55,10 +56,6 @@ source_level: B
 
 时间线不只属于影视，音序器也不只属于电子音乐。决定因素是素材有无稳定拍点，以及你要不要跟画面某一帧对齐。
 
-## 读者前提与学习目标：这是什么
-
-读这一节前，你只需要知道一段声音既可以说它从第几秒开始，也可以说它在第几小节第几拍；两种说法都对，只是提问方式不同。你不必先学完某款软件，但要分清标尺单位与素材本身：秒是绝对时间，拍与小节是音乐时间，速度表负责在两者之间换算。学完应能回答三件事：时间线与音序器是什么，为什么任务决定你先看哪一种单位，以及怎么从同一短句判断自己先找的是网格还是时间点。本页提到的两秒、八小节与标尺设置都是起点示例，用来建立第一次选择的尺度；真正的判断要来自你的素材。后面所有判据都围绕三条线：素材有没有稳定拍点，要不要跟画面某一帧对齐，以及切换视图后编辑是否还成立。
-
 ## 为什么这些判据成立
 
 给画面配乐要卡在台词后两秒，做舞曲要让八小节循环严丝合缝；两种任务对时间的提问不同，界面若逼你用另一单位思考，就会多出一层换算。时间线以绝对时间为横轴，片段可以放在任何一秒，因此对白、音效与画面同步是原生动作；音序器以拍和小节为单位，循环、量化与复制片段是原生动作，因此对稳定律动最顺手。现代 DAW 常共用一条时间线，只切换标尺与吸附，区别在习惯而不在品类，所以把两者当成两个软件来学是多余的学习成本。看标尺单位、速度轨与吸附，就能知道当前工程把哪一种时间当主尺：有渐慢、自由速度或同步点时，绝对时间更可靠；节拍稳定的段落用音乐时间更快。循环片段要确认起点落在拍上，否则每次重复都会差一点；速度变化时检查片段是否跟随，否则音乐时间会与绝对时间脱钩。时间线不只属于影视，音序器也不只属于电子音乐；决定因素是素材有无稳定拍点，以及要不要对齐某一帧。
@@ -67,7 +64,7 @@ source_level: B
 {"src":"assets/images/prod-timeline-vs-sequencer.svg","alt":"时间线与音序器的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Timeline and Sequencer: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：怎么听出来
+## 上手操作
 
 1. 先问任务，起点是列出这一段的对齐对象：台词、画面帧，还是八小节循环。
 2. 有渐慢、自由速度或同步点时，起点是把标尺切到绝对时间，再用秒定位事件。
@@ -78,11 +75,7 @@ source_level: B
 7. 把同一短句分别放进两种视图，起点是留意自己先找网格还是时间点，记录哪一种更省事。
 8. 回到本页 audiolab，先听四音材料的循环感，再想它落在时间线的哪一秒；若你能说出哪种任务该用哪种单位，这套判据已经可用。
 
-## 具体案例
-
-示例一，短循环的城堡配乐按小节复制与变奏最顺手：起点是把标尺设为小节，让八小节循环首尾落在拍上，再听接缝是否干净。示例二，自由速度的钢琴奏鸣曲靠绝对时间定位：起点是放弃数小节，直接在秒上找段落起点，再对照速度图的拐点。示例三，十四分钟的协奏曲需要时间线总览：起点是用绝对时间看全曲结构，再切回音乐时间处理局部的循环与复制。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值，两秒与八小节都只是起点示例，结论要来自你自己的编辑体验。
-
-## 失败案例与排查：哪里容易错
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查起点 |
 |---|---|---|
@@ -94,11 +87,7 @@ source_level: B
 | 自由速度段落被量化削平 | 在音乐时间视图里做量化 | 起点是切到绝对时间，保留演奏的伸缩 |
 | 两种视图改出两个版本 | 同一工程里混用主尺没有约定 | 起点是明确当前段落用哪种单位，再统一编辑 |
 
-## 练习与验收标准
-
-练习一：给台词后两秒的事件分别用秒和小节定位。验收：能说明为什么这里绝对时间更直接。练习二：把一段八小节循环分别吸附与不吸附到拍。验收：能听出接缝差别，并说出起点为何要落在拍上。练习三：给一条带渐慢的片段改速度，观察它是否跟随。验收：能判断片段时间基准有没有跟速度轨脱钩。练习四：把同一短句放进两种视图各编辑一次。验收：能指出自己先找网格还是时间点，并为任务选出主尺。四项全过，才说明你能把时间观当成可切换的工具，而不是软件的固有属性。
-
-## 相关条目
+### 相关条目
 
 进一步对照：[[glossary:daw]]、[[glossary:automation]]、[[period:baroque]]。
 :::
@@ -130,19 +119,7 @@ Hear a cue that loops by bars, then a free-tempo piano sonata. The first makes y
 {"type": "instrument", "gm": "String Ensemble 1", "synth": "bowed", "phrase": ["C4", "G4", "E4", "C5"], "label": "One phrase under two views of time", "label_en": "One phrase under two views of time", "hint": "先听循环感，再想它落在时间线的哪里", "hint_en": "Hear the loop first, then place it on a timeline"}
 ```
 
-## Easy to get wrong
-
-Timelines are not only for film, and sequencers are not only for electronic music. What decides is whether the material has a steady pulse, and whether you must align to a frame.
-
-## Prerequisites and learning goals: what this is
-
-Before reading, you only need to know that a sound can be placed at a second or at a bar and beat; both statements are true and only the question differs. You need no complete course in one piece of software, but you must separate the ruler unit from the material: seconds are absolute time, beats and bars are musical time, and the tempo map converts between them. By the end you should answer three questions: what a timeline and a sequencer are, why the task decides which unit you see first, and how a short phrase reveals whether you looked for a grid or a time point. The two seconds, eight bars and ruler settings here are starting examples for learning to choose; the real judgement must come from your material. Every criterion turns on three lines: whether the material has a steady pulse, whether you must align to a frame, and whether editing still holds after switching views.
-
-## Why these criteria hold
-
-A cue must land two seconds after a line; a dance track must loop eight bars without a seam. The two tasks ask different questions about time, and an interface that forces the other unit adds mental arithmetic. A timeline uses absolute time as its horizontal axis, so clips can sit anywhere and dialogue, effects and picture sync become native actions. A sequencer works in beats and bars, where looping, quantising and copying are native, so it suits steady grooves. Modern DAWs often share one timeline and switch only ruler and snap, so the difference is habit rather than product category, and treating them as two kinds of software is needless learning cost. Ruler, tempo track and snap tell you which ruler is primary: absolute time is more reliable with ritardandi, free tempo or sync points; musical time is faster for steady sections. A loop must start on a beat or every repeat drifts slightly; when tempo changes, clips must follow or musical time comes apart from absolute time. Timelines are not only for film and sequencers not only for electronic music; the deciding factors are a steady pulse and the need to hit a frame.
-
-## Executable steps: how to hear it
+## Walkthrough
 
 1. Ask about the task first, starting by listing what this passage must align to: dialogue, a picture frame, or an eight-bar loop.
 2. With ritardandi, free tempo or sync points, start by switching the ruler to absolute time and locating events in seconds.
@@ -153,11 +130,7 @@ A cue must land two seconds after a line; a dance track must loop eight bars wit
 7. Put the same short phrase into both views, starting with which you look for first, the grid or the time point, and note which is less effort.
 8. Return to the audiolab on this page, hear the four-note material loop, then place it on a second marker on the timeline. If you can say which task wants which unit, the criteria are working.
 
-## A concrete case
-
-Case one: the short castle cue is easiest to copy and vary by bar. Start by setting the ruler to bars, land the eight-bar loop on downbeats, and listen for a clean seam. Case two: the free-tempo piano sonata is located by absolute time. Start by giving up bar counting, find section starts in seconds, and compare them with the bends in the tempo map. Case three: the fourteen-minute concerto needs an overview. Start by looking at the whole structure in absolute time, then return to musical time for local loops and copies. All three are in this page's instances and can be re-listened to in the library; no measurement figures beyond what can be heard are given here, and two seconds and eight bars are starting examples only. The conclusion must come from your own editing experience.
-
-## Failure cases and troubleshooting: where it goes wrong
+## Troubleshooting
 
 | Symptom | Likely cause | First check |
 |---|---|---|

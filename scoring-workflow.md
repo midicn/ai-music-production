@@ -21,18 +21,15 @@ instances:
 sources:
   - Davis, Richard，Complete Guide to Film Scoring（Berklee Press）— 从 spotting 到录音的流程核对，未引用
   - Kalinak, Kathryn，Film Music — A Very Short Introduction（Oxford University Press）— 配乐制作环节核对，未引用
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能读一份剧本或分镜，知道时码是什么，也在 DAW 里把音乐对齐过画面。不需要先做过大片，但要先接受一个前提：配乐看起来是作曲，实际更像一条生产线，每一步都有交付物。读完你应该能说清读本、spotting、写 cue、做 mockup、录音与混录各自解决什么问题、为什么一条 cue 只解决一个问题、为什么长度跟着画面而不是乐段，并能用可核查的判断确定一条 cue 是否完成。你还要知道，这里的八小节钢琴短句只演示进入与收住，不能代替实际试映中的修改。
-
 ## 问题
 
 导演不会等你慢慢找灵感。片子锁剪之后，配乐要在固定窗口内完成，还要通过试映修改。没有流程，改动会层层返工，最后连主题都被改散。
@@ -71,7 +68,7 @@ source_level: B
 {"src":"assets/images/prod-scoring-workflow.svg","alt":"配乐工作流程的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for The Scoring Workflow: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 读本并标出故事的情绪线与关键场景，和导演过一遍 spotting，列出需要音乐与需要安静的位置。
 2. 把每个 spot 写成一条 cue，注明起止时码、情绪、配器与参考，每条只解决一个问题。
@@ -80,15 +77,7 @@ source_level: B
 5. 混录时把音乐压到对白之下，检查进入与退出是否自然，再交付分轨与不同版本。
 6. 每次修改都记录改了进入点、长度还是音符，把结论限定在本项目，不推广为通用规则。
 
-## 具体案例
-
-场景一：导演说某段音乐进得太早。先查 cue 表上的起始时码与画面事件是否对齐，再听进入点是否抢在画面之前；改进入点而不是改音符，并保存一个新版本。
-
-场景二：试映后要求把一条 cue 缩短两小节。先看原 cue 的退出是否落在乐句中间，再把收束移到新的终点；若备用段落里有更短的收法，优先取用。
-
-场景三：mockup 通过但录音后平衡全变。真乐器的动态与音色改变了声部关系，回到混录阶段重新安排平衡，不要急着改谱；把这一版与 demo 逐段对照，找出变化最大的段落。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -101,23 +90,12 @@ source_level: B
 
 排查顺序是：先确认进入点与长度，再看一条 cue 是否只解决一个问题，然后才讨论音符与配器。进入点错了，改音符不会让音乐更贴合画面。
 
-## 练习与验收标准
-
-练习一：给一段短片做 spotting 表，列出至少三条 cue 的起止时码、情绪与配器。验收标准是每条 cue 只写一件事，且安静的位置也被明确标出。
-
-练习二：写一条八小节短 cue，分别用完整收束与提前两小节收住两个版本。验收标准是你能说明导演改长度时该改退出点而不是音符，并让两版都自然进出。
-
-练习三：把一条 mockup 与录音后的版本逐段对照，记录平衡变化最大的段落。验收标准是你能说明 demo 不等于完成品，并指出混录阶段具体改了什么。
-
-完成这三步后，面对一次配乐任务你应该先读本与 spotting、再写 cue、最后才进棚。如果第一反应是先写一段好听的旋律，回到排查表从进入点那一行重新开始。
-
 ## 相关条目
 
 进一步对照：[[glossary:cue]]、[[glossary:score]]、[[glossary:daw]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-scoring-workflow-en.svg","alt":"配乐工作流程的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for The Scoring Workflow: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -169,14 +147,6 @@ Treating process as a constraint usually comes from seeing each stage as extra p
 5. Mix under dialogue, checking that entrances and exits feel natural, then deliver stems and alternates.
 6. Record whether each revision changed entrance, length or notes, and limit conclusions to this project rather than generalising.
 
-## A concrete case
-
-Case one: the director says a passage comes in too early. Check the cue's start timecode against the picture event and listen for music arriving before the image; move the entrance and save a new version rather than editing notes.
-
-Case two: a test screening asks for a cue two bars shorter. See whether the original exit falls in the middle of a phrase, move the cadence to the new end, and prefer a shorter alternate if one exists.
-
-Case three: a mockup passes but the recorded balance changes completely. Real instruments altered dynamics and tone, so return to mixing rather than rewriting; compare with the demo section by section and find the largest changes.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -190,7 +160,7 @@ Case three: a mockup passes but the recorded balance changes completely. Real in
 
 Check entrance and length first, then whether a cue solves one problem, and only then notes and orchestration. When the entrance is wrong, changing notes does not bring music closer to picture.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: spot a short sequence and list at least three cues with start and end timecode, mood and instrumentation. You pass when each cue states one task and the silent positions are marked explicitly.
 
@@ -200,7 +170,7 @@ Exercise three: compare a mockup with the recorded version section by section an
 
 With these done, a scoring task should first prompt reading and spotting, then cue writing, and only then the studio. If your first move is to write a nice melody, return to the check table and start at the entrance row.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:cue]], [[glossary:score]], [[glossary:daw]].
 :::

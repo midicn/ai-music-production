@@ -14,13 +14,14 @@ order: 11
 links: ["[[glossary:music-copyright]]", "[[glossary:public-domain]]", "[[glossary:master-rights]]"]
 instances: []
 sources: ["https://elevenlabs.io/use-policy", "https://suno.com/privacy/"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页讨论制作路线的决策框架，需要依据项目控制要求、授权与隐私证据、运行时验收和原始资料判断；生成一段音乐不能证明素材可上传、输出可商用或来源可核验。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -104,7 +105,7 @@ source_level: C
 
 任何答案停在“不知道”，就先补证据或换路线。不用 AI 不是失败，而是承认不同工具掌握不同控制面。把精确交给 MIDI，把现场交给经过测试的系统，把表达交给有权决定的人，把生成留给真正能节省返工的环节。
 
-## 相关条目
+### 相关条目
 
 进一步对照：[[glossary:music-copyright]]、[[glossary:public-domain]]、[[glossary:master-rights]]。
 :::
@@ -174,21 +175,6 @@ Provenance credentials document process but do not prove ownership or accuracy. 
 **Recording.** When a client wants a modifiable performance that can be supplemented, not an accidentally pleasing stereo take, record the rhythm section and lead parts first. Preserve stems, the session and original files. Use AI for auxiliary texture only when rights and the facts of the performance remain intact. If the contract forbids generation, do not use it anywhere in that route.
 
 **Live performance.** When lighting, visuals and music share trigger signals, stability and takeover come first. Rendered tracks, hardware samplers and local plug-ins are easier to test; a generation system belongs only in a fully rehearsed auxiliary layer. Prepare an offline backup and a silent or human fallback. Do not make the audience carry the network success rate.
-
-## Self-check: answer before generating
-
-- [ ] Are the deliverable, duration, formats, stems and non-negotiable events written down?
-- [ ] Does every hard requirement have an executable acceptance test rather than “sounds better”?
-- [ ] Is the rights basis complete for the input, voice, output and intended use?
-- [ ] Where will data be uploaded, how long is it retained and who can access it?
-- [ ] Has the real-time scenario been tested for disconnection, timeout and long runs?
-- [ ] Do human-performance promises, competition rules or client terms require a person?
-- [ ] Is manual work faster in total hours, and what is the rework limit?
-- [ ] Can facts, quotations and attributions be traced to original sources?
-- [ ] Which tool takes over on failure, who operates it and where is the backup asset?
-- [ ] Are the use scope, disclosure method and terms check date recorded?
-
-If any answer is “we do not know,” gather evidence or change routes. Not using AI is not a failure; it recognises that different tools provide different control. Leave precision to MIDI, live operation to a tested system, expression to the people entitled to decide, and generation to the places where it genuinely reduces rework.
 
 ## Related entries
 

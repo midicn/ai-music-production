@@ -17,17 +17,17 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/site-data/licenses.json
   - https://huggingface.co/MiniMaxAI/MiniMax-Music3
-updated: "2026-12-30"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "许可条件来自 licenses.json 中 MiniMax-Music3 LICENSE 快照；评分与耗时来自 batch-01/summary.json 与 library.json（2026-12-30）。"
 reviewed_on: 2026-12-30
 next_review: 2027-06-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 **MiniMax Music 3** 是 batch-01 里“听感代理分”第一梯队的模型：10 首人声与器乐主题平均 44.0 分，拿到 6 个主题的公开首选，比 ACE-Step 1.5 XL Turbo 多两个。但它也是最慢、许可条件最多的一个——生成一首要约 108 秒，商用前必须逐条核对门槛与署名。
 
 ```image
@@ -78,11 +78,9 @@ MiniMax Music 3 使用 MiniMax-Music3 Community License，属于“允许免费�
 **不适合**：需要几分钟内批量试几十个主题的探索阶段；不能展示指定署名的发布场景；年营收超过 2000 万美元又未取得书面授权的商业项目。
 
 对照阅读：[ACE-Step 1.5 XL Turbo](../model-ace-step-1-5-xl-turbo/)，或到 [许可与使用](../../license-and-use/) 看四模型并排条款。
-
 :::
 
 ::: en
-
 **MiniMax Music 3** is one of the highest-scoring models in batch-01 by acoustic proxy: ten vocal and instrumental tracks averaged 44.0 and it earned the public best-pick on six themes, two more than ACE-Step 1.5 XL Turbo. It is also the slowest and the most conditional on licensing — about 108 seconds per track, and commercial use requires checking attribution and revenue thresholds first.
 
 ```image
@@ -133,5 +131,4 @@ A 0.4 mean-score gap does not mean “clearly better”; differences are theme-s
 **Less suitable** for rapid exploration of dozens of themes, releases that cannot show the required attribution, or projects over the revenue threshold without written permission.
 
 Read [ACE-Step 1.5 XL Turbo](../model-ace-step-1-5-xl-turbo/) next, or compare all four in [licence and use](../../license-and-use/).
-
 :::

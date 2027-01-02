@@ -22,20 +22,17 @@ instances: []
 sources:
   - https://platform.minimax.io/docs/guides/models-intro
   - https://www.minimax.io/blog/minimax-music-3-0-next-generation-open-weights-production-ready-versatile-music-model
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页介绍MiniMax音乐服务，需要核对模型版本、API账户开放范围与部署路线；普通MIDI不是服务输出，也不能证明当前接口可向新用户开放或实际生成规格。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-前提：你能读官方模型页与服务条款，手上有一份有权使用的歌词和项目需求单；不需要已开通付费 API。学完后你应该能分清存量付费 API、MiniMax Audio 与开放权重 Music 3 三条路线，为每条记录版本、入口与导出规格，并用一次短样验收判断哪条适合当前任务。本页把官方声明、编辑实测与编辑推断分开写：版本与开放范围来自官方页面，验收步骤是可复算的操作，选型结论是推断，均按核验日 2026-11-29 记录，不作永久承诺。
-
 ## 先确认能用哪条路线
 
 官方模型页注明：自 2026 年 8 月 20 日起，音乐和歌词的付费 API 不再向新用户开放；已有付费用户可继续使用，所列免费音乐 API 停用。这是官方声明，新用户应先核对 MiniMax Audio 或开源 Music 3 路线，不能把 API 当作默认可用入口。
@@ -48,7 +45,7 @@ source_level: B
 
 三个入口不共用一张功能表。某个接口接受参考音频，不代表另一个入口也接受；网页能导出的文件，也不能直接推定为 API 返回内容。档案读法可参照[模型卡怎么读](../model-cards/)。
 
-## 可执行步骤
+## 上手操作
 
 1. 写需求单：用途、时长、段落、语言、交付格式与验收人，参见[配乐时间表](../music-brief-template/)。
 2. 选路线：按账号权限在三条中选一条，记录入口名称与核验日期。
@@ -64,19 +61,7 @@ source_level: B
 {"src":"assets/images/model-family-tree.svg","alt":"云端闭源、开放权重和本地部署三条路线按输入、控制、交付、成本、隐私和适用场景并列比较，底部提示易变事实须核验。","alt_en":"Closed cloud, open-weight and local routes are compared across input, control, delivery, cost, privacy and fit, with a reminder to verify volatile facts.","caption":"自绘示意图：选型先分路线，再比模型名字。","caption_en":"Original diagram: choose a route before comparing model names.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例：一次短样验收
-
-一段三十秒中文流行短样，歌词为中文。先确认账号仍属存量付费 API，记录端点与模型标识；生成后逐句核对，发现第二段进拍晚一拍、一句尾音被截断，于是保留原始返回，改为在 DAW 里裁切而不是重跑。核对分轨时发现当前入口只返回立体声，便把分轨交付标为不满足，退回需求单改范围。
-
-| 检查项 | 记录值 | 判定 |
-|---|---|---|
-| 账号权限 | 存量付费 API 仍可用 | 成立 |
-| 模型标识 | 按实际返回记录 | 成立 |
-| 歌词 | 逐句无漏字 | 成立 |
-| 段落进入 | 第二段晚一拍 | 需修 |
-| 分轨 | 仅立体声 | 不满足 |
-
-## 失败案例与排查
+## 常见故障定位
 
 - 新用户默认 API 可用：按官方声明改查 MiniMax Audio 或 Music 3，不沿用旧教程。
 - 把网页导出当 API 返回：分别检查两个入口的文件属性与参数。
@@ -85,20 +70,12 @@ source_level: B
 - 权利状态不清：在线服务条款与开放权重许可分别核对；账号能生成，不等于输入和输出用途都已获许可。
 - 把条款写成永久承诺：版本、价格、许可与隐私都写核验日，不写成长期不变。
 
-## 练习与验收标准
-
-用一段有权使用的歌词，在上述三条路线中选一条做一次短样验收，交付需求单、参数记录、逐句核对表与文件属性表。验收标准是：路线与账号权限对应；写明实际模型标识与核验日；逐句问题有时间点；分轨或 MIDI 逐文件核验；原始返回与交付文件分开归档；权利与隐私按当前条款记录，不写永久承诺。做到这些，你比较的才是当前可用入口，而不是旧教程里的默认假设。
-
 ## 相关条目
 
 进一步对照：[[glossary:stems]]、[[glossary:tempo]]、[[instrument:polysynth]]。
 :::
 
 ::: en
-## Prerequisites and learning goals
-
-You can read the official model page and service terms, and you have lyrics you are allowed to use plus a project brief; paid API access is not required. By the end you should be able to tell apart three routes, the existing paid API, MiniMax Audio and open-weight Music 3, record version, entry point and export spec for each, and run one short-sample acceptance to decide which fits the task. Official claims, editorial tests and editorial inferences are written separately: versions and availability come from official pages, the acceptance steps are reproducible operations, and the selection conclusion is an inference. All are dated 2026-11-03 and are not permanent commitments.
-
 ## Establish which route is available
 
 The official models page states that from August 20, 2026, paid Music Generation and Lyrics Generation APIs are no longer offered to new users. Existing paying users can continue, while the listed free music APIs are discontinued. This is an official claim: new users should check MiniMax Audio or the open-weight Music 3 route instead of assuming API access.
@@ -111,7 +88,7 @@ The official models page states that from August 20, 2026, paid Music Generation
 
 Do not share one capability table across all three routes. An audio-reference input on one endpoint does not establish that another entry accepts it, and browser exports do not define API responses. Use [how to read a model card](../model-cards/) as a reference for profiles.
 
-## Executable steps
+## Walkthrough
 
 1. Write the brief: purpose, duration, sections, language, delivery format and acceptance owner; see the [music brief](../music-brief-template/).
 2. Pick a route: choose one of the three by account eligibility and record the entry name and verification date.
@@ -139,7 +116,7 @@ A thirty-second Chinese pop sample uses Chinese lyrics. First confirm the accoun
 | Section entry | Second section one beat late | Needs repair |
 | Stems | Stereo only | Unmet |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - New users assume the API is available: follow the official statement and check MiniMax Audio or Music 3 instead of reusing old tutorials.
 - Browser exports mistaken for API responses: check file properties and parameters at the two entries separately.
@@ -148,11 +125,7 @@ A thirty-second Chinese pop sample uses Chinese lyrics. First confirm the accoun
 - Rights status unclear: check online service terms separately from open-weight licences; account access alone does not clear input material or every intended use.
 - Terms written as permanent promises: date version, price, licence and privacy records, and do not present them as fixed forever.
 
-## Exercise and acceptance criteria
-
-Using lyrics you are allowed to use, run one short-sample acceptance on one of the three routes. Submit the brief, parameter record, line-by-line check and file properties. Pass when the route matches account eligibility; the actual model identifier and verification date are written down; each line problem has a time point; stems or MIDI are checked file by file; original responses and delivery files are archived separately; and rights and privacy follow current terms with no permanent promises. Then you are comparing the entry actually available today, not the default assumption in an old tutorial.
-
-## Related entries
+### Related entries
 
 See also: [[glossary:stems]], [[glossary:tempo]], [[instrument:polysynth]].
 :::

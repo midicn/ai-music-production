@@ -42,13 +42,14 @@ sources:
   - https://www.versely.studio/blog/best-ai-music-api-2026
   - https://whizi.io/resources/suno-pricing/
   - https://ai.google.dev/gemini-api/docs/pricing
-updated: "2026-12-30"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页先按 2026-12-30 复核的许可条款给 8 类公开测试来源分级（可署名二次发布 / 仅有限引用 / 仅原站链接 / 厂商自报），再用可公开复用的 Music Arena CC BY 4.0 数据、WildSongBench 有限摘录、GroovaScore 定性摘要、官方价格与本机实测做 10 模型 × 8 维能力矩阵；成本折算用本机 2026-12-28 三引擎 30 首实测的首版通过率（11/30）作示例，并明示样本很小。"
 reviewed_on: 2026-12-30
 next_review: 2027-06-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

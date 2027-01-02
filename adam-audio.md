@@ -29,21 +29,18 @@ sources:
   - 厂商公开的高音结构、系列划分与背面调节说明；官方页面是主要依据。
   - 近场监听距离与高频判断的关系——依据来自监听惯例。
 tool_verified: 2026-10-30
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 ## 能替你做完什么
 
 听清二到五千赫兹的细节，做去齿音与亮度决定时不靠猜。在十几平米的房间里做流行与电子混音，层次能分开。用背面的房间调节压掉桌面与靠墙带来的多余低频。长时间编曲时听到更多高频信息，编配不容易糊。与小尺寸低音音箱搭配，补上电子素材的下潜。
-
-## 读者前提与学习目标
-
-开始前只需要分清三件事：音箱的取向、房间的响应、你自己的听音记忆。明亮与准确不是同义词，本节所有距离、增益与电平数字都是起点和示例，用来建立尺度感，不是固定设置。读完应做到四件事：把高音轴对准耳朵并说清为什么；用一首参照曲把亮度校准到可重复；用背面调节逐项做一次前后对比；在另一个系统上复核一次判断。你不需要先学完声学，只要知道低频受房间影响、高频细节容易被听成更多信息就够。
 
 ## 它怎么工作
 
@@ -63,7 +60,7 @@ source_level: B
 {"src":"assets/images/prod-adam-audio.svg","alt":"ADAM Audio 监听的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for ADAM Audio Monitors: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 把两只音箱放成近似等边三角形，高音轴对准耳朵高度，先只摆位不加处理。
 2. 用一首熟悉的参照曲设一个可重复的听音电平，之后每次都在同一电平比较。
@@ -78,11 +75,7 @@ source_level: B
 
 Genelec 的取向更中性，适合长时间判断；Focal 在中频的呈现不同，值得对比；预算有限，Yamaha HS 能用更低的价格得到可信的中频。搭配一只测试话筒、基本的吸音与一首熟悉的参照曲，能把它的亮度用在正确的地方。
 
-## 具体案例
-
-拿 oga-000003 做第一组对照：这段游戏配乐式的电子编曲高频层次多，适合检验气动高音能否把层次分开，也最容易听出它有没有过亮。第二组用 groove-000009，一〇二拍的灵魂乐鼓组，底鼓与贝斯的衔接要在近场上听得准，关掉背面低频调节再打开，比较衔接有没有被抬高。第三组用 musicnet-000000 的无伴奏小提琴，弓毛与琴腔的高频细节密集，是判断刺与清楚之间那条线的最直接材料。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值，也不替你声称哪一组调节一定正确。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -101,23 +94,12 @@ Genelec 的取向更中性，适合长时间判断；Focal 在中频的呈现不
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["E4","B4","E5","G#5","B5","G#5","E5","B4"],"label":"弦乐的高频层次","label_en":"High strings in layers","hint":"听高把位的细节是否清楚，也要听它有没有刺","hint_en":"Listen for clear detail in the upper register, and for whether it turns harsh"}
 ```
-## 练习与验收标准
-
-练习一：用 musicnet-000000 找到刺与清楚的分界，写出你认定的起点设置。验收标准是能用文字描述高把位细节何时开始变刺，而不是只写档位数字。
-
-练习二：在 groove-000009 上做一次背面低频调节的前后切换，保持电平一致。验收标准是能说明变化来自摆位还是来自调节，并说清底鼓与贝斯是否更连贯。
-
-练习三：用 oga-000003 把三层高频分开听一遍，再到耳机上复核。验收标准是能指出哪一层在音箱上清楚、在耳机上变糊。
-
-练习四：为一版自己的混音写一份跨系统复核清单，列出参照曲、电平与房间位置。验收标准是另一人照清单能重复出同样的判断。
-
 ## 相关条目
 
 进一步对照：[[glossary:nearfield-monitor]]、[[glossary:reference-track]]、[[glossary:room-treatment]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-adam-audio-en.svg","alt":"ADAM Audio 监听的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for ADAM Audio Monitors: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -125,10 +107,6 @@ Genelec 的取向更中性，适合长时间判断；Focal 在中频的呈现不
 ## What it finishes for you
 
 Hear what happens between two and five kilohertz so de-essing and brightness calls stop being guesses. Mix pop and electronic music in a small room with the layers still separated. Use the rear controls to pull down excess low end from a desk or a nearby wall. Keep arrangements from turning to mush over long writing sessions because more high-frequency information is audible. Add a small subwoofer for the bottom octave that electronic material needs.
-
-## Prerequisites and learning goals
-
-Before starting, separate three things: the voicing of the monitor, the response of the room, and your own listening memory. Bright and accurate are not synonyms. All distances, gains and levels here are starting points and examples for scale, not fixed settings. By the end you should be able to do four things: aim the tweeter axis at your ears and say why; calibrate brightness against one familiar reference so it is repeatable; A/B each rear adjustment in turn; and re-check a judgement on another system. You do not need acoustics first; knowing that bass belongs to the room and that high-frequency detail can be mistaken for more information is enough.
 
 ## How it works
 
@@ -143,7 +121,7 @@ The folded ribbon tweeter pleats its diaphragm like an accordion, moving more ai
 - Sit too close and the two tweeter axes never meet, so the image drifts.
 - The voicing is opinionated. Moving to another system may need a second balancing pass.
 
-## Executable steps
+## Walkthrough
 
 1. Set the two monitors in a near-equilateral triangle with the tweeter axis at ear height, before any processing.
 2. Set a repeatable listening level with one familiar reference and keep every later comparison at that level.
@@ -158,11 +136,7 @@ The folded ribbon tweeter pleats its diaphragm like an accordion, moving more ai
 
 Genelec is more neutral for long judgement calls; Focal presents the midrange differently and is worth comparing; on a budget the Yamaha HS range buys honest mids for less. A measurement microphone, basic absorption and one familiar reference track put the brightness to good use.
 
-## A concrete case
-
-Use oga-000003 for the first comparison: this game-score-like electronic arrangement is dense in the high register, so it shows whether the folded ribbon separates layers and whether it turns sharp. Next, groove-000009, a 102 BPM soul drum groove where the join between kick and bass must be right in the near field; switch the rear low control off and on and hear whether that join is lifted. Third, the unaccompanied violin of musicnet-000000 carries dense bow and body detail, the most direct material for finding the line between sharp and clear. All three are listed in this page's instances and can be re-listened to in the library; no measurement figures beyond what can be heard are given, and this entry does not claim that any one setting is universally correct.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -191,7 +165,7 @@ Exercise three: listen to the three high layers of oga-000003, then re-check on 
 
 Exercise four: write a cross-system check list for one of your mixes with reference, level and room position. The acceptance criterion is that another person can reproduce the same judgement from your list.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:nearfield-monitor]], [[glossary:reference-track]], [[glossary:room-treatment]].
 :::

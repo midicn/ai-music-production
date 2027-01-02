@@ -15,15 +15,15 @@ links: []
 sources:
   - https://ai.midicn.com/project-first-verified-track/
   - https://ai.midicn.com/blind-listening-tests/
-updated: "2026-12-12"
+updated: 2027-01-02
 reviewed_on: 2026-12-12
 next_review: 2027-06-10
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 欢迎来到阶段一的实战课。前三课你学了路线、选型和模型，这一课把它们**用起来**：独立完成从需求到第一版可交付曲的全流程。这课的核心词是「**可验证**」——第一段曲的价值不在惊艳，而在于你能说清它怎么来的、能不能改、权利干不干净。
 
 ## 这节课你将学到
@@ -91,12 +91,9 @@ source_level: B
 ## 课程导航
 
 [← 上一课：第 3 课 · 主流模型巡礼](../course-l03-model-families/) · [📋 课程目录](../course-index/) · [下一课：第 5 课 · 提示词解剖 →](../course-l05-prompt-layers/)
-
-
 :::
 
 ::: en
-
 Welcome to the stage-one practice lesson. In the first three lessons you learned routes, selection and models; this lesson puts them to **use**: independently complete the full flow from a brief to your first deliverable. The core word here is "**verifiable**" — the value of a first track is not in being stunning, but in your being able to explain how it was made, whether it can be changed, and whether its rights are clean.
 
 ## What you will learn in this lesson
@@ -164,6 +161,4 @@ You pass if you can do four things: ① state the order of the five stages; ② 
 ## Course navigation
 
 [← Previous: Lesson 3 · Mainstream Model Tour](../course-l03-model-families/) · [📋 Catalogue](../course-index/) · [Next: Lesson 5 · Prompt Anatomy →](../course-l05-prompt-layers/)
-
-
 :::

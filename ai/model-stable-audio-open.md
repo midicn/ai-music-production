@@ -20,13 +20,14 @@ model_verified: "2026-11-28"
 links: ["[[glossary:sampler]]", "[[instrument:polysynth]]", "[[glossary:sample-rate]]"]
 instances: []
 sources: ["https://huggingface.co/stabilityai/stable-audio-open-1.0", "https://huggingface.co/stabilityai/stable-audio-open-1.0/blob/main/LICENSE.md", "https://stability.ai/news-updates/introducing-stable-audio-open", "https://stability.ai/news-updates/stable-audio-open-research-paper", "https://stability.ai/license", "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models", "https://docs.stability.ai/stable-audio.md", "https://github.com/Stability-AI/stable-audio-tools", "Stability AI 官方资料于 2026-11-28 核对；未执行本地推理，练习为复现协议而非实测报告。"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页介绍 Stable Audio Open 1.0 权重，需要核对模型卡、许可与本地推理条件；普通 MIDI 不是该模型输出，不能验证时长、音质或商用权限。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

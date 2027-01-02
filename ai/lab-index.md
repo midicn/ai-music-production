@@ -16,15 +16,15 @@ sources:
   - https://github.com/facebookresearch/audiocraft
   - https://huggingface.co/stabilityai/stable-audio-open-1.0
   - https://github.com/facebookresearch/demucs
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 **AI 音乐实验室**是 AI 分站的实战主打栏目。它不急着教你更多名词，而是带你从一台自己的电脑开始，完整走通这条链路：**装好本地环境 → 跑通第一个模型 → 用同一套流程做出作品 → 对比不同模型的差异 → 判断商业或非商业使用边界 → 把成品交付出去**。
 
 如果你还没有学过 AI 做音乐的基础地图，建议先读[《AI 音乐课 · 从零起步》](../course-index/)；本栏目是它的进阶实战篇，默认你愿意动手操作电脑，但不要求你会编程或乐理。
@@ -103,17 +103,15 @@ source_level: B
 - **不伪造来源与实测结果**：每课来源、许可证和测试环境可复查；没跑通的结果不写成“已跑通”。
 - **不使用未授权素材**：音频、截图、歌词、声音克隆与模型权重都要有明确来源和许可记录；课程中的授权说明不替代法律意见。
 
-
 > 所属路径：[全站学习路径中心 · 8 条跨站路线](https://midicn.com/learning-paths/)
 
 ## 实验室统一拍点
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "q q q q", "bpm": 84, "label": "实验室统一拍点", "label_en": "Shared lab pulse", "hint": "浏览器合成示意；做任何生成或编辑实验前，先用稳定拍点对齐时间轴。", "hint_en": "Browser-synthesised illustration; align the timeline to a steady pulse before any experiment."}
 ```
-
 :::
 
 ::: en
@@ -196,7 +194,6 @@ The following VRAM tiers are **planning guidance**, not a guarantee for every mo
 - **No invented sources or test results**: every lesson's sources, licences and test environment are auditable; a result that did not run is never written as "tested".
 - **No unauthorised assets**: audio, screenshots, lyrics, voice cloning and model weights must have clear provenance and licence notes. Licence notes here are not legal advice.
 
-
 > Part of: [Cross-site Learning Paths](https://midicn.com/en/learning-paths/)
 
 ## A shared pulse for the labs
@@ -206,5 +203,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "q q q q", "bpm": 84, "label": "实验室统一拍点", "label_en": "Shared lab pulse", "hint": "浏览器合成示意；做任何生成或编辑实验前，先用稳定拍点对齐时间轴。", "hint_en": "Browser-synthesised illustration; align the timeline to a steady pulse before any experiment."}
 ```
-
 :::

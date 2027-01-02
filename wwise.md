@@ -31,11 +31,12 @@ tool_platforms: [macOS, Windows]
 tool_price: 按量
 tool_jobs: [游戏音频, 交互音乐, 声音设计, 实现]
 tool_verified: 2026-10-30
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -65,15 +66,7 @@ FMOD 在中小项目上更快，学习曲线更短；Unity 内置音频与 MetaS
 
 先学 Event 与容器、State 与 Switch 与 RTPC 的区别、Profiler 真机连接。读这里的游戏音频导论、交互音乐与自适应音频、游戏循环与交互层，用一个两层循环走完导入到真机。
 
-## 读者前提与学习目标
-
-读前你需要能在 DAW 里做完素材与循环点，也知道 stinger 与状态切换大致指什么；不熟悉时先读这里的游戏音频导论与游戏循环两篇。学完这篇，你应该能回答：什么项目值得上 Wwise、什么时候 FMOD 或引擎内置音频就够；怎么把一个两层循环从导入走到真机验证；以及 DAW 与中间件之间那条分工线为什么不能省。文中数值都是起点或示例。
-
-```image
-{"src":"assets/images/prod-wwise.svg","alt":"Wwise（游戏音频中间件）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Wwise: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
-## 可执行步骤
+## 上手操作
 
 1. 先在 DAW 里做完素材、循环点与初始混音，别把作曲搬进中间件。
 2. 和程序员约定 Event 命名与调用接口，避免后期对不上号。
@@ -82,10 +75,6 @@ FMOD 在中小项目上更快，学习曲线更短；Unity 内置音频与 MetaS
 5. 脚步声接材质 Switch 与随机容器；对白设优先级与并发上限。
 6. 锁死 Wwise 与引擎插件版本，改动一方就做一轮回归。
 7. 把 Profiler 连到真机，查爆音、声部超限与 CPU 峰值。
-
-## 具体案例
-
-用 oga-000004（分层战斗曲，节奏密度高）对照状态切换与循环点，先确认切换不打断节拍。用 oga-000009（短循环的海滩环境曲）试探索状态的淡入淡出，听两层之间是否自然。用 oga-000011（Boss 战音乐，段落清楚）试分段与转场，把段落切成可触发的段。用 oga-000053（不到两秒的 fanfare）做奖励提示与 stinger。用 oga-000045（两分多钟的管弦片段）试把叙事段落切成可触发的小节。五首都在实例清单里，可逐条回放复核。
 
 ## 怎么听出来：参数与听感的对应
 
@@ -97,7 +86,7 @@ FMOD 在中小项目上更快，学习曲线更短；Unity 内置音频与 MetaS
 | 对白并发上限降低 | 角色不抢话 | 让三人同时说话 |
 | Profiler 查声部 | 不再爆音 | 看峰值与上限 |
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -107,10 +96,6 @@ FMOD 在中小项目上更快，学习曲线更短；Unity 内置音频与 MetaS
 | 素材本身不好 | 中间件不补救 | 回 DAW 重做素材与混音 |
 | 纯音频人无法上线 | 缺集成与事件调用 | 提前与程序员定接口 |
 | 授权条款与旧项目不同 | 按项目规模分档 | 核对当前官方页面 |
-
-## 练习与验收标准
-
-练习一：在 oga-000004 上做两层循环的状态切换，验收：切换点落在小节线上，拍子不断。练习二：在 oga-000053 上做奖励 stinger，验收：提示音不与当前段落抢拍。练习三：在 oga-000011 上做 Boss 段落转场并连真机 Profiler，验收：没有爆音、声部超限与 CPU 峰值。三项通过，才算把两层循环从导入走到了真机。
 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":140,"label":"战斗状态的密度","label_en":"The density of a combat state","hint":"先听八分脉冲，再想它怎样从探索段的稀疏淡入","hint_en":"Hear the eighth-note pulse, then imagine it fading in from a sparser exploration state"}
@@ -149,11 +134,7 @@ FMOD is faster on small and mid-size projects and has a shorter learning curve. 
 
 Events and containers, the difference between State, Switch and RTPC, and connecting the profiler to a device. Then read Introduction to Game Audio, Interactive and Adaptive Music, and Game Loops and Interactive Layers, and take one two-layer loop from import to device.
 
-## Reader prerequisites and learning goals
-
-Before reading, you should be able to finish assets and loop points in a DAW, and know roughly what a stinger and a state change are. If not, read the Introduction to Game Audio and Game Loops pages first. By the end you should be able to answer: which projects justify Wwise and when FMOD or built-in engine audio is enough; how to take one two-layer loop from import to on-device verification; and why the line between DAW and middleware cannot be skipped. All values are starting points or examples.
-
-## Executable steps
+## Walkthrough
 
 1. Finish assets, loop points and a first mix in the DAW; do not move composition into the middleware.
 2. Agree Event names and the calling interface with programmers so parts match later.
@@ -162,14 +143,6 @@ Before reading, you should be able to finish assets and loop points in a DAW, an
 5. Route footsteps through a material Switch and random container; give dialogue priorities and a concurrency limit.
 6. Lock the Wwise and engine plug-in versions, and run a regression pass whenever one changes.
 7. Connect the Profiler on device and check clipping, voice limits and CPU peaks.
-
-## Concrete cases
-
-Use oga-000004 (a layered combat cue with high rhythmic density) for state switches and loop points, checking first that the switch does not break the beat. Use oga-000009 (a short beach ambience loop) for exploration fades, listening for a natural cross between layers. Use oga-000011 (a boss cue with clear sections) for segmentation and transitions, cutting the score into triggerable segments. Use oga-000053 (a sub-two-second fanfare) for a reward stinger. Use oga-000045 (a two-minute orchestral passage) for cutting a narrative cue into triggerable bars. All five tracks are in the instance list and can be replayed.
-
-```image
-{"src":"assets/images/prod-wwise-en.svg","alt":"Wwise（游戏音频中间件）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Wwise: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
 
 ## How to hear it: mapping parameters to sound
 
@@ -181,7 +154,7 @@ Use oga-000004 (a layered combat cue with high rhythmic density) for state switc
 | Lower dialogue concurrency limit | Characters stop talking over each other | Make three speak at once |
 | Profiler voice check | No clipping | Watch peaks against the limit |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -200,7 +173,7 @@ Exercise one: build a state switch on two layers on oga-000004. Pass when the sw
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":140,"label":"The density of a combat state","label_en":"The density of a combat state","hint":"Hear the eighth-note pulse, then imagine it fading in from a sparser exploration state","hint_en":"Hear the eighth-note pulse, then imagine it fading in from a sparser exploration state"}
 ```
 
-## Related entries
+### Related entries
 
 See also: [[glossary:sound-design]], [[glossary:stems]], [[instrument:drum-kit]].
 :::

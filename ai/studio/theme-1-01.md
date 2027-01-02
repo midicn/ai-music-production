@@ -18,17 +18,17 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/themes/01-mandarin-pop/1-01/review/compare.json
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/themes/01-mandarin-pop/1-01/review/lyric-check.json
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/themes/01-mandarin-pop/1-01/mv/qa.json
-updated: "2026-12-30"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "全部数字、音频片段、视频预告与封面来自 music-studio/themes/01-mandarin-pop/1-01 及 previews/1-01；主数据来自 review/compare.json、review/best-pick.json、review/lyric-check.json、mv/qa.json 与 batch-01 summary（2026-12-30）。"
 reviewed_on: 2026-12-30
 next_review: 2027-06-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 这是 AI 音乐工坊 batch-01 的第一个主题，也是“同题多模型对比”的标准样板：**一个甜系华语流行女声题面，三个本地人声模型用同一份歌词、同一组 BPM / 调性 / 时长 / seed 各生成一首**。结果不是“谁总分最高谁上”，而是先过 12 项客观 QA 与 100% 歌词门禁，再谈五维代理排名；最戏剧性的一幕是五维总分最高的 ACE-Step 1.5 XL Turbo 因漏唱两行被门禁拦下，最终由 MiniMax Music 3 成为自动首选与公开首选。
 
 ```image
@@ -142,7 +142,6 @@ $ms = '<repo>\music-studio'
 :::
 
 ::: en
-
 Theme 1-01 is the first theme in the AI Music Studio's batch-01 and the standard sample of same-brief comparison: **one sweet Mandarin pop female-vocal brief, three local vocal models, each given the same lyrics and the same BPM, key, duration and seed**. The result is not “highest total wins”: every track first passes 12 objective QA checks and a 100% lyric gate, and only then enters the five-dimension proxy ranking. The twist is that ACE-Step 1.5 XL Turbo has the highest proxy total yet is blocked by the lyric gate for omitting two lines, leaving MiniMax Music 3 as both automated and public pick.
 
 ```image

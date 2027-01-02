@@ -30,15 +30,15 @@ sources:
   - 厂商公开的指向性、灵敏度与自噪指标；官方页面是主要依据。
   - 电容话筒的幻象供电与声压余量——依据来自录音惯例。
 tool_verified: 2026-10-30
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Neumann 话筒">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -89,10 +89,6 @@ source_level: B
   <text x="36" y="648" font-family="system-ui,sans-serif" font-size="10" fill="#6E6A64">本篇结构示意 · 依据本页小节标题生成</text>
 </svg>
 ```
-## 读者前提与学习目标
-
-你需要一支大振膜电容、一台干净的话放、一副监听，以及一个能反复发声的声源（自己的声音或一件乐器）；不需要先记住型号，但要能听出"离近一点"和"离远一点"的差别。读完应当会做四件事：说清灵敏度高为什么反而更挑房间；判断一段录音该近讲还是该用主对；用一条起点摆位流程做十次对比；在表格里认出房间噪声、近讲轰头、相位与仿品这几类失败并给出动作。写到的距离、角度与开关位置都是起点，不是标准答案；先把这条立住，才不会把"贵"误当成"合适"。
-
 ## 能替你做完什么
 
 录一支能直接进混音的主唱人声，不必靠后期堆插件救。用一支大振膜录大提琴或木吉他，近一点就有厚度。给纪录片或有声书做低底噪的旁白，连续录几小时也听不出嘶声。做合奏或合唱的主对，一支就够撑起整体。放在鼓组上方，听到的是整套鼓而不是单个鼓皮。在客厅里也能录出可用的结果，前提是你先处理房间。
@@ -109,13 +105,9 @@ source_level: B
 {"src":"assets/images/prod-neumann-mics.svg","alt":"Neumann 话筒的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Neumann Microphones: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，选 openscore-000007 这类艺术歌曲的人声段落，把话筒放在正对人嘴、距离一个手掌的起点，录十秒，听齿音与气息的平衡。第二步，把距离拉到两倍，再录十秒，比较低频变薄了多少、房间多了多少；这就是近讲效应的直接验证。第三步，把话筒偏离轴线约三十度作为起点，再录一次，听高频是否变暗、齿音是否减少。第四步，切到低切开关，起点只开一档，听低频被削掉多少；再切衰减开关，用强奏声源试余量。第五步，换到 musicnet-000020 这类大提琴素材，把话筒对准琴箱 f 孔附近作为起点，听低频厚度与弓毛细节是否同时保留。第六步，在 giantmidi-007776 这类钢琴上试两支话筒的立体声对，起点用较大的间距，边听边核对单声道是否相位抵消。第七步，在 mutopia-000038 这类合唱上把主对往后移，起点让整体而非某个声部占主导。每步只改一个变量，改完回放一次。
-
-## 具体案例
-
-库里的四条都能作为核查参照，但都不是用这支话筒录的。openscore-000007 是艺术歌曲的人声：用它练距离与咬字，起点一个手掌的距离，听气息与咬字是否同时清楚。musicnet-000020 是无伴奏大提琴：用它检验低底噪，起点对着琴箱近处，听琴箱低频与弓毛摩擦是否都在。giantmidi-007776 是钢琴变奏曲：用它检验立体声对的相位，起点加大两支话筒间距，合单声道后听有没有抵消。mutopia-000038 是合唱作品：用它判断主对位置，起点把话筒往后移，听整体厚度与空间感是否比单支近讲更自然。这些曲目提供可听参照，不能替你判断自己房间的反射与噪声。
 
 ## 怎么听出来
 
@@ -132,7 +124,7 @@ source_level: B
 - 先处理房间再谈换话筒：吸音与远离噪声源的收益通常大于升级一支话筒。
 - 录完先做一次干声回放，确认气息与齿音可接受，再决定要不要加处理。
 
-## 失败案例与排查
+## 常见故障定位
 
 下面几种情形在电容话筒录音里最常见。左列是听到的现象，中列是被忽略的环节，右列是可执行的核查动作。
 
@@ -155,10 +147,6 @@ source_level: B
 
 先学三件事：距离与近讲效应、指向性与房间声的比例、衰减开关什么时候用。再固定一支话筒练十次摆位。配合读电容话筒、话筒、大提琴三条。把这三件事当成一条验证链：能控制距离、能听出房间比例、能判断衰减时机，才算真正用起这支话筒。
 
-## 练习与验收标准
-
-验收看动作，不看说法。第一，能说清灵敏度高为什么更挑房间。第二，能用同一声源做出近讲与后退的两次对比。第三，能说明离轴角度对齿音与亮度的影响。第四，能把主对合成单声道并判断相位是否出问题。第五，能说明衰减开关的时机。第六，能在表格八种情形里认出至少三种并给出动作。六项里做到五项，就可以把这支话筒用进自己的录音；做不到的回到对应那一节。
-
 ```audiolab
 {"type":"instrument","gm":"Cello","synth":"bowed","phrase":["C3","G3","D3","A3","E4","A3","D3","G3"],"label":"大提琴的近讲厚度","label_en":"A cello close up","hint":"听琴箱共鸣与弓毛摩擦，大振膜要留住低频又不糊掉细节","hint_en":"Listen to body resonance and bow noise; a large diaphragm must keep the low end without smearing detail"}
 ```
@@ -169,8 +157,6 @@ source_level: B
 :::
 
 ::: en
-
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Neumann Microphones">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -226,10 +212,6 @@ source_level: B
 {"src":"assets/images/prod-neumann-mics-en.svg","alt":"Neumann 话筒的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Neumann Microphones: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## Prerequisites and learning goals
-
-You need a large-diaphragm condenser, a clean preamp, monitors and a source you can reproduce at will — your own voice or an instrument; you do not need to memorise model numbers first, but you must hear the difference between moving closer and moving away. By the end you should be able to say why high sensitivity makes a microphone fussier about the room; judge whether a take wants close work or a main pair; run one starting placement workflow with ten comparisons; and recognise room noise, boomy proximity, phase and counterfeits in the table and name an action for each. Every distance, angle and switch position below is a starting point, not a standard answer. Fix that idea first or "expensive" will keep being mistaken for "right".
-
 ## What it finishes for you
 
 Capture a lead vocal that goes into the mix without a pile of plug-ins rescuing it. Record a cello or an acoustic guitar with weight by placing a large diaphragm close. Deliver low-noise narration for a documentary or audiobook that survives hours of listening. Use one microphone as the main pair for a choir or chamber group, or over a drum kit to hear the whole set. Get a usable result in a living room, provided the room has been dealt with first.
@@ -242,13 +224,9 @@ The capsule turns pressure into voltage and built-in electronics raise it to lin
 
 That principle makes placement more important than the model: high sensitivity means room sound and air conditioning are amplified just as readily, and a low-cut removes only part of the low end, not the room's reflections. Take distance and angle as starting points, let the direct sound dominate first, and only then decide whether to change pattern. Transformer differences only show up in an A/B on the same source; reading a model number will not give you a listening conclusion.
 
-## Executable steps
+## Walkthrough
 
 First, take a vocal passage like the art song in openscore-000007, place the microphone in front of the mouth at a hand's width as a starting point, record ten seconds and hear the balance of sibilance and breath. Second, double that distance, record another ten seconds and compare how much low end thinned and how much room appeared; this is the direct proximity check. Third, move the microphone about thirty degrees off axis as a starting point and record again, hearing whether the top end darkens and sibilance softens. Fourth, engage the low-cut at one step as a starting point and hear how much low end is removed; then try the pad with a loud source to check headroom. Fifth, switch to a cello source like musicnet-000020, aim near the f-holes as a starting point and hear whether body weight and bow detail survive together. Sixth, try a stereo pair on a piano piece like giantmidi-007776 with a wide starting spacing, and check in mono for phase cancellation as you listen. Seventh, move the main pair back on a choir like mutopia-000038 so the ensemble rather than one voice dominates. Change one variable at a time and play back after each.
-
-## Concrete cases
-
-All four references work as checks, but none was recorded with this microphone. openscore-000007 is an art song: use it for distance and diction, starting at a hand's width and hearing whether breath and words are both clear. musicnet-000020 is an unaccompanied cello suite: use it to check low noise, aiming near the body and hearing whether low end and bow friction both survive. giantmidi-007776 is a piano variation set: use it to check a stereo pair's phase, starting with wide spacing and listening in mono for cancellation. mutopia-000038 is a choral work: use it to judge main-pair position, starting further back and hearing whether overall weight and space beat a single close microphone. These tracks provide playable references; they cannot measure the reflections and noise of your own room.
 
 ## What to listen for
 
@@ -265,7 +243,7 @@ Place the check at three listening points. First proximity: move from the starti
 - Treat the room before upgrading the microphone: absorption and moving away from noise usually buy more than a dearer capsule.
 - Play back the dry recording before adding processing and confirm breath and sibilance are acceptable.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 These are the detours most common with a condenser. The left column is what you hear, the middle the overlooked link, the right an action you can take.
 
@@ -287,10 +265,6 @@ On a budget, large diaphragms from Austrian Audio, Lewitt or Audio-Technica cove
 ## First three things
 
 Learn distance and proximity effect, how pattern changes the direct-to-room ratio, and when the pad is needed. Then place one microphone ten times and compare. Read the condenser microphone, microphone and cello entries alongside this one. Treat these three as one verification chain: control the distance, hear the room ratio, judge when to use the pad.
-
-## Practice and acceptance criteria
-
-Judge actions, not claims. One: say why high sensitivity is fussier about the room. Two: make a close and a pulled-back comparison on the same source. Three: explain what off-axis angle does to sibilance and brightness. Four: fold a main pair down to mono and judge whether phase is wrong. Five: say when the pad is needed. Six: recognise at least three of the eight situations in the table and give an action for each. Manage five of the six and the microphone is ready for your recording; revisit the relevant section for the rest.
 
 ```audiolab
 {"type":"instrument","gm":"Cello","synth":"bowed","phrase":["C3","G3","D3","A3","E4","A3","D3","G3"],"label":"大提琴的近讲厚度","label_en":"A cello close up","hint":"听琴箱共鸣与弓毛摩擦，大振膜要留住低频又不糊掉细节","hint_en":"Listen to body resonance and bow noise; a large diaphragm must keep the low end without smearing detail"}

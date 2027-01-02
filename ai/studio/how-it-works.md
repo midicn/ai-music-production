@@ -18,17 +18,17 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/core/qa_audio.py
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/core/lyric_check.py
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/core/review_theme.py
-updated: "2026-12-30"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "规则、阈值与文件名来自 music-studio/core 的 qa_audio.py、lyric_check.py、review_theme.py、mv_worker.py 与 batch-01 验收报告（2026-12-30）。"
 reviewed_on: 2026-12-30
 next_review: 2027-06-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 AI 音乐工坊的“同题对比”不是让几个模型自由发挥，而是把它们放进同一条流水线：**输入尽量锁死，过程全部留痕，先过硬门禁再谈排名**。下面按 S0–S6 说明每一步做了什么、哪些规则用来保证公平、哪些判断交给程序、哪些仍然必须由人来做。
 
 ```image
@@ -119,7 +119,6 @@ batch-01 的 1-01 就是典型例子：ACE-Step 1.5 XL Turbo 五维总分 45.6 �
 :::
 
 ::: en
-
 Same-brief comparison in the AI Music Studio does not let each model freestyle. All models enter one pipeline: **lock the inputs as far as possible, keep every step traceable, and pass hard gates before any ranking**. S0–S6 below explains what each step does, which rules keep the comparison fair, what software decides and what still needs a human.
 
 ```image

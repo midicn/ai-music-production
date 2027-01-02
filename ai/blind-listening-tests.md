@@ -16,13 +16,14 @@ instances: []
 sources:
   - https://www.itu.int/rec/R-REC-BS.1116-3-201502-I/en
   - https://www.itu.int/rec/r-rec-bs.1534/en
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页证据来自主观听测方法标准与可复算的操作步骤；固定播放某条 MIDI 无法随机化、等电平或去标识，不能证明盲听是否成立。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -32,15 +33,11 @@ source_level: B
 
 一次只对比一对、听一遍就下结论，得到的多半是偏好，不是差异。偏差主要有三个来源：看见标签会去找证据支持已知答案，这是确认偏差；响一点显得更清楚、更有细节，电平差伪装成音质差；固定播放顺序让第一条占先。本页不提供任何曲目试听，因为固定播放某条 MIDI 无法随机化、等电平或去标识，不能作为盲听是否成立的证据。判断依据只取自主观听测方法标准与下面这些可核查的操作步骤。
 
-## 读者前提与学习目标
-
-前提：你能导出两条以上、起点与长度相同的音频片段，并有一位可帮忙打乱文件名的合作者。学完后你应能做到四件事：写出一个可复算的盲听流程；用整体响度而非峰值对齐电平；用十次试验判断差异是否可听；把失败原因归到标签、电平或顺序中的一类。
-
 ## 为什么要盲听
 
 人判断声音时依赖上下文，看见标签就会去找证据支持已知答案。电平差也会伪装成音质差，响一点显得更清楚、更有细节。盲听要做的只有三件事，去掉标签、对齐电平、随机顺序。这样得到的答案才关于声音，而不是关于你希望谁赢。方法框架参考 ITU-R BS.1116-3 与 ITU-R BS.1534 两份主观听测标准，本页只讲可操作的部分，不代替标准全文。
 
-## 可执行步骤
+## 上手操作
 
 1. 取样：从同一段落截十五到三十秒，起点相同、长度相同。
 2. 对齐：用整体响度对齐，不要用峰值；试听增益只用于比较，不写回原文件。
@@ -57,20 +54,7 @@ source_level: B
 {"src":"assets/images/blind-listening-protocol.svg","alt":"盲听流程依次经过等电平样本、去标识随机排序、独立打分、揭盲核对和归档，旁边标出响度差、文件名泄露和自评三种常见失效。","alt_en":"A blind-listening flow moves through level-matched samples, de-identification, random ordering, independent scoring, unblinding and archiving, with three common failures marked.","caption":"自绘示意图：先去掉名字和预期，再讨论哪一条更好。","caption_en":"Original diagram: remove names and expectations before judging which take is better.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例：一次十次对照
-
-比较两条三十秒候选时，先按积分响度对齐到同一目标，重命名成 A 与 B，由合作者打乱顺序。十次试验里 A 胜七次、B 胜三次，按八次门槛判为听不出差异，此时不应宣称 A 更好。再做对照：把 A 的高频砍掉三 dB 重测十次，若仍然只有七次，说明样本或流程不足以分辨，需要回头检查电平与样本长度，而不是继续执行正式测试。
-
-| 环节 | 记录值 | 判定 |
-|---|---|---|
-| 样本 | 同一段落 30 秒，起点一致 | 成立 |
-| 电平 | 积分响度对齐，不用峰值 | 成立 |
-| 标识 | A / B，元数据已清除 | 成立 |
-| 顺序 | 由合作者随机 | 成立 |
-| 正式试验 | A 胜 7 / 10 | 听不出 |
-| 对照试验 | 高频砍 3 dB 后胜 7 / 10 | 流程需复查 |
-
-## 失败案例与排查
+## 常见故障定位
 
 - 更响的那条总赢：用积分响度重新对齐，检查是否误用了峰值电平。
 - 文件名泄露，例如 v2_final.wav：统一改为 A / B，并清除元数据。
@@ -78,10 +62,6 @@ source_level: B
 - 一次就下结论：补到十次，并先用明显差异做对照，确认流程有效。
 - 把偏好当差异：先声明问题类型；辨别必须二选一，偏好允许都不选。
 - 越听越不确定：整场超过二十分钟，休息后再测，不靠疲劳状态下结论。
-
-## 练习与验收标准
-
-选两条同一段落的候选，按上面八个步骤做一次盲听，交付一份流程记录、一张十次试验表和一段对照结论。验收标准是：样本起点与长度一致；写明积分响度目标值；文件名中性且元数据已清除；顺序由他人随机；每对十次且有对照；结论只在听得出与听不出之间二选一，不掺入偏好；全程不超过二十分钟。做到这些，你得到的答案才关于声音本身。
 
 ## 相关条目
 
@@ -95,15 +75,11 @@ Blind tests usually fail because the test is invalid, not because the listener c
 
 One pair, one listen, one conclusion produces preference, not difference. Bias comes from three main sources: a visible label sends you looking for evidence supporting the answer you already hold; louder seems clearer and more detailed, so a level gap masquerades as a quality gap; a fixed play order gives the first file an advantage. This page offers no track audition, because fixed playback of one MIDI cannot randomise, level-match or de-identify anything, and therefore cannot prove whether a blind test is valid. The evidence is limited to subjective-testing standards and the checkable steps below.
 
-## Prerequisites and learning goals
-
-You need two or more clips with the same start point and length, plus a collaborator who can shuffle filenames. By the end you should be able to write a reproducible blind-test protocol; align level by integrated loudness rather than peak; decide with ten trials whether a difference is audible; and classify a failure as a label, level or order problem.
-
 ## Why blind
 
 Listening depends on context. A visible label sends you looking for evidence of the answer you already hold. Level differences also masquerade as quality, since louder seems clearer and more detailed. A blind test only has to do three things, remove labels, match level, randomise order. Then the answer is about sound rather than about who you want to win. The framework follows ITU-R BS.1116-3 and ITU-R BS.1534, two subjective-testing standards; this page covers the operational part and does not replace the full texts.
 
-## Executable steps
+## Walkthrough
 
 1. Sample: cut fifteen to thirty seconds from the same section, with the same start point and length.
 2. Align: match integrated loudness, not peak; use listening gain for comparison only and never write it back to the files.
@@ -133,7 +109,7 @@ Compare two thirty-second candidates. First match them to one integrated-loudnes
 | Main trials | A wins 7 / 10 | No difference |
 | Control trials | 7 / 10 after a 3 dB high cut | Setup needs review |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - The louder file always wins: re-align by integrated loudness and check that peak level was not used.
 - Filenames leak, for example v2_final.wav: rename to A / B and strip metadata.
@@ -142,11 +118,7 @@ Compare two thirty-second candidates. First match them to one integrated-loudnes
 - Preference treated as difference: declare the question type first; discrimination forces a choice, preference allows none.
 - Confidence drops as the session goes on: the session has passed twenty minutes; rest and retest instead of deciding while fatigued.
 
-## Exercise and acceptance criteria
-
-Pick two candidates from the same section and run one blind test through the eight steps. Submit a protocol record, a ten-trial table and a control conclusion. Pass when the sample start and length match; the integrated-loudness target is written down; filenames are neutral and metadata is stripped; order was shuffled by someone else; ten trials and a control exist; the conclusion chooses only between audible and inaudible, with no preference mixed in; and the whole session stayed under twenty minutes. Then your answer is about the sound itself.
-
-## Related entries
+### Related entries
 
 See also: [[glossary:loudness-normalization]], [[glossary:reference-track]], [[glossary:timbre]].
 :::

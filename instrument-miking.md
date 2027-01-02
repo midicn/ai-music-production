@@ -22,18 +22,15 @@ instances:
 sources:
   - Eargle, The Microphone Book, 3rd ed., instrument miking chapters
   - Bartlett, Practical Recording Techniques, acoustic instrument chapters
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-你需要一件能稳定发声的乐器、一支可移动的话筒，以及一段能反复演奏的短句；钢琴最好能打开顶盖，鼓组至少能单独敲一件，人声则需要防喷罩。读完应当会做四件事：按发声方式而不是按习惯选拾音点；说清选点、距离、指向的顺序；按钢琴、木吉他、军鼓、人声各自的起点距离摆位；用五厘米步进的录音比较音头、木质与金属的比例。下面的数字都是起点，不是通用定值，先把这条立住，后面才不会把"换支更好的话筒"当成解决一切的办法。
-
 ## 问题
 
 每种乐器的发声方式不同，拾音点决定了你听到的是哪一部分。钢琴的弦槌、吉他的音孔、鼓的鼓皮、人声的唇齿，位置差几厘米，音色就换一个方向。弦槌附近拿到的是击弦的攻击，音板附近拿到的是琴体的共鸣；音孔是空腔的低频，十二品是琴弦的细节；鼓皮中心是硬攻击，鼓边是鼓腔的体感；人声离嘴唇太近只剩气流，太远又失去字的边缘。同一支话筒放在这些位置，录到的是不同的乐器，这比换话筒型号的影响更大。先把拾音点当成一次创作决定，再谈设备。
@@ -56,19 +53,15 @@ source_level: B
 {"src":"assets/images/prod-instrument-miking.svg","alt":"乐器拾音的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Miking Instruments: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 把乐器拾音写成固定流程。第一步，先听乐器本身：让演奏者弹一段，你在房间里走到不同位置，找出这件乐器最好听的发声部位，把位置记下来。第二步，按起点摆第一支话筒：钢琴在弦上方二十到三十厘米避开中央，木吉他在十二品十五到二十五厘米，军鼓上话筒三到五厘米指向鼓心，人声十五到二十五厘米加防喷罩。第三步，录一句短句，独听并记下音头、木质与金属的比例。第四步，以五厘米为步长移动话筒，每步录一遍，保持演奏力度一致，比较同一个比例如何变化。第五步，确定单点后再决定是否加第二支；加之前先查极性，再谈混合比例。第六步，选定后记下乐器、位置、距离、指向与话筒型号，作为下一次的起点。第七步，把这套流程换到另一件乐器上重复，验证"拾音点由发声方式决定"这条判断。
-
-## 具体案例
-
-库里的三条素材可以当练手材料，都能核查到具体发声部位。钢琴独奏那条弦槌与音板的拾音点差别明显：把话筒先放在弦槌击弦处附近听攻击，再移到音板一侧听共鸣，比较同一音符在两处的衰减长度。尼龙弦吉他那条十二品与音孔的音色差别清楚：在十二品与音孔各录一遍，注意尼龙弦较柔和的起音在靠近音孔时如何被空腔低频盖住。鼓组那条各鼓件距离近，适合听鼓皮与鼓边的选择：单独敲军鼓，把话筒从鼓皮中心移到边缘，听攻击变软而鼓腔变多的那一刻。这些参照只提供可演奏的内容，不代表你的乐器在相同位置一定有相同结果；换琴、换房间都要重新试。
 
 ## 听什么
 
 每移动 5 厘米录一次，听音头、木质与金属的比例。近点听手指与鼓棒细节，远点听乐器整体是否平衡。音头是判断拾音点的第一线索：离击弦点近，音头短而硬；离开一段距离，音头变圆，琴体与空气开始参与。木质与金属的比例决定乐器听起来是温暖还是明亮，木吉他上这一点尤其明显。近点会放大手指、指甲与鼓棒细节，这些细节在独奏里讨喜，在合奏里可能变成噪声；远点把乐器还原成整体，但也把房间一起收进来。每次只盯一项听，比一次评价全部更可靠；把几遍录音排在一起连续放，比单独听某一遍更容易听出方向性的变化。
 
-## 失败案例与排查
+## 常见故障定位
 
 下面几种情形是乐器拾音常见的弯路。左列是你听到的现象，中列是被忽略的环节，右列是可执行的动作。
 
@@ -87,24 +80,15 @@ source_level: B
 
 一支话筒能录好所有乐器 → 发声方式不同，拾音点无法通用。越近越好 → 太近会放大气流、噪声与近讲效应。立体声必须两支同型号 → 不同型号也能用，但要先查相位与音色差。还要补一条：拾音点不是越靠发声源越好，很多时候稍微退开反而拿到更完整的乐器；再补一条：话放与转换器排在链条后面，它们无法修正选点错误。把这些误会放下，设备讨论才会回到乐器本身。
 
-## 练习与验收标准
-
-验收看动作，不看说法。第一，能说出选点、距离、指向的顺序，并解释为什么不能颠倒。第二，能按起点摆好钢琴、木吉他、军鼓与人声四档位置。第三，能用五厘米步长录三次并描述音头与木质、金属比例的变化。第四，能解释为什么双话筒要先查极性再谈比例。第五，能在表格八种症状里认出至少三种并给出动作。第六，能说出至少两种"问题在拾音点而不在设备"的情形。六项里独立做到五项，就可以把这套流程用到自己的录音；做不到的回到对应那一节。
-
 ## 相关条目
 
 进一步对照：[[instrument:piano]]、[[instrument:drum-kit]]、[[instrument:classical-guitar]]、[[glossary:microphone]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-instrument-miking-en.svg","alt":"乐器拾音的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Miking Instruments: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-You need an instrument that holds its tone, a movable microphone and a short phrase you can repeat; a piano with an open lid is ideal, at least one drum you can strike alone, and a pop filter for voice. By the end you should be able to choose a pickup point by how the instrument radiates rather than by habit; explain the order of point, distance and pattern; place a piano, an acoustic guitar, a snare and a voice at their respective starting distances; and use five-centimetre steps to compare the balance of attack, wood and metal. The numbers below are starting points, not universal values — fix that idea first or buying a better microphone will keep looking like the answer to everything.
 
 ## The problem
 
@@ -124,19 +108,15 @@ For piano, place two microphones 20 to 30 cm above the strings, off centre and a
 
 These numbers are starting points. Keeping piano microphones off centre stops the middle register from crowding and lets the full width of the instrument open up; the 12th fret on acoustic guitar balances finger noise and body depth, and leaning toward the neck cuts cavity boom further; the snare top aimed off the centre takes both attack and shell, while dead centre leaves only the head; voice at fifteen to twenty-five centimetres with a pop filter balances breath against word clarity. Change only one of point, distance or pattern at a time and replay the same phrase, or you will not know which one made the difference.
 
-## Executable steps
+## Walkthrough
 
 Make instrument miking a fixed routine. First, listen to the instrument itself: have the player perform while you walk around the room and find where it sounds best, then note that spot. Second, set the first microphone at the starting point: 20 to 30 cm above piano strings off centre, 15 to 25 cm at the guitar's 12th fret, 3 to 5 cm above the snare head aimed at the centre, 15 to 25 cm with a pop filter for voice. Third, record a short phrase, solo it and note the balance of attack, wood and metal. Fourth, move the microphone in five-centimetre steps, recording each position while keeping the playing level constant, and compare how that balance changes. Fifth, once a single point is settled, decide whether a second microphone is needed; check polarity before discussing the blend. Sixth, write down the instrument, position, distance, pattern and microphone model for the next session. Seventh, repeat the routine on a different instrument to test the claim that the point follows the way the instrument radiates.
-
-## Concrete cases
-
-The three references in the library are practice material with checkable radiation points. The piano solo has a clear difference between hammer and soundboard pickup points: place the microphone near the striking point to hear the attack, then move it to the soundboard side to hear resonance, and compare how long the same note decays in each. The nylon-string guitar has a clear tonal gap between the 12th fret and the soundhole: record at each point and notice how the softer nylon attack is covered by cavity low end near the hole. The drum-kit reference has its pieces close together, suited to choosing between head centre and edge: strike the snare alone and move the microphone from centre to rim, listening for the moment the attack softens and the shell appears. These references supply playable material; they do not prove your instrument will behave the same way in the same spots — change the instrument or the room and you start again.
 
 ## What to listen for
 
 Record at every 5 cm and compare the balance of attack, wood and metal. Close up, listen for fingers and sticks; farther away, check whether the instrument sounds balanced as a whole. The attack is the first clue to a pickup point: near the striking point it is short and hard, and farther out it rounds as the body and the air join in. The balance of wood and metal decides whether the instrument sounds warm or bright, most obvious on acoustic guitar. Close pickup amplifies fingers, nails and stick hits — welcome in a solo, noisy in an ensemble; distant pickup restores the whole instrument but brings the room along. Follow one item at a time rather than judging everything at once, and play several takes in sequence rather than one in isolation — that is when directional changes become clear.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 These are common detours in instrument miking. The left column is what you hear, the middle the overlooked link, the right an action you can take.
 
@@ -154,10 +134,6 @@ These are common detours in instrument miking. The left column is what you hear,
 ## Common misconceptions
 
 One microphone suits every instrument → the pickup point cannot be shared across different radiation patterns. Closer is always better → too close amplifies breath, noise and proximity effect. Stereo requires matched models → mismatched pairs can work, but check phase and tonal difference first. Two more: the point is not necessarily closest to the source — stepping back often gives a more complete instrument; and preamps and converters come later in the chain and cannot fix a wrong point. Set those aside and talk about equipment returns to the instrument itself.
-
-## Practice and acceptance criteria
-
-Judge actions, not claims. One: state the order of point, distance and pattern and explain why it cannot be reversed. Two: set the four starting positions for piano, acoustic guitar, snare and voice. Three: record three takes in five-centimetre steps and describe what happened to the attack and the wood/metal balance. Four: explain why polarity comes before blend with two microphones. Five: recognise at least three of the eight symptoms and give an action for each. Six: name two cases where the fault is the pickup point rather than the equipment. Manage five of the six independently and the routine is ready for your sessions; revisit the relevant section for the rest.
 
 ## Related entries
 

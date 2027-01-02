@@ -22,15 +22,15 @@ instances:
 sources:
   - Curtis Roads, Microsound.
   - Udo Zölzer, DAFX.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="粒子合成">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -105,10 +105,6 @@ source_level: B
 
 把粒子合成当成混响，混响是反射，粒子是重排；以为颗粒越小越平滑，过小会产生边带与金属味；以为它只能做实验音乐，电影与流行里的纹理常来自它。
 
-## 读者前提与学习目标：这是什么
-
-前提：你知道一段采样可以被切片，也知道窗函数能减少切口。学完要能回答：两秒的声音怎样变成十分钟的云，粒子长度与密度各管什么，为什么粒子合成不等于混响。下面的毫秒数与密度都是起点，材质不同要重调。读完你应当能在一段声音里指出三件事：是一颗颗颗粒还是连续的云，高频被保留还是抹平，位置移动是拉伸还是扫描。
-
 ## 为什么这些判据成立
 
 每个粒子通常几毫秒到百毫秒，带窗函数，避免切口咔哒；起点可以取三十毫秒。播放位置可在原音频里慢移，密度决定同一时刻叠多少层；起点每秒四十颗。密度低时听到一颗颗颗粒，密度高时互相重叠，变成连续的云。音高由每颗粒子的播放速率决定，与位置移动分开，所以能独立拉伸时间。粒子相位不齐时，高频会互相抵消，产生柔化或金属感。混响是反射，粒子是重排，两者机理不同；颗粒过小会产生边带与金属味，所以越小越平滑是错的。时间拉伸与音高偏移分开，是因为每颗粒子的读取速率与读取位置是两个独立参数；把它们绑在一起，就会得到最常见的变速变调错觉。窗形只在切口处起作用，对云的整体密度影响很小。
@@ -117,7 +113,7 @@ source_level: B
 {"src":"assets/images/prod-granular-synthesis.svg","alt":"粒子合成的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Granular Synthesis: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：怎么听出来
+## 上手操作
 
 1. 选一段一到两秒的源音频，起点用金属铺底或海浪；先连续听一遍。
 2. 设粒子长度，起点三十毫秒；听它把连续表面切成什么粗糙度。
@@ -127,11 +123,7 @@ source_level: B
 6. 选窗形，起点用汉宁窗；边缘太硬时换更软的窗。
 7. 回到本页 audiolab：先听连续长音，再想象它被切成三十毫秒的粒子、每秒撒四十颗，连续的表面会变成云。
 
-## 具体案例
-
-示例一：海浪与掌声采样被切成背景层，碎片重复形成云状纹理；起点是把密度推到听不出单颗，但仍保留一点起伏。示例二：金属铺底与音效层交叠，短碎音散布在长音之间；起点是用三十毫秒粒子，判断高频被保留还是抹平。示例三：山洞场景叠入海浪与音效，细碎声粒在宽声场里浮动，而不是混响拖尾；起点是增大喷散量而非加长混响。三例说明：判断粒子合成是否起作用，看的是重排后的时间结构，不是尾巴长度。听的时候先数是否还有单颗的起音，再判断云是否连续，这两步比描述颜色更有用。
-
-## 失败案例与排查：哪里容易错
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查起点 |
 |---|---|---|
@@ -142,18 +134,12 @@ source_level: B
 | 音高跟着时间变 | 播放速率与位置移动混淆 | 起点：固定速率，只改位置移动 |
 | 误当成混响 | 用尾巴长度判断 | 起点：改听颗粒的时间重排 |
 
-## 练习与验收标准
-
-练习一：把一段连续长音切成粒子，写出长度、密度、喷散量三项起点。验收：能听出颗粒何时变成云。练习二：分别改变播放速率与位置移动，记录音高与时间各怎么变。验收：能说明两者独立。练习三：听一段粒子纹理与一段混响，指出区分依据。验收：能用重排与反射解释。三项全过，你就能把粒子合成写成可核查的参数表。
-
-## 相关条目
+### 相关条目
 
 进一步对照：[[glossary:timbre]]、[[glossary:eq]]、[[instrument:software-synth]]、[[period:contemporary]]。
 :::
 
 ::: en
-
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Granular Synthesis">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -228,19 +214,7 @@ Hear the seashore as a bed and ask whether it is continuous water or repeated fr
 {"type":"instrument","gm":"Pad 6 (metallic)","synth":"bowed","phrase":["C4","E4","G4","C5"],"label":"A metallic pad ready to be cut","label_en":"A metallic pad ready to be cut","hint":"Hear the continuous pad, then imagine it cut into 30 ms grains at 40 per second; the surface becomes a cloud","hint_en":"Hear the continuous pad, then imagine it cut into 30 ms grains at 40 per second; the surface becomes a cloud"}
 ```
 
-## Easy to get wrong
-
-That granular is a reverb, when reverb reflects and grains rearrange; that smaller grains are smoother, when too small adds sidebands; that it belongs only to experimental music, when film and pop textures often use it.
-
-## Prerequisites and learning goals: what this is
-
-You know a sample can be cut into pieces and that a window reduces clicks at the edges. By the end you should answer: how two seconds become ten minutes of cloud, what grain length and density each control, and why granular is not reverb. Millisecond and density figures below are starting points; retune for another source. You should finish able to point to three things in a sound: whether it is grains or a continuous cloud, whether highs survive or are smoothed, and whether position movement stretches time or scans it.
-
-## Why these criteria hold
-
-A grain lasts a few milliseconds to about a hundred, with a window to avoid clicks; thirty milliseconds is a reasonable starting point. The read position drifts through the source and density sets how many layers overlap; forty grains per second is a starting point. At low density you hear individual grains; at high density they overlap into a cloud. Pitch comes from each grain's playback rate, separate from position movement, so time stretches independently. When grain phases disagree, high frequencies cancel and the result softens or turns metallic. Reverb reflects, grains rearrange, so the mechanisms differ; grains that are too short add sidebands and metallic colour, which is why smaller is not always smoother. Time stretching and pitch offset are separate because each grain's playback rate and read position are independent parameters; binding them together produces the familiar pitch-shift-with-speed illusion. The window acts only at the edges and has little effect on the overall density of the cloud.
-
-## Executable steps: how to hear it
+## Walkthrough
 
 1. Choose one to two seconds of source, starting with a metallic pad or a wave, and hear it continuously first.
 2. Set grain length, starting at thirty milliseconds, and hear how rough the continuous surface becomes.
@@ -250,11 +224,7 @@ A grain lasts a few milliseconds to about a hundred, with a window to avoid clic
 6. Choose a window shape, starting with a Hann window, and move to a softer one if the edges are hard.
 7. Return to the audiolab: hear the continuous pad, then imagine it cut into 30 ms grains at 40 per second; the surface becomes a cloud.
 
-## A concrete case
-
-Case one, waves and applause cut into a background bed: repeated fragments form a cloud texture; as a starting point, push density until single grains disappear while a little undulation remains. Case two, a metallic pad under sound effects: short grains scattered among long tones; start with thirty-millisecond grains and judge whether the highs survive or are smoothed away. Case three, a cave scene with waves and effects: fine grains float across a wide field rather than forming a reverb tail; the starting point is to raise spray rather than lengthen reverb. All three show that granular is judged by the rearranged time structure, not by tail length. First count whether single attacks remain, then decide whether the cloud is continuous; those two steps are more useful than describing its colour.
-
-## Failure cases and troubleshooting: where it goes wrong
+## Troubleshooting
 
 | Symptom | Likely cause | First check |
 |---|---|---|

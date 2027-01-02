@@ -16,11 +16,12 @@ instances: ["atepp-001114 | 现场钢琴录音的 MIDI 记录，适合练习固�
 sources:
   - https://www.itu.int/rec/R-REC-BS.1770-5-202311-I/
   - https://tech.ebu.ch/publications/r128
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

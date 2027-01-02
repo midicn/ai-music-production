@@ -25,21 +25,18 @@ sources:
   - Cooper & Meyer, The Rhythmic Structure of Music（节奏结构教材）
   - Kostka, Payne & Almén, Tonal Harmony，拍号与非对称拍章节（和声教材）
   - Ableton Live 用户手册，拍号、节拍器与网格设置（软件文档）
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 ## 拍号只是标签，分组才是内容
 
 把 4/4 的一拍删掉，得到的是瘸的 4/4，不是 7/8。奇数拍的听感来自分组：5/4 走 3+2 或 2+3，7/8 走 3+2+2 或 2+2+3，5/8 常走 2+3，11/8 常走 2+2+3+2+2。同一串八分音符，换一种分组，重音、舞步、低音落点全变。写之前先用嘴数一遍；嘴上数不顺的分组，画进钢琴卷帘也不会顺。
-
-## 读者前提与学习目标
-
-开始前只要能跟着节拍器数四拍，并听出一串音里的第一个更重，就够用了。不需要先学节奏理论，知道拍号的上排数字表示数几拍、下排表示以什么为单位即可。读完应做到四件事：说出拍号与分组的区别；按分母决定数四分还是八分；为 5/4、7/8、5/8 与 11/8 写出常用分组与重音落点；解释为什么素材若按 4/4 弹进来要先改拍号再重录。文中的分组与速度单位都是起点和示例，用来建立尺度感，不是固定做法。下面的可执行步骤、具体案例、失败排查与练习验收，是通向这些目标的具体路径。
 
 ## 分母决定怎么数
 
@@ -66,7 +63,7 @@ source_level: B
 {"src":"assets/images/prod-odd-meter-programming.svg","alt":"奇数拍编程：分组、重音与网格的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Programming Odd Meters: Grouping, Accent and Grid: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先用嘴数一遍想要的分组，确认自己能稳定数出 3+2+2 或 2+3，再动手编程。
 2. 在 DAW 里先把拍号设对，再设网格：5/4 用四分或八分，7/8 与 5/8 用八分，11/8 可切到十六分。
@@ -83,11 +80,7 @@ source_level: B
 
 网格是对拍号的细化，顺序不能反：拍号错了，网格越细越糟。循环长度按小节算，是因为小节是音乐的单位，秒数不是；用秒数凑一定会在接缝处错位。鼓组的摆位要服务计数，底鼓标出每组起点，军鼓标出后面的分组，留空比填满更容易数。量化留余量，是为了保留人的呼吸；把 4/4 素材直接量化成奇数拍，只会把错误固定下来。
 
-## 具体案例
-
-拿 abcmisc-000776 做第一组对照：《Dospatsko Horo》是 7/8，按 3+2+2 数，重音落在第 1、4、6 个八分，照可执行步骤第 6 步摆底鼓与军鼓。第二组用 abcmisc-000748，《Daronee》5/4 可按 3+2 或 2+3 数，换分组听重音怎么挪，最适合练第 1 步。第三组用 abcmisc-000860，5/8 按 2+3 数与 5/4 的 3+2 对照；abcmisc-000800 的 11/8 按 2+2+3+2+2 分组，练长小节不丢拍。这些都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -108,23 +101,12 @@ source_level: B
 {"type":"instrument","gm":"Electric Bass (finger)","synth":"plucked","phrase":["E2","B2","B2","E3","B2","E3","B2"],"label":"7/8 的 3+2+2","label_en":"3+2+2 in 7/8","hint":"七个八分音，第 1、4、6 个更高；先拍腿数 3+2+2，再听低音","hint_en":"Seven eighths with the 1st, 4th and 6th accented; count 3+2+2 on your leg first"}
 ```
 
-## 练习与验收标准
-
-练习一：在 abcmisc-000776 上用嘴数 3+2+2，再写出重音落点。验收标准是能说明分组与拍号的区别，并指出为什么删一拍得不到奇数拍。
-
-练习二：在 abcmisc-000748 上分别按 3+2 与 2+3 数同一小节。验收标准是能描述重音怎么挪、听感怎么从长短短变成短短长。
-
-练习三：在 abcmisc-000800 上设网格与循环，检查接缝。验收标准是能按小节而不是秒数设循环，并说明为什么 11/8 需要更细的网格。
-
-练习四：把一段 4/4 素材改成奇数拍。验收标准是能说明为什么先改拍号再重录，以及量化为什么不能替代重新演奏。
-
 ## 相关条目
 
 进一步对照：[[glossary:meter]]、[[glossary:additive-rhythm]]、[[glossary:accent]]、[[glossary:beat]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-odd-meter-programming-en.svg","alt":"奇数拍编程：分组、重音与网格的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Programming Odd Meters: Grouping, Accent and Grid: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -132,10 +114,6 @@ source_level: B
 ## The time signature is a label; the grouping is the music
 
 Delete one beat from 4/4 and you get a limping 4/4, not 7/8. Odd meters are heard through their grouping: 5/4 runs 3+2 or 2+3, 7/8 runs 3+2+2 or 2+2+3, 5/8 usually runs 2+3, and 11/8 usually runs 2+2+3+2+2. Change the grouping of the same string of eighth notes and the accents, the dance step and the bass landing points all change. Count it aloud before writing anything; a grouping your mouth cannot follow will not flow in the piano roll either.
-
-## Prerequisites and learning goals
-
-Before starting, it is enough to count four beats with a metronome and hear that the first note of a group is heavier. You do not need rhythm theory first; knowing that the top number says how many beats and the bottom says the unit is enough. By the end you should be able to do four things: tell a time signature from a grouping; decide from the denominator whether to count quarters or eighths; write common groupings and accent points for 5/4, 7/8, 5/8 and 11/8; and explain why material played in 4/4 must have its meter changed and be re-recorded. The groupings and tempo units here are starting points and examples for getting a sense of scale, not fixed practice. The executable steps, concrete case, troubleshooting and exercises below are the route to those goals.
 
 ## The denominator decides how to count
 
@@ -158,7 +136,7 @@ Grouping is not fixed for a whole piece: a section can switch from 3+2 to 2+3, a
 
 The accent points in the table come from the first beat of each group: 3+2 accents 1 and 4, 2+3 accents 1 and 3. Changing the grouping for the same meter moves the accents at once and turns long-short into short-long. Writing the grouping beside the time signature lets the reader see where to put weight, which is clearer than a later row of accent marks and easier to discuss in rehearsal.
 
-## Executable steps
+## Walkthrough
 
 1. Count the desired grouping aloud until 3+2+2 or 2+3 is steady, then start programming.
 2. Set the meter in the DAW before the grid: 5/4 on quarters or eighths, 7/8 and 5/8 on eighths, 11/8 possibly on sixteenths.
@@ -175,11 +153,7 @@ Set the meter before the grid: 5/4 works on quarters or eighths, 7/8 and 5/8 on 
 
 The grid refines the meter, so the order cannot be reversed: with a wrong meter, a finer grid only makes things worse. Loop length is measured in bars because the bar is the musical unit and seconds are not; a loop built from seconds will drift at the seam. The drum pattern should serve counting, with the kick marking each group's start and the snare the later groups, and a gap easier to count than a full grid. Quantise reserve preserves the human breath; quantising a 4/4 take into an odd meter only fixes the error.
 
-## A concrete case
-
-Use abcmisc-000776 for the first comparison: Dospatsko Horo is 7/8 counted 3+2+2 with accents on eighths 1, 4 and 6, so follow step 6 to place kick and snare. The second pair is abcmisc-000748, where Daronee in 5/4 can be counted 3+2 or 2+3 and changing the grouping shows how accents move, ideal for step 1. The third is abcmisc-000860, whose 5/8 in 2+3 contrasts with 5/4 in 3+2; abcmisc-000800 uses 11/8 in 2+2+3+2+2 to practise keeping a long bar. All are in this page's instance list and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -210,7 +184,7 @@ Exercise three: set grid and loop on abcmisc-000800 and check the seam. The acce
 
 Exercise four: turn a 4/4 passage into an odd meter. The acceptance criterion is explaining why the meter changes before re-recording and why quantise cannot replace playing it again.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:meter]], [[glossary:additive-rhythm]], [[glossary:accent]], [[glossary:beat]].
 :::

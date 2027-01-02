@@ -21,11 +21,12 @@ sources:
   - https://www.itu.int/rec/R-REC-BS.1770-5-202311-I/
 example_mode: "references"
 example_basis: "本页是贯穿路径，按交付顺序串接各专题的可核查判据、验收清单与条款证据，不靠曲目试听或合成器示意替代结论。"
-updated: "2026-12-01"
+updated: 2027-01-02
 reviewed_on: 2026-12-01
 next_review: 2027-05-30
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -34,7 +35,6 @@ source_level: B
 ```image
 {"src":"assets/images/song-demo-path.svg","alt":"从需求、提示、生成、筛选到编辑和交付的六步学习路径，每一步都有产出物和验收点。","alt_en":"A six-step learning path from brief and prompt through generation, selection, editing and delivery, with a checkable output at every step.","caption":"自绘示意图：每一轮只改一个变量，先确认能用、能改、权利清楚。","caption_en":"Original diagram: change one variable at a time and confirm usability, editability and rights first.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
 
 这条路径聚焦一个方向，适合带着具体问题来查。想从零开始系统学、按四阶段走完整门课，先看 [AI 音乐课 · 从零起步](../../course-index/)，16 课覆盖入门选型、提示词控制、成品制作到权利交付，学完再回到这条路径深化。
 ## 这条主线怎么走
@@ -84,7 +84,6 @@ This path is not a tenth parallel topic; it threads existing entries into one ma
 ```image
 {"src":"assets/images/song-demo-path.svg","alt":"从需求、提示、生成、筛选到编辑和交付的六步学习路径，每一步都有产出物和验收点。","alt_en":"A six-step learning path from brief and prompt through generation, selection, editing and delivery, with a checkable output at every step.","caption":"自绘示意图：每一轮只改一个变量，先确认能用、能改、权利清楚。","caption_en":"Original diagram: change one variable at a time and confirm usability, editability and rights first.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
 
 This path focuses on one direction and works best when you already have a question. To learn systematically from zero across all four stages, start with the [AI Music Course](../../course-index/) — 16 lessons from selection and prompting through production, rights and delivery — then come back here to go deeper.
 ## How to walk this main line

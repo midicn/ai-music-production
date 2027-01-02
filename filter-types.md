@@ -22,18 +22,15 @@ sources:
   - "https://docs.scipy.org/doc/scipy/reference/signal.html"
   - Udo Zölzer, DAFX.
   - Sound On Sound, synthesizer filter primer.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能听出声音变暗、变薄或只剩某一段频率，知道截止频率、斜率与 Q 大概指什么，也能在插件或合成器里找到这些旋钮。不需要推导传递函数，但要区分"削掉某一端"和"只留中间一段"。读完你应该能回答四件事：四种响应各自让哪一段通过；斜率与共振怎样改变听感；为什么高通抬得越高不等于越干净；为什么音符演示不能代替频响测量。更重要的是，你要能在宽频素材上做扫频对照，说出每一处变化发生在哪一端。文中的频率、斜率与 Q 值是起点，具体结果要按素材验证。
-
 ## 这件事难在哪
 
 低通、高通、带通、陷波常被当成 EQ 的四种曲线，其实它们回答的是另一个问题，让哪一段通过。斜率与共振才是听感的主要来源。
@@ -72,21 +69,11 @@ EQ 通常是在已有频谱上做局部增减，滤波器则是决定允许哪�
 {"src":"assets/images/prod-filter-types.svg","alt":"滤波器的四种响应的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Four Filter Responses: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，用宽频素材确认问题发生在哪一端，或是否只集中在某条窄线。第二步，按目标选响应：削低频用高通，削高频用低通，只留中间用带通，只削一条线用陷波。第三步，从起点频率开始扫动截止或中心，边扫边听哪一端先变化，找到与目标最接近的位置。第四步，选斜率：从 12 dB 或 24 dB 的起点试，比较自然度与漏掉的频率，同时留意瞬态与相位代价。第五步，调 Q：带通从 2–6 的起点试宽度，陷波从较窄的 Q 起试，确认咬住目标而不是一片。第六步，做旁通与电平匹配对照，听目标问题是否真的消失，而不是整体变小。第七步，在整段与全混音里复核，并把截止、斜率与 Q 记录下来，供下一轮对照。
 
-## 具体案例
-
-库里的三条都是素材参照，不含滤波频响对照，所以要拿它们当可渲染的材料，在自己的系统里施加真实滤波。
-
-第一个场景对应持续铺底那条：它适合渲染后施加实际滤波。做法是用低通在 12 dB 与 24 dB 起点各扫一次，记录高频开始退场的位置，并比较哪一个斜率在保留铺底厚度的同时少了嘶声。
-
-第二个场景对应钢琴与弦乐那条：声部连续，适合练习扫动高通。做法是把高通从低频慢慢推到 80–120 Hz 的起点区间，听钢琴底座什么时候开始变薄；若变薄提前发生，把截止退回，而不是接受"越高越干净"。
-
-第三个场景对应鼓组编制那条：原始 MIDI 不能代替滤波频响测量。做法是把鼓渲染成音频，再对房间麦克风轨施加高通，逐次听镲片与底鼓是否各自保住；判断依据是渲染后的音频对照，不是谱面上的编制。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -101,32 +88,15 @@ EQ 通常是在已有频谱上做局部增减，滤波器则是决定允许哪�
 
 排查顺序建议固定为：问题在哪一端、响应类型、截止中心、斜率、Q、旁通与电平匹配、全混音复核。先在宽频素材上确认哪一端先变化，再定参数。
 
-## 练习与验收标准
-
-练习一：用宽频素材分别扫高通与低通。验收标准是你能否指出哪一端先消失，并说明高频嘶声为什么不能靠高通解决。
-
-练习二：对同一素材做 12 dB 与 24 dB 低通的对照。验收标准是你能否说出陡斜率漏掉的高频更少时付出了什么代价，并给出听感证据。
-
-练习三：用陷波对准一条窄带共振。验收标准是你能否说明 Q 太低和太高各有什么问题，以及中心扫偏时听到什么。
-
-练习四：为一段鼓素材决定高通截止。验收标准是你能否在 80–120 Hz 的起点区间找到不伤底座的位置，并说明判断来自渲染后的音频。
-
-完成这些后，你应该能按"让哪一段通过"选滤波器，而不是照搬预设。做不到时，回到宽频扫频重新确认问题在哪一端。
-
 ## 相关条目
 
 进一步对照：[[glossary:eq]]、[[instrument:organ]]、[[glossary:automation]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-filter-types-en.svg","alt":"滤波器的四种响应的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Four Filter Responses: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-This assumes you can hear a sound get darker, thinner or reduced to one band, know roughly what cutoff, slope and Q mean, and can find those controls on a plug-in or synthesiser. You do not need transfer functions first, but you should distinguish removing one end from keeping only a middle band. By the end you should answer four questions: what each of the four responses passes; how slope and resonance shape what you hear; why raising a high-pass cutoff is not the same as getting cleaner; and why a note demo cannot replace a response measurement. More importantly, you should sweep a broadband source and say which end changes first. The frequencies, slopes and Q values here are starting points; verify the result against your material.
 
 ## What makes it hard
 
@@ -156,25 +126,9 @@ Listen for which end goes first. Sweep a high-pass on broadband material and the
 {"type":"instrument","gm":"Synth Strings 1","synth":"bowed","phrase":["A3","C4","E4","A4"],"label":"Sustained timbre reference","label_en":"Sustained timbre reference","hint":"Become familiar with this sustained sound. This player has no low-pass sweep control; perform filtering comparisons with an actual filter.","hint_en":"Become familiar with this sustained sound. This player has no low-pass sweep control; perform filtering comparisons with an actual filter."}
 ```
 
-## Easy to get wrong
-
-That a filter is just an EQ; that steeper is always cleaner, though phase and transients pay for it; that resonance equals warmth.
-
-Three more. First, a filter's goal is to select a passing range, not merely flatter a band; treating four responses as four EQ curves makes you choose the wrong tool when you need to keep only a narrow band. Second, steeper is not automatically cleaner: a steep transition brings more phase and transient change, which is audible on drums and transient-heavy material. Third, resonance is not warmth: a high-Q peak emphasises one frequency and may self-oscillate, while warmth comes more from gentle saturation and spectral balance. A further mistake is treating every cutoff as a −3 dB point; definitions vary, so precise comparisons need an actual response view rather than the knob number.
-
 ## Actionable steps
 
 First, use broadband material to decide whether the problem is at one end or on one narrow line. Second, choose the response: high-pass to remove lows, low-pass to remove highs, band-pass to keep the middle, notch to remove one line. Third, sweep the cutoff or centre from a starting frequency, listening for which end changes first and stopping where the problem best matches the goal. Fourth, choose slope by trying 12 dB and 24 dB starting points, comparing naturalness against leaked frequencies and noting transient and phase costs. Fifth, set Q, trying the 2 to 6 starting range for band-pass width and a narrow Q for notch, confirming that the target is bitten rather than a whole region. Sixth, bypass and level-match to check that the problem disappeared rather than the sound merely got smaller. Seventh, check the full passage and full mix, then record cutoff, slope and Q for the next round.
-
-## A concrete case
-
-The three library entries are material references without filter-response comparisons, so render them and apply real filtering on your own system.
-
-For the sustained bed: it suits actual filtering after rendering. Sweep a low-pass at 12 dB and 24 dB starting points, note where the highs begin to retreat and compare which slope preserves the bed's weight with less hiss.
-
-For the piano-and-string parts: the spectrum is continuous, which suits a high-pass sweep. Move the cutoff slowly into the 80 to 120 Hz starting range and hear when the piano's floor starts to thin; if it thins early, move the cutoff back instead of accepting that higher is cleaner.
-
-For the drum instrumentation: raw MIDI cannot replace a filter-response measurement. Render the kit, apply a high-pass to the room microphone track and listen for whether cymbals and kick each survive; judge from the rendered comparison, not the notated instrumentation.
 
 ## Failure cases and checks
 

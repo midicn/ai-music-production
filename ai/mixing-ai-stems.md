@@ -14,13 +14,14 @@ order: 1
 links: ["[[glossary:stems]]", "[[glossary:phase-check]]", "[[glossary:gain-staging]]"]
 instances: []
 sources: ["https://github.com/facebookresearch/demucs", "https://www.ableton.com/en/manual/managing-files-and-sets/"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页讨论算法分离声部的残余与后期混音，需要查看分离机制及真实分离文件和导出设置；普通MIDI不是分离轨，不能证明串音、相位或分离后混音质量。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

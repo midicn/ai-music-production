@@ -24,18 +24,17 @@ sources:
   - https://huggingface.co/docs/diffusers/en/using-diffusers/reusing_seeds
   - https://replicate.com/docs/topics/predictions/data-retention
   - https://stability.ai/guides/stable-audio-3-prompt-guide
-updated: "2026-11-29"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页依据固定随机种子、单变量对照与预测数据保留说明建立版本链；可核查的是记录与候选文件本身，不靠曲目试听充当模型能力证据。"
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-提示词改到第五版还想不起第二版写了什么，是做音乐项目最常见的失控。本页把提示词版本管理做成一个有编号、有变量、有对照、有归档的项目：三首歌、每首两版、每版三条候选，共六版十八候选，任何一条候选都能凭记录复现。
-
 候选取舍接[候选验收闸门](../project-evaluation-gate/)，版本落地见[MIDI 编曲交付](../project-midi-arrangement/)。
 
 ## 项目需求与交付物
@@ -88,7 +87,7 @@ source_level: B
 
 六份记录用同一张表填写，缺任何一栏都不算完整版本。
 
-## 失败案例与排查
+## 常见故障定位
 
 - 需求里的更有推进感没有落到变量上：先把它翻译成速度一项，别同时改配器与结构，否则无法判断哪一项生效。
 - 换了模型快照却沿用旧版本号：快照是版本记录的一部分，快照变更必须新起编号并重新生成三对候选。
@@ -161,7 +160,7 @@ The eight variable slots are purpose, genre, instrumentation, tempo, structure, 
 
 All six records use the same table; a missing field means the version is incomplete.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - A vague request such as more drive is never mapped to a variable: translate it into tempo alone, and do not change instrumentation and structure at once, or no single variable can be judged.
 - The model snapshot changes but the old version number is kept: the snapshot is part of the record, so a new number and three new pairs are required.

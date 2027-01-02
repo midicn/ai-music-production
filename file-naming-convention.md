@@ -25,18 +25,15 @@ sources:
   - Avid Pro Tools Reference Guide，片段、文件与导出命名规则（产品文档）
   - DDEX ERN 标准，电子发行元数据字段与版本（标准）
   - EBU Tech 3293 EBUCore，音视频元数据与标识（标准）
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你做过一次分轨或混音导出，知道交付里至少要区分曲目、声部、版本与日期，也能打开一个文件夹看文件名排序。不需要先了解某个发行元数据的完整字段集，但要明白压缩包一旦发出，对方能看到的主要就是文件名。读完你应该能回答四件事：为什么文件名是唯一跟到底的元数据；字段顺序为什么决定排序结果；版本号与状态为什么必须分开写；同名不同内容会造成什么后果。更重要的是，你要能为一个多声部、多乐章的工程写出一套贯穿始终的命名规则，并在交接前逐项检查。文中的字段顺序与写法是起点，接收方有模板时以模板为准。
-
 ## 交付之后只剩文件名
 
 工程里的轨道名、总线名、备注，到对方手里多半看不见；能跟着文件走完整个流程的，只有文件名。命名规范的目的不是整齐，而是让陌生人在不打开工程的情况下，知道这是哪首、哪段、哪一版、哪一组。
@@ -89,23 +86,11 @@ v01、v02 是修改次数，MIX、STM、MST 是文件性质，两者不能互相
 {"src":"assets/images/prod-file-naming-convention.svg","alt":"文件命名规范的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for File Naming Conventions: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，向接收方确认是否有固定模板、字段顺序、长度限制与必填技术信息；有模板就先按模板。第二步，为本批确定字段顺序与分隔符，写下每个字段的取值规则，项目代码保持短、唯一、无空格。第三步，为每个文件填入曲目代码、内容、版本、导出日期、状态与可选技术标记，逐项对照规则。第四步，导出前检查版本号连续、无重号，日期用导出日而非工程创建日。第五步，打包后打开压缩包复核，确认没有缓存文件、缩略图与旧版混入。第六步，随包附一份清单，写清版权归属、ISRC、联系人与变更说明，这些不塞进文件名。第七步，让第二个人按文件名猜出这是哪首、哪段、哪一版与什么性质；猜不出来就改名字，不要靠口头解释补。
 
-## 具体案例
-
-库里的四条都是编制或乐章较多的作品，适合练习同一套字段贯穿多个文件，它们本身不是命名模板。
-
-第一个场景对应《拉德茨基进行曲》那条：声部多，导出后最容易出现同名不同版本。做法是先定一个短项目代码，再为每个声部固定内容字段，版本号从 v01 起两位补零；交付前用文件名排序，看同一声部的各版是否排在一起。
-
-第二个场景对应交响曲那条：乐章多，按乐章与声部编号才不会错配。做法是把乐章号放进内容字段，并保持与声部字段的顺序一致；排序后应先按乐章聚合，再按声部聚合，若顺序错乱就调整字段位置，而不是给文件加备注。
-
-第三个场景对应分层配乐那条：音色多，按功能命名比按音源命名更容易找。做法是用鼓、贝斯、铺底等功能词作为内容字段，音源信息放到随附清单；这样即使更换音源，文件名仍然指向同一个功能位置。
-
-第四个场景对应《春》那条：合奏编制整齐，适合练同一套字段贯穿分轨。做法是让每个分轨都使用同样的字段顺序与分隔符，再随机抽三份让陌生人仅凭名字说出段落与声部；说不出来就统一写法再导一次。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 看到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -120,32 +105,15 @@ v01、v02 是修改次数，MIX、STM、MST 是文件性质，两者不能互相
 
 排查顺序建议固定为：接收方模板、字段顺序、版本号、日期、状态、技术信息、压缩包内容、长度与字符集。先在文件管理器里按名字排序，看它是否已经回答了四个基本问题。
 
-## 练习与验收标准
-
-练习一：为一个多乐章、多声部工程写出字段顺序，并导出三份分轨。验收标准是你能否让同一乐章的文件排在一起，并说明每个字段的含义。
-
-练习二：把一组 final 系列文件改成 v 加两位数字，并写出变更说明。验收标准是你能否从名字判断修改顺序，而不打开音频。
-
-练习三：打包一次交付并打开压缩包复核。验收标准是你能否排除缓存文件、缩略图与旧版，并确认技术信息在名字或清单里。
-
-练习四：让陌生人只看文件名回答哪首、哪段、哪一版、什么性质。验收标准是四个问题都能答出；答不出就改命名再测。
-
-完成这些后，你应该能让文件名在交接中真正代替口头解释。做不到时，回到字段顺序重新统一整批。
-
 ## 相关条目
 
 进一步对照：[[glossary:stems]]、[[glossary:bus]]、[[glossary:isrc]]、[[glossary:daw]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-file-naming-convention-en.svg","alt":"文件命名规范的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for File Naming Conventions: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-This assumes you have exported stems or a mix, know that a delivery must distinguish song, part, version and date, and can open a folder and check how filenames sort. You do not need the full field set of a distribution metadata standard first, but you should understand that once a package is sent, the filename is mostly all the receiver can see. By the end you should answer four questions: why a filename is the metadata that survives every transfer; why field order decides sort order; why version and status must be separate; and what same-name-different-content causes. More importantly, you should write one naming rule that runs through a multi-part, multi-movement session and check it item by item before handoff. The field order and forms here are starting points; follow the receiver's template when one exists.
 
 ## After delivery, only the filename remains
 
@@ -191,21 +159,9 @@ A filename does not supply missing metadata or replace a delivery sheet; ISRCs, 
 
 Draw the boundary clearly. A name can tell which song, section, version and kind of file, but not rights ownership, ISRC, contact details or licensing scope; those need a separate sheet. When the receiver has a template, the template outranks your internal rule: deliver as asked, then discuss standardisation internally. The worst case is files that look alike. Same name with different content makes the receiver believe the file in hand is current; the same content under different names makes one result look like two versions. Both lead to decisions on the wrong version, often discovered only after the receiver reports back. Naming is cheap insurance, not a complete metadata system, and that belongs in the delivery note as well. A row of identical hits is a prompt to think: if every version were called final, how would you find take three?
 
-## Executable steps
+## Walkthrough
 
 First, ask the receiver whether there is a fixed template, field order, length limit and required technical information; follow the template when one exists. Second, fix the field order and separator for this batch and write the rules for each field, keeping the project code short, unique and free of spaces. Third, fill each filename with song code, content, version, export date, status and optional technical tag, checking each against the rules. Fourth, before export, check that version numbers run without gaps or repeats and that dates are export dates rather than session creation dates. Fifth, after packaging, open the archive and check for cache files, thumbnails and old versions. Sixth, attach a sheet with rights, ISRCs, contacts and a change note; do not push those into filenames. Seventh, ask a second person to name the song, section, version and file type from the filename alone; if they cannot, change the name instead of explaining it verbally.
-
-## Concrete cases
-
-The four library entries are works with many parts or movements, suited to practising one rule across many files; they are not naming templates themselves.
-
-For the Radetzky March entry: many parts make same-name-different-version the likely error. Fix a short project code, give each part a fixed content field, and start versions at v01 with two digits; sort by filename before delivery and check that versions of one part sit together.
-
-For the symphony entry: many movements require movement and part numbering to avoid mismatches. Put the movement number in the content field and keep its order relative to the part field consistent; sorting should group by movement first and part second, and if it does not, change field order rather than adding notes.
-
-For the layered score entry: many timbres make function names easier to find than source names. Use functional words such as drums, bass and bed as the content field and put source details in the accompanying list; the name then points to a functional slot even when the source changes.
-
-For The Spring entry: the tidy ensemble suits one field set across all stems. Give every stem the same order and separators, then ask a stranger to name the section and part from three random files; if they cannot, unify the form and export again.
 
 ## Failure cases and checks
 
@@ -234,7 +190,7 @@ Exercise four: ask a stranger to name the song, section, version and kind of fil
 
 After these, your filenames should replace verbal explanation during handoff. If not, go back to field order and unify the whole batch.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:stems]], [[glossary:bus]], [[glossary:isrc]], [[glossary:daw]].
 :::

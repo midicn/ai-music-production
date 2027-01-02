@@ -42,6 +42,10 @@ MIDI 谱例可帮助辨认音符、节奏、声部和控制消息，不能直接
 从[做音乐](https://midicn.com/make/)按写作、录音、混音或交付目标进入；本站首页也提供分类与主题路径。遇到术语可查[音乐词典](https://gloss.midicn.com/)。
 
 发现错误，请到[项目反馈页](https://github.com/midicn/midi-library/issues)注明页面、原句、设备或版本以及可核验依据。
+
+### 条目索引
+
+[本站全部条目](../)
 :::
 
 ::: en

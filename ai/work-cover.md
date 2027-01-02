@@ -16,13 +16,14 @@ instances: []
 sources:
   - https://support.distrokid.com/hc/en-us/articles/360013648953-Uploading-Cover-Songs-to-DistroKid
   - https://www.copyright.gov/register/pa-sr.html
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "翻唱需要区分重录的词曲许可与引用原录音，并按发行地区和服务规则核对；播放一首翻唱不能证明歌词改写、采样或视频用途已获授权。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -32,15 +33,11 @@ source_level: B
 
 客户要一首已有歌曲的翻唱，可能换歌手、换编曲或换语言。先分清词曲版权与原始录音版权：只用自己的伴奏与演唱，仍要为词曲取得机械许可；引用原录音的伴奏或采样，还需录音许可与声音授权。平台各有翻唱规则，商用与非商用不同，越接近原版越容易被识别。交付通常是母版、伴奏与清唱三条。
 
-## 读者前提与学习目标
-
-前提：你能做一版新伴奏、录或合成主唱，并能把授权文件按曲目归档。学完应做到四件事：写出词曲、录音、声音与平台四条许可的状态；在不引用原录音的前提下做新编曲；按统一规格导出三条交付物；把常见返工归入权利、改词、人声、电平四类。
-
 ## 为什么改词就变成另一件事
 
 歌词与旋律与原曲一致时按翻唱处理，改动几个字就可能变成改编，需要另行授权。生成工具用来做新伴奏，Demucs 只用于分析原曲结构，分离出的伴奏不能当自己的成品发行。合成人声咬字含糊时先修咬字，不要靠升调掩盖，否则高音挤、修音痕迹更明显。
 
-## 可执行步骤
+## 上手操作
 
 1. 确认词曲授权与平台规则，写下原曲作者、出版方与发行地区。
 2. 定调与速度，必要时整曲升降；用 Suno、Udio 或按原曲重编做新伴奏，保留和声骨架。
@@ -58,20 +55,7 @@ source_level: B
 {"src":"assets/images/rights-checklist.svg","alt":"用途、素材来源、声音同意、模型条款、署名披露与地域期限六项并列核验，任一未知进入待确认，任一否即阻断。","alt_en":"Six checks cover use, source, voice consent, model terms, credit and territory; any unknown waits and any no blocks release.","caption":"自绘示意图：平台许可不等于著作权，也不等于不侵权。","caption_en":"Original diagram: platform terms are not copyright ownership and not a guarantee of non-infringement.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例：三条交付物的验收表
-
-以一首三分钟流行歌的翻唱为例，成品与原曲时长相差不超过五秒，调性与速度写进元数据，伴奏里不残留原曲录音片段，清唱与伴奏电平匹配。
-
-| 检查项 | 通过线 | 失败现象 | 处理 |
-|---|---|---|---|
-| 歌词旋律 | 与原曲一致 | 改字后按改编处理 | 补改编授权或改回原词 |
-| 时长 | 相差不超过 5 秒 | 结构改动未声明 | 在清单里注明重新编曲 |
-| 伴奏 | 无原录音片段 | 识别出原曲采样 | 重做伴奏，不复用分离结果 |
-| 响度峰值 | -14 LUFS / -1 dBTP | 过响或削波 | 重新母带 |
-| 署名 | 含原曲作者 | 发行被退回 | 补齐词曲作者与出版方 |
-| 许可 | 词曲与录音分别存档 | 法务卡住 | 分两条记录，不合并 |
-
-## 失败案例与排查
+## 常见故障定位
 
 - 用了原曲伴奏却没拿录音许可：重做伴奏或补录音授权，分离结果不能发行。
 - 改了几个字变成改编：按改编重新授权，或恢复原词。
@@ -79,10 +63,6 @@ source_level: B
 - 升调后高音挤、修音明显：降回调性或换声部，减少 Melodyne 处理量。
 - 平台识别后视频被静音：核对平台翻唱规则，必要时下架重传并取得授权。
 - 清唱与伴奏电平不匹配：从同一工程导出并统一电平后再交付。
-
-## 练习与验收标准
-
-选一首自己有权分析的歌，做出成品、伴奏与清唱三条，并写出四条许可状态。验收标准是：词曲与录音许可分开记录；歌词旋律未改或已按改编取得授权；伴奏无原录音片段；三条文件从同一工程导出且电平匹配；时长、调性、速度与响度都有实测值；署名含原曲作者；平台规则注明核验日且不作法律保证。权利清单用法见[署名与披露](../attribution-and-disclosure/)。做到这些，你交付的是权利链清楚的翻唱，而不是一段可能下架的音频。
 
 ## 相关条目
 
@@ -96,15 +76,11 @@ A cover usually fails not on how closely it imitates the original but on treatin
 
 A client wants a cover of an existing song, perhaps with another singer, arrangement or language. Separate the composition from the original recording first. Even with your own backing and vocal, the composition still needs a mechanical licence; using the original backing or a sample adds a master licence and voice consent. Platforms have their own cover rules, and commercial use differs from personal use. The closer the result sits to the original, the more likely it is to be recognised. Delivery is usually a master, a backing and an a cappella.
 
-## Prerequisites and learning goals
-
-You can build a new backing, record or synthesize a lead vocal, and file licence documents by title. By the end you should be able to list the status of composition, master, voice and platform permissions; arrange without quoting the original recording; export three deliverables to one specification; and classify rework into rights, lyric change, vocal and level.
-
 ## Why changed lyrics are a different job
 
 Lyrics and melody that match the original are treated as a cover; changing a few words may make it a derivative work needing separate permission. Generation tools build the new backing, while Demucs is only for studying structure, since a separated backing cannot be released as your own. If synthesized diction is mushy, fix the diction before reaching for a key change, which only tightens the top notes and makes tuning audible.
 
-## Executable steps
+## Walkthrough
 
 1. Confirm the composition licence and platform rules, and note writers, publisher and territory.
 2. Settle key and tempo, transpose if needed, and build a new backing with Suno, Udio or a re-arrangement that keeps the harmonic frame.
@@ -135,7 +111,7 @@ For a three-minute pop cover, the finished track stays within five seconds of th
 | Credits | Name original writers | Distribution rejected | Add writers and publisher |
 | Licences | Composition and master filed apart | Legal hold | Record two lines, never one |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - The original backing is used without a master licence: rebuild it or obtain permission; a separated stem cannot be released.
 - A few words changed and the work became derivative: obtain derivative permission or restore the original lyric.
@@ -144,11 +120,7 @@ For a three-minute pop cover, the finished track stays within five seconds of th
 - The platform recognises the song and mutes the video: recheck cover rules, then take down and re-upload only with permission.
 - A cappella and backing are mismatched: export from one session and align levels before delivery.
 
-## Exercise and acceptance criteria
-
-Choose a song you can analyse, produce a full mix, backing and a cappella, and write the status of four permissions. Pass when composition and master licences are recorded separately; lyrics and melody are unchanged or derivative permission exists; the backing has no original recording; all three files come from one session with matched levels; duration, key, tempo and loudness are measured; credits name the writers; and platform rules carry a verification date with no legal guarantee. See [attribution and disclosure](../attribution-and-disclosure/) for how to use the checklist. Then you are delivering a cover with a clear rights chain, not audio that may be taken down.
-
-## Related entries
+### Related entries
 
 See also: [[glossary:melody]], [[glossary:key]], [[glossary:timbre]].
 :::

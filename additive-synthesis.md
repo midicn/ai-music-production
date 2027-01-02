@@ -22,15 +22,15 @@ instances:
 sources:
   - Curtis Roads, The Computer Music Tutorial.
   - Jean-Baptiste Fourier, Théorie analytique de la chaleur.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="加法合成">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -105,10 +105,6 @@ source_level: B
 
 以为加法只能做风琴，它也能做钟与金属；以为分音越多越好，过多的高次分音会刺耳；以为相位完全无所谓，相位会改变起音的形状。
 
-## 读者前提与学习目标：这是什么
-
-读这一节前，你只需要知道正弦波有频率、幅度、相位三个量，也知道一个音的基频决定音高。学完应该能回答三件事：加法合成是什么，为什么它能直接写出谐波结构，怎么从一张分音表推出听到的音色。它不要求你会写代码，但要求你愿意把音色拆成一行行的频率与电平，而不是只记住亮、暗这类形容词。把下面的数值都当作起点：真正的音色要靠耳朵逐项校准，表上的数只是让第一次试听不至于从零开始。本节之后的所有判据都围绕这三条：频率落在哪里、电平给多少、衰减有多快。
-
 ## 为什么这些判据成立
 
 傅里叶的结论是：任何周期波都能写成基频加整数倍谐波的和。既然如此，滤波器与 FM 只是绕路，它们用较少的旋钮间接造出一片频谱，而加法合成直接控制每一个分音。这条直路的代价是参数多：每增加一条分音，就多一组频率、幅度、相位与包络，复音数乘以分音数就是振荡器总量。分音放在整数倍上，听觉会把它们熔成一个有音高的音色；放在非整数倍上，熔合失败，于是听到钟、金属与铃。判断一个音色是不是加法合成，不能看它像不像风琴，而要看改一个分音的电平时，音色是否按那一行的频率发生局部变化。相位主要改变瞬态形状，对稳定段影响较小，所以排查顺序应当先频率、再电平、最后相位。
@@ -117,7 +113,7 @@ source_level: B
 {"src":"assets/images/prod-additive-synthesis.svg","alt":"加法合成的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Additive Synthesis: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：怎么听出来
+## 上手操作
 
 1. 先把所有分音关掉，只留基频，记住这个正弦波有多单薄。
 2. 以基频幅度为 1.0 的起点，按 1/n 加第二、第三、第四次谐波；每加一次都单独听，不要连续扫参数。
@@ -126,11 +122,7 @@ source_level: B
 5. 轻微失谐会让分音拍频、声音变宽；起点只给最高两条分音各加几音分，不要全体失谐。
 6. 返回本页 audiolab，先听整体，再把推子想象成只留奇次的组合；若你能预测音色变化的方向，说明这套判据已经可用。
 
-## 具体案例
-
-示例一：拉杆风琴。把一个八度内的推子从全推（起点：前八根都给 8）改成只推基频与八度，音色会从厚变空；再补回三次与五次谐波，木管感回来了，但亮度提高。这里每次只动一根推子，才听得出是哪一行在起作用。示例二：铃音。把分音放在 1、2.8、5.4 倍这类非整数比上作为起点，高次分音的衰减起点设在基频的三分之一以下；一击之后迅速变暗，这是整数倍叠加做不到的。示例三：重合成。先分析一个真实音的分音表，再逐行重建；若重建后仍不像，优先检查高次分音的衰减，而不是继续加行。三条案例共享同一张表：频率倍数决定音色类别，幅度起点决定明暗，衰减起点决定时间形状。
-
-## 失败案例与排查：哪里容易错
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查起点 |
 |---|---|---|
@@ -141,18 +133,12 @@ source_level: B
 | 播放卡顿 | 分音数乘以复音数过大 | 起点：减到八条分音，再逐条加回 |
 | 声音变宽却音高不稳 | 全体失谐 | 起点：只给最高两条各加几音分 |
 
-## 练习与验收标准
-
-练习一：写出一张五行分音表，标明每行的频率倍数、幅度起点与衰减起点，并说明改哪一行会让音色变空。验收：能指出奇次分音与空洞感的对应。练习二：只听两个版本，奇次与奇次加偶次，说出哪个更像木管，并说出依据的分音行。验收：判断与表一致。练习三：把一条八小节旋律分别用全部分音长鸣和高次先退两种设置播放。验收：能指出哪一版像风琴、哪一版像拨奏，并解释是哪一行的包络造成的。三项全过，才说明你能把音色当作一张可核查的表来读。
-
-## 相关条目
+### 相关条目
 
 进一步对照：[[glossary:timbre]]、[[glossary:eq]]、[[instrument:organ]]、[[period:modern]]。
 :::
 
 ::: en
-
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Additive Synthesis">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -227,19 +213,7 @@ Hear the drawbar organ and notice that thickness comes from the partial mix, not
 {"type":"instrument","gm":"Drawbar Organ","synth":"blown","phrase":["C4","E4","G4","C5"],"label":"Partials stacked into a drawbar organ","label_en":"Partials stacked into a drawbar organ","hint":"Hear the full body, then imagine keeping only odd partials; the tone turns hollow at once, and additive synthesis is that set of drawbars","hint_en":"Hear the full body, then imagine keeping only odd partials; the tone turns hollow at once, and additive synthesis is that set of drawbars"}
 ```
 
-## Easy to get wrong
-
-That additive only makes organs, when it also makes bells and metal; that more partials are better, when too many turn harsh; that phase does not matter, when it shapes the attack.
-
-## Prerequisites and learning goals: what this is
-
-Before reading, you only need to know that a sine wave has frequency, amplitude and phase, and that a fundamental sets pitch. By the end you should answer three questions: what additive synthesis is, why it writes a harmonic structure directly, and how to predict a timbre from a partial table. No code is required, but you must be willing to describe a tone as rows of frequency and level instead of adjectives like bright and dark. Treat every number below as a starting point: the real tone is calibrated by ear, and the numbers only keep the first trial from starting at zero. Every criterion that follows turns on three questions: where the frequencies sit, how much level each gets, and how fast each decays.
-
-## Why these criteria hold
-
-Fourier's result says any periodic wave is a fundamental plus integer-multiple harmonics. If so, filters and FM are detours: they shape a spectrum indirectly with few knobs, while additive synthesis controls every partial directly. The price is parameter count: each added partial adds frequency, amplitude, phase and envelope, and the oscillator total is polyphony times partials. Partials on integer multiples fuse into a pitched tone; partials between multiples refuse to fuse, and the ear hears bells, metal and chimes. To judge whether a sound is additive, do not ask whether it resembles an organ; change one partial level and see whether the tone changes locally at that frequency. Phase mainly shapes the transient and matters less in the steady state, so the order of investigation is frequency, then level, then phase.
-
-## Executable steps: how to hear it
+## Walkthrough
 
 1. Turn every partial off but the fundamental and memorise how lean that sine sounds.
 2. With the fundamental at 1.0 as a starting point, add the second, third and fourth harmonics at 1/n; listen after each addition, not while sweeping.
@@ -248,11 +222,7 @@ Fourier's result says any periodic wave is a fundamental plus integer-multiple h
 5. Slight detuning makes partials beat and widens the tone; as a starting point, add only a few cents to the top two partials, never to all of them.
 6. Return to the audiolab on this page: hear the whole, then imagine keeping only the odd drawbars. If you can predict the direction of the change, the criteria are working.
 
-## A concrete case
-
-Case one, the drawbar organ: starting with the first eight drawbars all at 8, move to fundamental and octave only and the thick tone turns hollow; restore the third and fifth harmonics and the woodwind character returns, brighter. Move one drawbar at a time or you cannot tell which row is acting. Case two, a bell: place partials at 1, 2.8 and 5.4 times the fundamental as a starting point, with higher partials decaying in less than a third of the fundamental time; the strike darkens at once, which integer stacks cannot do. Case three, resynthesis: analyse a real note into a partial table, rebuild it row by row, and if it still does not match, check the decay of the upper rows before adding more. All three cases share one table: frequency ratio sets the class of tone, level starting point sets brightness, and decay starting point sets its shape over time.
-
-## Failure cases and troubleshooting: where it goes wrong
+## Troubleshooting
 
 | Symptom | Likely cause | First check |
 |---|---|---|

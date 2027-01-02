@@ -22,21 +22,16 @@ sources:
   - Zölzer, DAFX.
   - FabFilter, Saturn 2 user manual, drive, mix and oversampling controls.
   - Sound On Sound, saturation and harmonic distortion explained.
-updated: 2026-12-18
+updated: 2027-01-02
 order: 448
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能在插件里找到驱动量、混量、输出补偿与过采样这些控制，也能在同一句拨弦上做旁通对照。不需要先学谐波分析，但要知道两者都来自非线性，差别在曲线拐得多急、输入被推得多高。读完你应该能说明：为什么把饱和器推到失真器的位置，人声不会更厚；同一插件如何随驱动量从饱和过渡成失真；以及在一段拨弦上，靠什么对照判断起音是被保留还是被压平，并确认比较的是音色而不是谁更响。
-
-把饱和器推到失真器的位置，人声不会更厚，只会更早变硬。两者都来自非线性，差别在曲线拐得多急、输入被推得多高。
-
 ## 曲线决定音色
 
 饱和的传输曲线是软拐点，输入超过某点后增益缓慢下降，峰值被压圆，低次谐波先出现。失真的曲线接近硬拐点，越过阈值立刻削平，方波边缘带来大量高次谐波。同一个插件把驱动推高，饱和会过渡成失真，分界不在名字，而在工作点。轻柔演奏时几乎不出现，重击时突然变硬，说明曲线已经接近硬拐点。
@@ -77,7 +72,7 @@ source_level: B
 {"src":"assets/images/prod-saturation-vs-distortion.svg","alt":"饱和与失真的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Saturation vs Distortion: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一条拨弦或人声素材，保留干净旁通版，并把输出补偿打开，避免响度差干扰判断。
 2. 把驱动量从低到高做几版，匹配输出响度后逐版听：起音是被保留还是被压平。
@@ -86,15 +81,7 @@ source_level: B
 5. 做一版并联干声，混量从一成开始试，确认起音是否回来、厚度是否还在。
 6. 在高频密集素材上检查是否启用过采样，确认镲片与齿音没有出现砂砾感。
 
-## 具体案例
-
-场景一：同一句拨弦想从干净推到有力量。可核查的做法是做驱动量递增的几版，匹配响度后只听起音是否还保留；若起音被压平，说明工作点已经越过你要的分界。
-
-场景二：比较两款失真插件。先把输入对齐到同一响度，再固定驱动设置做对照；若不对齐，结论只是谁更响。这里的电平差是起点示例，敏感到足以改变谐波比例。
-
-场景三：贝斯加失真后失去音高轮廓。退回较小驱动量，检查低频谐波是否堆得太密；必要时改为并联一点干声，保住原有的轮廓。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -106,23 +93,12 @@ source_level: B
 
 排查顺序建议为：先匹配电平，再确认工作点，然后确认过采样，最后才讨论音色偏好。电平不匹配时，任何关于"哪个更厚"的结论都不可靠。
 
-## 练习与验收标准
-
-练习一：在同一句拨弦上做驱动量递增的几版，匹配响度后盲听。验收标准是你能指出起音从保留到压平的转折点，并说明这是工作点而非插件名字造成的。
-
-练习二：比较两款插件，先对齐输入响度再做对照。验收标准是你能说明听到的差别来自音色，而不是电平。
-
-练习三：在高频密集素材上开关过采样各做一版。验收标准是你能指出砂砾感是否来自折叠失真，并说明判断来自哪一次对照。
-
-完成这三步后，面对新素材你应该先匹配电平，再找工作点，然后确认有没有伪影。如果第一反应是把驱动推满求厚度，回到排查表从匹配电平重新走一遍。
-
 ## 相关条目
 
 进一步对照：[[glossary:clipping]]、[[glossary:bus]]、[[instrument:electric-guitar]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-saturation-vs-distortion-en.svg","alt":"饱和与失真的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Saturation vs Distortion: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -178,14 +154,6 @@ These failures share a habit: treating nonlinearity as a universal thickener. A 
 5. Make one parallel-dry version, starting mix around ten percent, and check whether the attack returns without losing weight.
 6. On high-frequency-dense material, check whether oversampling is on and confirm cymbals and sibilance stay free of grit.
 
-## A concrete case
-
-Case one: one plucked phrase you want to take from clean to powerful. A checkable approach is to make rising-drive versions, match loudness and listen only for whether the attack survives; if it flattens, the working point has passed the border you wanted.
-
-Case two: comparing two distortion plug-ins. Match input loudness first, then compare at fixed settings; otherwise the conclusion is just about level. The level differences here are starting examples, sensitive enough to change the harmonic balance.
-
-Case three: bass loses its pitch outline after distortion. Return to a smaller drive and check whether low harmonics are packed too densely; if needed, blend a little dry signal to keep the outline.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -198,7 +166,7 @@ Case three: bass loses its pitch outline after distortion. Return to a smaller d
 
 Match levels first, then find the working point, then confirm oversampling, and only then discuss tonal preference. With mismatched levels, no conclusion about which is thicker is reliable.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: from one plucked phrase, make rising-drive versions and listen blind at matched loudness. You pass when you can identify the point where the attack shifts from surviving to flattened and say it came from the working point, not the plug-in's name.
 
@@ -208,7 +176,7 @@ Exercise three: on high-frequency-dense material, make versions with oversamplin
 
 With these done, a new passage should first prompt matched levels, then a working point, then a check for artefacts. If your first move is to push drive to maximum for weight, go back to the check table and start from matched levels.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:clipping]], [[glossary:bus]], [[instrument:electric-guitar]].
 :::

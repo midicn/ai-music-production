@@ -22,21 +22,18 @@ instances:
 sources:
   - 通行配器教材所述弦乐声部、弓法与分奏原则，用于事实核对，未引用原文
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "String instruments".
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 ## 问题
 
 弦乐分谱不是把和弦写成五条长音。要决定分成几个声部、谁奏旋律、谁换弓、谁在低音。谱面写的是动作，听到的才是结果。
-
-## 读者前提与学习目标
-
-读这节前，你只要能分清旋律、内声部与低音，知道一行谱就是一个声部；不必先写过弦乐总谱，也不必背下每件乐器的极限音。读完应做到四件事：说出常规五部是哪五件乐器、各自主要负责哪一层；判断一处内声部拥挤该减音还是加音；用音区、弓法与力度三项写出一个四声部片段的起点；在贝多芬《第五交响曲》的弦乐齐奏里听出齐奏与分奏的差别。下面提到的声部数、音区重叠位置都是起点和示例，不是固定设置，换编制或换音区要重新试。还要接受一个前提：谱面写的是动作，听到的才是结果，写了五个声部不等于听到五条清楚的线。
 
 ## 乐器组合
 
@@ -50,7 +47,7 @@ source_level: B
 {"src":"assets/images/prod-string-section-writing.svg","alt":"弦乐分谱写法的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Writing for the String Section: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先写出这一段的和声骨架，决定分成几个声部、谁奏旋律、谁换弓、谁在低音，再把决定落到谱上。
 2. 按第一小提琴、第二小提琴、中提琴、大提琴、低音提琴的常规五部排列，标出每一部的角色。
@@ -69,11 +66,7 @@ source_level: B
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["G3","B3","D4","G4","D5"],"label":"弦乐组的五度叠置","label_en":"A string section built in fifths","hint":"听整组的声音怎样合成一块，再想同样五个音由独奏小提琴拉会薄多少","hint_en":"Hear the section fuse into one body, then imagine the same five notes on a solo violin."}
 ```
 
-## 具体案例
-
-拿 musicnet-000097 做第一组对照：贝多芬《第八弦乐四重奏》第一乐章，四个声部的角色交换清楚；听主题从一部转到另一部时，另外几部怎样从支撑变成旋律，再数一次同一时刻能听出几条独立的线。第二组用 musicnet-000067，《第十五弦乐四重奏》第一乐章，内声部与旋律的支撑关系可听；把注意力放在中提琴与大提琴，听它们在什么位置让旋律显出来，又在什么位置抢了位置。第三组用 mutopia-000497，贝多芬《第五交响曲》第一乐章，弦乐组的齐奏与分奏形成对比；听齐奏怎样合成一块，分奏怎样把和声摊开。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -90,23 +83,12 @@ source_level: B
 
 以为弦乐可以无限分奏。分得越多，每个声部越弱，音准也越难；很多时候，减少声部反而让音乐更清楚。
 
-## 练习与验收标准
-
-练习一：在 musicnet-000097 里标出主题从哪个声部转到哪个声部。验收标准是能同时说出另外几部当时的角色，而不是只跟着旋律听。
-
-练习二：在 musicnet-000067 里找出中提琴支撑旋律的一处。验收标准是说明它靠什么让旋律显出来：音区错开、节奏让位，还是力度退后。
-
-练习三：对 mutopia-000497 的齐奏段与分奏段各写一段听感描述。验收标准是能指出哪一段合成一块、哪一段听出内部流动。
-
-练习四：把一个四声部片段先写成五部再减回四部，两版都导出回听。验收标准是能说出减掉哪一部之后更清楚，并用音区拥挤来解释原因。
-
 ## 相关条目
 
 进一步对照：[[glossary:string-quartet]]、[[glossary:voice-crossing]]、[[instrument:violin]]、[[instrument:cello]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-string-section-writing-en.svg","alt":"弦乐分谱写法的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Writing for the String Section: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -114,10 +96,6 @@ source_level: B
 ## The problem
 
 Writing for strings is not turning a chord into five sustained lines. It means deciding how many parts there are, who carries the melody, who changes bow, and who holds the bass. The page describes actions; the ear hears the result.
-
-## Prerequisites and learning goals
-
-You only need to tell melody, inner parts and bass apart, and to know that one line of score is one part. You need not have written a string score before, nor memorise the extreme range of every instrument. By the end you should be able to do four things: name the standard five parts and the layer each mainly covers; decide whether a crowded inner part needs fewer notes or more; write a starting point for a four-part passage using register, bowing and dynamics; and hear the difference between unison and divisi in the string tutti of Beethoven's Fifth. The number of parts and the overlapping positions given below are starting points and examples, not fixed settings; retry them with another ensemble or register. Accept one premise too: the page describes actions while the ear hears results, and writing five parts does not guarantee five clear lines.
 
 ## Instrument combination
 
@@ -127,7 +105,7 @@ First and second violins, viola, cello and double bass make the standard five pa
 
 The viola easily overlaps cello and second violin, and too much density low down turns muddy. Simplifying an inner part is more effective than adding notes. Bowing and dynamics must be written out, or the section will guess at the first rehearsal.
 
-## Executable steps
+## Walkthrough
 
 1. Write the harmonic skeleton first, decide how many parts there are, who carries the melody, who changes bow and who holds the bass, then put those decisions on the page.
 2. Lay out the standard five parts, first and second violins, viola, cello and double bass, and label the role of each.
@@ -146,11 +124,7 @@ In the first movement of Beethoven's Eighth Quartet, hear the four parts exchang
 {"type": "instrument", "gm": "String Ensemble 1", "synth": "bowed", "phrase": ["G3", "B3", "D4", "G4", "D5"], "label": "A string section built in fifths", "label_en": "A string section built in fifths", "hint": "听整组的声音怎样合成一块，再想同样五个音由独奏小提琴拉会薄多少", "hint_en": "Hear the section fuse into one body, then imagine the same five notes on a solo violin."}
 ```
 
-## A concrete case
-
-Use musicnet-000097 for the first comparison: in the first movement of Beethoven's Eighth Quartet, the four parts exchange roles clearly. Hear how, as the theme moves from one part to another, the others shift from supporting to carrying, and count how many independent lines you can hear at once. Next, musicnet-000067, the first movement of the Fifteenth Quartet, where inner parts support the melody audibly; focus on viola and cello and hear where they let the melody through and where they get in its way. Third, mutopia-000497, the first movement of Beethoven's Fifth, where unison and divisi contrast; hear the unison fuse into one body and the divisi spread the harmony open. All three are listed in this page's instances and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -177,7 +151,7 @@ Exercise three: write two listening descriptions of the unison and divisi passag
 
 Exercise four: write a four-part passage first as five parts, then reduce it back to four, and export both. The acceptance criterion is saying which part was better removed and explaining it through register crowding.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:string-quartet]], [[glossary:voice-crossing]], [[instrument:violin]], [[instrument:cello]].
 :::

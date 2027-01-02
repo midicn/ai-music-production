@@ -19,13 +19,14 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/songs/01-shanfeng-mv/records/selection/music_vocal_compare_3models.md
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/songs/01-shanfeng-mv/docs/02-model-selection.md
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/songs/01-shanfeng-mv/docs/03-music-yue2.md
-updated: "2026-12-29"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页以本机实跑记录为证据：三引擎 30 首的生成耗时、成曲时长与 ASR 逐句比对来自试听库的汇总记录（audition_summary.json）；器乐、人声与长歌对比来自公开仓库的选型记录。所有数字都注明口径与测试条件，不用听感印象代替测量。"
 reviewed_on: 2026-12-29
 next_review: 2027-06-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

@@ -14,13 +14,14 @@ order: 7
 links: ["[[glossary:timbre]]", "[[glossary:tempo]]", "[[glossary:stems]]"]
 instances: []
 sources: ["https://docs.stability.ai/api-reference/stable-audio/audio-to-audio.md", "https://stability.ai/guides/stable-audio-3-prompt-guide"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页说明实际制作流程与文件核验方法，工作表示例为虚拟教学项目；须以工具说明和自己的输出文件核对，普通MIDI或合成试听不能证明生成服务的效果。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

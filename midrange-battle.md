@@ -22,19 +22,16 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, midrange and vocal clarity.
   - David Gibson, The Art of Mixing, midrange density and listener fatigue.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 中频是最容易做错的地方，因为在这里“更亮”和“更清楚”看起来像同一件事。这一节把可懂度、攻击感与疲劳拆开，给出先定主人再处理竞争者的顺序，并用三种编制说明怎样判断退让是否到位。
-
-## 读者前提与学习目标
-
-开始前你需要一段含人声或主奏的节目、一个能做窄带衰减的均衡器，以及一副能听清辅音的监听。你不必先背下所有频率数值，但要知道宽频与窄带衰减的区别。读完这一节，你应能回答四件事：中频为什么是战场、为什么刺不等于清楚、怎么在低音量下判断中频是否站住、以及哪些处理会让乐器被掏空。学习目标是一句可执行的句子：在这段节目里，两到四千赫兹归谁，谁在它出现时退半步。
 
 ## 是什么：问题
 
@@ -52,7 +49,7 @@ source_level: B
 {"src":"assets/images/prod-midrange-battle.svg","alt":"中频才是战场的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for The Midrange Is the Battlefield: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 用整段素材确定主角，写出它在两到四千赫兹附近的重心位置。
 2. 旁通所有处理，在低音量下先判断歌词或主奏是否可懂。
@@ -60,10 +57,6 @@ source_level: B
 4. 对四百到八百赫兹的盒子感做宽而浅的衰减，听是否把乐器掏空。
 5. 需要密度时加少量饱和，再回到整段检查是否重新拥挤。
 6. 连续听十分钟，记录疲劳出现的时间点，作为中频是否过满的辅助证据。
-
-## 具体案例
-
-第一个案例是 openscore-000018 的无词练声曲。它只有一个主角，最容易听出中频是否过满：当伴奏声部在中频加入时，声音边缘会先变硬，练声曲的线条会变模糊。做法是先定主角区域，再让伴奏退半步。第二个案例是 musicnet-000067 的弦乐四重奏。各声部在中音区交织，适合判断谁该退半步：让第一小提琴保留两到四千赫兹的边缘，中提琴与大提琴在四百到八百赫兹做宽浅衰减，听线条是否分开而不是变薄。第三个案例是 groove-000002 的灵魂乐鼓组。军鼓与踩镲集中在中频，适合对照疲劳感：先听十秒，再听十分钟，比较中频刺激是否随时间变得难以忍受。三个案例分别覆盖单主角、多声部交织与节奏组，说明同一套判断如何随编制变化。
 
 ## 怎么听出来：听什么
 
@@ -73,7 +66,7 @@ source_level: B
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["G4","A4","B4","C5"],"label":"中音区的连续音","label_en":"Sustained notes in the midrange","hint":"听每个音的边缘，想象人声与军鼓挤在同一块区域","hint_en":"Hear each note's edge and picture a vocal and snare sharing that space"}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 | 通过标准 |
 |---|---|---|---|
@@ -87,10 +80,6 @@ source_level: B
 
 以为中频就是鼻音，必须全部切掉；以为高频越亮越清楚；以为中频越满越有力量。三条误解都把频段当成敌人或补品。中频里有信息也有问题，切掉鼻音不等于解决拥挤；高频亮度只增加空气感，不增加可懂度；满与力量不是一回事，力量来自主次分明与瞬态完整。把“谁占这块地”写在工程旁，每次处理前先回答，能避免大多数误操作。
 
-## 练习与验收标准
-
-练习一：取一段人声加伴奏素材，在低音量下判断可懂度，再对竞争声部做窄带小幅衰减，记录变化。练习二：对同一素材分别做宽浅与窄深两种衰减，听哪一种把乐器掏空。练习三：用一段节奏组素材做十秒与十分钟两种聆听，记录疲劳出现的位置。验收标准是：能说明八百到五千赫兹为何是信息区；能区分刺与清楚、厚与有力量；能描述先定主角再处理竞争者的顺序；看到中频越满越有力量的说法时，能指出主次分明这个前提。四项都做到，这一节就算读完。
-
 ## 相关条目
 
 进一步对照：[[glossary:eq]]、[[glossary:compressor]]、[[instrument:voice]]、[[period:contemporary]]。
@@ -102,10 +91,6 @@ The midrange is the easiest place to go wrong, because there brighter and cleare
 ```image
 {"src":"assets/images/prod-midrange-battle-en.svg","alt":"中频才是战场的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for The Midrange Is the Battlefield: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-You need a programme with a vocal or lead part, an equalizer capable of narrow cuts, and monitors that reveal consonants. You do not need to memorise every frequency, but you should know the difference between a wide cut and a narrow one. By the end you should answer four questions: why the midrange is a battlefield, why sharpness is not clarity, how to judge at low volume whether the midrange holds, and which treatments hollow instruments out. The goal is one usable sentence: in this programme, two to four kilohertz belongs to this part, and these others step back when it appears.
 
 ## What it is: the problem
 
@@ -128,10 +113,6 @@ Establish the lead between two and four thousand hertz, then cut the competing p
 5. Add a little saturation if density is needed, then return to the full section for a congestion check.
 6. Listen for ten minutes and note when fatigue appears as extra evidence of an overfull midrange.
 
-## A concrete case
-
-The first case is the wordless vocalise in openscore-000018. With a single lead it is easy to hear an overfull midrange: when the accompaniment enters there, the edges harden first and the vocal line blurs. Set the lead region first, then let the accompaniment step back. The second is the string quartet in musicnet-000067, with parts interwoven in the middle register, ideal for deciding who steps back: keep the first violin's edge around two to four kilohertz and apply wide shallow cuts around four hundred to eight hundred on viola and cello, then hear whether lines separate without thinning. The third is the soul kit in groove-000002, where snare and hi-hat concentrate in the midrange, useful for fatigue comparison: listen for ten seconds, then for ten minutes, and compare whether the stimulation becomes hard to bear. The three cases cover a single lead, interwoven parts and a rhythm section, showing how one judgement adapts to each.
-
 ## What to listen for
 
 Check that consonants are clear without stinging, that the snare attack emerges from behind the guitar, and that long listening does not tire you. The four mid notes below repeat; notice which one turns harsh first. For consonants, drop the level and judge only intelligibility; for the snare, return to normal level and judge whether the attack emerges; for fatigue, extend the time and do not let a ten-second conclusion substitute for ten minutes. The four notes are a starting example: if the first one stings, the source tone may be the issue; if only the last one does, accumulated energy may be.
@@ -140,7 +121,7 @@ Check that consonants are clear without stinging, that the snare attack emerges 
 {"type": "instrument", "gm": "Violin", "synth": "bowed", "phrase": ["G4", "A4", "B4", "C5"], "label": "Sustained notes in the midrange", "label_en": "Sustained notes in the midrange", "hint": "听每个音的边缘，想象人声与军鼓挤在同一块区域", "hint_en": "Hear each note's edge and picture a vocal and snare sharing that space"}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check | Pass condition |
 |---|---|---|---|
@@ -153,10 +134,6 @@ Check that consonants are clear without stinging, that the snare attack emerges 
 ## Common misconceptions
 
 That the midrange is just nasality and should be cut away; that brighter highs mean clearer sound; that a fuller middle means more power. All three treat a band as an enemy or a supplement. The midrange contains both information and problems, and removing nasality is not the same as solving congestion; high-frequency brightness adds air, not intelligibility; fullness and power differ because power comes from a clear hierarchy and intact transients. Write who owns this ground beside the session and answer it before each move, and most mis-operations disappear.
-
-## Practice and acceptance criteria
-
-Practice one: take a vocal plus accompaniment passage, judge intelligibility at low volume, make narrow small cuts to the competitor and record the change. Practice two: apply a wide shallow cut and a narrow deep cut to the same material and hear which one hollows the instrument. Practice three: use a rhythm section for ten-second and ten-minute listens and note where fatigue appears. Acceptance: you can say why eight hundred to five thousand hertz carries information; you can tell sharpness from clarity and thickness from strength; you can describe the order of owner first, competitors second; and when someone claims a fuller middle is more powerful, you can name clear hierarchy as the missing premise. All four mean this section is done.
 
 ## Related entries
 

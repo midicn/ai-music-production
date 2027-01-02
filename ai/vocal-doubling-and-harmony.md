@@ -16,13 +16,14 @@ instances: []
 sources:
   - https://www.ableton.com/en/live-manual/12/using-grooves/
   - https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "叠录与和声需比较真实声部的时间、音高和声道关系，并检查单声道求和；现成音乐播放不能区分真实重唱、复制延迟与生成声部。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -31,10 +32,6 @@ source_level: B
 ## 问题：为什么叠录会变薄
 
 两份几乎相同的波形叠在一起，时间差很小时会互相抵消，形成梳状滤波，高频先掉，声音变薄变尖。时间差拉到十五到三十毫秒，人耳才开始听成两个声源。失谐几音分也有帮助，因为共振峰错开后两份声音不再完全重合。真正的难点是让加厚后的结果仍像一条旋律，而不是四条各唱各的。
-
-## 读者前提与学习目标
-
-前提：你能把人声分到左右声道，做单声道求和，并能读出毫秒与音分的数值。学完后你应能做到四件事：区分叠录与和声两种操作；设置延迟与失谐的起始值；用单声道检查判断是否塌缩；为生成声音选一个相近但不同的音色做 double。
 
 ## 机制与判断标准
 
@@ -48,7 +45,7 @@ source_level: B
 | 和声音程 | 三度、六度优先 | 有无小二度碰撞 |
 | 单声道求和 | 每层都查 | 高频是否塌陷 |
 
-## 可执行步骤
+## 上手操作
 
 1. 主唱单独居中，不做宽度处理，作为判断的基准。
 2. 把 double 分到左右，各做五到十音分失谐和十到二十五毫秒延迟，电平低三到六分贝。
@@ -65,21 +62,7 @@ source_level: B
 {"src":"assets/images/vocaloid-family-map.svg","alt":"语音驱动克隆、歌声库角色和通用文本到歌声三列分别比较输入、可控性、署名、风险与适用场景，底部提示混用路线也要分别记录授权。","alt_en":"Speech-driven cloning, voicebank characters and general text-to-singing are compared by input, control, credit, risk and fit, with a note to record rights for every route used.","caption":"自绘示意图：先看输入是什么，再决定用哪条歌声路线。","caption_en":"Original diagram: identify the input before choosing a voice-synthesis route.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例：三层的取舍
-
-一段副歌先做一条主唱，再加两层 double，最后加一条三度和声。团队按单声道逐层检查。
-
-| 层 | 处理 | 单声道结果 | 决定 |
-|---|---|---|---|
-| 主唱 | 居中，无宽度 | 稳定 | 保留 |
-| double L | 延迟 15 ms，失谐 7 分，-4 dB | 高频略薄但可接受 | 保留 |
-| double R | 延迟 20 ms，失谐 9 分，-5 dB | 立体声变宽 | 保留 |
-| 第三层 double | 同音色再复制 | 高频明显塌陷 | 删除 |
-| 三度和声 | 低声部根音与三音 | 无小二度碰撞 | 保留 |
-
-结论是厚度来自两条 double 加一条和声，第三层被删；生成 double 用了不同音色以避免完全重合。声部写法见[和声控制](../harmony-control/)。
-
-## 失败案例与排查
+## 常见故障定位
 
 - 三层以后变薄变尖：删掉第三层，不要加更多层去补。
 - 单声道一合并就消失：把 double 的延迟拉到十五毫秒以上并增加失谐。
@@ -87,10 +70,6 @@ source_level: B
 - 和声与旋律打架：检查小二度碰撞，改用三度或六度，低声部写根音与三音。
 - 生成 double 和原唱完全重合：换相近但不同的音色或模型，不用同种子重跑。
 - A/B 偏向更响的版本：先对齐整体响度再判断厚度。
-
-## 练习与验收标准
-
-选一条八小节人声，做一条主唱、两条 double 和一条三度和声，逐层做单声道检查并写一张层次表。交付工程、单声道记录与最终 A/B 结论。验收标准是：主唱居中无宽度；double 有延迟、失谐与电平记录；和声优先三度六度且无小二度碰撞；每加一层都有单声道结果；塌陷层被删除而不是被掩盖；A/B 已做响度对齐。做到这些，你得到的是一条更厚的旋律，而不是一团互相打架的声音。
 
 ## 相关条目
 
@@ -104,10 +83,6 @@ Doubling records the same line two or more times and stacks the takes, making on
 
 Two nearly identical waveforms summed with a very small offset cancel each other, producing comb filtering: the top end drops first and the sound turns thin and sharp. Once the offset reaches fifteen to thirty milliseconds, the ear begins to hear two sources. A few cents of detuning also helps, because the formants no longer coincide exactly. The harder task is keeping the thickened result sounding like one melody rather than four lines each doing its own thing.
 
-## Prerequisites and learning goals
-
-You need to pan voices left and right, sum to mono and read millisecond and cent values. By the end you should be able to distinguish doubling from harmony; set starting delay and detune values; judge collapse with a mono check; and pick a similar but different timbre for a generated double.
-
 ## Mechanism and acceptance criteria
 
 Harmony stacking is a different operation: it changes pitch relationships, where thirds and sixths are stable, seconds tend to collide with the melody, and the lower part favours the root and third. Doubling changes density; harmony changes pitch structure; do not add both at once. Check in mono after every added layer. If it collapses, remove a layer instead of adding more to compensate.
@@ -120,7 +95,7 @@ Harmony stacking is a different operation: it changes pitch relationships, where
 | Harmony interval | Thirds and sixths first | Any minor-second collision |
 | Mono sum | Every layer | Whether the top end collapses |
 
-## Executable steps
+## Walkthrough
 
 1. Keep the lead centred with no widening; it is the reference for every judgement.
 2. Place doubles left and right, each detuned five to ten cents and delayed ten to twenty-five milliseconds, sitting three to six decibels lower.
@@ -151,7 +126,7 @@ A chorus began with one lead, then gained two doubles and a third-above harmony.
 
 Thickness came from two doubles plus one harmony; the third double was deleted, and the generated double used a different timbre to avoid complete overlap. Voice-leading practice is covered in [harmony control](../harmony-control/).
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - Thin and sharp after three layers: delete the third layer instead of adding more.
 - The doubles vanish in mono: push delay beyond fifteen milliseconds and increase detune.
@@ -160,11 +135,7 @@ Thickness came from two doubles plus one harmony; the third double was deleted, 
 - Generated double overlaps the lead exactly: use a different timbre or model rather than the same seed.
 - A/B favours the louder version: match integrated loudness before judging thickness.
 
-## Exercise and acceptance criteria
-
-Take an eight-bar vocal, build one lead, two doubles and a third-above harmony, run a mono check after each layer and write a layer sheet. Submit the session, mono record and final A/B conclusion. Pass when the lead is centred with no width; delays, detune and levels are recorded for doubles; harmony uses thirds and sixths with no minor-second collision; every layer has a mono result; collapsed layers were deleted rather than masked; and A/B was loudness-matched. Then you have one thicker melody, not a set of parts fighting each other.
-
-## Related entries
+### Related entries
 
 See also: [[glossary:doubling]], [[glossary:phase-check]], [[glossary:voicing]].
 :::

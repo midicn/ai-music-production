@@ -15,15 +15,15 @@ links: []
 sources:
   - https://ai.midicn.com/attribution-and-disclosure/
   - https://ai.midicn.com/contract-checklist/
-updated: "2026-12-12"
+updated: 2027-01-02
 reviewed_on: 2026-12-12
 next_review: 2027-06-10
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 上一课你学了权利地图，知道哪些地方有风险。这一课把权利判断**落成能签字的东西**：署名与披露怎么写，合同清单怎么过。核心观念：**署名说谁做了什么，披露说怎么做的——两句都要短而具体；别把不确定的权利写进合同。**
 
 ## 这节课你将学到
@@ -97,12 +97,11 @@ source_level: B
 
 ## 署名与合同：交付和声样例
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "progression", "key": "C4", "degrees": ["I", "IV", "V", "I"], "beat": 0.85, "label": "C 大调 I–IV–V–I", "label_en": "C major I–IV–V–I", "hint": "浏览器合成示意；把可复现的和声样例与生成记录一起交付，署名和合同才有具体指向。", "hint_en": "Browser-synthesised illustration; deliver a reproducible harmonic example with generation records so attribution has a concrete referent."}
 ```
-
 :::
 
 ::: en
@@ -185,5 +184,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "progression", "key": "C4", "degrees": ["I", "IV", "V", "I"], "beat": 0.85, "label": "C 大调 I–IV–V–I", "label_en": "C major I–IV–V–I", "hint": "浏览器合成示意；把可复现的和声样例与生成记录一起交付，署名和合同才有具体指向。", "hint_en": "Browser-synthesised illustration; deliver a reproducible harmonic example with generation records so attribution has a concrete referent."}
 ```
-
 :::

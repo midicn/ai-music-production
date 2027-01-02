@@ -22,11 +22,12 @@ instances:
 sources:
   - 符号音乐生成与音频生成的综述结论（ISMIR 公开论文）。
   - 生成式音乐工具的输入条件与输出形态，参考公开文档。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -35,10 +36,6 @@ source_level: B
 ## 为什么会用到
 
 一段音乐包含音高、节奏、和声、配器与演奏表情。生成哪一层，决定了输出能不能改、像不像、归谁。
-
-## 读者前提与学习目标
-
-开始前只需要分清两件事：你要的是可以改的东西，还是要的是直接听的东西。符号输出给你音符与控制器，音频输出给你完整的声音，两者解决的不是同一个问题。本节讲的流程与检查项都是起点和示例，不是对任何工具的规格承诺。读完应做到四件事：按交付目标选符号或音频路径；说出音高、节奏、和声、配器与演奏表情各由哪一层负责；检查调性、段落与时长的可控性；把工具版本与提示记下来以便复现。工具只给候选，判断仍由人做。
 
 ## 原理与流程
 
@@ -52,7 +49,7 @@ source_level: B
 {"src":"assets/images/prod-ai-music-introduction.svg","alt":"AI 音乐导论的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Introduction to AI Music: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先写清要的是小样、可编辑素材还是成品，三种目标对应不同输出路径。
 2. 要改就选符号或分层输出，要成品的听感就选音频输出，不拿一种去要求另一种。
@@ -67,11 +64,7 @@ source_level: B
 
 听段落转折是否生硬，和声是否长期停在同一个区域，重复是否机械。再听尾音与混响，判断它是音乐结束还是文件结束。
 
-## 具体案例
-
-用本页四首实例做一次可核查的路径对照：atepp-001875 是巴洛克创意曲的主题追逐，最适合看符号模型能不能学到结构而不是只学到音阶；thesession-000000 是同一首民间曲调的大量变体，能看出风格与具体版本的差别；oga-000033 是层层叠加的游戏配乐，适合判断音频生成能否做出同样的层次；atepp-000369 是自由速度的夜曲，最能检验生成结果有没有演奏呼吸。可核查的动作是：先选定要改的那一层，再拿对应实例做参照，逐项听结构、层次与呼吸。四首都列在本页实例里，可以在库中回听核查；这里不声称任何工具一定能生成同等质量的结果。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -90,16 +83,6 @@ AI 会作曲；听起来像就等于合法；一次生成就能交付。工具�
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","D4","E4","G4","A4","G4","E4"],"label":"一条可被续写的短句","label_en":"A short phrase waiting to be continued","hint":"听完最后两个音，想一个模型会怎样接下去，再想它会不会只是重复开头","hint_en":"After the last two notes, imagine how a model would continue, and whether it would simply repeat the opening"}
 ```
-## 练习与验收标准
-
-练习一：为同一段素材分别写出小样、素材、成品三种目标应选的输出路径。验收标准是能说明每条路径放弃了什么、换回了什么。
-
-练习二：用 atepp-001875 做参照检查一次生成的结构，写出主题有没有被追逐。验收标准是能指出结构证据，而不是只说听起来像。
-
-练习三：拿 oga-000033 对照层次，再听 atepp-000369 的呼吸。验收标准是能分别说出层次缺失与呼吸缺失各是什么样。
-
-练习四：为一次生成写可复现记录，包含版本、提示与条件、人工修改项。验收标准是另一人照记录能定位到同一版候选。
-
 ## 相关条目
 
 进一步对照：[[glossary:midi-protocol]]、[[glossary:sampler]]、[[glossary:music-copyright]]。
@@ -116,10 +99,6 @@ Making a machine produce music in a recognisable style is no longer hard. Making
 
 Music involves pitch, rhythm, harmony, orchestration and performance expression. Which layer is generated decides whether the output can be edited, how convincing it sounds and who owns it.
 
-## Prerequisites and learning goals
-
-Before starting, separate two things: whether you need something editable or something to hear as-is. Symbolic output gives notes and controllers; audio output gives a complete sound. They solve different problems. The flows and checks here are starting points and examples, not specifications of any tool. By the end you should be able to do four things: choose a symbolic or audio path from the delivery goal; say which layer owns pitch, rhythm, harmony, orchestration and expression; check control over key, section and duration; and record tool versions and prompts for reproduction. Tools offer candidates; judgement remains human.
-
 ## Principle and process
 
 Symbolic systems treat notes and controllers as data, learn context at the event level and output MIDI or notation, where one note is easy to change. Audio systems generate waveforms or spectra, sounding complete but hard to take apart. Training compresses a corpus into statistical patterns; generation samples under a prompt and conditions for style, section and length.
@@ -128,7 +107,7 @@ Symbolic systems treat notes and controllers as data, learn context at the event
 
 Decide whether you need a demo, material or a finished track. Choose symbolic or layered output when edits matter, audio when the finished sound matters. Check key, section and duration controls, keep a human editing stage, and log tool versions and prompts for reproduction.
 
-## Executable steps
+## Walkthrough
 
 1. Write down whether you need a demo, editable material, or a finished track. Each goal implies a different output path.
 2. Choose symbolic or layered output when edits matter, audio output when the finished sound matters; do not ask one to do the other's job.
@@ -143,11 +122,7 @@ Decide whether you need a demo, material or a finished track. Choose symbolic or
 
 Hear whether section changes are abrupt, harmony sits in one place and repetition feels mechanical. Then hear tails and reverb, and ask whether the music ends or the file ends.
 
-## A concrete case
-
-Use the four instances for a verifiable path comparison: atepp-001875 is a Baroque invention with a chasing theme, the clearest test of whether a symbolic model learns structure rather than scales; thesession-000000 holds many variants of one folk tune, showing the gap between a style and a specific version; oga-000033 is layered game music, suitable for judging whether audio generation can build the same layers; atepp-000369 is a rubato nocturne, the sharpest test of whether a result has performance breathing. The verifiable action is to pick the layer you need to edit, take the matching instance as reference, and check structure, layers and breathing in turn. All four are listed in this page's instances and can be re-listened to in the library; this entry makes no claim that any tool will match their quality.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -159,13 +134,6 @@ Use the four instances for a verifiable path comparison: atepp-001875 is a Baroq
 | Different runs give unrelated results | Versions and prompts were not recorded | Log version, prompt and conditions for reproduction |
 | Sounding alike is treated as usable | No rights check was run | Add a separate rights and attribution list before delivery |
 
-## Easy to get wrong
-
-AI composes; sounding similar is lawful; one generation is deliverable. Tools offer candidates; judgement remains human.
-
-```audiolab
-{"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "D4", "E4", "G4", "A4", "G4", "E4"], "label": "A short phrase waiting to be continued", "label_en": "A short phrase waiting to be continued", "hint": "听完最后两个音，想一个模型会怎样接下去，再想它会不会只是重复开头", "hint_en": "After the last two notes, imagine how a model would continue, and whether it would simply repeat the opening"}
-```
 ## Exercises and acceptance criteria
 
 Exercise one: for the same material, write which output path suits a demo, editable material and a finished track. The acceptance criterion is stating what each path gives up and what it buys.

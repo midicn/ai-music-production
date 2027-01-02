@@ -22,11 +22,12 @@ instances:
 sources:
   - Julius O. Smith, Physical Audio Signal Processing.
   - Curtis Roads, The Computer Music Tutorial.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -35,10 +36,6 @@ source_level: B
 不采样、不叠加正弦，能不能让合成器发出像真琴弦、真管体的声音？物理建模不录声音，而是把发声机制写成实时模型。
 
 可核查的判据有三条：一是改阻尼时尾音长度是否按预期变化，二是改激励时起音是否从拨变成击或吹，三是改琴体共鸣时中低频厚薄是否跟着动。三条都成立，说明模型真的在算机制，而不是在播放固定录音。
-
-## 读者前提与学习目标
-
-开始前只需知道弦与管的发声可以拆成激励与共鸣两部分：拨、击、吹是激励，弦或管体是共鸣器。不必先学波导数学，只要能分清激励方式与共鸣体就够。读完应做到四件事：说出激励与共鸣各自管什么；判断阻尼大小如何影响尾音；用琴体滤波改变厚薄而不改音高；在实例里辨认拨弦与按弦的变化。本节的参数描述是起点和示例，用来建立尺度感，不是某台设备的精确设置。
 
 ## 背后的机制
 
@@ -56,7 +53,7 @@ source_level: B
 {"src":"assets/images/prod-physical-modelling.svg","alt":"物理建模的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Physical Modelling: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先用一个基础拨弦模型，确认延迟长度决定音高，改变它时音高确实移动。
 2. 把阻尼从小往大调，记录尾音由长到短的听感变化。
@@ -76,18 +73,13 @@ source_level: B
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["E3","B3","E4","G4"],"label":"尼龙弦的拨弦","label_en":"A plucked nylon string","hint":"先听起音与余音，再想象阻尼加大，尾音会立刻收短；物理模型调的就是这根弦的损耗","hint_en":"Hear the attack and tail, then imagine more damping shortening the tail at once; a physical model tunes exactly that loss"}
 ```
-## 具体案例
-
-本页实例给出三种拨弦机制。oga-000195 是尼龙弦与闷音吉他交替，拨弦起音与琴体共鸣接近物理模型，适合听阻尼改变尾音长度：尼龙弦尾音长，闷音吉他尾音短。oga-000097 是三味线与钢琴并置，拨弦的短促衰减与琴弦张力感清楚，适合分辨激励方式与弦硬度如何塑造音头。oga-000134 是日本筝旋律配气氛铺底，拨弦的共鸣与按弦变化可辨，适合听按弦时音高与共鸣同时移动。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
 ## 容易弄错的
 
 把物理建模当成采样，它算的是机制而不是回放录音；以为模型一定比采样真实，参数不对时会更假；以为它只能做原声乐器，电吉他音箱与金属板也能建模。
 
 还有一种误判是把阻尼当成音量。阻尼改变的是能量衰减的速度，影响尾音长度与高频保留，不是整体响度。另一个误区是以为机制模型无需调参就能自动像真乐器，实际上参数不对时它比采样更假，因为错误机制产生的声音没有真实录音兜底。
 
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -99,23 +91,12 @@ source_level: B
 | 管乐听起来没有气感 | 吹气噪声太少 | 增加吹气噪声，注意不要盖过音高 |
 | 实例与模型对不上 | 把机制差异当成音色偏好 | 在库里回听，按起音、尾音、共鸣逐项核对 |
 
-## 练习与验收标准
-
-练习一：在基础拨弦模型上做三档阻尼。验收标准是能听出尾音由长到短，并说明阻尼改变的是损耗而不是音量。
-
-练习二：切换拨、击、吹三种激励。验收标准是能描述起音形状的变化，并指出哪一种最接近三味线的紧度。
-
-练习三：只改琴体共鸣，保持音高不变。验收标准是能听出中低频厚薄的变化，并确认音高没有移动。
-
-练习四：在 oga-000134 里听按弦后的变化。验收标准是能说明音高与共鸣同时变化，并解释为什么逐音采样难以重现这一点。
-
 ## 相关条目
 
 进一步对照：[[glossary:timbre]]、[[instrument:classical-guitar]]、[[instrument:violin]]、[[period:contemporary]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-physical-modelling-en.svg","alt":"物理建模的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Physical Modelling: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -125,10 +106,6 @@ source_level: B
 Without sampling or sines, can a synth sound like a string or tube? Physical modelling records no sound; it writes the mechanism as a real-time model.
 
 Three checks decide whether it works: whether tail length changes when damping changes, whether the attack turns from pluck to strike or breath when excitation changes, and whether low-mid weight follows the body resonance. When all three hold, the model is computing a mechanism rather than replaying a fixed recording.
-
-## Prerequisites and learning goals
-
-Before starting, know that a string or tube can be split into excitation and resonator: pluck, strike and blow are excitations, while the string or tube is the resonator. You need no waveguide mathematics; separating the two is enough. By the end you should be able to do four things: state what excitation and resonator each control; judge how damping changes tail length; change body weight without changing pitch; and identify plucking and fretting changes in the instances. The parameter descriptions here are starting points and examples for scale, not exact settings of any device.
 
 ## The mechanism
 
@@ -142,7 +119,7 @@ More damping shortens the tail, like a hand muting a string; less damping lets i
 
 Tune along four lines. Damping from high to low takes the tail from short to long, matching a muted string to an open one. Excitation switches among pluck, strike and breath, changing the attack shape. Body resonance raises or lowers low-mid weight without moving pitch. Tension and stiffness brighten the attack, and breath noise adds air to a wind model. Avoid extremes: too little damping self-oscillates and too much nonlinearity runs away. These figures are starting points and examples, and should be adjusted to the model's response.
 
-## Executable steps
+## Walkthrough
 
 1. Start with a basic plucked-string model and confirm that delay length sets pitch by changing it.
 2. Move damping from low to high and record the tail changing from long to short.
@@ -162,18 +139,7 @@ For a pluck, separate attack from tail: the attack comes from excitation and dif
 ```audiolab
 {"type":"instrument","gm":"Acoustic Guitar (nylon)","synth":"plucked","phrase":["E3","B3","E4","G4"],"label":"A plucked nylon string","label_en":"A plucked nylon string","hint":"Hear the attack and tail, then imagine more damping shortening the tail at once; a physical model tunes exactly that loss","hint_en":"Hear the attack and tail, then imagine more damping shortening the tail at once; a physical model tunes exactly that loss"}
 ```
-## A concrete case
-
-The instances give three plucking mechanisms. oga-000195 alternates nylon and muted guitar, whose attack and body resonance are close to a physical model, ideal for hearing damping change tail length: the nylon string rings long, the muted one short. oga-000097 sets shamisen beside piano, with short decay and clear string tension, suited to telling how excitation and stiffness shape the attack. oga-000134 pairs a koto melody with a pad, with audible resonance and fretting changes, ideal for hearing pitch and resonance move together. All three are listed in this page's instances and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Easy to get wrong
-
-That physical modelling is sampling, when it computes a mechanism; that a model is more real, when wrong parameters make it faker; that it only handles acoustic instruments, when cabinets and metal plates can be modelled too.
-
-Another misjudgement is treating damping as volume. Damping changes the rate of energy loss, affecting tail length and high-frequency retention, not overall loudness. Also avoid assuming a mechanism model automatically sounds real without tuning: with wrong parameters it sounds faker than a sample, because a wrong mechanism has no real recording to fall back on.
-
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|

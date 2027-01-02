@@ -14,13 +14,14 @@ order: 3
 links: ["[[instrument:voice]]", "[[glossary:master-rights]]", "[[glossary:music-copyright]]"]
 instances: []
 sources: ["https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-1-Digital-Replicas-Report.pdf", "https://elevenlabs.io/use-policy"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "声音与肖像权需要确认法域、当事人许可及服务使用规则，声音像不像只是事实之一；播放克隆声音不能证明有权使用其身份或录音。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -110,6 +111,11 @@ AI 复现歌手声音的技术问题往往最先出现，真正的问题是：�
 5. 写一版披露文案和一份停止发布说明，说明缺什么、谁负责、何时复核。
 
 验收标准不是“听起来能用”，而是权利可追溯到主体、使用落在约定范围内、撤回可执行、受众不会误认成真人表态。达不到就换路线；发布前仍有争议，先暂停。这里不提供法律保证，具体项目应回到官方监管资料、平台现行条款和专业意见。
+
+### 关联条目
+
+[[instrument:voice]]、[[glossary:master-rights]]、[[glossary:music-copyright]]
+:::
 
 ::: en
 ## Start with the right question: who does the voice point to?

@@ -23,18 +23,15 @@ sources:
   - https://midi.org/general-midi
   - 通用 MIDI 一级规范对音色表与通道的约定——依据来自 MMA 公开规范。
   - GM 2 增加的音色库与控制器，对照通用 MIDI 规范整理。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能把一份 MIDI 文件导入音序器，看到 Program Change 消息与第 10 通道上的鼓音符。不需要先熟悉整张音色表，但至少要能区分音色号在文件里与列表里的两种写法。读完你应该能回答四个问题：GM 解决的是什么兼容问题；128 个音色与 16 个族怎么对应；为什么鼓固定在第 10 通道；为什么文字音色名不能代替实际消息。更重要的是，你要能在事件列表里核查 Program Change 的位置、通道与编号，并在目标播放器上验证鼓键映射。
-
 ## 问题
 
 GM 是一份最小共同约定，让同一份文件在不同设备上大致可听。
@@ -75,7 +72,7 @@ GM 规定兼容行为与音色名称，不规定具体采样或音质。这里�
 {"src":"assets/images/prod-general-midi.svg","alt":"General MIDI 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for General MIDI: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一份 MIDI 文件，打开事件列表，逐通道找 Program Change 消息。
 2. 确认每条 Program Change 出现在该通道首个音符之前，并读出音色编号。
@@ -85,15 +82,7 @@ GM 规定兼容行为与音色名称，不规定具体采样或音质。这里�
 6. 在目标播放器完整回放，检查旋律音色可辨、鼓键映射正确。
 7. 保存事件列表记录，作为交付时的核查依据。
 
-## 具体案例
-
-设想一份文件在 A 设备上正常，在 B 设备上鼓变成钢琴。可核查的做法是：在事件列表里看鼓音符的通道号是否仍是第 10 通道，再确认 B 设备是否处于 GM 模式；若通道正确而设备未复位，问题在接收端状态而不是文件。
-
-第二个场景是弦乐听起来不对。做法是读出弦乐通道上的 Program Change 编号，按文件采用的编号写法对照 GM 音色表；库里的文件把弦乐放在 40 到 43 号，若你的文件编号落在别处，先核对写法再改编号。
-
-第三个场景是同一份文件换音源后强弱语义变了。做法是分别只听鼓与贝斯，确认鼓键含义是否保留；若鼓仍然正确，变化来自音色本身，不是映射错误。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -107,23 +96,12 @@ GM 规定兼容行为与音色名称，不规定具体采样或音质。这里�
 
 排查顺序建议固定为：通道、Program Change 编号、编号写法、设备模式、规范层级。先确认文件里的消息正确，再谈音质差异。
 
-## 练习与验收标准
-
-练习一：在一份文件里找出三个通道的 Program Change，写出通道号与编号。验收标准是你能在事件列表里定位 0xCn 消息，并说明它必须在首个音符之前。
-
-练习二：核查鼓音符的通道与键号范围，并在一台 GM 设备上回放。验收标准是鼓音落在打击乐器上，且你能指出是哪条消息证明它走的是第 10 通道。
-
-练习三：把一份文件的音色编号在 0–127 与 1–128 两种写法间转换，并回放对照。验收标准是你能在说明中写清所用写法，且转换后音色类别不变。
-
-完成这三步后，你应该能用消息层面的判据判断 GM 兼容性，而不是凭设备外观或音色名。做不到时，回到排查表按顺序重来。
-
 ## 相关条目
 
 进一步对照：[[glossary:midi-protocol]]、[[instrument:drum-kit]]、[[glossary:velocity]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-general-midi-en.svg","alt":"General MIDI 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for General MIDI: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -178,14 +156,6 @@ This source only plays a synthesised GM string reference. It will not switch dev
 6. Play the whole file in the target player and check for recognisable melodic sounds and correct drum mapping.
 7. Keep an event-list record as delivery evidence.
 
-## A concrete case
-
-Take a file that plays correctly on device A but turns drums into piano on device B. A checkable approach: look in the event list to see whether the drum notes still sit on channel 10, then confirm device B is in GM mode. If the channel is right and the device was not reset, the problem is receiver state rather than the file.
-
-A second case is strings that sound wrong. Read the Program Change on the string channel and compare its number with the GM sound table under the file's numbering convention. The library file places strings at 40 to 43; if yours sits elsewhere, settle the convention before changing the number.
-
-A third case is a file whose dynamics feel different after a sound-source change. Listen to drums and bass separately and see whether drum key meaning survived. If drums are still correct, the change came from the sounds themselves rather than from mapping.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -200,7 +170,7 @@ A third case is a file whose dynamics feel different after a sound-source change
 
 Keep the checking order fixed: channel, Program Change number, numbering convention, device mode, specification layer. Confirm the file's messages first, then discuss sound quality.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: find Program Changes on three channels of one file and write down each channel and number. You pass when you can locate a 0xCn message in the event list and explain why it must precede the first note.
 
@@ -210,7 +180,7 @@ Exercise three: convert a file's program numbers between 0–127 and 1–128 and
 
 After these three, you should judge GM compatibility by messages rather than by device appearance or sound names. If you cannot, go back to the check table in order.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:midi-protocol]], [[instrument:drum-kit]], [[glossary:velocity]].
 :::

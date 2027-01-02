@@ -22,15 +22,15 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Rhythm（Oxford University Press），用于核对节奏层与交错重音
   - Mark Levine, The Jazz Theory Book（Sher Music, 1995），用于核对律动与切分的组织方式
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="律动与节奏对位">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -102,10 +102,6 @@ source_level: B
 {"type":"instrument","drum":"36","synth":"perc","phrase":["36","42","38","42","36","42","38","46"],"label":"底鼓与军鼓的错位","label_en":"Kick and snare offset","hint":"听底鼓的落点与军鼓的落点怎样错开，再想贝斯该跟谁","hint_en":"Hear where kick and snare land apart, then decide which one the bass follows"}
 ```
 
-## 读者前提与学习目标
-
-这一篇面向已经能排鼓与贝斯、却总觉得律动发死的人。你不需要会打鼓，但要理解各层互补的意思。读完应能写出两小节锚点，让其他层错开半拍或一拍，并能用删掉一层切分、保留一个正拍来救回散掉的律动。目标是把律动理解成时间上的分工，而不是把某一轨写得更复杂。
-
 ## 是什么：先划清边界
 
 律动来自各节奏层的互补，不是某一轨有多复杂。底鼓、贝斯、军鼓与踩镲各管一个时间位置，错开落点，音乐才会向前走。节奏对位就是让这些层各有身份又能咬合。边界在于是否同一格：低频负责落点，中频负责切分，高频负责细分，三层不要同时落在同一格。三加三加二与六八对四四能产生推力，但至少保留一个稳定锚点。律动不等于复杂，稳定的锚加一处错位就够了。
@@ -118,7 +114,7 @@ source_level: B
 {"src":"assets/images/prod-groove-and-rhythmic-counterpoint.svg","alt":"律动与节奏对位的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Groove and Rhythmic Counterpoint: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 写两小节锚点，通常是底鼓与低音，落在稳定正拍上。
 2. 给军鼓一个与底鼓错开的落点，通常用休止制造回应。
@@ -127,15 +123,11 @@ source_level: B
 5. 若律动散，删掉一层切分，保留一个正拍，再重新加入。
 6. 加花时保持锚点位置不变，结束后回到原锚。
 
-## 具体案例
-
-设想一条 138 BPM 放克鼓组：底鼓在第一与第三拍附近，军鼓在第二与第四拍但稍晚，踩镲在十六分格上细分，三层彼此错开。贝斯跟底鼓还是跟军鼓，决定律动的走向。对照乔普林《枫叶拉格》：左手二拍低音提供稳定锚，右手切分旋律在其上错开，形成对位。再对照拉威尔《哈巴涅拉》：低音固定三加三加二，旋律在其上自由移动，锚点始终在。演示里底鼓与军鼓的落点错开，先听它们各自在哪，再决定贝斯跟谁。
-
 ## 怎么听出来：逐项核查
 
 听律动按四遍走。第一遍只听低频：底鼓与贝斯是否落在同一格，锚点是否稳定。第二遍听中频：军鼓的切分是否错开底鼓，有没有用休止制造回应。第三遍听高频：踩镲的细分是否填满空隙而不与锚点重合。第四遍做减法测试：静音一层，律动是变清楚还是散掉；若变清楚，那层是多余的切分。四遍都通过，律动才成立。若始终觉得死，问题多半是所有层都在同一格。
 
-## 失败案例与排查
+## 常见故障定位
 
 | 症状 | 可能原因 | 排查与补救 |
 | --- | --- | --- |
@@ -145,17 +137,12 @@ source_level: B
 | 交叉节奏听不出推力 | 没有稳定锚点 | 保留一个稳定声部，再叠交叉 |
 | 听起来像加厚的旋律 | 各层身份相同 | 给每层分配不同时间角色 |
 
-## 练习与验收标准
-
-写两小节锚点，加两层错开的节奏，再做一次三加三加二实验，最后做减法测试。验收标准：锚点在两小节内稳定；每层落在不同的时间格；减法测试中至少有一层可删而律动更清楚；加花后能回到原锚。若某项失败，先减层再加层。练习测的是时间分工的判断，不是节奏型数量。
-
 ## 相关条目
 
 进一步对照：[[glossary:syncopation]]、[[glossary:cross-rhythm]]、[[glossary:polyrhythm]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Groove and Rhythmic Counterpoint">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -248,19 +235,11 @@ When every part syncopates alike, the result sounds like one thickened melody; m
 5. If the groove scatters, delete one syncopated layer, keep a downbeat, then rebuild.
 6. Do not move the anchor during a fill; return to it afterwards.
 
-## A concrete case
-
-Imagine a 138 BPM funk kit: kick near beats one and three, snare on two and four but a touch late, hats subdividing sixteenths — three layers offset from one another. Whether the bass follows kick or snare decides the direction of the groove. Contrast Maple Leaf Rag: the two-beat left hand supplies a steady anchor and the syncopated right hand moves against it. Contrast the Habanera: a fixed three-plus-three-plus-two bass with the melody free above, the anchor never leaving. In the demo, hear where kick and snare land apart, then decide which one the bass follows.
-
-```image
-{"src":"assets/images/prod-groove-and-rhythmic-counterpoint-en.svg","alt":"律动与节奏对位的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Groove and Rhythmic Counterpoint: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## How to hear it: a checklist
 
 Four passes. Pass one, low end: do kick and bass share a cell, is the anchor stable. Pass two, middle: is the snare syncopation offset from the kick, with rests that answer. Pass three, top: do hats fill gaps without landing on the anchor. Pass four, subtraction: mute one layer and hear whether the groove clarifies or scatters; if it clarifies, that layer was redundant. Only when all four pass does the groove work. If it always feels dead, the likely cause is every layer landing in the same cell.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check and fix |
 | --- | --- | --- |
@@ -270,11 +249,11 @@ Four passes. Pass one, low end: do kick and bass share a cell, is the anchor sta
 | Cross-rhythm has no drive | No steady anchor | Keep one steady part, then add the cross-rhythm |
 | Sounds like one thickened melody | Layers share the same role | Give each layer a distinct time role |
 
-## Exercises and acceptance criteria
+### Exercises and acceptance criteria
 
 Write a two-bar anchor, add two offset layers, run one three-plus-three-plus-two experiment, then do a subtraction test. Acceptance criteria: the anchor stays stable for two bars; each layer lands in a different cell; at least one layer can be removed with a clearer groove; the anchor is restored after a fill. If any item fails, subtract before adding. The exercise tests judgement of time division, not the number of rhythmic patterns.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:syncopation]], [[glossary:cross-rhythm]], [[glossary:polyrhythm]], [[instrument:drum-kit]].
 :::

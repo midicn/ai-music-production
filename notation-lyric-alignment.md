@@ -24,11 +24,12 @@ sources:
   - Dorico 官方文档的歌词章节，音节输入、连字符与延长线
   - Sibelius 官方文档的歌词与分节歌设置
   - Elaine Gould, Behind Bars, Faber Music，歌词与音节对齐的通行规范
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -39,10 +40,6 @@ source_level: B
 中文一字一个音节，英文按元音切，复合词照词典断。花腔与拖腔是一个音节跨几个音，音符之间要连线，歌词只写一次，后面接延长线。衬词照实写，别留空位让人猜。切开之后先数每句的音节数，再数旋律上的音符数，差两个就顺着乐句找那两个音。
 
 切音节不是语言学练习，而是给后面的对齐建立可数的单位。中文一字一音的规定最省事，遇到拖腔才需要把一个字分摊到几个音上。英文的复合词容易断错，断错后音节数就会对不上。衬词如果不写出来，歌手只能自己猜，结果每次唱得不一样。数完两边之后，差几个就顺着乐句去找，不要从头到尾逐个试。
-
-## 读者前提与学习目标
-
-开始前只要能把一句歌词按字或按词分开，并数出一串音符的个数，就够用了。不需要先学声乐或语言学，知道一个字可以唱好几个音即可。读完应做到四件事：按语言规则切开音节；分辨一音一字、一音多字与一字多音三种情形；在旋律改动后重新核对各段歌词的归属；判断谱面数对了却唱不顺时该改节奏还是改词。文中的规则与写法都是起点和示例，用来建立尺度感，不是固定做法。下面的可执行步骤、具体案例、失败排查与练习验收，是通向这些目标的具体路径。
 
 ## 三种情形
 
@@ -66,7 +63,7 @@ source_level: B
 {"src":"assets/images/prod-notation-lyric-alignment.svg","alt":"歌词对齐的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Lyric Alignment: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 按语言规则切开歌词：中文一字一音节，英文按元音与词典断复合词。
 2. 数出每句的音节数，再数对应旋律的音符数，记下差值。
@@ -87,11 +84,7 @@ source_level: B
 {"type":"instrument","gm":"Choir Aahs","synth":"vocal","phrase":["G4","A4","B4","A4","G4"],"label":"五个音唱同一个音节，中间不能换字","label_en":"Five notes on one syllable, with no new word in between","hint":"听这串音的走向，再想每个音下面都写一个字会挤成什么样","hint_en":"Follow the line, then imagine a separate syllable printed under every note"}
 ```
 
-## 具体案例
-
-拿 mutopia-001432 做第一组对照：舒伯特《野玫瑰》三段歌词共用同一条旋律，每段都要塞进同一串音，照可执行步骤第 7 步逐节校。第二组用 mutopia-001435，《魔王》四个角色共用一条声乐轨，轨内还换过几次音色，适合检验改谱后歌词是否挂错声部。第三组用 cyberhymnal-000623，《Abide with Me》会众多节歌词逐节对同一条旋律，最适合练习分节歌的编号与逐节校对。这些都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -105,16 +98,6 @@ source_level: B
 ## 容易弄错的
 
 把歌词对不齐都归咎于音高；把连字符写成破折号；以为谱面数对就一定唱得顺；用 MIDI 文件核对歌词，而 MIDI 根本不保留音节信息。
-
-## 练习与验收标准
-
-练习一：在 mutopia-001432 上切分三段歌词并数出音节数。验收标准是能说明为什么分节歌要逐节校，以及音节数不一致时怎样处理。
-
-练习二：为一段旋律分别写出一音一字、一音多字与一字多音的标注。验收标准是能说出三种情形各自最容易出什么错。
-
-练习三：在 mutopia-001435 上改动一处旋律，再重新核对歌词归属。验收标准是能指出插入音符后哪一段会整体后移，并确认是否挂错声部。
-
-练习四：找一处谱面数对却唱不顺的地方。验收标准是能判断问题在时值与气口，并说明为什么改节奏而不是改词。
 
 ## 相关条目
 
@@ -134,10 +117,6 @@ Chinese gives one syllable per character. English divides at vowels, and compoun
 
 Dividing syllables is not a linguistic exercise; it creates countable units for alignment. The one-character-one-syllable rule in Chinese is the simplest, and only melisma needs one character spread across several notes. English compounds are easy to divide wrongly, which then throws off the count. Filler syllables must be written or the singer guesses differently each time. After counting both sides, follow the phrase to find the difference rather than testing every note from the start.
 
-## Prerequisites and learning goals
-
-Before starting, it is enough to split a line of lyrics into characters or words and count a string of notes. You do not need voice training or linguistics first; knowing that one syllable can be sung on several notes is enough. By the end you should be able to do four things: divide syllables by language rules; distinguish one-note-one-syllable, two-syllables-one-note and one-syllable-many-notes; recheck each stanza's ownership after a melodic edit; and decide whether to change rhythm or words when the page counts correctly but singing is cramped. The rules and writing styles here are starting points and examples for getting a sense of scale, not fixed practice. The executable steps, concrete case, troubleshooting and exercises below are the route to those goals.
-
 ## Three cases
 
 Chinese song mostly sets one note per character, with melisma in drawn-out phrases; English hymns put two syllables on one note in abbreviations and fast lines. Each case is written differently, and mixing them makes the page contradict itself.
@@ -156,7 +135,7 @@ In most programs lyrics attach to notes. Insert one note and every later syllabl
 
 Attachment is what makes entry convenient and what makes edits fail: insert a note and every later syllable moves. So after a melodic edit the first task is not to check pitches but to recheck which stanza each syllable belongs to. Repeated sections need special care because the second pass may repeat the same words or jump back to the first stanza, and the program will not decide for you. Number the stanzas and proof each because counts usually differ. Proofing must happen on the page because MIDI keeps no syllables, hyphens or extensions.
 
-## Executable steps
+## Walkthrough
 
 1. Divide the lyrics by language rules: one syllable per Chinese character, English at vowels and dictionary compounds.
 2. Count each phrase's syllables and the melody's notes, then log the difference.
@@ -177,11 +156,7 @@ Page turns break most often because the split word and its hyphen are divided ac
 {"type": "instrument", "gm": "Choir Aahs", "synth": "vocal", "phrase": ["G4", "A4", "B4", "A4", "G4"], "label": "Five notes on one syllable, with no new word in between", "label_en": "Five notes on one syllable, with no new word in between", "hint": "Follow the line, then imagine a separate syllable printed under every note", "hint_en": "Follow the line, then imagine a separate syllable printed under every note"}
 ```
 
-## A concrete case
-
-Use mutopia-001432 for the first comparison: three stanzas of Schubert's Heidenröslein fit one melody, so each must be pressed into the same string of notes; follow step 7 and proof stanza by stanza. The second pair is mutopia-001435, where Erlkönig runs four characters on one vocal track with timbre changes, ideal for checking whether a melodic edit attached text to the wrong voice. The third is cyberhymnal-000623, where Abide with Me fits several stanzas to one tune, best for practising stanza numbering and per-stanza proofing. All are in this page's instance list and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -206,7 +181,7 @@ Exercise three: make one melodic edit on mutopia-001435 and recheck lyric owners
 
 Exercise four: find a place where the page counts correctly but singing is cramped. The acceptance criterion is diagnosing note values and breath and explaining why the rhythm, not the words, should change.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:lied]], [[glossary:strophic-form]], [[glossary:slur]], [[glossary:tie]].
 :::

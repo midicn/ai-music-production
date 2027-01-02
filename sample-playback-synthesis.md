@@ -22,11 +22,12 @@ instances:
 sources:
   - Curtis Roads, The Computer Music Tutorial.
   - MIDI Association, General MIDI 1 Sound Set.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -35,10 +36,6 @@ source_level: B
 采样器里只有几个录好的音，为什么按不同的键都能响，而且听起来仍像那件乐器？采样回放合成要回答「一个音如何变成一整片键盘」。
 
 答案可以拆成三个可核查的动作：按键先选一个样本，再按比例改变播放速度以改变音高，最后用循环把短录音延长。三个动作各有破绽，选样不当会露音区接缝，变调过多会像加速录音，循环点对不齐会产生脉动。
-
-## 读者前提与学习目标
-
-开始前只需知道录音是一段随时间变化的波形，放快一点音高就升高、时长就变短，放慢则相反。不必先学采样器内部结构，只要能分清键区、力度层与循环点三件事就够。读完应做到四件事：说明一个样本怎样覆盖多个键；判断变调过多会露出什么；听出循环点对不齐的脉动；区分持续音与击发音两类采样。本节的参数描述是起点和示例，用来建立尺度感，不是固定设置。
 
 ## 背后的机制
 
@@ -56,7 +53,7 @@ source_level: B
 {"src":"assets/images/prod-sample-playback-synthesis.svg","alt":"采样回放合成的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Sample Playback Synthesis: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 在一个样本上向上下各变调一个八度，听音高、尾音长度与共振如何一起变化。
 2. 找出样本开始露"加速录音"感的位置，记录还能接受的范围。
@@ -76,18 +73,13 @@ source_level: B
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","E4","G4","C5"],"label":"一个样本铺满四个音","label_en":"One sample spread across four notes","hint":"先按真实音色听采样，再按合成近似听模型；注意越高音越像被加速的录音，尾音也越短","hint_en":"Play the real timbre, then the synth approximation; the higher notes sound like a sped-up recording and their tails shorten"}
 ```
-## 具体案例
-
-本页实例给出三种采样形态。oga-000330 是钢琴、电钢琴与无品贝斯同场，三种采样音色的音头差别清楚，适合判断力度层与音区划分是否到位。oga-000195 是尼龙弦与闷音吉他交替，拨弦噪声与衰减来自录音而非振荡器，适合听录音细节带来的真实感。oga-000143 是拉杆风琴与管钟并置，持续音与击发音是两类采样，适合核对循环策略：前者靠循环延长，后者靠长衰减自然维持。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
 ## 容易弄错的
 
 以为采样回放只是「放录音」；以为一个样本能覆盖所有音区；忽略循环点与力度层对真实感的影响。
 
 采样回放是一条完整的合成链：选样、变调、循环、交叉淡化、滤波与包络，每一步都可能露馅，不能只用"录音真实"一句话概括。另一个误区是把滤波当成万能修补，滤掉亮边的同时也滤掉了原乐器的质感，正确的做法是先控制变调范围与循环点，再考虑滤波。
 
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -99,23 +91,12 @@ source_level: B
 | 轻重只有音量变化 | 力度层太少 | 增加力度层，让音色随力度改变 |
 | 滤波后失去原乐器质感 | 截止收得太低 | 先控制变调与循环，再少量滤波 |
 
-## 练习与验收标准
-
-练习一：把一个样本上下各变调一个八度。验收标准是能听出尾音变短与共振上移，并指出还能接受的范围。
-
-练习二：移动循环点三次，从靠近音头到靠近尾部。验收标准是能听出音色由紧变松，并找出周期脉动开始的位置。
-
-练习三：用单层与多层力度的样本弹同一个音。验收标准是能说出力度的差别何时从音量变成音色。
-
-练习四：在 oga-000143 里对照持续音与击发音。验收标准是能说明两者为什么需要不同的循环策略，并指出各自的破绽出现在哪里。
-
 ## 相关条目
 
 进一步对照：[[glossary:sampler]]、[[glossary:timbre]]、[[instrument:samplers]]、[[period:modern]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-sample-playback-synthesis-en.svg","alt":"采样回放合成的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Sample Playback Synthesis: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -125,10 +106,6 @@ source_level: B
 A sampler holds a handful of recorded notes, yet every key sounds and still reads as the original instrument. How does one note become a keyboard?
 
 The answer splits into three checkable actions: select a sample for the key, change playback speed in proportion to pitch, and extend a short recording with looping. Each has its own flaw: poor selection exposes key-zone seams, excessive transposition sounds like an accelerated recording, and misaligned loop points produce pulsing.
-
-## Prerequisites and learning goals
-
-Before starting, know that a recording is a waveform over time: play it faster and pitch rises while duration shortens, and vice versa. You need not learn the sampler's internals; separating key zones, velocity layers and loop points is enough. By the end you should be able to do four things: explain how one sample covers many keys; judge what excessive transposition reveals; hear pulsing from misaligned loops; and distinguish sustaining from struck samples. The parameter descriptions here are starting points and examples for scale, not fixed settings.
 
 ## The mechanism
 
@@ -142,7 +119,7 @@ The further a sample is transposed, the more it resembles an accelerated recordi
 
 Tune along four lines. Smaller transposition sounds more natural; beyond an octave or two from the source the accelerated character shows. Moving loop points back from the attack takes the tone from tight to loose, but too close to the tail reveals periodicity. More velocity layers turn a change of loudness into a change of colour, closer to a real instrument. Filter cutoff tames bright edges, but too much costs character. These figures are starting points and examples, and should be adjusted to sample quality.
 
-## Executable steps
+## Walkthrough
 
 1. Transpose one sample up and down an octave and hear how pitch, tail length and resonance move together.
 2. Find where the accelerated-recording character appears and record the usable range.
@@ -162,18 +139,7 @@ When transposing, listen to tail length and resonance rather than pitch alone: a
 ```audiolab
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["C4", "E4", "G4", "C5"], "label": "One sample spread across four notes", "label_en": "One sample spread across four notes", "hint": "先按真实音色听采样，再按合成近似听模型；注意越高音越像被加速的录音，尾音也越短", "hint_en": "Play the real timbre, then the synth approximation; the higher notes sound like a sped-up recording and their tails shorten"}
 ```
-## A concrete case
-
-The instances give three sampler shapes. oga-000330 places piano, electric piano and fretless bass together, with clear attack differences among three sampled tones, suited to judging whether velocity layers and key zones are well divided. oga-000195 alternates nylon and muted guitar, where pluck noise and decay come from the recording rather than an oscillator, ideal for hearing the realism recording detail brings. oga-000143 sets a drawbar organ beside tubular bells, two kinds of sample: sustaining and struck, useful for checking loop strategy, since one is extended by looping and the other by a long natural decay. All three are listed in this page's instances and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Easy to get wrong
-
-That sample playback is merely pressing play on a recording; that one sample can cover the whole keyboard; that loop points and velocity layers hardly affect realism.
-
-Sample playback is a full synthesis chain: selection, transposition, looping, crossfade, filtering and envelope, any of which can show a flaw, so "the recording is real" is not enough. Another mistake is treating filtering as a universal repair; removing bright edges also removes the instrument's character, so control transposition range and loop points first.
-
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|

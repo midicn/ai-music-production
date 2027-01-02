@@ -17,15 +17,15 @@ sources:
   - https://huggingface.co/stabilityai/stable-audio-open-1.0
   - https://www.itu.int/rec/R-REC-BS.1770/en
   - https://www.copyright.gov/ai/
-updated: "2026-12-17"
+updated: 2027-01-02
 reviewed_on: 2026-12-17
 next_review: 2027-06-15
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 这是整门课的收束，不再引入新工具。你要独立完成一个从需求到交付的项目，并把每一步的证据放进同一个档案：为什么选这个模型、生成过什么、改了什么、授权怎么核对、最终文件在哪里。**能交付、能复查、能向别人解释**，比「抽到一条好听的」更重要。
 
 ## 学习目标
@@ -151,14 +151,13 @@ midicn-capstone-<yourname>/
 
 恭喜你完成 AI 音乐实验室 16 课。回到[栏目目录](../lab-index/)可以按任何一课复习；想重新跑一遍本地环境，从[第 0 课](../lab-l00-start-here/)或[第 1 课](../lab-l01-first-local-model/)开始。
 
-## 毕业项目的和声收束
+### 毕业项目的和声收束
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "progression", "key": "C4", "degrees": ["I", "IV", "V", "I"], "beat": 0.9, "label": "C 大调 I–IV–V–I 收束", "label_en": "C major I–IV–V–I cadence", "hint": "浏览器合成示意；用最清楚的正格收束作为项目终点参照，再检查成品是否真正回到主和弦。", "hint_en": "Browser-synthesised illustration; use a clear authentic cadence as the endpoint reference and check the final returns home."}
 ```
-
 :::
 
 ::: en
@@ -277,17 +276,6 @@ Write in `40-deliver/README.md` or a separate `RETROSPECTIVE.md`:
 
 Afterwards, write useful versions, timings, VRAM and pitfalls back into your `MODEL-REGISTER.md` and `ISSUES.md` so next time reuses evidence instead of starting over.
 
-## Self-check
-
-- [ ] I produced evidence for gates G0–G6, not just one audio file;
-- [ ] Final delivery passes the Lesson 4 P0 and Lesson 9 delivery checks, with at least one paired/two-version review;
-- [ ] My DAW session and pack open/play outside the original paths, with specs matching the sheet;
-- [ ] My licence register covers six layers with no open red, and attribution/AI disclosure is factual;
-- [ ] My retrospective explains model choice, time split, limits and three next actions;
-- [ ] I fabricated no data/sources and delivered across no rights red line.
-
-Congratulations on finishing all 16 lessons of AI Music Lab. Return to [the catalogue](../lab-index/) to review any lesson; to rerun the local setup, start from [Lesson 0](../lab-l00-start-here/) or [Lesson 1](../lab-l01-first-local-model/).
-
 ## Capstone harmonic closure
 
 This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
@@ -295,5 +283,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "progression", "key": "C4", "degrees": ["I", "IV", "V", "I"], "beat": 0.9, "label": "C 大调 I–IV–V–I 收束", "label_en": "C major I–IV–V–I cadence", "hint": "浏览器合成示意；用最清楚的正格收束作为项目终点参照，再检查成品是否真正回到主和弦。", "hint_en": "Browser-synthesised illustration; use a clear authentic cadence as the endpoint reference and check the final returns home."}
 ```
-
 :::

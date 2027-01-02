@@ -14,11 +14,12 @@ order: 1
 links: ["[[glossary:daw]]", "[[glossary:stems]]", "[[glossary:midi-protocol]]"]
 instances: ["groove-000006 | 节奏网格与分轨编辑的入口，适合检查事件是否可逐项修改", "groove-000007 | 同一节奏材料的不同演绎，用于比较微时序与人性化", "mutopia-000622 | 旋律与结构参照，用于说明符号素材进入音频制作前的编辑价值"]
 sources: ["https://github.com/facebookresearch/audiocraft", "https://elevenlabs.io/docs/overview/capabilities/music", "https://deepmind.google/models/lyria/", "https://stability.ai/stable-audio", "https://help.suno.com/en/", "https://docs.acestudio.ai/", "https://github.com/MoonInTheRiver/DiffSinger", "https://github.com/magenta/magenta", "https://github.com/facebookresearch/demucs", "https://www.izotope.com/en/products/rx.html", "https://www.izotope.com/en/products/ozone/engineers", "https://y.qq.com/tme_studio/index.html", "https://tianyin.music.163.com/editor/", "https://platform.mureka.ai/docs/"]
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

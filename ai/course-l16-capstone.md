@@ -15,15 +15,15 @@ links: []
 sources:
   - https://ai.midicn.com/work-30s-ad/
   - https://ai.midicn.com/project-client-revision-system/
-updated: "2026-12-12"
+updated: 2027-01-02
 reviewed_on: 2026-12-12
 next_review: 2027-06-10
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 这是最后一课，也是毕业项目。前面 15 课你学了路线、选型、模型、提示词、迭代、结构、导入、混音、人声音效、母带、权利、合同、评估交付。这一课把它们**合起来走通一遍**：独立做一个真实任务，从需求到交付。核心观念：**这门课教你的不是某个工具，是一套可迁移的工作方式。**
 
 ## 这节课你将完成
@@ -184,12 +184,9 @@ source_level: B
 ## 课程导航
 
 [← 上一课：第 15 课 · 评估与交付](../course-l15-eval-delivery/) · [📋 课程目录](../course-index/)
-
-
 :::
 
 ::: en
-
 This is the last lesson and the capstone. In the previous 15 lessons you learned routes, selection, models, prompts, iteration, structure, importing, mixing, vocals and SFX, mastering, rights, contracts, evaluation and delivery. This lesson **combines them into one run**: independently do a real task, from brief to delivery. The core idea: **this course teaches not a specific tool but a transferable way of working.**
 
 ## What you will complete in this lesson
@@ -350,6 +347,4 @@ This course gives you the **AI music workflow** — selection, prompting, genera
 ## Course navigation
 
 [← Previous: Lesson 15 · Evaluation and Delivery](../course-l15-eval-delivery/) · [📋 Catalogue](../course-index/)
-
-
 :::

@@ -31,15 +31,15 @@ tool_platforms: [通用]
 tool_price: 不适用
 tool_jobs: [流程]
 tool_verified: 2026-10-31
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="直播音频">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -127,10 +127,6 @@ source_level: B
 {"type":"instrument","gm":"Pad 2 (warm)","synth":"bowed","phrase":["C3","G3","C4","E4"],"label":"人声下面的四音铺底","label_en":"A four-note bed under a voice","hint":"先听铺底，再想人声进来时它该退多少","hint_en":"Hear the bed first, then decide how far it should drop when the voice enters"}
 ```
 
-## 读者前提与学习目标：这是什么
-
-前提：你能画出话筒、桌面声与音乐各自的信号路径，知道回授与梳状滤波的意思。学完要能用一张场景表把直播音频调到可懂：人声清楚、床退让、触发音不抢话。下文的赫兹、分贝与毫秒都是起点，具体值按设备调整。四要素对应四件事：是什么指信号链与三层声音，为什么指可懂度与监听的约束，怎么听出来靠本页 audiolab，哪里容易错在末尾表里逐条排查。
-
 ## 为什么这些判据成立
 
 直播音频最常见的坏法不是音质差，是回授、延迟和双重监听：主播同时听声卡直监和软件监听，会出现梳状滤波。先画信号链，监听只留一条路径；缓冲区先保稳定再加插件，机器吃不消时掉帧比音质更伤直播。人声、床与触发音各管一件事：人声要可懂，高通 80–100 Hz、轻压缩、少量去齿音；床只做气氛与填空，比人声低 12–18 dB；触发音短、峰值低于人声。混响太多会糊字头；床一直满编会盖住说话；侧链释放留长一点，句间回来才不会抽气。音乐只用有授权的版本，否则回放和剪辑片段会被静音。
@@ -139,7 +135,7 @@ source_level: B
 {"src":"assets/images/prod-job-live-stream.svg","alt":"直播音频的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Live Stream Audio: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：怎么听出来
+## 上手操作
 
 1. 先画信号链：话筒进接口，游戏声与桌面声各走一路，音乐播放器单独一路，全部汇到直播软件。
 2. 监听只留一条路径，缓冲区先保稳定再加插件，避免梳状滤波与掉帧。
@@ -148,11 +144,7 @@ source_level: B
 5. 床比人声低 12–18 dB，侧链释放留长；触发音只在真的节点响，峰值低于人声。
 6. 听本页 audiolab 的四音铺底，先听铺底，再想人声进来时它该退多少；用手机外放确认字头。
 
-## 具体案例
-
-示例一：聊天场景。起点写法是人声高通 80–100 Hz 加轻压缩，床比人声低 12–18 dB，报幕时手拉或侧链退让。示例二：游戏场景。游戏声单独一路，不进人声压缩；音乐加限制器防突然峰值，通知音不要连发。示例三：断流重连。场景恢复默认，每路名字与推子前后一致，照信号链图重搭。三例的共同点是：一路一名、场景存音量、授权音乐。
-
-## 失败案例与排查：哪里容易错
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查起点 |
 |---|---|---|
@@ -163,18 +155,12 @@ source_level: B
 | 回放被静音 | 音乐无授权 | 起点：只用有授权的版本 |
 | 直播响录像轻 | 电平不一致 | 起点：统一直播与录制电平 |
 
-## 练习与验收标准
-
-练习一：画出自己直播的信号链，标出每路的名字与前后推子。验收：监听只有一条路径。练习二：做聊天、游戏、休息三个场景并存一套音量。验收：切换时音乐先降再开麦。练习三：用手机外放听一段，写出字头是否清楚。验收：每个字都听得清，床不抢话。三项全过，才说明你把直播音频当成了一张可核查的场景表。
-
 ## 相关条目
 
 进一步对照：[[glossary:loudness-normalization]]、[[glossary:headroom]]、[[instrument:polysynth]]。
 :::
 
 ::: en
-
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Live Stream Audio">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -262,15 +248,7 @@ Name every path and keep pre-fader and post-fader consistent. Give the voice a h
 
 The voice is too quiet and the music too full. Reverb sounds like a bathroom. On a phone speaker only low-end rumble remains. Alerts fire in bursts. A music claim mutes the replay. A sample-rate mismatch bends the pitch. Double monitoring creates comb filtering. The stream is loud and the recording is quiet. Over-compression flattens laughter and shouts. System stereo mix sends every desktop notification to air.
 
-## Prerequisites and learning goals: what this is
-
-You can draw separate signal paths for the microphone, desktop sound and music, and you know feedback and comb filtering. By the end you should use one scene table to make stream audio intelligible: a clear voice, a bed that yields, and triggers that never talk over the host. Hertz, decibels and milliseconds below are starting points; set them to your gear. The four signals map to four questions: what the signal chain and the three layers are, why intelligibility and monitoring constrain them, how to hear it in the audiolab, and where it goes wrong in the table at the end.
-
-## Why these criteria hold
-
-The usual failure in stream audio is not poor tone but feedback, delay and double monitoring: hearing both direct and software monitoring produces comb filtering. Draw the chain first and keep one monitoring route; favour a stable buffer before plug-ins, since dropped frames hurt a stream more than tone. Voice, bed and triggers each have one job: the voice needs intelligibility with a high-pass at 80–100 Hz, light compression and some de-essing; the bed supplies atmosphere at 12–18 dB under the voice; triggers stay short and below the voice. Too much reverb blurs consonants, a bed left full covers speech, and a longer sidechain release keeps it from pumping between phrases. Use only licensed music, or the replay and clips will be muted.
-
-## Executable steps: how to hear it
+## Walkthrough
 
 1. Draw the chain: microphone into the interface, game and desktop audio on separate paths, music player on its own path, all summed in the streaming software.
 2. Keep one monitoring route and favour a stable buffer before adding plug-ins, avoiding comb filtering and dropped frames.
@@ -279,11 +257,7 @@ The usual failure in stream audio is not poor tone but feedback, delay and doubl
 5. Keep the bed 12–18 dB under the voice with a longer release, and fire triggers only at real moments with peaks below the voice.
 6. Hear the audiolab's four-note bed: first the bed alone, then how far it should drop when the voice enters, and check the consonants on a phone speaker.
 
-## A concrete case
-
-Case one, a talk scene. Starting point: the voice has a high-pass at 80–100 Hz and light compression, the bed sits 12–18 dB below, and it is ridden or sidechained down during announcements. Case two, a game scene. Game audio is a separate path outside the vocal compressor, the music has a limiter against sudden peaks, and alerts do not fire in bursts. Case three, a reconnect. Scenes return to default, every path keeps its name and pre/post-fader setting, and the chain is rebuilt from the diagram. All three share one rule: one name per path, levels saved per scene, and licensed music only.
-
-## Failure cases and troubleshooting: where it goes wrong
+## Troubleshooting
 
 | Symptom | Likely cause | First check |
 |---|---|---|

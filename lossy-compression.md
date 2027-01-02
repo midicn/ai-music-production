@@ -20,19 +20,16 @@ instances:
 sources:
   - 心理声学模型与掩蔽阈值的通识；音频编码教材是主要依据。
   - Opus 与 AAC 的公开测试资料——依据来自规范与听测报告。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 有损编码的难点不在让它变小，而在变小之后还能不能听不出差别。这一节从掩蔽讲起，给出从母版到候选文件的对照流程，并用三类素材说明哪些地方最容易露出代价。
-
-## 读者前提与学习目标
-
-开始前你需要一份无损母版、一个可以编码与解码的工具，以及一段能重复对切的听音片段。你不必先学完心理声学，但要理解采样率、码率与声道数分别描述什么。读完这一节，你应能回答四件事：有损压缩是什么、为什么代价集中在瞬态与高频、怎么在受控条件下把代价听出来、以及哪些关于码率的常见说法缺少前提。学习目标是一句可执行的流程：从同一份母版出发，在匹配时间与电平之后，说出两版之间到底差在哪里。
 
 ## 是什么：问题
 
@@ -50,7 +47,7 @@ source_level: B
 {"src":"assets/images/prod-lossy-compression.svg","alt":"有损压缩原理的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for How Lossy Compression Works: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一份无损母版，记下它的采样率、位深与时长，后续所有候选都从它出发。
 2. 按目标平台、用途与兼容性要求，选一组起点设置：编码器、码率与声道数各记一项。
@@ -58,10 +55,6 @@ source_level: B
 4. 把候选解码回与母版相同的格式，匹配时间起点与电平，再做盲听。
 5. 按瞬态前、持续高频、立体声定位、安静尾音四个位置逐项记录，听不出也照样记。
 6. 看完文件名后复核一次，把设置、素材与结论写进交付记录，换素材时重新验证。
-
-## 具体案例
-
-第一个案例是 atepp-001868 的密集变奏音符素材。它适合另渲染后制作编码测试：先把音符用固定音源渲染成无损文件，再生成候选，重点听快速音符之间是否出现模糊与预回声。第二个案例是 groove-000000 的鼓组瞬态源素材。它本身不包含编码器生成的预回声，因此可以作为干净的参照；把编码后的军鼓音头与它对齐比较，才不会把源素材的短促误认为编码伪影。第三个案例是 thesession-000083 的单声部旋律素材。它本身没有不同码率的编码对照，所以要先自行生成两版，再在匹配电平后切换听。单声部最容易被误判为“怎么编都没差别”，实际上安静尾音与高频泛音最容易露出变化。三类素材分别覆盖密度、瞬态与稀疏旋律，合起来才能避免用一种音乐替所有音乐下结论。
 
 ## 怎么听出来：听什么
 
@@ -71,7 +64,7 @@ source_level: B
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["C5","E5","G5","C6","G5","E5","C5"],"label":"快速音型参照","label_en":"Fast-figure reference","hint":"这段没有码率开关。把同一无损音频分别编码、解码后匹配电平，才可检查预回声和高频伪影。","hint_en":"There is no bitrate switch. Encode and decode the same lossless audio at different settings, then match level to inspect pre-echo and high-frequency artifacts."}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 | 通过标准 |
 |---|---|---|---|
@@ -85,10 +78,6 @@ source_level: B
 
 有损解码后转存无损格式可以避免下一次再编码，但不会恢复已经丢弃的信息。码率也不是跨编码器统一的质量标尺；应把文件体积、延迟、兼容性与受控听音结果一起考虑。把这两条误解合起来看，问题都在于想用一个数字代替一次判断。转存无损只是换容器，不是把信息找回来；码率相同的两种编码器面对同一段素材，结果可能不同。把素材、设置、监听条件与结论写在一起，才是一份能被复核的记录。
 
-## 练习与验收标准
-
-练习一：从同一份无损母版生成两版候选，匹配时间与电平后做一次盲听，写下四处检查位置的差异。练习二：用一段密集音型与一段单声部分别对照，说明为什么同一设置给出不同结论。练习三：把一段有损文件转存为无损格式后再听，确认已丢信息没有回来，并写出你的判断依据。验收标准是：能说明掩蔽、变换与量化各自扮演的角色；能区分预回声、带宽变化与调制伪影；能描述一套从母版到盲听的完整流程；看到某个码率必然透明的说法时，能指出它缺少的素材与监听前提。四项都做到，这一节就算读完。
-
 ## 相关条目
 
 进一步对照：[[glossary:sample-rate]]、[[glossary:monitoring]]。
@@ -96,10 +85,6 @@ source_level: B
 
 ::: en
 The hard part of lossy coding is not making a file smaller; it is making the reduction hard to hear. This section starts from masking, gives a controlled workflow from master to candidate, and uses three kinds of material to show where the cost appears first.
-
-## Reader prerequisites and learning goals
-
-You need a lossless master, a way to encode and decode, and a listenable excerpt you can switch repeatedly. You do not need to finish psychoacoustics first, but you should know what sample rate, bitrate and channel count describe. By the end you should answer four questions: what lossy compression is, why the cost concentrates in transients and highs, how to hear it under controlled conditions, and which common claims about bitrate lack a premise. The goal is one usable workflow: from one master, after matching time and level, say exactly where the two versions differ.
 
 ## What it is: the question
 
@@ -122,14 +107,6 @@ Choose codec, bitrate and channel count for platform and use, then audition diff
 5. Record findings at four positions: before transients, sustained highs, stereo position and quiet tails; record no-difference too.
 6. Re-check after revealing filenames, then write settings, material and conclusion into the delivery log; re-verify when the material changes.
 
-## A concrete case
-
-The first case is the dense-variation notes of atepp-001868, rendered separately for codec tests with a fixed sound source. Render to lossless first, generate candidates, then listen for blur and pre-echo between fast notes. The second is the drum-attack source in groove-000000. It contains no encoder-generated pre-echo, so it serves as a clean reference; align the encoded snare attack with it before judging, so the source's short attack is not mistaken for an artifact. The third is the single-line melody in thesession-000083, which has no alternate-bitrate renders of its own, so you must make two versions and switch at matched level. A single line is easy to mistake for sounding the same under any setting, while quiet tails and high harmonics are exactly where changes show. The three cases cover density, transients and sparse melody, so you avoid drawing universal conclusions from one kind of music.
-
-```image
-{"src":"assets/images/prod-lossy-compression-en.svg","alt":"有损压缩原理的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for How Lossy Compression Works: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## How to hear it: what to listen for
 
 Generate candidates from one lossless master, decode and align time and level, then inspect pre-transients, sustained highs, stereo position and quiet tails. Listen blind before filenames; record a failure to distinguish reliably rather than presuming one bitrate must blur or be transparent. Match time first, because a one-sample offset turns a phase difference into a supposed quality difference. Match level second, because the slightly louder version always sounds clearer. Hearing no difference is a valid result: it says the difference was not significant under this material and these monitors, not that the setting is universally safe.
@@ -138,7 +115,7 @@ Generate candidates from one lossless master, decode and align time and level, t
 {"type":"instrument","gm":"Harpsichord","synth":"plucked","phrase":["C5","E5","G5","C6","G5","E5","C5"],"label":"Fast-figure reference","label_en":"Fast-figure reference","hint":"There is no bitrate switch. Encode and decode the same lossless audio at different settings, then match level to inspect pre-echo and high-frequency artifacts.","hint_en":"There is no bitrate switch. Encode and decode the same lossless audio at different settings, then match level to inspect pre-echo and high-frequency artifacts."}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check | Pass condition |
 |---|---|---|---|
@@ -151,10 +128,6 @@ Generate candidates from one lossless master, decode and align time and level, t
 ## Common misconceptions
 
 Saving decoded lossy audio in a lossless format can avoid another coding generation, but cannot restore discarded information. Bitrate is not a uniform quality scale across codecs; consider size, latency, compatibility and controlled listening together. Both misconceptions try to replace a judgement with a single number. Re-wrapping in a lossless container changes the container, not the missing information; two codecs at the same bitrate may differ on the same material. Writing material, settings, monitoring conditions and conclusion together produces a record that can be checked.
-
-## Practice and acceptance criteria
-
-Practice one: generate two candidates from one master, match time and level, listen blind and describe differences at four positions. Practice two: compare a dense figure with a single line and explain why one setting yields different conclusions. Practice three: re-wrap a lossy file as lossless, confirm the discarded information did not return, and write down your reasoning. Acceptance: you can name the roles of masking, transforms and quantisation; you can distinguish pre-echo, bandwidth change and modulation artifacts; you can describe a full workflow from master to blind listening; and when someone claims a bitrate is always transparent, you can name the missing material and monitoring premises. All four mean this section is done.
 
 ## Related entries
 

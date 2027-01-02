@@ -22,18 +22,15 @@ instances:
 sources:
   - Harry Nyquist, Certain Topics in Telegraph Transmission Theory — 用于核对采样上限的原始论述。
   - Ken C. Pohlmann, Principles of Digital Audio — 用于核对采样率与转换滤波的通行说法。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你知道音频以采样率描述、能在 DAW 里查看工程的采样率设置，也能把一段音频导出成不同采样率的文件。不需要先学信号处理，但要先接受一个前提：采样率决定的是可记录频率的上限，而不是声音好坏的刻度。读完你应该能用 fs 除以二算出奈奎斯特频率，说明超过上限的能量为什么不会乖乖消失而会折回低频，解释抗混叠滤波为什么必须在采样前完成，并能说清 44.1、48、88.2 与 96 kHz 各自的用途差别。你还要能在钢片琴或踩镲这类高频素材上设计可核查的对照，并且知道这里的合成演示只是音符素材，不能充当频谱证据。
-
 ## 卡住的地方
 
 采样每秒只取有限个点，为什么还能还原连续的声音？又为什么有些高频消失后，变成了另一种声音？
@@ -72,7 +69,7 @@ source_level: B
 {"src":"assets/images/prod-sampling-rate-and-nyquist.svg","alt":"采样率与奈奎斯特的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Sample Rate and Nyquist: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 在 DAW 里确认当前工程与目标文件的采样率，写下奈奎斯特频率，判断素材的高频是否接近上限。
 2. 准备一段高频丰富的素材，如钢片琴高音或踩镲，保留未处理的原始文件。
@@ -81,15 +78,7 @@ source_level: B
 5. 匹配电平后盲听高频空气感、踩镲边缘与中频是否出现沙声，把结论限定在这段素材与这次设置。
 6. 若素材要大幅变调或拉伸，回到录制环节改用 88.2 或 96 kHz 重新采集，而不是事后提高采样率标签。
 
-## 具体案例
-
-场景一：一段 44.1 kHz 的音乐要进 48 kHz 的视频工程。正确做法是重采样一次并保持全程统一，而不是改文件头上的数字；改标签会改变播放速度与音高。
-
-场景二：降采样后踩镲失去金属边缘，中频出现沙声。先看频谱在新奈奎斯特频率附近有没有折回能量，再确认降采样前是否真正做了抗混叠滤波；若没有，重新按先滤波后抽点的顺序渲染。
-
-场景三：素材计划做大幅变调。不要先按 44.1 kHz 录完再想办法，改用 88.2 或 96 kHz 录制，给算法留出高于听觉范围的余量，处理后再交付到目标采样率。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -102,23 +91,12 @@ source_level: B
 
 排查顺序是：先确认实际采样率与奈奎斯特上限，再看频谱有没有折回，然后核对降采样是否先滤波后抽点，最后才讨论听感差别。标签层面的错误会让后面的判断全部失效。
 
-## 练习与验收标准
-
-练习一：给定 44.1、48、88.2 与 96 kHz，算出各自的奈奎斯特频率，并说明哪一个刚好覆盖多数人的听觉范围。验收标准是你能用 fs 除以二准确算出上限，而不是背采样率数字。
-
-练习二：对一段高频丰富的素材做两次降采样，一次先滤波后抽点，一次颠倒顺序，匹配电平后比较。验收标准是你能指出哪一次出现折回能量，并说明顺序为什么不能反。
-
-练习三：用钢片琴高音或踩镲做受控对照，判断采样率不足时最先出问题的频段。验收标准是你能说出高频泛音先消失或折回、低频基本不变，并说明合成演示为什么不能充当频谱证据。
-
-完成这三步后，面对采样率不一致的素材，你应该先算上限、再查滤波、最后才判断听感。如果第一反应是提高采样率就能更好听，回到排查表从奈奎斯特上限那一栏重新开始。
-
 ## 相关条目
 
 进一步对照：[[glossary:sample-rate]]、[[glossary:harmonics]]、[[glossary:pitch]]、[[instrument:samplers]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-sampling-rate-and-nyquist-en.svg","alt":"采样率与奈奎斯特的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Sample Rate and Nyquist: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -155,12 +133,6 @@ Start with celesta or bell high notes and notice the fine layer of partials abov
 
 Switch to the real timbre and hear the fine partials above the high notes, then compare with the 22.05 kHz ceiling, where those partials disappear or fold first. Keep the listening order fixed: high partials first, hi-hat edge second, bass last. Bass barely changes with rate, and mistaking a pitch or timbre change for a rate problem sends you to the wrong control. This synthesizer example supplies notes only; it switches no sample rate or filter and cannot serve as spectral evidence.
 
-## Easy to get wrong
-
-That a higher rate always sounds better; that ultrasonic content is useless; that downsampling just turns down the treble.
-
-The first error treats rate as a quality label, when above 96 kHz the playback benefit is limited because microphones, rooms and monitors usually limit first; higher rates mainly leave margin for pitch shifting, time stretching and nonlinear processing. The second ignores that content beyond hearing, though inaudible directly, can fold into the audible band during sampling and processing, which is why anti-aliasing must remove it first. The third imagines downsampling as pulling down a treble fader, whereas the real work is filtering then dropping points; otherwise folded energy becomes new midrange content rather than simple darkness.
-
 ## Actionable steps
 
 1. Confirm the session and target file rates in your DAW, write down each Nyquist frequency and judge whether the material's top end nears the ceiling.
@@ -169,14 +141,6 @@ The first error treats rate as a quality label, when above 96 kHz the playback b
 4. Inspect the spectrum near the new Nyquist frequency for folded energy and near 20 kHz for a sudden cliff.
 5. Match levels and listen blind to top-end air, hi-hat edge and any new midrange hiss, limiting conclusions to this material and these settings.
 6. If the material will be shifted or stretched far, re-record at 88.2 or 96 kHz rather than raising a label after the fact.
-
-## A concrete case
-
-Case one: a 44.1 kHz piece going into a 48 kHz video project. Resample once and keep one rate throughout; do not edit the header number, which changes speed and pitch.
-
-Case two: after downsampling the hi-hat loses its metallic edge and midrange hiss appears. Look at the spectrum near the new Nyquist frequency for folded energy and confirm that anti-aliasing really happened before point dropping; if not, re-render in the correct order.
-
-Case three: the material is headed for heavy pitch shifting. Do not record at 44.1 kHz and improvise later; record at 88.2 or 96 kHz to leave room above hearing, then deliver at the target rate after processing.
 
 ## Failure cases and checks
 
@@ -201,7 +165,7 @@ Exercise three: use celesta highs or a hi-hat in a controlled comparison to find
 
 With these done, material at mismatched rates should first prompt a ceiling calculation, then a filter check, and only then a listening judgement. If your first move is to raise the rate for better sound, return to the check table and start at the Nyquist row.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:sample-rate]], [[glossary:harmonics]], [[glossary:pitch]], [[instrument:samplers]].
 :::

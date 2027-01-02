@@ -24,18 +24,17 @@ sources:
   - https://www.midi.org/specifications/midi-1-0-detailed-specification/
   - https://www.ableton.com/en/manual/editing-midi/
   - https://www.music21.org/music21docs/
-updated: "2026-11-29"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页以 MIDI 规范、DAW 编辑手册与结构控制流程为依据，交付物是可重开的工程与可核对的小节、轨道、接缝记录，不靠曲目试听证明编曲成立。"
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-MIDI 编曲交付的失败通常不是旋律不好，而是对方打开工程后发现只剩一条合并轨道、速度对不上、接缝处挂着长音。本页把一个六十四小节的编曲做成完整项目：先冻结数值，再画段落地图，逐轨写入并查接缝，最后打包成别人能重开、能编辑、能复核的四件套。
-
 另外两条项目型案例见[候选验收闸门](../project-evaluation-gate/)与[提示词版本管理](../project-prompt-versioning/)。
 
 ## 项目需求与交付物
@@ -85,7 +84,7 @@ MIDI 编曲交付的失败通常不是旋律不好，而是对方打开工程后
 
 五条轨道一一列出通道、GM 音色与命名：鼓组通道 10，贝斯、和声键盘、铺底、主旋律依次占通道 1 至 4。对照表与 readme 里的映射必须逐字一致。
 
-## 失败案例与排查
+## 常见故障定位
 
 - 需求未冻结，客户中途把速度从 120 改到 128：速度是全局量，改动另起版本并重算 256 拍与 128 秒，不在旧文件上直接改。
 - 导出成格式 0，五条轨道被合并：改导出 SMF 格式 1，保留轨道名与通道分配后重新交付。
@@ -155,7 +154,7 @@ The brief states 64 bars, 120 BPM and 4/4. Four beats per bar make 256 beats, an
 
 The five tracks list channel, GM timbre and name: drums on channel 10, then bass, harmony keys, pad and lead on channels 1 through 4. The map and the readme must match word for word.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - The brief was not frozen and the client changes tempo from 120 to 128 midway: tempo is global, so start a new version and recompute 256 beats and 128 seconds instead of editing the old file.
 - Format 0 export merges the five tracks: export SMF format 1 and keep track names and channel assignments before delivering again.

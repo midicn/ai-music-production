@@ -21,21 +21,18 @@ instances:
 sources:
   - Bartlett, Practical Recording Techniques, multitrack and overdub chapters
   - Ballou, Handbook for Sound Engineers, 5th ed., tracking and monitoring chapters
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 ## 问题
 
 分轨录音不是把乐队拆散，而是把每个声音放进独立轨道，让后期还能改。轨数多不等于好录，隔离与余量才是关键。录之前先想清楚哪些声音必须分开。
-
-## 读者前提与学习目标
-
-开始前只要分清两件事：一路声音从话筒到文件经过了什么，以及在监听里听到的混音和真正录进轨道的信号不是同一回事。不需要先掌握复杂混音，知道增益推子与音量推子不是同一个东西就够。读完应做到四件事：说出一条轨从话筒到文件的完整链路；解释为什么峰值要留在 -12 到 -6 dBFS 这个区间；按节奏骨架到细节的顺序列出叠录次序；用单轨与合听两种方式判断串音和律动。文中的电平、余量与延时数值都是起点和示例，用来建立尺度感，不是固定设置。下面的可执行步骤、具体案例、失败排查与练习验收，是通向这些目标的具体路径。
 
 ## 信号链
 
@@ -57,7 +54,7 @@ source_level: B
 {"src":"assets/images/prod-multitrack-recording.svg","alt":"多轨录音的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Multitrack Recording: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 在纸上列出这次必须分开的声音，把鼓、贝斯、主唱这类不可合并的声部先定为独立轨。
 2. 把所有设备接到同一时钟源，确认从属设备没有自己跑另一套时钟。
@@ -74,11 +71,7 @@ source_level: B
 
 单轨时把注意力放在两件事上：这条轨里有没有别的乐器，以及安静段落的底噪是否随增益一起抬高。合听时先听低频，多个声部挤在同一区间会让整体变浑；再听节拍的松紧，尤其是叠录进来的部分是否比骨架更僵硬。如果为了对齐把每一下都推到网格上，节奏会失去呼吸，这时宁可留一点偏差。
 
-## 具体案例
-
-拿 mutopia-000497 做第一组对照：管弦乐声部多，分轨后能逐层听出木管、铜管与弦乐的先后与掩蔽，适合检验哪些声部真的需要独立轨。第二组用 groove-000010，鼓组节奏骨架本身就是分轨录音的第一层，照可执行步骤第 5 步先把它录稳，再往上叠。第三组用 musicnet-000067，四重奏声部彼此独立，适合在单轨回放时听串音，在合听时听合奏平衡。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -95,23 +88,12 @@ source_level: B
 - 叠录必须完全对齐 → 过度对齐会让节奏失去呼吸。
 - 耳机混音就是成品 → 它只服务于演奏，不等于混音结果。
 
-## 练习与验收标准
-
-练习一：列出一段三分钟乐队录音的分轨方案，写明哪些声音必须独立、哪些可以合并。验收标准是能说明每一条独立轨的理由是隔离或后期可改，而不是轨数越多越好。
-
-练习二：按可执行步骤走一遍从时钟到增益的录入准备，记录每轨的峰值区间。验收标准是能解释为什么峰值留在起点区间、3 dB 余量给的是什么，以及耳机混响为什么不能进入记录轨。
-
-练习三：在叠录后做单轨与合听两轮检查，写出串音与律动各出现了什么问题。验收标准是能分别用两种听法定位问题，并给出先改摆位还是先重录的判断依据。
-
-练习四：在 groove-000010 或 musicnet-000067 上重做一次叠录，比较过度对齐与保留呼吸两种版本。验收标准是能指出对齐到什么程度开始失去律动，并用听感而非拖动距离作为判断依据。
-
 ## 相关条目
 
 进一步对照：[[glossary:gain-staging]]、[[glossary:headroom]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-multitrack-recording-en.svg","alt":"多轨录音的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Multitrack Recording: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -119,10 +101,6 @@ source_level: B
 ## The problem
 
 Multitrack recording does not break up the band. It gives each sound its own track so the mix can still change later. More tracks do not make a better recording; isolation and headroom do. Decide before the session which sounds must stay separate.
-
-## Prerequisites and learning goals
-
-Before starting, separate two things: what a signal passes through from microphone to file, and the fact that the mix you hear in the headphones is not the signal actually written to a track. You do not need advanced mixing first; knowing that a gain knob and a volume fader are not the same thing is enough. By the end you should be able to do four things: state the full chain from microphone to file; explain why peaks sit in the -12 to -6 dBFS range; list the overdub order from rhythmic foundation to detail; and judge bleed and groove using both solo and full playback. The level, headroom and delay figures here are starting points and examples for getting a sense of scale, not fixed settings. The executable steps, concrete case, troubleshooting and exercises below are the route to those goals.
 
 ## Signal chain
 
@@ -140,7 +118,7 @@ The peak range is a starting point: too low lifts the noise floor, too high clip
 {"type": "instrument", "drum": "38", "synth": "perc", "phrase": ["36", "38", "42", "38"], "label": "Lay the rhythmic foundation first", "label_en": "Lay the rhythmic foundation first", "hint": "先听合成近似，再听 GM 打击采样，注意每一下的间隔", "hint_en": "Compare synth and GM drum sample, listening to the spacing of the hits"}
 ```
 
-## Executable steps
+## Walkthrough
 
 1. List the sounds that must stay separate, marking drums, bass and lead vocal as independent tracks first.
 2. Connect every device to one clock source and confirm slaves are not running their own.
@@ -157,11 +135,7 @@ Solo a track for bleed and noise, then hear the whole thing for low-end collisio
 
 On a solo track, listen for two things: whether another instrument is present, and whether the noise floor in quiet passages rises with gain. In full playback, listen to the low end first, where several parts in the same range make the whole muddy, then to the pulse, especially whether overdubbed parts feel stiffer than the foundation. If aligning has pushed every hit onto the grid, the rhythm has lost its breath; a little deviation is preferable.
 
-## A concrete case
-
-Use mutopia-000497 for the first comparison: with many orchestral parts, splitting into tracks lets you hear the order and masking of winds, brass and strings layer by layer, which tests which parts truly need their own track. The second pair is groove-000010, where the drum groove is itself the first layer of a multitrack session; record it steady following step 5 before adding anything. The third is musicnet-000067, whose four independent parts suit solo checks for bleed and full checks for ensemble balance. All three are in this page's instance list and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -188,7 +162,7 @@ Exercise three: after overdubbing, do a solo pass and a full pass and write down
 
 Exercise four: re-record one overdub on groove-000010 or musicnet-000067 and compare an over-aligned version with one that keeps the breath. The acceptance criterion is naming where alignment begins to cost the groove, using the ear rather than drag distance as evidence.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:gain-staging]], [[glossary:headroom]], [[instrument:drum-kit]].
 :::

@@ -22,11 +22,12 @@ instances:
 sources:
   - Casio CZ-101 Owner's Manual.
   - Curtis Roads, The Computer Music Tutorial.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -35,10 +36,6 @@ source_level: B
 滤波靠削掉高频来变暗，相位失真却能在不削任何东西时让正弦变亮。它改了什么，为什么像锯齿却没有整齐的谐波？
 
 可核查的线索有两条：一是基频没有变，说明改变的不是音高；二是高频一直保留到很靠上的位置，说明没有经过低通。把这两条合起来，答案就落在"相位不再匀速推进"上——波形本身还是正弦，只是读取它的速度在周期内被重新分配。
-
-## 读者前提与学习目标
-
-开始前只需知道一个周期的波形可以沿时间轴匀速读取，也可以加快或减慢某些段；后者会改变谐波分布而不改变基频。不必先学数字信号处理，只要能分清频率与相位是两件事就够。读完应做到四件事：说出相位失真与滤波的本质差别；判断失真量推大后亮度与刺耳感如何变化；用包络让音头变硬、尾巴变圆；在实例里辨认硬亮边缘。本节的参数描述是起点和示例，用来建立尺度感，不是某台设备的精确数值。
 
 ## 它怎么工作
 
@@ -56,7 +53,7 @@ source_level: B
 {"src":"assets/images/prod-phase-distortion.svg","alt":"相位失真的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Phase Distortion: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先听一个纯正弦，确认基频与圆润的音色作为参照。
 2. 加入小量相位失真，听亮度增加但基频不动，验证"改相位不改音高"。
@@ -76,18 +73,13 @@ source_level: B
 ```audiolab
 {"type":"instrument","gm":"Lead 3 (calliope)","synth":"reed","phrase":["C4","E4","G4","C5"],"label":"正弦被相位折线推亮","label_en":"A sine brightened by a phase bend","hint":"先听主音的硬边，再想象把失真量关小；亮度会退成接近正弦的圆润，而基频不动","hint_en":"Hear the hard edge, then imagine reducing the distortion amount; the tone rounds toward a sine while the fundamental stays put"}
 ```
-## 具体案例
-
-本页实例给出三种硬亮边缘。oga-000101 是金属铺底与钢琴同场，硬亮边缘不靠滤波扫出，适合验证亮度来自相位折线：先听钢琴的圆润，再听金属铺底的边缘。oga-000270 是吉他泛音与金属铺底叠置，高频边缘比常规锯齿更硬，适合对照"不规整的高次谐波"这一听感。oga-000160 是钢鼓与卡林巴并置，硬亮瞬态适合对照相位折线，听音头那一下是否在极短时间内完成亮度跃升。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
 ## 容易弄错的
 
 以为相位失真等于相位器；以为它必须靠滤波器收尾；以为数字合成一定冷硬，其实它可以做得很圆。
 
 相位器是把信号分成两路并让一路产生随时间变化的延迟，造成梳状滤波与扫动感，作用在时间上；相位失真是改变一个周期内读取的速度，作用在波形的形状上，两者不是一回事。另一个误区是以为数字合成必然冷硬，实际上失真量小、折点平缓时，音色可以非常圆润，甚至接近人声。
 
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -99,23 +91,12 @@ source_level: B
 | 音头硬但尾音也硬 | 失真量没有随包络回落 | 给失真量加包络，让音头推大后回落 |
 | 实例里的边缘与预期不符 | 只看了失真量没看折点位置 | 在库里回听完整音色，核对折点与包络 |
 
-## 练习与验收标准
-
-练习一：在一个正弦上做三档递增的相位失真。验收标准是能指出从变硬到出现金属感的转折，并说明基频始终没有移动。
-
-练习二：把折点移到周期的三个不同位置各听一次。验收标准是能描述共振位置的变化，并说出这与滤波扫频的区别。
-
-练习三：给失真量加一条从大到小的包络。验收标准是能听出音头硬、尾巴圆的过渡，并说明如果没有包络会怎样。
-
-练习四：在 oga-000270 里对照金属铺底与常规锯齿。验收标准是能说明硬亮边缘来自不规整的高次谐波，而不是靠滤波扫出来的。
-
 ## 相关条目
 
 进一步对照：[[glossary:timbre]]、[[glossary:synthesizer]]、[[instrument:software-synth]]、[[period:modern]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-phase-distortion-en.svg","alt":"相位失真的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Phase Distortion: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -125,10 +106,6 @@ source_level: B
 A filter darkens by removing highs, yet phase distortion brightens a sine without removing anything. What changes, and why does it read as a sawtooth without orderly harmonics?
 
 Two clues are checkable: the fundamental does not move, so pitch is not being changed; and highs survive far up, so no low-pass is involved. Together they point to phase no longer advancing evenly — the wave is still a sine, but the speed of reading it is redistributed within the cycle.
-
-## Prerequisites and learning goals
-
-Before starting, know that one cycle of a wave can be read evenly along time or with some parts sped up and others slowed; the latter changes harmonic distribution without changing fundamental. You need no DSP; separating frequency from phase is enough. By the end you should be able to do four things: state the essential difference between phase distortion and filtering; judge how brightness and harshness change as the amount rises; use an envelope to make a hard attack and a round tail; and identify hard bright edges in the instances. The parameter descriptions here are starting points and examples for scale, not exact values of any device.
 
 ## How it works
 
@@ -142,7 +119,7 @@ At low amounts the tone merely hardens. Push further and a clear resonant peak a
 
 Read this table in four quantities. The amount sets how hard the tone gets, moving from hardening to metallic as it rises. The break position decides where energy concentrates, sweeping out different resonances. An envelope ties amount to time, pushing the attack up and letting it fall for a hard start and round release. Steepness needs care: a steeper bend means more high partials, and both harshness and level jumps follow. These figures are starting points and examples, and should be adjusted to the instrument's response.
 
-## Executable steps
+## Walkthrough
 
 1. Hear a pure sine first as a reference for fundamental and round tone.
 2. Add a small amount of phase distortion and hear brightness rise while pitch stays fixed.
@@ -162,18 +139,7 @@ Fix the level so a jump is not mistaken for brightness. Compare sine and distort
 ```audiolab
 {"type": "instrument", "gm": "Lead 3 (calliope)", "synth": "reed", "phrase": ["C4", "E4", "G4", "C5"], "label": "A sine brightened by a phase bend", "label_en": "A sine brightened by a phase bend", "hint": "先听主音的硬边，再想象把失真量关小；亮度会退成接近正弦的圆润，而基频不动", "hint_en": "Hear the hard edge, then imagine reducing the distortion amount; the tone rounds toward a sine while the fundamental stays put"}
 ```
-## A concrete case
-
-The instances give three kinds of hard bright edge. oga-000101 sets a metallic pad beside piano, with an edge not swept out by a filter — ideal for verifying that brightness comes from the phase bend: hear the piano's roundness, then the pad's edge. oga-000270 layers guitar harmonics with a metallic pad whose high edge is harder than a conventional saw, suited to the irregular partials described above. oga-000160 places steel drums beside kalimba, whose hard transient suits a phase bend; listen for whether the brightness jumps within a very short attack. All three are listed in this page's instances and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Easy to get wrong
-
-That phase distortion is a phaser; that it needs a filter; that digital synthesis must be cold, when it can be round and vocal.
-
-A phaser splits the signal and delays one path with a time-varying delay, producing comb filtering and sweep — it acts over time. Phase distortion changes the speed of reading within one cycle — it acts on the shape of the wave. They are not the same. Another mistake is assuming digital synthesis must sound cold: with a small amount and a gentle bend, the tone can be very round, even vocal.
-
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|

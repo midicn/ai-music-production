@@ -17,15 +17,15 @@ sources:
   - https://github.com/facebookresearch/audiocraft
   - https://huggingface.co/stabilityai/stable-audio-open-1.0
   - https://www.itu.int/rec/R-REC-BS.1770/en
-updated: "2026-12-17"
+updated: 2027-01-02
 reviewed_on: 2026-12-17
 next_review: 2027-06-15
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 「我觉得 B 比 A 好」很容易受三件事影响：哪条更响、哪条先听、你知道哪条是谁做的。盲测的目的不是把音乐变成冷冰冰的分数，而是**在去掉这些干扰后，回答一个具体问题**：在同一个 brief、同一段时长、相近响度下，哪个模型更符合任务，差距在哪个维度。
 
 ## 学习目标
@@ -159,14 +159,13 @@ source_level: B
 
 返回[栏目目录](../lab-index/)；上一课：[第 10 课 · 按任务选模型](../lab-l10-task-model-selection/)。
 
-## 盲测前的音程参照
+### 盲测前的音程参照
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "interval", "a": "C4", "b": "E4", "label": "C4–E4 大三度", "label_en": "C4–E4 major third", "hint": "浏览器合成示意；盲测前用固定音程校准监听与电平，避免把响度差听成质量差。", "hint_en": "Browser-synthesised illustration; calibrate monitoring and level with a fixed interval so loudness is not mistaken for quality.", "hint2": "先分开听两个音，再听合在一起的关系。"}
 ```
-
 :::
 
 ::: en
@@ -291,19 +290,6 @@ Always report **sample size, blinding type and controlled conditions**. If loudn
 - **Task bias**: one lo-fi result does not generalise to Chinese vocals or game loops.
 - **Test asset licensing**: do not put unauthorised references in the pack or publicly share outputs containing unlicensed voices or style imitation; when publishing results, follow model/platform terms and state sources and purpose.
 
-## Self-check
-
-- [ ] I wrote a specific test question instead of "which model is best";
-- [ ] I compared at least 2 candidates with 2 samples each, matched duration and loudness;
-- [ ] Listening was blinded to brand (at least single-blind), with key and controlled conditions kept;
-- [ ] I recorded elapsed time, peak VRAM/cost and export capability per candidate;
-- [ ] The report states medians/means, sample size and limits without overclaiming;
-- [ ] No unauthorised reference or other person's voice went into the pack or public sharing.
-
-Next, turn problems exposed in tests into a repair handbook: from OOM and muddiness to breaks and off-key vocals, locate causes and alternatives by symptom.
-
-Back to [the catalogue](../lab-index/); previous: [Lesson 10 · Task-Based Model Selection](../lab-l10-task-model-selection/).
-
 ## Interval reference before blind testing
 
 This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
@@ -311,5 +297,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "interval", "a": "C4", "b": "E4", "label": "C4–E4 大三度", "label_en": "C4–E4 major third", "hint": "浏览器合成示意；盲测前用固定音程校准监听与电平，避免把响度差听成质量差。", "hint_en": "Browser-synthesised illustration; calibrate monitoring and level with a fixed interval so loudness is not mistaken for quality.", "hint2": "先分开听两个音，再听合在一起的关系。"}
 ```
-
 :::

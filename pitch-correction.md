@@ -21,18 +21,15 @@ instances:
 sources:
   - Zölzer, Udo，DAFX — Digital Audio Effects（Wiley）— 音高移位与共振峰处理章节核对，未引用
   - Sound On Sound, pitch correction explained — 硬调与软调听感描述核对，未引用
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能在 DAW 里给一条人声挂修音插件，找到目标音阶、修正速度、颤音与共振峰这几组控制，也能听出一条旋律里的滑音和颤音。不需要先学基频检测算法，但要知道音高只是其中一件事，滑音、颤音与共振峰会一起被牵动。读完你应该能说明：为什么把表头归零反而让声音僵硬；硬调和软调在音符边界上的差别；以及在一条级进下行的人声上，靠什么对照判断修音有没有把滑音切成半音阶梯、有没有把共振峰留在原处。
-
 ## 难在哪
 
 修音高不是把每个音对准十二平均律。它同时改变滑音、颤音与共振峰，处理过头，人声会失去说话般的自然。
@@ -71,7 +68,7 @@ source_level: B
 {"src":"assets/images/prod-pitch-correction.svg","alt":"音高修正的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Pitch Correction: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一条人声素材，保留干声旁通版本，并把目标音阶设为演唱实际所在的调。
 2. 先只处理长音与明显走音，把修正速度设到较软的一档作为起点，做一次旁通对照。
@@ -80,15 +77,7 @@ source_level: B
 5. 保留十到二十音分的自然偏差作为起点，匹配响度后再判断是否还需要更多修正。
 6. 若是二重唱或合唱，给两条人声留出音高差，做一次单声道检查确认没有梳状滤波。
 
-## 具体案例
-
-场景一：一条级进下行的声乐线条。可核查的做法是对同一干声做硬调与软调两版，匹配响度后只比较音符边界：硬调出现台阶，软调保留斜坡。判断依据是这段对照，不是速度百分比。
-
-场景二：人声长音在修音后变平。先把修正速度调软，再检查共振峰是否跟随；每次只改一项，否则无法区分是速度还是共振峰造成的僵硬。
-
-场景三：二重唱出现空洞的合唱效应。让两条人声的目标音高保留一点差异，做单声道检查，看梳状滤波是否消失。若消失，问题在修音过度对齐，而不是混响或均衡。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -100,23 +89,12 @@ source_level: B
 
 排查顺序建议为：先确认共振峰，再确认修正速度，然后确认自然偏差，最后才讨论修音量。表头归零不是终点；任何一项没核实，都不能凭数值宣布完成。
 
-## 练习与验收标准
-
-练习一：在同一条级进下行素材上做硬调与软调两版，匹配响度后盲听。验收标准是你能指出哪一版出现台阶、哪一版保留滑动，并说明判断来自哪一次对照。
-
-练习二：固定修正速度，只改共振峰跟随做一次对照。验收标准是你能说出共振峰改变的是元音身份而不是音高。
-
-练习三：在一条人声长音上保留十到二十音分偏差，再做一版归零对照。验收标准是你能说明哪一版更自然，并指出自然偏差留在哪里。
-
-完成这三步后，面对新素材你应该先确定"听不出修过"这个目标，再回头调参数。如果第一反应是把表头全部拉到零，回到排查表从共振峰重新走一遍。
-
 ## 相关条目
 
 进一步对照：[[instrument:auto-tune]]、[[glossary:pitch]]、[[instrument:voice]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-pitch-correction-en.svg","alt":"音高修正的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Pitch Correction: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -168,14 +146,6 @@ Equating correction with a robotic sound comes from memories of extreme settings
 5. Keep ten to twenty cents of natural deviation as a starting point, match loudness, then decide whether more correction is needed.
 6. For a duet or chorus, leave a small pitch difference between voices and run a mono check for comb filtering.
 
-## A concrete case
-
-Case one: a descending vocal line. A checkable approach is to make hard- and soft-tuned versions of the same dry take, match loudness and compare only the note boundaries: hard tuning shows steps, soft tuning keeps ramps. The evidence is that comparison, not a speed percentage.
-
-Case two: a long note flattens after correction. Soften the speed first, then check whether formants are following; change one thing at a time or you cannot tell which control caused the stiffness.
-
-Case three: a duet turns hollow. Leave a small difference between the two target pitches and run a mono check to see whether the comb filtering disappears. If it does, the problem was over-correction toward alignment, not reverb or EQ.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -188,7 +158,7 @@ Case three: a duet turns hollow. Leave a small difference between the two target
 
 Check formants first, then correction speed, then natural deviation, and only then the amount of correction. A zeroed display is not a finish line; until each item is checked, the numbers cannot declare the job done.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: from one descending passage, make hard- and soft-tuned versions and listen blind at matched loudness. You pass when you can say which version shows steps and which keeps slides, and name the comparison behind the judgement.
 
@@ -198,7 +168,7 @@ Exercise three: on one long note, keep ten to twenty cents of deviation and comp
 
 With these done, a new passage should first prompt the goal "the correction is inaudible", then a return to the controls. If your first move is to drag every display to zero, go back to the check table and start from formants.
 
-## Related entries
+### Related entries
 
 See also: [[instrument:auto-tune]], [[glossary:pitch]], [[instrument:voice]].
 :::

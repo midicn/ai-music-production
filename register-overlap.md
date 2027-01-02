@@ -22,11 +22,12 @@ instances:
 sources:
   - 通行配器教材所述音区、音域与声部安排原则，用于事实核对，未引用原文
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry "Range".
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -35,10 +36,6 @@ source_level: B
 两件乐器的音域重叠是常态。重叠本身不是问题，冲突来自同音区、同音型、同时间。配器要做的不是消灭重叠，而是管理交接。
 
 核查一次交叠可以问三个问题：两件乐器各在哪个音区最舒服；它们此刻的音型是否相同；同一时刻是否都在发声。三个都是"是"，就会撞车；只要有一个不是，重叠反而能变成音色过渡的资源。
-
-## 读者前提与学习目标
-
-开始前只需知道每件乐器都有音域与常用音区，音域是能奏的所有音，常用音区是它最像自己的那一段。不必先学完整音域表，只要能分清"能奏"与"听感最好"的差别就够。读完应做到四件事：说出交叠与撞车的区别；安排一次从一件乐器到另一件的交接；判断什么时候该让一方变成持续音；在实例里听出交接点。本节提到的音区是起点和示例，用来建立尺度感，不是固定边界。
 
 ## 乐器组合
 
@@ -56,7 +53,7 @@ source_level: B
 {"src":"assets/images/prod-register-overlap.svg","alt":"音区交叠的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Register Overlap: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 在总谱上圈出两件乐器音区重叠的段落，标出各自的活动范围。
 2. 判断重叠处是否同时满足同音区、同音型、同时间，是则标记为撞车。
@@ -76,18 +73,13 @@ source_level: B
 ```audiolab
 {"type":"instrument","gm":"French Horn","synth":"brass","phrase":["C3","E3","G3","B3","C4"],"label":"圆号与中音区的交叠","label_en":"The horn where middle registers overlap","hint":"这个音区也能由大提琴或巴松演奏；先记住圆号在这里的厚度","hint_en":"Cello or bassoon could play here too; remember the horn's thickness in this register."}
 ```
-## 具体案例
-
-本页实例给出三种交叠形态。pdmx-000007 是莫扎特《第四十交响曲》，木管与弦乐大量音区交叠，适合听交接：先追木管的线条，再听它在哪里交给弦乐。pdmx-000210 是巴赫《第一勃兰登堡协奏曲》，圆号、双簧管与弦乐共享中音区，适合听两种相近厚度的音色怎样在同一位置分开。pdmx-001156 是维尔纳《第一交响曲》管弦乐改编版，圆号、巴松与低音巴松在低中音区交叠，适合核对低频重叠的处理。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
 ## 常见误解
 
 以为音区重叠必须避免。处理得当，交叠能让音色过渡更平滑；真正要避免的是没有安排的撞车。
 
 另一个误区是把音域重叠当成写作错误。几乎所有乐器的音域都互相覆盖，重叠无法也不必消除；写作的任务是安排谁在什么时刻使用它。判断标准是"两件乐器是否在同一时刻用同一音型占同一音区"，而不是"它们的音域有没有交集"。
 
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -99,23 +91,12 @@ source_level: B
 | 高音区两件叠起来刺耳 | 亮度相近的乐器叠在一起 | 错开节奏或让一方减弱 |
 | 实例与自己的安排不符 | 只看音域表没听实际交接 | 在库里回听，按线条追交接点 |
 
-## 练习与验收标准
-
-练习一：在 pdmx-000007 里追木管到弦乐的交接点。验收标准是能说出谁在什么位置接过线条，并指出交接处的音区重叠范围。
-
-练习二：给一段两件乐器同音区的乐句做三种处理：错开八度、错开节奏、长音加动型。验收标准是能听出哪种最清楚，并说明代价。
-
-练习三：在 pdmx-000210 里听圆号与双簧管怎样分开。验收标准是能判断两者是否用了相同音型，并解释为什么相同音型会掩蔽。
-
-练习四：在 pdmx-001156 里核对低中音区的交接。验收标准是能说明低频重叠为什么更危险，以及让路的一方如何退出。
-
 ## 相关条目
 
 进一步对照：[[glossary:register]]、[[glossary:voice-crossing]]、[[glossary:tessitura]]、[[instrument:french-horn]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-register-overlap-en.svg","alt":"音区交叠的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Register Overlap: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -125,10 +106,6 @@ source_level: B
 Overlapping ranges are normal. Overlap itself is not the problem; collision comes from the same register, the same figure and the same moment. Scoring should manage the handover, not try to abolish overlap.
 
 Check an overlap with three questions: in which register is each instrument most comfortable; are their figures identical here; and are they both sounding at the same time. All three yes means a collision; if any one is no, the overlap can become a resource for colour transition.
-
-## Prerequisites and learning goals
-
-Before starting, know that each instrument has a range, meaning every note it can play, and a comfortable register, meaning the part where it sounds most like itself. You need no full range chart; separating what can be played from what sounds best is enough. By the end you should be able to do four things: tell overlap from collision; plan a handover from one instrument to another; decide when one part should become a sustained note; and hear the handover point in the instances. The registers named here are starting points and examples for scale, not fixed boundaries.
 
 ## Instrument combination
 
@@ -142,7 +119,7 @@ Overlap is most dangerous in the bass, most masking in the middle, and easier to
 
 The bass is dangerous because low-frequency energy is concentrated there and two instruments in the same register eat each other's sense of pitch, leaving a blur. The middle masks most because most instruments have their core there and density is highest. The top separates more easily, though two equally bright instruments still pierce when stacked. Each of the three separators has a cost: an octave shift changes voice-leading, a rhythmic shift changes texture, and a dynamic change costs range. If a unison is unavoidable, sustain plus movement is the safest because the two parts do not truly coincide in time.
 
-## Executable steps
+## Walkthrough
 
 1. Circle passages where two instruments overlap and mark each one's active range.
 2. Judge whether the overlap has the same register, the same figure and the same moment; mark collisions.
@@ -162,18 +139,13 @@ For a handover, follow one line and see where it leaves and who takes it over; t
 ```audiolab
 {"type": "instrument", "gm": "French Horn", "synth": "brass", "phrase": ["C3", "E3", "G3", "B3", "C4"], "label": "The horn where middle registers overlap", "label_en": "The horn where middle registers overlap", "hint": "这个音区也能由大提琴或巴松演奏；先记住圆号在这里的厚度", "hint_en": "Cello or bassoon could play here too; remember the horn's thickness in this register."}
 ```
-## A concrete case
-
-The instances give three shapes of overlap. pdmx-000007, Mozart's Fortieth Symphony, has extensive woodwind-string overlap, ideal for hearing a handover: follow the woodwind line and hear where it passes to the strings. pdmx-000210, Bach's First Brandenburg Concerto, shares the middle register among horn, oboe and strings, suited to hearing two similar thicknesses separate at the same spot. pdmx-001156, the orchestral arrangement of Vierne's First Symphony, overlaps horn, bassoon and contrabassoon in the low-middle range, useful for checking low-frequency overlap. All three are listed in this page's instances and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
 ## Common misconceptions
 
 Overlap is not something to avoid at all costs. Handled well, it makes a colour change smoother; what must be avoided is an unplanned collision.
 
 Another mistake is treating range overlap as a writing error. Almost every instrument's range covers another's, so overlap cannot and need not be removed; the task is to decide who uses it at which moment. The test is whether two instruments occupy the same register with the same figure at the same moment, not whether their ranges have an intersection.
 
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -195,7 +167,7 @@ Exercise three: hear how horn and oboe separate in pdmx-000210. The acceptance c
 
 Exercise four: check the low-middle handover in pdmx-001156. The acceptance criterion is explaining why low-frequency overlap is more dangerous and how the yielding part exits.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:register]], [[glossary:voice-crossing]], [[glossary:tessitura]], [[instrument:french-horn]].
 :::

@@ -22,15 +22,15 @@ instances:
 sources:
   - Miller Puckette, The Theory and Technique of Electronic Music.
   - Curtis Roads, The Computer Music Tutorial.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="形式合成">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -105,10 +105,6 @@ source_level: B
 
 以为形式合成只能做人声；以为峰越多越像人，其实前两峰最关键；把它和声码器混为一谈。
 
-## 读者前提与学习目标：这是什么
-
-前提：你知道谐波是什么，也知道滤波器能改变频谱。学完要能回答：形式合成为什么只用几个峰就能唱出元音，前两峰各管什么，怎么区分它和声码器。下面的频点与带宽都是起点，人声差异很大，按目标音色校准。读完你应当能在一段合成音里指出三件事：第一峰的位置，第二峰的移动方向，带宽是偏窄还是偏宽。
-
 ## 为什么这些判据成立
 
 元音的能量集中在几个共振峰上：第一峰约在三百到八百赫兹，第二峰约在八百到二千五百赫兹，第三峰再往上。形式合成不模拟声带波形，而是把一串谐波送进几个窄带谐振器，峰的位置决定听到哪个元音。峰越窄越高，元音越清楚；峰太宽则像含混的哼声。前两峰最关键，因为它们的相对位置区分了大多数元音；第三峰及更高峰主要提供辨识度与个性。声码器走的是另一条路：用真实人声控制滤波器组，但两者都靠共振峰工作，所以不能把声码器当成形式合成的同义词。再补一条：谐波源提供音高与能量，谐振器只负责雕刻频谱，所以改变音高时不必重设峰位，除非你在做元音滑音。
@@ -117,7 +113,7 @@ source_level: B
 {"src":"assets/images/prod-formant-synthesis.svg","alt":"形式合成的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Formant Synthesis: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：怎么听出来
+## 上手操作
 
 1. 从锯齿波起，先不加峰，记住它只是亮，并不像在唱。
 2. 加第一峰，起点放在五百赫兹附近；抬高它，听声音变喉。
@@ -127,11 +123,7 @@ source_level: B
 6. 做一次元音滑音，让峰随音高移动；若中途断裂，先查峰有没有跟上。调完峰位后回到零位再听一次，确认变化确实是峰造成的，而不是电平整体提高。
 7. 回到本页 audiolab：先听合唱长音，再想象只留第一峰与第二峰，同一个音会从啊滑向呜。
 
-## 具体案例
-
-示例一：合唱铺底的长音有一种有字但听不清的感觉；起点是把峰放在人声常见区间并给中等带宽，听感自然落在元音附近而不落在具体字上。示例二：哨音式的窄峰让高音像呜；起点是把第二峰前移并收窄带宽，听感从啊转向呜。示例三：纯锯齿没有峰，所以只是亮，不会像在唱；把前两峰加回，同一条锯齿立刻获得人声感。三例说明：判断形式合成是否起作用，不看音高变没变，而看峰位与带宽是否造成元音感。记录时把峰位写在频点上，而不是写亮一点、暗一点，下次复现才有依据。
-
-## 失败案例与排查：哪里容易错
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查起点 |
 |---|---|---|
@@ -142,18 +134,12 @@ source_level: B
 | 滑音处断裂 | 峰没有随音高移动 | 起点：让峰位跟滑音同步 |
 | 误把声码器当形式合成 | 混淆控制方式 | 起点：看是峰控制声音，还是人声控制滤波器 |
 
-## 练习与验收标准
-
-练习一：用锯齿波加两个峰做出啊与呜，写出各自的峰位起点。验收：只动第二峰就能从啊转到呜。练习二：把带宽从窄调到宽，记录听感从机器念字到哼哼的转折点。验收：能用带宽解释清晰度。练习三：听一段形式合成与一段声码器，说出控制方式的区别。验收：能指出谁控制滤波器。三项全过，你就能用峰位与带宽写出可核查的判据；三项记录齐全后，同一条音色可以在另一台合成器上复查。
-
-## 相关条目
+### 相关条目
 
 进一步对照：[[glossary:timbre]]、[[glossary:synthesizer]]、[[instrument:vocoder]]、[[period:contemporary]]。
 :::
 
 ::: en
-
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Formant Synthesis">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -228,19 +214,7 @@ Hear a choir pad and notice that it seems to hold words without saying them. The
 {"type": "instrument", "gm": "Choir Aahs", "synth": "vocal", "phrase": ["A3", "E4", "A4", "E5"], "label": "Vowels built from formant peaks", "label_en": "Vowels built from formant peaks", "hint": "先听合唱长音，再想象只留下第一峰与第二峰；峰位一改，同一个音会从「啊」滑向「呜」", "hint_en": "Hear the choir tone, then imagine keeping only the first two peaks; moving them slides the same note from an ah toward an oo"}
 ```
 
-## Easy to get wrong
-
-That formant synthesis can only imitate voices; that more peaks sound more human, when the first two matter most; that it is the same thing as a vocoder.
-
-## Prerequisites and learning goals: what this is
-
-You know what a harmonic is and that a filter changes a spectrum. By the end you should answer: why a few peaks are enough to sing vowels, what the first two peaks each control, and how to tell formant synthesis from a vocoder. Frequencies and bandwidths below are starting points; voices differ widely, so calibrate to the target timbre. You should finish able to point to three things in a synthesised tone: where the first peak sits, which way the second peak moves, and whether the bandwidth is narrow or wide.
-
-## Why these criteria hold
-
-Vowel energy gathers around a few formants. The first sits near 300 to 800 Hz, the second near 800 to 2500 Hz, and the third higher still. Formant synthesis does not mimic the vocal folds; it feeds a harmonic source into narrow resonators, and peak positions decide which vowel is heard. Narrow, tall peaks make the vowel clear; broad peaks turn it into a vague hum. The first two matter most because their relative position separates most vowels, while the third and higher peaks mainly add identity. A vocoder takes the other road: a real voice controls a filter bank, but both depend on formants, so a vocoder is not a synonym for formant synthesis. One more point: the harmonic source supplies pitch and energy while the resonators only carve the spectrum, so changing pitch need not reset the peaks unless you are gliding between vowels.
-
-## Executable steps: how to hear it
+## Walkthrough
 
 1. Start from a sawtooth with no peaks and note that it is only bright and never seems to sing.
 2. Add the first peak at 500 Hz as a starting point; raise it and hear the tone turn throatier.
@@ -250,11 +224,7 @@ Vowel energy gathers around a few formants. The first sits near 300 to 800 Hz, t
 6. Perform one vowel glide with the peaks moving alongside the pitch; if it breaks, check whether the peaks kept up. After setting the peaks, return to zero and listen again to confirm the change came from the peaks and not from a level rise.
 7. Return to the audiolab: hear the choir tone, then imagine keeping only the first two peaks; the same note slides from an ah toward an oo.
 
-## A concrete case
-
-Case one, a choir pad: it seems to hold words without saying them; as a starting point, put the peaks in the common vocal range with medium bandwidth and the impression lands near a vowel without landing on a word. Case two, a whistle-like tone: a narrow second peak moved forward makes the top sound like oo. Case three, a plain sawtooth: with no peaks it is only bright and never sings; bring the first two peaks back and the same sawtooth gains a vocal character at once. All three show that formant synthesis is judged by peak position and bandwidth, not by whether the pitch changed. Record peak positions as frequencies rather than as brighter or darker, so the setting can be reproduced.
-
-## Failure cases and troubleshooting: where it goes wrong
+## Troubleshooting
 
 | Symptom | Likely cause | First check |
 |---|---|---|

@@ -21,21 +21,18 @@ instances:
 sources:
   - Ballou, Handbook for Sound Engineers, grounding and shielding chapters
   - AES Convention paper on hum, ground loops and balanced interconnection
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 ## 问题
 
 嘶声、窄带嗡声、无线干扰和房间杂声可有不同来源。先看它是否随输入增益、线缆或设备连接变化，再判断应处理环境、布线、供电还是音频文件，不能只凭音色确定原因。
-
-## 读者前提与学习目标
-
-开始前只要能安静地听一段录音，并知道话筒会拾取环境声，就够用了。不需要先学电路，知道增益会把噪声一起放大、频谱能显示频率位置即可。读完应做到四件事：区分宽带嘶声与工频哼声；用改变增益与连接的方式定位来源；说明为什么不能用断开保护地线来消嗡；判断去嗡处理是否损伤了有用低频。文中的频率与电平数值都是起点和示例，用来建立尺度感，不是固定设置。下面的可执行步骤、具体案例、失败排查与练习验收，是通向这些目标的具体路径。
 
 ## 信号链
 
@@ -57,7 +54,7 @@ source_level: B
 {"src":"assets/images/prod-noise-and-hum.svg","alt":"噪声与哼声的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Noise and Hum: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 降低监听音量，再录一段安静输入与一段实际演奏，保存两份原始文件。
 2. 用频谱确认噪声是宽带嘶声还是某个频率及其谐波，记录峰的位置。
@@ -74,11 +71,7 @@ source_level: B
 
 安静输入能告诉你环境里有什么，实际演奏能告诉你噪声是否影响素材。两种状态都要在安全音量下录，因为切换与插拔的瞬间可能很响。比较时要一次只改一个变量，否则无法知道是增益还是线缆起了作用。最后一步最容易被忽略：嗡声变小不代表修复成功，如果贝斯与底鼓也一起没了，代价可能更大。
 
-## 具体案例
-
-拿 cyberhymnal-001740 做第一组说明：管风琴持续和弦可作背景素材，但排查哼声需要另录实际设备的静音与有声片段，不能用 MIDI 文件代替。第二组用 mutopia-000848，弱奏吉他可用于设计信号与底噪的混合练习，噪声需另行加入并记录电平，适合练第 3 步的增益比较。第三组用 openscore-000667，声乐与伴奏可作降噪练习的音乐底稿，不能据 MIDI 判断房间噪声或电流声。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -96,23 +89,12 @@ source_level: B
 - 频谱峰值只是定位线索，不是单一成因的证明
 - 保留测试条件和原始文件，便于重复排查
 
-## 练习与验收标准
-
-练习一：录一段安静输入与一段实际演奏，用频谱区分宽带嘶声与工频哼声。验收标准是能说明峰的位置只是线索，以及为什么不能把所有嗡声都归为地环路。
-
-练习二：按可执行步骤逐项改变增益与连接，记录每次变化。验收标准是能指出噪声在哪一段出现或消失，并一次只改一个变量。
-
-练习三：设计一次信号与底噪的混合练习，比较处理前后。验收标准是能判断嗡声是否变小，以及有用低频有没有被一起损伤。
-
-练习四：写一份不得断开保护地线的操作说明。验收标准是能说明这样做的风险，以及供电问题应交由谁处理。
-
 ## 相关条目
 
 进一步对照：[[glossary:noise-floor]]、[[glossary:signal-to-noise]]、[[instrument:organ]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-noise-and-hum-en.svg","alt":"噪声与哼声的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Noise and Hum: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -120,10 +102,6 @@ source_level: B
 ## The problem
 
 Hiss, narrow-band hum, radio interference and room noise have different possible sources. Check changes with gain, cables and connections before choosing environmental, wiring, power or file processing; sound alone does not identify the cause.
-
-## Prerequisites and learning goals
-
-Before starting, it is enough to listen quietly to a recording and know that a microphone picks up room sound. You do not need electronics first; knowing that gain amplifies noise too and that a spectrum shows where a frequency sits is enough. By the end you should be able to do four things: distinguish broadband hiss from mains hum; locate a source by changing gain and connections; explain why protective earth must not be lifted to remove hum; and judge whether de-humming damaged useful bass. The frequency and level figures here are starting points and examples for getting a sense of scale, not fixed settings. The executable steps, concrete case, troubleshooting and exercises below are the route to those goals.
 
 ## Signal chain
 
@@ -141,7 +119,7 @@ Lowering the monitoring level comes first because switching and patching can pro
 {"type":"instrument","gm":"Contrabass","synth":"bowed","phrase":["G1","G1"],"label":"A G1 pitch reference","label_en":"A G1 pitch reference","hint":"G1 is about 49 Hz, near 50 Hz. This is a bass-instrument tone, not recorded mains hum; measure 60 Hz and harmonics separately.","hint_en":"G1 is about 49 Hz, near 50 Hz. This is a bass-instrument tone, not recorded mains hum; measure 60 Hz and harmonics separately."}
 ```
 
-## Executable steps
+## Walkthrough
 
 1. Lower the monitoring level, record a quiet input and a real performance, and save both originals.
 2. Use a spectrum to tell broadband hiss from a frequency and its harmonics, then log the peaks.
@@ -158,11 +136,7 @@ Record quiet input and performance at safe monitoring levels, noting noise chang
 
 Quiet input tells you what is in the room; a performance tells you whether noise affects the material. Both must be recorded at safe levels because switching and patching can be loud. Compare by changing one variable at a time, or you cannot tell whether gain or cable made the difference. The last step is the easiest to skip: less hum does not mean a successful repair if the bass and kick went with it.
 
-## A concrete case
-
-Use cyberhymnal-001740 for the first illustration: sustained organ chords can serve as background material, but diagnosing hum needs separate silent and active recordings of the actual equipment, not a MIDI file. The second pair is mutopia-000848, where soft guitar supports a signal/noise mixing exercise with noise added separately and its level logged, ideal for the gain comparison in step 3. The third is openscore-000667, whose voice and accompaniment provide a base for denoising practice but not evidence of room or electrical noise in the MIDI. All three are in this page's instance list and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -190,7 +164,7 @@ Exercise three: design a signal/noise mixing exercise and compare before and aft
 
 Exercise four: write a short instruction on why protective earth must not be lifted. The acceptance criterion is stating the risk and who should handle a power fault.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:noise-floor]], [[glossary:signal-to-noise]], [[instrument:organ]].
 :::

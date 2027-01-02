@@ -16,15 +16,15 @@ sources:
   - https://github.com/facebookresearch/audiocraft
   - https://huggingface.co/stabilityai/stable-audio-open-1.0
   - https://github.com/facebookresearch/demucs
-updated: "2026-12-17"
+updated: 2027-01-02
 reviewed_on: 2026-12-17
 next_review: 2027-06-15
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 这一课的目标不是做出好听的音乐，而是**验证整条本地链路是通的**：你的显卡和驱动能被调用、模型权重能合法下载、程序能读取提示词、音频能保存到磁盘、你能复现同一次运行。只要走通一次，后面换模型、做对比、做完整作品才有可靠地基。
 
 > 说明：本地模型项目更新很快，具体安装命令和参数请以你选定项目的官方 README / 模型卡为准。本课给出通用的环境骨架、记录方法和验收标准；实测得到的机型、版本、显存与耗时，会按课程批次回填到本页。
@@ -188,14 +188,13 @@ python --version > ENVIRONMENT.md
 
 返回[栏目目录](../lab-index/)；还没建立项目档案的话，先看[第 0 课](../lab-l00-start-here/)。
 
-## 八度对照与输出链路
+### 八度对照与输出链路
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "interval", "a": "C4", "b": "C5", "label": "C4–C5 纯八度", "label_en": "C4–C5 octave", "hint": "浏览器合成示意；用八度确认采样率和监听链路没有移调或错误路由。", "hint_en": "Browser-synthesised illustration; use an octave to check that sample rate and routing do not transpose the signal.", "hint2": "先分开听两个音，再听合在一起的关系。"}
 ```
-
 :::
 
 ::: en
@@ -347,22 +346,6 @@ Minimal `config.json` example:
 | Runs but silent or broken audio | Sample rate, duration, output format | Inspect the file with a player/audio tool; confirm it is not empty |
 | Licence unclear | Model card, repository LICENSE, output terms | Stop commercial use, record the question; keep to local learning |
 
-## Self-check
-
-All boxes must be ticked:
-
-- [ ] My system check command confirms hardware details and they are recorded in `ENVIRONMENT.md`;
-- [ ] I created and activated an isolated Python environment for this project;
-- [ ] I confirmed the first model's licence, version/commit and date checked, and wrote them into `LICENSE-NOTES.md`;
-- [ ] I ran the official minimal example and obtained a playable audio file;
-- [ ] `20-runs/` keeps `prompt.txt`, `config.json`, the raw output and `listening.md`;
-- [ ] I can state the model, settings, device and one known issue from this run;
-- [ ] I did not use reference audio, lyrics, voices or screenshots of unknown origin.
-
-Once this passes, you have a machine that can run local models and a reproducible project archive. Next, we cover **model installation, weight management, quantisation and VRAM/speed trade-offs**: how to switch models on one machine without breaking each other, and how to judge whether a speed gain is worth the quality cost.
-
-Back to [the catalogue](../lab-index/); if you have not set up the project archive, start with [Lesson 0](../lab-l00-start-here/).
-
 ## Octave check and output path
 
 This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
@@ -370,5 +353,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "interval", "a": "C4", "b": "C5", "label": "C4–C5 纯八度", "label_en": "C4–C5 octave", "hint": "浏览器合成示意；用八度确认采样率和监听链路没有移调或错误路由。", "hint_en": "Browser-synthesised illustration; use an octave to check that sample rate and routing do not transpose the signal.", "hint2": "先分开听两个音，再听合在一起的关系。"}
 ```
-
 :::

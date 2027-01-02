@@ -20,19 +20,17 @@ sources:
   - https://huggingface.co/MiniMaxAI/MiniMax-Music3
   - https://huggingface.co/ACE-Music/ACE-Music-V1-Flash
   - https://huggingface.co/stabilityai/stable-audio-3-medium-base
-updated: "2026-12-31"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "许可名称、条件、营收门槛与署名词来自 music-studio/models/model-registry.json、visual-tools-registry.json 及 licenses/ 目录内的官方许可快照（音频 2026-12-29 抓取、2026-12-30 核对；视觉/工具 2026-12-31 补齐）。"
 reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
-AI 音乐工坊只用本地模型，但“本地跑”不等于“随便用”。四个音频模型都可免费商用，但条款形态不同：只有 ACE-Step 1.5 XL Turbo 是无条件 MIT，其余三个是带署名、营收门槛或服务化条款的社区许可；画面与工具链同样不是全部开源（Z-Image Turbo 为 Apache-2.0，LTX-2.5 为有 1000 万美元营收门槛的社区许可，FFmpeg 为本地 GPLv3 工具）。本页把每条条件写成可执行的清单，既用于工坊自己的发布决策，也供你下载素材前后核对。**以下是工程向摘要，不构成法律意见；商用前请以官方许可原文和模型卡为准。** Studio 工具站的在线工作台与本地 Runner 现为 **Beta 测试版**，只提供浏览器工具与本地连接，不托管模型或生成服务；工具输出不保证不侵权、可版权或适合你的用途，完整条款见 Studio 页脚的「使用条款」「免责声明」「版权说明」。
-
 ```image
 {"src":"assets/images/studio-license-matrix.svg","alt":"四个本地音乐模型的许可对照表：ACE-Step 1.5 XL Turbo 为 MIT；MiniMax Music 3、ACE Music V1 Flash INT8 与 Stable Audio 3 Medium Base 分别列出营收门槛、署名词和关键义务，以及 open 或 pending_review 状态。","alt_en":"Licence matrix for the four local music models: ACE-Step 1.5 XL Turbo is MIT; MiniMax Music 3, ACE Music V1 Flash INT8 and Stable Audio 3 Medium Base list revenue thresholds, required credits, key duties and open or pending_review status.","caption":"自绘示意图：四个模型的许可、营收门槛、署名与默认发布状态对照（2026-12-31 修订，4-01 ACE-Step 挂起）。","caption_en":"Original diagram: licences, revenue thresholds, credits and default release status for the four models (revised 2026-12-31; 4-01 ACE-Step held).","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -110,7 +108,6 @@ AI 音乐工坊只用本地模型，但“本地跑”不等于“随便用”�
 :::
 
 ::: en
-
 The AI Music Studio uses only local models, but “running locally” does not mean “use however you like”. All four audio models can be used commercially free of charge **under conditions**; only ACE-Step 1.5 XL Turbo is unconditional MIT, while the other three carry credit, revenue-threshold or service clauses; the visual/tool chain is not all open source either (Z-Image Turbo is Apache-2.0, LTX-2.5 is a community licence with a US$10 million revenue threshold, FFmpeg is a local GPLv3 tool). This page turns each condition into an actionable checklist for the studio's own release decisions and for checking before you use downloaded assets. **This is an engineering summary, not legal advice; read the official licence text and model card before commercial use.** The online workbench and local Runner on the Studio tools site are currently in **Beta**; they provide browser tooling and local connections only and host no models or generation service. Outputs are not warranted to be non-infringing, copyrightable or fit for your purpose; see the Studio footer links to Terms, Disclaimer and Copyright for the full terms.
 
 ```image

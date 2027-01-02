@@ -23,19 +23,16 @@ sources:
   - Bob Katz, Mastering Audio.
   - iZotope, Ozone 11 documentation, signal chain and module order.
   - ITU-R BS.1770-4, Algorithms to Measure Audio Programme Loudness and True-peak Level.
-updated: 2026-12-18
+updated: 2027-01-02
 order: 452
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能把一条混音在 DAW 里从头听到尾，也知道增益衰减表和峰值表各读什么。不需要先做完整母带，但至少要能把均衡、压缩、饱和、限制器按旁路状态逐个打开关闭。读完你应该能回答四个问题：为什么修正型处理要在音调处理之前；音色均衡放在压缩前后分别让压缩器对什么反应；为什么饱和必须早于限制器；抖动为什么固定在链尾。更重要的是，你要能在同一条混音上做出可重复的旁通对照，把顺序的影响与参数的影响分开，而不是换一首歌凭印象判断。
-
 ## 顺序由依赖决定
 
 先限制再均衡，等于让限制器替一个还没修好的音色做决定。母带链的顺序由依赖关系决定，不由习惯决定。
@@ -85,7 +82,7 @@ source_level: B
 {"src":"assets/images/prod-mastering-chain-order.svg","alt":"母带链顺序的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Mastering Chain Order: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一条混音，保存只读副本，所有对照都在这条音频上做，不要中途换曲。
 2. 先全部旁路，记录峰值、响度大致位置与最弱段落，确认没有削波。
@@ -95,15 +92,7 @@ source_level: B
 6. 限制器 ceiling 按下游交付要求设定，以 16 位发行为例可留约 1 dBTP 余量，先只推 1–3 dB，检查释放是否抽吸。
 7. 只有确认要降到位深时才在最后接抖动；导出后再测一次真峰值，并试听有损转码结果。
 
-## 具体案例
-
-设想一条慢速摇滚鼓循环，军鼓起音在加限制器后变硬。可核查的做法是：固定这条循环，保持增益与参数不变，只交换总线压缩与限制器的先后，各自渲染一份，匹配响度后盲听，看哪一份先出现起音变硬。这个测试验证的是顺序，不是某个插件的名字。
-
-第二个场景是一段织体密集的赋格，均衡放在压缩前后清晰度不同。做法是把同一段导出两版，一版先均衡后压缩，一版先压缩后均衡，在相同响度下比较声部是否还能分开。如果两版差别很小，说明这段素材不需要为顺序纠结，直接选用更简单的那条链。
-
-第三个场景是安静的钢琴独奏，链上任何一级过量都会先吃掉尾音。做法是逐级旁路，听尾音在哪一级之后开始变短；找到那一级后只调它的参数，不要回头动其他级。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -117,23 +106,12 @@ source_level: B
 
 排查顺序建议固定为：电平错觉、修正均衡、压缩、音色均衡、饱和、限制、抖动。先用旁通排除响度错觉，再逐级往前找，不要一次改两级。
 
-## 练习与验收标准
-
-练习一：在同一条鼓循环上交换压缩与限制的先后，匹配响度后让别人盲听，看能否指出哪一份先变硬。验收标准是你能说出判断依据来自这次对照，而不是来自插件名称。
-
-练习二：用一条织体密集的短段，做先均衡后压缩与先压缩后均衡两版，并记录每版的复核点结果。验收标准是你能指出哪一版声部更清楚，并说明是压缩器的反应频谱变了还是音色被改了。
-
-练习三：导出一份 16 位版本，把抖动分别放在链尾和限制器之前，比较弱奏尾音。验收标准是只有链尾那版噪声整形保留下来，且真峰值没有超限。
-
-完成这三步后，你应该能从全旁路状态出发，用一条固定混音搭出可解释的链。做不到时，回到排查表按顺序重来，不要继续叠加环节。
-
 ## 相关条目
 
 进一步对照：[[glossary:limiter]]、[[glossary:compressor]]、[[glossary:true-peak]]、[[glossary:lufs]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-mastering-chain-order-en.svg","alt":"母带链顺序的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Mastering Chain Order: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -197,14 +175,6 @@ Order also cannot redo the balance between parts. If the low end masks the vocal
 6. Set the limiter ceiling from the downstream delivery requirement. For a 16-bit release, roughly 1 dBTP of margin is a working starting point; push only 1–3 dB at first and check for release pumping.
 7. Add dither at the very end only if a bit-depth reduction is actually required. After export, measure true peak again and audition a lossy encode.
 
-## A concrete case
-
-Take a slow rock drum loop whose snare attack hardens once the limiter is engaged. A checkable approach: hold that loop and every setting fixed, exchange only the order of bus compression and limiting, render both versions, match loudness and listen blind to see which hardens the attack first. This tests order, not the name of a plugin.
-
-A second case is a dense fugue where EQ before or after compression changes clarity. Export two versions of the same passage, one EQ-then-compress and one compress-then-EQ, and compare at equal loudness to see whether the parts still separate. If the difference is small, this material does not need the extra decision; use the simpler chain.
-
-A third case is a quiet piano piece where any overdone stage eats the tail first. Bypass stages one by one and hear after which stage the tail starts to shorten. Once found, adjust only that stage's settings and leave the others alone.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -219,7 +189,7 @@ A third case is a quiet piano piece where any overdone stage eats the tail first
 
 Keep the checking order fixed: level illusion, corrective EQ, compression, tonal EQ, saturation, limiting, dither. Rule out loudness illusion with bypass first, then work forward one stage at a time, never changing two at once.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: on one drum loop, exchange the order of compression and limiting, match loudness and ask someone to listen blind and say which hardens first. You pass when you can name that comparison as the basis of your judgement rather than a plugin name.
 
@@ -229,7 +199,7 @@ Exercise three: export a 16-bit version with dither at the end and another with 
 
 After these three, you should be able to start from full bypass and build an explainable chain on one fixed mix. If you cannot, go back to the check table in order instead of stacking more stages.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:limiter]], [[glossary:compressor]], [[glossary:true-peak]], [[glossary:lufs]].
 :::

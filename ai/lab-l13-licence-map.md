@@ -18,15 +18,15 @@ sources:
   - https://stability.ai/license
   - https://github.com/facebookresearch/audiocraft
   - https://github.com/facebookresearch/demucs
-updated: "2026-12-17"
+updated: 2027-01-02
 reviewed_on: 2026-12-17
 next_review: 2027-06-15
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 「这个模型能商用吗？」通常不能用一个「能」或「不能」回答。一个项目至少叠着六层权利：仓库代码、模型权重、训练数据、平台服务条款、你输入的素材、你生成的输出。任何一层没核对，商业交付都可能在中途出问题。这一课帮你把六层拆开、记录，并用一张表做出可复查的判断。
 
 > 重要声明：本课是项目核对方法，不是法律意见，也不替代律师对你所在司法辖区和具体用途的判断。许可与条款会更新；文中例子以查阅日期为准，使用前必须回到官方原文核对。
@@ -172,14 +172,13 @@ source_level: B
 
 返回[栏目目录](../lab-index/)；上一课：[第 12 课 · 失败修复手册](../lab-l12-failure-repair/)。
 
-## 输出调性核对与证据记录
+### 输出调性核对与证据记录
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "scale", "notes": ["C4", "D4", "E4", "G4", "A4", "C5"], "label": "C 大调五声音阶", "label_en": "C major pentatonic", "hint": "浏览器合成示意；核对输出与输入调性是否一致，并把音高、参数与许可记录一起归档。", "hint_en": "Browser-synthesised illustration; verify output matches input key and archive pitch, settings and licence evidence."}
 ```
-
 :::
 
 ::: en
@@ -316,19 +315,6 @@ Log in `LICENSE-NOTES.md` or a table:
 
 Audit your current project with at least six register rows: code, weights, training-data notes, platform, input assets and output use. Each row needs evidence URL, check date, commercial verdict (green/yellow/red) and open questions. Then answer: if you hand this project to a client for commercial use tomorrow, which row is the biggest risk?
 
-## Self-check
-
-- [ ] I can draw the six-layer map and separate code, weights, platform terms and output rights;
-- [ ] I completed a register with source, version, check date and verdict for every row;
-- [ ] I can name at least one "open code, non-commercial weights" or "conditional community licence" case;
-- [ ] I answer "commercial output" and "copyright/exclusivity" separately;
-- [ ] I marked red/yellow items and wrote an alternative or open question;
-- [ ] I did not treat course examples as legal advice or "everyone does it" as official terms.
-
-Next, turn licence judgements into commercial and non-commercial workflows: attribution, AI disclosure, client contract clauses, delivery boundaries and change management.
-
-Back to [the catalogue](../lab-index/); previous: [Lesson 12 · Failure and Repair Handbook](../lab-l12-failure-repair/).
-
 ## Output key check and evidence
 
 This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
@@ -336,5 +322,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "scale", "notes": ["C4", "D4", "E4", "G4", "A4", "C5"], "label": "C 大调五声音阶", "label_en": "C major pentatonic", "hint": "浏览器合成示意；核对输出与输入调性是否一致，并把音高、参数与许可记录一起归档。", "hint_en": "Browser-synthesised illustration; verify output matches input key and archive pitch, settings and licence evidence."}
 ```
-
 :::

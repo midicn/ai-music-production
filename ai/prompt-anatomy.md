@@ -14,13 +14,14 @@ order: 1
 links: ["[[glossary:tempo]]", "[[glossary:timbre]]", "[[glossary:daw]]"]
 instances: []
 sources: ["https://stability.ai/guides/stable-audio-3-prompt-guide", "https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/", "https://facebookresearch.github.io/audiocraft/api_docs/audiocraft/models/musicgen.html"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页提示为原创教学需求，不代表任何模型的实测输出；控制能力、参数名称和导出规格须按所用模型官方文档及实际账户核验。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

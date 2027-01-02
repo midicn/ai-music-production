@@ -29,21 +29,18 @@ sources:
   - 厂商公开的型号划分、阻抗版本与结构说明——依据来自官方页面。
   - 耳机监听与音箱判断的差异，对照监听惯例整理。
 tool_verified: 2026-10-30
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 ## 适用工作
 
 在夜里或共享空间里继续混音与剪辑，不吵到别人。录唱时给歌手返听，封闭式还能挡住一部分话筒串音。检查声像与编辑点，耳机比音箱更容易听到细节。长时间编曲时减轻耳朵疲劳，开放式适合久戴。出差时把工作带在包里，接上笔记本就能判断素材。给鼓手返听时用封闭式，节拍器会更清楚。
-
-## 读者前提与学习目标
-
-开始前只需要分清三件事：耳机的声音在耳道里形成，没有房间反射；封闭式与开放式解决的是漏音与佩戴，不是好坏；阻抗要和你手上的前端匹配。本节提到的距离、电平与数字都是起点和示例，用来建立尺度感，不是固定设置。读完应做到四件事：设一个可重复的听音电平；按录音或久戴选封闭或开放；用一段真实录音检查返听会不会进话筒；把低频判断带回音箱复核。你不需要先学完声学，只要知道耳机替代不了房间就够。
 
 ## 原理
 
@@ -63,7 +60,7 @@ source_level: B
 {"src":"assets/images/prod-beyerdynamic-headphones.svg","alt":"监听耳机的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Monitoring Headphones: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 用一首熟悉的参照曲设一个固定电平，之后每次都在同一电平比较，别一路加上去。
 2. 确认前端能推动耳机：低阻接笔记本与手机，高阻要先试独立耳放，声音发扁不要急着归咎耳机。
@@ -78,11 +75,7 @@ source_level: B
 
 同价位可对比 Sennheiser HD 系列与 AKG 的封闭型号；要更准确的封闭监听，Austrian Audio 与 Audio-Technica 的专业线值得看。搭配一套耳机校准软件与一对音箱交叉检查，能把耳机上的判断拉回中间。
 
-## 具体案例
-
-用本页三首实例做一次可核查的使用对照：groove-000625 是一小节 shuffle 鼓，录鼓时乐手全程戴封闭耳机跟拍，漏音会直接进话筒，正好用来做返听泄漏测试；musicnet-000008 是无伴奏独奏，剪辑时靠耳机听呼吸与换气的位置比开音箱更容易听清；thesession-000000 是单声部民谣曲调，一人一麦录制时耳机漏音决定能不能用。核查动作是：先在第二首上确认耳机对细节的帮助，再用第一首和第三首做泄漏测试并比较封闭与开放。三首都列在本页实例里，可以在库中回听核查；这里不替你声称某一型号一定适合所有房间。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -101,23 +94,12 @@ source_level: B
 ```audiolab
 {"type":"rhythm","pattern":"h q q q","bpm":96,"sig":"4/4","label":"跟着节拍器录一轨","label_en":"Tracking to a click","hint":"先听拍点，再想耳机漏音进话筒会是什么样","hint_en":"Hear the click first, then imagine that same click bleeding into the microphone"}
 ```
-## 练习与验收标准
-
-练习一：用 groove-000625 做一次返听泄漏测试，写出话筒里能不能听到节拍器。验收标准是能用录音证据回答，而不是凭戴着的听感。
-
-练习二：在 musicnet-000008 上标出三处呼吸或换气的位置，再在音箱上复核。验收标准是两处以上位置在两种系统上都能定位。
-
-练习三：用 thesession-000000 比较封闭与开放两种佩戴，写出低频与舒适度的差别。验收标准是能说明哪种适合录音、哪种适合久戴。
-
-练习四：为一版自己的混音写复核清单，包含参照曲、电平与音箱复核项。验收标准是低频决定最终是在音箱上确认的。
-
 ## 相关条目
 
 进一步对照：[[glossary:headphone-mix]]、[[glossary:monitoring]]、[[glossary:reference-monitor]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-beyerdynamic-headphones-en.svg","alt":"监听耳机的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Monitoring Headphones: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -125,10 +107,6 @@ source_level: B
 ## Jobs it covers
 
 Keep mixing and editing at night or in a shared room without disturbing anyone. Give a singer a cue while tracking, where a closed model also blocks some bleed. Check panning and edit points, which are often easier to hear on headphones than on speakers. Write for hours with less fatigue, especially on an open model. Take the work on a trip and judge material from a laptop.
-
-## Prerequisites and learning goals
-
-Before starting, separate three things: headphone sound forms in the ear canal with no room reflections; closed and open designs trade isolation and comfort rather than good and bad; and impedance must match the source. The distances, levels and numbers here are starting points and examples for scale, not fixed settings. By the end you should be able to do four things: set a repeatable listening level; choose closed or open for the task at hand; run a real leakage test before recording; and bring bass judgements back to speakers. You do not need acoustics first — knowing that headphones cannot replace a room is enough.
 
 ## How it works
 
@@ -144,7 +122,7 @@ A dynamic driver sits inside each cup. Closed models seal the outside world out;
 - Clamping force varies by head, so try before buying.
 - Bass decisions made on headphones are often too generous and turn boomy on speakers.
 
-## Executable steps
+## Walkthrough
 
 1. Set a fixed level with one familiar reference and keep every later comparison at that level rather than creeping upward.
 2. Confirm the source can drive the headphones: low impedance runs from a laptop or phone, high impedance needs a dedicated amp; a flat sound is not always a bad headphone.
@@ -159,11 +137,7 @@ A dynamic driver sits inside each cup. Closed models seal the outside world out;
 
 At a similar price, compare the Sennheiser HD range and AKG's closed models; for more accurate closed monitoring, look at the professional lines from Austrian Audio and Audio-Technica. Calibration software plus a pair of speakers to cross-check pulls headphone judgements back toward the middle.
 
-## A concrete case
-
-Use the three instances for a verifiable comparison: groove-000625 is one bar of shuffle drums where a drummer tracks to a click on closed headphones and leakage goes straight into the microphone — ideal for a cue-leakage test; musicnet-000008 is unaccompanied solo material where breaths and edits are easier to hear on headphones than on speakers; thesession-000000 is a single-line folk tune where leakage in a one-mic setup decides whether the take is usable. The verifiable action is to confirm the detail advantage on the second, then run leakage tests on the first and third and compare closed with open. All three are listed in this page's instances and can be re-listened to in the library; this entry does not claim one model suits every room.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -192,7 +166,7 @@ Exercise three: compare closed and open wear on thesession-000000 and write down
 
 Exercise four: write a re-check list for one of your mixes with reference, level and speaker check. The acceptance criterion is that the bass decision was confirmed on speakers.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:headphone-mix]], [[glossary:monitoring]], [[glossary:reference-monitor]].
 :::

@@ -17,17 +17,17 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/tree/main/music-studio/core
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/README.md
-updated: "2026-12-30"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "七维 brief、S0–S1 步骤、固定 seed 与 ASR 歌词门禁依据 music-studio/README.md、core/seed_batch01.py 与 core/lyric_check.py（2026-12-30）。"
 reviewed_on: 2026-12-30
 next_review: 2027-06-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 很多人对 AI 音乐的第一个误解，是以为“提示词越长越玄越好”。在工坊里，提示词只是 **brief 的翻译层**：先有结构化的主题卡，再有四个模型各自的入口提示词。否则你改了三个词、换了模型、又改了时长，最后根本不知道分数变化是因为谁。
 
 ```image
@@ -72,11 +72,9 @@ S1 提示词编译会把同一份 master brief 翻成四个模型各自能读懂
 ## 接下来
 
 进入 [第 04 课：本地部署](../l04-local-deploy/) 把 prompt 与 seed 跑在自己的显卡上；或先读 [AI 音乐工坊的 S0–S6 流程](../../how-it-works/) 看这些规则在管线中的位置。
-
 :::
 
 ::: en
-
 A first misconception about AI music is that longer, more mystical prompts are better. In this studio, a prompt is only the **translation layer of a brief**: first a structured theme card, then one entry prompt per model. Otherwise, after changing three words, switching models and altering duration, you cannot tell what caused the score change.
 
 ```image
@@ -121,5 +119,4 @@ Without a local setup, audition the four versions on theme pages and practise he
 ## Next
 
 Go to [Lesson 04: local deployment](../l04-local-deploy/) to run prompts and seeds on your own GPU, or read [the S0–S6 pipeline](../../how-it-works/) to see where these rules sit.
-
 :::

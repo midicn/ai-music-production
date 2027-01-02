@@ -21,19 +21,16 @@ instances:
 sources:
   - 缓冲、采样率与往返延迟的换算（音频接口厂商公开资料）。
   - 监听距离与声速的关系，参考声学惯例。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 延迟不是一种音色问题，而是一笔可以计算、可以测量的时间预算。这一节把预算拆成三段，给出录音与混音两种场景下的起点设置，并用三首真实曲目练耳。
-
-## 读者前提与学习目标
-
-开始前你需要：一个能稳定运行的工程、一副监听耳机或音箱、一个可播放的真实鼓循环，以及愿意在录完之后重新测一次往返延迟的准备。你不必先掌握声学测量，但需要知道采样率与缓冲样点这两个名词。读完这一节，你应能回答四件事：延迟是什么、为什么它由三段相加、怎么在录制与播放两条路径上把它听出来、哪些看起来省事的设置反而把问题藏起来。学习目标是形成一句可执行的话：这一版工程在多少毫秒的往返延迟下，装饰音仍然跟手。
 
 ## 是什么：问题
 
@@ -51,7 +48,7 @@ source_level: B
 {"src":"assets/images/prod-latency-budget.svg","alt":"延迟预算的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Latency Budget: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 记录当前采样率、缓冲样点与接口型号，先算出一缓冲块的时间，作为基线。
 2. 用拍手或短脉冲录一条测试轨，量出按下到听见的实测往返时间，与基线比较。
@@ -59,10 +56,6 @@ source_level: B
 4. 在目标曲目最密的装饰音处试录一段，听是否跟手；若仍拖，重复测而不是继续猜。
 5. 混音阶段放宽缓冲，把重插件冻结或渲染，但仍保留一条未冻结备份。
 6. 换接口、换驱动或换电脑后，从第一步重测一次，并把结果写进工程说明。
-
-## 具体案例
-
-第一个案例是 thesession-000083 的里尔舞曲：速度快、装饰音密，把缓冲从起点放宽一档，装饰音会先失去颗粒感，演奏者会开始抢拍。做法是只在这一段试录，不改动整首的设置。第二个案例是 groove-000000 的 138 BPM 放克鼓循环：以约 109 毫秒的十六分音符间隔为参照，往返延迟若占去其中相当一部分，切分听起来会往后坠。这个间隔是按 138 BPM 与四个十六分音符推算的示例，速度改变后要重算。第三个案例是 oga-000005 的战斗曲：切分重音多，边弹边听时延迟会让重音落到拍后。先在手机外放与耳机各听一次，因为监听距离改变了预算中的声学部分。三首曲目分别练装饰音、间隔与重音，合起来覆盖延迟的主要听感。
 
 ## 怎么听出来：听什么
 
@@ -72,7 +65,7 @@ source_level: B
 {"type":"rhythm","sig":"4/4","pattern":"s s s s s s s s s s s s s s s s","bpm":138,"label":"138 BPM 的十六分音符","label_en":"Sixteenths at 138 BPM","hint":"每一格约 109 毫秒，往返延迟占几格一听便知","hint_en":"Each step is about 109 ms, so count how many steps the round trip eats"}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 | 通过标准 |
 |---|---|---|---|
@@ -86,10 +79,6 @@ source_level: B
 
 缓冲越小越好，太小会欠载爆音。延迟不只影响录音，混音时推子与旋钮的响应也受影响。USB 麦克风不一定延迟大，取决于驱动与缓冲。延迟补偿只对齐已录素材，不能消除监听延迟。把这些误解连起来看，会发现它们都指向同一个习惯：只改设置、不测量。缓冲、驱动、接口与监听距离各自贡献一部分，任何单独一项都不能代表整体。把预算写在工程说明里，下一次出问题时才有比较的基准。
 
-## 练习与验收标准
-
-练习一：在同一采样率下分别用起点范围的小缓冲与大缓冲录一段装饰音，对齐后盲听，指出哪一段更跟手。练习二：测出自己系统的实测往返时间，再用十六分音符间隔算出它占几格，写成一句话。练习三：给一段含重插件的工程做冻结，确认冻结前后没有自动化错位。验收标准是：能说出三段延迟各自的来源；能给出一次实测数值并说明测量条件；能在录音与混音两种场景下分别给出一组起点设置；看到缓冲越小越好的说法时，能说明欠载的代价。四项都做到，这一节就算读完。
-
 ## 相关条目
 
 进一步对照：[[glossary:latency]]、[[glossary:buffer-size]]、[[glossary:latency-compensation]]。
@@ -97,10 +86,6 @@ source_level: B
 
 ::: en
 Latency is not a tone problem but a time budget you can calculate and measure. This section splits that budget into three parts, gives starting points for tracking and mixing, and trains the ear with three real tracks.
-
-## Reader prerequisites and learning goals
-
-You need a stable session, headphones or monitors, a playable drum loop, and the willingness to measure the round trip again after recording. You do not need acoustic measurement skills, but you should know the terms sample rate and buffer size. By the end you should answer four questions: what latency is, why it is a sum of three parts, how to hear it on both the recording and playback paths, and which convenient settings actually hide the problem. The goal is one usable sentence: this session, at this measured round-trip time, still lets ornaments sit under the fingers.
 
 ## What it is: the problem
 
@@ -123,14 +108,6 @@ Drop the buffer to 64 or 128 samples when tracking and relax to 256 or 512 when 
 5. For mixing, widen the buffer and freeze or render heavy plug-ins, but keep an unfrozen backup.
 6. After changing interface, driver or computer, repeat step one and write the result into the session notes.
 
-## A concrete case
-
-The first case is the reel in thesession-000083: it is fast and ornament-heavy, and widening the buffer by one step from the starting point makes ornaments lose their grain first, after which the player begins to rush. Test only that passage rather than changing the whole session. The second is the 138 BPM funk loop in groove-000000: against a sixteenth-note spacing of about 109 ms, a round trip that eats a substantial part of it makes the groove feel behind. That 109 ms is an example derived from 138 BPM and four sixteenths, so recalculate if the tempo changes. The third is the battle track in oga-000005: with many syncopated accents, monitoring while playing pushes accents after the beat. Check it on a phone speaker and on headphones, because monitoring distance changes the acoustic part of the budget. The three tracks train ornaments, spacing and accents, covering the main ways latency is heard.
-
-```image
-{"src":"assets/images/prod-latency-budget-en.svg","alt":"延迟预算的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Latency Budget: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## How to hear it: what to listen for
 
 On a reel, hear how ornaments sit under the fingers. In a 138 BPM funk loop, count the sixteenth-note spacing. Too much delay makes a player rush, which sounds hurried. Fix the monitoring level before listening, or a level change will be read as a timing change. Rushing is a trap: the player compensates for the delay, the listener hears a faster rhythm, and the fault is blamed on the performance rather than the system. Alternate between the recorded material and the live monitor to tell the two apart.
@@ -139,7 +116,7 @@ On a reel, hear how ornaments sit under the fingers. In a 138 BPM funk loop, cou
 {"type": "rhythm", "sig": "4/4", "pattern": "s s s s s s s s s s s s s s s s", "bpm": 138, "label": "Sixteenths at 138 BPM", "label_en": "Sixteenths at 138 BPM", "hint": "每一格约 109 毫秒，往返延迟占几格一听便知", "hint_en": "Each step is about 109 ms, so count how many steps the round trip eats"}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check | Pass condition |
 |---|---|---|---|
@@ -152,10 +129,6 @@ On a reel, hear how ornaments sit under the fingers. In a 138 BPM funk loop, cou
 ## Where it goes wrong: common misconceptions
 
 Smaller buffers are not always better, because too small causes dropouts. Latency affects mixing too, in fader and knob response. A USB microphone is not necessarily slow; the driver and buffer matter. Delay compensation aligns recorded material but does not remove monitoring delay. Together these misconceptions point to one habit: changing settings without measuring. Buffer, driver, interface and monitoring distance each contribute a share, and no single item represents the whole. Writing the budget into the session notes gives you a reference the next time something goes wrong.
-
-## Practice and acceptance criteria
-
-Practice one: record an ornament with a small buffer and a large buffer at the same sample rate, align them, listen blind and say which feels tighter. Practice two: measure your own round trip, work out how many sixteenth notes it occupies, and write it as one sentence. Practice three: freeze a session with heavy plug-ins and confirm no automation drift before and after. Acceptance: you can name the source of each of the three parts; you can give one measured value with its conditions; you can give a starting setup for both tracking and mixing; and you can explain the cost of underruns when someone claims smaller is always better. All four mean this section is done.
 
 ## Related entries
 

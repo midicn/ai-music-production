@@ -22,18 +22,15 @@ sources:
   - "https://archiv.rme-audio.de/old/english/download/wcm_e.pdf"
   - Watkinson, The Art of Digital Audio, clocking and interfacing chapters
   - AES Convention paper on word clock distribution and jitter
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-你需要至少两台通过数字接口相连的设备，能看到它们的锁定指示与采样率设置，并能录一段持续信号后回放检查；不需要测量仪器或昂贵的独立时钟，但要能逐根检查线缆和每台设备的同步源。读完应当会做四件事：说清 Word Clock、MIDI Clock 与 MTC 各管什么；为一个同步域指定唯一主时钟并让其余设备跟随；按锁定指示、采样率和错误记录而不是主观音质判断同步状态；在出现爆音或失锁时沿信号链逐段排查。下面的拓扑规则是起点，不是保证音质的承诺，先把这条立住，后面才不会把时钟问题当成音色问题。
-
 ## 问题
 
 直接交换数字音频的设备需要兼容的采样率和同步关系，否则可能发生样点丢失、重复、爆音或失锁。通常在一个同步域内选一台主时钟，其余设备跟随；带异步采样率转换的接口可以连接不同的时钟域。问题之所以难查，是因为它看起来像别的东西：一次丢锁会听成一次爆音，重复样点会听成轻微的失真，持续漂移会让两条本来对齐的轨慢慢错开。把这些现象都归到"时钟不好"同样不对，先确认有没有失锁记录，再谈音质。一个同步域只能有一个主时钟，两个设备都认为自己主时，数字流就会互相打架；跨时钟域则要靠采样率转换，而不是硬把两台设备塞进同一个域。
@@ -56,19 +53,15 @@ source_level: B
 {"src":"assets/images/prod-clocking-and-sync.svg","alt":"时钟与同步的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Clocking and Sync: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 把同步设置写成固定流程。第一步，画出拓扑图：列出所有数字设备、连接介质和当前采样率，标出哪台是主、哪些跟随。第二步，选主时钟：挑一台最稳定的设备，通常是接口或转换器，而不是随便一台外接设备；把它的采样率设为工程值。第三步，把其余设备设为外部同步，确认同步源指向主设备分发出来的那一路；不要在两台设备上同时开主。第四步，统一采样率：把整个同步域设到同一数值，48 kHz 工程里不留 44.1 kHz 设备；确需混用时按设备说明启用采样率转换。第五步，检查物理连接：时钟线尽量短，避免过长菊花链，接线端子与终结方式按设备说明设置。第六步，等锁定指示稳定，记录采样率与错误计数，再开录。第七步，录一段持续信号并回放，检查是否丢锁、出现不连续样点或爆音；发现异常沿拓扑图逐段排查，而不是凭高频或低频的主观印象下结论。
-
-## 具体案例
-
-库里的三条都是可核查的音乐参照，但都不包含同步测量记录。持续音那条适合练"先录后查"：用设备在同样拓扑下录一段长音，边录边看锁定指示，回放时逐秒听有没有突然的爆音；这条参照本身不含设备失锁或抖动记录，所以它只提供可演奏的材料。鼓组节拍那条不能用来判断数字接口同步：拿它当节拍素材，在自己的系统里录一遍，比较录音里的鼓点是否出现不规则的微小时长变化，判断依据是设备的错误记录而不是谱面。多声部同时进入那条不是独立设备时钟的测量：用谱面安排同时进入的声部，录下来后检查各轨起点是否仍然对齐；如果逐渐错开，先查同步源设置，再查线材。这些参照只能说明音乐内容，不能替你判断设备是否锁定。
 
 ## 听什么
 
 先看设备的 Sync/Lock 指示、采样率和数字输入错误记录，再沿信号链逐段排查。持续录一段音频，检查是否丢锁、出现不连续样点或爆音；不要只凭"高频发毛"或"低频松散"判断时钟优劣。普通 MIDI 试听不会改变音频接口的物理时钟，也不能模拟这类故障。锁定之后仍要听：在录音里找那些没有理由出现的瞬态，把那一段单独循环，看它是否对应某次设备的指示变化。错误记录比耳朵更早发现问题，养成开录前后各看一次的习惯。若只听到音质变化却查不到错误记录，问题更可能在处理链或摆位，而不是时钟；这也是为什么这条不写"高频发毛就是时钟差"这种永久承诺。
 
-## 失败案例与排查
+## 常见故障定位
 
 下面几种情形是同步设置常见的弯路。左列是你听到的现象，中列是被忽略的环节，右列是可执行的动作。
 
@@ -87,24 +80,15 @@ source_level: B
 
 Word Clock 管采样同步，MIDI Clock 管节拍，MTC 管时间位置，三者不可混称。外接昂贵时钟不保证改善音质，先保证拓扑、终端和锁定设置正确。带采样率转换的数字输入应按设备说明设置，不能强套单一主从规则。还需要补两条：锁定指示稳定只是开录条件，不是音质保证；音质上的主观描述不能替代错误记录，找到记录再谈原因。把这些分清，时钟才不会被当成玄学。
 
-## 练习与验收标准
-
-验收看动作，不看说法。第一，能说出 Word Clock、MIDI Clock、MTC 各自负责什么。第二，能为一个同步域画出拓扑图并指定唯一主时钟。第三，能把全场采样率统一，并解释为什么 48 kHz 工程不留 44.1 kHz 设备。第四，能在开录前检查锁定指示、采样率与错误记录。第五，能用持续录音排查丢锁与不连续样点，而不是凭主观音质判断。第六，能在表格八种症状里认出至少三种并给出动作。六项里独立做到五项，就可以把这套流程用到自己的系统；做不到的回到对应那一节。
-
 ## 相关条目
 
 进一步对照：[[glossary:sample-rate]]、[[glossary:latency]]、[[instrument:organ]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-clocking-and-sync-en.svg","alt":"时钟与同步的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Clocking and Sync: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-You need at least two devices linked by a digital interface, access to their lock indicators and sample-rate settings, and the ability to record and replay a sustained signal; no measurement gear or expensive dedicated clock is required, but you must be able to trace each cable and each device's sync source. By the end you should be able to say what Word Clock, MIDI Clock and MTC each carry; give one sync domain a single master and set the rest to follow; judge sync state from lock indicators, sample rates and error logs rather than from subjective tone; and troubleshoot clicks or lost lock along the signal chain. The topology rules below are starting points, not promises of better sound — fix that idea first or clocking will keep being confused with tone.
 
 ## The problem
 
@@ -124,19 +108,15 @@ Choose the most stable device as master and set the rest to external sync. Every
 
 These are topology starting points, not sound-quality guarantees. One master means its sample rate sets the domain; once followers are set to external sync, their own oscillators no longer decide when samples occur. Short cables and short chains reduce reflections and accumulated delay; in a long chain the last device tends to lose lock first. A 44.1 kHz device in a 48 kHz session usually reports a rate mismatch, and a few interfaces will convert — but that is already a cross-domain case, not one chain. Wait for lock because the process itself takes time; recording while the light flashes can make the first seconds unusable.
 
-## Executable steps
+## Walkthrough
 
 Make sync setup a fixed routine. First, draw the topology: list every digital device, the connection medium and current sample rate, and mark which one is master and which follow. Second, choose the master — the most stable device, usually an interface or converter, not an arbitrary external box — and set it to the session rate. Third, set the rest to external sync with their source pointing to the path distributed by the master; never let two devices both claim master. Fourth, unify sample rates across the domain; do not leave a 44.1 kHz unit in a 48 kHz session, and if mixing is unavoidable follow the manual for sample-rate conversion. Fifth, check the physical layer: keep clock cables short, avoid long daisy chains, and set connectors and termination as the manual specifies. Sixth, wait for the lock indicator to settle, record the sample rate and error counts, then start. Seventh, record a sustained signal and play it back, listening for lost lock, discontinuities or clicks; if something is wrong, trace the diagram section by section instead of trusting impressions about highs or lows.
-
-## Concrete cases
-
-The three references in the library are checkable musical material, none of them a sync measurement. The sustained-note reference is for the record-then-check routine: with your own topology, record a long note while watching the lock indicator, then listen second by second for unexplained clicks; the reference itself contains no loss-of-lock or jitter record, so it only supplies something to play. The drum-beat reference cannot establish digital-interface synchronisation: use it as a timing source in your own system and listen for irregular micro-variations in the recorded hits, judging from the device's error log rather than from notation. The scored entry of multiple voices is not a measurement of independent device clocks: stage a simultaneous entry, record it and check whether the tracks still start together; if they drift apart, check the sync source before the cables. These references describe music only; they cannot tell you whether your devices are locked.
 
 ## What to listen for
 
 Check Sync/Lock indicators, sample rate and digital-input error reports before listening impressions. Record a sustained signal and inspect for lock loss, discontinuities or clicks. Descriptions such as gritty highs or loose bass do not identify a clock fault by themselves. Ordinary MIDI playback neither changes an interface's physical clock nor simulates these faults. After locking, still listen: find transients with no musical reason, loop the passage and see whether it matches a change in the device indicators. Error logs notice trouble earlier than the ear, so check them both before and after a take. If you hear a tonal change but find no error log, the fault is more likely in processing or placement — which is why this page avoids any claim that gritty highs prove a bad clock.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 These are common detours in sync setup. The left column is what you hear, the middle the overlooked link, the right an action you can take.
 
@@ -154,10 +134,6 @@ These are common detours in sync setup. The left column is what you hear, the mi
 ## Common misconceptions
 
 Word Clock synchronises samples, MIDI Clock conveys beat timing, and MTC conveys position. An expensive external clock does not guarantee better sound; correct topology, termination and lock settings come first. Follow the manual for inputs with sample-rate conversion rather than forcing one master/follower rule onto every design. Two more: a stable lock light is a precondition for recording, not a guarantee of tone; and subjective descriptions cannot replace an error log — find the record before naming the cause. Keep these separate and clocking stops being a mystery.
-
-## Practice and acceptance criteria
-
-Judge actions, not claims. One: say what Word Clock, MIDI Clock and MTC each carry. Two: draw the topology of a sync domain and name a single master. Three: unify the sample rates and explain why a 48 kHz session leaves no room for a 44.1 kHz unit. Four: check lock indicator, sample rate and error records before a take. Five: use a sustained recording to look for lost lock and discontinuities rather than judging by tone. Six: recognise at least three of the eight symptoms and give an action for each. Manage five of the six independently and the routine is ready for your system; revisit the relevant section for the rest.
 
 ## Related entries
 

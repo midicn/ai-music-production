@@ -17,17 +17,17 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/models/model-registry.json
   - https://huggingface.co/ACE-Music/acestep-v15-xl-turbo
-updated: "2026-12-31"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "许可、采样率、batch-01 评分与耗时来自 music-studio/site-data/licenses.json、batch-01/summary.json 与 library.json；工作台用法依据 workbench/src/app.js（2026-12-31）。"
 reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 如果 batch-01 只能留一个本地模型，**ACE-Step 1.5 XL Turbo** 是最稳的起点：它同时覆盖人声与器乐，用 MIT 许可放开了商用，生成也足够快，适合先用它把“主题 → 成品”跑通，再决定要不要换其他模型。
 
 ```image
@@ -76,11 +76,9 @@ MIT 许可是对**模型权重**最干净的授权，但不等于输出自动没
 **不适合**：必须追求最高听感且愿意等更久的人（可与 MiniMax Music 3 同题对照）；只做纯器乐纹理、希望极短生成时间的人（可看 Stable Audio 3 Medium Base）；没有独显又想马上出歌的人（直接走素材库或 BYOK 更省力）。
 
 下一步：读 [AI 音乐工坊的 S0–S6 流程与硬门禁](../../how-it-works/) 了解门禁口径，或打开 [8 节入门课](../../learn/00-start-here/) 按顺序动手。
-
-::: 
+:::
 
 ::: en
-
 If batch-01 could keep only one local model, **ACE-Step 1.5 XL Turbo** would be the safest starting point: it covers both vocals and instrumentals, uses the MIT licence so commercial use is unrestricted, and generates fast enough to get a theme from brief to finished track before deciding whether to switch.
 
 ```image
@@ -129,5 +127,4 @@ Proxy scores come from reproducible measures such as duration, tempo, band balan
 **Less suitable** for people chasing the highest listening score and willing to wait (compare MiniMax Music 3 on the same brief), pure instrumental textures where speed matters most (see Stable Audio 3 Medium Base), or users with no discrete GPU who should start from the asset library or BYOK.
 
 Next: read [the S0–S6 pipeline and hard gates](../../how-it-works/) or start the [eight-lesson course](../../learn/00-start-here/).
-
 :::

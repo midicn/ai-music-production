@@ -17,15 +17,15 @@ sources:
   - https://huggingface.co/stabilityai/stable-audio-open-1.0
   - https://huggingface.co/docs/huggingface_hub/guides/cli
   - https://ffmpeg.org/
-updated: "2026-12-17"
+updated: 2027-01-02
 reviewed_on: 2026-12-17
 next_review: 2027-06-15
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 第 1 课验证了「一个模型能跑」。从这一课开始，你会在同一台电脑上放进第二个、第三个模型，还要决定用全精度还是量化版本。真正的难点不是下载，而是**知道每个权重是什么、能不能商用、占多少资源、变快以后损失了什么**。
 
 ## 学习目标
@@ -186,14 +186,13 @@ revision / commit：
 
 返回[栏目目录](../lab-index/)；上一课：[第 1 课 · 环境搭建](../lab-l01-first-local-model/)。
 
-## 量化后的和弦质感对照
+### 量化后的和弦质感对照
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "chord", "root": "C4", "quality": "maj", "label": "C 大三和弦", "label_en": "C major triad", "hint": "浏览器合成示意；量化前后的差异要在同一和弦、同一电平下比较，而且本示意不是模型输出。", "hint_en": "Browser-synthesised illustration; compare quantised versions on the same chord at matched level; this is not model output."}
 ```
-
 :::
 
 ::: en
@@ -345,19 +344,6 @@ Record in `20-runs/BENCHMARKS.csv` or equivalent:
 - Record the date the model card was checked. Licences change, and this lesson is not legal advice.
 - Do not commit weights to public repositories or file-sharing sites to save space without confirming redistribution is allowed.
 
-## Self-check
-
-- [ ] I can state each model's source, revision and licence in `MODEL-REGISTER.md`;
-- [ ] I have benchmark records for at least two precisions/quantisations or two models on one fixed pack;
-- [ ] I recorded peak VRAM and end-to-end time and know how RTF was calculated;
-- [ ] I can name a concrete benefit and a concrete audio/usability cost of one quantisation run;
-- [ ] I know whether to shorten duration or switch checkpoint on OOM, and did not install unverified quantisation tools blindly;
-- [ ] I did not confuse code and weight licences or load weights of unknown origin.
-
-Next, place these models into a real workflow: which tasks must stay local, which are faster in the cloud, and how to move assets safely between them.
-
-Back to [the catalogue](../lab-index/); previous: [Lesson 1 · Environment Setup](../lab-l01-first-local-model/).
-
 ## Chord texture after quantisation
 
 This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
@@ -365,5 +351,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "chord", "root": "C4", "quality": "maj", "label": "C 大三和弦", "label_en": "C major triad", "hint": "浏览器合成示意；量化前后的差异要在同一和弦、同一电平下比较，而且本示意不是模型输出。", "hint_en": "Browser-synthesised illustration; compare quantised versions on the same chord at matched level; this is not model output."}
 ```
-
 :::

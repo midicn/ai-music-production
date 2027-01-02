@@ -16,11 +16,12 @@ instances: ["groove-000000", "groove-000002", "abcmisc-000288", "abcmisc-001334"
 sources:
   - https://www.ableton.com/en/live-manual/12/using-grooves/
   - https://www.ableton.com/en/manual/editing-midi/
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

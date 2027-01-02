@@ -14,12 +14,13 @@ order: 4
 links: ["[[glossary:licensing]]", "[[glossary:master-rights]]", "[[glossary:termination-right]]"]
 instances: ["groove-000006 | 用作结果编号与下载回执对照的命名练习，不证明任何平台授权", "groove-000007 | 用于比较试听版本与交付文件哈希，不证明可商用", "mutopia-000622 | 用作第三方既有作品与 AI 输出分开归档的示例，不证明平台输出权利"]
 sources: ["https://suno.com/terms", "https://suno.com/privacy/", "https://help.suno.com/en/articles/13614785", "https://www.udio.com/terms-of-service", "https://www.udio.com/privacy-policy", "https://elevenlabs.io/terms-of-use", "https://elevenlabs.io/music-terms", "https://elevenlabs.io/privacy-policy", "https://stability.ai/2025-terms-of-service", "https://stability.ai/privacypolicy"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_basis: "平台条款需要核对具体服务、版本日期、套餐、地区与上传数据用途；音乐能否播放与用户是否拥有商用、下载或再分发权限没有必然关系。本文于2026-11-28核对四家官方条款，练习为审查协议而非账号实测，不构成法律意见。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

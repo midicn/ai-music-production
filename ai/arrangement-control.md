@@ -14,15 +14,15 @@ order: 8
 links: ["[[glossary:texture]]", "[[glossary:register]]", "[[glossary:voicing]]"]
 instances: ["groove-000006 | 138 BPM 的四四拍鼓组，可先建立节奏骨架，再练习声部增减；鼓组 MIDI 不包含配器音色", "groove-000007 | 65 BPM 的慢速摇滚鼓组，事件较少，适合观察留白与节奏层密度", "mutopia-000622 | 人声与钢琴符号素材 Sally in Our Alley，可对照主旋律、伴奏和分组关系；不是 AI 编曲输出"]
 sources: ["https://www.orch-idea.org/intro/", "https://www.ableton.com/en/manual/editing-midi/"]
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="编曲控制">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -170,7 +170,6 @@ source_level: C
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Controlling Arrangement">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>

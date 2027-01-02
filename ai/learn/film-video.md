@@ -14,11 +14,12 @@ order: 3
 links: ["[[glossary:cue]]", "[[glossary:sync-license]]", "[[glossary:loudness-normalization]]"]
 instances: ["groove-000006 | 用于练习节奏点与画面切换对齐", "groove-000007 | 用于比较律动和剪辑弹性", "mutopia-000622 | 作为主题动机与结构参照，不冒充生成输出"]
 sources: ["https://helpx.adobe.com/premiere/desktop/add-audio-effects/apply-audio-effects/remix-in-premiere.html", "https://tech.ebu.ch/docs/r/r128s1.pdf", "https://help.suno.com/en/"]
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -31,7 +32,6 @@ source_level: C
 ```image
 {"src":"assets/images/ad-30s-timeline.svg","alt":"三十秒广告时间线标出前两秒钩子、口播避让、品牌落点和收尾，并说明十五秒与六秒剪版的切点；响度目标按客户和平台规格确定。","alt_en":"A thirty-second cue timeline marks the opening hook, narration space, brand hit and ending, with fifteen- and six-second cutdowns and client-specific loudness targets.","caption":"自绘示意图：先画时间线，再生成音乐；切点与响度按具体规格验收。","caption_en":"Original diagram: draw the timeline before generating; verify edit points and loudness against the actual specification.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
 
 这条路径聚焦一个方向，适合带着具体问题来查。想从零开始系统学、按四阶段走完整门课，先看 [AI 音乐课 · 从零起步](../../course-index/)，16 课覆盖入门选型、提示词控制、成品制作到权利交付，学完再回到这条路径深化。
 ## 开始前：锁定画面与交付
@@ -121,7 +121,6 @@ This path suits learners who can already edit simple video or audio. Plan 60–9
 ```image
 {"src":"assets/images/ad-30s-timeline.svg","alt":"三十秒广告时间线标出前两秒钩子、口播避让、品牌落点和收尾，并说明十五秒与六秒剪版的切点；响度目标按客户和平台规格确定。","alt_en":"A thirty-second cue timeline marks the opening hook, narration space, brand hit and ending, with fifteen- and six-second cutdowns and client-specific loudness targets.","caption":"自绘示意图：先画时间线，再生成音乐；切点与响度按具体规格验收。","caption_en":"Original diagram: draw the timeline before generating; verify edit points and loudness against the actual specification.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
 
 This path focuses on one direction and works best when you already have a question. To learn systematically from zero across all four stages, start with the [AI Music Course](../../course-index/) — 16 lessons from selection and prompting through production, rights and delivery — then come back here to go deeper.
 ## Before you start: lock picture and delivery

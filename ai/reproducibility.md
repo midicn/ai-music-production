@@ -19,11 +19,12 @@ instances:
 sources:
   - https://docs.pytorch.org/docs/2.15/notes/randomness.html
   - https://www.tensorflow.org/api_docs/python/tf/config/experimental/enable_op_determinism
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -33,10 +34,6 @@ AI 音乐的复现要求应先写清：是输出文件完全相同、同一环�
 
 在线服务可能更新模型或隐藏设置，本地流程则可能固定更多条件。无论采用哪种方式，输出音频都应独立保存，不能只留下提示词。本页的 C1 曲目只作流程对照，不是同一模型重复推理的结果，不能用来验证种子或生成漂移。
 
-## 读者前提与学习目标
-
-前提：你能记录工具版本、检查点、完整输入与可见参数，并能保存每次输出与计算校验值。学完后你应能做到四件事：为任务预先定义接受条件；写出一份可复算的配方；区分种子、模型版本与隐藏设置的作用；按三次重复生成的结果决定继续编辑还是换路线。
-
 ## 为什么复现不了
 
 种子控制随机数起点，不会自动固定模型权重、预处理、运算精度和非确定性算子。本地流程有时可以配置为确定性计算；在线服务没有暴露的设置，应写成未知。跨版本或硬件是否仍可复现，需要单独验证，不应一概说"只能复现流程，不能复现波形"。
@@ -45,7 +42,7 @@ AI 音乐的复现要求应先写清：是输出文件完全相同、同一环�
 
 记录工具版本、检查点、完整输入、可见参数、参考素材校验值与后期步骤，并保存每次输出。为任务预先确定接受条件：研究试验可能要求文件校验一致，配乐修改可能只要求旋律、长度和段落可重建。重复生成差异较大时，可改用已冻结音频继续编辑，或选择控制能力更适合任务的流程。
 
-## 可执行步骤
+## 上手操作
 
 1. 定条件：动笔前写明本次要逐位一致、同环境重复，还是足够相近可继续编辑。
 2. 写配方：记录工具版本、检查点、完整输入、可见参数、参考素材校验值与后期步骤。
@@ -62,25 +59,13 @@ AI 音乐的复现要求应先写清：是输出文件完全相同、同一环�
 
 候选从候选池进入盲听初筛，再写明拒绝理由并做单变量复测；评审记录要留下理由和版本，而不只留下最终文件，这正是复现所需的证据线。
 
-## 具体案例：三次重复生成
-
-以 C1 曲目 atepp-000001 为固定输入的参照，在同一参数下做三次重复生成并记录。下表是教学用的记录模板，是否接受取决于预先定义的条件。
-
-| 轮次 | 记录项 | 观察点 |
-|---|---|---|
-| 1 | 校验值、长度、段落边界、听感 | 建立基线 |
-| 2 | 同上 | 与基线逐项比较 |
-| 3 | 同上 | 确认差异是否稳定 |
-
-若三轮校验值相同，记为逐位一致；若校验值不同但长度与段落边界可重建，记为流程可复现；若连结构都漂移，改用冻结音频继续编辑。
-
 ## 听辨素材
 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"s s s s s s s s s s s s s s s s","bpm":120,"label":"固定节奏参照","label_en":"Fixed-pattern reference","hint":"重复播放同一节奏只说明播放器再次读取固定数据，不等于模型重复推理得到了同一输出。","hint_en":"Repeating a fixed pattern shows playback of fixed data, not identical output from repeated model inference."}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 - 只存了提示词没存音频：无法比对校验值，回到源文件补存三次输出；提示词不是可复现的证据。
 - 换了模型版本却沿用旧配方：校验值必然变化，把版本号写进配方并单独起一轮测试，不要合并结论。
@@ -88,10 +73,6 @@ AI 音乐的复现要求应先写清：是输出文件完全相同、同一环�
 - 三轮里有一轮参数被悄悄改动：逐项核对可见设置与输入，把未记录的设置标成未知，不要猜值。
 - 跨设备或跨精度直接宣称逐位一致：先做同环境重复，再单独做跨环境测试，两种结论不能互相替代。
 - 事后放宽验收条件让结果通过：预先写死条件，未达标就记为不可复现并换用冻结音频。
-
-## 练习与验收标准
-
-选一个你能控制参数的工具，预设"同环境三次输出的长度与段落边界一致"为验收条件，按配方做三次并归档。验收标准是：开工前写下了条件；配方含版本、检查点、完整输入与可见设置；三次输出都留存且有校验值；未公开的项标为未知而非猜测；比对结论对照原条件判定；若结构漂移则明确改用冻结音频并记录原因。把配方、三次输出、判定和条件放在同一目录，交给另一位读者，只凭这些材料重做一次并得到同一结论；若对方需要追问你才能判定，就说明记录还不够。
 
 ## 相关条目
 
@@ -105,10 +86,6 @@ Define the reproduction requirement first: identical output files, repeatable ge
 
 Online services may update models or hide settings; local pipelines may expose more controls. In every case, preserve output audio rather than prompts alone. The C1 tracks here are workflow comparisons, not repeated outputs from one model, and cannot test seeds or generation drift.
 
-## Prerequisites and learning goals
-
-You can record tool version, checkpoint, complete inputs and visible settings, and can save every output and compute checksums. By the end you should be able to define an acceptance condition before starting; write a reproducible recipe; distinguish the roles of seed, model version and hidden settings; and decide from three repeated runs whether to keep editing or change route.
-
 ## Why it fails
 
 A seed fixes a random-number starting point, not weights, preprocessing, precision or nondeterministic operations. Local pipelines can sometimes use deterministic computation; unexposed service settings should be recorded as unknown. Reproduction across versions or hardware needs a separate test rather than a blanket claim that waveforms cannot be reproduced.
@@ -117,7 +94,7 @@ A seed fixes a random-number starting point, not weights, preprocessing, precisi
 
 Record tool version, checkpoint, complete inputs, visible settings, reference checksums and later processing, retaining every output. Set acceptance conditions for the task: research may need identical checksums, while score revision may need reconstructable melody, duration and sections. If regeneration varies too much, edit frozen audio or choose a workflow with more suitable controls.
 
-## Executable steps
+## Walkthrough
 
 1. Fix the condition: state before starting whether you need bit identity, same-environment repeatability or a result close enough to keep editing.
 2. Write the recipe: record tool version, checkpoint, complete inputs, visible settings, reference checksums and later processing.
@@ -161,11 +138,7 @@ If all three checksums match, record bit identity; if checksums differ but lengt
 - Bit identity was claimed across devices or precision levels: test same-environment repeatability first, then cross-environment separately; neither conclusion substitutes for the other.
 - The acceptance condition was relaxed after the fact to pass: freeze the condition before starting; if unmet, record non-reproducibility and switch to frozen audio.
 
-## Exercise and acceptance criteria
-
-Pick a tool whose parameters you control, set "length and section boundaries match across three same-environment runs" as the acceptance condition, run three times from the recipe and archive them. Criteria: the condition was written before starting; the recipe contains version, checkpoint, complete inputs and visible settings; all three outputs are retained with checksums; undisclosed items are marked unknown rather than guessed; the verdict is judged against the original condition; and if structure drifts, frozen audio is chosen with the reason recorded. Keep the recipe, three outputs, verdict and condition together, and hand them to another reader who redoes the run using only those materials and reaches the same verdict; if they must ask you to decide, the record is not yet sufficient.
-
-## Related entries
+### Related entries
 
 See also: [[glossary:diffusion]], [[glossary:sample-rate]].
 :::

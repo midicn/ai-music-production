@@ -25,11 +25,12 @@ sources:
   - Sequential Circuits，Prophet-5 用户手册（厂商文档）— 预设保存与调用
   - MIDI Association，MIDI 1.0 Detailed Specification — 控制器与音色消息
   - Gordon Reid，Sound On Sound Synth Secrets — 参数与调制路由
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -45,10 +46,6 @@ source_level: B
 | 环境 | 插件版本、固件、DAW | 升级会改算法 | 写进预设说明 |
 | 试听 | 固定 MIDI 与渲染片段 | 用耳朵验收 | 与预设放同一目录 |
 
-## 读者前提与学习目标
-
-读这节前，你只要能打开一个预设窗口，看清振荡器、滤波器、包络与调制矩阵各在哪一页；不必先懂合成原理，也不必会写脚本。读完应做到四件事：列出随音色一起走的五样东西，并说出各自缺了会怎样；判断一份工程该做到预设、工程快照还是文字说明的粒度；用音色名、版本、日期写一条合规的文件名；在改过控制器编号的工程里找出最容易被漏掉的自动化。下面提到的版本号与保存步骤都是起点和示例，不是固定设置，换插件或换团队约定要重新试。还要接受一个前提：存档的目的不是记下来，而是换一台机器也能调回来，所以耳朵验收和参数表同样重要。
-
 ## 三种粒度
 
 最小粒度是预设文件，只保证参数一致；中等粒度是工程快照，连同 MIDI、自动化与效果链一起存；最大粒度是文字说明，写清设计意图、可替换部件与已知问题。演出与协作至少要做到中等粒度，因为自动化往往写在工程里，不在预设里。
@@ -57,7 +54,7 @@ source_level: B
 {"src":"assets/images/prod-synth-patch-documentation.svg","alt":"音色存档的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Documenting a Patch: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先给音色定一个名字，从一点零起版，把设计意图写在预设说明第一行。
 2. 导出预设文件，再单独抄一张参数表，覆盖振荡器、滤波器、包络与效果。
@@ -72,11 +69,7 @@ source_level: B
 
 文件名用音色名加版本加日期，版本从一点零开始：改听感升大版本，微调参数升小版本。每次保存附一行说明，写清改了什么、为什么改。别用 final、new、good 这类词，三个月后没人分得清。
 
-## 具体案例
-
-拿 oga-000329 做第一组对照：合成铜管的调制轮事件写了数百条，路由与深度不记下来就无法复原；把调制矩阵抄成表，再改一次其中一条的深度，对照固定 MIDI 听手感的差别。第二组用 oga-000270，多条通道各自写入混响与合唱深度，存档要连控制器一起去；逐通道核对控制器编号，看有没有被重新映射。第三组用 oga-000327，弯音事件密集，音高作为调制目标被反复推动，重开工程容易失真；把弯音范围与调制目标一起记，再换机重听。第四组用 oga-000163，锯齿主音与铺底共用音色家族，适合练习按层记录参数。四首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -96,16 +89,6 @@ source_level: B
 ```audiolab
 {"type":"instrument","gm":"Pad 2 (warm)","synth":"bowed","phrase":["C4","E4","G4","B4"],"label":"调回来之后，用同一句验收","label_en":"The same phrase after a recall","hint":"存档前后各播一次这个和弦；先听音头，再听两秒后的亮度，任何一处不同都说明参数没存全。","hint_en":"Play this chord before and after the recall; check the attack first, then the brightness two seconds in. Any difference means something was not saved."}
 ```
-
-## 练习与验收标准
-
-练习一：为 oga-000163 的锯齿主音写一份五样清单。验收标准是缺任意一样都能说出音色会怎么变，而不是只列出名字。
-
-练习二：给 oga-000270 的多通道混响与合唱深度做一份调制矩阵表。验收标准是表里有源、目标、深度、曲线四项，少一项就算没做完。
-
-练习三：用 oga-000327 的密集弯音做一次复现，改一次控制器编号后再对固定 MIDI。验收标准是能指出丢掉的是哪一段表情。
-
-练习四：为 oga-000329 写一条文件名与一行改动说明，换机重开后交替播放固定 MIDI。验收标准是音头与两秒后的亮度都与存档前一致；若不一致，按上表逐行排查后再交。
 
 ## 相关条目
 
@@ -129,15 +112,11 @@ Open a project three months later and the same patch sounds wrong: the plugin ha
 | Environment | Plugin build, firmware, DAW | Updates alter algorithms | Note it in the preset description |
 | Audio | Fixed MIDI and a render | The ear is the final check | Same folder as the preset |
 
-## Prerequisites and learning goals
-
-You only need to open a preset window and find the pages for oscillators, filter, envelopes and the modulation matrix. You need not understand synthesis theory or write scripts. By the end you should be able to do four things: list the five things that travel with a patch and say what breaks without each; decide whether a project needs a preset, a project snapshot or a written note; write a compliant file name from patch, version and date; and find the automation most likely to be lost when controller numbers have been remapped. The version numbers and saving steps below are starting points and examples, not fixed settings; retry them with another plugin or team convention. Accept one premise too: the point is not writing things down but recalling the sound on another machine, so ear checks matter as much as the parameter sheet.
-
 ## Three levels of detail
 
 The smallest unit is the preset file, which only guarantees parameter values. The middle level is a project snapshot, carrying MIDI, automation and the effect chain. The largest is a written note covering intent, replaceable parts and known issues. For sessions and collaboration, aim for the middle level at least, because automation often lives in the project rather than the preset.
 
-## Executable steps
+## Walkthrough
 
 1. Name the patch and start at version one point zero, putting the design intent on the first line of the description.
 2. Export the preset file, then copy a separate parameter sheet covering oscillators, filter, envelopes and effects.
@@ -152,11 +131,7 @@ The smallest unit is the preset file, which only guarantees parameter values. Th
 
 Name files with patch, version and date, starting at one point zero: a change in character raises the major number, a parameter nudge raises the minor. Add one line with each save saying what changed and why. Avoid final, new or good; three months on, nobody can tell them apart.
 
-## A concrete case
-
-Use oga-000329 for the first comparison: a synth brass patch carries hundreds of modulation-wheel events, and without the routing and depths it cannot be recalled. Copy the matrix into a table, change the depth of one row, and compare the feel against the fixed MIDI. Next, oga-000270, where several channels each carry their own reverb and chorus depths; the archive must include the controllers, so check channel by channel for remapped numbers. Third, oga-000327, with dense pitch-bend events driving pitch as a modulation target and a project that can drift on reopen; record the bend range and target together, then listen again on another machine. Fourth, oga-000163, a saw lead and pad sharing a patch family, useful for practising parameter notes layer by layer. All four are listed in this page's instances and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -187,7 +162,7 @@ Exercise three: recall the dense bends of oga-000327, remap one controller numbe
 
 Exercise four: write a file name and one change note for oga-000329, reopen on another machine and alternate the fixed MIDI. The acceptance criterion is that the attack and the brightness two seconds in match the archive; if not, work down the table above before handing it in.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:synthesizer]], [[instrument:prophet-5]], [[instrument:software-synth]], [[glossary:midi-protocol]].
 :::

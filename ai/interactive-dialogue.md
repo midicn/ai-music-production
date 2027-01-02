@@ -16,13 +16,14 @@ instances: []
 sources:
   - https://www.fmod.com/docs/2.04/studio/authoring-events.html
   - https://www.ableton.com/en/manual/live-audio-effect-reference/
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页讨论对白触发与音乐让位，需要在实际事件、路由与侧链处理中检查响应；无对白轨的固定 MIDI 不能证明 ducking 或状态切换正确，因此用可核查的状态表、操作步骤与自绘图说明，不以曲目试听或合成音作证据。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -31,10 +32,6 @@ source_level: B
 ## 对白优先是硬规则
 
 做法不是把音乐整体拧小，而是先把中频让出来，再决定整体降多少。对白优先意味着音乐可以难听一点，台词必须清楚。判断要落到可听得懂的字，而不是音乐自己是否好听；对白结束后也不要立刻把音乐推满，等一到两秒。
-
-## 读者前提与学习目标
-
-前提：你能把音乐与对白分成独立轨，能在引擎或 DAW 里设置侧链与状态事件，并能拿到干净的对白轨。学完后你应能做到四件事：按频段而非整体音量设计 ducking；写出状态与切换方式表；把切换点落在小节线或预留不断层；把失败归到触发、参数、接缝或授权中的一类。
 
 ## ducking 不是拧小
 
@@ -64,20 +61,7 @@ source_level: B
 
 状态切换最怕两件事：拍点对不上，尾巴拖进下一个状态。所有状态共享速度和调性，切换点落在小节线；做不到就预留一层不断的声音，把接缝盖住。对白开始前留半拍，让玩家有反应时间；对白结束后不要立刻把音乐推满，等一到两秒。过场用预渲染的 cue，按时间码走，不要交给实时系统即兴。
 
-## 具体案例：一次对话状态的切换
-
-一场一百二十秒的场景里，玩家在 0:45 触发一段十五秒对话。音乐从探索层切到对话层，退 8 dB，只压 1–4 kHz 中段，启动 30 ms、释放 700 ms。记录如下，数值为教学示例，实际按项目调。
-
-| 时间点 | 事件 | 音乐动作 | 判定 |
-|---|---|---|---|
-| 0:44.5 | 对白前留半拍 | 提前 300 ms 开始退 | 通过 |
-| 0:45.0 | 对白开始 | 中段退 8 dB，低频保留 | 通过 |
-| 0:60.0 | 对白结束 | 不立刻推满，保持 1.5 秒 | 通过 |
-| 0:61.5 | 恢复探索层 | 交叉淡化回原电平 | 通过 |
-
-工具能力按三类记录：官方声明取自引擎与插件文档，编辑实测取自本机按本页步骤复现的响应，编辑推断仅作流程建议；版本、价格、许可与隐私条款按 2026-11-28 核对，不写永久承诺。交付规格可对照[交付清单](../delivery-manifest-template/)。
-
-## 失败案例与排查
+## 常见故障定位
 
 - 战斗时音乐忽大忽小：ducking 挂在对白总线上，被音效一起触发，改挂到纯对白总线。
 - 词还是不清楚：只降了整体音量没让中频，改对 1–4 kHz 做频段 ducking。
@@ -85,10 +69,6 @@ source_level: B
 - 状态切换拍点乱：切换点没落在小节线，共享速度并预留不断层。
 - 生成音乐进引擎没有干净分轨：没法只留一层，应要求交付分层资产，见[质量清单](../quality-checklists/)。
 - 合成对白授权不明：按六项清单核验，未确认前不交付；涉及多语版本见[本地化配音](../localization-and-dubbing/)。
-
-## 练习与验收标准
-
-设计一个含探索、对话、战斗三态的六十秒场景，写出状态表并设置 ducking，交付参数记录、切换点表与一次试听结论。验收标准是：状态表含职责与切换方式；ducking 写明分贝数、频段、启动与释放；切换点落在小节线或有不断层；对白前留半拍、结束后等一到两秒；合成对白按六项清单核验且无阻断项；失败能归到触发、参数、接缝或授权中的一类。做到这些，台词才真的清楚，而不是把音乐拧小了事。
 
 ## 相关条目
 
@@ -101,10 +81,6 @@ While a player listens to a line, the music has one job: stay out of the way. Sp
 ## Dialogue comes first
 
 The fix is not to turn the whole cue down but to clear the midrange first and then decide how much overall reduction is needed. Dialogue first means the music may sound worse; the line must stay clear. Judge it by intelligible words, not by how good the music sounds on its own, and do not push the music back to full the instant the line ends; wait a second or two.
-
-## Prerequisites and learning goals
-
-You need music and dialogue on separate tracks, a way to set sidechains and state events in an engine or DAW, and a clean dialogue track. By the end you should be able to design ducking by frequency band rather than overall level; write a table of states and transitions; land transitions on bar lines or keep a continuous layer; and classify a failure as a trigger, parameter, seam or rights problem.
 
 ## Ducking is not a volume knob
 
@@ -147,7 +123,7 @@ In a one-hundred-twenty-second scene the player triggers a fifteen-second line a
 
 Record tool capability in three categories: official statements come from engine and plug-in documentation, editorial tests come from reproducing the responses on this machine, and editorial inferences are workflow suggestions only. Versions, prices, licences and privacy terms were checked on 2026-11-28; no permanent claim is made. Check delivery specifications against the [delivery manifest](../delivery-manifest-template/).
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - Music surges during combat: ducking is on the dialogue bus and triggered by effects too; route it to the dialogue-only bus.
 - Words still unclear: only the overall level was lowered; duck the 1–4 kHz band instead.
@@ -156,11 +132,7 @@ Record tool capability in three categories: official statements come from engine
 - Generated music has no clean stems in the engine: there is no way to keep one layer; require layered assets, see the [quality checklist](../quality-checklists/).
 - Synthetic dialogue rights are unclear: run the six checks and hold delivery until resolved; for multi-language versions see [localization and dubbing](../localization-and-dubbing/).
 
-## Exercise and acceptance criteria
-
-Design a sixty-second scene with exploration, conversation and combat states, write the state table and set up ducking, then submit a parameter record, a transition-point table and a listening verdict. Pass when the state table gives each state's job and transition; ducking states decibels, band, attack and release; transitions land on bar lines or keep a continuous layer; half a beat precedes dialogue and one to two seconds follow it; synthetic dialogue passes the six checks with no blocker; and every failure is classified as a trigger, parameter, seam or rights problem. Then the line is genuinely clear, not just accompanied by quieter music.
-
-## Related entries
+### Related entries
 
 See also: [[glossary:stems]], [[glossary:loudness-normalization]], [[glossary:cue]].
 :::

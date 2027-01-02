@@ -22,15 +22,15 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Motif（Oxford University Press），用于核对动机的重复与变形
   - Jack Perricone, Melody in Songwriting（Berklee Press, 2000），用于核对记忆点与旋律轮廓
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="记忆点设计">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -102,10 +102,6 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["E4","E4","F4","G4","G4","F4","E4","D4"],"label":"短而可记的动机","label_en":"A short memorable motif","hint":"听四小句的轮廓，再想它第二次出现时该换音色还是换音区","hint_en":"Hear the short contour, then decide whether its return changes timbre or register"}
 ```
 
-## 读者前提与学习目标：这是什么
-
-前提：你能分辨一句旋律与它的伴奏，数得出四到八拍的短句。学完要能用一张清单判断一个记忆点是否站得住：轮廓能不能单独哼出，三次回来是否每次只改一个参数，以及它有没有被伴奏埋掉。下文的拍数、音区与出现次数都是起点，具体曲目按风格调整。四要素对应四件事：是什么指短句轮廓本身，为什么指听觉记忆的重复规律，怎么听出来靠本页 audiolab，哪里容易错在末尾表里逐条排查。
-
 ## 为什么这些判据成立
 
 记忆点靠重复被记住，但完全重复的段落会被听成背景。人耳对变化敏感，对恒定刺激会迅速习惯；因此每次回来只改一个参数，既保住可辨认的轮廓，又给耳朵新的信息。轮廓要短，是因为工作记忆一次只能抓住有限的音高走向，四到八拍足够形成可哼出的形状。音区高于伴奏，是为了避开掩蔽：低频与密集和声会盖住同区的短句。出现三次才站得住，是因为第一次建立印象，第二次确认，第三次才被听成这首曲子的句子。记忆点不等于副歌，它可以在前奏或低音里，只要轮廓清楚。
@@ -114,7 +110,7 @@ source_level: B
 {"src":"assets/images/prod-hook-design.svg","alt":"记忆点设计的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Hook Design: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：怎么听出来
+## 上手操作
 
 1. 先写四到八拍的短句，起点是一个节奏型或一个音程，确认关掉伴奏也能单独哼出。
 2. 抽出节奏骨架，试着移位、扩大或改成小调，检查轮廓是否还认得出。
@@ -123,11 +119,7 @@ source_level: B
 5. 第三次换音色或转调，节奏轮廓保持不变；回到主调时让轮廓先回来。
 6. 听本页 audiolab 的短句，先听轮廓，再想第二次出现时该换音色还是换音区，把音量匹配后再判断一次。
 
-## 具体案例
-
-示例一：《欢乐颂》主题。起点写法是级进轮廓贯穿全曲，短而完整，可以单独哼出；每次回来音区略有变化，轮廓始终不变。示例二：《寂静之声》口琴独奏版。主题短句在整首里反复出现，靠音色与段落位置区分，而不是靠改旋律。示例三：游戏战斗循环。开头两小节的音型在循环里反复，每次循环只换一层配器，玩家仍能记住它。三例的共同点是：轮廓固定、参数轮替，记忆点才不会变成背景。
-
-## 失败案例与排查：哪里容易错
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查起点 |
 |---|---|---|
@@ -138,17 +130,12 @@ source_level: B
 | 记忆点与副歌混淆 | 把整段副歌当记忆点 | 起点：抽出其中最短的一句 |
 | 循环里记不住 | 每层都在抢同一频段 | 起点：固定轮廓，轮替配器 |
 
-## 练习与验收标准
-
-练习一：写一条四到八拍的短句，关掉伴奏哼三遍。验收：三遍的音高轮廓一致。练习二：把同一短句写三次回来，第一次留白、第二次加和声、第三次换音色。验收：每次只改一个参数，轮廓不变。练习三：在一段密集伴奏里找出被埋掉的记忆点，写出让它突出的两处改动。验收：能指出音区与频段两处。三项全过，才说明你把记忆点当成了一张可核查的清单。
-
 ## 相关条目
 
 进一步对照：[[glossary:motive]]、[[glossary:theme]]、[[glossary:sequence]]、[[instrument:piano]]。
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Hook Design">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -224,15 +211,7 @@ A hook is not the same as a chorus, since it can live in an intro or a bass line
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "struck", "phrase": ["E4", "E4", "F4", "G4", "G4", "F4", "E4", "D4"], "label": "A short memorable motif", "label_en": "A short memorable motif", "hint": "听四小句的轮廓，再想它第二次出现时该换音色还是换音区", "hint_en": "Hear the short contour, then decide whether its return changes timbre or register"}
 ```
 
-## Prerequisites and learning goals: what this is
-
-You can tell a melody from its accompaniment and count a phrase of four to eight beats. By the end you should use one checklist to decide whether a hook stands: whether its contour can be hummed alone, whether each of three returns changes only one parameter, and whether it has been buried by the accompaniment. Beat counts, registers and appearance counts below are starting points; adjust them to the style. The four signals map to four questions: what the short contour is, why repetition governs memory, how to hear it in the audiolab, and where it goes wrong in the table at the end.
-
-## Why these criteria hold
-
-A hook is remembered through repetition, but exact repetition turns into background. The ear is sensitive to change and habituates to a constant stimulus; so each return changes only one parameter, preserving a recognisable contour while giving the ear new information. The contour must be short because working memory holds only a limited span of pitch motion, and four to eight beats are enough to form a hummable shape. Sitting above the accompaniment avoids masking: low frequencies and dense harmony cover a phrase in the same register. Three appearances are needed because the first sets an impression, the second confirms it, and the third becomes the line of this song. A hook is not a chorus; it can live in an intro or a bass line as long as the contour is clear.
-
-## Executable steps: how to hear it
+## Walkthrough
 
 1. Write a phrase of four to eight beats, starting with a rhythm or an interval, and check that it can be hummed with the accompaniment off.
 2. Extract the rhythmic skeleton and try transposing, augmenting or turning it minor; check that the contour is still recognisable.
@@ -241,11 +220,7 @@ A hook is remembered through repetition, but exact repetition turns into backgro
 5. Change timbre or key on the third while keeping the rhythmic outline; on the return to the home key, let the contour arrive first.
 6. Hear the audiolab phrase: first the contour, then decide whether its return changes timbre or register, and judge again after matching levels.
 
-## A concrete case
-
-Case one, the Ode to Joy theme. Starting point: a stepwise contour runs through the piece, short and complete, hummable on its own; each return shifts register slightly while the contour never changes. Case two, the harmonica version of The Sound of Silence. The short theme repeats across the song, distinguished by timbre and placement rather than by changing the melody. Case three, a game battle loop. The two-bar figure at the top repeats through the loop, each pass swapping only one layer of instrumentation, and the player still remembers it. All three share one rule: a fixed contour with rotating parameters keeps a hook from becoming background.
-
-## Failure cases and troubleshooting: where it goes wrong
+## Troubleshooting
 
 | Symptom | Likely cause | First check |
 |---|---|---|

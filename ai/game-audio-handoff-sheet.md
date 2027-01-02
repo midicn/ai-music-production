@@ -19,24 +19,15 @@ sources:
   - https://www.fmod.com/docs/2.04/studio/authoring-events.html
   - https://www.audiokinetic.com/
   - https://tech.ebu.ch/publications/r128
-updated: "2026-11-29"
+updated: 2027-01-02
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-游戏音频交付不是把音频文件发给程序就结束。引擎侧需要知道哪个文件对应哪个事件、循环点在哪、响度按什么规格、分轨是否齐全、素材来自哪里、版本是哪一版。缺这些信息，对方只能靠猜，返工便从集成阶段开始。
-
-本页面向音频设计师、技术音频和集成工程师，学完应能填出一份让对方按表就能验收的交付表。前提是你已有可导出的资产、事件命名规则和权利记录；背景见[交付与验收](../delivery-qc/)与[交付清单模板](../delivery-manifest-template/)。本文只讲可核查流程，不提供法律保证，不写永久价格或永久功能承诺，易变事实按 2026-11-29 核验。
-
-```image
-{"src":"assets/images/delivery-qc-flow.svg","alt":"交付流程从导出、命名、清单、复听到归档，下方列出缺分轨、命名含糊、无许可记录与复听不通过四类退回条件。","alt_en":"Delivery flows from export and naming through manifest, review and archive, with four return conditions listed.","caption":"自绘示意图：交付不是把文件发出去，而是让对方能复现。","caption_en":"Original diagram: delivery means reproducibility, not just sending files.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## 交付表的作用
 
 交付表有三种用途。第一，作为契约：写清本次交什么、不交什么，避免把内部调试素材误当正式资产。第二，作为验收单：对方按表逐项检查，结果用通过或退回记录，不靠口头确认。第三，作为追溯链：半年后仍能回答某个文件由谁、在哪一版、用什么输入生成。
@@ -45,7 +36,7 @@ source_level: B
 
 交付表不是法律文件。它记录证据与状态，不替代具体许可条款核验；平台许可不等于著作权，也不等于不侵权。
 
-## 可执行步骤：填写交付表
+## 上手操作
 
 第一步，确定交付范围。列出本次交付的资产清单和不交付项，例如正式音频交、占位音不交，分轨交、原始候选不交。范围写清可避免把内部素材带进对方工程。
 
@@ -69,15 +60,7 @@ source_level: B
 
 权利字段记录输入来源、声音同意、输出商用、地区、期限、披露要求和证据位置。任何一项未知就标为阻断，不进入正式交付；这项记录不是法律意见。
 
-## 具体案例：一次引擎交付
-
-设定一个可核查的练习：交付一个关卡的音频包，包含三条状态音乐、八条环境音、十二条界面音和两组分轨，总时长约四分钟。响度目标由项目方给定并在表中写明核验日，不在此设定具体永久数值。
-
-填表时，三条音乐各自记录循环点、进入状态与淡出时长；八条环境音标注是否流式加载；界面音按事件名映射；两组分轨列出轨数与对齐检查结论。每个文件附哈希，映射区与状态表逐行对照。自检发现一条环境音的命名少了状态字段，退回重命名并重新生成映射表后再交。
-
-对方验收时按表抽查：随机抽三个文件核对哈希，抽两个事件做引擎触发，抽一组分轨检查对齐，再查权利字段是否齐全。发现一组分轨缺少低通检查记录，退回并写明补测要求。重交时只替换被退回项，其余文件哈希不变；若哈希大面积变化，说明交付过程混入了未记录改动，需要重新自检整包。
-
-## 失败案例与排查
+## 常见故障定位
 
 失败一，缺分轨。表现为对方要改一个声部却发现只有立体声成品。排查方法是在自检时按表核对分轨数量；正确做法是在交付范围里写明哪些资产必须带分轨，缺项直接退回。
 
@@ -107,16 +90,6 @@ source_level: B
 :::
 
 ::: en
-## Reader prerequisites and learning goals
-
-Game audio handoff is not finished when the files are sent to programmers. The engine side needs to know which file maps to which event, where the loop point sits, which loudness specification applies, whether stems are complete, where the material came from and which version it is. Without this, the other side has to guess and rework begins at integration.
-
-This page is for audio designers, technical audio staff and integration engineers. By the end you should be able to fill a sheet that lets the recipient review the delivery item by item. You need exportable assets, a naming convention and rights records; see [delivery and acceptance](../delivery-qc/) and [delivery manifest template](../delivery-manifest-template/). This page covers checkable process only, offers no legal guarantee and fixes no permanent price or feature promise. Volatile facts are dated 2026-11-29.
-
-```image
-{"src":"assets/images/delivery-qc-flow.svg","alt":"交付流程从导出、命名、清单、复听到归档，下方列出缺分轨、命名含糊、无许可记录与复听不通过四类退回条件。","alt_en":"Delivery flows from export and naming through manifest, review and archive, with four return conditions listed.","caption":"自绘示意图：交付不是把文件发出去，而是让对方能复现。","caption_en":"Original diagram: delivery means reproducibility, not just sending files.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## Purpose of the handoff sheet
 
 The sheet has three uses. First, it is a contract: it states what is and is not delivered, so internal debug material is not mistaken for final assets. Second, it is an acceptance form: the recipient checks each item and records pass or return instead of confirming verbally. Third, it is a traceability chain: months later you can still say who produced a file, in which version and from which input.
@@ -125,7 +98,7 @@ It must cover four object types: the audio files themselves, event and parameter
 
 The sheet is not a legal document. It records evidence and status and does not replace review of specific licence terms. A platform licence is not copyright ownership and is not a guarantee of non-infringement.
 
-## Executable steps: fill the sheet
+## Walkthrough
 
 Step one, fix the scope. List the assets in this delivery and the exclusions, for example final audio delivered while placeholder sound and original candidates are not. A clear scope prevents internal material from entering the recipient's project.
 
@@ -149,15 +122,7 @@ The version field covers at least generation tool or model version, checkpoint, 
 
 Rights fields record input source, voice consent, commercial output, territory, term, disclosure requirements and evidence location. Any unknown item is marked as blocking and does not enter formal handoff. The record is not legal advice.
 
-## Concrete case: one engine delivery
-
-Use a checkable exercise. Deliver one level's audio package: three state tracks, eight ambience items, twelve UI sounds and two stem groups, about four minutes total. The client supplies the loudness target, written into the sheet with its verification date; no permanent figure is assumed here.
-
-For each of the three music tracks record loop point, entry state and fade duration; mark which ambience items stream; map UI sounds by event name; list stem counts and alignment results for the two groups. Attach a hash to every file and cross-check the mapping against the state map row by row. Self-check finds one ambience item missing the state field in its name, so it is renamed, the mapping regenerated and only then delivered.
-
-During acceptance the recipient samples three files for hash checks, triggers two events in engine, checks one stem group for alignment and verifies rights evidence. One stem group lacks a low-pass check record, so it is returned with a stated retest requirement. On redelivery only the returned items change and other hashes stay the same; if hashes change broadly, unrecorded edits entered the package and the whole set must be self-checked again.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 Failure one, missing stems. Symptom: the recipient must edit one part but only a stereo master exists. Check by verifying stem counts against the sheet during self-check; the fix is to state in scope which assets must carry stems and return any gap.
 

@@ -14,13 +14,14 @@ order: 10
 links: ["[[glossary:tempo]]", "[[glossary:timbre]]", "[[glossary:daw]]"]
 instances: []
 sources: ["https://stability.ai/guides/stable-audio-3-prompt-guide", "https://facebookresearch.github.io/audiocraft/api_docs/audiocraft/models/musicgen.html", "https://help.suno.com/en/articles/3726721"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "提示模板要列清固定描述与可变参数，并在所用模型上比较多个输出；任意一段音乐无法验证模板的控制范围或跨版本稳定性。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

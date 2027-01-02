@@ -21,18 +21,15 @@ instances:
 sources:
   - Curtis Roads, The Computer Music Tutorial — 用于核对采样器声部与循环结构。
   - MIDI Association, General MIDI 1 Sound Set — 用于核对音色与鼓组编号。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你在 DAW 里打开过采样器或虚拟乐器，知道键位、力度、包络与滤波各是什么，也能把一段鼓循环分配到几个键上试听。不需要先学音频编程，但要先接受一个前提：采样器不是一段录音加一个播放键，而是一套把样本按键区与力度区分配出去、再经声部与包络限时地发出的系统。读完你应该能说清样本池、映射表、声部引擎、包络与滤波、调制矩阵各管哪一段；能按最密的段落估算声部数并留出余量；能用可核查的听辨判断首音延迟、声部截断与包络起点错位。还要知道，这里的鼓组演示只说明结构，不能证明某个采样器的音质。
-
 ## 起点：一个问题
 
 采样器看起来只是放录音，为什么它还有滤波、包络、调制和路由？
@@ -71,7 +68,7 @@ source_level: B
 {"src":"assets/images/prod-sampler-architecture.svg","alt":"采样器的结构的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Sampler Architecture: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 建立一个最小工程，只放一条鼓组样本，确认每个键触发独立样本，先不加载任何其他音色。
 2. 打开映射表，把键区与力度层铺满整个键盘，检查有没有缝隙或重叠。
@@ -80,15 +77,7 @@ source_level: B
 5. 找到全曲最密集的小节，数出同时按键数，把声部数设到这个数之上并留出余量。
 6. 从最低音到最高音逐键试听，再用密集和弦与快速重复音验证声部偷取，记录改动前后的差别。
 
-## 具体案例
-
-场景一：一段钢琴采样在高音区变薄。先查映射表，看最高几个键是否超出了样本键区而触发了变调极限；再查循环点，看高音区的循环是否过早回到起点；最后才考虑滤波截止是否跟着力度走到了太低的位置。
-
-场景二：现场演奏时第一个音偶尔迟到。这是流式读取的预读长度不够或磁盘跟不上，先在编辑环境里加大预读长度复测，再确认样本是否放在足够快的存储上；不要把它误判为包络起音太慢。
-
-场景三：多层叠加的打击 sounded 不整齐。逐层单独播放，看各层的包络起点是否对齐；若某一层有额外的起音时间，把它的包络起点提前，再整体听一次是否变厚。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -101,23 +90,12 @@ source_level: B
 
 排查顺序是：先查映射与键区是否覆盖完整，再查声部数是否够用，然后查包络与循环点，最后才调滤波与效果。映射出错时，后面所有音色调整都建立在错误的位置上，必须先解决。
 
-## 练习与验收标准
-
-练习一：用一条鼓组样本铺满整张键盘，逐键试听并画出键区与力度层的边界。验收标准是你能说出每个键区命中哪个样本，并找出至少一个原本存在的缝隙或重叠。
-
-练习二：故意把声部数设到低于和弦音数，再用密集和弦触发声部偷取。验收标准是你能指出哪个声部被偷、被偷后音量如何变化，并把声部数改到不再发生偷取为止。
-
-练习三：把包络起音设得比样本音头更短，与正确设置做盲听对照。验收标准是你能听出瞬态被削掉，并说明为什么起音不能短于样本本身的音头。
-
-完成这三步后，面对一个陌生的采样器你应该先看映射、再看声部、最后才动音色。如果第一反应是调滤波，回到排查表从映射那一栏重新开始。
-
 ## 相关条目
 
 进一步对照：[[glossary:sampler]]、[[instrument:samplers]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-sampler-architecture-en.svg","alt":"采样器的结构的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Sampler Architecture: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -154,12 +132,6 @@ Hear a fast chord: with too few voices, the earliest notes cut off. Hear the low
 
 In this drum loop each key triggers an independent sample, so you can hear whether triggers share one envelope and filter setting. It illustrates mapping and voice allocation, but this example alone cannot reveal stealing or first-note latency, because exposing those needs a dense chord or a large streaming sample with a comparison. Keep conclusions within what a demonstration can prove.
 
-## Easy to get wrong
-
-That a sampler has one playback engine; that voice count only affects loudness; that the filter is decoration.
-
-More concretely, the first error is treating a sampler like a tape machine and never looking at the map and loop points, so the sample breaks at the ends of the keyboard with no clue where to start. The second is treating voice count as a volume knob and raising it when the sound thins, which does not fix stealing and only adds CPU load; voice count sets how many notes sound together, not loudness. The third is treating the filter as decoration and ignoring its two real jobs: removing transposition grit and shaping the attack through a time-varying cutoff. A related mistake is assuming more samples are always better, when a larger pool increases streaming and memory pressure; clear mapping and accurate loop points come first.
-
 ## Actionable steps
 
 1. Build a minimal session with one drum sample and confirm each key triggers an independent sample, with no other instruments loaded.
@@ -168,14 +140,6 @@ More concretely, the first error is treating a sampler like a tape machine and n
 4. Make cutoff follow velocity and check that brightness changes continuously between soft and hard hits rather than stepping.
 5. Find the densest bar, count simultaneous keys and set the voice count above that with headroom.
 6. Sweep low to high, then test stealing with dense chords and fast repeated notes, recording what changed.
-
-## A concrete case
-
-Case one: a piano sample thins out in the high register. Check the map first to see whether the top keys exceed the sample zone and hit the transposition limit; then check whether the loop returns too early; only then consider whether cutoff follows velocity into too low a position.
-
-Case two: the first note is occasionally late in a live set. That is preread length or disk speed, not envelope attack. Increase preread in the editing environment and retest, then confirm the samples live on fast enough storage.
-
-Case three: layered hits sound uneven. Play each layer alone and check envelope starts; if one layer has extra attack time, move its start earlier and listen again for thickening.
 
 ## Failure cases and checks
 
@@ -200,7 +164,7 @@ Exercise three: set attack shorter than the sample onset and compare blind with 
 
 With these done, a stranger's sampler should be approached by checking the map, then the voices, and only then the tone. If your first move is to touch the filter, return to the check table and start at the mapping row.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:sampler]], [[instrument:samplers]], [[instrument:drum-kit]].
 :::

@@ -21,19 +21,16 @@ instances:
 sources:
   - Bribitzer-Stull, Matthew，Understanding the Leitmotif（Cambridge University Press）— 动机变形与叙事功能章节核对，未引用
   - Grove Music Online 的 Leitmotif 条目 — 瓦格纳用法与电影移植核对，未引用
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 主题动机是一小段可辨认的材料，可能三个音，也可能只是一个节奏型。它第一次出现时绑定人物，之后每次回来都带着前情。写得好时观众不必被提醒，听两个音就知道谁进场了；写坏了则像给每个角色贴标签，一响就出戏。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道旋律动机是什么，也知道配乐要跟着画面走，不是独立成曲。不必熟悉瓦格纳乐剧，但要能听出同一段材料在移调、换配器或变速之后还是不是「同一条」。读完应能做到：说清动机与标签的区别；为一个角色写出能被听认的短材料，并列出至少三种变形手法；遇到动机泛滥或认不出来时，知道先减数量还是先保特征。相关术语可回查 [[glossary:theme]] 与 [[glossary:ostinato]]。
 
 ## 问题
 
@@ -51,7 +48,7 @@ source_level: B
 {"src":"assets/images/prod-leitmotif-in-film.svg","alt":"主题动机（Leitmotif）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Leitmotif in Film: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 列出角色表，只给真正需要反复被指认的对象分配动机，起点可设为主要人物不超过五条。
 2. 为每条动机写两到四个音，先定轮廓再定音程，确保哼一遍就能记住。
@@ -67,12 +64,6 @@ source_level: B
 
 判断时可以做一个反向测试：把同一角色在不同场景的动机片段剪在一起，如果听不出是同一条，说明特征保得太少；如果每段几乎一模一样，说明改得太少。两个极端之间就是可用区间。还要注意动机的音区，角色越多越要错开音区，否则几条动机在混音里会互相盖住。
 
-## 具体案例
-
-pdmx-002791 是普罗科菲耶夫《彼得与狼》，每个角色配一件乐器与一条动机，是最直白的动机教学。听的时候把乐器当线索：同一条材料换了音色，人物就换了。它适合用来建立「动机绑定角色」的第一印象，但也提醒你，这种一一对应在成人叙事里往往太直白。
-
-pdmx-000269 是里姆斯基-科萨科夫《舍赫拉查德》，小提琴主题反复回来标记讲述者。这里的动机不只是标签，它的每次回来都带着讲述的语境，可用来对比「标记人物」与「承载叙事」两种用法。pdmx-000104 是格里格《培尔·金特》第一组曲，山妖主题在重复中加速加厚，可听动机变形——同一材料靠速度与厚度改变了性格。三条素材都在库中有真实 ID，可按 ID 检索核对。
-
 ## 听什么
 
 听《彼得与狼》里弦乐代表彼得、圆号代表狼，听《舍赫拉查德》的小提琴主题如何在各乐章回来，听山妖主题怎样一次次加速。演示用大提琴奏一个四音动机，再移调加厚，比较哪次还认得出。
@@ -83,7 +74,7 @@ pdmx-000269 是里姆斯基-科萨科夫《舍赫拉查德》，小提琴主题�
 
 演示里第二次只改了一个音，动机就从坚定变成犹豫。这说明特征音的选择比变形幅度更重要：改对了地方，一个音就够；改错了地方，改半条也听不出。
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -100,11 +91,9 @@ pdmx-000269 是里姆斯基-科萨科夫《舍赫拉查德》，小提琴主题�
 
 还有一种误解是认为角色越多动机越好。实际上动机数量一旦超出观众能记住的范围，它就失去了指认功能，只剩噪音。宁可让两个角色共用一条材料的不同变形，也不要给每个配角都发一条。
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，写一条四音动机，做出移调、换配器、变速、只留节奏四种变形，请人听后判断哪几种还认得出。第二，取一段两分钟的画面，只为两个角色写动机，刻意安排在画面之后半拍出现，检查是否像回忆而不是点名。第三，把三条动机放在同一音区，听它们如何互相盖住，再错开音区重听。
-
-验收标准是：能说清动机与标签的差别在于是否随剧情变化；能列出至少三种变形手法并说明各自保留了什么特征；遇到认不出或像标签两种失败，能分别判断该保特征还是该减次数。做到这三点，主题动机就从「给角色发个旋律」变成了可操作的叙事工具。
+[[glossary:theme]]、[[glossary:ostinato]]、[[period:romantic]]
 :::
 
 ::: en
@@ -113,10 +102,6 @@ A leitmotif is a short, recognisable piece: three notes, or only a rhythm. It is
 ```image
 {"src":"assets/images/prod-leitmotif-in-film-en.svg","alt":"主题动机（Leitmotif）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Leitmotif in Film: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know what a melodic motive is and that film music follows the picture rather than standing alone as a piece. You need not know Wagner's music dramas, but you should be able to hear whether the same material is still the same after transposition, re-orchestration or a change of speed. By the end you should be able to: say how a motive differs from a label; write a short, recognisable figure for a character and name at least three ways to vary it; and, faced with too many motives or an unrecognisable one, decide whether to reduce the count or protect a feature. Revisit [[glossary:theme]] and [[glossary:ostinato]] for terminology.
 
 ## The problem
 
@@ -146,12 +131,6 @@ Write two to four notes with a clear contour and interval. Give one to each main
 
 A reverse test helps: cut the motive's appearances across different scenes into one sequence. If you cannot tell they are the same, too little of the feature survived; if every passage is nearly identical, too little changed. The usable range lies between these two extremes. Watch the register too — the more characters there are, the more the motives must be separated in range or they will mask each other in the mix.
 
-## Concrete cases
-
-pdmx-002791 is Prokofiev's Peter and the Wolf, where each character gets an instrument and a motive — the most direct teaching example. Listen treating the instrument as the cue: the same material with a different timbre is a different character. It builds the first impression of binding a motive to a character, while also warning that such one-to-one mapping is often too blunt for adult drama.
-
-pdmx-000269 is Rimsky-Korsakov's Scheherazade, whose violin theme returns across the movements to mark the storyteller. Here the motive is more than a label: each return carries the context of the telling, so it contrasts "marking a character" with "carrying a narrative". pdmx-000104 is Grieg's Peer Gynt Suite No. 1, where the troll theme accelerates and thickens through repetition — the same material changes character through speed and weight. All three have real library IDs and can be checked by ID.
-
 ## What to listen for
 
 In Peter and the Wolf, strings stand for Peter and horns for the wolf. Hear the violin theme return across Scheherazade, and the troll theme accelerate. The demo states a four-note cello motive, then transposes and thickens it; which version do you still recognise?
@@ -162,7 +141,7 @@ In Peter and the Wolf, strings stand for Peter and horns for the wolf. Hear the 
 
 In the demo a single changed note turns firm into hesitant. That shows the choice of feature note matters more than the amount of variation: change the right place and one note is enough; change the wrong place and half a phrase is not.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

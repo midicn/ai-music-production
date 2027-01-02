@@ -22,18 +22,15 @@ instances:
 sources:
   - ITU-R BS.1770 与 EBU R128 的响度与真峰值定义（公开标准文本）。
   - 有损编码前留真峰值余量的做法，参考母带交付惯例。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能把一首歌从头听到尾，并在 DAW 或母带插件里找到响度表与真峰值表。不需要先精通限制器，但至少要能区分 dBFS、LUFS 与 dBTP 三种读数，知道旁通对照怎么做。读完你应该能回答四个问题：为什么满波形不等于响；integrated、short-term 与 LRA 分别回答什么；为什么真峰值要看采样点之间；为什么数字目标只是起点。更重要的是，你要能在同一条混音上做出可重复的处理前后对照，并导出有损版本验证，而不是把某个目标数字当成通过标准。
-
 ## 问题
 
 响度不是峰值。一个波形看起来很满的母带，听感可能并不响；一个峰值不高的母带，整首却更有压迫感。把两者分开看，母带才有判断依据。
@@ -74,7 +71,7 @@ LUFS 不是峰值表，读数相同不代表波形一样。-14 LUFS 也不是法
 {"src":"assets/images/prod-loudness-standards.svg","alt":"响度标准与真峰值的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Loudness Standards and True Peak: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一首完整混音，先旁通处理，记录 integrated、short-term、LRA 与真峰值。
 2. 标出最响与最静段落的位置，听一遍确认它们符合曲式。
@@ -84,15 +81,7 @@ LUFS 不是峰值表，读数相同不代表波形一样。-14 LUFS 也不是法
 6. 若真峰值超限，降 ceiling 或减少限制量后重导，不要只把整体输出拉低。
 7. 保存未处理与处理中版本，交付时附上测量记录。
 
-## 具体案例
-
-设想一首单曲在流媒体上比参考曲小一截。可核查的做法是：把两首都测 integrated LUFS，并导出有损版本对比；如果整首读数接近而听感仍偏小，问题可能在短时响度与段落落差，而不是整体数字。
-
-第二个场景是限制器推到目标后，副歌低频开始抽吸。做法是退回上一步，保持响度不变，只改释放时间并渲染对照，判断抽吸来自释放还是来自推得过多。
-
-第三个场景是整首读数达标但尾奏被播放端调低。做法是检查 short-term 与 LRA，看尾奏是否比主体低太多；若是，用段落增益自动化处理，而不是继续推限制器。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -106,23 +95,12 @@ LUFS 不是峰值表，读数相同不代表波形一样。-14 LUFS 也不是法
 
 排查顺序固定为：先确认交付规范，再测 integrated 与真峰值，然后看 short-term 与 LRA，最后回听音头与尾音。
 
-## 练习与验收标准
-
-练习一：测一首未处理混音的 integrated、short-term、LRA 与真峰值，写出四个读数各描述什么。验收标准是你能区分整首平均、段落、动态跨度与样点间峰值。
-
-练习二：用同一混音做 1 dB 步进处理，记录每步的响度与真峰值变化。验收标准是你能在听感变坏时定位到具体那一步，而不是笼统说太响了。
-
-练习三：导出一份有损版本并测编码后真峰值。验收标准是真峰值没有超过交付规范，且你能说明余量从哪里来。
-
-完成这三步，你应该能在不依赖预设数字的情况下，按交付规范给出可解释的响度设置。做不到时，回到排查表按顺序重来。
-
 ## 相关条目
 
 进一步对照：[[glossary:lufs]]、[[glossary:true-peak-limiter]]、[[glossary:loudness-normalization]]、[[glossary:limiter]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-loudness-standards-en.svg","alt":"响度标准与真峰值的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Loudness Standards and True Peak: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -177,14 +155,6 @@ A related mistake is treating the loudness meter as a quality score. The same re
 6. If true peak exceeds the limit, lower the ceiling or limit less and re-export; do not simply pull the whole output down.
 7. Keep the unprocessed and in-progress versions, and attach the measurement record at delivery.
 
-## A concrete case
-
-Take a streaming single that sounds quieter than its reference. A checkable approach: measure integrated LUFS on both and compare lossy exports. If the overall readings are close but the track still feels small, the issue may be short-term loudness and section contrast rather than the integrated number.
-
-A second case is low-end pumping in the chorus after reaching the target. Step back, hold loudness fixed, change only the release time and render a comparison to decide whether the pumping comes from release or from pushing too far.
-
-A third case is a track whose outro gets turned down on playback although the integrated reading passes. Check short-term and LRA to see whether the outro sits far below the main body. If it does, use section gain automation instead of pushing the limiter harder.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -199,7 +169,7 @@ A third case is a track whose outro gets turned down on playback although the in
 
 Keep the checking order fixed: confirm the delivery spec, then integrated and true peak, then short-term and LRA, and finally listen to attacks and endings.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: measure integrated, short-term, LRA and true peak on one unprocessed mix and write down what each reading describes. You pass when you can distinguish whole-track average, section, dynamic span and inter-sample peak.
 
@@ -209,7 +179,7 @@ Exercise three: export a lossy version and measure its encoded true peak. You pa
 
 After these three, you should reach an explainable loudness setting from the delivery specification without relying on a preset number. If you cannot, go back to the check table in order.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:lufs]], [[glossary:true-peak-limiter]], [[glossary:loudness-normalization]], [[glossary:limiter]].
 :::

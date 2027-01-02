@@ -19,11 +19,12 @@ sources:
   - https://www.fmod.com/docs/2.04/studio/authoring-events.html
   - https://www.fmod.com/docs/2.04/studio/glossary.html
   - https://www.audiokinetic.com/
-updated: "2026-11-29"
+updated: 2027-01-02
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -46,17 +47,11 @@ source_level: B
 ## 记录字段与通过线
 每轮记录片段标识与哈希、循环点位置、播放设置、处理方案、总遍数、首次异常遍数、异常类型与时间点。通过线写成条件，例如“二十遍中零次可听接缝，且首尾样本能量差低于约定阈值”。阈值由项目规格决定，不在本页固定。若在第几遍才出现，要把遍数写进结论；不要写“基本无缝”这种模糊表述。中间件层面的术语与行为见官方文档，核验日按 2026-11-29 标注。
 
-## 具体案例：第六遍出现尾音堆积
-一段八小节片段在第一遍到第五遍听不出接缝，第六遍开始循环点处出现轻微浑浊。排查发现尾音没有被纳入循环边界，而是被下一段叠加。第二轮只把尾音在循环点前自然淡出，其余设置不变，二十遍内不再出现堆积。结论是该片段的尾音处理需要随循环点重做，而不是素材本身不能用。若当时直接更换整段素材，就会把一个可修复问题误判为生成质量问题。
-
-## 失败案例与排查
+## 常见故障定位
 常见失败包括循环点落在非零交叉处造成点击、把已含尾音的成品当干净循环、播放时系统自动增益变化、中间件的随机偏移造成接缝位置漂移、以及长时间播放后缓存或状态未复位。逐项对照冻结清单，一次只恢复一个变量。不要用加大淡化长度来掩盖节拍错位；那会让律动变糊，问题仍在。若需要多状态交叉切换，另做独立测试，不把它和单循环接缝混为一谈。
 
 ## 运行时与证据边界
 二十遍验通过只说明在该片段、该设置与该系统下接缝可接受，不说明引擎里其他状态、随机化或长时运行都稳定。交付时保留原始片段、循环点、处理参数、播放设置和记录表，并在目标环境复测。中间件文档按核验日 2026-11-29 核对，不在这里复述具体参数。本页的听感结论来自你自己的测试，不是模型能力证明，也不是引擎兼容保证。
-
-## 练习与验收标准
-选一段你有权使用的循环素材，完成两轮二十遍验，第二轮只改一个变量。提交片段与哈希、循环点标注、两轮记录、异常时间点与结论。验收要求：另一人按同一清单播放能听到同类现象；通过线是按遍数写出的具体条件，而不是“听着还行”；结论写成带日期、片段标识与设置的一句话。做到这些，循环素材才从展示件变成可交付的运行时资产。
 :::
 
 ::: en
@@ -82,12 +77,9 @@ Log per round: clip identifier and hash, loop point positions, playback settings
 ## Worked case: tail build-up at pass six
 An eight-bar clip shows no seam from pass one to pass five, then a mild muddiness at the loop point on pass six. Investigation finds the tail was not included in the loop boundary and is being layered under the next pass. In round two, only the tail is faded out before the loop point; no other setting changes, and no build-up appears across twenty passes. The fault was tail handling that had to be redone around the loop point, not unusable material. Replacing the whole clip would have mistaken a fixable workflow issue for a generation-quality problem.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 Common failures include loop points on a non-zero crossing causing clicks, treating a finished master with tails as a clean loop, automatic system gain changes during playback, middleware random offsets shifting the seam, and caches or states not resetting after long playback. Work through the frozen checklist and restore one variable at a time. Do not hide beat misalignment with longer fades; that blurs the groove and leaves the fault in place. Test multi-state crossfades separately rather than mixing them into this single-loop check.
 
-## Runtime and evidence boundary
+### Runtime and evidence boundary
 Passing twenty passes only means the seam is acceptable for that clip, those settings and that system; it does not prove stability across other states, randomisation or long runs in the engine. Deliver with the original clip, loop points, treatment parameters, playback settings and record sheet, then retest in the target environment. Verify middleware documents on 2026-11-29 rather than repeating parameters here. The listening conclusion comes from your own test, not from model capability or engine compatibility claims.
-
-## Exercise and acceptance criteria
-Pick a loop you are cleared to use and run two twenty-pass checks, changing one variable in round two. Submit the clip and hash, loop point markings, both record sheets, failure times and conclusion. Acceptance requires that another person following the same checklist hears the same class of event, that the pass line is numeric and expressed by pass rather than "sounds fine", and that the conclusion is one dated sentence with clip ID and settings. Only then is a loop a deliverable runtime asset.
 :::

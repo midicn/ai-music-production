@@ -14,11 +14,12 @@ order: 170
 links: ["[[glossary:true-peak]]", "[[glossary:lufs]]", "[[glossary:stems]]"]
 instances: ["groove-000006 | 用于练习共同起点、时长与文件命名检查", "groove-000007 | 用于比较交付版本与原始候选的差异", "mutopia-000622 | 作为第三方既有作品与 AI 输出分别归档的参照"]
 sources: ["https://www.ableton.com/en/manual/managing-files-and-sets/", "https://tech.ebu.ch/publications/r128", "https://www.itu.int/rec/R-REC-BS.1770-5-202311-I/"]
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

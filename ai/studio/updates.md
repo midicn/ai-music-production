@@ -17,17 +17,17 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/README.md
   - https://github.com/midicn/ai-music-studio/releases/tag/studio-batch-01
-updated: "2026-12-31"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "发布数字、修复条数与站点状态来自 batch-01/summary.json、site-data/downloads.json、library.json、mvs.json、GitHub Release studio-batch-01 与 2026-12-31 工作台发布记录。"
 reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 这份更新记录只写已经发生并可核验的事：数字来自 [studio.midicn.com](https://studio.midicn.com/) 的站点数据与 GitHub Release，未完成的部分明确标出。当前版本是 **Studio 站点上线后的首个稳定内容批次（batch-01）**，同步完成 4 模型图鉴、8 节入门课、5 条示范管线与全站双主场入口；2026-12-31 又上线了类桌面工作台 2.0 与本地 Runner 1.0.0。
 
 ```image
@@ -91,11 +91,9 @@ source_level: B
 - **本地 Runner 与长期安装器**：本地直连工作台与 Runner 1.0.0 已上线，用户需自备 ComfyUI 与模型权重；更远期的“工作台 + 精选量化模型”一键安装器仍是长期计划，本版本未发布。
 
 后续每批发布都会在这页追加日期、变更与可核验数字；发现 MV 字幕或素材状态问题，可先对照 [修复记录](../fixes/mv-lyric-sync/) 与 [S0–S6 流程](../how-it-works/)。
-
 :::
 
 ::: en
-
 This changelog states only what has happened and can be verified: numbers come from site data at [studio.midicn.com](https://studio.midicn.com/) and the GitHub Release, and unfinished parts are labelled. The current version is **the first stable content batch after the Studio site went live (batch-01)**, shipped together with four model profiles, eight lessons, five demonstration pipelines and site-wide twin entry cards.
 
 ```image
@@ -159,5 +157,4 @@ This round completed the P0 content and the main course body at `ai.midicn.com/s
 - **Local Runner and installer**: direct local generation via Runner 1.0.0 is live, and users bring their own ComfyUI and weights; a later one-click “workbench + curated quantised models” installer remains a long-term plan and is not part of this release.
 
 Future releases will append dates, changes and verifiable numbers here; for MV subtitle or asset-status issues, start with [the fix log](../fixes/mv-lyric-sync/) and [the S0–S6 workflow](../how-it-works/).
-
 :::

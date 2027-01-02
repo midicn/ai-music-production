@@ -14,13 +14,14 @@ order: 8
 links: ["[[glossary:daw]]", "[[glossary:sampler]]", "[[glossary:monitoring]]"]
 instances: []
 sources: ["https://github.com/facebookresearch/audiocraft", "https://replicate.com/docs/topics/predictions/data-retention"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页比较本地推理和云端数据处理，需要核对安装要求、运行位置与服务保留政策；普通MIDI试听不能证明素材未上传或模型能够离线运行。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

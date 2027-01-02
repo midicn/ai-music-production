@@ -11,7 +11,7 @@ title: "AI歌声校对表"
 title_en: "AI Vocal Pronunciation Checksheet"
 summary: "把歌词、音节、音符和时间点对应起来，逐句修到能唱清、能接回工程。"
 summary_en: "Align lyrics, syllables, notes and timestamps, then revise each phrase until it sings clearly and returns to the session."
-updated: "2026-11-28"
+updated: 2027-01-02
 instances: ["groove-000006 | 用于练习乐句与节奏网格的对齐，不证明任何歌声模型发音", "groove-000007 | 用于比较同乐句不同微时序下的听感", "mutopia-000622 | 作为旋律与歌词结构参照，不冒充合成人声"]
 sources: ["https://docs.acestudio.ai/ai-vocal-synth/creating-ai-vocals/vocal-parameters", "https://docs.acestudio.ai/project/file-management/export-files", "https://help.suno.com/en/"]
 links: ["[[glossary:timbre]]", "[[glossary:tempo]]", "[[instrument:voice]]"]
@@ -19,6 +19,7 @@ reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

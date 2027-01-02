@@ -16,25 +16,18 @@ sources:
   - https://www.itu.int/rec/R-REC-BS.1770-5-202311-I/
   - https://tech.ebu.ch/publications/r128
   - https://www.fmod.com/docs/2.04/studio/glossary.html
-updated: "2026-12-01"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页给出可逐项核对的验收工作表，判据来自响度标准与中间件术语，不以曲目试听或合成器示意代替交付检查。"
 reviewed_on: 2026-12-01
 next_review: 2027-05-30
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 生成一段像样的音效只是起点。真正让音效能被程序、剪辑或客户直接用的，是它在不同触发条件下都稳定、电平对得上、循环不露馅、权利说得清。这张清单按修改成本从低到高排列，越靠前的项越该早查。
-
-## 读者前提与学习目标
-
-```image
-{"src":"assets/images/evaluation-rubric-heatmap.svg","alt":"可用性、可改性、一致性和权利四个维度分别按一分、三分、五分评估；任何一项为一分时暂停交付，并进行双人盲听。","alt_en":"Four dimensions—usability, editability, consistency and rights—are scored from one to five; any one-point score blocks delivery and triggers independent blind review.","caption":"先按维度筛，再听细节：音效验收的次序与生成结果评估同理。","caption_en":"Screen by dimension before fine listening: the order mirrors generation review.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
-前提：手边有一段或一组候选音效，知道它要用在什么事件上（撞击、界面提示、转场、环境层均可）。学完能独立完成一次可复核的音效验收，并把不合格项定位到具体环节，而不是笼统说"感觉不对"。
 
 ## 一、触发与命名
 
@@ -70,9 +63,9 @@ source_level: B
 | 进引擎后音量跳变 | 采样率与响度处理 | 导入时重采样或归一化 |
 | 客户退回整包 | 命名与清单不符 | 文件名与事件表对不上 |
 
-## 练习与验收标准
+## 条目索引
 
-给同一事件准备三个候选，按上面六组逐项打勾或写不合格原因；至少找出一个在连续触发、一个在循环接缝、一个在权利记录上的问题并说明处理方式。能对着一张表把三个候选分出可用/返工/弃用，才算通过。
+[本站全部条目](../)
 :::
 
 ::: en
@@ -120,7 +113,7 @@ Check generator terms, sample provenance and whether identifiable voices or thir
 | Level jumps in engine | Sample-rate and loudness handling | Resampling or normalisation on import |
 | Whole package rejected | Naming versus manifest | Filenames do not match the event sheet |
 
-## Exercise and acceptance
+### Exercise and acceptance
 
 Prepare three candidates for one event and tick or annotate every row above; find at least one problem with retriggering, one with a loop seam and one with the rights record, and state how you would handle each. You pass when you can sort the three into usable / rework / reject using one sheet.
 :::

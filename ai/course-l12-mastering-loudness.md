@@ -15,15 +15,15 @@ links: []
 sources:
   - https://ai.midicn.com/mastering-ai-generated/
   - https://ai.midicn.com/loudness-targets-ai/
-updated: "2026-12-12"
+updated: 2027-01-02
 reviewed_on: 2026-12-12
 next_review: 2027-06-10
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 阶段三收官课。前面你学了导入、分轨混音、人声音效，这一课把成品送到**能交付的响度**。核心观念：**先对齐响度再听音质**——把音量偏见挡在判断之外，否则你会把「更响」误当成「更好」。
 
 ## 这节课你将学到
@@ -53,7 +53,7 @@ source_level: B
 
 ## 动手：响度对齐练习
 
-响度偏见是个听觉错觉：**同一素材，响的那个总被本能觉得「更好」**。下面这段节奏是「待对齐的素材」——⚠️ 诚实说明：浏览器合成示意只能播放单一响度，真正的「响度偏见对比」需要你在真实素材上把同一版本导出两个响度（对齐 vs 推高）来听。你可以先记住这个错觉的样子，真实作业时，你会先对齐综合响度与真峰值，再判断剩余差异是否真来自音质，把这种偏见挡在判断外。
+响度偏见是个听觉错觉：**同一素材，响的那个总被本能觉得「更好」**。下面这段节奏是「待对齐的素材」——注意： 诚实说明：浏览器合成示意只能播放单一响度，真正的「响度偏见对比」需要你在真实素材上把同一版本导出两个响度（对齐 vs 推高）来听。你可以先记住这个错觉的样子，真实作业时，你会先对齐综合响度与真峰值，再判断剩余差异是否真来自音质，把这种偏见挡在判断外。
 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q q q q q q q","bpm":96,"label":"待对齐素材：稳定节奏","label_en":"Material to align: steady rhythm","hint":"浏览器合成示意只能播单一响度；响度偏见对比需真实素材导出两个响度来听。真实练习请先对齐综合响度与真峰值，再判断剩余差异是否来自音质。","hint_en":"The browser sketch plays one loudness only; a loudness-bias comparison needs real material exported at two loudnesses. In the real exercise, match integrated loudness and true peak first, then judge whether remaining differences are really quality."}
@@ -87,12 +87,9 @@ source_level: B
 ## 课程导航
 
 [← 上一课：第 11 课 · 人声与音效](../course-l11-vocal-sfx/) · [📋 课程目录](../course-index/) · [下一课：第 13 课 · AI 音乐的权利地图 →](../course-l13-rights-map/)
-
-
 :::
 
 ::: en
-
 The closing lesson of stage three. You have learned importing, stem mixing, vocals and SFX; this lesson brings the product to a **deliverable loudness**. The core idea: **match loudness before judging quality** — keep volume bias out of your judgment, or you will mistake "louder" for "better".
 
 ## What you will learn in this lesson
@@ -122,7 +119,7 @@ When mastering against a reference, **match level first and compare one dimensio
 
 ## Hands-on: loudness alignment exercise
 
-Loudness bias is an auditory illusion: **the louder version of the same material is instinctively felt to "sound better"**. The rhythm below is "material to align" — ⚠️ honest note: the browser sketch plays one loudness only; a real loudness-bias comparison requires exporting the same version at two loudnesses (aligned vs pushed) on real material to listen. Memorize what the illusion looks like first; in the real task you will match integrated loudness and true peak before judging quality, keeping this bias out of judgment.
+Loudness bias is an auditory illusion: **the louder version of the same material is instinctively felt to "sound better"**. The rhythm below is "material to align" — 注意： honest note: the browser sketch plays one loudness only; a real loudness-bias comparison requires exporting the same version at two loudnesses (aligned vs pushed) on real material to listen. Memorize what the illusion looks like first; in the real task you will match integrated loudness and true peak before judging quality, keeping this bias out of judgment.
 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q q q q q q q","bpm":96,"label":"Material to align: steady rhythm","label_en":"Material to align: steady rhythm","hint":"The browser sketch plays one loudness only; a loudness-bias comparison needs real material exported at two loudnesses. In the real exercise, match integrated loudness and true peak first, then judge whether remaining differences are really quality.","hint_en":"The browser sketch plays one loudness only; a loudness-bias comparison needs real material exported at two loudnesses. In the real exercise, match integrated loudness and true peak first, then judge whether remaining differences are really quality."}
@@ -156,6 +153,4 @@ You pass if you can do three things: ① state the four-step mastering order; �
 ## Course navigation
 
 [← Previous: Lesson 11 · Vocals and SFX](../course-l11-vocal-sfx/) · [📋 Catalogue](../course-index/) · [Next: Lesson 13 · The Rights Map of AI Music →](../course-l13-rights-map/)
-
-
 :::

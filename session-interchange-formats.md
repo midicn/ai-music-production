@@ -21,18 +21,15 @@ instances:
 sources:
   - 交换格式能携带与不能携带的内容；DAW 文档是主要依据。
   - 时间码、帧率与媒体嵌入的交付做法——依据来自影视后期流程惯例。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能从 DAW 导出工程交换文件，也知道分轨、时间码与帧率是什么意思。不需要先精通每种格式，但要先接受一个前提：工程离开原宿主时，能带走的通常只有时间位置与音量，乐器、插件与路由大多留在原地。读完你应该能说清交换格式携带什么、丢掉什么、什么时候该给分轨而不是工程、媒体该嵌入还是引用，并能用可核查的对照判断交换后哪些东西变了。你还要知道，这里的合奏演示只提示对齐与平衡，不能代替导入后的逐组相减测试。
-
 ## 问题
 
 合作者用另一款软件，或画面剪辑需要把音乐放进他们的时间线。文件打开了，片段却错位，淡入淡出消失，处理少了一半。只能靠耳朵重建，一天就没了。
@@ -71,7 +68,7 @@ source_level: B
 {"src":"assets/images/prod-session-interchange-formats.svg","alt":"工程交换格式的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Session Interchange Formats: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 问清对方要改什么：只需要平衡与时值就准备分轨，需要移动片段才准备交换文件。
 2. 导出前把乐器与插件处理并轨，把声音钉住，首尾留出余量。
@@ -80,15 +77,7 @@ source_level: B
 5. 导入后检查声像法则与轨道顺序，再逐组对比原工程，重点查头尾同步。
 6. 对两条对应分轨做相减测试，记录交换后改变的项目，把结论限定在这次转移。
 
-## 具体案例
-
-场景一：画面剪辑要把音乐放进他们的时间线。用交换文件带片段位置与音量，导出前把乐器处理并轨；导入后先查起始时间码与帧率，再逐组对比。
-
-场景二：交换后片段位置对了，但声音变窄。先查声像法则是否不同，再查轨道顺序是否改变；这两处不会报错，只能靠对比发现。
-
-场景三：中段对齐但结尾错位。查首尾余量是否足够，以及对方是否在导入时改变了片段长度；不要只听中段就宣布成功。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 导入后的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -101,23 +90,12 @@ source_level: B
 
 排查顺序是：先确认时间基准，再查首尾余量，然后看声像法则与轨道顺序，最后才讨论处理是否丢失。时间基准错了，所有片段都会偏移，后面的听感判断没有意义。
 
-## 练习与验收标准
-
-练习一：把一段工程导出为交换文件，在另一款软件里导入并逐组对比。验收标准是你能说出位置、音量、淡变与自动化哪些保留、哪些丢失，并找出至少一处差异。
-
-练习二：对两条对应分轨做相减测试，判断交换是否改变了声音。验收标准是你能说明相减后仍有声音意味着什么，并把原因定位到位置、电平或处理之一。
-
-练习三：分别用嵌入与引用导出同一工程，比较文件大小与在另一台机器上的可用性。验收标准是你能说明什么时候该嵌入、什么时候该引用，并判断素材大且共用盘的情形。
-
-完成这三步后，面对一次跨宿主转移你应该先问对方要改什么，再选格式并处理并轨与媒体，最后逐组对比。如果第一反应是导出后能打开就算完成，回到排查表从时间基准那一行重新开始。
-
 ## 相关条目
 
 进一步对照：[[glossary:daw]]、[[glossary:stems]]、[[glossary:automation]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-session-interchange-formats-en.svg","alt":"工程交换格式的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Session Interchange Formats: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -169,14 +147,6 @@ Treating an interchange file as a backup means discovering at the worst moment t
 5. After import check pan law and track order, then compare group by group with the original, focusing on sync at both ends.
 6. Null-test matching stems, record what the transfer changed and limit conclusions to this transfer.
 
-## A concrete case
-
-Case one: a picture editor needs the music in their timeline. Use an interchange file carrying clip positions and levels and print instrument processing first; after import check start timecode and frame rate, then compare group by group.
-
-Case two: positions are right but the sound is narrow. Check whether pan law differs, then whether track order changed; neither raises an error and both are found only by comparison.
-
-Case three: the middle aligns but the ending does not. Check whether handles were sufficient and whether the other side changed clip lengths on import; do not declare success after listening only to the middle.
-
 ## Failure cases and checks
 
 | What appears after import | Check first | Common cause | Verifiable fix |
@@ -190,7 +160,7 @@ Case three: the middle aligns but the ending does not. Check whether handles wer
 
 Check the time base first, then handles, then pan law and track order, and only then whether processing is missing. With a wrong time base everything shifts, making later listening judgements meaningless.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: export a session as an interchange file, import it in another program and compare group by group. You pass when you can say which of position, volume, fades and automation survived, which were lost, and identify at least one difference.
 
@@ -200,7 +170,7 @@ Exercise three: export the same session twice, embedded and referenced, and comp
 
 With these done, a cross-host transfer should first prompt a question about what must change, then format choice plus printing and media handling, and finally a group-by-group comparison. If your first move is to assume an opened file means a finished transfer, return to the check table and start at the time base row.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:daw]], [[glossary:stems]], [[glossary:automation]].
 :::

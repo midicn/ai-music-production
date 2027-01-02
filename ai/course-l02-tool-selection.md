@@ -15,15 +15,15 @@ links: []
 sources:
   - https://ai.midicn.com/ai-music-tool-map/
   - https://ai.midicn.com/choosing-a-tool/
-updated: "2026-12-12"
+updated: 2027-01-02
 reviewed_on: 2026-12-12
 next_review: 2027-06-10
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 第 1 课你建立了三条路线的地图。这一课解决一个更实际的问题：**面对一个具体任务，我到底该用哪个工具？** 先别急着搜「最好的工具」——答案不是「哪个最有名」，而是一套可复用的选型方法。学完这课，你拿到「做一条 30 秒广告」这样的需求时，能说出该列哪两个候选、为什么。
 
 ## 这节课你将学到
@@ -96,12 +96,11 @@ source_level: B
 
 ## 选型五步的最小节奏测试
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "q q e e q q e e", "bpm": 96, "label": "最小选型节奏", "label_en": "Minimum selection rhythm", "hint": "浏览器合成示意；用同一段节奏测试候选工具的结构、导出与可控性。", "hint_en": "Browser-synthesised illustration; test structure, export and control of candidate tools with the same rhythm."}
 ```
-
 :::
 
 ::: en
@@ -183,5 +182,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "q q e e q q e e", "bpm": 96, "label": "最小选型节奏", "label_en": "Minimum selection rhythm", "hint": "浏览器合成示意；用同一段节奏测试候选工具的结构、导出与可控性。", "hint_en": "Browser-synthesised illustration; test structure, export and control of candidate tools with the same rhythm."}
 ```
-
 :::

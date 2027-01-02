@@ -24,15 +24,15 @@ sources:
   - Red Book（IEC 60908）— CD-DA 的采样率、位深与通道规格。
   - DDP 2.0 规范与唱片厂交付惯例 — 映像、PQ 与校验文件的组成。
   - ISRC 与 CD-Text 的登记与写入规则 — 对照 IFPI 与国家 ISRC 管理机构的公开说明整理。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="DDP 交付">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -114,9 +114,6 @@ DDP 不是一种音频格式，而是一套交付容器：整张专辑的连续�
 
 把 24 bit 母带直接塞进 DDP，厂方可能拒收；把未定稿的曲序交出去，改一次就要重做映像；在 DDP 之后再做限制或抖动，等于把已经校验过的文件换掉。DDP 适合专辑与 CD 发行，不适合单曲流媒体上传，也不适合作为唯一归档——还要留分轨、工程与未限制母带。
 
-## 读者前提与学习目标：这是什么
-读这一节前，你只需要知道一张 CD 由若干首曲目组成，每首有起点，也需要知道"连续音频"和"曲目标记"不是一回事。你不必先学玻璃母盘工艺，但要分清三件事：DDP 是交付容器而不是音频格式，PQ 表描述曲目边界，校验文件负责传输完整性。学完应该能回答三个问题：DDP 是什么，为什么曲目边界最容易出错，以及怎么把 DDP 当成真 CD 来验收。下面的 16 bit / 44.1 kHz、MD5 都只是起点和示例，用来说明常见规格，不是所有厂方的统一要求；真正的规格要按厂方回执确认。本节之后的所有判据都围绕三条线：交付物是否齐全、边界是否落在乐句交界、校验是否对得上。
-
 ## 为什么这些判据成立
 DDP 不是音频格式而是交付容器，它把连续音频、起点与索引、ISRC、CD-Text 与校验信息打在一处；唱片厂拿到它就能直接做玻璃母盘，不必再猜曲序与间隙。音频多为 16 bit / 44.1 kHz 的 PCM，按 Red Book 规格，但响度与真峰值在交付前已经定稿，DDP 阶段不再改处理——在 DDP 之后再做限制或抖动，等于把已经校验过的文件换掉。PQ 描述写曲目起点、索引、间隙与预间隙，元数据写专辑、艺人、ISRC 与 CD-Text，校验文件用 MD5 或厂方指定清单；四者各管一件事，所以不能互相替代。曲目边界之所以最容易出错，是因为音乐上的"不停"与 CD 上的"必须有 track mark"并不矛盾：attacca 处只要把标记放在乐句交界、间隙设为零，就既保留了音乐又满足了格式。需要呼吸时，预间隙与淡入淡出要写进 PQ 表，不能靠后期手改，否则映像与描述会不一致。把 DDP 当真 CD 从头听到尾，是因为只有完整播放才能发现起点切了起音、间隙多了静音、末首尾音被截。DDP 也不等于归档：还要留分轨、工程与未限制母带。
 
@@ -124,7 +121,7 @@ DDP 不是音频格式而是交付容器，它把连续音频、起点与索引�
 {"src":"assets/images/prod-ddp-delivery.svg","alt":"DDP 交付的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for DDP Delivery: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：怎么听出来
+## 上手操作
 1. 先核对交付包是否齐全：起点是连续音频映像、PQ 描述、元数据与校验文件四项，缺一项就不能交付。
 2. 确认音频规格：起点是按 Red Book 的 16 bit / 44.1 kHz PCM 准备，并确认响度与真峰值已经定稿；不要在 DDP 阶段再处理。
 3. 在 attacca 处把 track mark 放在乐句交界，起点是间隙设为零，而不是插入静音。
@@ -134,10 +131,7 @@ DDP 不是音频格式而是交付容器，它把连续音频、起点与索引�
 7. 用校验工具比对源文件与映像，起点是确认传输没有改动；再逐项核对厂方回执上的 ISRC 与曲序，不要只看文件名。
 8. 回到本页 audiolab，听句尾没有静音、下一段从弱拍接上；若你能说出标记该落在哪里，判据已经可用。
 
-## 具体案例
-示例一：贝多芬 Op.27 No.1 第一乐章以 Andante 开场，末段直接连到第二乐章，适合看 track mark 怎样放在乐句交界；起点是把标记落在乐句呼吸处、间隙设为零，再听连接是否自然。示例二：第二乐章与第一乐章之间标 attacca，音乐不停，适合练习零间隙的曲目边界；起点是比较零间隙与插入静音两版，确认哪一版保留了原意。示例三：第三乐章 Adagio 收束后接第四乐章，适合检查连奏段落是否被误加静音；起点是听收束后的静音段是否来自误操作。示例四：第四乐章回到 Allegro vivace，适合对照末曲尾音在 DDP 里是否完整保留；起点是从最后一首第一秒听到最后一秒，确认尾音没有被截。四首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的数值，规格与清单都只是起点。
-
-## 失败案例与排查：哪里容易错
+## 常见故障定位
 | 现象 | 可能原因 | 排查起点 |
 |---|---|---|
 | 厂方拒收 | 把 24 bit 母带直接塞进 DDP | 起点是按 Red Book 规格准备 16 bit / 44.1 kHz 映像 |
@@ -148,16 +142,12 @@ DDP 不是音频格式而是交付容器，它把连续音频、起点与索引�
 | 起音被切或尾音被截 | 没有当真 CD 完整听过 | 起点是从第一首第一秒听到最后一秒 |
 | 只有 DDP 没有别的 | 把 DDP 当成唯一归档 | 起点是另留分轨、工程与未限制母带 |
 
-## 练习与验收标准
-练习一：列出交付包四项，并说出各自负责什么。验收：能说明映像、PQ、元数据、校验不能互相替代。练习二：在一个 attacca 段落上做出零间隙与插静音两版。验收：能说清标记该落在乐句交界。练习三：把 DDP 当真 CD 完整听一遍，记录起点、间隙与末首尾音的问题。验收：能指出至少一处边界问题并给出修正。练习四：核对一份回执上的 ISRC 与曲序。验收：能说明为什么不能只看文件名，且能说出 DDP 不是唯一归档。四项全过，才说明你能把 DDP 当成可核查的交付流程。
-
 ## 相关条目
 
 进一步对照：[[glossary:lufs]]、[[glossary:mastering]]、[[glossary:headroom]]。
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="DDP Delivery">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -243,13 +233,7 @@ Audition the DDP as a real CD, from the first second of track one to the last se
 
 A 24-bit master dropped into a DDP may be rejected. An unfinalised running order means rebuilding the image. Limiting or dithering after the DDP replaces a file that was already verified. DDP suits albums and CD release, not a single-track streaming upload, and not archiving on its own; keep stems, sessions and the unlimited master as well.
 
-## Prerequisites and learning goals: what this is
-Before reading, you only need to know that a CD holds several tracks, each with a start, and that continuous audio and track marks are not the same thing. You need no glass-mastering knowledge, but you must separate three things: a DDP is a delivery container rather than an audio format, the PQ sheet describes track edges, and the checksum guards transfer integrity. By the end you should answer three questions: what a DDP is, why track edges fail most often, and how to accept a DDP by treating it as a real CD. The 16-bit / 44.1 kHz and MD5 below are starting points and examples of common practice, not uniform requirements; real specifications follow the plant's receipt. Every criterion that follows turns on three lines: whether the delivery set is complete, whether edges land at phrase boundaries, and whether the checksum matches.
-
-## Why these criteria hold
-A DDP is a delivery container rather than an audio format: it packages continuous audio, starts and indices, ISRC, CD-Text and checksums in one place, so a plant can cut glass without guessing the order or gaps. The audio is commonly 16-bit / 44.1 kHz PCM to Red Book, but loudness and true peak are final before delivery and no processing changes at the DDP stage — limiting or dithering afterwards replaces a file that was already verified. PQ carries starts, indices, gaps and pre-gaps; metadata carries album, artist, ISRC and CD-Text; the checksum is MD5 or what the plant specifies. Each does one job, so they cannot replace one another. Track edges fail most often because musical "never stops" and the CD's "must have a track mark" are not in conflict: at an attacca, putting the mark at a phrase boundary with a zero gap keeps both the music and the format. When air is needed, pre-gaps and fades belong in the PQ sheet rather than hand edits, or the image and description disagree. Listening to the DDP as a real CD from start to finish matters because only a complete play reveals a clipped attack, an added silence or a cut ending. A DDP is also not an archive: keep stems, sessions and the unlimited master as well.
-
-## Executable steps: how to hear it
+## Walkthrough
 1. Check the delivery set is complete: start with the continuous image, PQ description, metadata and checksum file; a missing item blocks delivery.
 2. Confirm the audio specification: start with Red Book 16-bit / 44.1 kHz PCM and confirm loudness and true peak are final; do no processing at the DDP stage.
 3. At an attacca, put the track mark at the phrase boundary, starting with a zero gap rather than inserting silence.
@@ -259,10 +243,7 @@ A DDP is a delivery container rather than an audio format: it packages continuou
 7. Compare source and image with a checksum tool, starting by confirming transfer did not change anything; then check every ISRC and track number on the plant's receipt, not just file names.
 8. Return to the audiolab on this page and hear the phrase end without silence and the next idea enter on a weak beat. If you can say where the mark belongs, the criteria are working.
 
-## A concrete case
-Case one, the first movement of Beethoven's Op. 27 No. 1, which opens Andante and leads straight into the second: it suits seeing where a track mark sits at a phrase boundary. Start by placing the mark at the breath with a zero gap, then hear whether the join is natural. Case two, the second movement marked attacca with the first, where the music never stops: it suits practising a zero-gap edge; compare zero gap with inserted silence and decide which keeps the intent. Case three, the third movement's Adagio closing into the fourth: it suits checking whether a legato passage was given silence by mistake; listen for a silent stretch after the cadence. Case four, the fourth movement returning to Allegro vivace: it suits checking that the last track's tail survives intact in the DDP; listen from the first second of the last track to its final second. All four are in this page's instance list and can be re-listened to in the library; no figures beyond what can be heard are given here, and the specifications and lists are starting points.
-
-## Failure cases and troubleshooting: where it goes wrong
+## Troubleshooting
 | Symptom | Likely cause | First check |
 |---|---|---|
 | Plant rejects the delivery | A 24-bit master dropped into DDP | Start by preparing 16-bit / 44.1 kHz PCM to Red Book |

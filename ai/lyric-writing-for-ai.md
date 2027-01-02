@@ -14,13 +14,14 @@ order: 9
 links: ["[[glossary:text-painting]]", "[[glossary:ornaments]]", "[[instrument:voice]]"]
 instances: []
 sources: ["https://docs.acestudio.ai/ai-vocal-synth/creating-ai-vocals/editing-lyrics.md", "https://help.suno.com/en/articles/6141505"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页讨论歌词、音节与旋律配合，需要查看歌词编辑机制并实际演唱或合成核对；固定无歌词MIDI不能说明韵脚、辅音与字词唱出效果。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

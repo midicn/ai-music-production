@@ -24,7 +24,7 @@ sources:
   - 厂商公开的产品说明、授权方式与插件格式（2026-10 复核）。
   - 播放列表、总线与工程交换的功能范围——依据来自官方文档与录音工程教材。
   - AAF 与 OMF 的交换范围，对照后期流程文档整理。
-updated: 2026-12-18
+updated: 2027-01-02
 tool_kind: daw
 tool_vendor: Avid
 tool_form: 桌面应用
@@ -36,13 +36,10 @@ reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-你需要一个能录音的宿主环境、一条自己录的多 take 人声，以及一个明确的交换对象（另一位混音师或剪辑部门）；不需要先配齐硬件，但要能听出两次录音之间电平与语气的差别。读完应当会做四件事：说清播放列表与 comping 的关系；判断该交工程还是交分轨；用一条起点流程完成"录音—剪辑—总线—AAF"；在表格里认出格式、版本、路由与归档这几类失败并给出动作。写到的格式与设置都是起点，实际以协作方环境为准；先把这条立住，才不会把"能播放"误当成"能交换"。
-
 ## 能替你做完什么
 
 录一整支乐队或一条人声，做多轨 comping，剪掉噪音，缩混到交付标准。给影视做对白、音乐与音效的编辑和混音，走环绕或全景声流程。接收 AAF 或 OMF，把别的部门的工程接进来，按时间码对齐。导出分轨、立体声或环绕混音，以及各平台要的响度版本。把工程按版本归档，交给下一位混音师；给同一场戏做多个混音版本，并把现场多轨与棚内补录拼成一场完整演出。
@@ -59,13 +56,9 @@ source_level: B
 {"src":"assets/images/prod-pro-tools.svg","alt":"Pro Tools 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Pro Tools: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，在 mutopia-000690 这类艺术歌曲上录三条起点 take，把它们放进播放列表，听哪一条的语气最接近曲子。第二步，做一次 comping，起点把接缝放在两句之间的呼吸处，听拼接后电平是否跳变。第三步，在 musicnet-000235 这类弦乐六重奏上做多话筒编辑，起点按声部分组进总线，听声部是否还能单独辨认。第四步，检查输入输出与总线路径，起点把每条轨的硬件插入列成一张表，换机器时照表重建。第五步，在 oga-000006 这类战斗配乐上按时间码对齐，起点在画面切换点设标记，看音乐是否跟着走。第六步，导出一版 AAF，起点只带素材、位置与时间码，在另一台机器或另一套系统里导入核对。第七步，导出分轨与立体声混音各一份，按交付方要的响度目标再导一版。第八步，把工程按版本归档，连同用到的虚拟乐器与采样一起打包。每步只改一处，改完回听或核对一次。
-
-## 具体案例
-
-库里的四条都能作为核查参照，但都不是 Pro Tools 工程文件。mutopia-000690 是人声加钢琴的艺术歌曲：用它练 comping，起点录三条 take，听接缝处的电平。musicnet-000235 是弦乐六重奏的末乐章：用它练多话筒编辑与缩混，起点把六件乐器分组进总线，听声部是否分明。oga-000006 是一分多钟的战斗配乐：用它练时间码对齐与交付，起点在画面切换点设标记，看音乐是否跟着走。mutopia-000493 是二十一分钟的小提琴协奏曲：用它练长工程分段与归档，起点按乐章分段，看打包后能否完整打开。这些曲目提供可听参照，不能替你核对协作方的版本与插件环境。
 
 ## 怎么听出来
 
@@ -84,7 +77,7 @@ source_level: B
 - 虚拟乐器与采样要跟工程一起归档，否则换机器打开时音色会被替换。
 - 交接前先问对方的版本与插件清单，再决定交工程还是交分轨。
 
-## 失败案例与排查
+## 常见故障定位
 
 下面几种情形在录音棚与后期流程里最常见。左列是遇到的现象，中列是被忽略的环节，右列是可执行的核查动作。
 
@@ -107,10 +100,6 @@ source_level: B
 
 先学三件事：播放列表与 comping、输入输出与总线、AAF 的导入导出。配合「多轨录音」「切片与对齐」「协作与工程交付」读。把这三件事当成一条验证链：能拼出一条可用人声、能说清信号路径、能把会话交出去，才算真正掌握。
 
-## 练习与验收标准
-
-验收看动作，不看说法。第一，能说清播放列表与 comping 的关系。第二，能用三条 take 拼出接缝听不出的主唱。第三，能画出一条轨的输入输出与总线路径。第四，能在时间码对齐后核对画面切换点。第五，能导出 AAF 并在另一环境导入核对。第六，能在表格八种情形里认出至少三种并给出动作。六项里做到五项，就可以把 Pro Tools 用进录音与交换流程；做不到的回到对应那一节。
-
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q q q","bpm":120,"label":"录音棚的参考点击","label_en":"A studio reference click at 120 BPM","hint":"先听四拍是否稳，再想乐手跟着它进棚时该听到什么","hint_en":"Hear whether the four beats hold, then imagine what a player needs in the phones"}
 ```
@@ -121,14 +110,9 @@ source_level: B
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-pro-tools-en.svg","alt":"Pro Tools 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Pro Tools: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-You need a host environment that can record, a multi-take vocal of your own and a clear exchange partner — another mixer or an editorial department; you do not need the full hardware chain first, but you must be able to hear the level and delivery difference between two takes. By the end you should be able to say how playlists relate to comping; judge whether to hand over a session or stems; run one starting workflow from recording through editing, buses and AAF; and recognise format, version, routing and archiving failures in the table and name an action for each. Formats and settings below are starting points; check the partner's environment. Fix that idea first or "it plays" will keep being mistaken for "it can be exchanged".
 
 ## What it finishes for you
 
@@ -142,13 +126,9 @@ Playlists and editing are the core: a track holds several takes, and comping mea
 
 That structure gives the interchange advantage and its price: playlists keep takes recoverable, buses make signal paths fixed and inspectable, and AAF/OMF let sessions move between departments. The price is AAX-only plug-ins, a version that must be agreed, and routing rebuilt on a new machine. Treat those three as a handover checklist and collaboration will not fail at the last step.
 
-## Executable steps
+## Walkthrough
 
 First, record three starting takes on an art song like mutopia-000690, put them on a playlist and hear which delivery fits the piece. Second, comp once, placing the join at a breath between phrases as a starting point and hearing whether level jumps. Third, edit multiple microphones on a string-sextet finale like musicnet-000235, grouping parts into buses at a starting point and hearing whether each remains distinct. Fourth, inspect input, output and bus paths and list every hardware insert on a sheet, so a new machine can be rebuilt from it. Fifth, align to timecode on a battle cue like oga-000006, setting markers at picture changes at a starting point and hearing whether music follows. Sixth, export one AAF carrying media, positions and timecode at a starting point, import it on another machine or system and check the result. Seventh, export stems and a stereo mix, then one more version at the recipient's loudness target. Eighth, archive the session by version with the virtual instruments and samples it uses. Change one thing at a time and play back or verify after each.
-
-## Concrete cases
-
-All four references work as checks, but none is a Pro Tools session. mutopia-000690 is an art song for voice and piano: use it for comping, recording three starting takes and listening at the join. musicnet-000235 is the finale of a string sextet: use it for multi-mic editing and mixing, grouping the six instruments into buses at a starting point and hearing whether parts stay distinct. oga-000006 is a minute-long battle cue: use it for timecode alignment and delivery, setting markers at picture changes and hearing whether music follows. mutopia-000493 is a twenty-one-minute violin concerto: use it for long-session sectioning and archiving, splitting by movement at a starting point and checking that the package opens fully. These tracks provide playable references; they cannot verify your partner's version and plug-in environment.
 
 ## What to listen for
 
@@ -167,7 +147,7 @@ Place the check at three listening points. First the join: a take comp most ofte
 - Virtual instruments and samples must be archived with the session, or sounds get replaced on another machine.
 - Ask about the recipient's version and plug-in list before handover, then decide between session and stems.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 These are the detours most common in studio and post workflows. The left column is what you meet, the middle the overlooked link, the right an action you can take.
 
@@ -189,10 +169,6 @@ If writing and programming dominate, Logic or Cubase is smoother. For a tight bu
 ## First three things
 
 Learn three things first: playlists and comping, I/O and bus routing, and AAF import and export. Read the entries on multitrack recording, comping and alignment, and collaboration and handoff. Treat these three as one verification chain: comp a usable vocal, describe the signal path and hand the session over.
-
-## Practice and acceptance criteria
-
-Judge actions, not claims. One: say how playlists relate to comping. Two: comp a lead vocal from three takes with no audible join. Three: draw the input, output and bus path of one track. Four: verify a picture change after timecode alignment. Five: export an AAF and import it in another environment to check. Six: recognise at least three of the eight situations in the table and give an action for each. Manage five of the six and Pro Tools is ready for recording and exchange; revisit the relevant section for the rest.
 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q q q","bpm":120,"label":"录音棚的参考点击","label_en":"A studio reference click at 120 BPM","hint":"先听四拍是否稳，再想乐手跟着它进棚时该听到什么","hint_en":"Hear whether the four beats hold, then imagine what a player needs in the phones"}

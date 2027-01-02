@@ -18,21 +18,18 @@ sources:
   - https://github.com/facebookresearch/demucs
   - https://replicate.com/docs/topics/predictions/data-retention
   - https://docs.stability.ai/api-reference/stable-audio/audio-to-audio.md
-updated: "2026-11-29"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页核对本地推理的硬件与运维投入，需要按模型要求、实测资源占用和同一周期账单比较；普通曲目试听不能证明显存够用或成本更低，因此以模型文档、环境记录与核算步骤为证据，不用曲目试听。"
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 本地模型把费用从账单搬到设备与运维，并不等于免费。显存不足会让模型加载失败，磁盘不足会让工程无法保存，低利用率会把每件成品摊得很贵。预算表的目的不是预测精确到分的数字，而是让路线比较有同一周期和同一单位。
-
-## 读者前提与学习目标
-
-前提是你已经能在某台机器上跑通一次最小推理，并能读到设备、驱动、运行时和资源占用。目标是读完能建一张硬件预算表，按同一交付周期与云端路线对照，并写出本地路线的启动条件和停止条件。本页不推荐具体显卡型号，只教核算方法。
 
 ## 图示：云端与本地的六项核对
 
@@ -40,7 +37,7 @@ source_level: B
 {"src":"assets/images/cloud-local-boundary.svg","alt":"云端与本地路线按数据去向、保留、训练、跨境、硬件和成本六项逐行比较，敏感数据优先本地，并在同一交付周期内比较硬件投入与云服务费用。","alt_en":"Cloud and local routes are compared across data destination, retention, training, cross-border transfer, hardware and cost; sensitive data favours local processing, with hardware and service fees assessed over one delivery cycle.","caption":"自绘示意图：服务商政策、数据处理区域与许可条款需按当前版本核对。","caption_en":"Original diagram: provider policies, processing regions and licence terms must be checked against their current versions.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：建立硬件预算表
+## 上手操作
 
 1. 冻结比较单位：一个项目或十二个月，写清交付数量、单次时长、候选数和返工上限。周期不同就不能比。
 2. 从模型文档记录最低与推荐配置：显存、内存、磁盘、依赖、驱动和许可；区分推理与训练需求。
@@ -63,13 +60,7 @@ source_level: B
 
 成本分摊到每件可用成品，分母用验收通过数，不用生成数。隐私与离线收益单独记录，不折算成金额，但可以作为选择本地路线的硬条件。
 
-## 具体案例：一条分轨分离流水线
-
-某团队计划十二个月每月验收六十条循环素材，数据不得离开本机，因此先排除云端上传。模型文档的推理要求与实际峰值以核验日 2026-11-29 的版本为准；教学示例使用虚构成本单位 CU：硬件采购 180 CU 按十二个月分摊，电力 48 CU，维护与升级复测 240 CU，存储备份 60 CU，人工运维 1200 CU，现金总成本 1728 CU。
-
-同周期云端报价（虚构）为每月 12 CU，十二个月 144 CU，仅为本地现金成本的一小部分。结论不是本地更便宜，而是本地路线由隐私硬条件决定；若数据可以上传，按成本应重新比较云端或混合路线。该案例只演示算法与决策顺序，金额不代表任何供应商价格，也不构成永久承诺。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 症状 | 常见原因 | 排查与修正 |
 |---|---|---|
@@ -86,18 +77,10 @@ source_level: B
 ## 相邻主题与互链
 
 路线选择先看[云端与本地模型](../cloud-vs-local-models/)，调用方式见[API 与应用](../api-vs-app/)，候选能力对照见[模型横向对照](../ai-model-matrix/)；任务字段如何落表见[API 任务单](../api-task-schema/)，升级后的可复现基线见[版本管理](../versioning-ai-projects/)。硬件预算接在这几页之后，比较才有共同前提。
-
-## 练习与验收标准
-
-为一个每月验收五十条素材的项目建预算表：冻结周期与交付量，从模型文档抄录配置要求，跑一次最小样本并记录峰值资源，列出一次性与持续支出，再按同一周期与一份云端试算对照。金额可用虚构值，但必须标明来源。验收标准是：周期与单位一致；显存、磁盘、电力、维护、人工和闲置各有记录；分母用验收通过数；隐私收益单独写为硬条件；启动与停止条件可执行；易变事实带核验日。做到这些，你比较的是完成交付的总投入，而不是一张显卡的标价。
 :::
 
 ::: en
 Local models move cost from an invoice to hardware and upkeep; they are not free. Insufficient VRAM stops a model from loading, insufficient disk prevents sessions from being saved, and low utilisation makes each accepted item expensive. A budget sheet is not a precise forecast; it gives both routes the same period and the same unit.
-
-## Reader prerequisites and learning goals
-
-The prerequisite is having run one minimal inference on a machine and being able to read the device, driver, runtime and resource usage. The goal is to build a hardware budget sheet, compare it with a cloud route over the same delivery cycle, and write start and stop conditions for the local route. This page recommends no specific graphics card; it teaches the accounting method.
 
 ## Diagram: six checks for cloud and local
 
@@ -128,12 +111,6 @@ The prerequisite is having run one minimal inference on a machine and being able
 
 Allocate cost to each accepted deliverable using accepted count, not generated count, as the denominator. Privacy and offline benefits are recorded separately, not converted into money, but may be hard conditions for choosing the local route.
 
-## Concrete case: a stem-separation pipeline
-
-A team plans to accept sixty loops per month for twelve months, and data may not leave the premises, so cloud upload is excluded first. Model requirements and measured peaks follow the version at verification date 2026-11-29. The teaching example uses fictional cost units, CU: 180 CU of hardware allocated over twelve months, 48 CU of power, 240 CU of maintenance and upgrade retests, 60 CU of storage and backups, and 1200 CU of operator time, for a cash total of 1728 CU.
-
-A fictional cloud quote for the same period is 12 CU per month, or 144 CU for twelve months, a small fraction of the local cash cost. The conclusion is not that local is cheaper; the local route is chosen because of the privacy hard condition. If upload were allowed, cost alone would justify rechecking cloud or a hybrid route. The case only demonstrates the algorithm and decision order; the amounts represent no provider's price and fix no permanent promise.
-
 ## Failure case and troubleshooting
 
 | Symptom | Common cause | Check and fix |
@@ -151,8 +128,4 @@ Model requirements, weight licences, driver versions, prices and processing regi
 ## Related topics and cross-links
 
 Start route selection with [cloud and local models](../cloud-vs-local-models/) and [API versus App](../api-vs-app/); compare candidate capability in the [model comparison matrix](../ai-model-matrix/). See [API task schema](../api-task-schema/) for how task fields are recorded and [version management](../versioning-ai-projects/) for the reproducible baseline after an upgrade. The hardware budget comes after those pages so the comparison shares the same premises.
-
-## Exercise and acceptance criteria
-
-Build a budget sheet for a project accepting fifty items per month: freeze the period and volume, copy configuration requirements from model documentation, run one minimal sample and record peak resources, list one-time and recurring costs, then compare with a cloud estimate for the same period. Fictional amounts are allowed if their source is labelled. Pass when period and unit agree; VRAM, disk, power, upkeep, labour and idle time each have a row; the denominator is the accepted count; privacy benefit is written separately as a hard condition; start and stop conditions are executable; and volatile facts carry a verification date. Then you are comparing the investment needed to finish delivery, not the sticker price of a card.
 :::

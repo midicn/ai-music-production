@@ -19,11 +19,12 @@ instances:
 sources:
   - https://www.music21.org/music21docs/
   - https://www.midi.org/specifications/midi-1-0-detailed-specification/
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -32,10 +33,6 @@ source_level: B
 ## 问题：成品与音符的差别
 
 音频生成交付的是一段已经决定好的声音，改一个音往往要整段重来；符号生成交付的是事件列表，音高、时值、力度都可编辑。后者把音色、演奏表情和最终混音留给人，换来的是可修改性。判断一条工具是否适合你的活，先看交付物是音频还是音符，再看控制入口是否覆盖你要改的东西。三条 C1 曲目只做流程对照，不是任何模型的输出；用它们检验你自己的检查清单是否稳定。
-
-## 读者前提与学习目标
-
-前提：你能把 MIDI 导入 DAW 或记谱软件，能看力度与时序视图，并能把一个声部拆到不同乐器。学完后你应能做到：说明符号生成的输入与输出边界；把工具当草稿助手而不是成品机；修力度与微时序让演奏有呼吸；换音色时重新评估音区与密度。
 
 ## 原理：符号生成能做什么
 
@@ -57,7 +54,7 @@ source_level: B
 | A Good Night，96 秒传统短曲 | 主题与伴奏是否分层 | 两者密度相同 | 手工拆声部并修力度 |
 | Braneles Chasene，装饰音多 | 装饰是否保住 | 装饰并进主音 | 对照原谱补回装饰音 |
 
-## 失败案例与排查
+## 常见故障定位
 
 - 结果太机械：全在网格上，手工加入微时序与力度起伏。
 - 旋律和伴奏分不开：生成时指定声部密度，或手工拆到不同乐器。
@@ -65,10 +62,6 @@ source_level: B
 - 多声部打架：检查同音区重叠，逐声部试听后再合。
 - 想改一个和弦却要重生成：说明交付的是音频不是 MIDI，先确认工具输出类型。
 - 把对照曲目当成模型输出写进交付：C1 素材只作流程对照，权利与来源按原样记录。
-
-## 练习与验收标准
-
-取一条自己的主题，用符号生成工具产出主题、和声骨架或鼓型，交付原始 MIDI、一份力度与时序修改记录、一张三条对照素材的检查表和一份结论。验收标准是：写明输入条件与输出类型；音符数与小节线逐项核对；力度与微时序有具体修改记录；换音色时重新评估音区与密度；多声部无同音区碰撞；对照素材只用于流程对照且不写成模型输出；结论说明哪些部分仍需人工完成。做到这些，MIDI 生成才是草稿助手而不是成品机。
 
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","D4","E4","G4","E4","D4","C4","G3"],"label":"音色与短句练习","label_en":"Timbre and phrase exercise","hint":"浏览器合成示意；不是模型输出或处理前后对比。","hint_en":"A browser-synthesized exercise, not model output or a processing comparison."}
@@ -85,10 +78,6 @@ Text to audio hands you a finished track, and changing one chord means starting 
 ## The problem: finished audio versus notes
 
 Audio generation delivers a decided sound; changing one note often means regenerating the whole passage. Symbolic generation delivers a list of events whose pitch, duration and velocity are editable. The latter leaves timbre, expression and final mix to you in exchange for modifiability. To judge whether a tool fits your job, check first whether the deliverable is audio or notes, then whether the control surface covers what you need to change. The three C1 tracks serve only as workflow comparisons and are not outputs of any model; use them to test whether your own checklist is stable.
-
-## Prerequisites and learning goals
-
-You need to import MIDI into a DAW or notation program, read velocity and timing views, and split a part across instruments. By the end you should be able to explain the input and output boundaries of symbolic generation; treat a tool as a sketching assistant rather than a finished-goods machine; repair velocity and microtiming so a part breathes; and reassess register and density when changing instruments.
 
 ## How symbolic generation works
 
@@ -110,7 +99,7 @@ Run the same checks on three comparison tracks. The first is a 175-second folk m
 | A Good Night, 96-second traditional tune | Are theme and accompaniment separated | Both at the same density | Split parts manually and edit velocity |
 | Braneles Chasene, ornament-heavy | Did ornaments survive | Ornaments merged into main notes | Restore ornaments against the source |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - The result sounds mechanical: everything sits on the grid; add microtiming and velocity variation by hand.
 - Theme and accompaniment do not separate: specify part density at generation time or split parts across instruments manually.
@@ -118,10 +107,6 @@ Run the same checks on three comparison tracks. The first is a 175-second folk m
 - Parts collide: check overlapping registers and audition each part before combining.
 - Changing one chord requires regeneration: the deliverable is audio, not MIDI; confirm the tool's output type first.
 - Comparison tracks written up as model output: C1 material is for workflow comparison only; record its rights and sources as-is.
-
-## Exercise and acceptance criteria
-
-Take one of your themes, generate a theme, harmonic skeleton or drum pattern symbolically, and submit the raw MIDI, a velocity-and-timing edit record, a check table for the three comparison tracks and a conclusion. Pass when input conditions and output type are stated; note count and bar lines are checked item by item; velocity and microtiming edits are recorded specifically; register and density were reassessed when sounds changed; no parts overlap in the same register; comparison tracks are used only for workflow checks and never described as model output; and the conclusion states which parts still require human work. Then symbolic generation is a sketching assistant rather than a finished-goods machine.
 
 ```audiolab
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"struck","phrase":["C4","D4","E4","G4","E4","D4","C4","G3"],"label":"Timbre and phrase exercise","label_en":"Timbre and phrase exercise","hint":"A browser-synthesized exercise, not model output or a processing comparison.","hint_en":"A browser-synthesized exercise, not model output or a processing comparison."}

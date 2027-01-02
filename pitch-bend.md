@@ -23,11 +23,12 @@ sources:
   - "https://midi.org/midi-1-0-control-change-messages"
   - MIDI 1.0 规范对弯音消息的 14 位编码；MMA 公开规范是主要依据。
   - RPN 0 的弯音范围设置——依据来自合成器文档。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -38,10 +39,6 @@ Pitch Bend 以通道为单位发送音高偏移。MIDI 1.0 的中心数值固定
 吉他的推弦、弦乐的滑音、合成器的俯冲，都靠弯音。范围没对齐，同样的数值会滑出不同的音程；忘了回中，整段都会偏高。
 
 核查弯音有三个位点：发送端与接收端的范围是否一致；一串弯音之后有没有回到 8192；弯音作用在哪些音符上。第三点最容易被忽略，因为通道弯音会影响同通道所有发声音符，和弦里的某一根弦想单独滑动，不能用普通通道弯音实现。
-
-## 读者前提与学习目标
-
-开始前只需知道弯音是一条表示相对偏移的消息，不是音符：它自己不发声，只改变音源当前音符的音高。不必先学 14 位二进制换算，只要能分清中心值、偏移量与接收范围三者就够。读完应做到四件事：说出 8192 为什么是中心而不是零；判断范围不匹配时音程如何变化；在一段弯音之后核对回中；区分通道弯音与逐音控制。本节的范围数字都是起点和示例，用来建立尺度感，不是固定设置。
 
 ## 协议或消息
 
@@ -59,7 +56,7 @@ Pitch Bend 以通道为单位发送音高偏移。MIDI 1.0 的中心数值固定
 {"src":"assets/images/prod-pitch-bend.svg","alt":"弯音（Pitch Bend）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Pitch Bend: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 在工程与接收音源上核对弯音范围，确认两边半音数一致。
 2. 发送一次最低值，听下滑是否到达预期的音程，再发送最高值核对上滑。
@@ -76,10 +73,6 @@ Pitch Bend 以通道为单位发送音高偏移。MIDI 1.0 的中心数值固定
 
 听的时候先定一个参照音，再拉到端点，看是否落在预期的音程上。小幅偏移容易被听成音准不稳，这是尺度问题而不是错误：判断标准是它是否覆盖到目标音。回中之后要再听一次参照音，确认没有残留偏移。和弦上的弯音要听所有音是否同向移动，若只有一个音动，说明用了逐音控制而不是通道弯音。
 
-## 具体案例
-
-本页实例给出三种弯音分布。oga-000089 含 241 条弯音，按有符号偏移统计为 −2702 至 0，其中 0 代表原始值 8192 的中心，适合核对一段弯音之后是否回到中心。oga-000025 含 91 条弯音，有符号偏移最低 −8192，达到最低端点，但实际下滑音程仍由音源范围决定，适合验证范围设置。oga-000013 含 43 条中心弯音事件，有符号偏移为 0、原始 14 位值为 8192，适合练习在事件列表里辨认中心值。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
 ## 常见误解
 
 弯音不是音符，不能单独发声。范围不是固定的。中心值不是 0。
@@ -90,7 +83,7 @@ Pitch Bend 以通道为单位发送音高偏移。MIDI 1.0 的中心数值固定
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["A4","B4","C5","D5"],"label":"弦乐音高参照","label_en":"String pitch reference","hint":"这里播放离散音符，没有执行两秒弯音。实际滑音需在音序器中发送连续 Pitch Bend，并检查音源的半音范围。","hint_en":"This plays discrete notes, not a two-second bend. An actual slide needs continuous Pitch Bend events and the receiver’s semitone range checked."}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -102,23 +95,12 @@ Pitch Bend 以通道为单位发送音高偏移。MIDI 1.0 的中心数值固定
 | 把 0 当成中心导致音高错乱 | 混淆了有符号偏移与原始 14 位值 | 记住线上中心是 8192，有符号零只是记法 |
 | 回中后音高仍不对 | 音源自身有微调或音准设置 | 在音源里核对微调，排除其他音高控制 |
 
-## 练习与验收标准
-
-练习一：在 oga-000089 里找一段弯音，核对它是否回到原始值 8192。验收标准是能在事件列表里辨认中心值与有符号零的对应关系。
-
-练习二：把工程范围设为上下各两个半音，在音源上分别设为两个与四个半音，各发一次最低值。验收标准是能听出同一个数值滑出不同音程，并说明原因。
-
-练习三：用弯音与 CC1 各做一段颤音。验收标准是能说出两者的曲线和控制范围差别，且不把它们叠加。
-
-练习四：在一个三音和弦上发送通道弯音。验收标准是能确认三个音一起移动，并说明让单音滑动需要什么条件。
-
 ## 相关条目
 
 进一步对照：[[glossary:midi-protocol]]、[[instrument:violin]]、[[period:romantic]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-pitch-bend-en.svg","alt":"弯音（Pitch Bend）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Pitch Bend: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -128,10 +110,6 @@ Pitch Bend 以通道为单位发送音高偏移。MIDI 1.0 的中心数值固定
 Guitar bends, string slides and synth dives all depend on it. If the range is mismatched, the same value produces a different interval, and a forgotten return to centre leaves the whole part sharp.
 
 Three points are worth checking: whether sender and receiver agree on the range; whether a run of bends returns to 8192; and which notes the bend affects. The third is most often missed, because a channel bend moves every sounding note on that channel, so a single string in a chord cannot slide on its own with an ordinary bend.
-
-## Prerequisites and learning goals
-
-Before starting, know that Pitch Bend is a relative offset message, not a note: it makes no sound itself and only changes the pitch of notes already sounding. You need not learn 14-bit conversions; separating centre value, offset and receiver range is enough. By the end you should be able to do four things: say why 8192 is the centre rather than zero; judge how a range mismatch changes the interval; verify a return to centre after a run of bends; and distinguish channel bend from per-note control. The range figures here are starting points and examples for scale, not fixed settings.
 
 ## Protocol or message
 
@@ -145,7 +123,7 @@ Match bend range in the sequencer and receiver, and send 8192 to return to centr
 
 The two vibrato methods must be distinguished. Drawn bends write every offset explicitly, giving an editable curve at the cost of many events. CC1 modulation hands the task to the instrument's internal LFO, using little data with a curve decided by the instrument. Do not stack them, or pitch will be driven by two routes at once. Check the return point too: if a run of bends ends away from centre, the next phrase starts sharp or flat and sounds like an intonation fault rather than a bend problem.
 
-## Executable steps
+## Walkthrough
 
 1. Check the bend range in both the project and the receiving instrument and confirm the semitone counts match.
 2. Send the lowest value and hear whether the slide reaches the intended interval, then check the top.
@@ -162,10 +140,6 @@ Pulling to the bottom gives a two-semitone slide at the default range. A small b
 
 Fix a reference note first, then pull to the endpoint and see whether it lands on the intended interval. A small offset is easily heard as unstable intonation, which is a matter of scale rather than error: the test is whether it reaches the target note. After returning to centre, hear the reference again to confirm no residue remains. Over a chord, listen for all notes moving in the same direction; if only one moves, a per-note scheme is in use rather than a channel bend.
 
-## A concrete case
-
-The instances give three bend distributions. oga-000089 contains 241 bends with signed offsets from −2702 to 0, where 0 represents the raw centre value 8192, ideal for checking whether a run of bends returns to centre. oga-000025 contains 91 bends reaching signed offset −8192, the bottom endpoint, yet the actual downward interval still depends on the receiver range, making it a test of range setting. oga-000013 contains 43 centre-bend events, signed offset 0 and raw 14-bit value 8192, useful for practising recognition of the centre in an event list. All three are listed in this page's instances and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
 ## Common misunderstandings
 
 A bend is not a note and cannot sound alone. The range is not fixed. The centre value is not 0.
@@ -176,7 +150,7 @@ Reading the centre as zero is a common error: on the wire, 8192 is centre and 0 
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["A4","B4","C5","D5"],"label":"String pitch reference","label_en":"String pitch reference","hint":"This plays discrete notes, not a two-second bend. An actual slide needs continuous Pitch Bend events and the receiver’s semitone range checked.","hint_en":"This plays discrete notes, not a two-second bend. An actual slide needs continuous Pitch Bend events and the receiver’s semitone range checked."}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -198,7 +172,7 @@ Exercise three: write one vibrato with bends and one with CC1. The acceptance cr
 
 Exercise four: send a channel bend over a three-note chord. The acceptance criterion is confirming all three move together and stating what is needed for one note to slide alone.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:midi-protocol]], [[instrument:violin]], [[period:romantic]].
 :::

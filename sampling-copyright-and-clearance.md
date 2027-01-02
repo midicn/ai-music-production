@@ -22,18 +22,15 @@ instances:
 sources:
   - U.S. Copyright Office, Copyright Law of the United States — 用于核对作品权与录音权的分层。
   - Creative Commons, About CC Licenses — 用于核对署名与相同方式共享条款。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你拿到过别人分享的音频或 MIDI 文件，知道文件可以带许可说明，也知道发行一份作品需要交代素材来源。不需要先学法律，但要先接受一个前提：拿到一个文件不等于拿到使用它的全部权利，尤其是采样会同时碰到作品与录音两层权利。读完你应该能说清两层权分别属于谁、为什么公有领域的旋律仍可能牵涉现代录音、许可条款怎样影响署名与发行、以及为什么合理使用不能当作默认通行证。你还要能用一张清单把素材、来源、许可、义务与期限记下来，并知道这里的旋律演示只能说明两层权的区别，不能替代具体许可条款的核实。
-
 ## 为什么会碰到
 
 一段两秒的鼓点，为什么不能直接拿来用？
@@ -72,7 +69,7 @@ source_level: B
 {"src":"assets/images/prod-sampling-copyright-and-clearance.svg","alt":"采样版权与清权的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Sampling Copyright and Clearance: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 列出作品里所有外来素材，给每一条标出文件、来源页面与下载日期。
 2. 对每条素材拆出两层：作品权归谁、录音权归谁，分别查找许可文本并保存副本。
@@ -81,15 +78,7 @@ source_level: B
 5. 把采样的可辨认程度逐条听一遍，变调与切片后仍可追溯的按高风险处理。
 6. 遇到条款模糊、权利人联系不上或商业用途不被允许时，替换为来源清楚的素材，重新走一遍清单。
 
-## 具体案例
-
-场景一：一段两秒鼓点来自免费下载的循环包。先查许可文本是否允许商业发行，再看是否需要署名；若只写免费而未写用途，或明确排除商业使用，就不要直接放进商用作品。
-
-场景二：使用一段公有领域旋律的现代录音。旋律这一层已经没有障碍，但录音这一层仍在保护期，必须单独获得录音制作者的许可，或者改用自己演奏的版本。
-
-场景三：一份标注开放的编曲文件，对应一首仍在版权期的作品。编曲者的授权只覆盖他自己的贡献，底层作品仍要单独确认，不能因为文件标注开放就跳过这一层。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -102,23 +91,12 @@ source_level: B
 
 排查顺序是：先确认作品权，再确认录音权，然后看许可条款允许什么用途，最后核对署名地域与期限。两层权没有分开之前，任何关于可辨认度的讨论都只是风险提示，不能替代清权。
 
-## 练习与验收标准
-
-练习一：找一件外来素材，把作品权与录音权拆成两行，分别写出权利人、许可名称与允许用途。验收标准是你能说明为什么其中一层开放不代表另一层也开放。
-
-练习二：给一条旋律做变调与切片，再与原素材并排听。验收标准是你能判断处理后是否仍可追溯，并说明处理不改变权利归属。
-
-练习三：为一件假想发行做一张清权清单，包含素材、来源、许可、义务与期限五列。验收标准是你能逐行核对商业用途与地域范围，并对条款模糊的一项给出换素材的决定。
-
-完成这三步后，面对一段想用的采样，你应该先拆两层权利，再查许可条款，最后才判断可辨认度。如果第一反应是处理后就安全，回到排查表从作品权那一栏重新开始。
-
 ## 相关条目
 
 进一步对照：[[glossary:sample-clearance]]、[[glossary:music-copyright]]、[[glossary:fair-use]]、[[glossary:creative-commons]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-sampling-copyright-and-clearance-en.svg","alt":"采样版权与清权的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Sampling Copyright and Clearance: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -155,12 +133,6 @@ Hear the sample in the finished track and judge if it is recognisable. Recognisa
 
 This melody is in the public domain, but any modern recording or arrangement needs its own licence check. Listen in three steps: is the sample recognisable, does it still trace back after transposition and slicing, and did you borrow a melody, a groove or a timbre. Higher recognisability concentrates the risk, and whether a processed fragment is still traceable usually needs a side-by-side listen with the source. The example only illustrates the two layers; specific terms still go back to the licence text.
 
-## Easy to get wrong
-
-That a free download is free to use commercially; that pitch shifting removes the need to clear; that short samples are always safe.
-
-The first error comes from treating download convenience as the scope of a licence: a free download may permit non-commercial use only, or require credit and share-alike. The second assumes transposition, slicing or effects turn the sound into your own, but processing changes the sound, not the rights, and if it remains recognisable both layers still apply. The third treats duration as a safety line, when there is no universal threshold; the judgement depends on recognisability and the actual terms, not a fixed number of seconds. A related mistake is assuming a public-domain work makes any recording of it free to use, when the recording right needs separate confirmation.
-
 ## Actionable steps
 
 1. List every borrowed element in the work, tagging each with its file, source page and download date.
@@ -169,14 +141,6 @@ The first error comes from treating download convenience as the scope of a licen
 4. Build a clearance list with material, source, licence, obligations and term, checking that territory and duration cover the release.
 5. Listen through each sample for recognisability and treat any fragment still traceable after processing as high risk.
 6. When terms are unclear, rightsholders unreachable, or commercial use disallowed, replace the material and run the list again.
-
-## A concrete case
-
-Case one: a two-second loop from a free sample pack. Check whether the licence allows commercial release and whether credit is required; if it says only free without naming uses, or excludes commercial use, do not put it in a commercial track.
-
-Case two: a modern recording of a public-domain melody. The composition layer is clear, but the recording layer is still protected, so you need a separate permission from the recording owner or a performance of your own.
-
-Case three: an open arrangement file of a work still in copyright. The arranger's permission covers only their contribution, and the underlying work still needs checking; an open label is not a reason to skip that layer.
 
 ## Failure cases and checks
 
@@ -201,7 +165,7 @@ Exercise three: draft a clearance list for a hypothetical release with columns f
 
 With these done, a sample you want to use should first be split into two rights layers, then checked against the licence, and only then judged for recognisability. If your first move is to assume processing makes it safe, return to the check table and start at the composition row.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:sample-clearance]], [[glossary:music-copyright]], [[glossary:fair-use]], [[glossary:creative-commons]].
 :::

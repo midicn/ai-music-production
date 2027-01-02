@@ -21,18 +21,15 @@ instances:
 sources:
   - Giannoulis, Massberg and Reiss, Digital Dynamic Range Compressor Design, JAES 2012.
   - Udo Zölzer, DAFX.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你知道压缩器是阈值以上按比率压低，也能在插件里找到阈值、比率、启动、释放与 range，并能在同一段音频上旁通比较。不需要先理解迟滞的电路实现，但要能分辨"噪声底"与"乐器的自然尾音"。读完你应该能回答四件事：向下扩展与门在阈值以下各做什么；保持时间和迟滞为什么存在；为什么侧链高通能减少误触发；怎样判断门是修噪还是毁尾音。更重要的是，你要能在鼓房间麦克风上做出"尾音被切掉"与"尾音保住"的可核查对照，而不是把门当成一键去噪。文中的比率与时间值是起点，触发点必须按素材找。
-
 ## 为什么会用到它
 
 噪声门不是简单的静音开关。它和扩展器做的是同一件事，在阈值以下把增益压低，压多少、多快，决定了它是在修噪还是毁掉尾音。
@@ -71,21 +68,11 @@ Range 设到 −40 dB 已接近静音；阈值贴着噪声底上方，启动 1�
 {"src":"assets/images/prod-expander-and-gate.svg","alt":"扩展器与噪声门的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Expanders and Gates: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，旁通听一遍，标出要保留的自然尾音与要去掉的噪声或串音，判断两者电平是否分得开。第二步，把 range 设到接近静音的量，作为起点。第三步，阈值从低往高调，直到间隙噪声被压住而尾音还没有被切。第四步，调启动：从毫秒级起点开始，避免咔哒声与起音损失。第五步，调释放：确保尾音能自然衰减完再关，不在中途截断。第六步，加入保持时间覆盖短间隙，并用迟滞避免阈值附近抖动；若低频反复触发，启用侧链高通。第七步，在鼓房间与贝斯同录的素材上分别做旁通对照，循环同一段落确认噪声被压、尾音仍在，再记录参数。
 
-## 具体案例
-
-库里的三条都是鼓循环素材，不含门处理对照，所以要拿它们当节奏与间隙的参照，在自己的音频上施加实际处理。
-
-第一个场景对应慢速摇滚鼓那条：速度慢、间隙长，镲片尾音的切断最容易听清。做法是先旁通记住尾音长度，再开门找到它突然消失的位置，然后只加长保持与释放，确认尾音接近原样；判断依据是同一段循环的可重复听感。
-
-第二个场景对应放克鼓循环那条：间隙短，适合观察抖动。做法是把保持从零开始逐渐加入，听门是否在密集击打之间频繁开合；若出现细碎的开关声，加大迟滞或把阈值抬离噪声底，再重听。
-
-第三个场景对应鼓与贝斯交替那条：门跟随底鼓开合的对比明显。做法是先确认侧链高通是否滤掉低频，再比较开与不开时的贝斯尾音；若贝斯被底鼓影响，把触发路径的低频滤掉，而不是一味调高阈值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -100,32 +87,15 @@ Range 设到 −40 dB 已接近静音；阈值贴着噪声底上方，启动 1�
 
 排查顺序建议固定为：目标是否可分、range、阈值、启动、释放、保持与迟滞、侧链高通。先在旁通下标出要保的尾音，再逐项引入处理。
 
-## 练习与验收标准
-
-练习一：在鼓房间麦克风上找到尾音被切断的位置。验收标准是你能否在旁通、开门、加长保持三版之间指出尾音的变化，并说明判断来自同一段落的循环。
-
-练习二：调出一次门抖动，再用迟滞修掉。验收标准是你能否说明抖动为什么发生在阈值附近，以及迟滞起了什么作用。
-
-练习三：让底鼓反复触发贝斯上的门，再用侧链高通修正。验收标准是你能否解释高通滤的是触发路径而不是音频输出。
-
-练习四：判断一段素材是否适合用门。验收标准是你能否说明噪声与尾音电平是否分得开，以及分不开时该改什么。
-
-完成这些后，你应该能把门当成有代价的工具，而不是一键去噪。做不到时，回到旁通重新标出要保留的尾音。
-
 ## 相关条目
 
 进一步对照：[[glossary:compressor]]、[[glossary:sidechain]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-expander-and-gate-en.svg","alt":"扩展器与噪声门的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Expanders and Gates: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-This assumes you know a compressor reduces level above a threshold by a ratio, can find threshold, ratio, attack, release and range controls, and can bypass and compare on the same audio. You do not need the circuitry of hysteresis first, but you should tell a noise floor from an instrument's natural tail. By the end you should answer four questions: what downward expansion and a gate do below the threshold; why hold and hysteresis exist; why a sidechain high-pass reduces false triggers; and how to tell noise repair from tail destruction. More importantly, you should make a checkable comparison on a drum room microphone between a cut tail and a preserved one rather than treating a gate as one-click denoising. The ratios and times here are starting points; the trigger point must be found from the material.
 
 ## Why reach for it
 
@@ -155,25 +125,9 @@ Loop the same passage three times: bypassed, noting the natural decay; gated, li
 {"type": "instrument", "gm": "Synth Bass 1", "synth": "plucked", "phrase": ["E2", "G2", "A2", "E3"], "label": "Bass with tails", "label_en": "Bass with tails", "hint": "先听干声，再想门会在哪个位置切断", "hint_en": "Hear it dry, then decide where a gate would cut"}
 ```
 
-## Easy to get wrong
-
-That a gate removes noise without a trace, when room tone vanishes in the gaps; that gate and compressor are opposites, though both can share one detector; that hold is optional.
-
-Three more. First, a gate changes gain, not the recording, and when noise and tail sit at similar levels no setting can remove only one; forcing it leaves an obvious switching sound. Second, a gate and a compressor work in opposite directions but share similar structure, and some implementations even share the detector and gain stage, so saying one goes up and the other down is too simple; what matters is what the detector hears and where the threshold sits. Third, hold is not decoration: without it through short gaps the gate switches repeatedly and sounds like chatter. Another common mistake is setting the threshold very low for safety, which leaves the gate barely moving and the noise untouched; find the threshold from the actual noise floor and tail level, not from preference.
-
 ## Actionable steps
 
 First, listen bypassed and mark the natural tail you must keep and the noise or spill you want removed, judging whether their levels are separable. Second, set range near silence as a starting point. Third, bring the threshold up from low until the noise between hits is pushed down and the tail is still intact. Fourth, set attack from a millisecond starting point, avoiding clicks and lost attacks. Fifth, set release so the tail can decay fully before the gate closes rather than being chopped. Sixth, add hold to cover short gaps and use hysteresis to stop chatter; enable a sidechain high-pass if low frequencies keep triggering it. Seventh, compare bypassed and processed versions on drum room and bass-and-drum material, looping the same passage to confirm the noise is down and the tail remains, then record the settings.
-
-## A concrete case
-
-The three library entries are drum-loop references without gate comparisons, so use them as timing and gap material and apply the processing to your own audio.
-
-For the slow rock loop: the long gaps make a cut cymbal tail easy to hear. Bypass and note the tail length, engage the gate to find where it stops, then lengthen only hold and release until the tail is close to the original; judge from a repeatable loop of the same passage.
-
-For the funk loop: the short gaps suit observing chatter. Bring hold up from zero and listen for repeated switching between dense hits; if you hear fine clicks, increase hysteresis or move the threshold away from the noise floor and listen again.
-
-For the bass-and-drum alternating loop: the gate following the kick is easy to compare. Confirm first whether the sidechain high-pass removes low frequencies, then compare the bass tail with and without it; if the kick affects the bass, filter the trigger path instead of simply raising the threshold.
 
 ## Failure cases and checks
 

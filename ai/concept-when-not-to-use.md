@@ -17,7 +17,7 @@ sources:
   - https://help.suno.com/en/
   - https://elevenlabs.io/use-policy
   - https://www.fmod.com/docs/2.04/studio/authoring-events.html
-updated: "2026-11-29"
+updated: 2027-01-02
 tool_verified: "2026-11-29"
 example_mode: "references"
 example_basis: "本页依据硬约束核对清单、真实导出与条款证据解释控制面选择，不靠曲目试听判断边界；交互场景以宿主或引擎中的实测为准，示意 SVG 只说明路线。"
@@ -25,11 +25,10 @@ reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-生成式工具擅长给候选，交付要兑现的却是约束。当某项约束必须逐条验收、又不能被好听抵消时，该决定的不是用哪个模型，而是要不要走生成。本页把何时不该用 AI 写成一个控制面判断：先看硬约束落在谁手里，再决定哪一段交给工具、哪一段留给人。示例与示意图只解释判别方法，不替任何产品宣布能力边界。
-
 ## 问题与需求：从能不能生成改成该不该生成
 
 返工常常不是生成失败，而是路线选错。作品在试听时很完整，进入交付却发现事件改不动、权利说不清、现场每次都不一样。需求不是找更强的模型，而是在动手前回答三个问题：这次交付的不可妥协项是什么；这些项由谁承担后果；失败时换哪条路线、谁接管。三个问题写不出来，就没有资格比较工具。把问题改写成该不该生成，才能把决策变成可审计的记录，而不是事后凭印象解释。
@@ -81,7 +80,7 @@ source_level: B
 5. 做最小可行验证：用当前账号与一小段输入真实导出一次，检查可编辑性与权利文件。判据是导出、记录与核验日三者齐全。
 6. 记录决定：模型或版本、账号档位、地区、核验日、拒绝理由、复查触发条件。判据是换一个同事能在没有你在场时复算结论。
 
-## 具体案例与失败排查
+### 具体案例与失败排查
 
 某互动展项要求玩家拾取物件后 80 毫秒内触发同一段提示音，且每次一致、能随时静音。生成路线做了三轮，音色方向可用，但触发延迟与尾音各不相同，拿不到可控的事件边界。结论是把生成用于前期音色探索，最终改为预渲染素材加宿主采样器与固定播放逻辑，事件时值和回退版本写在工程里。这里 AI 是灵感来源，不是运行时资产。
 
@@ -91,10 +90,6 @@ source_level: B
 | 试听好听，进剪辑却改不动 | 把成品质量当成可编辑性 | 要求分轨、MIDI 或工程，再做一次局部修改测试 |
 | 权利或隐私项无人确认就进入批量 | 把未知当成通过，或以为付费即买断 | 回到硬闸清单逐项补证据，任一未知就暂停 |
 | 交互场景里每次听起来都不一样 | 把概率生成放进需要确定性响应的环节 | 改为预渲染加固定播放逻辑，保留回退版本 |
-
-## 练习与验收标准
-
-选一个真实任务，写出交付物与五道硬闸的结论，给每项证据标注来源类型，再给出路线决定并做一次最小可行验证。验收标准是：五项没有空白；未知项没有被当成通过；每项决定都写了替代路线与接管人；记录含核验日和复查触发条件；验证用的输入与导出都能复现；全程没有用曲目试听充当边界证据；止损点已写死。做到这些，你就能说清为什么不用 AI，而不是只说它不好用。
 :::
 
 ::: en
@@ -103,10 +98,6 @@ Generative tools are good at producing candidates; delivery has to honour constr
 ## The problem: from can it generate to should it generate
 
 Rework usually comes from a wrong route, not a failed generation. A piece sounds complete in audition, then at delivery the events cannot be edited, the rights cannot be explained, and the live run differs every time. The need is not a stronger model but three answers written before starting: what is non-negotiable in this deliverable; who bears the consequences of each item; and which route, with which owner, takes over on failure. Without these answers you are not in a position to compare tools. Reframing the question as should it generate turns the decision into an auditable record instead of an after-the-fact impression.
-
-## Prerequisites and learning goals
-
-You should already be able to state the deliverable, duration, format and acceptance criteria, and know that generated candidates, symbolic editing and human performance are not interchangeable. By the end you should reach a route verdict within five minutes, label each conclusion as documentation, measurement or teaching assumption, identify the first hard constraint this task triggers, and write a fallback route with a stop-loss point. Prompt technique is not taught here, because a task on the wrong route cannot be rescued by a better prompt.
 
 ## Definition and why it matters: declining AI is a control-surface choice
 
@@ -161,8 +152,4 @@ An interactive installation must trigger the same cue within 80 milliseconds of 
 | A preview sounds good but cannot be edited in the edit | Audio quality confused with editability | Require stems, MIDI or a session, then test one local revision |
 | Rights or privacy were never confirmed before batch work | Unknown treated as pass, or payment mistaken for a buyout | Return to the gate checklist and add evidence; pause while any item is unknown |
 | A live or interactive cue differs every time | Probabilistic generation used where deterministic response is required | Switch to prebuilt assets with fixed playback logic and keep a reversible version |
-
-## Exercise and acceptance criteria
-
-Take one real task, write the deliverable and conclusions for all five hard gates, label each piece of evidence by source type, then give a route decision and run one minimal viability check. Pass when no gate is blank, no unknown was treated as pass, every decision names a fallback route and an owner, the record carries a verification date and a review trigger, the check input and export are reproducible, no track audition was used as boundary evidence, and the stop-loss point is written down. Then you can explain why not to use AI instead of merely saying it is not good enough.
 :::

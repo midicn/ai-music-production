@@ -31,15 +31,15 @@ tool_platforms: [通用]
 tool_price: 不适用
 tool_jobs: [流程]
 tool_verified: 2026-10-31
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="拟音">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -121,10 +121,6 @@ source_level: B
 {"type":"instrument","drum":"35","synth":"perc","phrase":["35","35","35"],"label":"三下脚步的间隔","label_en":"Three footsteps and the space between","hint":"听三下的间隔是否均匀，再想画面里哪一步该重一点","hint_en":"Hear whether the spacing is even, then decide which step in the picture should land harder"}
 ```
 
-## 读者前提与学习目标：这是什么
-
-前提：你能把画面锁定的动作逐条列出，知道帧与同步点的意思。学完要能用一张同步清单交出可同步、无底噪的拟音轨：脚跟与接触同帧，衣物稍晚，动作之间留环境声。下文的帧数、采样率与分贝都是起点，具体值按项目调整。四要素对应四件事：是什么指表演与同步本身，为什么指画面的连续性与底噪约束，怎么听出来靠本页 audiolab，哪里容易错在末尾表里逐条排查。
-
 ## 为什么这些判据成立
 
 拟音是表演，不是找素材。素材库能给环境层与远处的声音，给不了这个人踮着脚走过湿地板；说服力来自重量、节奏、犹豫与克制。画面没锁定就录，剪辑一改全废，所以先看锁定画面再列动作表。脚步在固定位置原地演，传声器距离固定，录干声，保留动作之间的自然间隔，后期才能单独调。脚跟落地与画面同帧，是因为观众对接触点最敏感；衣物声比动作晚一到两帧，是因为布料总是跟着身体走。每一条脚步都要有变化，复制同一条会机械。混响留到混音阶段，因为棚的空间不是场景的空间。
@@ -133,7 +129,7 @@ source_level: B
 {"src":"assets/images/prod-job-foley.svg","alt":"拟音的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Foley: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：怎么听出来
+## 上手操作
 
 1. 看着锁定画面列动作表，写清每个动作要传达的信息，再决定道具。
 2. 棚里铺对应地面，脚步在固定位置原地演，传声器距离固定，录干声。
@@ -142,11 +138,7 @@ source_level: B
 5. 轻高通去低频轰鸣，少量去噪，混响留到混音；脚步、衣物、道具分轨。
 6. 听本页 audiolab 的三下脚步，先听间隔是否均匀，再想画面里哪一步该重一点。
 
-## 具体案例
-
-示例一：脚步段落。起点写法是同一段路走三遍，每遍重量与节奏略有不同，脚跟与画面同帧，不复制同一 take。示例二：衣物与道具。衣物声比动作晚一到两帧，杯子先有接触声再有滑动声，关门有锁舌与门框两段。示例三：棚里保真。小振膜电容近讲，地面铺厚毯，墙面吸音，录 48 kHz、24 bit，底噪低于对白轨。三例的共同点是：先表演后同步，干声分轨，底噪压在对白之下。
-
-## 失败案例与排查：哪里容易错
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查起点 |
 |---|---|---|
@@ -157,18 +149,12 @@ source_level: B
 | 棚的嘶声出现 | 底噪高于对白 | 起点：降到底噪之下，只去持续噪声 |
 | 布料变纸片 | 降噪过度 | 起点：保留细碎声，少量去噪 |
 
-## 练习与验收标准
-
-练习一：看一段锁定画面列出动作表，标出每个动作的道具与同步点。验收：每个动作都有道具与帧位置。练习二：走三遍同一段路，每遍改一个参数。验收：三遍的重量或节奏都不同。练习三：听自己录的一条，指出底噪与对白轨的关系。验收：底噪低于对白，且细碎声还在。三项全过，才说明你把拟音当成了一张可核查的同步清单。
-
 ## 相关条目
 
 进一步对照：[[glossary:sound-design]]、[[glossary:reverb]]、[[instrument:drum-kit]]。
 :::
 
 ::: en
-
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Foley">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -250,15 +236,7 @@ Either a small-diaphragm condenser or a dynamic microphone works; stay close and
 
 Recording before picture lock wastes every take when the cut changes. Library effects instead of performance make the feet float. One take for every step sounds mechanical. Foley covers dialogue. Too much reverb does not match the space. The studio floor is louder than the dialogue. Sound and action drift two or three frames and the viewer cannot say why it feels wrong. Foley is mixed into the music stem, so the mixer cannot separate it. Over-reduction turns cloth into paper.
 
-## Prerequisites and learning goals: what this is
-
-You can list the actions in a locked picture one by one and you know what a frame and a sync mark are. By the end you should use one sync checklist to deliver clean, sync-accurate Foley: heel contact on the frame, cloth arriving slightly later, and room tone between actions. Frame counts, sample rates and decibels below are starting points; set them to the project. The four signals map to four questions: what performance and sync are, why picture continuity and the noise floor constrain them, how to hear it in the audiolab, and where it goes wrong in the table at the end.
-
-## Why these criteria hold
-
-Foley is a performance, not a search. A library can supply ambience and distant sound, but not the sense of someone tiptoeing across a wet floor; persuasion comes from weight, pace, hesitation and restraint. Recording before picture lock wastes every take when the cut changes, so watch the locked picture and list the actions first. Perform footsteps in place with a fixed microphone distance, record dry and preserve the natural gaps so the parts can be balanced later. Heel contact lands on the same frame because viewers are most sensitive to the contact point; cloth arrives one or two frames late because fabric follows the body. Every step must differ, since a copied take sounds mechanical. Leave reverb for the mix, because the studio is not the scene.
-
-## Executable steps: how to hear it
+## Walkthrough
 
 1. Watch the locked picture and list an action sheet, writing what each action must say before choosing props.
 2. Lay the matching floor in the studio, perform footsteps in place with a fixed microphone distance and record dry.
@@ -267,11 +245,7 @@ Foley is a performance, not a search. A library can supply ambience and distant 
 5. Use a gentle high-pass against rumble, light noise reduction only, and leave reverb for the mix; keep footsteps, cloth and props on separate tracks.
 6. Hear the audiolab's three footsteps: first whether the spacing is even, then which step in the picture should land harder.
 
-## A concrete case
-
-Case one, a footsteps passage. Starting point: walk the same stretch three times, varying weight and pace a little, with the heel on the contact frame and no copied take. Case two, cloth and props. Cloth arrives one or two frames late, a cup makes contact before it slides, and a door close has both latch and frame. Case three, keeping the room clean. Use a close small-diaphragm condenser, cover the floor with thick rug, tame the walls with absorbers, record 48 kHz and 24 bit, and keep the floor below the dialogue. All three share one rule: perform before syncing, track dry and separate, and keep the floor under the dialogue.
-
-## Failure cases and troubleshooting: where it goes wrong
+## Troubleshooting
 
 | Symptom | Likely cause | First check |
 |---|---|---|

@@ -22,18 +22,15 @@ instances:
 sources:
   - Bobby Owsinski, The Mixing Engineer's Handbook, vocal mixing chapter.
   - David Gibson, The Art of Mixing, lead vocal treatment.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能在 DAW 里给人声挂上高通、去齿音、压缩、均衡、饱和与混响，并逐项做旁通对照，也能听出字头是否被磨钝。不需要先学信号链理论，但要知道每加一个环节都会改变后面的环节所看到的信号。读完你应该能说明：为什么长链条容易把字头磨钝；为什么"先判断问题再加环节"比套用模板可靠；以及在一条人声上，靠什么对照确认每个环节真的解决了问题、加入伴奏后仍需不需要继续推高人声。
-
 ## 问题
 
 人声链常被堆成一长串，去齿音、压缩、均衡、饱和、混响样样都有。每一步都合理，合起来却让字头变钝，独奏时甚至听不出问题。
@@ -72,7 +69,7 @@ source_level: B
 {"src":"assets/images/prod-vocal-chain.svg","alt":"人声处理链的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Vocal Processing Chain: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先听一遍无处理的干声，用一句话写下真正需要解决的问题，不写"让它更专业"。
 2. 按高通、去齿音、压缩、均衡、饱和、空间的起点顺序逐项加入，每项都做一次旁通对照。
@@ -81,15 +78,7 @@ source_level: B
 5. 空间用发送而不是插入，并行压缩用来保留字头，让每一步都可回退。
 6. 加入伴奏后复核：人声是否仍需推高、副歌是否比主歌更近、字头是否仍然清楚。
 
-## 具体案例
-
-场景一：一条人声的歌词在伴奏里听不清。先做旁通，逐项关掉处理后重听，找出磨钝字头的环节；多半是压缩启动过快或去齿音削得过宽，而不是需要再加一层均衡。
-
-场景二：副歌的人声没有比主歌更近。检查空间发送量是否一致，再考虑用自动化调整发送，而不是整轨加高音量。判断依据是加入伴奏后的对照。
-
-场景三：齿音在压缩后更刺耳。先查压缩释放是否太快来不及处理，再查均衡是否提升了相关频段；必要时才调去齿音器。每次只改一项。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -101,23 +90,12 @@ source_level: B
 
 排查顺序建议为：先回到问题定义，再逐项旁通，然后加入伴奏复核，最后才讨论要不要加新环节。问题没定义清楚时，加环节只会让链条更长。
 
-## 练习与验收标准
-
-练习一：在一条人声上只用高通、压缩、均衡三步做出清楚的句子。验收标准是你能说出每一步解决的问题，并说明旁通后的差别。
-
-练习二：对同一句做"压缩启动快"与"压缩启动慢"两版。验收标准是你能指出哪一版保住了字头，而不是把两者都描述成"更稳"。
-
-练习三：在加入伴奏前后各判断一次人声是否需要推高。验收标准是你能说明混音语境如何改变判断，并指出是哪一环节造成了差异。
-
-完成这三步后，面对新人声你应该先说出问题，再决定环节。如果第一反应是把所有效果器都挂上，回到排查表从问题定义重新走一遍。
-
 ## 相关条目
 
 进一步对照：[[glossary:compressor]]、[[glossary:eq]]、[[instrument:voice]]、[[period:romantic]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-vocal-chain-en.svg","alt":"人声处理链的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Vocal Processing Chain: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -169,14 +147,6 @@ A long chain means many decisions, not necessarily good ones; when several decis
 5. Use a send for space rather than an insert, and parallel compression to keep consonants, so each step stays undoable.
 6. Recheck with the backing in: does the vocal still need pushing, is the chorus closer than the verse, are consonants still clear?
 
-## A concrete case
-
-Case one: a vocal's lyric is unclear under the backing. Bypass stages one by one and find which blunts the consonants; it is usually an attack too fast or a de-esser band too wide, not a missing EQ layer.
-
-Case two: the chorus is no closer than the verse. Check whether space send level is the same, then consider automating the send instead of raising the whole track. The evidence is the comparison with the backing in.
-
-Case three: sibilance is worse after compression. Check whether the release is too fast to catch it, then whether EQ lifted the band; adjust the de-esser only if needed. Change one thing at a time.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -189,7 +159,7 @@ Case three: sibilance is worse after compression. Check whether the release is t
 
 Return to the problem definition first, then bypass each stage, then recheck with the backing, and only then consider adding a stage. Without a clear problem, adding stages only lengthens the chain.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: on one vocal, build a clear phrase with only high-pass, compression and EQ. You pass when you can say what problem each step solved and show the difference on bypass.
 
@@ -199,7 +169,7 @@ Exercise three: judge the vocal before and after adding the backing. You pass wh
 
 With these done, a new vocal should first prompt a problem statement, then a choice of stages. If your first move is to insert every effect, go back to the check table and start from the problem definition.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:compressor]], [[glossary:eq]], [[instrument:voice]], [[period:romantic]].
 :::

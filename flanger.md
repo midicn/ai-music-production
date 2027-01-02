@@ -21,18 +21,15 @@ instances:
 sources:
   - Udo Zölzer, DAFX.
   - Curtis Roads, The Computer Music Tutorial, delay and comb filtering sections.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能分辨延迟、合唱与混响的大致听感，能在插件里找到延迟时间、LFO 速率、深度与反馈，也知道单声道合并可能暴露相位问题。不需要推导梳状滤波的公式，但要理解两个相同信号相加会相互干涉。读完你应该能回答四件事：镶边为什么来自很短的延迟；陷波间隔与延迟时间有什么关系；反馈为什么会让效果更尖；为什么总线上的镶边必须做单声道检查。更重要的是，你要能在闭镲与长音上做出"陷波扫过"的可核查对照，而不是把镶边与合唱混为一谈。文中的时间、速率与反馈是起点，实际听感要按素材调整。
-
 ## 要解决的事
 
 镶边听起来像一束声音在中频扫过，带一点喷气机的呼啸。它来自一个很短的延迟，而不是混响或合唱。
@@ -71,21 +68,11 @@ rate 0.1–2 Hz 适合缓慢扫过整段；depth 决定扫动范围；feedback �
 {"src":"assets/images/prod-flanger.svg","alt":"镶边的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Flanging: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，选一段含宽频能量的素材，例如闭镲或分解和弦，先旁通听清原始音色。第二步，把干湿比放在各半的起点，延迟时间放在 0.5–10 ms 的起点区间，确认能听到凹陷的存在。第三步，设置 LFO：速率从 0.1–2 Hz 的起点区间试，深度从小到大，让扫动覆盖你要的频率范围。第四步，只调反馈，从 20% 的起点往上推，记录凹陷变尖与出现哨音的位置，再退回可用范围。第五步，在鼓与持续和弦两类素材上各听一次，确认扫动在短音与长音上都能成立。第六步，若使用立体声反向扫动，切到单声道检查中央是否变薄，并据此决定宽度方式。第七步，匹配电平做旁通比较，记录速率、深度与反馈，确认效果来自梳状扫动而不是响度变化。
 
-## 具体案例
-
-库里的三条都是适合听梳状扫动的素材，不含镶边处理对照，所以要拿它们当可渲染的起点，在自己的系统里施加实际效果。
-
-第一个场景对应放克鼓循环那条：闭镲短促，金属色最容易被抓住。做法是把循环渲染成音频，在干湿各半的起点下打开镶边，听每一击尾音是否被拉出移动金属带；若听不出，放慢速率并检查素材是否含足够高频。
-
-第二个场景对应太空题材铺底那条：长音多，缓慢扫动会形成连续呼啸。做法是把速率放在 0.1–2 Hz 的起点区间，分别试快与慢两版，听呼啸是连续掠过还是间断跳动；再只推反馈，确认哨音出现的位置。
-
-第三个场景对应古典吉他分解和弦那条：颗粒清楚，梳状陷波经过时音色会变空。做法是在单音与分解和弦之间切换，比较凹陷扫过时是音色变化还是音高感被搅乱；若和弦明显变空，降低深度或反馈再试。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -100,32 +87,15 @@ rate 0.1–2 Hz 适合缓慢扫过整段；depth 决定扫动范围；feedback �
 
 排查顺序建议固定为：素材是否有宽频能量、干湿比、延迟时间、速率与深度、反馈、单声道检查、电平匹配。先在闭镲上确认凹陷存在，再谈参数美化。
 
-## 练习与验收标准
-
-练习一：在闭镲上找出凹陷扫过的位置。验收标准是你能否在旁通与效果版之间指出那一瞬的金属带，并说明判断来自尾音而不是整体响度。
-
-练习二：把反馈从 20% 推到 70% 的起点区间。验收标准是你能否说出凹陷从柔和变尖、再变哨的分界，并给出退回后的可用位置。
-
-练习三：在长音上比较快与慢两种速率。验收标准是你能否区分连续呼啸与间断跳动，并说明速率如何影响扫过整段的方式。
-
-练习四：开启立体声反向扫动后切单声道。验收标准是你能否说明中央变薄的原因，并给出不使用反相的替代做法。
-
-完成这些后，你应该能把镶边当作可控的梳状扫动，而不是一个预设名字。做不到时，回到干湿各半与闭镲素材重新确认凹陷。
-
 ## 相关条目
 
 进一步对照：[[glossary:comb-filtering]]、[[glossary:modulation]]、[[instrument:electric-guitar]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-flanger-en.svg","alt":"镶边的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Flanging: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Prerequisites and learning goals
-
-This assumes you can roughly tell delay, chorus and reverb apart, find delay time, LFO rate, depth and feedback controls on a plug-in, and know that mono summing can expose phase problems. You do not need comb-filter formulas first, but you should understand that summing a signal with a copy causes interference. By the end you should answer four questions: why flanging comes from a very short delay; how notch spacing relates to delay time; why feedback sharpens the effect; and why a flanged bus needs a mono check. More importantly, you should make a checkable comparison of notches sweeping across closed hats and sustained tones instead of confusing flanging with chorus. The times, rates and feedback values here are starting points; adjust the sound to the material.
 
 ## The problem to solve
 
@@ -155,25 +125,9 @@ Practise in this order: note the length of each closed-hat tail, engage flanging
 {"type": "instrument", "gm": "Electric Guitar (clean)", "synth": "plucked", "phrase": ["E3", "B3", "E4", "G4", "B4", "G4", "E4"], "label": "Clean guitar chords", "label_en": "Clean guitar chords", "hint": "先听干声，再想象短延迟扫过时那一排移动的陷波", "hint_en": "Hear it dry, then picture the moving notches of a short delay sweep"}
 ```
 
-## Easy to get wrong
-
-That flanging and chorus are the same effect; that more feedback is always better; that a flanged bus needs no mono check.
-
-Each mistake hides a blind spot. Flanging is tight interference from a short delay, while chorus is a looser stacking of longer delays with slight detuning; the former has a clear row of dips, the latter a sense of width and blend. Confusing them produces a middle state that is neither sharp nor wide. More feedback deepens and sharpens dips, but excess turns into a whistle and possible self-oscillation, so more is not automatically better. Width from opposite-direction channel sweeps cancels in mono and thins the centre, which matters most on a bus. One more error: comparing bypass without matching level, so a louder wet signal seems stronger; match first, then judge.
-
-## Executable steps
+## Walkthrough
 
 First, pick broadband material such as closed hats or arpeggios and listen bypassed to the original tone. Second, set the blend around equal and delay time in the 0.5 to 10 ms starting range, confirming that dips are audible. Third, set the LFO: try rate in the 0.1 to 2 Hz starting range and grow depth until the sweep covers the range you want. Fourth, change only feedback, moving up from a 20 percent starting point and noting where dips sharpen and where whistling appears, then retreat to a usable range. Fifth, listen on both drums and sustained chords to confirm the sweep works on short and long sounds. Sixth, if using opposite-direction stereo sweeps, check mono for a thinner centre and choose the width method accordingly. Seventh, level-match and bypass, recording rate, depth and feedback to confirm the effect came from comb sweeping rather than loudness.
-
-## Concrete cases
-
-The three library entries suit listening for comb sweeps and contain no flanging comparisons, so use them as renderable starting points and apply a real effect on your own system.
-
-For the funk loop: the closed hats are short and the metallic colour easy to catch. Render the loop, engage flanging around an equal blend and listen for a moving metallic band on each tail; if it is not audible, slow the rate and check that the material has enough highs.
-
-For the space-themed bed: long tones make a slow sweep into a continuous whistle. Try rate in the 0.1 to 2 Hz starting range with fast and slow versions, hearing whether the whistle sweeps continuously or jumps; then push feedback alone and note where it turns into a whistle.
-
-For the classical guitar arpeggios: clear notes make a passing notch hollow out the tone. Switch between single notes and arpeggios and compare whether the sweep changes timbre or disturbs pitch sense; if the chords turn hollow, reduce depth or feedback.
 
 ## Failure cases and checks
 

@@ -16,15 +16,15 @@ sources:
   - https://help.suno.com/en/
   - https://stability.ai/guides/stable-audio-3-prompt-guide
   - https://github.com/facebookresearch/audiocraft
-updated: "2026-12-12"
+updated: 2027-01-02
 reviewed_on: 2026-12-12
 next_review: 2027-06-10
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 欢迎来到 AI 音乐课。这门课从零起步：你不需要任何编程或乐理基础，只要带着一段「想做点什么音乐」的念头。第一课我们不急着打开工具，先建立一张地图——**AI 到底能帮你做什么，分几条路，每条路产出什么**。这张地图会让你后面每一课都不迷路。
 
 ## 这节课你将学到
@@ -108,12 +108,9 @@ source_level: B
 ## 课程导航
 
 [📋 课程目录](../course-index/) · [下一课：第 2 课 · 工具地图与选型方法 →](../course-l02-tool-selection/)
-
-
 :::
 
 ::: en
-
 Welcome to the AI music course. This course starts from zero: you need no programming or music-theory background, only the idea that you want to make some music. In the first lesson we do not rush to open a tool. We first build a map — **what AI can actually do for you, how many routes there are, and what each route produces**. This map keeps you from getting lost in every lesson that follows.
 
 ## What you will learn in this lesson
@@ -197,6 +194,4 @@ You pass this lesson if you can do three things: ① name the three routes and t
 ## Course navigation
 
 [📋 Catalogue](../course-index/) · [Next: Lesson 2 · Tool Map and Selection Method →](../course-l02-tool-selection/)
-
-
 :::

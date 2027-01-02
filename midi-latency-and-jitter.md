@@ -24,19 +24,16 @@ sources:
   - "https://midi.org/summary-of-midi-1-0-messages"
   - MIDI 1.0 串行速率与 USB MIDI 类帧长的公开定义——依据来自规范。
   - 本库文件的音符落点统计，由本地 SMF 解析脚本核对，数值随文件而定
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 软音源按下键盘有拖尾，录音后音符整体偏后，或前后不稳。多半不是音源慢，而是链路与缓冲。延迟与抖动都改变律动，但一个能补偿，一个只能减小，混为一谈就会用错办法。
-
-## 读者前提与学习目标：是什么与为什么
-
-读者需要知道 MIDI 传的是事件而不是声音，理解音符从按下到出声会经过接口、软件与音频输出几段，见过音序器的缓冲设置即可。这里的「是什么」是两个量的区分：延迟是消息到达晚了一个相对稳定的量，抖动是每次晚得不一样。「为什么」必须单独学，因为稳定偏移可以靠时间线补偿，分散程度却只能靠减小缓冲、稳定调度去压；把抖动当延迟补偿，结果只会让落点看起来对齐而听起来仍不稳。读完应能回答：两者是什么、为什么来源不同、怎么听出来、哪里容易错。四问都答得出，才不会把演奏问题全推给音源。
 
 ## 问题
 
@@ -66,15 +63,11 @@ source_level: B
 {"src":"assets/images/prod-midi-latency-and-jitter.svg","alt":"MIDI 延迟与抖动的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for MIDI Latency and Jitter: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 先搭一条最小回环：由软件发出测试音符，记录发送时刻，再在接收端记录到达时刻，重复若干次，把偏移列成序列。接着用同一套方法测音频输出，从接收端触发到实际出声，记录多次结果。然后把两组序列分开看：第一组看是否集中，第二组看是否集中，分别算出稳定偏移与分散范围。再做 listening 对照，选一段有清晰底鼓的素材，先听原始版本，再听人为加入固定偏移的版本和加入随机分散的版本，确认自己能区分两者。最后只对稳定偏移做补偿，并保留测量记录。每一步都写明数值来源，别用「感觉好一点」代替结论。
 
-## 具体案例
-
-库里的 musicnet-000315 包含演奏速度变化，可用来区分谱面时间变化与链路延迟：把音符落点与速度曲线一起看，就能看出哪些不规则来自演奏。groove-000693 的鼓点偏离网格是律动参照，不是传输抖动的测量，拿它证明设备漂移会得出错误结论。pdmx-000799 含速度变化的音符时序同样只是参照，不证明实时设备发生漂移。三者共同说明一件事：库内文件是静态记录，不能直接当实时链路的测量报告。数值以实际解析为准，这里的例子只示范如何区分表达与缺陷。
-
-## 失败案例与排查
+## 常见故障定位
 
 按现象回查，先分清偏移还是分散，再决定补偿还是减缓冲。
 
@@ -85,10 +78,6 @@ source_level: B
 | 直接监听后仍拖 | 软件音源未渲染 | 监听路径是否覆盖虚拟乐器 | 降低实际监听链路延迟 |
 | 谱面不规则被当成故障 | 演奏本身的时间差 | 是否含速度变化 | 分离表达与链路 |
 | 补偿后仍听起来松 | 把抖动当延迟处理 | 补偿是否只作用于稳定偏移 | 撤销过度补偿并测分散 |
-
-## 练习与验收标准：怎么听出来、哪里容易错
-
-练习从测量开始：搭一次回环，记录发送、接收与音频输出三个时刻，重复多次，把偏移画成一列，说出它是集中还是散开。第二步是听辨：准备同一段鼓素材的三个版本，原样、固定偏移、随机分散，盲听后指出哪一个是哪一种。验收标准写具体：能解释 DIN 串行速率与三字节消息的关系，能说出直接监听对软件音源无效的原因，能说明时间戳不等于采样位置。哪里容易错，就错在把抖动当延迟补偿、把谱面表达当设备故障、把补偿后的时间线当真实听感；这三点说清，本条即达标。
 
 ## 相关条目
 
@@ -130,13 +119,9 @@ Latency is not the sound source's fault. A smaller buffer is not always better. 
 {"type":"rhythm","sig":"4/4","bpm":100,"pattern":"q e e q e e","label":"Rhythmic placement reference","label_en":"Rhythmic placement reference","hint":"A pre-sequenced pattern is not a MIDI-link latency test. Measure send, receive and audio-output times repeatedly.","hint_en":"A pre-sequenced pattern is not a MIDI-link latency test. Measure send, receive and audio-output times repeatedly."}
 ```
 
-## Executable steps
+## Walkthrough
 
 Build a minimal loopback: have software send a test note, record the send instant, then record arrival at the receiver, repeating enough times to list a series. Measure the audio output the same way, from receiver trigger to audible sound. Read the two series separately: note whether each clusters and note the stable offset and spread of each. Then do a listening comparison with three versions of one drum passage — original, fixed offset, random spread — and identify which is which by ear. Finally compensate only the stable offset and keep the measurement record. Write the source of every figure; "feels better" is not a conclusion.
-
-## A concrete case
-
-In the library, musicnet-000315 contains tempo changes useful for separating scored timing from link latency: read note positions against the tempo curve to see which irregularities belong to the performance. groove-000693 offers off-grid drum phrasing as a groove reference, not a jitter measurement; using it to prove device drift fails. pdmx-000799 is another note-and-tempo timing reference, not evidence of real-time drift. All three show that library files are static records, not live link measurements. Verify figures by parsing; these entries only model the distinction between expression and defect.
 
 ## Failure cases and checks
 
@@ -150,11 +135,11 @@ Work by symptom: decide offset or spread first, then choose compensation or a sm
 | Written irregularity called a fault | Performance timing | Tempo changes present | Separate expression from link |
 | Still loose after compensation | Jitter treated as latency | Was compensation applied only to offset | Undo over-compensation and measure spread |
 
-## Exercises and acceptance: how to hear it and where it goes wrong
+### Exercises and acceptance: how to hear it and where it goes wrong
 
 Start with measurement: build one loopback, record send, receive and audio-output instants, repeat, then say whether the offsets cluster or scatter. Next, listening: prepare three versions of one drum passage — as-is, fixed offset, random spread — and identify each blind. Acceptance is concrete: you can explain DIN serial rate against a three-byte message, say why direct monitoring does not reach software sources, and state that a timestamp is not a sample position. The places to go wrong are compensating jitter as latency, reading expression as a fault, and treating a compensated timeline as real listening. Get those three right and this entry is learned.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:latency]], [[glossary:midi-protocol]], [[glossary:latency-compensation]], [[instrument:software-synth]].
 :::

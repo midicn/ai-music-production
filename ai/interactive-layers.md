@@ -16,13 +16,14 @@ instances: []
 sources:
   - https://www.fmod.com/docs/2.04/studio/authoring-events.html
   - https://www.fmod.com/docs/2.04/studio/glossary.html
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页讨论交互层与过渡条件，需要对照引擎事件文档并测试实际多层音频资产；单个曲库 MIDI 不含独立层开关，不能证明运行时分层与切换，因此用可核查的资产规格、操作步骤与自绘图说明，不以曲目试听或合成音作证据。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -32,15 +33,11 @@ source_level: B
 
 生成工具默认给的是成品混音，拆层往往比重新做还慢。更麻烦的是，成品混音里各声部已经被压在一起，单独取出一层会留下空洞或串音。判断资产是否可用，不能靠「混起来好听」，要靠每层单独听是否成立、叠起来是否打架。
 
-## 读者前提与学习目标
-
-前提：你能导出多个立体声分轨，统一采样率与位深，并能在引擎里开关这些层。学完后你应能做到四件事：按功能而非乐器分层；为每层写清起点、长度、循环点与电平；按命名规范交付；把失败归到层内容、电平、循环点或命名中的一类。
-
 ## 它怎么运转
 
 引擎混音和 DAW 混音不一样，它按状态在运行时开关，没有人在旁边推推子。所以每一层必须能单独听而不空，合起来又不打架。层与层之间的电平差要预先设计，否则战斗层一开就盖住对白。循环点、静音段、尾音都要在文件里说清楚，不能靠猜。分层的单位是功能而不是乐器，一把大提琴可能同时属于低频层和旋律层。
 
-## 可执行步骤
+## 上手操作
 
 1. 按功能分层：低频、和声、旋律、打击、氛围，每层一个立体声文件。
 2. 统一采样率与位深，所有层从同一小节开始，长度取整小节。
@@ -59,21 +56,7 @@ source_level: B
 
 这张时间线的方法同样适用于分层资产：起点、切点与响度目标都要按具体投放规格写明并验收，而不是凭混音时的听感。层的数量控制在五六层以内，再多引擎和人都管不过来。
 
-## 具体案例：五层循环资产
-
-一个 120 BPM、八小节、16 秒的潜行场景，交付五层。每层起点为第 1 小节，长度 16 秒，命名含项目、状态、层名、BPM、调性与版本。清单如下，数值为教学示例，实际按项目规格定。
-
-| 层 | 内容 | 电平目标 | 单独听 | 叠加听 |
-|---|---|---|---|---|
-| 低频 | 贝斯与低鼓 | -18 LUFS | 成立，不空 | 不盖对白 |
-| 和声 | 垫子与持续音 | -22 LUFS | 成立 | 与旋律不冲突 |
-| 旋律 | 主题动机 | -20 LUFS | 成立 | 主听层 |
-| 打击 | 节奏型，可开关 | -21 LUFS | 成立 | 战斗时加入 |
-| 氛围 | 噪声与质感 | -26 LUFS | 成立 | 铺底不抢 |
-
-工具能力按三类记录：官方声明取自引擎文档，编辑实测取自本机按本页步骤导出的资产，编辑推断仅作流程建议；版本、价格、许可与隐私条款按 2026-11-28 核对，不写永久承诺。交付包格式见[交付清单](../delivery-manifest-template/)。
-
-## 失败案例与排查
+## 常见故障定位
 
 - 战斗层一开就盖住对白：层间电平差没预先设计，重新设定并复听。
 - 单独听某层是空的：层内串音或缺失声部，回到源头重做该层。
@@ -81,10 +64,6 @@ source_level: B
 - 层叠起来打架：多个层抢同一频段，按功能重新分配。
 - 引擎里找不到对应层：命名缺项目、状态或版本，按规范重命名。
 - 层数太多管不过来：合并功能相近的层，控制在五六层以内。
-
-## 练习与验收标准
-
-做一个八小节、四到六层的循环场景，按上面八步导出并交付说明，附单独听与叠加听各一份记录。验收标准是：按功能分层；各层采样率、位深、起点与长度一致；循环点与尾音写明；层间电平差有记录；命名含项目、状态、层名、BPM、调性与版本；每层单独听成立且叠加不打架；失败能归到层内容、电平、循环点或命名中的一类。做到这些，交付的才是引擎能用的资产，而不是一首好听却拆不开的混音。
 
 ## 相关条目
 
@@ -98,15 +77,11 @@ Hand a game team a finished mix and they cannot use it. The engine needs to add 
 
 Generation tools deliver a finished mix, and separating it afterwards often takes longer than rebuilding it. Worse, the parts in a finished mix are already glued together, so pulling out one layer leaves holes or bleed. An asset cannot be judged by how good it sounds when summed; it has to stand alone and still fit when stacked.
 
-## Prerequisites and learning goals
-
-You need to export several stereo stems with matching sample rate and bit depth, and an engine that can switch them on and off. By the end you should be able to split by function rather than instrument; state the start, length, loop point and level of every layer; deliver with consistent names; and classify a failure as a layer-content, level, loop-point or naming problem.
-
 ## How it runs
 
 Engine mixing differs from DAW mixing. It switches stems on and off at runtime with nobody riding a fader, so every layer must sound complete on its own and still fit when stacked. Level differences between layers have to be designed in advance, or the combat layer buries dialogue the moment it starts. Loop points, silence and tails must be stated in the file rather than guessed. Layers are divided by function, not by instrument; a single cello may belong to both the low layer and the melody layer.
 
-## Executable steps
+## Walkthrough
 
 1. Split by function: low end, harmony, melody, percussion, atmosphere, one stereo file each.
 2. Match sample rate and bit depth; start every layer at the same bar and keep lengths to whole bars.
@@ -139,7 +114,7 @@ A stealth scene at 120 BPM runs eight bars or sixteen seconds and ships in five 
 
 Record tool capability in three categories: official statements come from engine documentation, editorial tests come from assets exported by the steps on this machine, and editorial inferences are workflow suggestions only. Versions, prices, licences and privacy terms were checked on 2026-11-28; no permanent claim is made. See the [delivery manifest](../delivery-manifest-template/) for package format.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - The combat layer buries dialogue: level differences were not designed in; reset them and listen again.
 - A layer sounds empty alone: bleed or a missing part; take that layer back to the source.
@@ -148,11 +123,7 @@ Record tool capability in three categories: official statements come from engine
 - The engine cannot find a layer: the name lacks project, state or version; rename to the convention.
 - Too many layers to manage: merge similar functions and stay within five or six.
 
-## Exercise and acceptance criteria
-
-Build an eight-bar, four-to-six-layer loop, export it through the eight steps with a mapping note, and attach one solo-listening record and one stacked-listening record. Pass when layers are split by function; sample rate, bit depth, start and length match across layers; loop points and tails are stated; level differences are recorded; names carry project, state, layer, BPM, key and version; every layer stands alone and fits when stacked; and each failure is classified as layer content, level, loop point or naming. Then you have delivered something the engine can actually use, not a nice mix that cannot be taken apart.
-
-## Related entries
+### Related entries
 
 See also: [[glossary:stems]], [[glossary:daw]].
 :::

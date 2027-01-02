@@ -16,13 +16,14 @@ sources:
   - https://www.ableton.com/en/manual/managing-files-and-sets/
   - https://ffmpeg.org/ffprobe.html
   - https://tech.ebu.ch/publications/r128
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页说明实际制作流程与文件核验方法，工作表示例为虚拟教学项目；须以工具说明和自己的输出文件核对，普通 MIDI 或合成试听不能证明生成服务的效果。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -31,10 +32,6 @@ source_level: B
 ## 问题：交付的是文件，不是临时链接
 
 先与接收方约定文件类型、声道、采样率、位深、时长范围和命名。响度要求按用途确认，广播建议值不能直接套在所有平台。原生 MIDI、分轨或工程文件只有在实际可提供时才列为交付物；缺项要写明，不要用一个空文件夹暗示已经交付。
-
-## 读者前提与学习目标
-
-前提：你能导出音频文件并查看文件规格，也能把交付包复制到新位置。学完后你应能做到四件事：写出一张逐文件清单；记录起点、时长与技术规格；在新位置复开并核对依赖；区分传输完整性、音乐质量与权利状态三种结论。
 
 ## 清单要写什么
 
@@ -48,7 +45,7 @@ source_level: B
 
 校验值可帮助确认传输完整性，但校验值相同不能证明音乐质量或使用权利。清单只记录事实，不构成法律保证；权利项另按[AI 合同清单](../contract-checklist/)核对。
 
-## 可执行步骤：生成清单并复开
+## 上手操作
 
 1. 与接收方确认文件类型、声道、采样率、位深、时长范围与命名。
 2. 导出约定版本，把中间文件另存，不混进交付目录。
@@ -65,30 +62,7 @@ source_level: B
 {"src":"assets/images/delivery-qc-flow.svg","alt":"交付流程从导出、命名、清单、复听到归档，下方列出缺分轨、命名含糊、无许可记录与复听不通过四类退回条件。","alt_en":"Delivery flows from export and naming through manifest, review and archive, with four return conditions listed.","caption":"自绘示意图：交付不是把文件发出去，而是让对方能复现。","caption_en":"Original diagram: delivery means reproducibility, not just sending files.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例：一份 v05 交付清单
-
-下表是虚拟教学项目，文件并未由本站生成；数值为示例，需按自己的输出文件核对。
-
-| 文件 | 内容与版本 | 起点、时长 | 技术规格 | 状态 |
-|---|---|---|---|---|
-| cue_v05_mix.wav | 确认版立体声混音 | 与画面标记对应，0:30，保留尾音 | 48 kHz / 24 bit / -18 LUFS 实测 | 已打开试听 |
-| cue_v05_stems/ | 4 条实际可用分轨 | 共同起点 | 分别记录声道与格式 | 已检查齐全 |
-| notes.txt | 修改记录、素材来源、缺失项 | 对应 v05 | 可读文本 | 接收方可读 |
-| file-list.txt | 本清单与校验值 | 对应 v05 | 文本 + 校验值 | 待复开 |
-
-推荐目录只保留本次约定的交付版本：
-
-```
-project_delivery/
-  mix/
-  stems/
-  notes.txt
-  file-list.txt
-```
-
-四行里最后一行状态是「待复开」，所以要完成第 7、8 步后才能发出。复听不通过或依赖缺失时按退回条件处理；引擎侧的规格核对见[交付到引擎](../delivering-to-engine/)。
-
-## 失败案例与排查
+## 常见故障定位
 
 - 只给临时链接：交付实际文件与清单，链接会过期。
 - 清单只写「最终版」：改为版本号、内容与修改记录。
@@ -97,10 +71,6 @@ project_delivery/
 - 把校验值当质量证明：说明它只覆盖传输完整性，与质量和权利无关。
 - 工程在新机器打不开：收集外部采样并记录插件版本，再复开一次。
 - 试听文件被当母版：把已确认规格与最终版本一同归档，避免下次改错起点。
-
-## 练习与验收标准
-
-为一个虚拟的 30 秒片段做一份交付清单，至少四行，再复制到新位置复开。验收标准是：每行都有文件名、版本、内容、起点、时长、技术规格与状态；规格为实测而非照抄；已知缺失明确写出；校验值的用途被限定为传输完整性；新位置复开过全部文件；工程依赖已检查；状态不写笼统的「完成」，而是可核对的结论。做到这些，接收方才能照着清单复现你的交付。
 :::
 
 ::: en
@@ -109,10 +79,6 @@ Delivery means reproducibility, not just sending files. This page gives a fillab
 ## The problem: files, not temporary links
 
 Agree file type, channels, sample rate, bit depth, duration range and naming with the recipient. Confirm loudness for the intended use; a broadcast recommendation is not a universal platform target. List native MIDI, stems or projects only when they are actually available, and state missing material explicitly rather than letting an empty folder imply delivery.
-
-## Prerequisites and learning goals
-
-You need exported audio, a way to inspect file specifications and a fresh location for a copy of the package. By the end you should be able to write a per-file manifest; record start, duration and technical specifications; reopen and check dependencies in a fresh location; and separate transfer integrity from musical quality and rights status.
 
 ## What the manifest records
 
@@ -126,7 +92,7 @@ You need exported audio, a way to inspect file specifications and a fresh locati
 
 A checksum helps confirm transfer integrity, but a matching checksum does not establish musical quality or rights. A manifest records facts and is not a legal guarantee; check rights items separately through the [AI Contract Checklist](../contract-checklist/).
 
-## Executable steps: write the manifest and reopen
+## Walkthrough
 
 1. Confirm file types, channels, sample rate, bit depth, duration range and naming with the recipient.
 2. Export the agreed versions and store intermediate work outside the delivery folder.
@@ -166,7 +132,7 @@ project_delivery/
 
 Three rows are ready and the last is pending, so steps 7 and 8 must be completed before sending. A failed review or missing dependency triggers a return; see [Delivering to the Engine](../delivering-to-engine/) for engine-side specification checks.
 
-## Failure cases and troubleshooting
+### Troubleshooting
 
 - Only a temporary link: deliver actual files with a manifest, since links expire.
 - Manifest saying only "final": add version, contents and revision notes.
@@ -175,8 +141,4 @@ Three rows are ready and the last is pending, so steps 7 and 8 must be completed
 - A checksum treated as proof of quality: state that it covers transfer integrity only, not quality or rights.
 - Project will not open elsewhere: collect external samples, note plug-in versions and reopen once more.
 - A listening copy used as the master: archive the approved specification with the final version so the next revision starts correctly.
-
-## Exercise and acceptance criteria
-
-Build a manifest of at least four rows for a fictional thirty-second cue, then copy the package to a fresh location and reopen it. Pass when every row has a file name, version, contents, start, duration, technical specification and state; specifications were measured rather than copied; missing material is explicit; checksums are limited to transfer integrity; all files were reopened from a new location; project dependencies were checked; and states are verifiable rather than a blanket "done". Then the recipient can reproduce your delivery from the list.
 :::

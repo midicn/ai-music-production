@@ -15,15 +15,15 @@ links: []
 sources:
   - https://ai.midicn.com/iterative-refinement/
   - https://ai.midicn.com/prompt-debugging/
-updated: "2026-12-12"
+updated: 2027-01-02
 reviewed_on: 2026-12-12
 next_review: 2027-06-10
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 前两课你学会了写提示、用参考。这一课学**怎么改**——生成第一版往往不够好，关键是能不能系统地改到好。核心观念：**一次生成靠运气，迭代靠方法；每次只改一个变量，并保留上一版。**
 
 ## 这节课你将学到
@@ -96,12 +96,9 @@ source_level: B
 ## 课程导航
 
 [← 上一课：第 6 课 · 风格、配器与参考](../course-l06-reference-division/) · [📋 课程目录](../course-index/) · [下一课：第 8 课 · 结构控制：分段生成与曲式 →](../course-l08-structure-control/)
-
-
 :::
 
 ::: en
-
 The last two lessons taught you to write prompts and use references. This one teaches **how to revise** — the first generation is often not good enough; what matters is whether you can systematically improve it. The core idea: **one generation relies on luck, iteration relies on method; change one variable at a time and keep the previous version.**
 
 ## What you will learn in this lesson
@@ -174,6 +171,4 @@ You pass if you can do three things: ① state the order of the four iteration s
 ## Course navigation
 
 [← Previous: Lesson 6 · Style, Instrumentation and Reference](../course-l06-reference-division/) · [📋 Catalogue](../course-index/) · [Next: Lesson 8 · Structure Control: Segmented Generation and Form →](../course-l08-structure-control/)
-
-
 :::

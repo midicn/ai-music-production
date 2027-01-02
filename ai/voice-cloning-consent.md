@@ -16,21 +16,18 @@ instances: []
 sources:
   - https://elevenlabs.io/use-policy
   - https://www.copyright.gov
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "克隆同意涉及主体身份、授权范围、样本来源与撤回机制，只能靠可核验的条款和记录判断；听到相似声音既不能证明本人同意，也不能证明授权覆盖发行，故用可查资料与步骤说明。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 这一页写给准备把某人的声音用于发行、广告或平台的制作者。读完你应能把同意写成一份可查的记录，分清平台许可、录音版权与声音人格三件事，并在缺少任一环节时停下。本页依据的条款按 2026-11-28 核对，且只提供核验流程，不构成法律保证。
-
-## 读者前提与学习目标
-
-前提：你知道克隆一小段声音在技术上可行，也接触过平台的使用条款。目标有三个：分清官方条款、编辑实测与编辑推断；按清单逐项记录用途、范围、期限与撤回；识别四类应当阻断的情形。声音与肖像的延伸问题见[声音与形象权](../voice-and-likeness-rights/)，训练数据来源见[训练数据与同意](../training-data-and-consent/)。
 
 ## 一张图看懂声音授权链
 
@@ -70,16 +67,12 @@ source_level: B
 
 四类阻断条件分别是主体不明、来源不清、超范围与无法撤回。任一项成立就暂停发布，回到对应的环节补材料。清单只帮助发现问题，不提供法律结论。
 
-## 失败案例与排查
+## 常见故障定位
 
 - 把口头答应当成同意：分成、下架或平台申诉时拿不出证据。排查时改用双方都看得懂的书面记录，并保留签署版本。
 - 只买了录音就拿来克隆：录音版权与声音人格是两件事。排查时按[声音与形象权](../voice-and-likeness-rights/)把模仿许可单独列出来核实。
 - 训练样本里混了别人的录音：同意书补不上这个洞。排查时按[训练数据与同意](../training-data-and-consent/)逐条追溯来源，来源不清就阻断。
 - 撤回后物料仍在传播：没有写下架时限和已发物料处理方式。排查时补撤回条款，并在[署名与披露](../attribution-and-disclosure/)里同步标注。
-
-## 练习与验收标准
-
-练习：为一个三十秒广告里的合成人声写一页同意记录，覆盖主体、用途、范围、期限、撤回与标注六项，并列出四类阻断条件的自查结果。交付同意记录、样本来源表和一页标注方案。验收标准是：每一项都有证据或明确写未知；主体身份与签字日期可查；用途之外没有推定授权；撤回路径含下架时限；平台许可没有被写成著作权或不侵权保证。做到这些，你得到的是一份可复核的流程记录，而不是一句听起来安心的承诺。
 
 ## 相关条目
 
@@ -88,10 +81,6 @@ source_level: B
 
 ::: en
 This page is for producers about to use someone's voice in a release, an advertisement or on a platform. By the end you can write consent as a checkable record, separate platform permission, recording copyright and voice personality, and stop when any link is missing. The terms relied on here were checked on 2026-11-28; this page offers a verification process, not legal advice.
-
-## Prerequisites and learning goals
-
-Prerequisites: you know that cloning a short voice sample is technically feasible and have seen a platform's use policy. Goals: separate official terms, editor tests and editor inferences; record purpose, scope, term and withdrawal item by item; recognise four conditions that should block release. For the wider likeness question see [Voice and likeness rights](../voice-and-likeness-rights/), and for training provenance see [Training data and consent](../training-data-and-consent/).
 
 ## One diagram: the voice consent chain
 
@@ -131,16 +120,12 @@ Platform permission is not copyright ownership and is not proof of non-infringem
 
 The four blocking conditions are an unclear subject, unclear provenance, use beyond scope and no way to withdraw. If any holds, pause release and return to that link for evidence. The checklist surfaces problems; it does not produce a legal conclusion.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - A verbal yes treated as consent: nothing to show in a royalty dispute, takedown or appeal. Use a written record in a language both sides read and keep the signed version.
 - Buying a recording then cloning it: recording copyright and voice personality are separate. Use [Voice and likeness rights](../voice-and-likeness-rights/) to list imitation permission as its own item.
 - Another person's recording in the training set: a consent form cannot repair that. Trace every source with [Training data and consent](../training-data-and-consent/) and block anything unclear.
 - Material keeps circulating after withdrawal: no takedown deadline or handling rule for distributed work. Add a withdrawal clause and sync labelling through [Attribution and disclosure](../attribution-and-disclosure/).
-
-## Exercise and acceptance criteria
-
-Exercise: write a one-page consent record for a synthetic vocal in a thirty-second advertisement, covering subject, use, scope, term, withdrawal and labelling, plus a self-check of the four blockers. Submit the consent record, a sample-provenance table and a one-page labelling plan. Pass when every item has evidence or is explicitly marked unknown, the signer and date are traceable, nothing beyond the stated use is presumed authorised, the withdrawal route includes a takedown deadline, and platform permission is never written as copyright ownership or non-infringement. You then hold a reviewable process record, not a reassuring promise.
 
 ## Related entries
 

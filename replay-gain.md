@@ -21,18 +21,15 @@ instances:
 sources:
   - ReplayGain 的测量与标签机制（公开规范与播放器文档）。
   - EBU R128 响度测量的通识，参考公开标准资料。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能在一个支持回放增益的播放器里打开或关闭它，也听得出随机播放时两首曲子之间明显的音量落差。不需要先学响度测量标准，但要知道"文件数据"与"回放时施加的增益"是两件事。读完你应该能说明：为什么回放增益不改音频数据却能抹平落差；单曲模式与专辑模式分别该在什么时候用；以及在饱满的管风琴圣诗与安静的鲁特琴独奏之间，靠什么对照判断增益是否合适、弱奏细节是否还在、峰值是否被限幅压平。
-
 ## 问题
 
 不同录音的电平差得很远，随机播放时一首震耳、下一首几乎听不见。回放增益按测量值写一个增益标签，播放时自动把电平拉齐。
@@ -71,7 +68,7 @@ source_level: B
 {"src":"assets/images/prod-replay-gain.svg","alt":"回放增益的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for ReplayGain: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 在播放器里确认回放增益可用，并准备一饱满一安静两首曲目作对照素材。
 2. 先关闭回放增益，连续播放两首，记下音量落差的主观幅度。
@@ -80,15 +77,7 @@ source_level: B
 5. 换成整张专辑，改用专辑模式，确认强奏与弱奏的相对关系仍然保留。
 6. 若改过文件或标签，重新扫描一次，并确认播放器读取的是更新后的增益值。
 
-## 具体案例
-
-场景一：随机播放时管风琴圣诗之后接鲁特琴独奏，落差很大。可核查的做法是开启单曲模式回放增益，匹配听音条件后再播一次，比较落差是否缩小。判断依据是这次对照，而不是标签上的数值。
-
-场景二：开启增益后弱奏细节不见了。先检查限幅设置是否过强，再换一首素材复核；每次只改一项，否则无法区分是增益还是限幅造成的。
-
-场景三：整张专辑聆听时强奏与弱奏变得一样响。改用专辑模式重新扫描，确认专辑内部的强弱关系是否恢复；若仍不对，检查播放器是否误用了单曲模式。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -100,23 +89,12 @@ source_level: B
 
 排查顺序建议为：先确认功能开启与标签存在，再确认模式选择，然后确认限幅设置，最后才讨论数值是否合适。标签没被读取时，任何关于增益效果的判断都不成立。
 
-## 练习与验收标准
-
-练习一：在一饱满一安静两首曲目上做开启与关闭回放增益的对照。验收标准是你能说明落差如何变化、弱奏细节是否保留，并指出判断来自哪一次对照。
-
-练习二：同一批曲目分别用单曲模式与专辑模式播放。验收标准是你能说出单曲模式抹平曲目间落差、专辑模式保留曲内关系，而不是把两者都说成"让声音一样响"。
-
-练习三：改过标签后重新扫描，再复核落差。验收标准是你能说明扫描前后的差别来自标签更新，而不是素材本身变化。
-
-完成这三步后，面对播放列表你应该先确认模式与标签，再判断落差。如果第一反应是"开了就都一样响"，回到排查表从功能开启重新走一遍。
-
 ## 相关条目
 
 进一步对照：[[glossary:loudness-normalization]]、[[glossary:lufs]]、[[glossary:loudness-war]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-replay-gain-en.svg","alt":"回放增益的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for ReplayGain: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -168,14 +146,6 @@ ReplayGain does not rewrite audio data, only tags; turn them off and the file pl
 5. Switch to a whole album, use album mode, and confirm the loud-soft relationship inside it is preserved.
 6. If you edited tags or files, rescan once and confirm the player reads the updated gain.
 
-## A concrete case
-
-Case one: an organ hymn followed by a lute solo jumps in shuffle. A checkable approach is to enable ReplayGain in track mode, play them again under the same conditions and see whether the jump narrows. The evidence is that comparison, not the number on the tag.
-
-Case two: quiet detail disappears after enabling gain. Check whether limiting is too strong first, then verify on a second track; change one thing at a time or you cannot tell gain from limiting.
-
-Case three: loud and soft movements sound equally loud in an album. Rescan in album mode and see whether the internal relationship returns; if not, check whether the player is mistakenly using track mode.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -188,7 +158,7 @@ Case three: loud and soft movements sound equally loud in an album. Rescan in al
 
 Check that the feature is on and tags exist first, then mode, then limiting, and only then whether the number fits. If tags are not being read, no conclusion about the gain holds.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: compare one full and one quiet track with gain on and off. You pass when you can say how the jump changes, whether quiet detail survives, and name the comparison behind the judgement.
 
@@ -198,7 +168,7 @@ Exercise three: rescan after editing a tag and recheck the jump. You pass when y
 
 With these done, a playlist should first prompt a check of mode and tags, then a judgement of the jump. If your first move is "on means equally loud", go back to the check table and start from whether the feature is enabled.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:loudness-normalization]], [[glossary:lufs]], [[glossary:loudness-war]].
 :::

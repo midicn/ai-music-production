@@ -30,11 +30,12 @@ instances:
 sources:
   - Antares 官方产品页的实时修音、共振峰与音阶说明，参考公开资料。
   - 音高检测与共振峰补偿的常见做法；人声制作惯例是主要依据。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -46,10 +47,6 @@ source_level: B
 - 给说唱与念白做音高轮廓的微调，不改节奏。
 - 单独移动共振峰，改变声音的粗细而不改音高。
 - 用 MIDI 控制目标音高，做和声或机器人式的跟唱。
-
-## 读者前提与学习目标
-
-开始前只需要分清两件事：修正速度决定音高多快到位，音阶决定哪些音算对。两者配合不好，修出来的声音比跑音更明显。本节提到的速度、音阶与延迟数字都是起点和示例，用来建立尺度感，不是固定设置。读完应做到四件事：说清慢速与快速各自保留或抹掉什么；按段落设置音阶并处理转调；在共振峰与齿音上做后续修正；把现场监听的延迟算进总延迟。你不需要先学完声学，只要知道一段人声通常是单声部、颤音和滑音都带着信息就够。
 
 ## 它怎么工作
 
@@ -68,7 +65,7 @@ source_level: B
 {"src":"assets/images/prod-autotune.svg","alt":"Auto-Tune（音高修正）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Auto-Tune (Pitch Correction): 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先确认素材是单声部，把强伴奏或其他人声去掉，只听要修的这一条。
 2. 设定音阶；不确定时由工具分析，再人工核对转调处是否需要分段。
@@ -83,11 +80,7 @@ source_level: B
 
 Melodyne 更适合逐音精细编辑与多声部素材；Waves Tune Real-Time 偏现场；Graillon 有免费档可先试。它常与去齿音、压缩串联：先修音高，再管动态与齿音。需要改时值就不要用它，换能编辑音符的工具。
 
-## 具体案例
-
-用本页四首实例做一次可核查的分段对照：mutopia-000795 是福雷《梦后》，长句与颤音都明显，修正速度稍快就会听出机械感；mutopia-000929 是格里格《我爱你》，短句换气多、音高起点清楚，适合看逐句修正；mutopia-000546 是勃拉姆斯《萨福颂》，半音进行多，音阶设错会把经过音拉走；mutopia-000522 是贝多芬《欢乐颂》的声乐版本，旋律朴素，跑音位置容易定位。可核查的动作是：先在最后一首上定位跑音，再到第二首上练逐句分段，最后用前两首检查颤音与经过音。四首都列在本页实例里，可以在库中回听核查；这里不给定任何音高测量数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -106,23 +99,12 @@ Melodyne 更适合逐音精细编辑与多声部素材；Waves Tune Real-Time �
 ```audiolab
 {"type":"instrument","gm":"Voice Oohs","synth":"vocal","phrase":["G3","A3","B3","D4","B3","A3","G3"],"label":"一条待修的声乐线","label_en":"A vocal line to tune","hint":"先听每个音的起音，再想慢速修音会留下多少滑音","hint_en":"Hear the onset of each note first, then imagine how much glide a slow retune leaves behind"}
 ```
-## 练习与验收标准
-
-练习一：在 mutopia-000522 上定位跑音，写出你设的音阶与速度起点。验收标准是能说清为什么先把音阶设对再谈速度。
-
-练习二：用 mutopia-000929 做逐句分段，记录换气处如何处理。验收标准是能指出接缝处没有留下不自然的滑音。
-
-练习三：在 mutopia-000795 上比较快与慢两种修正速度，写出颤音的变化。验收标准是能用颤音是否被保留作判断，而不是只写速度数值。
-
-练习四：用 mutopia-000546 检查经过音，再做一次去齿音复核。验收标准是能说明音阶设错与齿音比例变化是两类不同问题。
-
 ## 相关条目
 
 进一步对照：[[glossary:pitch]]、[[instrument:popular-voice]]、[[instrument:voice]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-autotune-en.svg","alt":"Auto-Tune（音高修正）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Auto-Tune (Pitch Correction): 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -135,10 +117,6 @@ Melodyne 更适合逐音精细编辑与多声部素材；Waves Tune Real-Time �
 - Nudge the pitch contour of a rap or spoken phrase without touching its timing.
 - Shift formants alone to make a voice thicker or thinner without changing pitch.
 - Drive target pitches from MIDI for harmonies or a robotic follow.
-
-## Prerequisites and learning goals
-
-Before starting, separate two things: retune speed decides how fast pitch arrives, and the scale decides which notes count as correct. A bad pairing is more obvious than the original tuning error. The speed, scale and latency values here are starting points and examples for scale, not fixed settings. By the end you should be able to do four things: say what slow and fast settings keep or erase; set the scale by section and handle modulations; fix formants and sibilance after tuning; and count live monitoring latency into the total. You do not need acoustics first — knowing that a vocal is usually monophonic and that vibrato and glides carry information is enough.
 
 ## How it works
 
@@ -153,7 +131,7 @@ The plugin detects the incoming fundamental, compares it with the chosen scale, 
 - Real-time mode adds latency, and live monitoring must count it in or the singer feels dragged.
 - Authorisation depends on an iLok account and activation, so migrate it before changing machines or collaborating.
 
-## Executable steps
+## Walkthrough
 
 1. Confirm the material is monophonic: remove strong backing and other voices, then listen to the line alone.
 2. Set the scale; analyse it with a tool if unsure, then check by hand whether modulations need separate sections.
@@ -168,11 +146,7 @@ The plugin detects the incoming fundamental, compares it with the chosen scale, 
 
 Melodyne suits detailed note-by-note work and polyphonic material. Waves Tune Real-Time leans toward live use. Graillon has a free tier for trying the approach. Auto-Tune usually runs before de-essing and compression: fix pitch, then manage dynamics and sibilance. If timing needs changing, this is the wrong tool; use one that edits notes.
 
-## A concrete case
-
-Use the four instances for a verifiable section-by-section comparison: mutopia-000795, Fauré's after a dream, has long lines and clear vibrato, so too fast a retune becomes mechanical; mutopia-000929, Grieg's I love thee, has many short breaths and clear pitch starts, ideal for phrase-by-phrase work; mutopia-000546, Brahms's Sapphic Ode, has many chromatic notes, so a wrong scale pulls passing tones away; mutopia-000522, a vocal version of Beethoven's Ode to Joy, has a plain melody where tuning errors are easy to locate. The verifiable action is to locate errors first on the last one, practise sectioning on the second, then check vibrato and passing tones on the first two. All four are listed in this page's instances and can be re-listened to in the library; no pitch measurement figures are given.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -201,7 +175,7 @@ Exercise three: compare fast and slow retune on mutopia-000795 and write down th
 
 Exercise four: check passing tones on mutopia-000546 and then re-check sibilance. The acceptance criterion is telling a wrong scale apart from a changed sibilance balance.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:pitch]], [[instrument:popular-voice]], [[instrument:voice]].
 :::

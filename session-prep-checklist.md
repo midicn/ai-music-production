@@ -21,18 +21,15 @@ instances:
 sources:
   - Huber and Runstein, Modern Recording Techniques, session preparation chapters
   - AES Convention paper on studio documentation and session planning
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能列出一场录音需要的话筒、线材与耳机返送，也知道工程文件与音频文件通常放在同一个项目目录里。不需要先录过大编制，但要先接受一个前提：录音当天最贵的不是设备，是所有人的时间。读完你应该能说明清单为什么从作品本身开始、输入表要写哪些字段、自由速度段落要事先约定什么、以及保存关闭重开测试在检查什么。你还要能用三十秒试音核查整条信号链，并知道这里的节拍演示只提供速度与引入方式的参照，不能代替与演奏者的当面确认。
-
 ## 问题
 
 录音当天最贵的不是设备，是所有人的时间。准备清单的作用，是把可以提前决定的事全部提前，让到场的人只做演奏。
@@ -75,7 +72,7 @@ source_level: B
 {"src":"assets/images/prod-session-prep-checklist.svg","alt":"录音前准备的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Session Prep Checklist: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先定作品层面的事项：调性、速度、编制、自由速度段落与总长度。
 2. 建立输入表，逐项写清通道号、乐器或人名、话筒、幻象供电、轨名与返送去向。
@@ -84,15 +81,7 @@ source_level: B
 5. 开录前录三十秒试音，按底噪、串音相位、返送的顺序回听并修正问题。
 6. 确认每一项之后再请演奏者进入，把正式录音时间留给演奏。
 
-## 具体案例
-
-场景一：人声与钢琴的编制。先定调性与速度，再决定人声话筒与钢琴话筒数量、各自通道与返送；自由段落约定由钢琴给出进入口令，不在现场临时商量。
-
-场景二：打击乐录音。先定节拍与引入方式，再安排话筒摆位与返送；打击动态大，试音时要专门听有没有削波与串音。
-
-场景三：独奏吉他录音。先确认定弦与座位，再决定话筒距离与返送音量；试音时听指板噪声与低频共振，确认后才开始正式录音。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 录音当天的问题 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -105,23 +94,12 @@ source_level: B
 
 排查顺序是：先确认作品层面的决定，再看输入表与返送，然后做保存重开测试，最后才听试音。决定层面的遗漏会让后面所有设备调整都白费，必须先解决。
 
-## 练习与验收标准
-
-练习一：为一场人声与钢琴录音写出作品层面的决定清单。验收标准是调性、速度、编制与自由段落都写明，而不是只列设备。
-
-练习二：填一张输入表，逐项写清通道号、人名、话筒、幻象供电、轨名与返送。验收标准是接手的人不用提问就能按表接线。
-
-练习三：建一个工程并做保存、关闭、重新打开测试，再录三十秒试音。验收标准是重开后素材齐全、试音中未发现哼声串音且返送清楚。
-
-完成这三步后，面对一场录音你应该先定作品层面的决定，再填输入表，最后试音确认。如果第一反应是先挑话筒，回到排查表从作品决定那一行重新开始。
-
 ## 相关条目
 
 进一步对照：[[glossary:metronome-mark]]、[[glossary:tempo]]、[[instrument:voice]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-session-prep-checklist-en.svg","alt":"录音前准备的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Session Prep Checklist: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -177,14 +155,6 @@ Treating a checklist as a beginner tool assumes experience can replace written r
 5. Record thirty seconds and listen in order for hum, bleed, phase and cue clarity, fixing what you find.
 6. Invite performers in only after every item passes, keeping the paid time for playing.
 
-## A concrete case
-
-Case one: a voice-and-piano setup. Decide key and tempo first, then the vocal and piano microphones, their channels and monitoring; agree that the piano gives the cue for free passages instead of deciding on the floor.
-
-Case two: a percussion session. Fix tempo and count-in first, then arrange mic placement and monitoring; because percussion is dynamic, listen specifically for clipping and bleed during the sound check.
-
-Case three: a solo guitar session. Confirm tuning and seating first, then microphone distance and cue level; listen for fret noise and low-frequency resonance in the check before recording.
-
 ## Failure cases and checks
 
 | Problem on the day | Check first | Common cause | Verifiable fix |
@@ -198,7 +168,7 @@ Case three: a solo guitar session. Confirm tuning and seating first, then microp
 
 Check work-level decisions first, then the input sheet and monitoring, then the save-and-reopen test, and only then the sound check. Missing decisions at the top make every later equipment adjustment wasted effort.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: write the work-level decision list for a voice-and-piano session. You pass when key, tempo, parts and free passages are all stated rather than only a gear list.
 
@@ -208,7 +178,7 @@ Exercise three: build a session, run a save-close-reopen test and record thirty 
 
 With these done, a session should first prompt work-level decisions, then the input sheet, and finally the sound check. If your first move is to choose microphones, return to the check table and start at the decisions row.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:metronome-mark]], [[glossary:tempo]], [[instrument:voice]].
 :::

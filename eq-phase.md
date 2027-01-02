@@ -23,21 +23,16 @@ sources:
   - FabFilter, Pro-Q 4 user manual, minimum-phase and linear-phase modes.
   - Robert Bristow-Johnson, Cookbook Formulae for Audio EQ Biquad Filter Coefficients.
   - Zölzer, DAFX.
-updated: 2026-12-18
+updated: 2027-01-02
 order: 440
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你知道 EQ 的幅度曲线长什么样，也能在 DAW 里切换处理器的相位模式、看到它报告的处理延迟。不需要先学复变函数，但要知道相位描述的是同一频率成分在时间上的相对位置，而不是音量。读完你应该能说明最小相位 EQ 为什么必然连带改变相位；能区分线性相位承诺的是频率之间相近的群延迟，而不是全频相位不变；也能在一条多话筒录音上设计旁通、最小相位与线性相位的对照，并正确处理报告的处理延迟。
-
-EQ既改变幅度响应，也可能改变相位响应。影响是否可闻、是否影响多轨求和，取决于滤波器设计、修正幅度、源信号和并行路径，不能由一次低频提升直接推断音头错位。
-
 ## 最小相位为什么必然动相位
 
 常见最小相位EQ的幅度与相位变化相关；线性相位滤波器则让相关频率成分经历近似相同的群延迟，需要相应处理延迟，并可能带来前振铃。线性相位不是全频相位不变，动态EQ也不只有一种相位设计。
@@ -84,7 +79,7 @@ EQ既改变幅度响应，也可能改变相位响应。影响是否可闻、是
 {"src":"assets/images/prod-eq-phase.svg","alt":"均衡与相位的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for EQ and Phase: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 选一条真实多话筒录音或一份测试信号，不要用合成和弦代替。保留原始素材作为旁通参照。
 2. 在处理器里关闭所有EQ，先确认素材本身的对齐情况；如果原本就有问题，先记下来，不要算到后面处理的账上。
@@ -93,13 +88,7 @@ EQ既改变幅度响应，也可能改变相位响应。影响是否可闻、是
 5. 按独听、合听、单声道三种方式分别比较旁通、最小相位与线性相位。每轮只换一个条件，并记下可核查的现象，例如音头是否还能对上、尾音是否变长。
 6. 如果使用了动态EQ，单独记录检测条件和所选相位模式；不同产品实现不同，不能把某一款的行为当成通则。
 
-## 具体案例
-
-场景一：鼓组用近距离话筒与房间话筒同时录制，你在近距轨上做了一处窄幅低频提升，合听时觉得军鼓音头往后退了。可核查的顺序是：先把线性相位的处理延迟对齐；再把近距轨单独听，确认音头本身是否已经变软；最后只把两条轨相位反转其中一条再相加，看求和是否改变。只有对齐之后仍存在、且只在合听时出现的差别，才可能与相位有关。
-
-场景二：一段四重奏的 MIDI 分轨被引到不同总线，其中一路加了EQ。因为 MIDI 本身没有录音相位，不能直接拿来证明EQ改变了到达时间；可核查的做法是把各轨渲染成音频后再做上述对照，或者干脆用测试信号验证处理器的相位行为。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -111,23 +100,12 @@ EQ既改变幅度响应，也可能改变相位响应。影响是否可闻、是
 
 排查顺序建议为：先补偿延迟，再确认独听，然后检查合听与单声道，最后才讨论滤波器设计。跳过前两步，任何相位结论都不可靠。
 
-## 练习与验收标准
-
-练习一：在同一段多话筒录音上做出旁通、最小相位和线性相位三份素材，对齐处理延迟后盲听。验收标准是你能指出哪一份是线性相位，并说明依据来自哪一次对照，而不是来自更早或更软的形容。
-
-练习二：只改一处窄带修正，比较独听与合听的结果。验收标准是你能说清哪个现象只在合听时出现，从而把它归到求和而不是单轨音色。
-
-练习三：在一处陡峭的线性相位修正上检查前振铃是否可闻，再用更缓的修正重做。验收标准是你能说明前振铃是否出现与滤波形状、低频分辨率和素材有关，而不是一概而论。
-
-完成这三步后，面对新的多轨素材你应该先问对齐了没有、独听是否也成立，再讨论相位模式。如果第一反应仍是某一次低频提升让音头错位，回到排查表从处理延迟重新走一遍。
-
 ## 相关条目
 
 进一步对照：[[glossary:eq]]、[[glossary:phase]]、[[glossary:phase-check]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-eq-phase-en.svg","alt":"均衡与相位的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for EQ and Phase: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -174,12 +152,6 @@ Audible linear-phase pre-ringing depends on filter shape, low-frequency resoluti
 
 The most common error is blaming phase for a softened attack. First check whether latency was compensated; then check whether the same change is audible in solo. If it only shows up in the sum, the cause is more likely in summing than in one track's tone. If solo shows it too, the magnitude change alone explains it and there is no need for a phase hypothesis.
 
-## Easy to get wrong
-
-That linear phase means unchanged phase everywhere; that minimum phase always ruins multitrack alignment; that dynamic EQ has one phase design; that earlier is a measurable phase conclusion.
-
-These mistakes share one source: adjectives in place of comparisons. Earlier, softer and tighter are impressions, not measurements. What can be checked is how much a passage actually differs between bypass and processed versions once aligned, and whether that difference is consistent in solo, summed and mono checks.
-
 ## Actionable steps
 
 1. Pick a real multitrack recording or a test signal, not a synthetic chord. Keep the original as the bypass reference.
@@ -188,12 +160,6 @@ These mistakes share one source: adjectives in place of comparisons. Earlier, so
 4. Switch to linear phase with the same correction. Read the reported latency, align that version against bypass on the timeline, then render it.
 5. Compare bypass, minimum and linear in three ways: solo, summed and mono. Change one condition at a time and record checkable observations, such as whether attacks still line up or whether the tail grew.
 6. If using dynamic EQ, log the detection condition and selected phase mode separately. Implementations differ between products, so one product's behaviour is not a general rule.
-
-## A concrete case
-
-Case one: a drum kit recorded with close and room microphones. You make a narrow low-frequency lift on the close track and, in the sum, the snare attack seems to move back. A checkable order: align the reported linear-phase latency; listen to the close track alone to see whether the attack already softened; then invert one of the two tracks and recombine to see whether the sum changes. Only a difference that survives alignment and appears only in the sum can implicate phase.
-
-Case two: a quartet of MIDI parts routed to separate buses, with EQ on one. MIDI has no recorded phase, so it cannot prove that EQ changed arrival time. The checkable route is to render the parts to audio and repeat the comparison above, or use a test signal to examine the processor's phase behaviour directly.
 
 ## Failure cases and checks
 
@@ -217,7 +183,7 @@ Exercise three: on a steep linear-phase correction, check whether pre-ringing is
 
 With these done, a new multitrack should first prompt whether things are aligned and whether solo shows the same effect, before phase mode enters the discussion. If your first thought is still that one bass lift shifted the attack, go back to the check table and start from latency.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:eq]], [[glossary:phase]], [[glossary:phase-check]].
 :::

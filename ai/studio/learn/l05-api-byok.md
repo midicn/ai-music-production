@@ -17,17 +17,17 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/tree/main/music-studio/workbench
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/README.md
-updated: "2026-12-31"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "BYOK 字段、测试连接、上传回填与 Key 存储行为依据 workbench/src/app.js 与 Studio 工作台页面（2026-12-31）；不推广任何特定服务商。"
 reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 没有独显，或者不想在本地维护几十 GB 环境，最直接的路径是 **BYOK（Bring Your Own Key）**：你自己向模型服务商购买额度，把服务端点填进在线工作台，由**你的浏览器直接请求服务商**。midicn 不代收费、不保存你的 Key、不做请求中转。
 
 ```image
@@ -76,11 +76,9 @@ source_level: B
 ## 接下来
 
 看 [第 06 课：对比与母带](../l06-compare-and-master/)，学会判断一个生成的音频到底“过没过门”；或回到 [第 02 课](../l02-first-song-workbench/) 用现成素材练熟三步工作台。
-
 :::
 
 ::: en
-
 With no discrete GPU, or without appetite for maintaining tens of gigabytes of local environment, the direct route is **BYOK (Bring Your Own Key)**: you buy credit from a model provider, enter the endpoint in the online workbench, and **your browser calls the provider directly**. midicn does not charge, store your key or proxy requests.
 
 ```image
@@ -129,5 +127,4 @@ Use an LLM only when you already have subtitle lines and want expansion or a dif
 ## Next
 
 Read [Lesson 06: comparison and mastering](../l06-compare-and-master/) to judge whether a generated track passes the gates, or return to [Lesson 02](../l02-first-song-workbench/) to master the three workbench steps with ready assets.
-
 :::

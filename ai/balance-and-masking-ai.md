@@ -14,13 +14,14 @@ order: 2
 links: ["[[glossary:eq]]", "[[glossary:register]]", "[[glossary:mix-bus]]"]
 instances: []
 sources: ["https://www.ableton.com/en/manual/mixing/", "https://www.ableton.com/en/manual/live-audio-effect-reference/"]
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页讨论轨间平衡和频段遮蔽，需要在实际混音中检查声部及处理链；固定独奏或曲库MIDI不能证明多轨遮蔽诊断或均衡前后效果。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh

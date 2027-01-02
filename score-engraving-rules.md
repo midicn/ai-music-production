@@ -23,18 +23,15 @@ instances:
 sources:
   - 传统雕版与当代制谱软件的间距、连线与分页规则（公开规范）。
   - 总谱与分谱的版面惯例，参考出版与制谱资料。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能在制谱软件里输入音符、调整谱表大小并导出 PDF，也知道加线、符干、临时记号与连线是什么。不需要先学出版印刷，但要先接受一个前提：排版的目标不是漂亮，而是减少误读。读完你应该能说清水平间距与垂直避让各按什么规则分配、系统断点与翻页为什么要落在乐句之间、总谱与分谱为什么分别排版，并能用可核查的方法检查一份谱面是否第一遍就能读对。你还要知道，这里的四声部演示只能提示声部间距的听感，不能替代缩到七成后的视觉检查。
-
 ## 难在哪
 
 谱表挤在一起，临时记号容易看错行；连线跨过系统，分句就断；翻页落在乐句中间，排练必然停。
@@ -73,7 +70,7 @@ source_level: B
 {"src":"assets/images/prod-score-engraving-rules.svg","alt":"打谱与排版规范的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Engraving and Layout Rules: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 定下谱表大小与页边距，确认一页能容纳的系统数与目标演奏场景相符。
 2. 调节拍间距，让最短时值保持稳定宽度，密集和弦与装饰音得到额外空间。
@@ -82,15 +79,7 @@ source_level: B
 5. 设置分页，给翻页留出时间，检查翻页是否落在乐句中间。
 6. 缩到七成做视觉检查，再从总谱抽取分谱逐份核对，最后跟着慢速回放读一遍。
 
-## 具体案例
-
-场景一：众赞歌的四个声部挤在一起。先看谱表间距与符干方向，让相邻声部的符干相背；再检查临时记号是否对到正确的线，必要时拉开纵向距离。
-
-场景二：钢琴奏鸣曲音区跨度大，加线密集。检查加线是否穿过相邻谱表，低音区的加线是否让谱表整体上移；必要时调整谱表间距或用八度记号减少加线。
-
-场景三：人声与钢琴的歌词与伴奏对不齐。先给人声歌词预留横向空间，再检查钢琴声部的拍点是否与歌词重音对齐；歌词行与伴奏行不要共用一套间距参数。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 读谱时的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -103,23 +92,12 @@ source_level: B
 
 排查顺序是：先看纵向碰撞，再看横向间距，然后看连线与断点，最后看分页与缩略可读性。纵向碰撞没解决时，调整横向间距不会让读谱变清楚。
 
-## 练习与验收标准
-
-练习一：取一份四声部众赞歌，检查每个临时记号是否对到正确的线、相邻声部符干是否分开。验收标准是你能指出至少一处原稿中的碰撞，并说明用什么调整解决。
-
-练习二：把一份带歌词的乐谱缩到七成，再跟慢速回放读一遍。验收标准是你能说清缩略后仍可读的段落与读不清的段落，并把读不清的原因归到间距或线宽。
-
-练习三：从一份总谱抽取分谱，检查行号、休止符与翻页是否适合单人演奏。验收标准是你能说明分谱为什么不能从总谱直接裁切，并列出至少两处需要重排的地方。
-
-完成这三步后，面对一份谱面你应该先查碰撞、再查间距、最后查分页与缩略可读性。如果第一反应是页数越少越好，回到排查表从纵向碰撞那一行重新开始。
-
 ## 相关条目
 
 进一步对照：[[glossary:score]]、[[glossary:full-score]]、[[glossary:clef]]、[[glossary:ledger-line]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-score-engraving-rules-en.svg","alt":"打谱与排版规范的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Engraving and Layout Rules: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -156,12 +134,6 @@ Layout is silent, but reading along at slow playback shows where you stumble. He
 
 Hear the gap between bass and treble, then picture their vertical distance on the staves. Reading along at slow playback exposes where the eye stumbles, and that is usually where spacing or slurs are wrong. Hearing the breath at phrase ends tells you whether system breaks support the phrasing. Hearing is a helper here, locating phrase edges and voice gaps; the final judgement returns to the visual check at reduced size. This four-voice example only suggests how spacing sounds and cannot replace looking at the score.
 
-## Easy to get wrong
-
-Auto layout is not one click; white space is not clarity; a fine full score does not make a usable part. Fewer pages can read worse when systems are stretched full.
-
-The first error is assuming auto layout finishes the job; collision detection handles known overlaps, but phrase boundaries, lyric alignment and turn timing still need human judgement. The second is treating white space as clarity: an over-empty page makes the eye travel farther between lines and harder to follow a voice; clarity comes from regular spacing, not more blank area. The third is assuming a good full score makes a usable part, since a part must be relaid out for one reader. A counterintuitive point: fuller systems mean fewer pages, but notes crowd together and reading slows, so fewer pages can read worse.
-
 ## Actionable steps
 
 1. Set staff size and margins, confirming how many systems fit a page in the intended playing situation.
@@ -170,14 +142,6 @@ The first error is assuming auto layout finishes the job; collision detection ha
 4. Arrange slurs and system breaks so slurs do not cross a break and breaks fall between phrases.
 5. Set pagination to leave time for turns and check that no turn lands inside a phrase.
 6. Do a visual check at seventy percent, then extract and verify each part from the full score, and finally read along with slow playback.
-
-## A concrete case
-
-Case one: four voices crowd in a chorale. Look at staff spacing and stem direction first, pointing adjacent stems opposite ways; then check that accidentals point to the right line and widen vertical distance if needed.
-
-Case two: a piano sonata spans a wide range with dense ledger lines. Check whether ledger lines cross adjacent staves and whether low lines push the staff upward; use wider spacing or octave marks to reduce them.
-
-Case three: lyrics and accompaniment do not align in a vocal score. Reserve horizontal room for the lyrics first, then check that piano attacks match lyric stress; lyric and accompaniment lines should not share one spacing setting.
 
 ## Failure cases and checks
 
@@ -202,7 +166,7 @@ Exercise three: extract a part from a full score and check system numbers, rests
 
 With these done, a score should first prompt a collision check, then spacing, then pagination and legibility at reduced size. If your first move is to minimise page count, return to the check table and start at the vertical collision row.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:score]], [[glossary:full-score]], [[glossary:clef]], [[glossary:ledger-line]].
 :::

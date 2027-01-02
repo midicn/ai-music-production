@@ -16,25 +16,18 @@ sources:
   - https://www.midi.org/specifications/midi-1-0-detailed-specification/
   - https://www.music21.org/music21docs/
   - https://www.ableton.com/en/manual/editing-midi/
-updated: "2026-12-01"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页是可逐项核对的交付工作表，判据来自 MIDI 规范与官方手册，不以曲目试听或合成器示意代替数据层检查。"
 reviewed_on: 2026-12-01
 next_review: 2027-05-30
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 MIDI 不是声音，而是一份演奏指令。它能被重新配器、改速、换音源，前提是把数据本身写干净。这张清单按"打开文件就会出问题的项"往前排，适合在导出前逐条核对。
-
-## 读者前提与学习目标
-
-```image
-{"src":"assets/images/music-brief-template.svg","alt":"音乐 Brief 模板包含用途、受众、时长、结构、声音、输入、交付和验收八项，随后冻结需求、对比候选并逐次只修改一个变量。","alt_en":"A music brief covers purpose, audience, duration, structure, sound, inputs, delivery and acceptance, followed by frozen requirements, candidate comparison and single-variable iteration.","caption":"交付前一页说明，把意图、规格与许可写成对方能核对的表。","caption_en":"A one-page note before delivery turns intent, specs and licence into a checkable sheet.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
-前提：手边有一份或一组生成的 MIDI 文件，能在任意 DAW 或记谱软件里打开。学完能独立做一次可复核的 MIDI 数据验收，并说明每个不合格项影响的是哪一个下游环节。
 
 ## 一、文件与结构
 
@@ -70,9 +63,9 @@ MIDI 不是声音，而是一份演奏指令。它能被重新配器、改速、
 | 对方打不开 | 格式与私有控制器 | 用了工程专有片段 |
 | 权利被质疑 | 来源与人的改动记录 | 无说明或只有平台输出 |
 
-## 练习与验收标准
+## 条目索引
 
-取同一段 MIDI 生成三个变体，按上面六组逐项核对并找出至少三处数据层问题（而非音色好听与否）；能说明每处问题会让下游哪一步失败，并给出修正后的文件与说明表，才算通过。
+[本站全部条目](../)
 :::
 
 ::: en
@@ -120,7 +113,7 @@ Match every filename to the track sheet and attach a short note: tempo, key, bar
 | Recipient cannot open it | Format and private CCs | Project-specific clip used |
 | Rights questioned | Provenance and edit log | No notes, raw output only |
 
-## Exercise and acceptance
+### Exercise and acceptance
 
 Take one MIDI passage and generate three variants; check each against the six groups and find at least three data-layer problems, not matters of taste. You pass when you can say which downstream step each problem breaks and deliver the corrected file plus a note sheet.
 :::

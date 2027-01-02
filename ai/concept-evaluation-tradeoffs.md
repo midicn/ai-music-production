@@ -17,7 +17,7 @@ sources:
   - https://www.itu.int/rec/R-REC-BS.1116-3-201502-I/en
   - https://www.itu.int/rec/R-REC-BS.1770-5-202311-I/
   - https://www.copyright.gov/ai/
-updated: "2026-11-29"
+updated: 2027-01-02
 tool_verified: "2026-11-29"
 example_mode: "references"
 example_basis: "本页依据主观听测标准、响度建议与权利核验流程解释评测取舍，结论来自可复算的对照记录与条款核对；固定曲目试听无法替代盲听或权利证据。"
@@ -25,11 +25,10 @@ reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-评测不是找一把万能尺子，而是一连串方法选择。盲一点还是知道来源多一点，电平等齐还是保留原始响度，一次改一个变量还是同时看一批候选，分数是硬门槛还是可加权求和：每种选择都买到一种好处，也放弃另一种好处。本页把这四种反复出现的权衡讲清楚，并为每次选择配一条可核查的判据，让结论能被别人复算，而不是依赖谁做的、何时做的。
-
 ## 问题与需求：评测没有中立的默认设置
 
 任何一次评测都在做四个选择：听者知不知道来源、电平是否对齐、本轮改几个变量、分数是门槛还是权重。这些选择不写下来，结论就会随着操作者和时间漂移；同一条候选，上午被夸、下午被否，往往不是音乐变了，而是方法变了。需求不是追求绝对客观，而是把取舍显性化：写明这次买了什么、放弃了什么，谁来复核，复核需要哪些记录。做不到这一点，评测结果只能算个人偏好，不能当作交付依据。
@@ -88,15 +87,11 @@ source_level: B
 | 把偏好当差异 | 没先声明辨别还是偏好 | 先声明问题类型；辨别必须二选一，偏好允许都不选 |
 | 权利一分被高分盖过 | 把权利放进加权总分 | 权利设为硬门槛，一分即暂停，不参与加权 |
 
-## 与相邻概念的边界与常见误解
+### 与相邻概念的边界与常见误解
 
 边界要划清三处。[盲听测试](../blind-listening-tests/)给的是执行协议，本页给的是方法取舍的原理；[评估生成结果](../evaluating-generations/)和[四维评估量表](../evaluation-rubric/)规定打哪些维度，本页讨论打分制度本身的代价；改稿成本核算属于软比较，不处理偏差与归因问题。
 
 常见误解有四类。一是盲听等于客观真理：它只去掉标签、电平与顺序偏差，不替代用途判断，也不替代权利核对。二是等电平等于交付合规：对齐只是比较手段，交付响度要按客户或平台规格单独验收。三是多候选比较能解释原因：它只能筛选，要回答为什么必须回到单变量。四是加权总分可以覆盖权利一分：权利和一致性是否决项，不能和可用性、可改性平均。
-
-## 练习与验收标准
-
-拿两版同一段落的候选做一次完整评测，交付一份取舍声明、一份流程表、一张十次试验表、一段对照结论和一条放行或退回结论。验收标准是：四项取舍都写明收益与代价；问题类型、响度目标、变量策略与否决维度齐全；每对十次且有对照；盲听结论只在听得出与听不出之间二选一，不掺偏好；权利与一致性按硬门槛处理；记录含版本号与核验日，第三方可复核；全程没有用曲目试听充当证据。做到这些，分数才是筛子，不是个人偏好。
 :::
 
 ::: en
@@ -105,10 +100,6 @@ Evaluation is not a search for one universal ruler but a series of method choice
 ## The problem: no neutral default in evaluation
 
 Every evaluation makes four choices: whether the listener knows the source, whether levels are matched, how many variables change this round, and whether scores are gates or weights. Left unwritten, the verdict drifts with the operator and the hour; the same candidate praised in the morning and rejected in the afternoon usually reflects a changed method, not changed music. The need is not absolute objectivity but explicit trade-offs: state what was bought and what was given up, who reviews it and which records the review needs. Without this, a result is personal preference, not a delivery basis.
-
-## Prerequisites and learning goals
-
-You should be able to export candidates with identical start points and lengths, find a second naïve listener, and record versions, settings and verification dates. By the end you should name the gain and cost of each of the four trade-offs, write a trade-off statement with reasons for every evaluation, give a reviewable pass or return verdict using gates and scores, and classify a failure as a label, level, variable or gate problem. This page scores no model and offers no track audition.
 
 ## Definition and why it matters: a trade-off is a method choice
 
@@ -165,8 +156,4 @@ Compare two thirty-second candidates. Match them by integrated loudness, rename 
 Draw three boundaries. [Blind listening tests](../blind-listening-tests/) give the execution protocol; this page explains why the methods are traded. [Judging a generation](../evaluating-generations/) and the [four-dimension rubric](../evaluation-rubric/) define which dimensions to score; this page discusses the cost of the scoring system itself. Revision-cost accounting is a soft comparison and does not handle bias or attribution.
 
 Four misconceptions recur. First, blind means objective truth: it removes label, level and order bias, but replaces neither purpose judgment nor rights checking. Second, matched level means delivery compliance: alignment is a comparison tool, and delivery loudness must be checked against the client or platform specification. Third, a batch comparison explains why: it can only screen, and answering why requires one-variable comparison. Fourth, a weighted total can offset a one-point rights score: rights and consistency are veto items and cannot be averaged with usability and editability.
-
-## Exercise and acceptance criteria
-
-Take two candidates from the same section and run one complete evaluation. Submit a trade-off statement, a protocol record, a ten-trial table, a control conclusion and a pass or return verdict. Pass when all four trade-offs state a gain and a cost; question type, loudness target, variable strategy and veto dimensions are complete; ten trials and a control exist; the blind verdict chooses only between audible and inaudible with no preference mixed in; rights and consistency are treated as hard gates; the record carries version numbers and a verification date and is reviewable by a third party; and no track audition was used as evidence. Then scores work as a screen rather than as personal preference.
 :::

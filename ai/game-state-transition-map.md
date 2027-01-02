@@ -19,31 +19,22 @@ sources:
   - https://www.fmod.com/docs/2.04/studio/authoring-events.html
   - https://www.fmod.com/docs/2.04/studio/glossary.html
   - https://www.audiokinetic.com/
-updated: "2026-11-29"
+updated: 2027-01-02
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-游戏音频和线性配乐最大的不同，是它由玩家行为驱动。展示版里几段声音依次播放很自然，进引擎后却会在探索、战斗、暂停、菜单之间出现突变、叠层和尾音被切。原因往往不是素材不好，而是没有一张写清状态与切换条件的表。
-
-本页面向音频设计师、关卡设计师和集成工程师，学完应能为一段玩法画出状态表，把每个状态要播什么、如何进入、如何退出、参数怎么变化写成可核对的条目。你需要先了解项目的状态机或至少有玩法流程草图；参考[AI 游戏音频](../ai-for-game-audio/)与[引擎交付](../delivering-to-engine/)。本文只讲可核查流程，不宣称某中间件的当前功能永久不变，易变事实按 2026-11-29 核验。
-
-```image
-{"src":"assets/images/game-audio-loop.svg","alt":"游戏音频从循环、分层、状态切换进入中间件，再经过延迟、断网、长时运行与故障切换验收，最后交付运行时资产。","alt_en":"Game audio moves from loops and layers through state switching and middleware, then latency, offline, long-run and failover testing before runtime delivery.","caption":"自绘示意图：展示版好听不等于引擎里可用。","caption_en":"Original diagram: a polished demo is not proof of engine-ready audio.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## 为什么需要状态切换表
 
 没有状态表时，切换逻辑散落在代码、中间件工程和设计师记忆里。一旦有人改了触发条件，其他人无法判断这是有意调整还是 bug。状态表把隐性约定变成可审查的契约：每一行是一个状态，每一列是进入条件、退出条件、播放内容、参数和过渡方式。
 
 它同时是验收基准。测试时发现战斗进入菜单后音乐没停，可以先查表里菜单状态的退出条件是否写了战斗音乐必须结束，再判断是实现问题还是表本身漏写。没有这张表，争论只能靠反复试听，很难收敛。
 
-## 可执行步骤：绘制状态表
+## 上手操作
 
 第一步，列出状态。从玩法流程草图里抽出互斥的音频状态，例如探索、战斗、过场、暂停、菜单、结算。每个状态必须有明确边界：什么时刻算进入，什么时刻算退出。避免把两个会同时成立的情况写成两个状态，那应该是分层参数。
 
@@ -65,15 +56,7 @@ source_level: B
 
 参数变化要可测。写强度从零到一对应哪段素材、音量曲线是线性还是对数，并给出在引擎里读取的变量名。参数只写“逐渐变大”无法验收。
 
-## 具体案例：探索到战斗再到菜单
-
-设定一个可核查的小关卡：探索状态播放一层环境加一层低强度音乐；进入战斗时停掉探索层，加入战斗层并启用强度参数；战斗结束后等待两秒回到探索；任意时刻按暂停进入暂停状态，音乐淡出到零但环境层保持。
-
-表里探索行写进入条件为关卡开始与战斗退出延迟两秒，退出条件为 combat_enter 或 pause_enter；战斗行写进入条件为 combat_enter，退出条件为 combat_exit 延迟两秒；暂停行写进入条件为 pause_enter，退出条件为 pause_exit，并明确恢复时回到进入暂停前的状态。
-
-走查时按顺序触发：关卡开始、combat_enter、combat_exit、立刻 pause_enter、pause_exit、直接退出到菜单。每一步记录实际听到的层数、淡出耗时、是否有尾音残留。若暂停恢复后强度参数归零，说明表漏写了状态恢复规则，应补一行参数快照要求，而不是靠试听猜。
-
-## 失败案例与排查
+## 常见故障定位
 
 失败一，两个状态同时成立。表现为进入战斗后环境层仍在且音量翻倍。排查方法是在表里找同一事件的独占声明；正确做法是把并行内容改成层级参数，而不是新增状态。
 
@@ -103,23 +86,13 @@ source_level: B
 :::
 
 ::: en
-## Reader prerequisites and learning goals
-
-Game audio differs from linear scoring because the player drives it. A demo where several cues play in sequence sounds natural, yet in engine the transitions between exploration, combat, pause and menu can jump, stack or cut tails. The cause is usually not material quality but the absence of a sheet that states states and transition conditions.
-
-This page is for audio designers, level designers and integration engineers. By the end you should be able to draw a state map for a gameplay slice and write, as checkable entries, what each state plays, how it is entered, how it exits and how parameters change. You need a project state machine or at least a gameplay flow sketch; see [AI for game audio](../ai-for-game-audio/) and [delivering to the engine](../delivering-to-engine/). This page covers checkable process only, claims no permanent feature set for any middleware, and dates volatile facts to 2026-11-29.
-
-```image
-{"src":"assets/images/game-audio-loop.svg","alt":"游戏音频从循环、分层、状态切换进入中间件，再经过延迟、断网、长时运行与故障切换验收，最后交付运行时资产。","alt_en":"Game audio moves from loops and layers through state switching and middleware, then latency, offline, long-run and failover testing before runtime delivery.","caption":"自绘示意图：展示版好听不等于引擎里可用。","caption_en":"Original diagram: a polished demo is not proof of engine-ready audio.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## Why a state transition map is needed
 
 Without a map, transition logic lives in code, middleware sessions and designers' memories. When someone changes a trigger, nobody can tell whether it was intentional or a bug. The map turns implicit agreement into a reviewable contract: one row per state, with columns for entry, exit, playback content, parameters and transition style.
 
 It is also the acceptance baseline. If combat music fails to stop after entering the menu, check the sheet first for whether the menu row requires combat music to end, then decide between an implementation fault and a missing entry. Without the sheet, the argument can only be settled by repeated listening and rarely converges.
 
-## Executable steps: draw the map
+## Walkthrough
 
 Step one, list the states. Extract mutually exclusive audio states from the flow sketch, such as exploration, combat, cutscene, pause, menu and results. Each state needs a clear boundary: when it counts as entered and when as exited. Avoid writing two simultaneously valid situations as two states; that should be a layering parameter.
 
@@ -141,15 +114,7 @@ Exit conditions must cover the worst case. A player may pause mid-cutscene or le
 
 Parameter changes must be measurable. Specify which material the intensity value from zero to one maps to, whether the curve is linear or logarithmic and the variable name read in engine. A parameter described only as increasing gradually cannot be accepted.
 
-## Concrete case: exploration, combat, then menu
-
-Use a checkable small level. Exploration plays one ambience layer plus a low-intensity music layer; entering combat stops the exploration layer, adds a combat layer and enables an intensity parameter; combat exit waits two seconds then returns to exploration; at any moment pause fades music to zero while ambience remains.
-
-The exploration row writes entry as level start and combat exit with a two-second delay, exit as combat_enter or pause_enter. The combat row writes entry as combat_enter and exit as combat_exit with a two-second delay. The pause row writes entry as pause_enter and exit as pause_exit and states that resume returns to the state active before pause.
-
-Walk in this order: level start, combat_enter, combat_exit, immediate pause_enter, pause_exit, direct exit to menu. For each step record the layers heard, fade time and any tail residue. If intensity resets to zero after resume, the sheet lacks a state-restoration rule; add a parameter snapshot requirement rather than guessing from listening.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 Failure one, two states valid at once. Symptom: after entering combat the ambience remains and level doubles. Check the sheet for exclusive declarations on the same event; the fix is to express parallel content as a layering parameter, not a new state.
 

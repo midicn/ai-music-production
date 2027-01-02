@@ -17,7 +17,7 @@ sources:
   - https://www.midi.org/specifications/midi-1-0-detailed-specification/
   - https://www.ableton.com/en/manual/editing-midi/
   - https://www.fmod.com/docs/2.04/studio/authoring-events.html
-updated: "2026-11-29"
+updated: 2027-01-02
 tool_verified: "2026-11-29"
 example_mode: "references"
 example_basis: "本页依据 MIDI 规范、宿主编辑手册与中间件文档解释两种表示方式的控制面差异，判别靠可核查的编辑测试与导出检查；固定曲目试听不能证明哪种表示更适合某项任务。"
@@ -25,6 +25,7 @@ reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -81,7 +82,7 @@ MIDI 的原子是事件，改一个音高或力度不会牵动邻居，因为每
 5. 检查导出：确认宿主能打开、参数能保留、音源或效果链有记录。判据是换一台机器复现同一结果。
 6. 记录表示决定：写清主表示、转换方向、丢失了什么、权利核对结果。判据是换一位同事按记录能继续修改。
 
-## 具体案例与失败排查
+### 具体案例与失败排查
 
 一条三十秒广告曲要先给乐手写谱，再交付成片，最后剪出十五秒版本。工作顺序是：以 MIDI 事件为源，改音高与落点时只动事件；渲染成音频后做平衡与空间；剪版在音频上做切点，并把切点时间写回事件工程，保证谱面与成片一致。交付时同时提供事件工程、分轨音频与成品立体声，附上音源与效果链记录。若只交一条成品音频，写谱和剪版两项都会返工。
 
@@ -94,10 +95,6 @@ MIDI 的原子是事件，改一个音高或力度不会牵动邻居，因为每
 | 剪版后谱面对不上 | 切点只改了音频，没写回事件工程 | 切点时间同步写回，保留可回退版本 |
 
 选 MIDI 还是音频，结论会影响后面每一步。若选了 MIDI 这条表示，接着要解决的是"数据正确但听起来平"的问题：[SoundFont 音色选择](../tool-soundfont-timbre/)把 MIDI 接到可核查的音色目录，[MIDI 交付检查](../midi-delivery-checklist/)则核对时值、调性与控制器。两页分别处理音色与数据，不与本页的表示选择重复。
-
-## 练习与验收标准
-
-拿一小段同时含 MIDI 与音频的工程，写清三项修改请求并判断各自的主表示，然后在两种文件上各做一次十分钟编辑测试，最后交付决定记录与导出检查表。验收标准是：三项请求都标明了原子单位；三问各有是或否，没有用好听作答；主文件与附文件写进交付清单；编辑测试改动范围不越界且无相位或接缝问题；导出在另一台机器上复现；记录写明转换方向与丢失的信息；权利核对结果单列；全程没有用曲目试听代替编辑测试。做到这些，表示方式的选择才有可核查的依据。
 :::
 
 ::: en
@@ -106,10 +103,6 @@ People often ask which sounds better when the real question is whether it can be
 ## The problem: why changing one note is hard
 
 A request often arrives as one sentence: make that note a little shorter. On disk the cost differs completely. If the deliverable is a sequence of events, changing one duration touches a start point and a length; if it is a waveform, the same change requires cutting the timeline, managing phase, bleed and room tails, and possibly disturbing neighbouring material. The question this page answers is which representation makes a change a change rather than a rebuild. Written down early, it prevents the discovery at delivery that the supplied file cannot support the agreed edits.
-
-## Prerequisites and learning goals
-
-You should have seen a note-event list and an audio waveform, know that one session can hold both MIDI and audio tracks, and be able to export both for comparison. By the end you should state what MIDI and audio each store; explain why MIDI to audio is deterministic while the reverse is an approximation; use three questions to decide the primary representation for a task; and design a ten-minute editing test that verifies the decision. No track is judged here, because audition cannot answer a representation question.
 
 ## Definition and why it matters: different editable atoms
 
@@ -167,8 +160,4 @@ A thirty-second ad cue first needs a score for a musician, then a finished track
 | Score diverges after the cut | Cut points changed only in audio, not in the event session | Write cut times back and keep a reversible version |
 
 Choosing MIDI or audio sets the direction for every later step. If you choose MIDI, the next problem is data that is correct but sounds flat: [choosing timbre with SoundFonts](../tool-soundfont-timbre/) connects MIDI to a checkable instrument catalogue, and the [MIDI delivery checklist](../midi-delivery-checklist/) checks timing, key and controllers. Each handles timbre or data separately rather than repeating this page's representation choice.
-
-## Exercise and acceptance criteria
-
-Take a short session containing both MIDI and audio, write three edit requests and decide the primary representation for each, then run a ten-minute editing test in both files and submit the decision record and an export checklist. Pass when each request names its atomic unit; each of the three questions has a yes or no answer without an appeal to pleasantness; the master and companion files are in the delivery list; the edits stay in range with no phase or seam problem; the export reproduces on another machine; the record states the conversion direction and what was lost; the rights result is listed separately; and no track audition replaced the editing test. Then the choice of representation has a checkable basis.
 :::

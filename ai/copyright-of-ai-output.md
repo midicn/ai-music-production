@@ -14,15 +14,15 @@ order: 2
 links: ["[[glossary:music-copyright]]", "[[glossary:work-for-hire]]"]
 instances: ["groove-000006 | 用作人类编辑决策记录的节奏参照，不证明版权或独创性", "groove-000007 | 用于比较同材料的不同编辑版本，不证明权利归属", "mutopia-000622 | 作为既有作品与生成输出分开归档的参照，不证明平台授权"]
 sources: ["https://www.copyright.gov/ai/", "https://www.govinfo.gov/app/details/FR-2023-03-16/2023-05321", "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf", "https://www.copyright.gov/docs/zarya-of-the-dawn.pdf", "https://www.copyright.gov/rulings-filings/review-board/docs/Theatre-Dopera-Spatial.pdf", "https://www.legislation.gov.uk/ukpga/1988/48/section/9", "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"]
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="AI 输出与版权">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -166,7 +166,6 @@ source_level: C
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Copyright in AI Output">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>

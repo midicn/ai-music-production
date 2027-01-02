@@ -19,18 +19,17 @@ sources:
   - https://www.midi.org/specifications/midi-1-0-detailed-specification/
   - https://www.music21.org/music21docs/
   - https://www.ableton.com/en/manual/editing-midi/
-updated: "2026-11-29"
+updated: 2027-01-02
 tool_verified: "2026-11-29"
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 ## 需求或问题
-
-同样叫 MIDI，交付出去的效果可能完全不同：有的文件换台机器就打不开，有的能播放却改不了音符，有的能改音符却没有演奏记号。问题不在音质，而在把文件、实时协议、工程数据和符号数据混为一谈。本页把这四类放进同一张对照表，明确每一类的判据、适用与不适用场景。编辑流程可接[MIDI 后期编辑](../midi-post-editing/)。
 
 ## 前提与学习目标
 
@@ -69,30 +68,19 @@ source_level: B
 
 配图强调先有稳定网格再谈微时序；偏移数值只作示意，最终靠听感与事件核对确认。
 
-## 可执行步骤
+## 上手操作
 
 第一步，写下用途、收件方、要传什么数据与验收方式，对方确认后再导出。第二步，按用途选形态：交换事件用标准 MIDI 文件，演出控制用实时协议，继续编辑用工程，记谱分析用符号格式。第三步，统一时序，记录节拍、起点与网格，导出后在另一台机器核对。第四步，实际改一个音符或一条控制器，确认可改性而不是只看能否播放。第五步，把音色、样本、许可与版本写进交付说明，因为 MIDI 本身不携带声音。第六步，让对方按判据逐项验收，任何一项不通过就回到对应步骤重做。更多编排做法见[编排控制](../arrangement-control/)。
 
-## 具体案例
-
-一段节奏素材先在浏览器合成里试听，网格整齐但没有可编辑的事件；导出为标准 MIDI 文件后，每个音符的起点、时值与力度都能单独修改；再导入 DAW 工程加入自动化，换一台机器打开仍可编辑。若对方要的是带演奏记号的谱面，则改走符号交换格式，而不是把 MIDI 文件当成记谱成品。这个案例说明：先问对方要事件、要声音还是要谱面，再决定用哪种格式。
-
-## 失败案例与排查
+### 常见故障定位
 
 文件能播放却改不了音符，说明拿到的是音频而非事件，回到导出设置找 MIDI 或工程格式。导入后节拍错位，先核对节拍网格与起点，不要直接在事件上手动补偿。控制器连续变化丢失，检查目标格式是否只传音符，必要时分两条数据交付。换机器后音色不同，说明 MIDI 不携带声音，需要连同样本或工程一起交付。把浏览器合成节奏当作模型输出，会得出错误的能力结论，回到可核查的证据。凡影响交付的空白都记为 unknown，并指定补证据的人。
-
-## 练习与验收标准
-
-选一段简短节奏，分别导出为标准 MIDI 文件、DAW 工程与符号交换格式，在另一台机器打开并逐项对照承载内容、可改性、时序、迁移与语义。只改一个变量，例如把量化网格从一种改为另一种，记录事件起点的变化。验收标准是能单独改一个音符、能说清每种格式承载什么、迁移后仍可编辑、并写出不适用情形。最后写一段说明，讲清哪种格式在需求变化时只需改事件、哪种必须重做整段数据。
+:::
 
 ::: en
 ## The brief and the problem
 
 The same word MIDI can describe very different deliverables: one file fails to open on another machine, another plays but cannot be edited note by note, and a third carries no performance marks. The problem is not sound quality but treating files, real-time protocols, session data and symbolic data as one thing. This page places the four classes in one comparison table with criteria, fit and unfit cases for each. For the editing workflow, continue with [MIDI post-editing](../midi-post-editing/).
-
-## Prerequisites and learning goals
-
-This page is for anyone handing notes, controllers or rhythm data to someone who will keep editing it. You should already be able to open a MIDI or session file, read an event list and verify on a second machine. Afterwards you should be able to pick a format by purpose, write criteria for content, editability, timing, migration and semantics, and explain why browser-synthesised rhythm is not evidence of protocol capability.
 
 ## Constraints and evidence boundary
 
@@ -127,20 +115,11 @@ Then compare forms by fit and unfit cases:
 
 The diagram stresses a stable grid before microtiming; the offset values are illustrative and must be confirmed by listening and event inspection.
 
-## Executable steps
+## Walkthrough
 
 Step one, write purpose, recipient, data to carry and acceptance method, and get confirmation before exporting. Step two, pick a form by purpose: a standard MIDI file for event exchange, a real-time protocol for performance control, a session for continued editing, and a symbolic format for notation and analysis. Step three, align timing, record tempo, start point and grid, then check on a second machine after export. Step four, actually change one note or one controller to confirm editability rather than mere playback. Step five, write timbres, samples, licences and versions into the delivery note, because MIDI carries no sound by itself. Step six, have the recipient check each criterion; any failure returns to the matching step. See [arrangement control](../arrangement-control/) for further arranging practice.
 
-## Concrete case
-
-A rhythm idea was first heard in a browser synth with a tidy grid but no editable events; exported as a standard MIDI file, each note's start, duration and velocity could be changed individually; imported into a DAW session with automation added, it stayed editable on another machine. When the recipient wanted a score with performance marks, the route changed to a symbolic exchange format instead of treating the MIDI file as a finished score. The point is to ask whether the other side needs events, sound or notation before choosing a format.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 A file that plays but cannot be edited means audio was delivered instead of events; return to export settings and look for MIDI or session formats. Grid misalignment after import calls for a check of tempo grid and start point before any manual event compensation. Lost continuous controller change means the target format carries notes only; deliver two data streams if needed. Different timbres on another machine show that MIDI carries no sound, so ship the sample or session along with it. Treating browser-synthesised rhythm as model output yields a false capability claim; return to checkable evidence. Any blank that affects delivery stays unknown with an owner assigned.
-
-## Exercise and acceptance criteria
-
-Choose a short rhythm and export it as a standard MIDI file, a DAW session and a symbolic exchange format, then open each on a second machine and compare content, editability, timing, migration and semantics one by one. Change only one variable, for example the quantise grid, and record how note starts shift. Acceptance means one note can be edited alone, each format's content can be explained, editing survives migration and unfit cases are written down. Finish with a short note stating which format needs only an event change when the brief changes and which requires redoing the whole dataset.
-
 :::

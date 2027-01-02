@@ -15,15 +15,15 @@ links: []
 sources:
   - https://ai.midicn.com/synthetic-vocals/
   - https://ai.midicn.com/sound-effects-generation/
-updated: "2026-12-12"
+updated: 2027-01-02
 reviewed_on: 2026-12-12
 next_review: 2027-06-10
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 上一课你把分轨混成了能听的东西。这一课处理两个最容易被低估的环节：**人声与音效**。核心观念：**能听不等于能用**——合成人声要过咬字、换气、权利三道关，音效要过瞬态、尾巴、单声道三关；而**人味是故意留的，不是漏掉的**。
 
 ## 这节课你将学到
@@ -68,7 +68,7 @@ source_level: B
 
 ## 动手：人声清晰度定位
 
-下面这个练习帮你定位「听不清」。咬字本质是节奏化的——这段节奏示意人声的「节奏骨架」，问自己：如果它唱的是歌词，我会在哪里听不清？是辅音（咬字）还是字尾（收声）？把判断写下来——这就是逐句验收的最小单元。⚠️ 诚实说明：浏览器合成放不出真实人声，咬字与人味的真实练习要在合成人声素材上逐句听；这里先帮你建立「咬字 = 节奏定位」的直觉。
+下面这个练习帮你定位「听不清」。咬字本质是节奏化的——这段节奏示意人声的「节奏骨架」，问自己：如果它唱的是歌词，我会在哪里听不清？是辅音（咬字）还是字尾（收声）？把判断写下来——这就是逐句验收的最小单元。注意： 诚实说明：浏览器合成放不出真实人声，咬字与人味的真实练习要在合成人声素材上逐句听；这里先帮你建立「咬字 = 节奏定位」的直觉。
 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q q q q q q q","bpm":84,"label":"人声节奏骨架示意：供咬字定位练习","label_en":"Vocal rhythm skeleton sketch: for intelligibility locating","hint":"浏览器合成示意；咬字是节奏化的，真实练习请在合成人声素材上逐句验收，定位听不清是辅音还是字尾问题。","hint_en":"A browser-synthesized sketch; intelligibility is rhythmic, so check real synthetic-vocal material line by line and locate whether unintelligibility is a consonant or ending issue."}
@@ -115,12 +115,9 @@ source_level: B
 ## 课程导航
 
 [← 上一课：第 10 课 · 分轨与混音基础](../course-l10-mixing-stems/) · [📋 课程目录](../course-index/) · [下一课：第 12 课 · 母带与响度 →](../course-l12-mastering-loudness/)
-
-
 :::
 
 ::: en
-
 The last lesson mixed stems into something listenable. This one handles two most-underestimated stages: **vocals and SFX**. The core idea: **listenable does not mean usable** — synthetic vocals must pass three gates (intelligibility, breath, rights), SFX must pass three (transient, tail, mono); and **the human touch is kept on purpose, not lost by accident**.
 
 ## What you will learn in this lesson
@@ -165,7 +162,7 @@ The more accurate the machine, the less human touch. **Breath, elastic tempo and
 
 ## Hands-on: locating vocal unintelligibility
 
-This exercise helps you locate "can't understand". Intelligibility is rhythmic — this sketch shows the "rhythm skeleton" of a vocal line; ask: if it were singing lyrics, where would I fail to understand? Consonants (articulation) or endings (release)? Write your judgment — this is the minimal unit of line-by-line acceptance. ⚠️ Honest note: browser synthesis cannot produce real vocals, so the real intelligibility and humanity exercise is listening line by line on actual synthetic-vocal material; this only builds the "articulation = rhythmic locating" intuition.
+This exercise helps you locate "can't understand". Intelligibility is rhythmic — this sketch shows the "rhythm skeleton" of a vocal line; ask: if it were singing lyrics, where would I fail to understand? Consonants (articulation) or endings (release)? Write your judgment — this is the minimal unit of line-by-line acceptance. 注意： Honest note: browser synthesis cannot produce real vocals, so the real intelligibility and humanity exercise is listening line by line on actual synthetic-vocal material; this only builds the "articulation = rhythmic locating" intuition.
 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q q q q q q q","bpm":84,"label":"Vocal rhythm skeleton sketch: for intelligibility locating","label_en":"Vocal rhythm skeleton sketch: for intelligibility locating","hint":"A browser-synthesized sketch; intelligibility is rhythmic, so check real synthetic-vocal material line by line and locate whether unintelligibility is a consonant or ending issue.","hint_en":"A browser-synthesized sketch; intelligibility is rhythmic, so check real synthetic-vocal material line by line and locate whether unintelligibility is a consonant or ending issue."}
@@ -212,6 +209,4 @@ You pass if you can do three things: ① state the three vocal gates and three S
 ## Course navigation
 
 [← Previous: Lesson 10 · Stems and Mixing Basics](../course-l10-mixing-stems/) · [📋 Catalogue](../course-index/) · [Next: Lesson 12 · Mastering and Loudness →](../course-l12-mastering-loudness/)
-
-
 :::

@@ -22,13 +22,14 @@ instances: []
 sources:
   - https://podcast.adobe.com/en/guides/what-is-enhance-speech
   - https://helpx.adobe.com/uk/podcast/adobe-podcast-faq.html
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页为语音增强工具档案，应依据官方用途与帮助说明核对输入及处理流程；固定曲目试听或浏览器合成音里没有原始语音录音，不能作为增强或降噪的前后测评，因此以可核查说明、操作步骤与自绘图为依据。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -38,13 +39,7 @@ source_level: B
 
 适合口播、访谈、课程与视频对白的粗修：先让剪辑师听得下去，再做正式处理。不适合音乐素材，也不适合需要逐段精细控制的母带级修复。选择它之前先确认交付物是清晰语音还是保留空间感的艺术录音，两者目标不同。本页不用曲目试听或合成音作证据：固定的一段 MIDI 没有原始语音录音，无法做增强前后测评；依据只取官方说明、可复算步骤与自绘图。
 
-## 读者前提与学习目标
-
-前提：你有一段可导出的语音或视频音轨，知道素材能否上传，并能访问当前官方页面与账号。学完后你应能做到：判断素材是否适合一键增强；在上传前处理版权与隐私问题；处理后逐项检查齿音、呼吸、多人重叠与接缝；核对额度、保留期与商用条款，而不是凭印象下结论。
-
 ## 喂什么，拿什么
-
-输入是一条语音或视频音轨，输出是一条增强后的语音，不拆声部，也不分离伴奏。网页端上传处理，剪辑软件内的版本直接在时间线上跑。单次时长、文件大小与格式有限制，以官方页面为准。处理是整段进行，没有逐段参数可调。本页把信息分三类：官方声明指帮助页当前写明的内容；编辑实测指在自己的素材上实际跑通的步骤；编辑推断指基于流程经验的判断。核验日为 2026-10-30，免费额度、导出选项与地区可用性都可能变动。
 
 ## 图示：三条模型路线
 
@@ -75,10 +70,6 @@ source_level: B
 
 要确认的问题：上传的音频是否用于改进模型？保留多久、能否删除？免费额度下的产出能否商用？团队账户里产出的归属是谁？处理后的语音再分发给客户是否受限？价格是免费额度加订阅档位，额度与导出选项按档位区分；地区可用性以官方页面为准。平台允许使用不等于拥有录音权利，也不构成法律保证；权利有争议时请咨询专业人士。替代：iZotope RX 要离线与逐段精细控制；Auphonic 要批量统一响度；Demucs 要拆音乐而不是修语音，见[分轨分离工具](../stem-separation-tools/)。
 
-## 练习与验收标准
-
-取一段含房间声的三分钟手机录音，做一次增强处理并交付原版、增强版、一张逐项检查表和一份结论。验收标准是：上传前确认素材可上传；单次时长与格式按当前页面记录；处理前后长度一致；齿音、呼吸、多人重叠与接缝各有明确记录；长素材的分段与交叉淡化写在流程里；官方声明、编辑实测与编辑推断分开写并标核验日；额度、保留期与商用条款按当前账户条款核对。做到这些，一键增强才是可交付的一步，而不是碰运气。
-
 ## 相关条目
 
 进一步对照：[[glossary:noise-floor]]、[[glossary:signal-to-noise]]、[[instrument:popular-voice]]。
@@ -90,10 +81,6 @@ Make a phone-recorded interview broadcastable; remove the sound of a meeting roo
 ## In practice
 
 It suits rough cleanup of spoken word, interviews, lessons and video dialogue: first make the material workable for an editor, then do any formal processing. It does not suit music material or master-level repair needing per-section control. Before choosing it, decide whether the deliverable is intelligible speech or an artistic recording that keeps its space; those goals differ. This page uses no track audition or synthetic sound as evidence: a fixed MIDI has no original voice recording and cannot support a before-and-after enhancement test. The evidence is limited to official documentation, reproducible steps and an original diagram.
-
-## Prerequisites and learning goals
-
-You need a voice or video track you can export, knowledge of whether the material may be uploaded, and access to current official pages and an account. By the end you should be able to judge whether a clip suits one-click enhancement; handle rights and privacy before uploading; check sibilance, breath, overlapping speakers and seams after processing; and verify allowance, retention and commercial terms rather than relying on impressions.
 
 ## What goes in, what comes out
 
@@ -127,10 +114,6 @@ You get a result in one step, with no need to understand gating, EQ or denoising
 ## Cost, licence, privacy and alternatives
 
 Questions to check: is uploaded audio used to improve models? How long is it kept, and can it be deleted? May output from the free allowance be used commercially? Who owns output produced under a team account? Are there limits on delivering the cleaned voice to clients? Pricing is a free allowance plus subscription tiers, differing in allowance and export options; regional availability is as stated on the official pages. Platform permission to use a service is not ownership of the recording and is no legal guarantee; refer disputed rights to a qualified professional. Alternatives: iZotope RX for offline and per-section control; Auphonic for batch loudness matching; Demucs when the job is splitting music rather than cleaning speech, see [stem separation tools](../stem-separation-tools/).
-
-## Exercise and acceptance criteria
-
-Take a three-minute phone recording with room sound, run one enhancement, and submit the original, the enhanced version, a check table and a conclusion. Pass when the material's upload eligibility was confirmed; per-job length and format are recorded from the current page; the length is unchanged after processing; sibilance, breath, overlapping speakers and seams each have explicit notes; sectioning and crossfades are written into the workflow for long material; official statements, editorial tests and editorial inference are separated with a verification date; and allowance, retention and commercial terms are checked against the current account terms. Then one-click enhancement is a repeatable step rather than a gamble.
 
 ## Related entries
 

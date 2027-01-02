@@ -15,15 +15,15 @@ links: []
 sources:
   - https://ai.midicn.com/mixing-ai-stems/
   - https://ai.midicn.com/balance-and-masking-ai/
-updated: "2026-12-12"
+updated: 2027-01-02
 reviewed_on: 2026-12-12
 next_review: 2027-06-10
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 上一课你把生成结果导进了 DAW。这一课学**怎么把分轨混成能听的东西**。核心观念：**混 AI 分轨先验收来源、起点与串音，再走增益、平衡、动态、空间和母带**——顺序反了只会越修越薄。
 
 ## 这节课你将学到
@@ -105,12 +105,9 @@ source_level: B
 ## 课程导航
 
 [← 上一课：第 9 课 · 导入 DAW 与 MIDI 编辑](../course-l09-daw-import/) · [📋 课程目录](../course-index/) · [下一课：第 11 课 · 人声与音效 →](../course-l11-vocal-sfx/)
-
-
 :::
 
 ::: en
-
 The last lesson imported generated results into a DAW. This one teaches **how to mix stems into something listenable**. The core idea: **mixing AI stems means accepting source, start and bleed first, then gain, balance, dynamics, space and mastering** — the wrong order only makes it thinner.
 
 ## What you will learn in this lesson
@@ -192,6 +189,4 @@ You pass if you can do three things: ① state the five-step mixing order; ② e
 ## Course navigation
 
 [← Previous: Lesson 9 · Importing to a DAW and MIDI Editing](../course-l09-daw-import/) · [📋 Catalogue](../course-index/) · [Next: Lesson 11 · Vocals and SFX →](../course-l11-vocal-sfx/)
-
-
 :::

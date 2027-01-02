@@ -16,13 +16,14 @@ instances: []
 sources:
   - https://help.suno.com/en/articles/6141505
   - https://help.suno.com/en/articles/2409601
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "分段生成应检查同一项目的扩展位置、歌词修改和接缝处理；无关曲目播放无法证明平台保留了前段内容或延长后结构仍然连贯。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -32,15 +33,11 @@ source_level: B
 
 长结构需要计划，一次生成没有计划。四分钟按八到十二段切，每段十六到三十二小节，单独写提示、单独生成，再到边界上拼。问题几乎都出现在边界：速度差、调性差、混响尾音不一致。判断要落到具体某个接缝的某个参数，而不是笼统说「后面散了」。
 
-## 读者前提与学习目标
-
-前提：你能按小节数切分段落，能在 DAW 里做重叠交叉淡化，并能听出速度与调性的偏差。学完后你应能做到四件事：画一张段落表；给每段写含相邻信息的提示；用重叠与交叉淡化缝合；把失败归到速度、调性、混响尾音或歌词中的一类。
-
 ## 为什么会这样
 
 接缝暴露的是三个参数：速度、调性、混响。两段差 2 BPM，三十秒后就能听出来；调性差一个全音，接上去像换了一首歌；前段尾音 2.5 秒、后段 0.8 秒，交界处会突然变干。模型在单段内擅长保持局部一致，但没有跨段的全局计划，长段落还会出现歌词重复、配器递减和能量曲线塌陷。最稳的接法是边界落在主和弦上，前段收束、后段同调同速进入；硬切只用于明确对比，比如室内乐切到电子鼓。
 
-## 可执行步骤
+## 上手操作
 
 1. 先画段落表：每段的小节数、调性、配器、情绪与进入点。
 2. 四分钟切成八到十二段，每段十六到三十二小节，逐段生成。
@@ -59,22 +56,7 @@ source_level: B
 
 分段生成对应图中的段落与接缝：写清每段如何进入与过渡，比只写段落名字更能守住长结构。
 
-## 具体案例：四分钟分段表
-
-下面是一张四分钟作品的段落表示例，数值为教学示例，实际以你的段落表为准。每段写好进入点与能量目标，再逐段生成与拼接。
-
-| 段 | 小节 | 调性与速度 | 进入与能量 | 接缝处理 |
-|---|---|---|---|---|
-| 前奏 | 16 | D 小调 90 BPM | 单音色渐入，能量低 | 停在 A 和弦，重叠 2 小节 |
-| 主歌 | 32 | D 小调 90 BPM | 加鼓，能量中低 | 交叉淡化 300 ms |
-| 预副歌 | 16 | D 小调 90 BPM | 抬能量，尾音缩短 | 统一尾音至 1.2 秒 |
-| 副歌 | 32 | D 小调 90 BPM | 全配器，能量高 | 硬切回主歌需明确对比 |
-| 间奏 | 16 | F 大调 90 BPM | 换调，情绪转亮 | 接缝落在共同和弦 |
-| 尾奏 | 16 | D 小调 90 BPM | 回落收束 | 自然衰减，不再叠混响 |
-
-工具能力按三类记录：官方声明取自平台文档，编辑实测取自本机按本页步骤复现的对照，编辑推断仅作流程建议；版本、价格、许可与隐私按 2026-11-28 核对，不写永久承诺。
-
-## 失败案例与排查
+## 常见故障定位
 
 - 三十秒后听着不对：两段速度差 2 BPM，回到段落表核对并统一速度。
 - 接上去像换歌：调性差一个全音，改到同调，或用共同和弦过渡。
@@ -82,10 +64,6 @@ source_level: B
 - 中段配器越来越薄：模型没有全局计划，按段落表逐段重生成。
 - 歌词重复或错乱：提示里带上相邻段歌词信息，生成后逐句核对。
 - 拼完整体塌陷：只在接缝处修，没做整段复听，按段落表逐段回查能量曲线。
-
-## 练习与验收标准
-
-选一段四分钟结构，交付一张段落表、每段三到五条候选的评分表，以及一张接缝判定表。验收标准是：段落数、小节数与调性速度写全；每段提示含相邻段信息；接缝落在主和弦或明确对比处；重叠两小节且交叉淡化在 200 到 500 毫秒；两段混响尾音一致；整段复听后每个接缝都有判定；失败能归到速度、调性、混响尾音或歌词中的一类。做到这些，你守住的是结构，而不是把几段好听的音频硬接在一起。
 
 ## 相关条目
 
@@ -99,15 +77,11 @@ Ask for four minutes in one pass and the model gives you an opening, loses the m
 
 Long form needs a plan; one generation has none. Cut four minutes into eight to twelve sections of sixteen to thirty-two bars, prompt each one, then stitch at the boundaries. The faults nearly always sit at a boundary: tempo drift, key change or mismatched reverb tail. Judge a specific parameter at a specific seam rather than saying the ending fell apart.
 
-## Prerequisites and learning goals
-
-You need to split a piece by bar count, make overlapping crossfades in a DAW, and hear tempo and key deviations. By the end you should be able to draw a section table; write each prompt with neighbouring-section information; stitch with overlap and crossfade; and classify a failure as tempo, key, reverb tail or lyric.
-
 ## Why it happens
 
 Three parameters give a seam away: tempo, key and reverb. Two BPM of drift is audible after thirty seconds; a whole tone of key change sounds like another song; a 2.5-second tail meeting a 0.8-second tail goes abruptly dry. A model keeps local consistency within one section but has no global plan across sections, and long spans invite repeated lyrics, thinning instrumentation and a collapsing energy curve. The safest join lands on the tonic chord, with the first section closing and the next entering in the same key and tempo. Save hard cuts for deliberate contrast, such as chamber music into electronic drums.
 
-## Executable steps
+## Walkthrough
 
 1. Draw a section table first: bars, key, instrumentation, mood and entrance point for each section.
 2. Cut four minutes into eight to twelve sections of sixteen to thirty-two bars and generate them one at a time.
@@ -141,7 +115,7 @@ Below is an example section table for a four-minute piece. Values are teaching e
 
 Record tool capability in three categories: official statements come from platform documentation, editorial tests come from comparisons reproduced on this machine, and editorial inferences are workflow suggestions only. Versions, prices, licences and privacy terms were checked on 2026-11-28; no permanent claim is made.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - It sounds wrong thirty seconds in: two sections differ by 2 BPM; return to the table and unify tempo.
 - The join sounds like another song: a whole tone of key change; move to the same key or pivot on a shared chord.
@@ -150,11 +124,7 @@ Record tool capability in three categories: official statements come from platfo
 - Lyrics repeat or break: include neighbouring lyrics in the prompt and check line by line after generation.
 - The whole piece collapses: seams were fixed without a full listen; review the energy curve section by section.
 
-## Exercise and acceptance criteria
-
-Take a four-minute structure and submit a section table, a score table of three to five candidates per section, and a seam verdict table. Pass when section count, bars, key and tempo are written down; each prompt includes neighbouring information; seams land on the tonic or a deliberate contrast; two bars overlap with a 200 to 500 ms crossfade; the two reverb tails match; every seam has a verdict after a full listen; and each failure is classified as tempo, key, tail or lyric. Then you have preserved the form rather than hard-joining a few good-sounding clips.
-
-## Related entries
+### Related entries
 
 See also: [[glossary:tempo]], [[glossary:key]], [[glossary:ternary-form]].
 :::

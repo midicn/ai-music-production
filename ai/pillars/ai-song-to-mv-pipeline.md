@@ -34,11 +34,12 @@ sources:
   - "https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/core/qa_audio.py"
   - "https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/core/mv_worker.py"
   - "https://studio.midicn.com/"
-updated: "2027-01-01"
+updated: 2027-01-02
 reviewed_on: "2027-01-01"
 next_review: "2027-07-01"
 freshness: "current"
 source_level: "B"
+content_type: article
 ---
 
 ::: zh
@@ -139,6 +140,11 @@ MV 不是把动态波形铺在封面上。一个可交付的 MV 管线至少包�
 - [AI 歌词与提示词手册](../ai-lyrics-prompting-playbook/)：把主题卡变成稳定的输入。
 - [AI 混音与质量验收](../ai-music-mixing-qa/)：S3 与 S4 的具体做法。
 
+### 关联条目
+
+[[glossary:mastering]]、[[glossary:true-peak]]、[[glossary:sync-license]]
+:::
+
 ::: en
 Making AI music release-ready is rarely about the generate button. It is about a pipeline with clear inputs, outputs and hard gates from theme card to finished MV. Studio's S0–S6 process locks variables that should not change, keeps a full record, and compares models on the same track.
 
@@ -193,3 +199,4 @@ No, but every line must be verified. Automatic alignment speeds up the work; man
 - [AI music commercial licensing](../ai-music-commercial-license/)
 - [AI lyrics and prompting playbook](../ai-lyrics-prompting-playbook/)
 - [AI mixing and quality assurance](../ai-music-mixing-qa/)
+:::

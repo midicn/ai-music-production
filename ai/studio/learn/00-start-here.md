@@ -17,17 +17,17 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/tree/main/music-studio/workbench
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/tree/main/music-studio/core
-updated: "2026-12-31"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "课程结构对应 AI音乐双站一体化总方案-v1 的 L00–L07；工具步骤对应 studio.midicn.com/workbench 与 deploy 页面（2026-12-31 复核）。"
 reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 欢迎来到 AI 音乐工坊。这门入门课不先讲“哪个模型最强”，而是先帮你避开最常见的浪费：**没有独显却先装 45 GiB 权重，或者本地已有显卡却从零手写分镜**。整个课程 8 节，每节都配一个能在工坊里当场验证的动作。
 
 ```image
@@ -80,11 +80,9 @@ source_level: B
 ## 接下来
 
 读下一课 [01 模型与许可](../l01-models-and-license/)，或先到 [AI 音乐工坊的 S0–S6 流程](../../how-it-works/) 了解为什么同一主题要跑多个模型。
-
 :::
 
 ::: en
-
 Welcome to AI Music Studio. This course does not start with “which model is best”; it starts by helping you avoid the common waste: **installing 45 GiB of weights on a laptop with no discrete GPU, or hand-writing storyboards when the machine is already capable**. There are eight lessons, each with an action you can verify in the studio right away.
 
 ```image
@@ -137,5 +135,4 @@ If the page fails to load, make sure you opened the site URL rather than a local
 ## Next
 
 Read [Lesson 01: models and licences](../l01-models-and-license/), or start with [the S0–S6 pipeline](../../how-it-works/) to understand why one theme runs through several models.
-
 :::

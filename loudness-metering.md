@@ -22,19 +22,16 @@ sources:
   - "https://support.spotify.com/us/artists/article/loudness-normalization/"
   - ITU-R BS.1770 响度测量方法的用途，参考公开标准说明。
   - 真峰值与采样峰值之差；数字音频惯例是主要依据。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 响度表与峰值表经常被当成同一个东西来读，其实它们回答的是不同问题。这一节把三类读数分开，给出完整播放与记录的流程，并说明为什么匹配响度是比较两版之前必须先做的一步。
-
-## 读者前提与学习目标
-
-开始前你需要一段可完整播放的节目、一个能同时显示采样峰值与响度的工具，以及一个导出后复测峰值的习惯。你不必先读完整份标准文本，但要理解加权、时间窗口与门限这三个词大意。读完这一节，你应能回答四件事：这些读数分别是什么、为什么它们不能互相替代、怎么在一段节目上把它们一起读、以及哪些做法会让读数看起来漂亮而音乐变差。学习目标是一句可执行的记录：这一段节目在规定测量范围内，整体响度、采样峰值与真峰值各是多少，条件是什么。
 
 ## 是什么：容易停住的地方
 
@@ -52,7 +49,7 @@ source_level: B
 {"src":"assets/images/prod-loudness-metering.svg","alt":"响度表的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Loudness Metering: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 确认交付规范中的测量范围、响度目标与真峰值上限，把它们写成一行记录。
 2. 从头到尾完整播放节目，记录整体响度、采样峰值、真峰值与需要的动态指标。
@@ -60,10 +57,6 @@ source_level: B
 4. 再做一版改变压缩的版本，在匹配响度后比较段落关系。
 5. 在导出文件上复测峰值，有损交付还要检查编码后的峰值，而不只看工程内部。
 6. 把测量条件、平台与格式写进交付记录，换平台后重新按第一步核对。
-
-## 具体案例
-
-第一个案例是 groove-000003 的鼓循环。渲染以后同时观察采样峰值、真峰值与短时响度的变化：三秒窗口会让连续的鼓点形成一个相对稳定的区间，而峰值会随每个音头跳动。两种读数节奏不同，正是它们的用途不同。第二个案例是 atepp-001114 的钢琴演奏数据。它提供动态素材；用固定音色渲染后再测，不把演奏数据当成已录音频，也不声称包含原现场掌声。把弱奏与强奏放在一起测，能看出整体响度对门限的依赖。第三个案例是 cyberhymnal-000001 的持续管风琴音。它适合比较持续响度与峰值：长音让响度读数稳定，但过载风险仍要在实际音频链上测，不能仅凭持续响度判断。三个案例分别覆盖节奏、动态与长音，合起来说明为什么只读一个数不够。
 
 ## 怎么听出来：听这几处
 
@@ -73,7 +66,7 @@ source_level: B
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":80,"label":"响度测量的稳定节奏","label_en":"A steady rhythm for metering","hint":"把节奏录入 DAW，用峰值表与响度表同时观察；改变重音后重测，比较峰值与短时响度的响应。","hint_en":"Record the rhythm in a DAW and watch peak and loudness meters together. Change accents and remeasure their different responses."}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 | 通过标准 |
 |---|---|---|---|
@@ -87,10 +80,6 @@ source_level: B
 
 把响度数字当成质量分数；把采样峰值当成真峰值；把播放平台的增益降低理解成重新压缩。这三条都指向同一个错误：把测量工具当成制作工具。响度表告诉你发生了什么，不告诉你应该怎样做；采样峰值只量样点，样点之间的重建峰要靠真峰值估算；平台降低回放增益通常不改变内部动态，另加限制的模式属于另一种操作。把读数与判断分开写，读数才不会被误用。
 
-## 练习与验收标准
-
-练习一：取一段节目完整播放，记录整体响度、采样峰值与真峰值，并注明测量范围与平台要求。练习二：做一版只降增益、一版改变压缩，匹配响度后描述段落关系的不同。练习三：在导出文件上复测真峰值，说明它与工程内部读数为何可能不同。验收标准是：能分清三类读数各自描述什么；能说明三秒窗口与整体积分的区别；能给出一套完整播放与记录的流程；看到命中某个 LUFS 就一定合格的说法时，能指出测量范围与动态代价这两个前提。四项都做到，这一节就算读完。
-
 ## 相关条目
 
 进一步对照：[[glossary:lufs]]、[[glossary:headroom]]、[[glossary:meter]]。
@@ -98,10 +87,6 @@ source_level: B
 
 ::: en
 Loudness meters and peak meters are often read as if they were the same instrument, but they answer different questions. This section separates the three readings, gives a workflow for full playback and logging, and explains why matching loudness must come before comparing two versions.
-
-## Reader prerequisites and learning goals
-
-You need a complete programme, a tool that shows sample peak and loudness together, and the habit of measuring again after export. You do not need the whole standard text, but you should know roughly what weighting, time window and gating mean. By the end you should answer four questions: what each reading is, why they cannot replace one another, how to read them together over one programme, and which practices make numbers look good while the music suffers. The goal is one usable record: for this programme and this measurement scope, the integrated loudness, sample peak and true peak, with the conditions noted.
 
 ## What it is: where people stall
 
@@ -124,14 +109,6 @@ Measure the complete programme using the required scope, logging integrated loud
 5. Re-measure peaks on the exported file, and check encoded peaks for lossy delivery rather than only the session.
 6. Write conditions, platform and format into the delivery log, and re-check from step one when the platform changes.
 
-## A concrete case
-
-The first case is the drum loop in groove-000003. After rendering, observe sample peak, true peak and short-term loudness together: the three-second window gives a fairly stable band across repeated hits while peaks jump with each attack. The two readings move at different rates because they measure different things. The second is the piano performance data in atepp-001114. It supplies dynamic material; measure a fixed-timbre render rather than treating the data as recorded audio or claiming original audience applause. Putting weak and strong passages in one measurement shows how integrated loudness depends on gating. The third is the sustained organ in cyberhymnal-000001, useful for comparing continuous loudness with peak level: a long note stabilises the loudness reading, but overload must still be measured in the actual audio path. The three cases cover rhythm, dynamics and sustained tone, showing together why one number is not enough.
-
-```image
-{"src":"assets/images/prod-loudness-metering-en.svg","alt":"响度表的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Loudness Metering: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
 ## How to hear it: what to listen for
 
 Render one drum loop or piano passage and observe peak and loudness together. Compare a gain-only reduction with a compressed version to examine their effects on musical contrasts. Sustained organ audio helps inspect continuous level, but loudness alone cannot diagnose overload; check actual peaks and the output path. Match loudness before switching versions, or the louder one will automatically sound better. Distinguish two kinds of change: with gain reduction alone, sectional relationships should stay the same; with compression changed, they should change. If both sound the same, your monitors or material cannot yet resolve the difference, so record that rather than forcing a conclusion.
@@ -140,7 +117,7 @@ Render one drum loop or piano passage and observe peak and loudness together. Co
 {"type":"rhythm","sig":"4/4","pattern":"e e e e e e e e","bpm":80,"label":"A steady rhythm for metering","label_en":"A steady rhythm for metering","hint":"Record the rhythm in a DAW and watch peak and loudness meters together. Change accents and remeasure their different responses.","hint_en":"Record the rhythm in a DAW and watch peak and loudness meters together. Change accents and remeasure their different responses."}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check | Pass condition |
 |---|---|---|---|
@@ -153,10 +130,6 @@ Render one drum loop or piano passage and observe peak and loudness together. Co
 ## Common misconceptions
 
 Treating the loudness number as a quality score; treating sample peak as true peak; reading a platform's gain reduction as re-compression. All three share one error: using a measurement tool as a production tool. The meter says what happened, not what to do; sample peak measures samples while reconstruction needs true-peak estimation; lowering playback gain normally leaves internal dynamics alone, and a mode that adds limiting is a different operation. Keep readings and judgements in separate columns and the numbers stay useful.
-
-## Practice and acceptance criteria
-
-Practice one: play a programme from start to finish, log integrated loudness, sample peak and true peak, and note the scope and platform requirement. Practice two: make a gain-only version and a compressed version, then describe the difference in sectional relationships at matched loudness. Practice three: re-measure true peak on the export and explain why it may differ from the session reading. Acceptance: you can say what each of the three readings describes; you can explain the difference between a three-second window and an integrated measure; you can describe a full playback and logging workflow; and when someone claims one LUFS value guarantees success, you can name the missing scope and dynamic-cost premises. All four mean this section is done.
 
 ## Related entries
 

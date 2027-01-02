@@ -19,11 +19,12 @@ sources:
   - https://tech.ebu.ch/publications/r128
   - https://www.itu.int/rec/R-REC-BS.1116-3-201502-I/en
   - https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/
-updated: "2026-11-29"
+updated: 2027-01-02
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -46,17 +47,11 @@ source_level: B
 ## 记录字段与通过线
 每轮记录：文件标识与哈希、测量窗口、对齐前综合响度与真峰值、施加的增益量、对齐后测量值、是否触发限幅、监听系统与校准音量。通过线写成条件，例如“对齐后两者综合响度差在约定容差内，真峰值不高于目标上限，且独立听者不再把响度列为首要差异”。未达标就写具体数值，不写“差不多”。量表分数只是筛子，不是法律意见或作品排名。
 
-## 具体案例：参考曲比候选响四 LU
-一段三十秒候选的综合响度比参考低四 LU。第一轮只加四 dB 增益，真峰值仍在目标上限以下，盲听中响度不再被列为差异，听者转向指出高频更亮。第二轮另取一份候选，先压缩再提升同量增益，结果响度数值相同但听感变闷。两轮对照说明：数值对齐只能排除响度这一变量，动态处理会引入新变量，必须单独记录。结论按核验日标明，见[可复现性](../reproducibility/)。
-
-## 失败案例与排查
+## 常见故障定位
 常见失败有五类：只看峰值不看综合响度，导致短片段误判；用瞬时窗口当最终结论；在已限幅的参考上继续对齐；播放系统音量中途被改动；文件名泄露让听者预期偏向某一方。逐项回到冻结清单，一次只恢复一个变量。若对齐后差异仍明显，先查动态和频率，不要继续加大增益；那只会带来削波或畸变。等响度是盲听的前提，不是评分的高低。参见[参考匹配](../reference-matching/)。
 
 ## 权利、平台与证据边界
 响度合规只说明测量值满足某规格，不说明素材授权、输出商用或平台条款已获准。目标值、上限和测量方法按具体投放规格与核验日 2026-11-29 记录，不写永久承诺。你测得的数值来自自己的样本与设备，是流程证据，不是对某模型的音质判决，也不能替代正式母带交付前的全项检查。
-
-## 练习与验收标准
-选一份有权使用的参考和一份候选，按协议完成两轮：第一轮纯增益，第二轮加入一个动态变量。提交原始文件、对齐文件、测量截图、记录表与结论。验收要求：另一人按同一清单能复现测量方向；响度差、真峰值与容差都有数值；结论写成带日期、目标值与测量窗口的一句话。做到这些，响度对齐才从“凭耳朵调”变成可复核的证据。
 :::
 
 ::: en
@@ -82,12 +77,9 @@ Log per round: file identifier and hash, measurement window, pre-match integrate
 ## Worked case: the reference is four LU louder
 A thirty-second candidate measures four LU below the reference. In round one, four dB of pure gain leaves true peak below the ceiling; listeners stop naming loudness and start pointing out brighter highs. In round two, a different candidate is compressed before the same gain lift: the loudness number matches but the result feels duller. The two rounds show that numeric matching removes only the loudness variable; dynamics processing adds a new one and must be logged separately. State the conclusion with its verification date; see [reproducibility](../reproducibility/).
 
-## Failure cases and troubleshooting
+## Troubleshooting
 Five failures are common: judging a short clip by peak alone, treating the momentary window as the final result, matching to an already-limited reference, changing the monitoring level mid-test, and letting filenames bias listener expectation. Return to the frozen checklist and restore one variable at a time. If differences remain after matching, examine dynamics and frequency before adding more gain; that only brings clipping or distortion. Level matching is the precondition for blind listening, not a score. See [reference matching](../reference-matching/).
 
-## Rights, platform and evidence boundary
+### Rights, platform and evidence boundary
 Loudness compliance only means the measurement meets a specification; it does not clear materials, commercial output or platform terms. Record targets, ceilings and measurement methods against the specific placement and verification date 2026-11-29, and make no permanent promise. Your numbers come from your own samples and monitoring chain: process evidence, not a model sound-quality verdict, and not a substitute for the full pre-master check.
-
-## Exercise and acceptance criteria
-Pick one reference and one candidate you are cleared to use, and run two rounds: pure gain first, then one dynamics variable. Submit original and matched files, measurement captures, the record sheet and a conclusion. Acceptance requires that another person following the same checklist reproduces the direction of measurement, that loudness difference, true peak and tolerance are all numeric, and that the conclusion is one dated sentence with target and window. Level matching then becomes reviewable evidence.
 :::

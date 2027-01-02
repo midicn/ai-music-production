@@ -33,11 +33,12 @@ sources:
   - "https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline"
   - "https://studio.midicn.com/"
   - "https://github.com/comfyanonymous/ComfyUI"
-updated: "2027-01-01"
+updated: 2027-01-02
 reviewed_on: "2027-01-01"
 next_review: "2027-07-01"
 freshness: "current"
 source_level: "B"
+content_type: article
 ---
 
 ::: zh
@@ -143,6 +144,11 @@ midicn Studio 的工作台是纯前端工具：可以在浏览器里填写主题
 
 搭好环境后，读[从主题到 MV 的完整管线](../ai-song-to-mv-pipeline/)把生成变成可交付成品；如果还没选定模型，回到[本地模型横评地图](../local-ai-music-models-2026/)按任务挑第一款。
 
+### 关联条目
+
+[[glossary:latency]]、[[glossary:bit-depth]]、[[glossary:clipping]]
+:::
+
 ::: en
 A local AI music workstation is less about buying a new computer than about **knowing your machine's limits, where every model comes from and where each generation record is stored**. midicn Studio separates the workflow into three choices: theme and model, online third-party API or local engine, then results returned to the asset library and ledger. This page expands the local route into five steps.
 
@@ -201,3 +207,4 @@ No. Jobs, drafts and settings live in your chosen browser or workspace, and the 
 ## Next steps
 
 Turn generation into delivery with the [theme-to-MV pipeline](../ai-song-to-mv-pipeline/), or pick your first model in the [local model comparison map](../local-ai-music-models-2026/).
+:::

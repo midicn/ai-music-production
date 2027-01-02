@@ -24,11 +24,12 @@ sources:
   - Avid Sibelius Reference Guide，Dynamic Parts、Magnetic Layout 与 Review 章节（官方文档）。
   - Elaine Gould, Behind Bars, Faber，分谱与总谱的版面规则。
   - MusicXML 4.0 规范，导入导出的字段定义。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -37,10 +38,6 @@ source_level: B
 ## 拿到一份别人的谱
 
 先看三件事：拍号与速度有没有落在正确的小节，移调乐器是否按谱表设置，歌词与力度是否还在各自的位置。导入器会把认得的记号放进去，认不出的变成文字或直接丢失。先别动版面，把结构对齐，再谈排版。结构错一小节，后面每一页都要跟着挪。
-
-## 读者前提与学习目标
-
-开始前只要能认出拍号、调号与力度记号，并知道分谱是随总谱生成的，就够用了。不需要先学完所有设置，知道导入会认出一部分记号、丢掉另一部分即可。读完应做到四件事：按清单完成导入后的清理；说明为什么结构没对齐之前不能排版；解释 Dynamic Parts 与总谱的同步关系；说出 Magnetic Layout、House Style 与 Document Setup 各管什么。文中的检查项与开关都是起点和示例，用来建立尺度感，不是固定做法。下面的可执行步骤、具体案例、失败排查与练习验收，是通向这些目标的具体路径。
 
 ## 导入后的清理清单
 
@@ -67,7 +64,7 @@ Sibelius 的 Dynamic Parts 从总谱生成，改总谱时分谱同步。分谱�
 {"src":"assets/images/prod-notation-sibelius.svg","alt":"Sibelius 工作流的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for A Sibelius Workflow: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 打开导入的谱，先按清单检查拍号、调号、速度与小节线是否对齐。
 2. 检查连音线与三连音的跨小节与括号，确认移调乐器按谱表设置。
@@ -84,11 +81,7 @@ Magnetic Layout 负责避让，关掉它会得到更多自由，也会得到更�
 
 三个开关的作用层次不同：Magnetic Layout 管局部碰撞，House Style 管全局样式，Document Setup 管页面骨架。关掉避让看似自由，实则把碰撞的责任转嫁给你。导入合格样式比逐项调快，是因为样式是一套互相配合的值。改纸张会让所有手动断行重算，所以它要最先定。三个都动过之后，必须用 PDF 做最终核对。
 
-## 具体案例
-
-拿 musicnet-000248 做第一组对照：木管五重奏的五份分谱各自独立，适合检查 Dynamic Parts 是否跟着总谱改，照可执行步骤第 7 步逐份看。第二组用 cyberhymnal-000005，四声部赞美诗加管风琴的声部与和声规矩，导入后最容易看出清理是否到位。第三组用 pdmx-000600，《拉德茨基进行曲》反复多、段落短，分谱的跳转与排练号最容易被改乱；pdmx-000007 声部密，适合检查总谱到分谱的版面继承。这些都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -109,16 +102,6 @@ Magnetic Layout 负责避让，关掉它会得到更多自由，也会得到更�
 {"type":"instrument","gm":"Church Organ","synth":"blown","phrase":["C4","E4","G4","C5"],"label":"赞美诗的四声部","label_en":"Four voices in a hymn","hint":"听四个声部是否同时换气，再想它们在总谱与分谱上各占一行","hint_en":"Hear whether the four voices breathe together, then picture each one on its own staff"}
 ```
 
-## 练习与验收标准
-
-练习一：在 cyberhymnal-000005 上按清理清单逐项检查。验收标准是能说明为什么结构没对齐之前不能排版，以及清单各项的传播顺序。
-
-练习二：在 musicnet-000248 上改动一次总谱，再逐份检查分谱。验收标准是能说出 Dynamic Parts 的同步关系，以及手动覆盖为什么会失效。
-
-练习三：分别调整 Magnetic Layout、House Style 与 Document Setup，记录各自的用途。验收标准是能说明三个开关管的是局部碰撞、全局样式还是页面骨架。
-
-练习四：为一份谱做交付前核对。验收标准是把分谱当独立文件读一遍，并确认字体与间距在对方机器上不会变样。
-
 ## 相关条目
 
 进一步对照：[[glossary:score]]、[[glossary:full-score]]、[[instrument:voice]]。
@@ -134,10 +117,6 @@ A MusicXML file from someone else rarely opens ready to print. The first hour de
 ## A score someone else wrote
 
 Check three things first: whether time signatures and tempo marks land on the right bar, whether transposing instruments follow their staves, and whether lyrics and dynamics still sit where they belong. The importer keeps what it recognises; the rest becomes text or disappears. Leave the layout alone until the structure lines up. One bar off and every page after it shifts.
-
-## Prerequisites and learning goals
-
-Before starting, it is enough to recognise time signatures, key signatures and dynamics and know that parts are generated from the score. You do not need every setting first; knowing that import recognises some markings and drops others is enough. By the end you should be able to do four things: complete the clean-up checklist; explain why layout waits until structure aligns; describe how Dynamic Parts stay in sync with the score; and say what Magnetic Layout, House Style and Document Setup each control. The checks and switches here are starting points and examples for getting a sense of scale, not fixed practice. The executable steps, concrete case, troubleshooting and exercises below are the route to those goals.
 
 ## Clean-up checklist
 
@@ -160,7 +139,7 @@ Sibelius generates Dynamic Parts from the score, and a score edit reaches the pa
 
 Sync means the score is the source and the part the result; but objects moved by hand keep local positions, becoming exceptions outside the source. The more exceptions, the more often a part needs another look after a big edit. Give parts their own page and staff size because a player sees a different page from a conductor. Rehearsal marks, cues and page turns only surface in the part; a tidy score says nothing.
 
-## Executable steps
+## Walkthrough
 
 1. Open the imported score and check time signatures, key, tempo and barlines against the list.
 2. Check slurs and triplets across bars with complete brackets, and transposing instruments against staff settings.
@@ -177,11 +156,7 @@ Magnetic Layout handles collision avoidance. Turn it off and you gain freedom an
 
 The switches work at different levels: Magnetic Layout handles local collisions, House Style global styling, and Document Setup the page skeleton. Turning off avoidance seems to free you but actually transfers collision work to you. Importing a good style beats adjusting each value because a style is a set of values that work together. Changing paper recalculates every manual break, so it must be settled first. After all three have changed, a PDF is the final check.
 
-## A concrete case
-
-Use musicnet-000248 for the first comparison: a woodwind quintet has five independent parts, ideal for checking whether Dynamic Parts follow a score edit; follow step 7 part by part. The second pair is cyberhymnal-000005, whose four-part hymn and organ have regular voices and harmony, so import problems are easy to spot. The third is pdmx-000600, the Radetzky March, where many repeats and short sections make part jumps and rehearsal marks easy to scramble; pdmx-000007 has dense voices and suits checking layout inheritance from score to part. All are in this page's instance list and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -212,7 +187,7 @@ Exercise three: adjust Magnetic Layout, House Style and Document Setup and log e
 
 Exercise four: perform a pre-delivery check on a score. The acceptance criterion is reading each part as a separate document and confirming fonts and spacing survive on another machine.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:score]], [[glossary:full-score]], [[instrument:voice]].
 :::

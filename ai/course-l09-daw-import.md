@@ -15,15 +15,15 @@ links: []
 sources:
   - https://ai.midicn.com/daw-import-checklist/
   - https://ai.midicn.com/midi-post-editing/
-updated: "2026-12-12"
+updated: 2027-01-02
 reviewed_on: 2026-12-12
 next_review: 2027-06-10
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 阶段三开始。前两阶段你在「生成」层面打转，这一课起进入「成品」层面：把生成结果拖进宿主工程（DAW），让它变成能改的东西。核心观念：**导入前先认清拿到的是什么**——混音成品、分轨、MIDI、工程文件，四类素材的处理完全不同。
 
 ## 这节课你将学到
@@ -61,7 +61,7 @@ source_level: B
 
 ## 动手：听演奏感的微差
 
-量化要克制，因为「全量量化会把演奏感一起修没」。这段节奏带切分与附点（不是死板的四分音符），听听这种「不绝对对齐网格」的呼吸感——这正是真实演奏比机器「准」却更动人的地方。⚠️ 诚实说明：真正的「量化前后对比」需要你对生成 MIDI 实际做两次导出（全量量化 vs 克制量化）来听，浏览器合成示意只能帮你建立「微差 = 人味」的直觉。真实作业时，你会对生成的 MIDI 做克制量化，保留演奏感的微差。
+量化要克制，因为「全量量化会把演奏感一起修没」。这段节奏带切分与附点（不是死板的四分音符），听听这种「不绝对对齐网格」的呼吸感——这正是真实演奏比机器「准」却更动人的地方。注意： 诚实说明：真正的「量化前后对比」需要你对生成 MIDI 实际做两次导出（全量量化 vs 克制量化）来听，浏览器合成示意只能帮你建立「微差 = 人味」的直觉。真实作业时，你会对生成的 MIDI 做克制量化，保留演奏感的微差。
 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e e q q e e q q e e q","bpm":104,"label":"演奏感微差：带切分与附点的节奏","label_en":"Performance feel: a rhythm with syncopation and dots","hint":"浏览器合成示意；注意它不绝对对齐网格的呼吸感。真正的量化前后对比需对生成 MIDI 实际导出对比。","hint_en":"A browser-synthesized sketch; note its un-quantized breathing. A real before/after quantization comparison requires exporting your generated MIDI twice."}
@@ -96,12 +96,9 @@ source_level: B
 ## 课程导航
 
 [← 上一课：第 8 课 · 结构控制：分段生成与曲式](../course-l08-structure-control/) · [📋 课程目录](../course-index/) · [下一课：第 10 课 · 分轨与混音基础 →](../course-l10-mixing-stems/)
-
-
 :::
 
 ::: en
-
 Stage three begins. The first two stages stayed at the "generation" level; from this lesson on we move to the "finished product" level: drag generated results into a host project (DAW) and turn them into something editable. The core idea: **know what you got before importing** — a finished mix, stems, MIDI and project files are four materials handled very differently.
 
 ## What you will learn in this lesson
@@ -139,7 +136,7 @@ Correct pitch in generated MIDI is only the start. **Dynamics, micro-timing and 
 
 ## Hands-on: hear the micro-timing of performance
 
-Quantize sparingly, because "full quantization edits the performance feel away too". This rhythm carries syncopation and dots (not stiff quarter notes) — listen to that "breathing" that is not snapped absolutely to the grid, exactly where real performance is more moving than machine "accuracy". ⚠️ Honest note: a real before/after quantization comparison requires exporting your generated MIDI twice (full vs sparing quantization) to listen; the browser sketch only builds the intuition that "micro-timing = humanity". In the real task you will quantize generated MIDI sparingly, keeping the performance feel.
+Quantize sparingly, because "full quantization edits the performance feel away too". This rhythm carries syncopation and dots (not stiff quarter notes) — listen to that "breathing" that is not snapped absolutely to the grid, exactly where real performance is more moving than machine "accuracy". 注意： Honest note: a real before/after quantization comparison requires exporting your generated MIDI twice (full vs sparing quantization) to listen; the browser sketch only builds the intuition that "micro-timing = humanity". In the real task you will quantize generated MIDI sparingly, keeping the performance feel.
 
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q e e q q e e q q e e q","bpm":104,"label":"Performance feel: a rhythm with syncopation and dots","label_en":"Performance feel: a rhythm with syncopation and dots","hint":"A browser-synthesized sketch; note its un-quantized breathing. A real before/after quantization comparison requires exporting your generated MIDI twice.","hint_en":"A browser-synthesized sketch; note its un-quantized breathing. A real before/after quantization comparison requires exporting your generated MIDI twice."}
@@ -174,6 +171,4 @@ You pass if you can do three things: ① name the four material types and their 
 ## Course navigation
 
 [← Previous: Lesson 8 · Structure Control: Segmented Generation and Form](../course-l08-structure-control/) · [📋 Catalogue](../course-index/) · [Next: Lesson 10 · Stems and Mixing Basics →](../course-l10-mixing-stems/)
-
-
 :::

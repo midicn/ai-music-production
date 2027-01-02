@@ -30,15 +30,15 @@ instances:
 sources:
   - 产品定位、Kit 与行结构与订阅方式——依据来自厂商公开页面。
   - 循环的使用与再分发限制，对照厂商许可说明整理。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Arcade 循环音源">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -89,10 +89,6 @@ source_level: B
   <text x="36" y="648" font-family="system-ui,sans-serif" font-size="10" fill="#6E6A64">本篇结构示意 · 依据本页小节标题生成</text>
 </svg>
 ```
-## 读者前提与学习目标
-
-你需要一个能加载插件的宿主、一段自己定的速度，以及一个明确的交付期限；不需要先听完所有 Kit，但要能听出循环接缝、行的变体与叠行后的频段拥挤。读完应当会做四件事：说清循环播放器与采样器的边界；判断一次工作该用循环铺底还是从零编；用一条起点流程完成"对齐—叠行—让频"；在表格里认出订阅失效、接缝、撞素材与 CPU 这几类失败并给出动作。写到的速度与起点设置都是示例：先把这条立住，才不会把"铺得快"误当成"交得出"。
-
 ## 适用工作
 
 给广告或短视频在半小时内铺好鼓、贝斯与和声，交出一份能直接混的草稿。给播客或游戏关卡做循环背景，按段落切换 Kit 与行。用现成循环搭 demo，再让乐手把关键声部换成真录音。给电子流行加一层切片人声或质感，保留原来的律动。给现场做可触发的循环层，跟着宿主速度走。把同一条底做成长短两个版本，改结构不必重录。
@@ -109,13 +105,9 @@ source_level: B
 {"src":"assets/images/prod-output-arcade.svg","alt":"Arcade 循环音源的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Output Arcade: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，在空工程里设一个速度起点，把 groove-000037 这类一小节鼓循环对齐到小节线，听重复两遍时接缝是否接得住。第二步，在 groove-000012 这类短鼓底上试按键切换，起点让变体落在句尾，听切换有没有断开律动。第三步，叠一条贝斯行，起点把低频让出来，听鼓底与贝斯是否各占一层。第四步，在 oga-000076 这类四小节循环里对照同一 Kit 的变体与长度，起点用最短的一版，听是否比长版更贴结构。第五步，在 oga-000267 这类近两分钟的电子织体里试旋律行的进出，起点把它放在第二段，听进入时有没有抢鼓的位置。第六步，用滤波与宏把叠行后的频段让开，起点只动一行的滤波，听拥挤是否缓解。第七步，把用到的行导成分轨，再停订阅测试工程是否还能打开。每步只改一处，改完回听一次。
-
-## 具体案例
-
-库里的四条都能作为核查参照，但都不是 Arcade 的工程文件。groove-000037 是 116 BPM 的拉丁桑巴一小节鼓循环：用它试循环起点与叠行，起点对齐到小节线，听重复两遍时接缝是否干净。groove-000012 是 80 BPM 的放克鼓底，短到能听清切换：用它试按键切换，起点让变体落在句尾，听律动是否断开。oga-000076 是四小节鼓循环：用它对照同一个 Kit 里鼓行的变体与长度，起点用最短版，听结构是否更紧。oga-000267 是近两分钟的电子织体：用它对照旋律行在结构里怎么进出，起点放在第二段，听进入时是否抢位置。这些曲目提供可听参照，不能替你判断自己工程的速度与调性是否匹配。
 
 ## 怎么听出来
 
@@ -132,7 +124,7 @@ source_level: B
 - 长工程里大量触发会吃 CPU 与磁盘读取，冻结或导成分轨更稳。
 - 判断要不要用循环，先看成品是否需要独特性，而不是看今天剩多少时间。
 
-## 失败案例与排查
+## 常见故障定位
 
 下面几种情形在循环工作流里最常见。左列是听到的或遇到的现象，中列是被忽略的环节，右列是可执行的核查动作。
 
@@ -155,10 +147,6 @@ source_level: B
 
 先学 Kit 与行的触发、循环起点与长度、跟随宿主速度与锁调。先在空工程里把一条鼓循环和一条旋律循环对齐，再读这里的采样器、速度、循环与片段三篇。把这三件事当成一条验证链：对齐得上、切换得顺、让得开频段，才算真正用起这套工具。
 
-## 练习与验收标准
-
-验收看动作，不看说法。第一，能说清循环播放器与采样器的边界。第二，能把一条循环重复两遍且接缝听不出。第三，能在句尾切换变体而不断律动。第四，能叠三行并通过滤波让开频段。第五，能把用到的行导出成不依赖订阅的分轨。第六，能在表格八种情形里认出至少三种并给出动作。六项里做到五项，就可以把 Arcade 用进自己的交付流程；做不到的回到对应那一节。
-
 ```audiolab
 {"type":"instrument","gm":"Synth Bass 1","synth":"plucked","phrase":["C2","C2","G2","A2","C3"],"label":"一条可循环的低音动机","label_en":"A loopable bass motif","hint":"先听重复两遍是否接得住，再想这一行该让出多少频段","hint_en":"Hear whether the repeat joins cleanly, then decide how much low end this row should leave"}
 ```
@@ -169,8 +157,6 @@ source_level: B
 :::
 
 ::: en
-
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Output Arcade">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -225,10 +211,6 @@ source_level: B
 {"src":"assets/images/prod-output-arcade-en.svg","alt":"Arcade 循环音源的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Output Arcade: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## Prerequisites and learning goals
-
-You need a host that loads plug-ins, a tempo you have decided and a clear delivery deadline; you do not need to hear every Kit first, but you must be able to hear loop seams, row variations and congestion after stacking. By the end you should be able to say where a loop player ends and a sampler begins; judge whether a job wants loops as a bed or parts built from scratch; run one starting workflow from alignment through stacking to making space; and recognise subscription loss, seams, collisions and CPU failures in the table and name an action for each. Tempos and starting settings below are examples. Fix that idea first or "fast to lay down" will keep being mistaken for "ready to deliver".
-
 ## Jobs it covers
 
 Lay a drum, bass and harmony bed under an ad or short video and hand over a mixable draft. Build a looping background for a podcast or game level, switching kits and rows by section. Sketch a demo from loops, then have players replace key parts with real recordings. Add a sliced vocal or texture layer to electronic pop while keeping the groove. Run a triggerable loop layer live that follows tempo. Cut long and short versions of one bed without re-recording.
@@ -241,13 +223,9 @@ Content comes as kits: loops in one style, split into rows for drums, bass, melo
 
 That principle places the boundary at triggering, start point, length, filter and level: you cannot change a note inside a loop, and you cannot bring your own samples. Put that in the selection judgement up front so the route does not turn out wrong halfway through. The heavy prefabricated mix is structural too: every row arrives balanced, so stacking congests, and making frequency space is work you must do yourself.
 
-## Executable steps
+## Walkthrough
 
 First, set a starting tempo in an empty project and align a one-bar drum loop like groove-000037 to the bar line, hearing whether the seam holds after two repeats. Second, try key switching on a short funk bed like groove-000012, placing variations at the end of a phrase at a starting point and hearing whether the switch breaks the groove. Third, stack a bass row, leaving low end clear at a starting point and hearing whether drums and bass occupy separate layers. Fourth, compare variations and lengths in a four-bar loop like oga-000076, starting with the shortest version and hearing whether it fits the structure better. Fifth, try a melodic row's entry in a long electronic texture like oga-000267, starting it in the second section and hearing whether it takes the drums' place. Sixth, use filter and macros to open the stacked spectrum, moving only one row's filter at a starting point and hearing whether congestion eases. Seventh, export the used rows as stems and test whether the project still opens after pausing the subscription. Change one thing at a time and play back after each.
-
-## Concrete cases
-
-All four references work as checks, but none is an Arcade project. groove-000037 is a one-bar samba loop at 116 BPM: use it to test loop start and stacking, aligning to the bar line and hearing whether the seam is clean after two repeats. groove-000012 is an 80 BPM funk bed short enough to hear switching: use it for key changes, starting the variation at the phrase end and hearing whether the groove breaks. oga-000076 is a four-bar drum loop: use it to compare variations and lengths within one kit, starting with the shortest and hearing whether the structure tightens. oga-000267 is a nearly two-minute electronic texture: use it for a melodic row's entry and exit, starting it in the second section and hearing whether it takes over the drums' place. These tracks provide playable references; they cannot tell you whether your own tempo and key match the kit.
 
 ## What to listen for
 
@@ -264,7 +242,7 @@ Place the check at three listening points. First the seam: repeat a loop twice, 
 - Dense triggering costs CPU and disk reads; freezing or exporting stems is steadier.
 - Decide whether to use loops by asking if the finished piece must be unique, not by how little time is left today.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 These are the detours most common in a loop workflow. The left column is what you hear or meet, the middle the overlooked link, the right an action you can take.
 
@@ -286,10 +264,6 @@ For full control, chop loops in a sampler or build parts in a synth such as Seru
 ## First three things
 
 Learn kit and row triggering, loop start and length, and tempo following with key lock. Line up a drum loop and a melodic loop in an empty project, then read the site's sampler, tempo, and loops entries. Treat these three as one verification chain: aligned, switchable and frequency-cleared.
-
-## Practice and acceptance criteria
-
-Judge actions, not claims. One: say where a loop player ends and a sampler begins. Two: repeat a loop twice with no audible seam. Three: switch variations at a phrase end without breaking the groove. Four: stack three rows and open the spectrum with filter. Five: export used rows as stems with no subscription dependency. Six: recognise at least three of the eight situations in the table and give an action for each. Manage five of the six and Arcade is ready for your delivery; revisit the relevant section for the rest.
 
 ```audiolab
 {"type":"instrument","gm":"Synth Bass 1","synth":"plucked","phrase":["C2","C2","G2","A2","C3"],"label":"一条可循环的低音动机","label_en":"A loopable bass motif","hint":"先听重复两遍是否接得住，再想这一行该让出多少频段","hint_en":"Hear whether the repeat joins cleanly, then decide how much low end this row should leave"}

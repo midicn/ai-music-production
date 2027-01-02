@@ -21,18 +21,15 @@ instances:
 sources:
   - Udo Zölzer, DAFX.
   - Sound On Sound, saturation explained.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能在插件里找到驱动量、混量与输出补偿，也能听出干净正弦或贝斯在加入谐波后的变化。不需要先学傅里叶分析，但要知道非线性会把正弦波折出整数倍频率，也会把峰值压圆。读完你应该能说明：饱和与"失真"为什么不是同义词；曲线对称与否如何决定二次或三次谐波；以及在一条贝斯或鼓组上，靠什么对照判断声音是变密而不是变破、输出补偿有没有让效果只是变响。
-
 ## 这件事难在哪
 
 饱和常被当作"失真"的同义词。它确实来自非线性，但目的通常不是破坏，而是增加谐波、压住尖峰，让声音在同样的响度下更靠前。
@@ -71,7 +68,7 @@ Drive 决定进入曲线的电平，混音控制干湿，输出补偿避免效�
 {"src":"assets/images/prod-saturation.svg","alt":"饱和器的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Saturation: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定一条人声、贝斯或鼓组素材，保留干净旁通版，打开输出补偿避免响度差干扰。
 2. 从轻驱动起，逐档增加，每档都匹配响度后听峰值是否变圆、中频是否变实。
@@ -80,15 +77,7 @@ Drive 决定进入曲线的电平，混音控制干湿，输出补偿避免效�
 5. 在鼓组总线小量使用，听整体是否变密而不是变破；若变破，退回驱动量。
 6. 混量从较小值开始试，确认并联干声是否保住了原来的起音与轮廓。
 
-## 具体案例
-
-场景一：一条人声想更实。可核查的做法是从轻驱动起逐档试，匹配响度后只听中频是否变实、峰值是否变圆；若起砂，说明推过了需要的范围。
-
-场景二：贝斯在小音箱上听不见。加少量饱和，让谐波补上中频，再匹配响度对照；判断是否真的更容易被听见，而不是单纯变响。
-
-场景三：鼓组加饱和后镲片起沙。先确认是否启用过采样，再退回驱动量；每次只改一项，分清是混叠还是谐波过密。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -100,23 +89,12 @@ Drive 决定进入曲线的电平，混音控制干湿，输出补偿避免效�
 
 排查顺序建议为：先匹配响度，再确认驱动量，然后确认过采样，最后才讨论谐波偏好。响度不匹配时，任何关于厚度的判断都不可靠。
 
-## 练习与验收标准
-
-练习一：在同一条人声上做旁通与轻推、重推几版，匹配响度后盲听。验收标准是你能说出峰值变圆与起砂的分界，并说明这来自驱动量而非插件名字。
-
-练习二：比较对称与不对称曲线各一版。验收标准是你能指出哪一版偏硬、哪一版偏暖，并把它与三次、二次谐波联系起来。
-
-练习三：在鼓组上开关过采样各做一版。验收标准是你能说明砂砾感是否来自混叠，而不是把任何谐波都当成温暖。
-
-完成这三步后，面对新素材你应该先匹配响度，再找工作点，然后确认有无伪影。如果第一反应是把驱动推满求厚度，回到排查表从匹配响度重新走一遍。
-
 ## 相关条目
 
 进一步对照：[[instrument:electric-guitar]]、[[glossary:eq]]、[[glossary:bus]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-saturation-en.svg","alt":"饱和器的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Saturation: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -153,12 +131,6 @@ Hear a clean sine or bass first, then add saturation and notice the new harmonic
 
 This overdriven guitar supplies material only; it does not switch the saturation applied to what you hear. To check the effect, make bypassed, light and heavy versions of the same dry source in the DAW, match loudness with output trim, then listen for new harmonics, rounded peaks and whether cymbals turn sandy. An unmatched comparison tells you only which is louder, not whether the saturation fits.
 
-## Easy to get wrong
-
-That saturation is a distortion pedal; that more drive is better without output compensation; that saturation hides mud.
-
-Using saturation as a distortion pedal gives grit where you wanted glue. Thinking more drive is better, without output compensation, produces louder rather than more solid. Using saturation to hide mud pushes the problem one layer down: mud comes from a crowded spectrum or uncontrolled lows, and saturation adds harmonics on top, making the mix muddier. Another common misjudgement is treating "louder" as "thicker". Output trim exists to separate the two, so match loudness whenever you compare.
-
 ## Actionable steps
 
 1. Pin one vocal, bass or drum passage, keep a clean bypassed version, and turn on output trim so loudness differences do not confuse the judgement.
@@ -167,14 +139,6 @@ Using saturation as a distortion pedal gives grit where you wanted glue. Thinkin
 4. On cymbal-heavy material, confirm whether oversampling is on and hear whether grit comes from aliasing.
 5. Use a small amount on the drum bus and hear whether the kit gets denser rather than broken; if it breaks, reduce drive.
 6. Start mix at a small value and see whether parallel dry keeps the original attack and outline.
-
-## A concrete case
-
-Case one: a vocal you want more solid. A checkable approach is to start at light drive and step up, matching loudness and listening only for fuller mids and rounded peaks; if it grits, you have passed the range you needed.
-
-Case two: a bass is inaudible on small speakers. Add a little saturation so harmonics fill the mids, then compare at matched loudness; judge whether it is genuinely easier to hear rather than simply louder.
-
-Case three: cymbals turn sandy after drum-bus saturation. Confirm oversampling first, then reduce drive; change one thing at a time to tell aliasing from dense harmonics.
 
 ## Failure cases and checks
 
@@ -198,7 +162,7 @@ Exercise three: on a drum kit, make versions with oversampling on and off. You p
 
 With these done, new material should first prompt matched loudness, then a working point, then an artefact check. If your first move is to push drive to maximum for thickness, go back to the check table and start from matched loudness.
 
-## Related entries
+### Related entries
 
 See also: [[instrument:electric-guitar]], [[glossary:eq]], [[glossary:bus]].
 :::

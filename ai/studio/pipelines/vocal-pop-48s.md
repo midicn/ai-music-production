@@ -17,17 +17,17 @@ sources:
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/blob/main/music-studio/site-data/pipelines.json
   - https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline/tree/main/music-studio/core
-updated: "2026-12-31"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "管线定义、模型槽位、耗时范围与输出规格来自 content/ai-music-studio/data/pipelines.json 与 batch-01 验收报告；工作台复现步骤依据 workbench/src/app.js（2026-12-31）。"
 reviewed_on: 2026-12-31
 next_review: 2027-06-29
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 `vocal-pop-48s` 是 AI 音乐工坊的第一条示范管线，也是最能代表“双站同步生产”的例子：**一个主题（1-01 甜系流行情歌·夏夜告白）→ 三个本地模型同题对比 → 门禁与评审 → 最佳配乐 → 12 镜 48 秒 MV → 免费素材与教程**。它把模型全名、许可与工具都写在槽位里，不使用任何代号。
 
 ```image
@@ -82,11 +82,9 @@ source_level: B
 - **模型命名**：站点、文章、数据与脚本只写模型全名或 slug，不使用内部代号。
 
 下一步读 [AI 音乐工坊的 S0–S6 流程](../../how-it-works/) 或 [第 06 课：对比与母带](../../learn/l06-compare-and-master/)。
-
 :::
 
 ::: en
-
 `vocal-pop-48s` is the first demonstration pipeline in AI Music Studio and the clearest example of “one production run, two sites”: **one theme (1-01 sweet pop love song · summer-night confession) → three local models on the same brief → gates and review → best-pick score → a 12-shot, 48-second MV → free assets and tutorial**. Every model and tool is named in full; no codenames are used.
 
 ```image
@@ -141,5 +139,4 @@ To reproduce online: open `https://studio.midicn.com/workbench/?pipeline=vocal-p
 - **Model naming**: the site, articles, data and scripts use full model names or slugs only, never internal codenames.
 
 Next: read [the S0–S6 workflow](../../how-it-works/) or [Lesson 06: comparison and mastering](../../learn/l06-compare-and-master/).
-
 :::

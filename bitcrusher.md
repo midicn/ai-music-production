@@ -21,19 +21,16 @@ instances:
 sources:
   - Curtis Roads, The Computer Music Tutorial, quantization sections.
   - Udo Zölzer, DAFX.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 Bitcrusher 常被一句「让声音变复古」概括，结果使用者拧一个旋钮就以为得到了 lo-fi。实际上它至少包含两种机制：降低幅度精度和降低更新速率，两者产生的声音完全不同，混在一起听就无法判断哪个参数在起作用。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道位深决定幅度量化的精细程度，也明白采样率决定时间上的更新密度。不必推导混叠公式，但要能在频谱里认出折返分量。读完应能做到：分别试听降位深和降采样率的效果；解释假频率为什么不一定待在高频；在同一段音频上做单变量比较。相关术语可回查 [[glossary:bit-depth]] 与 [[glossary:harmonics]]，软件音色的背景可回查 [[instrument:software-synth]]。
 
 ## 为什么会用到它
 
@@ -51,7 +48,7 @@ Bitcrusher 常提供降低幅度精度、降低更新速率或采样保持等处
 {"src":"assets/images/prod-bitcrusher.svg","alt":"比特压碎的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Bitcrushing: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 选一段已渲染的音频，复制一份，保证比较时其他处理完全一致。
 2. 把混合量设为全湿，先只降低位深，记录低电平处的变化。
@@ -66,12 +63,6 @@ Bitcrusher 常提供降低幅度精度、降低更新速率或采样保持等处
 
 位深降低在鼓上可能表现为瞬态变粗糙，在长音上表现为尾音出现颗粒；降采样率在高频丰富的素材上更容易听到折返。混合量不是越小越安全，而是要让效果处在能听清但不盖住主体的位置。输出电平补偿常被忽略，压碎后的信号峰值可能改变，不补偿就会把响度差误当音色差。把参数写成起点而不是标准答案，是这一节最实用的纪律。
 
-## 具体案例
-
-oga-000013 是复古游戏旋律的音符参照，未执行降位深处理。它的用途是作为对比材料：把同一旋律另行渲染后分别做位深处理，才能听出颗粒来自处理而不是素材本身，可按 ID 检索核对。
-
-oga-000014 是短促鼓点素材，没有降采样处理前后的版本，因此不能拿它宣称某种降采样设置更好；适合的做法是把它作为测试信号，观察短瞬态下折返分量是否明显。oga-000015 是低音音符素材，不包含可切换的量化台阶，正好用来检验低电平处量化误差是否会变成与信号相关的失真。三条素材都真实存在，都没有预设处理版本，比较实验需要自己另做。
-
 ## 耳朵要抓的点
 
 使用同一段已渲染音频逐项比较，保持其他处理不变。查看频谱能帮助区分原有谐波、新增失真与折返分量；“复古”属于审美选择，不由低位深或低采样率自动保证。
@@ -82,7 +73,7 @@ oga-000014 是短促鼓点素材，没有降采样处理前后的版本，因此
 {"type":"instrument","gm":"Lead 1 (square)","synth":"reed","phrase":["C4","E4","G4","C5","G4","E4"],"label":"方波乐句参照","label_en":"Square-wave phrase reference","hint":"这里播放预设音色，没有位深或采样保持参数。需将同一音频送入 bitcrusher，分别改变位深和降采样设置。","hint_en":"This plays a preset without bit-depth or sample-hold controls. Send the same audio through a bitcrusher and change depth and rate reduction separately."}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -97,11 +88,9 @@ oga-000014 是短促鼓点素材，没有降采样处理前后的版本，因此
 
 以为比特压碎等于全部 lo-fi；以为降位深与降采样率是一回事；以为加上去就会自动复古。把效应当成风格标签，会让人忽略它对不同素材的不同作用；把两种机制拧在一起，会让任何调整都难以复现。
 
-## 练习与验收标准
+### 关联条目
 
-做三个练习。第一，取一段钢琴长音，全湿条件下只降位深，从较高值逐步往下试，记下颗粒开始可闻的起点。第二，恢复位深后只降更新速率，用频谱标出折返分量出现的位置，说明它与源频率的关系。第三，在鼓、贝斯、长音三种素材上各做一次同样的比较，写出哪种素材对哪种参数更敏感。
-
-验收标准是：能用两句话分别描述降位深与降采样率的机制；能在频谱里指出折返分量而不把它当原有谐波；能解释为什么某个比特数不能当作通用起点。做到这三点，bitcrusher 就从制造复古的魔法旋钮变成了可分离、可比较的处理。
+[[glossary:bit-depth]]、[[glossary:harmonics]]、[[instrument:software-synth]]
 :::
 
 ::: en
@@ -110,10 +99,6 @@ A bitcrusher is often summed up as making sound retro, so users turn one knob an
 ```image
 {"src":"assets/images/prod-bitcrusher-en.svg","alt":"比特压碎的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Bitcrushing: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know that depth sets the precision of amplitude quantisation and sample rate sets the density of time updates. You need not derive the aliasing formula, but you should recognise folded components in a spectrum. By the end you should be able to: audition depth reduction and rate reduction separately; explain why false frequencies need not stay in the highs; and compare one variable at a time on the same audio. Revisit [[glossary:bit-depth]] and [[glossary:harmonics]] for terminology, and [[instrument:software-synth]] for synth background.
 
 ## Why reach for it
 
@@ -142,12 +127,6 @@ Set the mix fully wet and reduce depth alone, noting low-level changes. Restore 
 
 Depth reduction may make drum transients ragged and add grain to a sustained tail; rate reduction produces audible folds most readily on high-frequency-rich material. A small wet mix is not automatically safer — the effect should be audible without covering the main part. Output compensation is often skipped; a crushed signal's peak may change, and uncorrected loudness is easily mistaken for tone. Writing parameters down as starting points rather than standard answers is the most useful discipline here.
 
-## Concrete cases
-
-oga-000013 is retro-game melody notes without bit-depth reduction. Its use is as comparison material: render the same melody separately and apply depth reduction to hear whether the grain comes from the processing rather than the source. It can be checked by ID.
-
-oga-000014 is short drum events with no before-and-after rate reduction, so it cannot support a claim about a particular rate setting; use it as a test signal to see whether folds are obvious under a short transient. oga-000015 is bass-note material without switchable quantisation steps, useful for checking whether low-level quantisation error turns into signal-correlated distortion. All three are real entries with no pre-made processed versions, so the comparison must be built yourself.
-
 ## What the ear should catch
 
 Compare one rendered audio passage one control at a time, keeping other processing fixed. A spectrum helps distinguish original harmonics, added distortion and aliases. A retro character is an aesthetic choice, not an automatic consequence of low depth or rate.
@@ -158,7 +137,7 @@ Check in mono first, since folded components may differ between channels and ste
 {"type":"instrument","gm":"Lead 1 (square)","synth":"reed","phrase":["C4","E4","G4","C5","G4","E4"],"label":"Square-wave phrase reference","label_en":"Square-wave phrase reference","hint":"This plays a preset without bit-depth or sample-hold controls. Send the same audio through a bitcrusher and change depth and rate reduction separately.","hint_en":"This plays a preset without bit-depth or sample-hold controls. Send the same audio through a bitcrusher and change depth and rate reduction separately."}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|
@@ -168,10 +147,6 @@ Check in mono first, since folded components may differ between channels and ste
 | False frequencies in the mids, not the highs | Relation of source frequency to effective rate | Locate on the spectrum, adjust rate or add band limiting |
 | Loudness differs between comparisons | Whether output level was compensated | Match levels and compare again |
 | No material difference heard fully wet | Whether only one source was used | Try drums, bass and sustained sounds separately |
-
-## Easy to get wrong
-
-That bitcrushing accounts for all lo-fi; that lowering bit depth and lowering sample rate are the same; that adding it automatically sounds retro. Treating the effect as a style label hides its different actions on different material; turning both mechanisms together makes any adjustment hard to reproduce.
 
 ## Exercises and acceptance criteria
 

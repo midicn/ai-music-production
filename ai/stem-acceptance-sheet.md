@@ -11,7 +11,7 @@ title: "分轨验收表：先确认拿到的是什么"
 title_en: "Stem Acceptance Sheet"
 summary: "核对分轨来源、共同起点、尾音、串音和可编辑范围，记录与原混音的差异。"
 summary_en: "Check stem origin, alignment, tails, leakage and editability against a saved reference mix."
-updated: "2026-11-28"
+updated: 2027-01-02
 instances:
   - "groove-000006 | 用鼓组事件练习共同起点与逐拍对齐；MIDI 仅作节奏参照 | Drum events for common-start and beat-alignment practice; a rhythmic reference, not stem evidence"
   - "groove-000007 | 不同速度的鼓组用于比较拍点间隔，不能据此推断音频尾音 | A different-tempo drum part for comparing beat spacing, not for judging audio tails"
@@ -21,6 +21,7 @@ reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
@@ -124,6 +125,10 @@ Solo 每次只查一两类问题：找爆音、抽吸、空洞、漏音和截断
 ```audiolab
 {"type":"rhythm","sig":"4/4","pattern":"q q q q q q q q","bpm":96,"label":"共同起点与八拍练习","label_en":"Common-start and eight-beat exercise","hint":"浏览器合成八拍，只作时间参照，不证明真实分轨的同步或质量。","hint_en":"Eight browser-synthesized beats provide a timing reference only; they do not prove real-stem alignment or quality."}
 ```
+
+### 条目索引
+
+[本站全部条目](../)
 :::
 
 ::: en

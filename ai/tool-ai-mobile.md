@@ -23,13 +23,14 @@ instances: []
 sources:
   - https://support.apple.com/en-gb/guide/garageband-iphone/chs39284d66/ios
   - https://blog.bandlab.com/studio-quicktips-mobile/
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "移动端工具要核对机型、导出路径和监听延迟，并在设备上实测；音乐能播放并不证明手机可以无延迟跟录或把可编辑工程完整迁移。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -47,10 +48,7 @@ source_level: B
 | USB 音频接口 | 音质与延迟改善 | 供电、转接头、机型要试 |
 | 蓝牙耳机 | 方便回放 | 延迟明显，不能跟录 |
 
-## 读者前提与学习目标
-前提：你有一部可安装音乐 App 的手机、一副有线耳机，以及一个桌面宿主用于后续精修。学完后你应能实测监听延迟与麦克风；固定一套分享前的导出设置；读清内置循环与生成功能的授权；定期导出分轨与 MIDI 以防工程丢失。Apple 与 BandLab 的操作文档按核验日核对，具体功能以设备当前系统为准。
-
-## 可执行步骤
+## 上手操作
 1. 测延迟：用录音回听判断监听延迟，决定是否跟录。
 2. 选输入：按场景选内置麦、耳机麦或 USB 接口，录唱加防喷罩。
 3. 抓草稿：先固定动机与段落，不追求细节。
@@ -65,19 +63,13 @@ source_level: B
 {"src":"assets/images/audio-task-map.svg","alt":"流程分为需求、生成、分离编辑、混音交付四段，权利核验贯穿全程，下方提示先用小样本验证再比较工具。","alt_en":"The workflow splits into brief, generation, separation and editing, mixing and delivery, with rights checks throughout and a small-sample test first.","caption":"自绘示意图：先定位任务，再比较工具。","caption_en":"Original diagram: locate the task before comparing tools.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例
-通勤路上用耳机麦录下八小节哼唱，午休用和弦垫补四小节和声，晚上加一轨鼓并用循环拼出三十秒草稿；导出 WAV 自己上传到短视频平台，同时把分轨与 MIDI 备份到桌面。手机扬声器听的平衡到桌面监听上低频明显不足，于是在桌面补回低频并完成交付版。
-
-## 失败案例与排查
+## 常见故障定位
 - 蓝牙耳机跟录有延迟：改用有线监听，蓝牙只做回放。
 - 内置麦自动增益抹平强弱：换 USB 接口或外接麦。
 - 手机上的平衡到别处变样：手机扬声器缺失低频，回到桌面重做。
 - 分享文件被压缩与响度处理：导出未压缩版本自己上传。
 - 内置循环被单独分发：循环与音色通常只授权在作品内使用。
 - 换机或退订后工程丢失：定期导出分轨与 MIDI 是唯一保险。
-
-## 练习与验收标准
-用手机完成一段三十秒草稿并迁移到桌面，交付草稿音频、导出设置记录、授权摘录与备份文件清单。验收标准是：已实测延迟与麦克风；导出为未压缩格式；循环与生成内容商用范围已核对；分轨与 MIDI 已备份；桌面精修后平衡重新确认。相关条目见 [调用成本与配额](../ai-api-cost-map/)。
 
 ## 相关条目
 
@@ -99,10 +91,7 @@ Capture and assembly are the phone's strength, not refinement. A hum caught on t
 | USB audio interface | Better sound and latency | Power, adapters and model support need testing |
 | Bluetooth headphones | Easy playback | Audible delay, never for tracking |
 
-## Prerequisites and learning goals
-You need a phone that can run a music app, a wired headset and a desktop host for finishing. By the end you should be able to measure monitoring delay and test the mic, settle an export preset before sharing, read the loop and generation terms, and export stems and MIDI regularly against loss. Apple and BandLab documentation is checked on the verification date, and features depend on the device's current system.
-
-## Executable steps
+## Walkthrough
 1. Measure latency: record and listen back to decide whether tracking is viable.
 2. Pick the input: built-in, headset or USB interface by scenario; use a pop filter for singing.
 3. Catch the sketch: fix the motif and sections first, not the details.
@@ -120,7 +109,7 @@ You need a phone that can run a music app, a wired headset and a desktop host fo
 ## Worked case
 An eight-bar hum is captured on a headset mic during the commute, four bars of harmony are added on chord pads at lunch, and a drum part plus loops make a thirty-second sketch that evening. A WAV is exported and uploaded manually, with stems and MIDI backed up to the desktop. The balance that worked on the phone speaker loses obvious lows on desktop monitors, so the lows are restored there and the delivery version is finished.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 - Tracking through Bluetooth adds delay: switch to wired monitoring and use Bluetooth for playback only.
 - Automatic gain flattens dynamics on the built-in mic: move to a USB interface or external mic.
 - The balance changes elsewhere: the phone speaker lacks lows, so redo it on desktop.
@@ -128,10 +117,7 @@ An eight-bar hum is captured on a headset mic during the commute, four bars of h
 - Built-in loops redistributed on their own: loops and sounds are usually licensed only inside a work.
 - A project lost after a new phone or cancelled plan: regular stem and MIDI exports are the only insurance.
 
-## Exercise and acceptance criteria
-Finish a thirty-second sketch on a phone and migrate it to a desktop. Submit the sketch audio, an export-setting record, a licence extract and a backup file list. Pass when latency and mic were measured, export is uncompressed, commercial scope of loops and generated content was checked, stems and MIDI were backed up, and the balance was rechecked after desktop refinement. See [API cost and quotas](../ai-api-cost-map/).
-
-## Related entries
+### Related entries
 
 See also: [[glossary:latency]], [[glossary:microphone]], [[glossary:headphone-mix]], [[glossary:loudness-normalization]].
 :::

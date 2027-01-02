@@ -26,11 +26,12 @@ sources:
   - https://github.com/facebookresearch/demucs
   - https://www.izotope.com/en/products/rx.html
   - https://elevenlabs.io/music
-updated: 2026-11-28
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

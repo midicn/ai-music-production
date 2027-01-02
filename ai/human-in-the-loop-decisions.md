@@ -17,21 +17,18 @@ sources:
   - https://www.itu.int/rec/R-REC-BS.1116-3-201502-I/en
   - https://tech.ebu.ch/publications/r128
   - https://github.com/facebookresearch/demucs
-updated: "2026-11-29"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页用可核查的流程、盲听方法标准与版本记录说明人工决策点的位置；固定曲目试听只能呈现一次结果，不能证明某处必须有人判断，因此不用曲目试听作证据，而以官方文档和操作清单为依据。"
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 自动化能跑完流程，却不能替你决定哪条候选能交付、哪处边界要停下、哪项权利还没有证据。人机协作不是在每个环节加一道人工审批，而是把人的时间放在真正不可外包的地方：选择、判断与担责。
-
-## 读者前提与学习目标
-
-前提是你手上已有一条从需求到导出的流程，能生成候选并保存文件与日志。目标是读完后能在流程图中标出三到五个必须有人决定的点，为每个点写清输入证据、输出、时限和失败动作。你不需要拒绝自动化，恰恰要让自动化接管可复算的部分，把人力留给判断。
 
 ## 图示：制作人六步路径中的人工点
 
@@ -39,7 +36,7 @@ source_level: B
 {"src":"assets/images/producer-daw-path.svg","alt":"制作人六步学习路径从候选和分轨开始，经过 DAW 对齐、编辑、混音到交付，每一步都有明确产出，验收不通过时回到对应步骤并保留可回退版本。","alt_en":"A six-step producer path runs from candidates and stems through DAW alignment, editing, mixing and delivery, with a clear output at each checkpoint and reversible versions when review fails.","caption":"自绘示意图：先备份再对齐，先编辑再混音，先验收再交付。","caption_en":"Original diagram: back up before alignment, edit before mixing and verify before delivery.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：标出人工决策点
+## 上手操作
 
 1. 画出当前流程的每一步，从需求冻结到导出与归档，先不区分人机。
 2. 对每步问三个问题：结果能否量化核对？出错后能否一键回退？是否涉及授权、署名或对外承诺？三个都否的步才进入人工候选。
@@ -60,13 +57,7 @@ source_level: B
 
 盲听与响度方法参考本页 sources 中的主观听测标准与响度建议；分轨与可编辑性判断见[模型横向对照](../ai-model-matrix/)。清单中的人不是盖章机器：没有证据就不能签字。
 
-## 具体案例：一次客户修改的往返
-
-三十秒器乐已交付，客户要求把第 18 秒的和弦换掉并保留原落点。自动流程无法判断这属于局部编辑还是整首重做，这是人工决策点。制作人先复制工程作为回退版本，再检查是否有分轨或 MIDI；若只有立体声，记录为需要重新制作并重新报价，而不是承诺随时能改。
-
-有分轨时，制作人只改目标声部，保持落点不变，然后做一次等电平盲听对比，确认改动没有破坏尾音与整体平衡；权利负责人核对修改版仍在原授权范围内；自动检查确认导出规格与命名。三步都留下时间戳和版本号，通过后才放行。任一步失败，回到对应步骤而不是覆盖原文件。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 症状 | 常见原因 | 排查与修正 |
 |---|---|---|
@@ -84,18 +75,10 @@ source_level: B
 ## 相邻主题与互链
 
 [AI 音乐能力边界](../ai-music-capability-boundary/)决定是否需要进入生成流程；[概率生成基础](../probabilistic-generation-basics/)解释为什么候选选择必须由人完成；[API 任务单](../api-task-schema/)把决策点写成可追踪字段；[生成结果评估量表](../evaluation-rubric/)提供统一评分口径。按这条链读，人工才会用在刀刃上。
-
-## 练习与验收标准
-
-拿一条现有流程，画出六个步骤，标出至少三个必须有人决定的点，并为每个点写清证据、签字人、时限和失败动作。然后故意制造一次失败：让一条候选缺分轨、或让一项权利结论为未知，按清单走回退路径。验收标准是：每个决策点都有证据要求；自动化检查不输出放行结论；失败时回到具体步骤且有可回退版本；记录含时间与版本标识；易变事实标注核验日。做到这些，人机协作就从口号变成可审计的流程。
 :::
 
 ::: en
 Automation can run a workflow end to end, but it cannot decide which candidate ships, where the process must stop, or which right still lacks evidence. Human-in-the-loop is not an approval stamp on every step; it is spending human time where judgement and accountability cannot be outsourced: choice, evaluation and sign-off.
-
-## Reader prerequisites and learning goals
-
-The prerequisite is a workflow from brief to export that produces candidates with saved files and logs. The goal is to mark three to five points that require a human decision, and to specify for each the evidence in, the output, a time limit and the failure action. You need not reject automation; in fact, automation should take the checkable work so people can spend their time judging.
 
 ## Diagram: human points on a six-step producer path
 
@@ -124,12 +107,6 @@ The prerequisite is a workflow from brief to export that produces candidates wit
 
 Listening and loudness methods follow the subjective listening standard and the loudness recommendation listed in this page's sources; stem and editability judgements are covered by the [model comparison matrix](../ai-model-matrix/). The person in this table is not a rubber stamp: without evidence, there is no signature.
 
-## Concrete case: one client revision round
-
-A thirty-second instrumental was delivered and the client asks to change the chord at second 18 while keeping the original hit point. Automation cannot tell whether this is a local edit or a full rebuild, so it is a human decision point. The producer copies the session as a rollback version, then checks for stems or MIDI; with stereo only, the change is recorded as a new production and re-quoted rather than promised as always editable.
-
-With stems, the producer edits only the target part, keeps the hit point fixed, then runs a level-matched blind comparison to confirm the tail and overall balance survive. The rights owner checks that the revised version stays inside the original permission, and automated checks confirm export specifications and names. Only after all three records carry timestamps and version numbers is the file released. Any failure returns to its stage instead of overwriting the original.
-
 ## Failure case and troubleshooting
 
 | Symptom | Common cause | Check and fix |
@@ -148,8 +125,4 @@ Terms, processing regions and export capabilities are volatile and are recorded 
 ## Related topics and cross-links
 
 [Capability boundaries of AI music](../ai-music-capability-boundary/) decides whether to enter generation; [probabilistic generation basics](../probabilistic-generation-basics/) explains why candidate choice needs a person; [API task schema](../api-task-schema/) turns decision points into tracked fields; the [generation evaluation rubric](../evaluation-rubric/) provides a shared scoring basis. Follow this chain and human effort lands where it matters.
-
-## Exercise and acceptance criteria
-
-Take an existing workflow, draw six steps and mark at least three that require a human decision. Write evidence, signer, time limit and failure action for each. Then force one failure: a candidate without stems, or a rights conclusion marked unknown, and walk the rollback path. Pass when every decision point names its evidence, automated checks never grant release, failures return to a specific step with a rollback version, records carry time and version identifiers, and volatile facts show a verification date. Then human-in-the-loop is an auditable process rather than a slogan.
 :::

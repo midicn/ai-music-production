@@ -17,15 +17,15 @@ sources:
   - https://www.ableton.com/en/manual/
   - https://midi.org/
   - https://ffmpeg.org/
-updated: "2026-12-17"
+updated: 2027-01-02
 reviewed_on: 2026-12-17
 next_review: 2027-06-15
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 会写提示只是起点。真正让 AI 片段变成作品的是 DAW：对齐拍点、剪掉废段、补一轨贝斯或弦乐、改两个错音、做段落过渡。没有 DAW 的「生成式创作」很难稳定交付；但 DAW 也不需要你成为编曲大师，先把工程做规范，很多问题自然变简单。
 
 ## 学习目标
@@ -150,14 +150,13 @@ AI 片段常见缺口不是「不够满」，而是「少一根支撑」。按�
 
 返回[栏目目录](../lab-index/)；上一课：[第 7 课 · 分轨与修复](../lab-l07-stems-repair-remix/)。
 
-## 导入 DAW 的音高核对
+### 导入 DAW 的音高核对
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "scale", "notes": ["C4", "D4", "E4", "F4", "G4", "A4", "B4", "C5"], "label": "C 大调音阶", "label_en": "C major scale", "hint": "浏览器合成示意；导入后先核对速度网格与音高，再判断自动拉伸是否改变了音符。", "hint_en": "Browser-synthesised illustration; verify tempo grid and pitch after import before blaming auto-stretch."}
 ```
-
 :::
 
 ::: en
@@ -271,19 +270,6 @@ Arrangement checklist:
 - **Assuming MIDI conversion gives copyright**: transcription is derivative data; rights in the source melody/audio remain; do not turn someone else's song into MIDI and call it original.
 - **Plug-in dependency**: export a plug-in-free stems/master before handoff; clients may not own your plug-ins.
 
-## Self-check
-
-- [ ] My session has correct sample rate, bit depth, tempo and meter;
-- [ ] Originals are locked; I edited copies with at least one alignment, cut and crossfade;
-- [ ] I extracted MIDI from audio, or added MIDI manually, and A/B checked it against the audio;
-- [ ] I made at least one arrangement change with MIDI or editing (transition, low support, harmonic pad or chorus lift);
-- [ ] Media is collected, tracks are named, and the project opens outside the original computer paths;
-- [ ] The handoff names plug-ins, versions, asset sources and licences; I did not present transcription as wholly original.
-
-Next is the last mile: balance, dynamics, space, mastering, loudness and delivery formats so the track works on headphones, phones and speakers.
-
-Back to [the catalogue](../lab-index/); previous: [Lesson 7 · Stems, Repair and Remix](../lab-l07-stems-repair-remix/).
-
 ## Pitch check after DAW import
 
 This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
@@ -291,5 +277,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "scale", "notes": ["C4", "D4", "E4", "F4", "G4", "A4", "B4", "C5"], "label": "C 大调音阶", "label_en": "C major scale", "hint": "浏览器合成示意；导入后先核对速度网格与音高，再判断自动拉伸是否改变了音符。", "hint_en": "Browser-synthesised illustration; verify tempo grid and pitch after import before blaming auto-stretch."}
 ```
-
 :::

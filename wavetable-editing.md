@@ -25,11 +25,12 @@ sources:
   - Curtis Roads, The Computer Music Tutorial — 波表合成与插值
   - Udo Zölzer，DAFX — Digital Audio Effects — 波表振荡器与限带
   - Xfer Records，Serum 用户指南（厂商文档）— 波表编辑与变形模式
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -38,10 +39,6 @@ source_level: B
 ## 帧从哪来
 
 帧可以是手绘的谐波叠加，可以从采样里提取单周期，也可以用频谱分析再合成。手绘适合做明确的起点与终点；采样提取保留真实乐器的细节，但要去掉直流与噪声。每一帧都要归一化到同一峰值，否则扫描会变成音量起伏。帧数不必多，八到十六帧足以撑起一段连续变化。
-
-## 读者前提与学习目标
-
-读这节前，你只要知道一张波表由一串单周期波形帧组成，并能在界面上找到扫描位置与变形两个控制；不必先懂插值算法，也不必自己画波形。读完应做到四件事：说出帧的三种来源各自适合什么；区分扫描位置、扫描速率、变形与相位对齐各自作用在什么对象上；为一张表定出起点与终点帧作为起点做法；在高音区听出有没有混叠的沙沙声。下面提到的帧数、峰值归一化与音高试听点都是起点和示例，不是固定设置，换音源或换音区要重听。还要接受一个前提：表不是采样，单周期表长度固定，拉伸不会换来更长的音。
 
 ## 扫描与变形不是一回事
 
@@ -60,7 +57,7 @@ source_level: B
 {"src":"assets/images/prod-wavetable-editing.svg","alt":"波表编辑的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Editing a Wavetable: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先定起点帧与终点帧：一个接近正弦的柔和帧，一个谐波丰富的亮帧，作为起点做法。
 2. 从手绘、采样提取或频谱再合成里选一条路做中间帧，把每帧的直流与噪声去掉。
@@ -71,11 +68,7 @@ source_level: B
 7. 分别单独试扫描位置、扫描速率与变形，记下各自带来的听感，再决定推哪一个。
 8. 最后把表存成带名字与版本的文件，附一段固定音高的试听，方便别人回听核查。
 
-## 具体案例
-
-拿 oga-000163 做第一组对照：锯齿主音与扫频铺底并存，能听出同一张表在不同位置上的两种性格；把扫描位置从起点推到表尾，听音高不动时谐波怎样换。第二组用 oga-000142，场景音乐里主音多次换色，像手工挑了中间帧再排顺序；找一次换色，判断它是跳到某一帧还是经过几帧渐变。第三组用 oga-000116，洞穴场景的金属铺底明暗渐变，适合判断帧之间是否连续；把表尾的亮帧与表头的柔和帧交替播放，听中间有没有断层。第四组用 oga-000286，锯齿主音与合成贝斯同场，可对照扫描幅度大小对音色的影响。四首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -96,23 +89,12 @@ source_level: B
 {"type":"instrument","gm":"Lead 2 (sawtooth)","synth":"bowed","phrase":["C3","G3","C4"],"label":"同一张表的两个位置","label_en":"Two positions on one table","hint":"先听和弦现在的亮度，再把扫描位置推到表尾；音高不动，只有谐波在换。","hint_en":"Hear the chord where it sits now, then push the scan to the far end of the table; pitch stays, only the harmonics move."}
 ```
 
-## 练习与验收标准
-
-练习一：为一张表定出柔和的起点帧与明亮的终点帧，各写一句听感。验收标准是把两帧交替播放时能听出明确差别，而不是只说「一个亮一个暗」。
-
-练习二：用 oga-000116 的金属铺底判断帧间连续性。验收标准是能指出哪一段出现断层，并在那里加一帧后重听。
-
-练习三：把音高试到最高音区，逐帧检查限带。验收标准是能听出混叠的沙沙声在哪一帧出现，并说明它不是音量问题。
-
-练习四：对 oga-000163 的扫频铺底只改扫描位置，再做一次只改变形的对照。验收标准是能分别写出两种控制的听感，而不是混成一句「变亮了」。
-
 ## 相关条目
 
 进一步对照：[[glossary:timbre]]、[[instrument:wavetable-synthesis]]、[[instrument:software-synth]]、[[glossary:modulation]]。
 :::
 
 ::: en
-
 Scan a stock table at random and the timbre merely brightens and darkens; reach the end and you cannot say where you went. Editing a wavetable is really three decisions: which frames go in, what order they sit in, and what pushes the position.
 
 ```image
@@ -122,10 +104,6 @@ Scan a stock table at random and the timbre merely brightens and darkens; reach 
 ## Where frames come from
 
 A frame can be drawn as a stack of harmonics, extracted as a single cycle from a recording, or resynthesised from a spectrum. Drawing suits clear endpoints; extraction keeps the detail of a real instrument but needs DC and noise removed. Normalise every frame to the same peak, or scanning turns into a volume ride. Eight to sixteen frames carry a continuous morph comfortably.
-
-## Prerequisites and learning goals
-
-You only need to know that a wavetable is a row of single-cycle waveform frames, and to find scan position and warp on an interface. You need not understand interpolation or draw a waveform yourself. By the end you should be able to do four things: say what each of the three frame sources suits; distinguish what scan position, scan rate, warp and phase alignment act on; set the start and end frames of a table as a starting point; and hear aliasing hiss in the high register. The frame counts, peak normalisation and test pitches below are starting points and examples, not fixed settings; re-listen with another source or register. Accept one premise too: a table is not a sample, a single-cycle table has a fixed length, and stretching it will not produce a longer note.
 
 ## Scanning and warping are different jobs
 
@@ -140,7 +118,7 @@ You only need to know that a wavetable is a row of single-cycle waveform frames,
 
 Set the endpoints first: a soft frame close to a sine, and a bright frame rich in harmonics. Fill the middle by ear rather than by arithmetic, adding frames wherever the change happens too fast. Check band-limiting frame by frame, playing up to the top of the range for aliasing hiss. Save the table with a name and a version, plus a fixed-pitch audio example.
 
-## Executable steps
+## Walkthrough
 
 1. Set the start and end frames first: a soft frame close to a sine and a bright frame rich in harmonics, as a starting point.
 2. Choose one of drawing, extraction or spectral resynthesis for the middle frames, and remove DC and noise from each.
@@ -151,11 +129,7 @@ Set the endpoints first: a soft frame close to a sine, and a bright frame rich i
 7. Try scan position, scan rate and warp one at a time, note what each does, then decide which one to push.
 8. Finally save the table with a name and version, plus a fixed-pitch example for later listening.
 
-## A concrete case
-
-Use oga-000163 for the first comparison: a saw lead and a sweeping pad share the track, so the same table shows two characters at different positions. Push the scan from start to far end and hear the harmonics change while pitch stays still. Next, oga-000142, where the lead changes colour several times in a scene, as if middle frames were hand-picked and ordered; find one change and decide whether it jumped to a frame or passed through several. Third, oga-000116, a metallic pad in a cave scene with a gradual bright-to-dark morph, useful for judging whether frames are continuous; alternate the bright final frame with the soft first frame and listen for a gap. Fourth, oga-000286, a saw lead with a synth bass, for comparing how scan width affects timbre. All four are listed in this page's instances and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -186,7 +160,7 @@ Exercise three: play up to the top of the range and check band-limiting frame by
 
 Exercise four: on the sweeping pad of oga-000163, change scan position only, then warp only. The acceptance criterion is writing down each control's effect separately, not merging them into "it got brighter".
 
-## Related entries
+### Related entries
 
 See also: [[glossary:timbre]], [[instrument:wavetable-synthesis]], [[instrument:software-synth]], [[glossary:modulation]].
 :::

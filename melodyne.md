@@ -30,15 +30,15 @@ instances:
 sources:
   - Celemony 官方产品页的音符编辑、多声部识别与 ARA 说明，参考公开资料。
   - 音频转 MIDI 与共振峰编辑的常见做法；编辑惯例是主要依据。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Melodyne（音高与时值编辑）">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -89,10 +89,6 @@ source_level: B
   <text x="36" y="648" font-family="system-ui,sans-serif" font-size="10" fill="#6E6A64">本篇结构示意 · 依据本页小节标题生成</text>
 </svg>
 ```
-## 读者前提与学习目标
-
-你需要一条自己录的、音准大致可用的人声或独奏音频，一个支持相应编辑方式的宿主，以及一副能听清起音与呼吸的监听；不需要先懂算法，但要能听出哪个音起得早、哪个音收得晚。读完应当会做四件事：说清音符对象与连续波形有什么不同；判断某条素材该修、该留还是该换工具；用一条起点流程完成"检测—改时值—改音高—回听"；在表格里认出误拆、共振峰跑偏与 ARA 往返这几类失败并给出动作。写到的参数都是起点，先立住这条，才不会把"修平了"误当成"修好了"。
-
 ## 适用工作
 
 - 把一条唱得可以的声乐轨逐音修到可用，保留原有的语气。
@@ -114,13 +110,9 @@ source_level: B
 {"src":"assets/images/prod-melodyne.svg","alt":"Melodyne（音高与时值编辑）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Melodyne (Pitch and Timing Editing): 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 第一步，把 essen-000009 这类自由节拍的人声导入，先只做检测，不改任何参数，逐个确认音符边界是否落在真实的起音上。第二步，选一个音，把时值起点往回收一点，听气口是否还自然；这是时值编辑的最小验证。第三步，在 musicnet-000020 这类连奏单声部上，把两个相邻音的边界作为起点前后挪动，听哪一个位置最接近原演奏的呼吸。第四步，改一个音的音高，先只动半音范围内的量，听共振峰有没有跟着变粗或变亮；变化明显就先动共振峰再回听。第五步，在 mutopia-000005 这类同时有旋律与低音的素材上试多声部识别，起点只分两个声部，看低音有没有被拆到旋律里。第六步，把 thesession-022200 这类装饰音密集的片段做一次时值拉伸，听装饰音是否被吞掉。第七步，如果宿主支持 ARA，直接在时间线上做一次往返，确认位置没跑；不支持就导出音频再导入，把往返次数控制到最少。每步只改一个维度，改完回听一次。
-
-## 具体案例
-
-库里的四条都能核查，但都不是 Melodyne 的工程文件。essen-000009《茶田山歌》是自由节拍的山歌，音符切分与呼吸位置都要手动确认：用它练检测，起点逐句确认边界，听错切是否出现在气口而不是音符中间。musicnet-000020 是巴赫大提琴组曲前奏，单声部、连奏多、边界清楚：用它练时值拉伸，起点把一个音的起点往前挪一点，听弓法呼吸是否还在。mutopia-000005 是阿瓜多古典吉他练习曲，同时有旋律与低音：用它检验多声部识别是否干净，起点只分两个声部，听低音有没有混进旋律。thesession-022200 是爱尔兰传统曲调独奏，装饰音密集：用它检查检测阈值，起点用中等阈值，看装饰音是被保留还是被并成一个音。这些曲目提供可播放的参照，不能替你判断自己素材的检测结果。
 
 ## 怎么听出来
 
@@ -137,7 +129,7 @@ source_level: B
 - 批量处理之前先在一句上确认检测，错切会被批量复制到整条轨。
 - 修完先与原始素材做一次 A/B，确认语气还在，再决定交付哪一版。
 
-## 失败案例与排查
+## 常见故障定位
 
 下面几种情形在音符级编辑里最常见。左列是听到的现象，中列是被忽略的环节，右列是可执行的核查动作。
 
@@ -160,10 +152,6 @@ Auto-Tune 更适合实时与快速修音；ReVoice Pro 擅长对白与双轨对�
 
 先学音符对象的边界与检测，再学时值与音高的分开编辑，最后学多声部与 ARA 工作流。配合「音高」「人声」「流行唱法」三篇读。把这一顺序当成验证顺序：每学一层，就在前面那条素材上做一次回听，能说清改了什么再往下。
 
-## 练习与验收标准
-
-验收看动作，不看说法。第一，能说清音符对象与波形片段的区别。第二，能在一句人声上确认检测边界落在真实起音上。第三，能只改一个音的时值并保持气口自然。第四，能说明共振峰为什么会跟着音高走，并做一次修正。第五，能在两条参照素材里分别演示干净与错误的识别。第六，能在表格八种症状里认出至少三种并给出动作。六项里独立做到五项，就可以把音符级编辑用进自己的混音；做不到的回到对应那一节。
-
 ```audiolab
 {"type":"instrument","gm":"Flute","synth":"blown","phrase":["D4","E4","F4","A4","G4","F4","D4"],"label":"一条待拆音符的旋律","label_en":"A line to split into notes","hint":"先听每个音的起音，再想时值拉伸后气口会落在哪里","hint_en":"Hear each onset first, then imagine where the breath lands after timing is stretched"}
 ```
@@ -174,8 +162,6 @@ Auto-Tune 更适合实时与快速修音；ReVoice Pro 擅长对白与双轨对�
 :::
 
 ::: en
-
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Melodyne (Pitch and Timing Editing)">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -230,10 +216,6 @@ Auto-Tune 更适合实时与快速修音；ReVoice Pro 擅长对白与双轨对�
 {"src":"assets/images/prod-melodyne-en.svg","alt":"Melodyne（音高与时值编辑）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Melodyne (Pitch and Timing Editing): 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## Prerequisites and learning goals
-
-You need a recording of your own whose pitch and rhythm are broadly right, a host that supports the relevant editing mode, and monitors that reveal onsets and breaths; you do not need the algorithm first, but you must be able to hear which note starts early and which one ends late. By the end you should be able to say how a note object differs from continuous waveform; judge whether a take should be edited, left alone or handed to another tool; run one starting workflow from detection through timing, pitch and playback; and recognise mis-splitting, formant drift and ARA round trips in the table and name an action for each. Every number below is a starting point. Fix that idea first or "flattened" will keep being mistaken for "fixed".
-
 ## Jobs it covers
 
 - Tune a usable vocal take note by note while keeping its original delivery.
@@ -251,13 +233,9 @@ The software detects pitch and transients and cuts continuous audio into note ob
 
 That principle drives one important judgement: the edit target is a "note", not a waveform slice, so changing timing stretches the breaths between notes and changing pitch drags the formants with it. Listening for those two effects separately tells you whether an edit has gone too far. Use the detection threshold as a starting point: check first whether it has split vibrato, then decide whether to move it. Confirm each step in playback rather than setting once and processing in bulk.
 
-## Executable steps
+## Walkthrough
 
 First, import a free-meter vocal like essen-000009 and only run detection, changing nothing; confirm note by note that boundaries fall on real onsets. Second, take one note and pull its timing start slightly shorter, hearing whether the breath still sounds natural; this is the minimal timing check. Third, on a clean legato line like musicnet-000020, move the boundary between two adjacent notes from its starting point and hear which position best matches the original bowing breath. Fourth, change one note's pitch by no more than a semitone at first and hear whether the formants follow, making the voice thicker or brighter; if they do, correct formants before listening again. Fifth, on material with both melody and bass such as mutopia-000005, try polyphonic detection starting with two voices and see whether the bass gets pulled into the melody. Sixth, run one timing stretch on a dense ornament passage like thesession-022200 and hear whether the ornaments are swallowed. Seventh, if the host supports ARA, make one round trip on the timeline and confirm the position did not move; otherwise export and re-import, keeping round trips to a minimum. Change one dimension at a time and play back after each.
-
-## Concrete cases
-
-All four references can be checked, but none is a Melodyne project. essen-000009, a mountain song in free metre, needs manual confirmation of note breaks and breath positions: use it to practise detection, confirming boundaries phrase by phrase and listening for wrong cuts in the breath rather than inside a note. musicnet-000020 is the prelude of a Bach cello suite with clean single-line legato: use it for timing, moving one onset slightly earlier and hearing whether the bowing breath survives. mutopia-000005 is an Aguado guitar study with melody and low voice together: use it to check polyphonic detection, starting with two voices and listening for bass leaking into the melody. thesession-022200 is a densely ornamented Irish tune: use it to check the detection threshold, starting mid-range and hearing whether ornaments are kept or merged. These tracks provide playable references; they cannot tell you the detection result on your own material.
 
 ## What to listen for
 
@@ -274,7 +252,7 @@ Focus playback on three points. First the onset: whether a boundary is right is 
 - Confirm detection on one phrase before batch processing, or a wrong cut gets copied across the whole track.
 - A/B against the original after editing and confirm the delivery is still there before deciding which version to hand over.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 These are the detours most common in note-level editing. The left column is what you hear, the middle the overlooked link, the right an action you can take.
 
@@ -296,10 +274,6 @@ Auto-Tune is better for real-time and quick fixes. ReVoice Pro excels at dialogu
 ## First three things to learn
 
 Learn how note objects are detected, then edit timing and pitch separately, then work with polyphony and ARA. Read the site's pages on pitch, the voice and popular voice alongside it. Treat that order as a verification order: at each layer, play back the material above and only move on once you can say what changed.
-
-## Practice and acceptance criteria
-
-Judge actions, not claims. One: say how a note object differs from a waveform slice. Two: confirm on one vocal phrase that detection boundaries fall on real onsets. Three: change one note's timing while keeping the breath natural. Four: explain why formants follow pitch and make one correction. Five: demonstrate clean and failed detection on two references. Six: recognise at least three of the eight symptoms in the table and give an action for each. Manage five of the six independently and note-level editing is ready for your mixes; revisit the relevant section for the rest.
 
 ```audiolab
 {"type":"instrument","gm":"Flute","synth":"blown","phrase":["D4","E4","F4","A4","G4","F4","D4"],"label":"一条待拆音符的旋律","label_en":"A line to split into notes","hint":"先听每个音的起音，再想时值拉伸后气口会落在哪里","hint_en":"Hear each onset first, then imagine where the breath lands after timing is stretched"}

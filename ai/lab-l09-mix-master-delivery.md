@@ -17,15 +17,15 @@ sources:
   - https://tech.ebu.ch/publications/r128
   - https://www.ableton.com/en/manual/
   - https://www.reaper.fm/userguide.php
-updated: "2026-12-17"
+updated: 2027-01-02
 reviewed_on: 2026-12-17
 next_review: 2027-06-15
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 混音是让声部彼此听得见，母带是让成品在目标播放环境里稳定、达到交付规格。AI 生成轨常常自带压缩、响度和染色，这会让后期更难判断：听起来「很响」不等于动态好，也不等于在手机上清楚。本课给你一条可重复的检查和操作顺序。
 
 ## 学习目标
@@ -153,14 +153,13 @@ source_level: B
 
 返回[栏目目录](../lab-index/)；上一课：[第 8 课 · DAW 与编曲补完](../lab-l08-daw-midi-arrangement/)。
 
-## 母带前后的和声留白
+### 母带前后的和声留白
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "progression", "key": "C4", "degrees": ["I", "V", "vi", "IV"], "beat": 0.85, "label": "C 大调 I–V–vi–IV", "label_en": "C major I–V–vi–IV", "hint": "浏览器合成示意；听循环的回落处，判断母带压缩是否把应有的动态起伏压平。", "hint_en": "Browser-synthesised illustration; hear the drop after the lift to judge whether mastering flattened the dynamics."}
 ```
-
 :::
 
 ::: en
@@ -279,19 +278,6 @@ Plus three actions:
 - **Delivering the platform's compressed export**: it is preview, not your master; archive lossless.
 - **Ignoring licences and metadata**: delivery includes model/asset list, attribution and client terms; Lessons 13–14 cover this systematically.
 
-## Self-check
-
-- [ ] I mixed in the order gain → pan → EQ → dynamics → space → automation and kept a mix print;
-- [ ] I checked phone speaker, headphones and mono: vocal/lead clear, no obvious low-end cancellation;
-- [ ] I read my master's integrated LUFS and true peak and set targets by use, not by chasing loudness;
-- [ ] I exported a main master, at least one cutdown or instrumental, and a preview format with clear naming;
-- [ ] I played the whole result and completed the ten-line delivery check;
-- [ ] I kept asset provenance, model licences and attribution notes, and did not treat a compressed preview as the master.
-
-Next, connect everything: for song demos, instrumentals, vocals, film, games, SFX, stems and restoration, choose a model by task instead of hype.
-
-Back to [the catalogue](../lab-index/); previous: [Lesson 8 · DAW, MIDI and Arrangement](../lab-l08-daw-midi-arrangement/).
-
 ## Harmonic space before and after mastering
 
 This listening example is synthesised live in the browser for illustration; it is not model output or a before/after comparison.
@@ -299,5 +285,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "progression", "key": "C4", "degrees": ["I", "V", "vi", "IV"], "beat": 0.85, "label": "C 大调 I–V–vi–IV", "label_en": "C major I–V–vi–IV", "hint": "浏览器合成示意；听循环的回落处，判断母带压缩是否把应有的动态起伏压平。", "hint_en": "Browser-synthesised illustration; hear the drop after the lift to judge whether mastering flattened the dynamics."}
 ```
-
 :::

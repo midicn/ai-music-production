@@ -21,18 +21,15 @@ instances:
 sources:
   - 影视与游戏配乐的分轨交付惯例——依据来自后期制作公开资料。
   - 响度与真峰值的交付标准，对照流媒体与广播规范说明整理。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能从 DAW 导出立体声混音与若干分轨，知道采样率、位深与响度的含义，也见过后期把音乐压到对白之下的情形。不需要先做过大项目，但要先接受一个前提：交付的质量由后期能改多少来衡量，而不是由立体声文件单独播放时有多好听来衡量。读完你应该能说清分轨相加为什么要等于完整混音、交付清单通常包含哪些文件、命名为什么必须写清曲名段落版本与日期、以及响度与真峰值留余量各解决什么问题。你还要能用三条可核查的听辨判断交付是否合格，并知道这里的弦乐演示只是一条分轨素材，不能代替相加核对。
-
 ## 容易停住的地方
 
 导演、剪辑师、混录师拿到音乐后要能改：某段太响要压、某件乐器要抽掉、结尾要延长。只交一个立体声混音，等于把这些可能性全关掉。交付的质量，决定后期有多少回旋余地。
@@ -65,7 +62,7 @@ source_level: B
 {"src":"assets/images/prod-score-delivery-and-stems.svg","alt":"配乐交付与分轨的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Score Delivery and Stems: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 与导演或后期确认交付清单，列出立体声混音、分轨、无人声版、短版、总谱与分轨说明及各自格式。
 2. 统一所有文件的采样率与位深，确认起始时间码一致，分轨长度相同。
@@ -74,15 +71,7 @@ source_level: B
 5. 逐条检查分轨单独播放是否爆音、是否残留孤立噪声，再把所有分轨相加与原混音逐段比对。
 6. 写一份说明文档，写清授权范围、使用限制与版本关系，连同总谱与 MIDI 一起交付。
 
-## 具体案例
-
-场景一：剪辑师要在对白进来时压低音乐。若交付了按弦乐、木管、铜管、打击拆好的分轨，可以只压某几组；若只有立体声混音，只能整体拉低，其他声部也跟着损失。
-
-场景二：四重奏的慢乐章拆成四条分轨后，某一条晚进了几毫秒。先在时间线上看起始点是否一致，再逐音对齐；不对齐会让后期重新混合时出现相位抵消。
-
-场景三：极弱段落的分轨被归一化到与强段相同的电平。交付后后期无法恢复原有动态，正确做法是保留动态，让响度标准由整段目标决定，而不是把每条分轨拉平。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -94,16 +83,6 @@ source_level: B
 | 后期电平余量不够 | 真峰值是否留余量 | 响度顶得太满 | 按平台标准重设，为真峰值留空间 |
 
 排查顺序是：先确认分轨相加是否等于原混音，再看起始点是否一致，然后检查命名与格式，最后才讨论响度与动态。相加不一致时，后面所有后期操作都建立在不同起点上，必须先修正。
-
-## 练习与验收标准
-
-练习一：把一段配乐导出为若干分轨，再把它们相加与原混音逐段比对。验收标准是你能说明相加在哪些段落一致、哪些段落不一致，并找出不一致的原因。
-
-练习二：给一批分轨按曲名、段落、版本与日期重命名，再让另一个人找出指定版本。验收标准是对方能在短时间内定位到正确文件，而不是逐条打开试听。
-
-练习三：处理一段含极弱段落的素材，分别做归一化与保留动态两个版本。验收标准是你能听出归一化压平了动态，并说明为什么交付要保留动态、让响度按整段目标设定。
-
-完成这三步后，面对一次交付你应该先确认清单、再核对相加一致性、最后才处理命名与响度。如果第一反应是只导出一个立体声文件，回到排查表从分轨相加那一行重新开始。
 
 ## 相关条目
 
@@ -156,14 +135,6 @@ Alone the string stem should stand, and summed with the others it should equal t
 5. Check each stem alone for clipping and stray noise, then sum all stems and compare with the original mix section by section.
 6. Write a document stating usage rights, limits and version relationships, and deliver it with the score and MIDI.
 
-## A concrete case
-
-Case one: the editor wants to duck music under dialogue. With stems split into strings, woodwinds, brass and percussion, only some groups need ducking; with a stereo mix, everything drops together and the other parts lose level too.
-
-Case two: a quartet's slow movement splits into four stems but one arrives a few milliseconds late. Check the start point on the timeline first, then align note by note, because a shift causes phase cancellation when post remixes.
-
-Case three: a quiet passage's stems were normalised to the level of the loud ones. Post cannot recover the dynamics; keep them intact and let the loudness target apply to the whole passage rather than flattening each stem.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -177,7 +148,7 @@ Case three: a quiet passage's stems were normalised to the level of the loud one
 
 Check whether stems sum to the mix first, then whether starts align, then names and formats, and only then loudness and dynamics. A failed sum means every later post operation starts from the wrong point and must be fixed first.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: export a cue as several stems and sum them against the original mix section by section. You pass when you can say which sections match, which do not, and why.
 
@@ -187,7 +158,7 @@ Exercise three: process a passage with a quiet section twice, once normalised an
 
 With these done, a delivery should first prompt a confirmed list, then a summing check, and only then naming and loudness. If your first move is to export a single stereo file, return to the check table and start at the summing row.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:stems]], [[glossary:lufs]], [[glossary:headroom]].
 :::

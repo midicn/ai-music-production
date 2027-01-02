@@ -23,11 +23,12 @@ instances:
 sources:
   - The New Grove Dictionary of Music and Musicians, 2nd ed., entry Percussion（Oxford University Press），用于核对打击乐编制与功能
   - Mark Levine, The Jazz Theory Book（Sher Music, 1995），用于核对鼓组节奏层与重音安排
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -57,10 +58,6 @@ source_level: B
 {"type":"instrument","drum":"36","synth":"perc","phrase":["36","42","38","42","36","42","38","46"],"label":"底鼓与军鼓的对话","label_en":"Kick and snare in dialogue","hint":"听低频落点保持稳定，变化交给军鼓与镲片","hint_en":"Hear low hits steady, snare and cymbal changing"}
 ```
 
-## 读者前提与学习目标：这是什么
-
-读这一节前，你只要知道鼓组里不同件的音高区域不同，也知道同一小节里可以有快有慢的事件。不必先学复杂的非洲古巴节奏，但要分清三件事：共同的落点由谁负责、变化发生在哪一层、哪里故意留空。学完应能回答三个问题：打击乐编排是什么，为什么鼓组一密所有乐器都显得慢，以及如何用低频稳定与高频重音判断一段鼓型是否成立。下文的频段、两拍过门与留空位置都是起点和示例，用来建立判断尺度，不是唯一写法；真正的编排要跟着段落的功能走。本节之后的所有判据都围绕三条线：低频落在哪里、变化交给谁、哪里被刻意留出空白。
-
 ## 为什么这些判据成立
 
 鼓组一密，所有乐器都显得慢，是因为高频事件把听者的注意力占满，其他声部的重音失去了对照。先确定哪一拍是共同落点，是为了让贝斯、吉他与鼓有一个都在参照的位置；低频打击不要与贝斯抢同一拍，是因为两者共用六十到一百二十赫兹，同时落会互相掩蔽而不是叠加。把军鼓放在两百赫兹与两到四千赫兹两个区域、镲片放在上方，是为了让高频有明确的重音，高频可以密但不能没有层次。先写主循环再决定哪一拍留空，是因为留白是对照的前提，整小节填满就把对照抹掉了。副歌前用两拍过门比整小节填满更有效，是因为过门的功能是提示变化，而不是展示密度。加花时保持底鼓落点、让变化发生在军鼓与镲片，是因为底鼓是锚点，锚点一动，整段的时间感就散了；只有真正需要抬升时才让底鼓加入密集音型。事件数增加时低频反而变稀，是密度与低频留白必须配合的原因。
@@ -69,7 +66,7 @@ source_level: B
 {"src":"assets/images/prod-percussion-arrangement.svg","alt":"打击乐编排的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Percussion Arrangement: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：怎么听出来
+## 上手操作
 
 1. 先定共同落点：起点是底鼓的稳定拍位，确认贝斯与吉他都能参照它，再决定其余声部往哪里让。
 2. 分频段检查：起点是让低频打击占六十到一百二十赫兹，军鼓落在两百赫兹与两到四千赫兹，镲片在上方，听三层是否分离。
@@ -80,11 +77,7 @@ source_level: B
 7. 回到本页 audiolab，听低频落点保持稳定、变化交给军鼓与镲片；想象如果底鼓也跟着变化，时间感会怎样散掉。
 8. 做一次合奏回听，起点是确认事件数增加时低频没有变稀，整段仍然有稳定的锚点。
 
-## 具体案例
-
-示例一：groove-000282，爵士三拍子鼓型，骑镲连续跑动，可听高频密度如何独立于低频；起点是只跟骑镲数一遍，再只跟低频落点数一遍，确认两层可以独立。示例二：groove-000007，摇滚鼓型，底鼓与军鼓的对话慢而清楚、留白多；起点是标出每一处留白，听它如何让下一拍的重音更明显。示例三：groove-000010，放克鼓型，军鼓与镲片承担变化、底鼓保持稳定落点；起点是把底鼓单独听一遍，确认它在整段里没有跟着加花移动。示例四：oga-000004，游戏战斗曲，太鼓与定音鼓守住低音落点、铜管与弦乐在上方变化；起点是确认低频鼓点固定，再听上方声部如何维持紧张。四首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的数值，频段数字只是起点，结论要来自你自己的回听。
-
-## 失败案例与排查：哪里容易错
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查起点 |
 |---|---|---|
@@ -94,10 +87,6 @@ source_level: B
 | 段落变化没有提示 | 过门填满了整小节 | 起点是改成副歌前两拍过门 |
 | 加花后时间感散掉 | 底鼓跟着加花移动 | 起点是让底鼓保持原落点，只变军鼓与镲片 |
 | 越吵越没有能量 | 密度没有配合低频留白 | 起点是减少事件数，保留稳定锚点 |
-
-## 练习与验收标准
-
-练习一：在 groove-000007 上标出每一处留白，并听它如何让下一拍重音更突出。验收：能说明留白是编排的一部分，而不是少打了几个音。练习二：在 groove-000282 上分别只跟骑镲和只跟低频落点。验收：能指出高频密度如何独立于低频稳定。练习三：在 groove-000010 上加一段两拍过门，保持底鼓落点不变。验收：能听出锚点守住时时间感不散，并说明为什么变化要交给军鼓与镲片。练习四：在 oga-000004 上先听低频鼓点，再听上方声部。验收：能说明固定低音落点如何支撑高频变化维持紧张。四项全过，才说明你能把打击乐编排当成可核查的编曲决定。
 
 ## 相关条目
 
@@ -135,15 +124,7 @@ Denser percussion is not more energy. Density has to work with space in the low 
 {"type": "instrument", "drum": "36", "synth": "perc", "phrase": ["36", "42", "38", "42", "36", "42", "38", "46"], "label": "Kick and snare in dialogue", "label_en": "Kick and snare in dialogue", "hint": "听低频落点保持稳定，变化交给军鼓与镲片", "hint_en": "Hear low hits steady, snare and cymbal changing"}
 ```
 
-## Prerequisites and learning goals: what this is
-
-Before reading, you only need to know that different pieces of a kit occupy different pitch regions and that one bar can hold fast and slow events at once. You need no advanced Afro-Cuban rhythms first, but you must separate three things: who owns the shared landing point, which layer carries the variation, and where the part deliberately leaves space. By the end you should answer three questions: what percussion arranging is, why a busy kit makes every other instrument seem slow, and how a steady low layer plus accented highs tell you whether a groove works. The bands, two-beat fill and gap positions below are starting points and examples for building judgement, not a unique method; the real arrangement follows the function of the section. Every criterion that follows turns on three lines: where the low end lands, who carries the variation, and where space is deliberately left.
-
-## Why these criteria hold
-
-A busy kit makes other instruments seem slow because high-frequency events occupy the listener's attention and other parts lose their accents as reference. Fixing a shared landing point gives bass, guitar and drums a position they all refer to; keeping low hits off the bass's beat matters because both occupy sixty to one hundred twenty hertz and landing together masks rather than adds. Placing the snare around two hundred hertz and two to four kilohertz and cymbals above gives the highs clear accents; density without accents has no shape. Writing the main loop before choosing which beat to leave open makes space possible, and filling the whole bar erases the contrast. A two-beat fill before the chorus works better than a full bar because a fill signals change rather than displaying density. Keeping the kick's landings during fills and moving variation to snare and cymbals preserves the anchor, and a moving anchor dissolves the sense of time; only a real lift should bring the kick into a dense pattern. The low end thinning as events increase is why density must work with low-end space.
-
-## Executable steps: how to hear it
+## Walkthrough
 
 1. Fix the shared landing point, starting with the kick's steady beats, and confirm bass and guitar can refer to it before deciding where other parts yield.
 2. Check by band, starting with low percussion at sixty to one hundred twenty hertz, snare around two hundred hertz and two to four kilohertz, cymbals above, and hearing whether the three layers separate.
@@ -154,11 +135,7 @@ A busy kit makes other instruments seem slow because high-frequency events occup
 7. Return to the audiolab on this page and hear low hits staying steady while snare and cymbals change; picture what happens to the sense of time if the kick changes too.
 8. Do one ensemble pass, starting by checking that the low end does not thin as events increase and that a steady anchor remains.
 
-## A concrete case
-
-Case one, groove-000282, a jazz three-beat pattern with continuous ride cymbal where high density stays independent of the low end: start by counting the ride alone and then the low landings alone, confirming the two layers can stand apart. Case two, groove-000007, a rock pattern with a slow, clear kick-and-snare dialogue and plenty of space: start by marking every gap and hearing how it makes the next accent more obvious. Case three, groove-000010, a funk pattern where snare and cymbals carry variation while the kick holds steady: start by soloing the kick and confirming it never moves with the fills. Case four, oga-000004, a game battle cue where taiko and timpani hold the low landings while brass and strings vary above: start by confirming the low pulse is fixed, then hear how the upper parts sustain tension. All four are in this page's instance list and can be re-listened to in the library; no figures beyond hearing are given here, and the frequency bands are starting points only. The conclusion must come from your own listening.
-
-## Failure cases and troubleshooting: where it goes wrong
+## Troubleshooting
 
 | Symptom | Likely cause | First check |
 |---|---|---|

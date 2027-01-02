@@ -19,13 +19,14 @@ instances: []
 sources:
   - https://replicate.com/docs/topics/predictions/data-retention
   - https://help.ableton.com/hc/en-us/articles/360000843404-Importing-and-exporting-stems
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页证据来自服务条款、导出文件与可复算的迁移检查；播放某条 MIDI 无法证明平台能导出、可迁移或备份仍在，因此不用曲目试听作证据。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -34,10 +35,6 @@ source_level: B
 ## 问题：锁定从哪里来
 
 锁定不只来自技术，更多来自订阅、格式与账号。订阅停了，工程打不开；格式专有，换个宿主就丢编辑能力；账号被封，作品连同历史一起消失。生成式工具市场更替很快，今天的顺手工具明年可能涨价或改条款。本站播放一段 MIDI 不能验证任何平台的导出或迁移能力，判断只取自己实际下载的文件、当时保存的条款和下面可复算的检查。
-
-## 读者前提与学习目标
-
-前提：你至少完成过一个项目，手上还有平台导出的原始文件和一条参考混音。学完后你应能做到四件事：列出项目真正导出的文件清单；分清哪些内容依赖平台专有功能；在不装原平台的环境里完成一次回放；写下一张可执行的迁移检查表。
 
 ## 判断标准：四项硬门
 
@@ -50,7 +47,7 @@ source_level: B
 
 任何一项不满足，先换路线，不要把交付建立在这一项上。分离得到的 stems 未必是原始工程轨道，音频生成也不等于能导出原生 MIDI，这两点要在清单里写明。
 
-## 可执行步骤
+## 上手操作
 
 1. 项目完成时列出平台实际提供的文件：无损混音、分轨、MIDI 或总谱，并标出缺失项。
 2. 另存提示原文、参数、工具版本、导出日期与当时适用的条款快照，存成纯文本随文件一起放。
@@ -67,22 +64,7 @@ source_level: B
 {"src":"assets/images/choosing-a-tool.svg","alt":"先定义交付物，再检查控制、文件、权利、成本和隐私，最后才试听音质。","alt_en":"Define the deliverable, then check control, files, rights, cost and privacy before comparing sound quality.","caption":"自绘示意图：任何硬门不满足，先换路线。","caption_en":"Original diagram: change route when any hard gate fails.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 具体案例：一次离线回放
-
-一个三十秒广告在托管工具里完成，导出清单只有一条 44.1 kHz 无损混音、两轨 stems，没有 MIDI。项目组把提示与条款快照存成文本，计算校验值，然后在另一台没装该工具的机器上导入。对照结果如下。
-
-| 检查点 | 记录值 | 结论 |
-|---|---|---|
-| 无损混音 | 30.02 秒，起点一致 | 可独立回放 |
-| stems | 2 轨，非原始工程轨道 | 可编辑范围受限 |
-| MIDI | 缺失 | 无法改旋律 |
-| 条款快照 | 导出当日保存 | 可追溯 |
-| 校验值 | 两份副本一致 | 备份有效 |
-| 换音源回放 | 音色改变，时值不变 | 文件未损坏 |
-
-结论是音乐可交付但不可深度修改，后续项目应额外要求通用 MIDI 导出，或把旋律另存为可编辑的分轨。
-
-## 失败案例与排查
+## 常见故障定位
 
 - 只有临时下载链接：链接会过期，立刻落地成本地文件并做第二份副本。
 - 工程在新版本打不开：保留导出当日的版本记录，用通用格式重建，不依赖旧版宿主。
@@ -90,10 +72,6 @@ source_level: B
 - 换音源后音色变了就判为损坏：先比对时值与起点，音色改变不等于文件损坏。
 - 条款只记在聊天窗口：聊天记录会被清除，改为随项目保存的条款快照。
 - 备份从未验证：定期重放并比对校验值，没验证过的备份不算备份。
-
-## 练习与验收标准
-
-选一个已完成的项目，导出平台实际提供的全部文件，写一张迁移检查表，并在另一台机器上做一次离线回放。交付清单、条款快照、校验值记录和对照结论。验收标准是：导出清单逐项写明有或没有；四项硬门各有结论；至少两份异地实体副本；离线回放完成且与参考混音对齐后比对；每项专有功能都有替代做法；没有把临时链接当备份。做到这些，你才真正拥有自己的作品。
 
 ## 相关条目
 
@@ -107,10 +85,6 @@ Tools raise prices, change terms, change features and sometimes shut down. Keepi
 
 Lock-in is not only technical. It comes from subscriptions, formats and accounts. When a subscription lapses the session will not open; a proprietary format loses editability in another host; a suspended account takes the work and its history with it. Generative tool markets churn quickly, so a convenient tool today may cost more or rewrite its terms next year. Playing a MIDI here cannot verify any platform's export or migration ability; the evidence is your own downloaded files, the terms you saved at the time and the reproducible checks below.
 
-## Prerequisites and learning goals
-
-You need at least one finished project with the platform's original exports and a reference mix still on hand. By the end you should be able to list what a project really exports; separate platform-specific dependencies from portable material; complete a replay without the original platform; and write an executable migration checklist.
-
 ## What to check: four hard gates
 
 | Check | What to look at | Pass condition |
@@ -122,7 +96,7 @@ You need at least one finished project with the platform's original exports and 
 
 If any gate fails, change route before relying on it. Separated stems are not necessarily original project tracks, and generated audio does not imply native MIDI export; state both in the checklist.
 
-## Executable steps
+## Walkthrough
 
 1. At project completion, list what the service actually provides: lossless mix, stems, MIDI or score, with gaps marked.
 2. Save the verbatim prompt, settings, tool version, export date and the terms snapshot as plain text beside the files.
@@ -154,7 +128,7 @@ A thirty-second ad was finished in a hosted tool. The export list contained one 
 
 The music is deliverable but not deeply editable, so later projects should request general MIDI export or keep the melody as an editable stem.
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - Only a temporary download link: links expire; land the file locally and make a second copy immediately.
 - Session will not open in a newer version: keep the version record from export day and rebuild in a common format instead of relying on an old host.
@@ -163,11 +137,7 @@ The music is deliverable but not deeply editable, so later projects should reque
 - Terms only live in a chat window: chats get cleared; save a terms snapshot with the project instead.
 - Backups were never tested: replay and compare checksums regularly; an untested backup is not a backup.
 
-## Exercise and acceptance criteria
-
-Pick a finished project, export everything the platform actually provides, write a migration checklist and replay it offline on another machine. Submit the manifest, terms snapshot, checksum record and comparison conclusion. Pass when the manifest marks every item present or absent; all four gates have a verdict; at least two physical copies exist in different places; the offline replay was completed and compared after loudness matching; every proprietary feature has a replacement; and no temporary link was treated as a backup. Then you actually own the work.
-
-## Related entries
+### Related entries
 
 See also: [[glossary:daw]], [[glossary:midi-protocol]], [[glossary:stems]].
 :::

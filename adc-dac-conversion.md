@@ -22,19 +22,16 @@ sources:
   - "https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.resample_poly.html"
   - Pohlmann, Principles of Digital Audio, sampling and conversion chapters.
   - 转换器滤波模式与时钟的差异（厂商公开技术文档）。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 谈转换器时，最容易听到两种极端说法：一种认为换一台就立刻听出高频和尾音变化，另一种认为反正都是数字，怎么转都一样。两种说法都跳过了真正该看的变量——输入范围、噪声、失真、频率响应和同步条件。把这些变量固定住再比较，结论才可靠。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道声音是连续变化的模拟波形，而数字音频是一串按时间排列的样点。不必懂电路设计，但要能区分采样率决定的时间精度与位深决定的幅度精度。读完应能做到：说清采样和重建各自在防什么；在比较两条转换链时列出必须保持不变的条件；遇到发闷、失真或噪声时，知道先排查什么而不是先怪转换器。相关术语可回查 [[glossary:sample-rate]] 与 [[glossary:oversampling]]。
 
 ## 问题
 
@@ -52,7 +49,7 @@ ADC 把模拟输入转换为数字样点，DAC 把数字样点转换为模拟输
 {"src":"assets/images/prod-adc-dac-conversion.svg","alt":"模拟到数字转换的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Analog-to-Digital and Digital-to-Analog Conversion: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 先让工程采样率、输入格式和数字接口同步设置一致，避免异步转换引入额外变量。
 2. 用电平表给录音留出峰值余量，起点可设在峰值离顶还有若干 dB 的位置。
@@ -67,12 +64,6 @@ ADC 把模拟输入转换为数字样点，DAC 把数字样点转换为模拟输
 
 留峰值余量是起点而非目标：不同素材的动态范围不同，余量要随素材调整。时钟设置尤其容易被忽视，两台设备都觉得自己是主时钟时，轻则偶发爆音，重则整段采样错位。比较两条路径时，时间差哪怕只有几毫秒，也会让人在切换时产生听觉错觉，所以校准时间差不是可选项。若设备之间没有统一的时钟参考，宁可插入一次明确的采样率转换，也不要让异步状态悄悄发生。
 
-## 具体案例
-
-cyberhymnal-006346 提供持续和声的音符素材，可以另行渲染后用于转换实验：把同一段渲染信号分别送进两条转换路径，再回录比较。它的价值在于素材稳定、可重复，便于把变量固定住。
-
-atepp-000195 是钢琴弱奏的音乐参照，本身不包含不同转换器的录音，因此不能拿它直接宣称某台设备更好；适合的做法是把它作为听音材料，检验弱奏细节在回环之后是否还在。giantmidi-003263 是钢琴音符与时值素材，不记录原录音的量化噪声，正好用来说明音符数据不等于带噪波形。三条素材都在库中有真实 ID，可按 ID 检索核对，但都不构成对具体转换器的评测证据。
-
 ## 听什么
 
 可先用回环录音检查通道是否过载、底噪是否异常，再用同一输入信号比较两条转换路径。遇到发闷、失真或噪声，不要直接归因于滤波太陡或位深不足，还要排查电平、线缆、输入模式和原素材。
@@ -83,7 +74,7 @@ atepp-000195 是钢琴弱奏的音乐参照，本身不包含不同转换器的�
 {"type":"instrument","gm":"Church Organ","synth":"reed","phrase":["C3","G3","C4","E4","G4"],"label":"持续和声参照","label_en":"Sustained-harmony reference","hint":"此演示合成音符，没有经过可切换的 AD/DA 转换器。要比较转换，须使用受控录音或实际设备回环。","hint_en":"This synthesizes notes without switchable AD/DA hardware. Compare converters using controlled recordings or an actual hardware loopback."}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -100,11 +91,9 @@ atepp-000195 是钢琴弱奏的音乐参照，本身不包含不同转换器的�
 
 还有一种误解是把阶梯图当成实际输出波形，以为DAC在逐级跳变而需要额外平滑。真实实现可能用过采样、插值和噪声整形，电路形态各不相同。另一种误解是认为采样率越高音色越亮，实际上若模拟前端带宽不够，提高采样率只会记录更多超出可听范围的内容，对听感没有帮助。
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，用回环录音检查一条通道：在一段安静信号里把增益从偏低推到留有余量的位置，记录底噪和峰值的变化，找出适合的起点。第二，把同一段素材分别以两种采样率渲染，再在同一条路径回录，蒙住自己比较能否可靠分辨，检验听感是否真有差异。第三，制造一次时钟不一致的直连，记录爆音出现的规律，再改成统一时钟看是否消失。
-
-验收标准是：能列出一次公平比较必须固定的全部条件；能解释为什么提高标称采样率不能恢复已丢失信息；能把发闷、噪声、失真分别定位到电平、滤波、线缆或素材中的某一处。做到这三点，对转换器的判断就从品牌印象回到了可核查的条件。
+[[glossary:sample-rate]]、[[glossary:oversampling]]、[[glossary:signal-to-noise]]
 :::
 
 ::: en
@@ -113,10 +102,6 @@ Talk about converters and you hear two extremes: one claims a swap instantly rev
 ```image
 {"src":"assets/images/prod-adc-dac-conversion-en.svg","alt":"模拟到数字转换的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Analog-to-Digital and Digital-to-Analog Conversion: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
-## Reader prerequisites and learning goals
-
-Before reading, know that sound is a continuous analogue waveform while digital audio is a sequence of samples ordered in time. You do not need circuit design, but you should separate the time precision set by sample rate from the amplitude precision set by bit depth. By the end you should be able to: say what sampling and reconstruction each prevent; list the conditions that must stay fixed when comparing two conversion chains; and, faced with dullness, distortion or noise, know what to check before blaming the converter. Revisit [[glossary:sample-rate]] and [[glossary:oversampling]] for terminology.
 
 ## The question
 
@@ -145,12 +130,6 @@ Match session rate, input format and digital-interface synchronisation, then lea
 
 Leaving peak headroom is a starting point, not a goal: material differs in dynamic range, so the margin must follow the source. Clock setup is especially easy to overlook. Two devices both believing they are master cause anything from occasional clicks to an entire pass of misaligned samples. When comparing paths, even a few milliseconds of timing difference creates an illusion of tonal change when you switch, so compensating it is not optional. If the devices share no clock reference, insert one explicit sample-rate conversion rather than letting an asynchronous state happen quietly.
 
-## Concrete cases
-
-cyberhymnal-006346 supplies sustained-harmony notes that can be separately rendered for a conversion experiment: send the same rendered signal down two paths and record both back for comparison. Its value is a stable, repeatable source that lets you hold variables fixed.
-
-atepp-000195 is a quiet-piano musical reference and contains no recordings from different converters, so it cannot support a claim that one unit is better. Its proper use is as listening material: check whether quiet detail survives a loopback. giantmidi-003263 holds piano notes and timing without original-recording quantisation noise, a clean illustration that note data is not the same as a noisy waveform. All three have real library IDs and can be checked by ID, but none is evidence for or against a specific converter.
-
 ## What to listen for
 
 Use a loopback recording to check overload and abnormal noise, then compare paths with one input signal. Dullness, distortion or noise do not identify filter steepness or inadequate bit depth by themselves; also check level, cabling, input mode and source material.
@@ -161,7 +140,7 @@ Compare the summed mono result first, then see whether stereo width changes. Dul
 {"type":"instrument","gm":"Church Organ","synth":"reed","phrase":["C3","G3","C4","E4","G4"],"label":"Sustained-harmony reference","label_en":"Sustained-harmony reference","hint":"This synthesizes notes without switchable AD/DA hardware. Compare converters using controlled recordings or an actual hardware loopback.","hint_en":"This synthesizes notes without switchable AD/DA hardware. Compare converters using controlled recordings or an actual hardware loopback."}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

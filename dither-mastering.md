@@ -24,18 +24,15 @@ sources:
   - Pohlmann, Principles of Digital Audio（McGraw-Hill）— 量化、抖动与噪声整形章节。
   - Lipschitz 与 Vanderkooy 在 AES 会议上关于量化与抖动噪声的论文 — 误差去相关与噪声整形的依据。
   - ITU-R BS.1770 与 EBU R128 — 真峰值与交付余量的计量口径。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你知道位深决定数字音频的量化精度，也能在 DAW 的导出窗口里找到位深与抖动选项。不需要先理解噪声整形的数学，但至少要能区分噪声底、量化失真和有损编码产生的失真。读完你应该能回答四个问题：抖动为什么只在最后一次降位深时加；随机噪声为什么能换掉跟着信号走的失真；噪声整形换来什么又带来什么风险；不同交付格式为什么要分别设峰值余量。更重要的是，你要能在弱奏尾音上做出加与不加抖动的同素材对照，而不是凭插件名字判断。
-
 ## 什么时候才需要抖动
 
 16 位母带在最后一次截断时，最弱的那几秒会先坏。抖动不是给整条母带加一层噪声，而是在降位深的那一刻，把跟着信号走的量化失真换成稳定的细噪。
@@ -83,7 +80,7 @@ source_level: B
 {"src":"assets/images/prod-dither-mastering.svg","alt":"母带抖动的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Dither in Mastering: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 确认这次导出是不是最后一次降位深；若还要继续处理，先不要加抖动。
 2. 按交付对象选择位深与抖动：16 位交付加抖动，24 位交付通常不加。
@@ -93,15 +90,7 @@ source_level: B
 6. 测一次真峰值，确认有损编码后仍有余量，再编码试听。
 7. 保存未抖动的母带与抖动后的交付版，不要把抖动后的文件再当母带继续处理。
 
-## 具体案例
-
-设想一份安静的钢琴改编要交 CD。可核查的做法是：从同一份浮点母带导出两份 16 位文件，只在抖动上做区别，循环最后一两秒弱奏，看量化台阶是否变成稳定细噪。这个测试验证的是抖动，不是某个插件的预设名。
-
-第二个场景是同一版还要交流媒体。做法是保留 24 位未抖动母带作为交付版，另外从 16 位抖动版生成有损预览，并测编码后真峰值。若预览高频出现嘶声，改轻整形档位重导，不要在有损文件上补抖动。
-
-第三个场景是发行方要求未抖动母带。做法是照要求交未抖动版，另附一份 16 位抖动参考，并在交付说明里写清两版的位深与抖动状态，让接收方自行选择。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -115,23 +104,12 @@ source_level: B
 
 排查顺序建议固定为：位深、抖动有无、抖动位置、整形档位、峰值余量、对照位置。先在弱处建立可听差别，再谈参数。
 
-## 练习与验收标准
-
-练习一：从同一浮点母带导出两份 16 位文件，一份加抖动一份不加，循环弱奏尾音盲听。验收标准是你能否指出哪一份是稳定细噪，并说明判断来自尾音而不是响处。
-
-练习二：把整形档位从轻到重各导一版，并在低码率编码后试听。验收标准是你能说明重整形换来什么、带来什么风险，而不是只说越重越好。
-
-练习三：检查一份交付文件的位深、抖动状态与真峰值余量。验收标准是你能在不打开插件界面的情况下，说出这份文件是否需要抖动以及余量是否满足交付规范。
-
-完成这三步后，你应该能按交付场景决定抖动的开关与位置，而不是套用固定设置。做不到时，回到排查表按顺序重来。
-
 ## 相关条目
 
 进一步对照：[[glossary:dither]]、[[glossary:bit-depth]]、[[glossary:noise-floor]]、[[glossary:true-peak-limiter]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-dither-mastering-en.svg","alt":"母带抖动的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Dither in Mastering: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -193,14 +171,6 @@ Another mistake is placing dither before the limiter. A limiter changes the sign
 6. Measure true peak once, confirm margin after lossy encoding, then encode and listen.
 7. Keep the undithered master and the dithered delivery copy. Do not treat the dithered file as a master for further work.
 
-## A concrete case
-
-Take a quiet piano arrangement going to CD. A checkable approach: export two 16-bit files from the same float master, differ only in dither, loop the last second or two of soft playing and see whether quantization steps become steady hiss. This tests dither, not a plugin preset name.
-
-A second case is the same version also going to streaming. Keep the 24-bit undithered master as the delivery copy, generate the lossy preview from the dithered 16-bit version and measure the encoded true peak. If the preview hisses in the highs, reduce the shaping and re-export rather than adding dither after the codec.
-
-A third case is a distributor asking for an undithered master. Send that as requested, attach a separate 16-bit dithered reference and state the bit depth and dither status of each in the delivery note so the receiver can choose.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -215,7 +185,7 @@ A third case is a distributor asking for an undithered master. Send that as requ
 
 Keep the checking order fixed: bit depth, dither on or off, dither position, shaping, peak margin, comparison spot. Establish an audible difference in the quiet part before discussing settings.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: export two 16-bit files from one float master, one dithered and one not, and listen blind to the soft decay. You pass when you can say which has steady hiss and name the tail as the basis rather than a loud passage.
 
@@ -225,7 +195,7 @@ Exercise three: inspect a delivery file's bit depth, dither status and true-peak
 
 After these three, you should decide dither on and position from the delivery case rather than from a fixed setting. If you cannot, go back to the check table in order.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:dither]], [[glossary:bit-depth]], [[glossary:noise-floor]], [[glossary:true-peak-limiter]].
 :::

@@ -21,15 +21,15 @@ instances:
 sources:
   - 琶音器的排序模式与门限参数，对照合成器与音序软件说明整理。
   - 实时琶音与手写琶音的差别（键盘演奏惯例）。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="琶音器">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -106,9 +106,6 @@ source_level: B
 {"type":"instrument","gm":"Acoustic Grand Piano","synth":"plucked","phrase":["C4","E4","G4","C5","G4","E4"],"label":"上行再下行的琶音","label_en":"An arpeggio up and back","hint":"听顺序与间隔，再想按住的和弦","hint_en":"Hear order and spacing, then picture the held chord"}
 ```
 
-## 读者前提与学习目标：这是什么
-读这一节前，你只需要知道和弦是同时响的几个音，也知道音型是一串按顺序出现的音。你不必先学合成器内部，但要分清两件事：琶音器不改变音源，它只改变音符出现的顺序与时间。学完应该能回答三个问题：琶音器是什么，为什么它能把手按不住的连续十六分交出来，以及怎么从间隔与重音上判断它的设置是否合适。下面的十六分、一到两个八度、百分之五十到八十的门限都只是起点和示例，用来建立第一次试听的尺度，不是固定值；真正的设置要跟着乐句走。本节之后的所有判据都围绕三条线：顺序是什么、每个音响多久、松手之后还走不走。
-
 ## 为什么这些判据成立
 琶音器读取的是当前按住的音，它把这些音排成上行、下行、上下行、随机或按键顺序，再按设定的音符时值逐个触发。它不发声，只是重排已有的音符，所以换音源并不会改变它的工作。速率决定音与音之间的间隔，八度范围决定跨几个八度取音，门限决定每个音响多久，latch 决定松手后是否继续——这四个量各管一件事，混在一起调就找不到原因。门限短时音与音之间留出空隙，听感有呼吸；门限长时相邻音叠在一起，适合铺底。latch 关闭便于现场换和弦，打开则让音型在松手后继续跑。录成 MIDI 后手改个别音之所以更灵活，是因为琶音器的输出本身只是一串音符，落盘之后就脱离了它；一直挂着琶音器，等于把每次的变化都交给同一套规则。
 
@@ -116,7 +113,7 @@ source_level: B
 {"src":"assets/images/prod-arpeggiator.svg","alt":"琶音器的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Arpeggiator: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：怎么听出来
+## 上手操作
 1. 先按住一个三和弦，确认音源本身不会自己衰减；起点是用一个音色中性的钢琴类音色，避免被音源特性误导。
 2. 把速率设到十六分作为起点，听音与音之间的间隔是否均匀；不要一开始就同时改八度与门限。
 3. 把八度范围从一到二之间切换，起点是一，听音型是否跨过八度、两端是否对称。
@@ -125,10 +122,7 @@ source_level: B
 6. 录成 MIDI，停掉琶音器，再手改个别音；起点是改一个重音，比较机器版与手改版的差别。
 7. 回到本页 audiolab，听上行再下行的琶音，先听顺序与间隔，再想按住的和弦是什么。
 
-## 具体案例
-示例一：平均律第一册 C 大调前奏整段由分解和弦构成，适合对照琶音器的上行与下行模式；起点是把同一和弦按住，让音型按上下行走一遍，再与手弹的分解和弦比均匀度。示例二：曲名即琶音的那首曲子，旋律在和弦音之间来回，适合听按键顺序与上下行模式的区别；起点是留意旋律来回时，音型有没有在两个端点重复。示例三：左手分解和弦铺底的段落，音型重复且有方向，适合练门限——起点是把门限拉长，听铺底是否连成一片，再缩短听呼吸感回来。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的数值，十六分、八度与百分比都只是起点，结论要来自你按住和弦后实际听到的音型。
-
-## 失败案例与排查：哪里容易错
+## 常见故障定位
 | 现象 | 可能原因 | 排查起点 |
 |---|---|---|
 | 音型听起来赶 | 速率设得太快 | 起点是把十六分降一级再听，不要同时改门限 |
@@ -138,16 +132,12 @@ source_level: B
 | 换和弦时音型错乱 | 琶音器读的是按住的音 | 起点是先松开再重新按，避免新旧和弦混在一起 |
 | 导出后无法改单个音 | 一直挂着琶音器没有落盘 | 起点是录成 MIDI 后停掉琶音器再编辑 |
 
-## 练习与验收标准
-练习一：按住同一个和弦，分别用上行、下行、上下行三种模式各走一遍，写出音序。验收：能说出三种模式在端点上的差别，而不是只说"方向不同"。练习二：只改门限，做出有呼吸与铺底两种听感，写出门限区间。验收：能指出是哪一处设置让音型连成一片。练习三：用 latch 开与关各录一小节，比较现场换和弦的可行性。验收：能说明 latch 适合什么场合、不适合什么场合。练习四：把琶音器输出录成 MIDI，停掉琶音器后改一个重音再听。验收：能说明输出只是一串音符，可改性来自落盘。四项全过，才说明你能把琶音器当成可核查的工具，而不是一个固定音效。
-
 ## 相关条目
 
 进一步对照：[[glossary:arpeggio]]、[[instrument:sequencer]]、[[glossary:midi-protocol]]。
 :::
 
 ::: en
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Arpeggiator">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -228,13 +218,7 @@ An arpeggiator is not a sound source; it only reorders existing notes. Up-down p
 {"type": "instrument", "gm": "Acoustic Grand Piano", "synth": "plucked", "phrase": ["C4", "E4", "G4", "C5", "G4", "E4"], "label": "An arpeggio up and back", "label_en": "An arpeggio up and back", "hint": "听顺序与间隔，再想按住的和弦", "hint_en": "Hear order and spacing, then picture the held chord"}
 ```
 
-## Prerequisites and learning goals: what this is
-Before reading, you only need to know that a chord is several notes sounding together and that a figure is a sequence of notes arriving one after another. You need no synthesis background, but you must separate two things: an arpeggiator makes no sound of its own, it changes only the order and timing of notes. By the end you should answer three questions: what an arpeggiator is, why it can produce the continuous sixteenths a hand cannot hold, and how spacing and accents tell you whether the settings fit. The sixteenth rate, one or two octaves and the fifty-to-eighty percent gate below are starting points and examples for a first listen, not fixed values; real settings follow the phrase. Every criterion that follows turns on three lines: what the order is, how long each note sounds, and whether it keeps running after release.
-
-## Why these criteria hold
-An arpeggiator reads the notes currently held, orders them up, down, up-down, randomly or as played, and triggers them one at a time at the chosen note value. It makes no sound; it only reorders existing notes, so changing the sound source does not change how it works. Rate sets the spacing between notes, octave range sets how far it reaches, gate sets how long each note sounds, and latch decides whether it continues after release — each controls one thing, and mixing them while adjusting hides the cause. A short gate leaves air between notes; a long gate overlapped them into a pad. Latch off suits live chord changes, latch on keeps the pattern running. Recording to MIDI and then editing individual notes is more flexible because the arpeggiator's output is itself just a string of notes; once on disk it is free of the device, while leaving the arpeggiator on hands every variation to the same rule.
-
-## Executable steps: how to hear it
+## Walkthrough
 1. Hold a triad and confirm the source does not decay on its own; start with a neutral piano-like tone so the source does not mislead you.
 2. Set the rate to sixteenths as a starting point and hear whether the spacing is even; do not change octave and gate at the same time.
 3. Switch the octave range between one and two, starting at one, and hear whether the figure crosses an octave and whether the ends are symmetrical.
@@ -243,10 +227,7 @@ An arpeggiator reads the notes currently held, orders them up, down, up-down, ra
 6. Record to MIDI, stop the arpeggiator and edit one note; start by changing one accent and compare the machine version with the edited one.
 7. Return to the audiolab on this page, hear the arpeggio up and back, first the order and spacing, then picture the held chord.
 
-## A concrete case
-Case one, the C major prelude from Book One of the Well-Tempered Clavier: the whole piece is built from broken chords, ideal for comparing an arpeggiator's up and down modes. Hold the same chord and run the figure up-down once, then compare its evenness against a hand-played broken chord. Case two, the tune whose very title is "Arpeggio": the melody moves back and forth among chord tones, ideal for hearing the difference between as-played order and up-down mode; notice whether the figure repeats the endpoint tones as it turns. Case three, the passage with a left-hand broken-chord bed: the figure repeats and has direction, ideal for practising gate; start by lengthening the gate to hear the bed fuse, then shorten it to hear the breath return. All three are in this page's instance list and can be re-listened to in the library; no figures beyond what can be heard are given here. The sixteenth, octave and percentage are starting points, and the conclusion must come from the figure you actually heard while holding the chord.
-
-## Failure cases and troubleshooting: where it goes wrong
+## Troubleshooting
 | Symptom | Likely cause | First check |
 |---|---|---|
 | Figure feels rushed | Rate set too fast | Start by lowering the rate one step, without changing gate |

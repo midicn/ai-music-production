@@ -23,13 +23,14 @@ instances: []
 sources:
   - https://docs.acestudio.ai/
   - https://www.vocaloid.com/en/
-updated: "2026-11-28"
+updated: 2027-01-02
 example_mode: "references"
 example_basis: "本页讨论人声小样的编辑、导出与声音来源核对，需要查清声库商用范围、音素控制与干声导出功能并用实际歌词试唱；普通 MIDI 不唱歌词，无法验证咬字、气口与声线同意边界。"
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -38,10 +39,6 @@ source_level: B
 ## 它能完成什么
 
 本页按声音来源与可改性分活，并用可核查的条件判断路线是否成立：声音同意书、声库商用范围、逐音节编辑能力、干声导出功能。判断依据是条款文本与实际试唱记录，不是某段听起来像真人的回放；固定播放一条 MIDI 不唱歌词，无法验证咬字与气口。
-
-## 读者前提与学习目标
-
-前提：你能拿到一份可唱的歌词与旋律，能导出干声，并知道这条声音将由谁提供。学完后你应能做到四件事：按声音来源分路线；区分整段重生成与逐音节编辑；检查合成人声的默认平板问题；在没有书面同意时不启动克隆路线。工具表述分三类：官方声明来自厂商文档，编辑实测来自本机小样本，编辑推断会明确标注；版本、价格、许可与隐私按核验日 2026-11-28 核对，不作永久承诺。声音相似是法律与伦理问题，平台许可不等于著作权，也不等于不侵权，清单不构成法律意见。
 
 ## 它怎么工作
 
@@ -53,7 +50,7 @@ source_level: B
 {"src":"assets/images/choosing-a-tool.svg","alt":"先定义交付物，再检查控制、文件、权利、成本和隐私，最后才试听音质。","alt_en":"Define the deliverable, then check control, files, rights, cost and privacy before comparing sound quality.","caption":"自绘示意图：任何硬门不满足，先换路线。","caption_en":"Original diagram: change route when any hard gate fails.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 写出这条声音属于谁：本人、他人授权、声库角色还是生成模型。
 2. 定义交付物：混在成品里的人声、可单独使用的干声，还是干声加 MIDI。
@@ -63,20 +60,7 @@ source_level: B
 6. 克隆路线在拿到书面同意前不启动；发布时按条款做披露。
 7. 每轮只改一个变量，改完用同一句歌词做等电平 A/B。
 
-## 具体案例：给乐队补一版带歌词的 Demo
-
-一首两分钟歌需要给乐队投一版带歌词的 Demo，主唱暂时不在。先用生成式演唱出三条草稿，副歌气口不能单独改，只能整段重生成；改走歌声合成，把歌词切成 62 个音节，逐字修辅音，给副歌长音加 5 Hz 颤音并在句间留 180 ms 气口。交付为干声加 MIDI，声库商用范围查过条款并记下核验日。最终歌手照此试唱，合成轨只作参考。
-
-| 环节 | 记录值 | 判定 |
-|---|---|---:|
-| 音节切分 | 62 个 | 可逐字改 |
-| 颤音速率 | 5 Hz | 参数化 |
-| 句间气口 | 180 ms | 参数化 |
-| 生成路线 | 只能整段重生成 | 放弃 |
-| 干声导出 | 关闭混响 | 通过 |
-| 条款核验日 | 2026-11-28 | 已记录 |
-
-## 失败案例与排查
+## 常见故障定位
 
 - 合成人声听起来平：长音太稳、短音糊、辅音连成一片，先切音节再调颤音与气口。
 - 歌词越密越听不清：不要只提高音量，收窄辅音时长并给重音留位置。
@@ -84,10 +68,6 @@ source_level: B
 - 把合成人声当歌手试音带：明确标注来源，重新走真人录音流程。
 - 克隆路线没有书面同意：整条路线阻断，换用自己的声音或声库角色。
 - 语言版本只是换了词：重音位置会挪动旋律重音，请母语者复核后再交付。
-
-## 练习与验收标准
-
-用同一句八小节歌词做三条人声 Demo：一条生成、一条合成、一条自己唱。交付路线筛选表、音节切分记录、干声文件和来源说明。验收标准是：声音来源写清；六项硬门逐项有结论；合成版至少有颤音与气口两个参数记录；干声导出关闭混响；克隆路线在无书面同意时明确阻断；不写永久性的许可承诺，也不把平台条款当成权利证明。做到这些，你选的是能改、能用、来源清楚的人声路线。
 
 ## 相关条目
 
@@ -101,10 +81,6 @@ The fork in a vocal demo is not the software but the answer to whose voice it is
 
 This page sorts work by voice source and editability, then asks checkable questions: consent, voice-bank commercial scope, per-syllable control and dry-vocal export. Evidence is terms text and an actual singing test, not a clip that happens to sound human; fixed MIDI playback does not sing lyrics and cannot verify diction or breath.
 
-## Prerequisites and learning goals
-
-You have singable lyrics and a melody, can export a dry vocal, and know who supplies the voice. By the end you should be able to classify routes by voice source; distinguish whole-take regeneration from per-syllable editing; recognise the default flatness of synthetic vocals; and refuse a cloning route without written consent. Tool claims are labelled as official statements from vendor documents, editor measurements from small local tests, or explicitly marked editorial inference. Version, price, licence and privacy were checked on 2026-11-28 and are not permanent promises. Voice likeness is a legal and ethical question, not a parameter: platform permission is not copyright ownership and not a guarantee of non-infringement, and the checklist is not legal advice.
-
 ## How it works
 
 Four routes, judged on control, deliverable, learning cost and rights exposure. Generated singing, as in Suno and Udio, gives the least control: diction, breath and register breaks cannot be edited word by word, only regenerated in whole takes, and the vocal sits inside a finished mix. Singing synthesis, with ACE Studio, Synthesizer V or VOCALOID, gives high control: pitch, duration, consonants and vibrato are parameters, lyrics change letter by letter, the deliverable is a dry vocal plus MIDI, the bank can be swapped, and learning cost is medium. Cloning plus your own singing gives medium control with a real performance and a modelled timbre, but requires written consent. A real singer with tuning and harmony tools gives the most control, with phrasing and improvisation intact and the cost in people and rooms. Background is in [singing synthesis](../model-ace-studio/) and [vocal tuning](../vocal-tuning-ai/), with breaths in [breath and phrasing](../breath-and-phrasing/).
@@ -115,7 +91,7 @@ Four routes, judged on control, deliverable, learning cost and rights exposure. 
 {"src":"assets/images/choosing-a-tool.svg","alt":"先定义交付物，再检查控制、文件、权利、成本和隐私，最后才试听音质。","alt_en":"Define the deliverable, then check control, files, rights, cost and privacy before comparing sound quality.","caption":"自绘示意图：任何硬门不满足，先换路线。","caption_en":"Original diagram: change route when any hard gate fails.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## Executable steps
+## Walkthrough
 
 1. Write down whose voice this is: your own, another person with authorisation, a voice-bank character or a generated model.
 2. Define the deliverable: a vocal inside a mix, a standalone dry vocal, or a dry vocal plus MIDI.
@@ -138,7 +114,7 @@ A two-minute song needed a lyric demo for a band while the singer was unavailabl
 | Dry export | Reverb bypassed | Pass |
 | Terms check date | 2026-11-28 | Recorded |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 - The synthetic vocal sounds flat: long notes too steady, short notes smeared and consonants run together, so split syllables before adding vibrato and breath.
 - Dense lyrics become unintelligible: raising volume does not help; shorten consonant duration and leave room for stress.
@@ -147,11 +123,7 @@ A two-minute song needed a lyric demo for a band while the singer was unavailabl
 - A cloning route lacks written consent: the route is blocked; use your own voice or a voice-bank character.
 - A language version only swaps words: stress shifts the melody's accents, so have a native speaker review before delivery.
 
-## Exercise and acceptance criteria
-
-Make three vocal demos from the same eight-bar line: one generated, one synthesized, one sung by you. Submit a route table, a syllable map, a dry vocal and a source note. Pass when the voice source is stated; all six gates have conclusions; the synthesized version records at least vibrato and breath parameters; the dry export bypassed reverb; a cloning route is explicitly blocked without written consent; and no permanent licence promise or platform terms are treated as proof of rights. Then you have selected a vocal route that is editable, usable and clear in origin.
-
-## Related entries
+### Related entries
 
 See also: [[instrument:voice]], [[glossary:vibrato]], [[glossary:portamento]].
 :::

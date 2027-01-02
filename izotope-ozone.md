@@ -29,15 +29,15 @@ instances:
 sources:
   - iZotope 官方产品页的模块、参考匹配与响度说明，对照公开资料整理。
   - 母带链顺序与响度标准的常见做法（母带惯例）。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Ozone（母带）">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -114,15 +114,7 @@ Ozone 把母带常用模块排成可重排的链，信号自上而下经过。EQ
 
 先学增益分级与余量，再学限幅器的释放与真峰，最后学参考对照的用法。配合「母带」「限幅器」「动态余量」三篇读。
 
-## 读者前提与学习目标
-
-读前你需要知道均衡、动态、限幅与响度各管什么，也要能听出限幅器压扁鼓点与宽度处理让低频变薄的迹象；如果还不熟悉母带，先读「母带」与「限幅器」。学完这篇，你应该能回答：什么工作该在混音阶段解决、什么留到母带；模块顺序为什么是声音的一部分；以及怎么用一段弦乐验证限幅与宽度的取舍。文中响度与释放都是起点或示例。
-
-```image
-{"src":"assets/images/prod-izotope-ozone.svg","alt":"Ozone（母带）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Ozone (Mastering): 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
-## 可执行步骤
+## 上手操作
 
 1. 先确认混音已有足够余量，把增益分级定下来，起点是峰值不触顶。
 2. 用参考曲目对齐频响，起点是风格相近的成品，不要用流行参考去套室内乐。
@@ -131,10 +123,6 @@ Ozone 把母带常用模块排成可重排的链，信号自上而下经过。EQ
 5. 限幅的释放按素材调整，起点是鼓点不被压扁、真峰留有余量。
 6. 一批曲目统一音色与响度，按平台交付单曲与专辑两个版本。
 7. 交付前查单声道、相位、过载与码率，并在另一套系统上回放。
-
-## 具体案例
-
-用库里的 oga-000001（三分多钟管弦游戏配乐）看母带链收住多少动态：编制满、段落完整，适合对比渐强顶被削平的程度。用 groove-000010（80 BPM 放克鼓循环）检验限幅器是否压扁鼓点：低频与瞬态都清楚，一压就露。用 oga-000057（三分钟电子游戏曲）先定响度目标再动最大化器：峰值密，适合按平台目标核对。三首都在实例的清单里。
 
 ## 怎么听出来：参数与听感的对应
 
@@ -146,7 +134,7 @@ Ozone 把母带常用模块排成可重排的链，信号自上而下经过。EQ
 | 宽度加大 | 空间变宽、低频可能变薄 | 切单声道核对 |
 | 真峰留余量 | 编码后不过载 | 导出后检查 |
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -156,14 +144,7 @@ Ozone 把母带常用模块排成可重排的链，信号自上而下经过。EQ
 | 交付平台后响度不对 | 目标随平台变化 | 按渠道核对 |
 | 相位与掩蔽问题修不掉 | 不在母带环节 | 回分轨解决 |
 
-## 练习与验收标准
-
-练习一：用 groove-000010 做一次限幅，验收：鼓点瞬态仍在，真峰留有余量。练习二：用 oga-000001 对照参考，验收：你能说出哪一段频响被调整、为什么。练习三：用 oga-000057 按一个平台目标做响度版本，验收：换到另一个平台目标后重新交付，两版不混淆。三项通过，才算把母带链的判断学会。
-
-
 ## 四问自检：是什么、为什么、怎么听出来、哪里容易错
-
-收尾时用四句话自检。是什么——这页解决的是哪一类具体工作，而不是一张功能清单；为什么——判据来自工作流、参数与听感的对应，不是名字或价格；怎么听出来——用实例里的真实曲目做等响 A/B，先对齐响度再判断；哪里容易错——版本、授权、交接与主观响度差是最常见的翻车点。四句都写得出来，才算把判据学会。
 
 ```audiolab
 {"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["C3","G3","D4","A4","E4","C4"],"label":"一段弦乐，待做母带","label_en":"A string passage headed for mastering","hint":"先听渐强的顶，再想限幅器会把哪一段削平、宽度处理会不会让低频变薄","hint_en":"Hear the top of the crescendo first, then imagine where the limiter flattens it and whether width processing thins the low end"}
@@ -252,11 +233,7 @@ Building your own chain means FabFilter Pro-Q plus Pro-L. For a more coloured ma
 
 Learn gain staging and headroom, then the release and true-peak behaviour of the limiter, then how to use a reference. Read the site's pages on mastering, limiting and headroom alongside it.
 
-## Reader prerequisites and learning goals
-
-Before reading, you should know what EQ, dynamics, limiting and loudness each do, and be able to hear a limiter squashing drums or width processing thinning the low end. If mastering is new, read the mastering and limiter pages first. By the end you should be able to answer: which jobs belong in the mix and which in mastering; why module order is part of the sound; and how a string passage verifies the trade-off between limiting and width. Loudness and release values are starting points or examples.
-
-## Executable steps
+## Walkthrough
 
 1. Confirm the mix has enough headroom and set gain staging, starting where peaks do not touch the ceiling.
 2. Align the spectrum against a reference, starting with a finished track of a similar style; do not use a pop reference for chamber music.
@@ -265,14 +242,6 @@ Before reading, you should know what EQ, dynamics, limiting and loudness each do
 5. Set limiter release by material, starting where drum hits are not squashed and true peak keeps headroom.
 6. Unify tone and level across an album, delivering single and album loudness versions per platform.
 7. Before delivery, check mono, phase, clipping and codec behaviour, and play back on another system.
-
-## Concrete cases
-
-Use oga-000001 (a three-minute orchestral game score) to see how much dynamic the mastering chain catches: full scoring and complete sections suit comparing the flattened top of a crescendo. Use groove-000010 (an 80 BPM funk drum loop) to check whether the limiter squashes the drums: clear lows and transients show it immediately. Use oga-000057 (a three-minute electronic game cue) to set a loudness target before touching the maximiser: dense peaks suit a platform-target check. All three are in the instance list.
-
-```image
-{"src":"assets/images/prod-izotope-ozone-en.svg","alt":"Ozone（母带）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Ozone (Mastering): 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
 
 ## How to hear it: mapping parameters to sound
 
@@ -284,7 +253,7 @@ Use oga-000001 (a three-minute orchestral game score) to see how much dynamic th
 | More width | Space opens, lows may thin | Check in mono |
 | True-peak headroom | No overload after encoding | Check the exported file |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -297,15 +266,6 @@ Use oga-000001 (a three-minute orchestral game score) to see how much dynamic th
 ## Exercises and acceptance criteria
 
 Exercise one: limit groove-000010 once. Pass when drum transients survive and true peak keeps headroom. Exercise two: match a reference with oga-000001. Pass when you can name which frequency band you changed and why. Exercise three: make a loudness version of oga-000057 for one platform target. Pass when switching to another target produces a second, clearly labelled version. All three mean you have learned the chain's judgement.
-
-
-## Self-check: what it is, why it works, how to hear it, where it goes wrong
-
-Close with four sentences. What it is: the specific job this page helps with, not a feature list. Why it works: the criteria come from workflow, parameters and what you hear, not from names or prices. How to hear it: use the real tracks in the instance list for level-matched A/B. Where it goes wrong: versions, licensing, handoff and unequal loudness are the common failures. If all four can be written in your own words, the criteria are learned.
-
-```audiolab
-{"type":"instrument","gm":"String Ensemble 1","synth":"bowed","phrase":["C3","G3","D4","A4","E4","C4"],"label":"一段弦乐，待做母带","label_en":"A string passage headed for mastering","hint":"先听渐强的顶，再想限幅器会把哪一段削平、宽度处理会不会让低频变薄","hint_en":"Hear the top of the crescendo first, then imagine where the limiter flattens it and whether width processing thins the low end"}
-```
 
 ## Related entries
 

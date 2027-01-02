@@ -23,11 +23,12 @@ sources:
   - https://support.spotify.com/us/artists/article/loudness-normalization/
   - https://help.apple.com/itc/videoaudioassetguide/en.lproj/static.html
   - https://podcasters.apple.com/support/893-audio-requirements
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh

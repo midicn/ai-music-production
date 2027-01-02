@@ -23,19 +23,16 @@ sources:
   - Giannoulis, Massberg and Reiss, Digital Dynamic Range Compressor Design, JAES 2012.
   - ITU-R BS.1770-4, Algorithms to Measure Audio Programme Loudness and True-peak Level.
   - FabFilter, Pro-L 2 user manual, limiting styles and oversampling.
-updated: 2026-12-18
+updated: 2027-01-02
 order: 460
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你能把一条混音导入 DAW，找到限制器、削波器与多段处理器，也能做等响度旁通对照。不需要先精通每种算法，但至少要能区分采样点峰值与样点间真峰值，并知道增益衰减表读的不是响度。读完你应该能回答四个问题：四种常见峰值处理各自改写的是什么；为什么相同输出峰值不保证相同听感；交付规范怎样决定 ceiling；多级处理里第二级到底在做什么。更重要的是，你要能用同一输入做出可重复的渲染对照，按音头、失真和动态取舍，而不是按处理器名字选择。
-
 ## 四种常见类型
 
 峰值限制与削波都可控制上限，但改写波形和增益包络的方式不同。相同输出峰值并不保证相同响度、音头或失真。用同一输入制作对照，再按目标动态与可接受失真选择，不只看处理器名称。
@@ -75,7 +72,7 @@ source_level: B
 {"src":"assets/images/prod-limiter-types.svg","alt":"限制器类型的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Limiter Types: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 固定同一段输入，保存副本，先旁通所有峰值处理，记录峰值与响度。
 2. 按交付规范确定 ceiling，以 16 位有损发行为例先留约 1 dBTP 余量。
@@ -85,15 +82,7 @@ source_level: B
 6. 若使用真峰值限制，导出并解码一次，确认编码后真峰值仍在规范内。
 7. 多级串联时逐级记录目标与残留失真，保存未限制的高精度版本，最终检查峰值、响度和头尾。
 
-## 具体案例
-
-设想一段密集底鼓要在限制与削波之间选。可核查的做法是：固定这段录音，分别加限制器与削波器，匹配输出响度后比较音头、低频失真与增益衰减。能做判断的是这些可听结果，不是“电子乐就该削波”这类规则。
-
-第二个场景是一段动态起伏明显的段落，限制后强弱差被压小。做法是先渲染一版只做轻度限制，另一版用削波处理峰值，再在相同响度下比较段落关系是否保留。若削波版保留更多起伏，就用它，但仍要检查新增谐波是否可接受。
-
-第三个场景是编码后真峰值超限。做法是保留未限制版本，降低 ceiling 或减少限制量后重导，再解码测量；不要只在输出端把整体电平拉低，那会改变响度而不解决样点间峰值问题。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -107,23 +96,12 @@ source_level: B
 
 排查顺序建议固定为：交付规范、响度匹配、处理类型、参数、级联、编码结果。先排除响度错觉，再讨论算法。
 
-## 练习与验收标准
-
-练习一：用同一段鼓录音分别做限制与削波两版，匹配响度后盲听。验收标准是你能否说出音头与低频失真各来自哪种处理，并指出判断依据来自这次对照。
-
-练习二：用一段动态起伏段落比较轻度限制与削波的段落关系，并记录两者的响度。验收标准是你能否在响度一致的前提下说明哪一版保留了更多起伏。
-
-练习三：导出一份有损编码再解码，测编码后真峰值。验收标准是真峰值在交付规范内，且你能说明余量来自 ceiling 而不是整体拉低输出。
-
-完成这三步后，你应该能按交付规范与素材表现选择峰值处理，而不是按类型名称。做不到时，回到排查表按顺序重来。
-
 ## 相关条目
 
 进一步对照：[[glossary:limiter]]、[[glossary:true-peak-limiter]]、[[glossary:clipping]]、[[glossary:lufs]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-limiter-types-en.svg","alt":"限制器类型的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Limiter Types: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -177,14 +155,6 @@ There is another boundary: a limiter controls a ceiling, not section relationshi
 6. With true-peak limiting, export and decode once to confirm encoded true peak stays inside the specification.
 7. With stages in series, record each stage's purpose and residual distortion, keep an unlimited high-precision version, and check final peaks, loudness and boundaries.
 
-## A concrete case
-
-Take a passage of dense kicks and choose between limiting and clipping. A checkable approach: hold the recording fixed, apply a limiter and a clipper separately, match output loudness and compare attack, low-end distortion and gain reduction. The basis for the choice is those audible results, not a rule that electronic music should be clipped.
-
-A second case is a dynamic passage whose strong and weak sections get closer after limiting. Render one version with light limiting and another with clipping on the peaks, then compare section relationships at equal loudness. If the clipped version keeps more movement, use it, provided the added harmonics are acceptable.
-
-A third case is an encoded true peak over the limit. Keep the unlimited version, lower the ceiling or limit less, re-export and measure after decoding. Do not simply pull the whole output down: that changes loudness without solving the inter-sample peak.
-
 ## Failure cases and checks
 
 | What you hear | Check first | Common cause | Verifiable fix |
@@ -199,7 +169,7 @@ A third case is an encoded true peak over the limit. Keep the unlimited version,
 
 Keep the checking order fixed: delivery spec, loudness match, processor type, settings, cascade, encoded result. Rule out loudness illusion before discussing algorithms.
 
-## Exercises and acceptance
+### Exercises and acceptance
 
 Exercise one: render one drum recording with limiting and with clipping, match loudness and listen blind. You pass when you can say which treatment caused the attack and low-end distortion changes and name that comparison as the basis.
 
@@ -209,7 +179,7 @@ Exercise three: export a lossy encode, decode it and measure the true peak. You 
 
 After these three, you should choose a peak processor from the delivery spec and the material rather than from the type name. If you cannot, go back to the check table in order.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:limiter]], [[glossary:true-peak-limiter]], [[glossary:clipping]], [[glossary:lufs]].
 :::

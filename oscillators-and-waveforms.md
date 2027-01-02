@@ -22,11 +22,12 @@ instances:
 sources:
   - Gordon Reid, Sound On Sound Synth Secrets.
   - Udo Zölzer, DAFX.
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -35,10 +36,6 @@ source_level: B
 合成器面板上第一个旋钮常常是波形。正弦、三角、方波、锯齿都能当起点，可它们究竟差在哪里，为什么换一个波形整条音色就变了？
 
 波形的差别可以落到一张可核查的谐波表上：哪些次数存在，幅度按什么规律下降。正弦只有基频；三角与方波都只有奇次，但下降速度不同；锯齿包含全部整数倍谐波。知道这张表，就能预判它经过低通之后还剩下什么，而不必靠试错碰运气。
-
-## 读者前提与学习目标
-
-开始前只需知道任何周期性波形都能拆成一个基频加上若干整数倍谐波，这个拆解叫傅里叶分解，不必会算也能用。只要能分清基频决定音高、谐波决定音色就够。读完应做到四件事：说出四种基本波形的谐波构成；判断某个波形经过低通后还剩什么；用失谐让一条线变宽并说出代价；在实例里辨认方波与锯齿。本节的谐波描述是起点和示例，用来建立尺度感，不是某台设备的精确参数。
 
 ## 它怎么工作
 
@@ -56,7 +53,7 @@ source_level: B
 {"src":"assets/images/prod-oscillators-and-waveforms.svg","alt":"振荡器与波形的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Oscillators and Waveforms: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 在一个音色里依次选正弦、三角、方波、锯齿，同一个音高同一个力度，记录明暗与厚薄。
 2. 给每个波形加同一个低通截止，听滤波后方波是否保留空洞、锯齿是否顺滑过渡。
@@ -76,18 +73,13 @@ source_level: B
 ```audiolab
 {"type":"instrument","gm":"Lead 1 (square)","synth":"bowed","phrase":["A4","C5","E5","A5"],"label":"方波主音","label_en":"A square-wave lead","hint":"先听方波的空心感，再想象同一条旋律换成锯齿；高频会更满，边缘也更糙","hint_en":"Hear the hollow square, then imagine the same line on a saw; the top fills in and the edge roughens"}
 ```
-## 具体案例
-
-本页实例给出三种可对照的谐波形态。oga-000013 的方波主音叠在失真吉他之上仍可辨认，空心感正来自缺少偶次谐波，适合验证"波形决定底色"这一点。oga-000163 的锯齿主音谐波连续，与同曲的陶笛音色对照最清楚：一个谐波密集边缘锐利，一个接近正弦柔和。oga-000334 的单声部气氛铺底音色柔和，适合与方波、锯齿的锐利边缘对照，听完之后再回过来判断哪个起点适合做铺底。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
 ## 容易弄错的
 
 以为波形只影响音色、不影响滤波后的表现；以为锯齿一定更响，其实亮度与响度不是一回事；以为相位无所谓，叠层时相位会改变瞬态。
 
 还有一种误判是把混叠当成音色设计。高音区出现的不协和多余音往往来自谐波超过可表示范围后折回，应当用带限波形或降低音区处理，而不是加更多滤波去掩盖。另一个误区是把脉冲宽度当成音量旋钮，它移动的是谐波分布，不是整体电平。
 
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -99,23 +91,12 @@ source_level: B
 | 滤波扫动的过渡不连续 | 波形谐波不连续或层间切换 | 换用谐波连续的锯齿再扫一次 |
 | 实例里的音色与预期不符 | 只看了波形名没看后续处理 | 在库里回听完整音色，核对包络与滤波 |
 
-## 练习与验收标准
-
-练习一：在同一个音高上依次听四种基本波形，写出各自的明暗与奇偶特征。验收标准是能根据谐波表预测哪个波形经过低通后还会保留空洞感。
-
-练习二：给方波与锯齿各加一次低通扫动。验收标准是能听出方波保留空洞核心而锯齿顺滑递减，并说明原因是谐波是否连续。
-
-练习三：用两个振荡器做三档递增的失谐。验收标准是能指出从变宽到变脏的转折，并说出拍频速度与失谐量的关系。
-
-练习四：在 oga-000163 里对照锯齿主音与陶笛。验收标准是能说明哪个起点适合做主音、哪个适合做柔和铺底，理由落在谐波构成而不是个人偏好。
-
 ## 相关条目
 
 进一步对照：[[glossary:timbre]]、[[glossary:eq]]、[[instrument:prophet-5]]、[[period:modern]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-oscillators-and-waveforms-en.svg","alt":"振荡器与波形的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Oscillators and Waveforms: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -125,10 +106,6 @@ source_level: B
 The first knob on many synths is the waveform. Sine, triangle, square and saw can all be a starting point, so what differs, and why does a change recolour everything?
 
 The difference can be read from a checkable harmonic table: which partial numbers exist and how their amplitudes fall. A sine has only the fundamental. Triangle and square both have odd partials but fall at different rates. A saw contains every integer harmonic. Knowing the table, you can predict what survives a low-pass instead of guessing.
-
-## Prerequisites and learning goals
-
-Before starting, know that any periodic wave splits into a fundamental plus integer harmonics, a decomposition called Fourier analysis that you can use without computing it. Separating pitch, which comes from the fundamental, from tone, which comes from the harmonics, is enough. By the end you should be able to do four things: state the harmonic makeup of the four basic waves; predict what remains after a low-pass; widen a line with detuning and name the cost; and identify square and saw in the instances. The harmonic descriptions here are starting points and examples for scale, not exact parameters of any one device.
 
 ## How it works
 
@@ -142,7 +119,7 @@ Waveform sets brightness and whether even harmonics exist. Octave sets register;
 
 Detuning can be scaled by ear: with a very small difference the sound slowly swells and widens without obvious dirt; with a larger difference the beating quickens and the tone becomes both wider and rougher. Dropping one group an octave simplifies the fundamental relation, so thickness comes from harmonics rather than beating. Moving pulse width away from centre in either direction thins the tone; the direction decides whether it brightens or dulls. These figures are starting points and examples, and should be adjusted to the instrument's response.
 
-## Executable steps
+## Walkthrough
 
 1. On one patch, cycle sine, triangle, square and saw at the same pitch and velocity, noting brightness and weight.
 2. Apply the same low-pass to each and listen for whether the square keeps its hollow core and the saw sweeps smoothly.
@@ -162,18 +139,7 @@ Fix the level first so brightness is not mistaken for loudness. The square's hol
 ```audiolab
 {"type":"instrument","gm":"Lead 1 (square)","synth":"bowed","phrase":["A4","C5","E5","A5"],"label":"A square-wave lead","label_en":"A square-wave lead","hint":"Hear the hollow square, then imagine the same line on a saw; the top fills in and the edge roughens","hint_en":"Hear the hollow square, then imagine the same line on a saw; the top fills in and the edge roughens"}
 ```
-## A concrete case
-
-The instances give three harmonic comparisons. oga-000013 keeps a square lead audible above a distorted guitar, its hollow core coming from missing even partials — a direct check that the waveform sets the base colour. oga-000163 has a continuous-harmonic saw lead, clearest against the ocarina timbre in the same piece: one dense and sharp, one close to a sine and soft. oga-000334 is a soft single-line pad, a contrast to the sharp edges of square and saw, useful for deciding which starting point suits a pad. All three are listed in this page's instances and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Easy to get wrong
-
-That waveform affects only tone and not how a filter behaves; that a saw is always louder, when brightness and level are different things; that phase is irrelevant, when it changes transients in stacked layers.
-
-Another misjudgement is mistaking aliasing for sound design. Dissonant residue high up usually means harmonics folded back after exceeding the representable range; use a band-limited wave or lower the register rather than hiding it under more filtering. Also avoid treating pulse width as a volume knob: it moves the harmonic distribution, not the overall level.
-
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|

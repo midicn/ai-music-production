@@ -21,11 +21,12 @@ instances:
 sources:
   - 管弦乐队常见座次的历史演变，参考乐团公开资料。
   - 座次对声部融合与听觉反馈的影响；指挥与录音实践资料是主要依据。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -34,10 +35,6 @@ source_level: B
 同一份总谱，换个座次听起来就不一样。弦乐在左、铜管在后不只是传统，而是让相近音色聚在一起、让弱声部能听见彼此。写配器时如果不考虑座次，声部在纸上是分开的，到了厅里却会互相盖住。
 
 座次是可核查的：它决定三个量。一是相邻乐器之间的频谱距离，相近的音色放近才融合；二是声音到达听众的相对时间，距离差会让齐奏变散；三是演奏员之间的听觉反馈，坐得散就难建立默契。写谱前先问这三件事，再决定谁坐哪儿。厅堂的反射会叠加在这些量上，同一个摆法在不同厅里表现不同，所以最终要以现场试听为准。
-
-## 读者前提与学习目标
-
-开始前只需知道总谱是按声部写的，而声音是在空间里混合的：纸上分开的两行，到了厅里可能落在同一段频谱上。不必先学声学，只要能分清"音色相近"与"音区相近"是两件事就够。读完应做到四件事：说出常见座次的排列逻辑；判断哪两个声部必须相邻；用一次临时摆位对比融合度；指出扩声场合座次与话筒的关系。本节的摆位描述是起点和示例，不是唯一正确答案。
 
 ## 原理
 
@@ -55,7 +52,7 @@ source_level: B
 {"src":"assets/images/prod-orchestral-seating.svg","alt":"乐队座次的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Orchestral Seating: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 在总谱上圈出需要互相听见的声部对，写出每对为什么必须相邻。
 2. 按传统摆法画一张座位图：第一小提琴左、第二小提琴右、中提琴与大提琴居中偏右、木管中排、铜管与打击乐后排。
@@ -76,11 +73,7 @@ source_level: B
 {"type":"instrument","gm":"String Ensemble 2","synth":"bowed","phrase":["D4","A4","D5","F#5","D5","A4","F#4","D4"],"label":"弦乐群的齐奏","label_en":"A string section in unison","hint":"分奏与齐奏的融合度不同，听声部靠得近与拉得开时的差别","hint_en":"Divisi and unison blend differently; hear how closeness changes the mix"}
 ```
 
-## 具体案例
-
-本页实例给出三种空间尺度。musicnet-000067 是贝多芬第十五四重奏，四件乐器近距离时座次直接影响互相听见的程度；把演奏围成紧密的圈与松散的圈各听一次，节奏的稳定度差别很明显。mutopia-000497 是贝多芬第五交响曲，弦乐、木管与铜管的分区决定齐奏时的层次；听齐奏起音是否合成一层，就能判断前后排距离是否合适。cyberhymnal-008314 是管风琴与合唱的赞美诗，声源位置改变后混响的包裹感也不同；把合唱从管风琴近旁移到远处，听干声与混响的比例如何变化。三首都列在本页实例里，可以在库中回听核查；这里不给任何超出听感的测量数值。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -92,23 +85,12 @@ source_level: B
 | 换个厅效果完全不同 | 厅堂反射与混响改变了座次效果 | 在新厅重新试听并微调前后距离 |
 | 分奏比齐奏更散 | 相近音色被分开放置 | 把同组乐器放在一起，再比较融合 |
 
-## 练习与验收标准
-
-练习一：用 musicnet-000067 做紧密与松散两种围坐，各录一段。验收标准是能听出哪一种互相听见更清楚，并说出原因不是音量而是距离。
-
-练习二：在 mutopia-000497 的齐奏处只听起音。验收标准是能判断弦乐与铜管是否合成一层，并指出哪一段起音出现了前后分离。
-
-练习三：给一段需要木管与弦乐交接的乐句画两种座位图。验收标准是能说明哪一段让两者相邻，并解释音色过渡为什么因此更平滑。
-
-练习四：在 cyberhymnal-008314 上比较合唱靠近与远离管风琴的混响包裹。验收标准是能说出声源位置改变了干湿比例，而不是笼统地说"声音变大"。
-
 ## 相关条目
 
 进一步对照：[[glossary:register]]、[[glossary:dynamics]]、[[instrument:violin]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-orchestral-seating-en.svg","alt":"乐队座次的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Orchestral Seating: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -118,10 +100,6 @@ source_level: B
 The same score sounds different with a different seating plan. Strings on the left and brass at the back is not mere tradition; it groups similar timbres and lets quiet sections hear each other. Ignore seating while orchestrating and the parts look separate on paper but mask one another in the hall.
 
 Seating is checkable: it sets three quantities. First, the spectral distance between neighbours, since similar colours only blend when placed close. Second, the relative arrival time at the listener, since distance spreads a unison. Third, the feedback between players, since a scattered layout breaks ensemble. Ask about these three before deciding who sits where. The hall's reflections add a fourth layer, so the same layout behaves differently in another room and must be tried on site.
-
-## Prerequisites and learning goals
-
-Before starting, know that a score is written by section while sound is mixed in space: two lines apart on paper may land in the same spectrum in the hall. You need no acoustics; separating similar timbre from similar register is enough. By the end you should be able to do four things: state the logic of a common seating plan; judge which sections must sit together; compare blend with one temporary change of layout; and point out how seating meets microphones in amplified work. The layouts described here are starting points and examples, not a single correct answer.
 
 ## Principle
 
@@ -135,7 +113,7 @@ The traditional plan puts first violins left, seconds right, violas and cellos c
 
 Work in three steps. First, mark the pairs that must hear each other and write why each pair must be adjacent. Second, place energetic sections at the back and quiet sections that need to be heard at the front. Third, change only one variable during a trial, such as moving violas from right to centre, and confirm the blend change comes from seating rather than dynamics or playing condition.
 
-## Executable steps
+## Walkthrough
 
 1. Circle the pairs that must hear each other in the score and write a reason for each.
 2. Draw a traditional plan: first violins left, seconds right, violas and cellos centre-right, woodwinds centre, brass and percussion at the back.
@@ -156,11 +134,7 @@ Listen first to the attack of a unison: if both groups sound like one layer, adj
 {"type":"instrument","gm":"String Ensemble 2","synth":"bowed","phrase":["D4","A4","D5","F#5","D5","A4","F#4","D4"],"label":"A string section in unison","label_en":"A string section in unison","hint":"Divisi and unison blend differently; hear how closeness changes the mix","hint_en":"Divisi and unison blend differently; hear how closeness changes the mix"}
 ```
 
-## A concrete case
-
-The instances give three spatial scales. musicnet-000067, Beethoven's Quartet No. 14, places four instruments close enough that seating directly affects mutual hearing; compare a tight ring with a loose one and the steadiness of the tempo changes clearly. mutopia-000497, Beethoven's Fifth Symphony, uses divided sections so that brass and strings keep their place in tuttis; listen to the unison attack to judge whether the front-to-back distance is right. cyberhymnal-008314, a hymn with organ and choir, changes the wrap of reverb when the source moves; put the choir near the organ and then far away and hear the dry-to-wet ratio shift. All three are listed in this page's instances and can be re-listened to in the library; no measurement figures beyond what can be heard are given here.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -182,7 +156,7 @@ Exercise three: draw two seating plans for a phrase handed from woodwind to stri
 
 Exercise four: compare the choir close to and far from the organ in cyberhymnal-008314. The acceptance criterion is stating that source position changes the dry-to-wet ratio rather than saying vaguely that the sound got bigger.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:register]], [[glossary:dynamics]], [[instrument:violin]].
 :::

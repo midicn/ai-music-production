@@ -36,11 +36,12 @@ sources:
   - "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
   - "https://huggingface.co/stabilityai/stable-audio-3-medium-base"
   - "https://github.com/midicn/local-ai-lyrics-song-music-mv-pipeline"
-updated: "2027-01-01"
+updated: 2027-01-02
 reviewed_on: "2027-01-01"
 next_review: "2027-07-01"
 freshness: "current"
 source_level: "B"
+content_type: article
 ---
 
 ::: zh
@@ -125,6 +126,11 @@ Stable Audio 3 Medium Base 对个人和小型团队很友好：研究与非商�
 
 本页核对日期为 2027-01-01，许可快照来自各模型卡与 midicn Studio 2026-12-29 抓取的文本；许可条款可能变化，引用前请打开来源链接复核。配套的[许可与使用边界](../../studio/license-and-use/)与[本地模型横评](../../local-music-model-bench-2026-12/)分别给出 Studio 的逐模型规则与实测对比。
 
+### 关联条目
+
+[[glossary:sync-license]]、[[glossary:music-copyright]]、[[glossary:royalty]]
+:::
+
 ::: en
 **Bottom line: all four local models allow commercial use, but none of them is unconditional, unlimited or attribution-free public-domain material.** They follow three routes: MIT (ACE-Step 1.5 XL Turbo) and conditional community licences (MiniMax Music 3, ACE Music V1 Flash INT8 and Stable Audio 3 Medium Base). What determines whether you can release safely is not the sentence “commercial use allowed”; it is three questions: **which revenue band you are in, whether your product is an external music-generation service, and whether the required attribution is visible where users can actually see it**.
 
@@ -204,3 +210,4 @@ No. It only records the model author's permission. Platform review, similarity c
 ## Maintenance note
 
 Reviewed on 2027-01-01 against licence snapshots retrieved on 2026-12-29. Re-open the source links before relying on a clause. See also [Licence and use boundaries](../../studio/license-and-use/) and the [local model benchmark](../../local-music-model-bench-2026-12/).
+:::

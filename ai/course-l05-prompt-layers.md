@@ -15,15 +15,15 @@ links: []
 sources:
   - https://ai.midicn.com/prompt-anatomy/
   - https://ai.midicn.com/prompt-grammar/
-updated: "2026-12-12"
+updated: 2027-01-02
 reviewed_on: 2026-12-12
 next_review: 2027-06-10
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 阶段二开始。前面你学会了选工具、选模型，这一课学**怎么把需求写成 AI 听得懂的指令**——提示词。这是从「会用工具」到「用好工具」的分水岭。核心观念：提示词是**写清任务**，不是堆形容词。
 
 ## 这节课你将学到
@@ -97,12 +97,11 @@ source_level: B
 
 ## 八层提示中的节奏层
 
-以下听辨件由浏览器实时合成，用于对照概念，不是模型输出或处理前后对比。
+听辨件由浏览器实时合成。
 
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "q e e q q e e q", "bpm": 96, "label": "两小节分句节奏", "label_en": "Two-bar phrase rhythm", "hint": "浏览器合成示意；把节奏层单独写清，避免用形容词代替拍号、速度与重音。", "hint_en": "Browser-synthesised illustration; write the rhythm layer explicitly instead of replacing metre, tempo and accents with adjectives."}
 ```
-
 :::
 
 ::: en
@@ -185,5 +184,4 @@ This listening example is synthesised live in the browser for illustration; it i
 ```audiolab
 {"type": "rhythm", "sig": "4/4", "pattern": "q e e q q e e q", "bpm": 96, "label": "两小节分句节奏", "label_en": "Two-bar phrase rhythm", "hint": "浏览器合成示意；把节奏层单独写清，避免用形容词代替拍号、速度与重音。", "hint_en": "Browser-synthesised illustration; write the rhythm layer explicitly instead of replacing metre, tempo and accents with adjectives."}
 ```
-
 :::

@@ -14,26 +14,15 @@ order: 2
 links: ["[[glossary:daw]]", "[[glossary:stems]]", "[[glossary:gain-staging]]"]
 instances: ["groove-000006 | 用于练习分轨节奏对齐与事件编辑", "groove-000007 | 用于比较微时序和人性化处理", "mutopia-000622 | 作为旋律与结构参照，不冒充 AI 输出"]
 sources: ["https://help.suno.com/en/articles/13925249", "https://github.com/facebookresearch/demucs", "https://www.izotope.com/en/products/rx.html", "https://www.ableton.com/en/live-manual/"]
-updated: "2026-11-28"
+updated: 2027-01-02
 reviewed_on: 2026-11-28
 next_review: 2027-05-27
 freshness: current
 source_level: C
+content_type: article
 ---
 
 ::: zh
-## 这条路径解决什么
-
-AI 生成一段音频并不等于完成一首作品。真正进入制作时，你要判断候选是否值得保留，分轨是否干净，起点和速度能否对齐，局部问题该修还是重生成，最后能否交出客户打得开、改得动、权利清楚的工程。
-
-本路径面向已经能做简单录音或剪辑、想系统使用 AI 素材的制作人。你不需要先成为混音师，但要能听懂结构、掩蔽、串音和动态，并愿意保留版本与来源记录。建议每次学习 60–90 分钟，结课前完成一条 30–90 秒的 DAW 工程。
-
-```image
-{"src":"assets/images/producer-daw-path.svg","alt":"制作人学习路径从候选、分轨、DAW 对齐、编辑、混音到交付，每一步都有产出物和验收点。","alt_en":"A producer learning path runs from candidates and stems through DAW alignment, editing, mixing and delivery, with a checkable output at every step.","caption":"自绘示意图：先确认文件能用，再追求声音更好。","caption_en":"Original diagram: confirm the files work before pursuing better sound.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
-
-这条路径聚焦一个方向，适合带着具体问题来查。想从零开始系统学、按四阶段走完整门课，先看 [AI 音乐课 · 从零起步](../../course-index/)，16 课覆盖入门选型、提示词控制、成品制作到权利交付，学完再回到这条路径深化。
 ## 开始前：建立工程与记录
 
 准备一个能导入 WAV、MIDI 和分轨的 DAW、一套可靠耳机或音箱，以及项目文件夹。目录至少包括 `source`、`candidates`、`stems`、`session`、`exports`、`rights`。原始候选只读保存，所有编辑另存版本。
@@ -103,6 +92,11 @@ AI 生成一段音频并不等于完成一首作品。真正进入制作时，�
 ## 相关条目
 
 进一步对照：[[glossary:daw]]、[[glossary:stems]]、[[glossary:gain-staging]]。
+
+```image
+{"src":"assets/images/producer-daw-path.svg","alt":"制作人学习路径从候选、分轨、DAW 对齐、编辑、混音到交付，每一步都有产出物和验收点。","alt_en":"A producer learning path runs from candidates and stems through DAW alignment, editing, mixing and delivery, with a checkable output at every step.","caption":"自绘示意图：先确认文件能用，再追求声音更好。","caption_en":"Original diagram: confirm the files work before pursuing better sound.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
+```
+
 :::
 
 ::: en
@@ -115,7 +109,6 @@ This path is for producers who can already record or edit simply and want a syst
 ```image
 {"src":"assets/images/producer-daw-path.svg","alt":"制作人学习路径从候选、分轨、DAW 对齐、编辑、混音到交付，每一步都有产出物和验收点。","alt_en":"A producer learning path runs from candidates and stems through DAW alignment, editing, mixing and delivery, with a checkable output at every step.","caption":"自绘示意图：先确认文件能用，再追求声音更好。","caption_en":"Original diagram: confirm the files work before pursuing better sound.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
-
 
 This path focuses on one direction and works best when you already have a question. To learn systematically from zero across all four stages, start with the [AI Music Course](../../course-index/) — 16 lessons from selection and prompting through production, rights and delivery — then come back here to go deeper.
 ## Before you start: session and records
@@ -184,7 +177,7 @@ Complete a 30–90-second song with:
 
 Pass when another computer opens the session, stems share a start, selected and revised versions trace to each other, vocals and main parts remain intelligible on three playback setups, and rights questions are explicit. Only then does AI audio become a professional production workflow.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:daw]], [[glossary:stems]], [[glossary:gain-staging]].
 :::

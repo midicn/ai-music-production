@@ -19,18 +19,17 @@ sources:
   - https://www.fmod.com/docs/2.04/studio/authoring-events.html
   - https://www.fmod.com/docs/2.04/studio/glossary.html
   - https://www.audiokinetic.com/
-updated: "2026-11-29"
+updated: 2027-01-02
 tool_verified: "2026-11-29"
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 ## 需求或问题
-
-游戏音频的展示版听起来完整，进引擎后却常出现接缝、对不上状态或在目标机器上跑不稳。原因往往不是素材不好，而是交付形态与实际触发方式不匹配：需要随场景变化的情绪层被拼成一条长循环，需要精确对齐的镜头点被交给随机播放。本页把常见运行时音频形态放进同一张对照表，先讲判据再讲适用边界。交付时的字段做法可接[游戏音频交付表](../game-audio-handoff-sheet/)。
 
 ## 前提与学习目标
 
@@ -69,30 +68,19 @@ source_level: B
 
 配图把素材到运行时资产的链条画清，并把验收放在交付之前；它不证明任何具体入口的能力。
 
-## 可执行步骤
+## 上手操作
 
 第一步，写清触发方式、循环边界、状态列表与验收线，并与引擎侧确认。第二步，按触发方式选形态：静态底噪用单次循环，渐变用分层，明确节点用状态片段，参数与随机需求用事件。第三步，做接缝处理，记录循环点与过渡方式，导出后在独立播放器先听一遍。第四步，按命名规则接入中间件，把循环点、状态与参数写成事件，不在引擎侧靠猜。第五步，在目标平台做延迟、断网、长时运行与故障切换测试，逐项记录。第六步，把事件文档、测试结果与权利记录写进交付表，对方按表复核。接缝的具体做法见[循环接缝审查](../game-loop-seam-audit/)。
 
-## 具体案例
-
-一个探索场景的环境声用双层循环，进入战斗时切到战斗层。第一次把两段素材直接拼成一条长循环，切换处出现断点；改为在中间件里用状态事件触发并预留交叉过渡后，切换由状态驱动而不是靠长度硬拼。验收在目标平台做长时运行与断网测试，记录延迟和故障切换表现，不引用展示版的听感作为证据。资源占用按当次平台预算核对，不写死数值。
-
-## 失败案例与排查
+### 常见故障定位
 
 循环接缝有咔哒，先检查零交叉与起点对齐，再核对是否把尾音截掉。状态切换爆音，检查是否缺少过渡，以及是否两人同时改了同一事件。长时运行后节奏漂移，检查计时源与采样率是否一致。断网后静音，确认本地资源是否已打包，不要依赖在线取流。展示版好听但引擎里对不上，回到事件文档逐项核对触发与命名。凡影响交付的空白都记为 unknown，并指定补证据的人。
-
-## 练习与验收标准
-
-选一个真实场景，写清触发方式、循环边界、状态列表与验收线，再为四种形态各列适用与不适用。实现两套：一套单次循环，一套分层加状态切换，只改触发方式这一个变量做对照。在目标平台记录接缝、延迟、断网与长时运行结果。验收标准是接缝可复核、状态可切换、资源在预算内、失败能回退；展示版的听感不算通过。最后写一段说明，讲清哪种形态在需求变化时只需换一层、哪种必须重做整条素材。
+:::
 
 ::: en
 ## The brief and the problem
 
 A game audio demo can sound complete in a player yet show seams, miss states or run unstably on the target machine. The cause is usually a mismatch between delivery form and actual triggering: a mood layer that should follow the scene was baked into one long loop, or a precise picture hit was left to random playback. This page places the common runtime audio forms in one comparison table, criteria first and fit boundaries second. For the field-level delivery practice, continue with the [game audio handoff sheet](../game-audio-handoff-sheet/).
-
-## Prerequisites and learning goals
-
-This page is for anyone handing loops and state-driven audio to the engine side. You should already have exportable material, an event naming scheme and access to one real run on the target platform. Afterwards you should be able to pick a form by triggering method, write criteria for seams, resources and acceptance, and explain why a polished demo cannot replace runtime verification.
 
 ## Constraints and evidence boundary
 
@@ -127,20 +115,11 @@ Then compare forms by fit and unfit cases:
 
 The diagram draws the chain from material to runtime assets and puts acceptance before delivery; it proves no specific product capability.
 
-## Executable steps
+## Walkthrough
 
 Step one, write triggering method, loop boundaries, state list and acceptance lines, and confirm them with the engine side. Step two, pick a form by triggering method: a single loop for static tone, layers for ramps, segments for clear nodes, and events for parameter or random needs. Step three, treat seams and record loop points and transition methods, then listen in an independent player after export. Step four, wire into the middleware by the naming scheme and write loop points, states and parameters as events rather than letting the engine guess. Step five, run latency, offline, long-run and failover tests on the target platform and log each item. Step six, put the event document, test results and rights record into the handoff sheet for the recipient to check. See the [loop seam audit](../game-loop-seam-audit/) for seam practice.
 
-## Concrete case
-
-An exploration scene used two ambient layers, switching to a combat layer on entry. The first attempt joined both into one long loop and produced a break at the switch. Using a state event in the middleware with a prepared crossfade made the switch state-driven instead of length-driven. Acceptance ran long-session and offline tests on the target platform, logging latency and failover behaviour, without citing the demo's sound as evidence. Resource use was checked against the current platform budget, with no fixed number stated.
-
-## Failure cases and troubleshooting
+## Troubleshooting
 
 A click at the loop seam calls for a check of zero crossings and start alignment, then a check that the tail was not cut. A burst at a state change calls for a check of missing transitions and of two people editing the same event. Timing drift after a long run calls for a check of the clock source against the sample rate. Silence after going offline means local packaging must be confirmed instead of relying on streaming. A good demo that does not match in-engine sends you back to the event document to check triggers and names one by one. Any blank that affects delivery stays unknown with an owner assigned.
-
-## Exercise and acceptance criteria
-
-Choose a real scene, write triggering method, loop boundaries, state list and acceptance lines, then list fit and unfit cases for each of the four forms. Build two versions: one single loop and one layered with state switching, changing only the triggering method as the controlled variable. On the target platform, record seams, latency, offline and long-run results. Acceptance means seams can be reviewed, states can be switched, resources stay within budget and failures can fall back; the demo's sound does not count as a pass. Finish with a short note stating which form needs only one layer swapped when the brief changes and which requires redoing the whole segment.
-
 :::

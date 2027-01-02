@@ -21,19 +21,16 @@ instances:
 sources:
   - MIDI 2.0 规范对 UMP、能力询问与协议协商的定义，参考 MMA 公开规范。
   - MIDI 2.0 与 MIDI 1.0 的兼容层设计；公开技术说明是主要依据。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 七位数值只有 128 级，长滑音听得出台阶，精细的滤波扫描也画不细。MIDI 2.0 先解决分辨率，再解决设备之间怎么谈。它并没有把 MIDI 1.0 推翻，而是在同一条链路上多说一种更细的语言，并约定双方怎么从旧语言切到新语言。
-
-## 读者前提与学习目标：是什么与为什么
-
-读者需要知道 MIDI 1.0 的状态字节、数据字节与 0 到 127 的取值范围，理解 14 位弯音是怎么拼出来的，见过控制器号的概念即可。这里说的「是什么」有两层：一是 UMP 这种把消息装进 32 位字的封装方式，二是力度升到 16 位、控制器升到 32 位之后数值能细到什么程度。「为什么」要单独讲，是因为分辨率不足造成的台阶感常被误听成音源不够好，协商失败造成的静音又常被误听成线没插好。读完应当能回答：消息是什么、为什么需要协商、怎么听出来分辨率提升、哪里容易错。四条都答得出，才算理解这次升级解决的是什么问题。
 
 ## 问题
 
@@ -63,15 +60,11 @@ MIDI 2.0 不是新接口，DIN 与 USB 都能承载。它不是音频协议。UM
 {"src":"assets/images/prod-midi-2-0.svg","alt":"MIDI 2.0 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for MIDI 2.0: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 先列清楚链路上的每一台设备，标出各自支持的协议版本。再在连接建立后读取协商结果，确认最终运行的是 2.0 还是回落的 1.0，把这一条写进记录。然后挑一个控制器做小范围扫描，先在 1.0 下听一次，再在 2.0 下听一次，比较台阶感而不是比较音量。接着检查高分辨率控制器的两段数据是否都被写入，只写粗值而留空细值等于没升级。最后导出一份 1.0 兜底文件，确认接收端能正常播放。每一步都记下可核对的结果，例如「协商为回落模式」或「细值段为空」，别用「好像更顺」代替结论。
 
-## 具体案例
-
-库里的 oga-000087 有 11637 条弯音挤在 14 位范围里，控制器仍只有 0 到 127，适合看分辨率不足时事件密度怎样补位。pdmx-002317 有 55564 条 CC2，取值只有 0 到 127，16 个通道全满，可以对照「控制器数量多」与「单个控制器分辨率细」是两回事。musicnet-000303 的 15222 条 CC11 同样挤在 7 位范围里，渐强靠事件密度补足，说明低分辨率下人们会用更多事件去逼近连续变化。听这些例子时把重点放在小幅变化的 smoothness 上，并记住具体数值以实际解析为准，这里的条目只用来示范观察角度。
-
-## 失败案例与排查
+## 常见故障定位
 
 把故障按现象列表，先确认协商状态，再谈分辨率，顺序不能颠倒。
 
@@ -82,10 +75,6 @@ MIDI 2.0 不是新接口，DIN 与 USB 都能承载。它不是音频协议。UM
 | 扫频仍有台阶 | 接收端按 7 位截断 | 两端控制器位宽声明 | 统一位宽或回落 1.0 |
 | 导出后对方打不开 | 只导出了 2.0 格式 | 是否有 1.0 兜底文件 | 补一份 1.0 导出 |
 | 听感没差别 | 对比用了大幅度动作 | 是否选了小幅连续变化 | 换小范围渐强再听 |
-
-## 练习与验收标准：怎么听出来、哪里容易错
-
-练习从对比听开始：选一段很慢的渐强，先听 1.0 导出的版本，再听 2.0 版本，说出台阶感是在哪一段消失的；说不出就换更小的变化幅度再来一次。第二步是查协商：把链路重建一次，重新读取结果，确认自己能在播放前判断两端最终说的哪种语言。验收标准写具体：能说出 UMP 的 32 位字与 SMF 容器不是一回事，能解释为什么 16 位力度不等于更响，能指出 32 位控制器的两段数据缺一不可。哪里容易错，就错在把位数当成音量、把新协议当成新接口、把协商当成永久有效；这三点说清，本条即达标。
 
 ## 相关条目
 
@@ -127,13 +116,9 @@ MIDI 2.0 is not a new connector, since DIN and USB both carry it. It is not an a
 {"type": "instrument", "gm": "Violin", "synth": "bowed", "phrase": ["A4", "B4", "C5", "D5"], "label": "The ceiling of seven bits", "label_en": "The ceiling of seven bits", "hint": "听长音的音高，再想 32 位控制器能画出多细的曲线", "hint_en": "Hear the held pitch and imagine how finely a 32-bit controller could draw the curve"}
 ```
 
-## Executable steps
+## Walkthrough
 
 List every device on the chain and mark the protocol version each supports. After connecting, read the negotiation result and record whether the link runs 2.0 or falls back to 1.0. Choose one controller and sweep a narrow range, listening first under 1.0 and then under 2.0, comparing smoothness rather than loudness. Check that both words of a high-resolution controller were written; a coarse value with an empty fine half is no upgrade. Finally export a 1.0 fallback and confirm the receiving device plays it. Keep a checkable result at each step — "negotiated fallback" or "fine half empty" — rather than "sounds smoother to me".
-
-## A concrete case
-
-In the library, oga-000087 has 11637 pitch-bend messages packed into a 14-bit range while controllers stay at 0 to 127, a clear case of low resolution compensated by event density. pdmx-002317 holds 55564 CC2 messages with only 0 to 127 values across all 16 channels, showing that "many controllers" and "fine resolution per controller" are different matters. musicnet-000303 has 15222 CC11 messages in the same 7-bit range, its crescendo built from sheer event count. Listen for smoothness in small movements and remember that figures should be verified by parsing; these entries only model the approach.
 
 ## Failure cases and checks
 
@@ -147,11 +132,11 @@ List faults by symptom and confirm negotiation before discussing resolution — 
 | Export will not open | Only 2.0 was exported | Is a 1.0 fallback present | Export a 1.0 copy |
 | No audible difference | Comparison used a large gesture | Was a small continuous change used | Repeat with a narrow crescendo |
 
-## Exercises and acceptance: how to hear it and where it goes wrong
+### Exercises and acceptance: how to hear it and where it goes wrong
 
 Start with a comparison: play a very slow crescendo in the 1.0 export and then the 2.0 version, and name where the staircase disappears; if you cannot, reduce the movement and try again. Next, rebuild the link and re-read the negotiation result, so you can predict which language both ends speak before playback. Acceptance is concrete: you can say why a UMP 32-bit word is not an SMF container, why 16-bit velocity is not louder, and why both halves of a 32-bit controller are needed. The places to go wrong are treating bit depth as volume, the new protocol as a new connector, and negotiation as permanent. Get those three right and this entry is learned.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:midi-protocol]], [[instrument:midi-controller]], [[glossary:latency]].
 :::

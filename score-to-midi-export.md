@@ -23,18 +23,15 @@ instances:
 sources:
   - MIDI 1.0 规范中音符、速度与控制器消息的定义（MMA 公开规范）。
   - 制谱软件导出 MIDI 的反复、装饰音与力度选项，参考公开文档。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-## 读者前提与学习目标
-
-这一篇假设你在制谱软件里写过音符、力度记号与速度变化，也把 MIDI 导入过 DAW 并看过钢琴卷帘。不需要先精通 MIDI 协议，但要先接受一个前提：谱面写的是记号，MIDI 要的是时间、音高与力度，导出就是把连续表情折成离散事件。读完你应该能说清音符怎样变成 Note On 与 Note Off、时值怎样换算成 tick、速度与力度记号映射到哪里、装饰音与反复按什么规则处理，并能用可核查的导入检查判断导出设置是否合适。你还要知道，这里的下行旋律演示只提示音头轻重的差异，不能代替导入 DAW 后的逐项核对。
-
 ## 为什么会用到
 
 作曲家在谱上写渐强、延长记号与自由速度，回放却只有固定的拍点与有限的力度级。导出设置不同，同一份谱会得到完全不同的 MIDI。
@@ -73,7 +70,7 @@ MIDI 能保留所有记号；音色选对就等于还原；量化越细越忠实
 {"src":"assets/images/prod-score-to-midi-export.svg","alt":"从乐谱导出 MIDI 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Exporting MIDI from a Score: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 导出前逐项确认设置：反复是否展开、速度曲线是否写入、装饰音如何分配 tick。
 2. 保留一份原始演奏轨或原始谱面文件，不与导出轨合并。
@@ -82,15 +79,7 @@ MIDI 能保留所有记号；音色选对就等于还原；量化越细越忠实
 5. 若分句被磨平，放宽量化网格或改用原始演奏轨，再导出一版对照。
 6. 把结论限定在这份谱面与这组设置，不推广为某个软件的导出一定忠实。
 
-## 具体案例
-
-场景一：自由速度的夜曲导出后失去呼吸。先查速度曲线是否写入，再查量化网格是否过细；把原始演奏轨单独保留，用较宽的网格重新导出并对照。
-
-场景二：四声部众赞歌的和弦导不齐。在钢琴卷帘里看同一和弦的几个 Note On 是否落在同一 tick；若不齐，检查是否有装饰音或反复设置改变了时值分配。
-
-场景三：配乐中段有速度变化，导出后仍在原速。确认速度记号是否写成 tempo 事件，并检查导出设置是否忽略速度曲线；逐处对照谱面与卷帘中的变化点。
-
-## 失败案例与排查
+## 常见故障定位
 
 | 听到或看到的现象 | 先查什么 | 常见原因 | 可核查的修正 |
 |---|---|---|---|
@@ -103,23 +92,12 @@ MIDI 能保留所有记号；音色选对就等于还原；量化越细越忠实
 
 排查顺序是：先看事件是否齐全，再看时值与量化，最后才判断听感。事件缺失时调整听感设置没有意义，应先回到导出选项。
 
-## 练习与验收标准
-
-练习一：把一份带渐强与自由速度的谱面导出，在 DAW 里检查速度事件、力度级与量化网格。验收标准是你能指出哪些记号变成了事件、哪些没有，并说明依据。
-
-练习二：故意用过细的网格导出一段分句明显的旋律，与原始轨对照。验收标准是你能听出分句被磨平，并说明为什么更细的网格不等于更忠实。
-
-练习三：导出一段含装饰音与反复的乐谱，逐项核对展开次数与装饰音时值。验收标准是你能说明反复是否展开、装饰音占多少 tick，并把结论限定在这份谱面与这组设置。
-
-完成这三步后，面对一次谱面导出你应该先确认设置、再核对事件、最后才判断听感。如果第一反应是导入后听一下就够了，回到排查表从事件是否齐全那一行重新开始。
-
 ## 相关条目
 
 进一步对照：[[glossary:midi-protocol]]、[[glossary:tempo]]、[[glossary:velocity]]、[[glossary:rubato]]。
 :::
 
 ::: en
-
 ```image
 {"src":"assets/images/prod-score-to-midi-export-en.svg","alt":"从乐谱导出 MIDI 的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Exporting MIDI from a Score: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
@@ -156,12 +134,6 @@ Hear whether chords arrive together, whether long notes are cut and whether a cr
 
 Hear whether every note has the same weight, then imagine velocity reduced to a few fixed levels. Keep a fixed listening order: chord alignment, cut tails, stepped crescendos, and whether any breath remains in a rubato passage. The descending line here only suggests attack weight and performs no export, so it cannot replace a point-by-point check in the DAW.
 
-## Easy to get wrong
-
-MIDI keeps every mark; the right sound equals a faithful rendering; finer quantisation is more faithful. The opposite is common, because finer grids flatten phrasing.
-
-The first error treats MIDI as a lossless container for the score, when dynamic marks map to a limited set of velocity levels and expression marks may have no event at all. The second assumes the right sound equals the composer's intent, but sound only decides playback timbre and does not change time, velocity or controller events. The third treats the quantisation grid as a fidelity knob, when a finer grid removes more performance offsets and with them the breath and weight of phrasing. A related mistake is assuming repeats unfold automatically, when whether they do depends on the export setting.
-
 ## Actionable steps
 
 1. Confirm settings before export: whether repeats unfold, whether the tempo curve is written, and how grace notes divide ticks.
@@ -170,14 +142,6 @@ The first error treats MIDI as a lossless container for the score, when dynamic 
 4. Listen for stepped crescendos and lost breath in rubato passages, noting the exact bars.
 5. If phrasing is flattened, widen the grid or use the original take and export another version for comparison.
 6. Limit conclusions to this score and these settings rather than claiming one program's export is always faithful.
-
-## A concrete case
-
-Case one: a rubato nocturne loses its breath after export. Check whether the tempo curve was written and whether the grid is too fine; keep the original performance track and re-export with a wider grid for comparison.
-
-Case two: a four-voice chorale's chords do not align. Look at whether the Note On events of one chord share a tick; if not, check whether grace note or repeat settings changed the duration allocation.
-
-Case three: a tempo change in a cue stays at the original speed after export. Confirm the tempo mark became a tempo event and that the export settings did not ignore the curve; compare each change point in the score with the roll.
 
 ## Failure cases and checks
 
@@ -202,7 +166,7 @@ Exercise three: export a score with grace notes and repeats and check the unfold
 
 With these done, a score export should first prompt a settings check, then an event check, and only then a listening judgement. If your first move is to import and listen once, return to the check table and start at whether events are present.
 
-## Related entries
+### Related entries
 
 See also: [[glossary:midi-protocol]], [[glossary:tempo]], [[glossary:velocity]], [[glossary:rubato]].
 :::

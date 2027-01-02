@@ -22,19 +22,16 @@ sources:
   - "https://www.izotope.com/community/blog/audio-artifacts"
   - 谱减法与频域降噪的原理，参考音频修复公开资料。
   - 去嗡与去咔嗒的处理顺序；录音修复惯例是主要依据。
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
 修复老录音很像在不损坏画的前提下擦掉污渍：噪声和乐音常常共用同一段频率、同一段时间，动得越狠，越容易把想留的东西一起擦掉。好的修复不是让背景彻底安静，而是让噪声退到注意力之外，同时保住瞬态和音色。
-
-## 读者前提与学习目标
-
-读这一条前，应已知道噪声和乐音在频谱上会重叠，也明白处理前后的电平需要匹配才能公平比较。不必精通算法，但要能听出颤动、金属声和断裂这类伪影。读完应能做到：说明为什么不存在对所有录音都适用的固定处理顺序；为一个代表性片段设参数并做旁通比较；在差分信号里听出被误删的有用内容。音色相关概念可回查 [[glossary:timbre]]，采样率与位深可回查 [[glossary:sample-rate]] 与 [[glossary:bit-depth]]。
 
 ## 难点在哪
 
@@ -52,7 +49,7 @@ source_level: B
 {"src":"assets/images/prod-audio-restoration.svg","alt":"音频修复的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Audio Restoration: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤
+## 上手操作
 
 1. 保留原始文件，所有处理在副本上进行，并记下每一步的参数。
 2. 选一个代表性片段：既含要去的噪声，也含弱奏、瞬态和停顿。
@@ -67,12 +64,6 @@ source_level: B
 
 把弱音当噪声是常见错误：算法会把乐器的弱奏尾音一并压掉，听感上像突然被掐断。顺序也要实际比较：先去咔嗒还是先降噪，取决于咔嗒是否会误导噪声统计，不存在通用答案。匹配电平的旁通比较之所以重要，是因为处理后整体变轻或变响，都会让人误判音质变化；差分信号则把被拿掉的部分单独送出来听，是最直接的误伤检查。
 
-## 具体案例
-
-cyberhymnal-000003 是管风琴 MIDI 声部，不包含原录音本底或机械声。它不能用来演示降噪效果，但可以作为干净参照：把修复后的录音与它对照，能听出修复有没有丢掉本该存在的音符细节，可按 ID 检索核对。
-
-thesession-022200 是传统曲调的音符参照，不记录弓弦摩擦或呼吸；atepp-001111 是钢琴音符数据，不包含磁带嘶声或踏板机械噪声。这两条提醒我们，音符数据和带噪录音是两类素材：前者没有可去除的噪声，适合当目标参照，后者才是修复对象。三条素材都真实存在，但都不能被说成噪音样本，这是核查时必须守住的边界。
-
 ## 听这几处
 
 用实际录音中的一段持续音、一处瞬态和一段停顿分别检查：噪声是否下降，原音的起落是否保留，是否新增颤动、金属声或断裂。既检查独奏片段，也回到完整节目判断修复是否分散注意力。
@@ -83,7 +74,7 @@ thesession-022200 是传统曲调的音符参照，不记录弓弦摩擦或呼�
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["G4","B4","D5","G5","D5","B4","G4","D4"],"label":"弦乐音色参照","label_en":"String-timbre reference","hint":"本段只播放合成音色，不含可去除的录音底噪。请用实际带噪音频检查修复后音乐细节是否保留。","hint_en":"This block plays synthesis without recorded background noise to remove. Check detail retention with actual noisy audio."}
 ```
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 先查什么 | 处理方向 |
 |---|---|---|
@@ -100,19 +91,13 @@ thesession-022200 是传统曲调的音符参照，不记录弓弦摩擦或呼�
 
 差分信号也不是越少越好：如果差分里完全听不到音乐成分，可能意味着处理只动了噪声，也可能意味着算法根本没起作用，要结合处理后的听感判断。修复没有一键答案，只有针对具体素材的取舍。
 
-## 练习与验收标准
+## 关联条目
 
-做三个练习。第一，选一段带底噪的实际录音，截取含持续音、瞬态和停顿的十秒，逐步提高降噪强度，每档都做匹配电平旁通，并记下音头开始变平的位置。第二，监听差分信号，判断被拿掉的是噪声还是音乐，必要时回退。第三，比较先去咔嗒再降噪与反过来做的结果，说明为什么顺序要实际比较。
-
-验收标准是：能说清修复目标是退到背景而非彻底归零；能用差分信号指出一次处理中是否误伤了有用内容；面对一段新录音，能先分类噪声再选工具，而不是直接套用上次的预设。做到这三点，修复就从凭感觉拧旋钮变成了可核查的取舍过程。
+[[glossary:sample-rate]]、[[glossary:bit-depth]]、[[glossary:timbre]]
 :::
 
 ::: en
 Restoring an old recording resembles cleaning a painting without damaging it: noise and music often share the same frequencies and the same moments, and the harder you scrub, the more of what you wanted goes too. Good restoration does not make the background silent; it pushes noise below attention while keeping transients and timbre intact.
-
-## Reader prerequisites and learning goals
-
-Before reading, know that noise and music overlap in the spectrum and that levels must be matched for a fair before-and-after comparison. You need not master the algorithms, but you should hear modulation, metallic and discontinuity artifacts. By the end you should be able to: explain why no single order suits all recordings; set parameters on a representative excerpt with a level-matched bypass; and hear lost wanted content in the removed signal. Timbre can be revisited via [[glossary:timbre]], with sample rate and depth via [[glossary:sample-rate]] and [[glossary:bit-depth]].
 
 ## Where it gets hard
 
@@ -145,12 +130,6 @@ Preserve the original and set parameters on a representative excerpt. Test wheth
 
 Mistaking quiet music for noise is a common error: the algorithm flattens a soft decay and the note seems abruptly cut off. Order must also be tested: whether to remove clicks before denoising depends on whether they mislead the noise statistics, and there is no universal answer. Level-matched bypass matters because a processed passage that is simply quieter or louder will be misjudged; the removed signal plays what was taken away, the most direct check for damage.
 
-## Concrete cases
-
-cyberhymnal-000003 is organ MIDI parts without original recording noise or mechanical sounds. It cannot demonstrate denoising, but it serves as a clean reference: compare a restored recording against it to hear whether restoration dropped detail that should remain. It can be checked by ID.
-
-thesession-022200 is traditional-tune notes without recorded bow friction or breathing, and atepp-001111 is piano note data without tape hiss or pedal mechanism noise. Both remind us that note data and noisy recordings are different materials: the former contains nothing to remove and works as a target reference, the latter is the restoration subject. All three are real library entries, but none may be described as a noise sample — that boundary must hold when checking sources.
-
 ## Listen to these
 
 Check a sustained sound, a transient and a pause in the actual recording: has noise fallen, does the wanted envelope remain, and are there new modulation, metallic or discontinuity artifacts? Inspect excerpts and the complete programme to judge whether the repair distracts.
@@ -161,7 +140,7 @@ A sustained sound reveals modulation or metallic artefacts; a transient reveals 
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["G4","B4","D5","G5","D5","B4","G4","D4"],"label":"String-timbre reference","label_en":"String-timbre reference","hint":"This block plays synthesis without recorded background noise to remove. Check detail retention with actual noisy audio.","hint_en":"This block plays synthesis without recorded background noise to remove. Check detail retention with actual noisy audio."}
 ```
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Check first | Direction |
 |---|---|---|

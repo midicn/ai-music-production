@@ -21,15 +21,15 @@ instances:
 sources:
   - Buhler, Nevelsteen and Deemer，Hearing the Movies（Oxford）— 混合配乐与音色分层章节核对，未引用
   - Collins, Karen，Game Sound（MIT Press）— 电子与管弦混合编制章节核对，未引用
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="电子与混合配乐">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -99,10 +99,6 @@ source_level: B
 ## 容易弄错的
 以为混合就是管弦加鼓机。真正的混合是频段与时间的分工。采样也不能替代实录，它缺少力度与厅堂的连续变化。
 
-## 读者前提与学习目标：这是什么
-
-前提：你能分辨管弦声部与合成音色，知道混响与侧链在配乐里的作用。学完要能用一张分工表判断电子与管弦是否真的混合：谁负责脉冲、谁负责和声重量、谁负责高点，以及电子层撤掉后管弦是否还成立。下文的频段、毫秒与层数都是起点，具体规模随画面调整。四要素对应四件事：是什么指频段与时间的分工，为什么指时间感与空间的物理差异，怎么听出来靠本页 audiolab，哪里容易错在末尾表里逐条排查。
-
 ## 为什么这些判据成立
 
 管弦与电子同场不是把合成器叠在乐队上。两者的时间感、动态与频段不同：管弦有真实房间与连续力度，电子精准而稳定；混在一起若不分工，只剩一层厚墙。电子负责脉冲、低频与纹理，管弦负责动态、和声重量与高点，是因为前者擅长重复与稳定，后者擅长起伏与表情。管弦有房间而合成没有，共用混响与短延迟才能把它们放进同一空间。低频只留一个主人，必要时侧链让合成低音给底鼓让位；粘合靠共用混响，不靠压缩，压缩会把管弦的动态对比压平。
@@ -111,7 +107,7 @@ source_level: B
 {"src":"assets/images/prod-hybrid-scoring.svg","alt":"电子与混合配乐的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Electronic and Hybrid Scoring: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
 ```
 
-## 可执行步骤：怎么听出来
+## 上手操作
 
 1. 先画一张分工表：脉冲、低频、和声重量、纹理、高点各写一个主承担者。
 2. 给管弦留中高频，锯齿铺底不要填满，电子层只做下方与节奏的支撑。
@@ -120,11 +116,7 @@ source_level: B
 5. 安排动态：渐强与句尾交给管弦，稳定脉冲交给电子，段落之间交替领奏。
 6. 听本页 audiolab 的锯齿持续音，先听它的稳定与亮度，再想与弦乐叠置时谁该让出中频。
 
-## 具体案例
-
-示例一：合成低音托底加管弦中高频。起点写法是合成低音只在下方定义音高，弦乐与铜管占中高频和声，两者共用混响。示例二：采样打击强化节奏。太鼓与定音鼓不要重复同一节奏，采样打击只补管弦没有的锐度。示例三：Boss 段落交替领奏。低强度段由电子脉冲维持，高潮交给管弦做渐强，电子层撤掉后管弦仍然成立。三例的共同点是：频段分工、空间统一、动态对比交给管弦。
-
-## 失败案例与排查：哪里容易错
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查起点 |
 |---|---|---|
@@ -135,18 +127,12 @@ source_level: B
 | 动态被压平 | 靠压缩粘合 | 起点：改用共用混响，减少压缩 |
 | 采样听起来假 | 缺少力度与厅堂变化 | 起点：采样只做远场层，近场交给实录 |
 
-## 练习与验收标准
-
-练习一：为一段混合配乐画分工表，标出五个角色的主承担者。验收：没有两个角色落在同一层。练习二：独奏低频组，说出哪件在定义音高。验收：能指出唯一主人与让位方案。练习三：撤掉电子层听一遍，写出管弦是否仍成立的两条理由。验收：能说出频段与动态两条。三项全过，才说明你把混合配乐当成了一张可核查的分工表。
-
 ## 相关条目
 
 进一步对照：[[glossary:sound-design]]、[[instrument:software-synth]]、[[glossary:texture]]。
 :::
 
 ::: en
-
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Electronic and Hybrid Scoring">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -220,15 +206,7 @@ Whether the lead and strings mask each other, whether taiko and timpani double t
 ## Common misconceptions
 That hybrid means orchestra plus a drum machine. Real hybrid work divides frequency and time. Samples cannot replace a recording either; they lack the continuous change of dynamics and hall.
 
-## Prerequisites and learning goals: what this is
-
-You can tell orchestral parts from synths and you know what reverb and sidechain do in scoring. By the end you should use one role table to judge whether electronics and orchestra are genuinely mixed: who owns pulse, harmonic weight and peaks, and whether the orchestra still stands when the electronic layer is muted. Bands, milliseconds and layer counts below are starting points; scale them to the picture. The four signals map to four questions: what dividing frequency and time means, why time and space differ between the two forces, how to hear it in the audiolab, and where it goes wrong in the table at the end.
-
-## Why these criteria hold
-
-Orchestra plus electronics is not a synth stacked on a band. The two differ in sense of time, dynamics and frequency range; without division, the mixture becomes one thick wall. Electronics take pulse, low end and texture while the orchestra takes dynamics, harmonic weight and peaks, because the first is good at repetition and steadiness and the second at rise and expression. The orchestra has a room and the synth does not, so shared reverb and short delays place them in one space. Keep one owner for the low end, and sidechain the synth bass to the kick when needed. Glue with a shared reverb, not compression, which flattens the orchestra's dynamic contrast.
-
-## Executable steps: how to hear it
+## Walkthrough
 
 1. Draw a role table first: one owner each for pulse, low end, harmonic weight, texture and peak.
 2. Leave the mid-highs to the orchestra; do not fill them with saws, and keep the electronic layer under and behind the rhythm.
@@ -237,11 +215,7 @@ Orchestra plus electronics is not a synth stacked on a band. The two differ in s
 5. Place dynamics: crescendos and phrase endings to the orchestra, steady pulse to the electronics, with alternating leads between sections.
 6. Hear the audiolab saw sustain: first its steadiness and brightness, then who should yield the midrange when strings join.
 
-## A concrete case
-
-Case one, synth bass underneath plus orchestral mid-highs. Starting point: the synth defines the pitch below while strings and brass take the mid-high harmony, and both share one reverb. Case two, sampled percussion sharpening the rhythm. Taiko and timpani should not double the same pattern; samples add only the edge the orchestra lacks. Case three, an alternating boss cue. Low intensity is held by the electronic pulse, the climax goes to an orchestral crescendo, and the orchestra still stands when the electronics are removed. All three share one rule: divided bands, one space, and dynamic contrast owned by the orchestra.
-
-## Failure cases and troubleshooting: where it goes wrong
+## Troubleshooting
 
 | Symptom | Likely cause | First check |
 |---|---|---|

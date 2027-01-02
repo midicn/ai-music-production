@@ -19,11 +19,12 @@ sources:
   - https://help.suno.com/en/
   - https://github.com/facebookresearch/audiocraft
   - https://stability.ai/guides/stable-audio-3-prompt-guide
-updated: "2026-11-29"
+updated: 2027-01-02
 reviewed_on: 2026-11-29
 next_review: 2027-05-28
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
@@ -49,14 +50,11 @@ source_level: B
 ## 一次完整案例：换参考不换提示
 设定一段十五秒的木吉他参考与一段同长度的电子鼓参考，提示只写“三十秒器乐，无歌词”。甲组三轮偏原声质感，乙组三轮偏电子质感，记录到速度、音色、混响尾音三个观察项。若独立听者能在去掉文件名后稳定分组，说明参考音频在该入口当次条件下对音色维度的指向有效；若分组混乱，先检查响度和文件名泄露，再决定是否增加样本。这个结论只针对该次输入与版本，见[可复现性](../reproducibility/)。
 
-## 失败案例与排查
+## 常见故障定位
 常见失败有四类。参考音频没被读取：导出日志里看不到参考文件标识，先查格式、时长和上传限制。结果差异来自响度而非音色：先做等响度再听。文件名或顺序泄露：去标识并随机排序后重听。提示里写了互为冲突的指令：回到[提示排错](../prompt-debugging/)逐层排查。任何一类都无法靠多生成几轮解决，先修流程再继续。
 
 ## 权利、隐私与证据边界
 参考音频是条件，不是复制许可证。上传前核对素材来源、声音授权、模型条款与地区限制；客户音频优先走本地或明确不留存的路径，相关条款按核验日 2026-11-29 重新确认。声音相关参考另见[声音授权链](../voice-cloning-consent/)。本页记录的是你自己的对照结果，不能替代官方规格说明，也不能作为对他人作品的风格复刻许可。
-
-## 练习与验收标准
-选两段你有权使用的参考音频，按上面的协议各做三轮，提交一份对照记录：冻结清单、六轮文件与哈希、观察项、独立听者分组结果、判定线与结论。验收不看哪组“更好听”，而看流程是否可复核：另一个人拿同一清单能重跑并得到同方向的观察，未通过的条件被如实记录。完成后把结论写成一句带日期和版本的话，而不是永久承诺。
 :::
 
 ::: en
@@ -82,12 +80,9 @@ Log per run: date, entry point and model version, prompt, seed, reference identi
 ## Worked case: change reference, keep prompt
 Take a fifteen-second acoustic-guitar reference and a fifteen-second electronic-drum reference, with a prompt that only says "thirty-second instrumental, no lyrics". Group A returns three runs leaning acoustic, group B three leaning electronic, with observations on tempo, timbre and reverb tail. If listeners can group the de-identified files consistently, the reference directed timbre under that entry point and those settings; if grouping falls apart, check level and filename leaks before adding samples. The conclusion is bound to that input and version; see [reproducibility](../reproducibility/).
 
-## Failure cases and troubleshooting
+## Troubleshooting
 Four failures are common. The reference was not read: the log shows no reference identifier, so check format, length and upload limits. The difference is loudness rather than timbre: level-match before listening. Names or ordering leaked: de-identify, randomise and listen again. The prompt contains conflicting instructions: return to [prompt debugging](../prompt-debugging/) and isolate layer by layer. None of these is fixed by generating more takes; repair the procedure first.
 
 ## Rights, privacy and evidence boundary
 A reference is a condition, not a copying licence. Before upload, check source, voice consent, model terms and territory; route client audio through local or explicitly non-retaining paths and recheck terms on the verification date 2026-11-29. Voice-related references are covered by [voice consent chain](../voice-cloning-consent/). These records describe your own comparison; they do not replace official specifications and do not license stylistic imitation of another work.
-
-## Exercise and acceptance criteria
-Pick two references you are cleared to use, run three takes each under the protocol above, and submit one comparison record: frozen checklist, six files with hashes, observation fields, listener grouping result, pass line and conclusion. Acceptance does not depend on which set sounds better; it depends on reproducibility, so another person using the same checklist should reach the same direction of finding, with failed conditions recorded honestly. Finish by writing the conclusion as one dated, version-bound sentence rather than a permanent promise.
 :::

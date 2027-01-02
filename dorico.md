@@ -30,15 +30,15 @@ tool_platforms: [macOS, Windows]
 tool_price: 买断
 tool_jobs: [制谱, 排版, 管弦乐, 影视配乐]
 tool_verified: 2026-10-30
-updated: 2026-12-18
+updated: 2027-01-02
 reviewed_on: 2026-12-18
 next_review: 2027-06-16
 freshness: current
 source_level: B
+content_type: article
 ---
 
 ::: zh
-
 ```svg
 <svg viewBox="0 0 920 664" xmlns="http://www.w3.org/2000/svg" data-kb-diagram="structure" role="img" aria-label="Dorico（记谱与排版）">
   <rect x="0" y="0" width="920" height="664" rx="14" fill="#FFFDF6"/>
@@ -115,15 +115,7 @@ Dorico 的目标不是把音符画上去，而是让一份总谱在改过十次�
 
 先学三件事：Flow 与编制模板、Write 模式的键盘输入、Engrave 模式的间距与分页。再读这里的打谱与排版规范、记谱软件导论、配乐交付与分轨，用一首四声部众赞歌走完总谱到分谱。
 
-## 读者前提与学习目标
-
-读前你需要能读一份总谱，知道谱表、谱号与分谱各是什么，也要明白改总谱时分谱同步更新为什么重要。如果还不熟悉制谱术语，先读「总谱」与「谱号」。学完这篇，你应该能回答：什么工作非用制谱软件不可；键盘输入为什么比鼠标点写更快；以及怎么用一个四声部众赞歌验证总谱到分谱的整条链路。文中提到的做法都是起点或示例，不是唯一流程。
-
-```image
-{"src":"assets/images/prod-dorico.svg","alt":"Dorico（记谱与排版）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Dorico: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
-
-## 可执行步骤
+## 上手操作
 
 1. 新建工程时先把编制模板设好：乐器、声部编号与谱表数量，这一步错了后面 condensing 会串行。
 2. 用 Flow 分段，每段单独设速度、调号与排练号，避免用临时记号硬凑。
@@ -132,10 +124,6 @@ Dorico 的目标不是把音符画上去，而是让一份总谱在改过十次�
 5. 检查 Condensing：同族乐器是否正确合并到一行，分谱是否随总谱更新。
 6. 导出 PDF、MusicXML 与音频各一份，在另一台机器上打开 PDF 核对字体与分页。
 7. 音频若要做成成品，回 DAW 重新混音，不要把回放当成品。
-
-## 具体案例
-
-用库里的 musicnet-000067（弦乐四重奏乐章）做总谱到分谱的主线：四个声部同页，分谱要能单独打印，改一个声部的音高后确认分谱同步。用 m21-000001（四声部众赞歌）练键盘输入与符干方向：声部走向清楚，一眼能看出对错的排版。用 openscore-000008（人声与钢琴）检验歌词与伴奏的间距：歌词逐字落位最考验 Engrave 模式的手动微调。三首都在实例的清单里，可对照复核。
 
 ## 怎么听出来：参数与听感的对应
 
@@ -149,7 +137,7 @@ Dorico 的目标不是把音符画上去，而是让一份总谱在改过十次�
 | 速度映射对齐 | 画面切点与重音一致 | 在配乐 Flow 里逐帧核对 |
 | 导出音频 | 只能校对音高 | 成品仍要回 DAW |
 
-## 失败案例与排查
+## 常见故障定位
 
 | 现象 | 可能原因 | 排查动作 |
 |---|---|---|
@@ -159,14 +147,7 @@ Dorico 的目标不是把音符画上去，而是让一份总谱在改过十次�
 | 回放听着不像成品 | 内置音源不是混音环境 | 回 DAW 做声音 |
 | 首次激活失败 | 账号或联网检查 | 按官方流程登录并联网 |
 
-## 练习与验收标准
-
-练习一：用 m21-000001 从空白做到四份分谱。验收：改一个音高后四份分谱同步更新。练习二：用 musicnet-000067 做一次 Condensing 与展开。验收：展开后四件乐器各自回到正确谱表。练习三：用 openscore-000008 对齐歌词。验收：打印的 PDF 上歌词与音符一一对应，没有挤在一起。三项通过，才算能用这套流程交付。
-
-
 ## 四问自检：是什么、为什么、怎么听出来、哪里容易错
-
-收尾时用四句话自检。是什么——这页解决的是哪一类具体工作，而不是一张功能清单；为什么——判据来自工作流、参数与听感的对应，不是名字或价格；怎么听出来——用实例里的真实曲目做等响 A/B，先对齐响度再判断；哪里容易错——版本、授权、交接与主观响度差是最常见的翻车点。四句都写得出来，才算把判据学会。
 
 ```audiolab
 {"type":"instrument","gm":"Violin","synth":"bowed","phrase":["G3","D4","A4","E5"],"label":"一条要被读成乐句的旋律","label_en":"One line that must read as a phrase","hint":"听四个音之间的连接，再想它在谱上要写成怎样的连线与分句","hint_en":"Hear how the four notes connect, then picture the slurs and phrasing on the page"}
@@ -256,11 +237,7 @@ If an institution or publisher already runs Sibelius, the gain from Dorico is au
 
 Flows and ensemble templates, keyboard note entry in Write mode, and spacing and page turns in Engrave mode. Then read Engraving and Layout Rules, Introduction to Notation Software, and Score Delivery and Stems, and take one four-part chorale from score to parts.
 
-## Reader prerequisites and learning goals
-
-Before reading, you should be able to read a score and know what staves, clefs and parts are, and why parts following the score matters. If the vocabulary is new, read the full score and clef pages first. By the end you should be able to answer: which work genuinely needs notation software; why keyboard entry beats mouse entry; and how a four-part chorale verifies the whole score-to-parts chain. The methods below are starting points or examples, not the only way.
-
-## Executable steps
+## Walkthrough
 
 1. Set the ensemble template first in a new project: instruments, voice numbers and staff count; a mistake here makes condensing cross lines later.
 2. Divide the work into flows, each with its own tempo, key and rehearsal marks, instead of forcing everything with accidentals.
@@ -269,14 +246,6 @@ Before reading, you should be able to read a score and know what staves, clefs a
 5. Check condensing: are instruments of one family merged onto one staff, and do parts follow score edits?
 6. Export PDF, MusicXML and audio; open the PDF on another machine to check fonts and page breaks.
 7. If the audio is a deliverable, remix it in a DAW; playback is not a finished mix.
-
-## Concrete cases
-
-Use musicnet-000067 (a string quartet movement) as the main score-to-parts line: four voices on one page, parts printable separately, and changing one voice's pitch should update the part. Use m21-000001 (a four-part chorale) to practise keyboard entry and stem direction: the voice leading is clear, so bad layout is obvious. Use openscore-000008 (voice and piano) to check spacing between lyrics and accompaniment: note-by-note lyric placement is the hardest manual adjustment in Engrave mode. All three are in the instance list and can be checked against it.
-
-```image
-{"src":"assets/images/prod-dorico-en.svg","alt":"Dorico（记谱与排版）的流程与核对点示意：按正文整理出 5 个环节，每步留下可复查的听感、参数或文件。","alt_en":"Workflow and checkpoint diagram for Dorico: 5 stages drawn from the article, with each stage leaving a checkable listening note, parameter or file.","caption":"自绘流程图：按正文的步骤整理，作为阅读与执行时的路线图。","caption_en":"Original diagram: stages drawn from the article as a reading and execution roadmap.","credit":"midicn · CC BY 4.0","credit_en":"midicn · CC BY 4.0","width":1200,"height":720,"loading":"lazy"}
-```
 
 ## How to hear it: mapping parameters to sound
 
@@ -290,7 +259,7 @@ Here "hearing" means proofing by playback, to judge whether the notation is righ
 | Tempo map aligned | Cuts and accents land together | Check frame by frame in a scoring flow |
 | Exported audio | Useful for pitch proofing only | The finished mix still belongs in a DAW |
 
-## Failure cases and troubleshooting
+## Troubleshooting
 
 | Symptom | Likely cause | Check |
 |---|---|---|
@@ -303,15 +272,6 @@ Here "hearing" means proofing by playback, to judge whether the notation is righ
 ## Exercises and acceptance criteria
 
 Exercise one: take m21-000001 from empty project to four parts. Pass when editing one pitch updates all four parts. Exercise two: condense and expand musicnet-000067. Pass when each of the four instruments returns to the right staff. Exercise three: align lyrics on openscore-000008. Pass when the printed PDF shows each lyric under its note with no collisions. All three mean the workflow is delivery-ready.
-
-
-## Self-check: what it is, why it works, how to hear it, where it goes wrong
-
-Close with four sentences. What it is: the specific job this page helps with, not a feature list. Why it works: the criteria come from workflow, parameters and what you hear, not from names or prices. How to hear it: use the real tracks in the instance list for level-matched A/B. Where it goes wrong: versions, licensing, handoff and unequal loudness are the common failures. If all four can be written in your own words, the criteria are learned.
-
-```audiolab
-{"type":"instrument","gm":"Violin","synth":"bowed","phrase":["G3","D4","A4","E5"],"label":"One line that must read as a phrase","label_en":"One line that must read as a phrase","hint":"Hear how the four notes connect, then picture the slurs and phrasing on the page","hint_en":"Hear how the four notes connect, then picture the slurs and phrasing on the page"}
-```
 
 ## Related entries
 
